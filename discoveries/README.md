@@ -7,6 +7,9 @@ Durum kararı: **A** çözüm var ve yaygın · **B** çözüm başka yerde var 
 
 | Tarih | Rapor | Ürün | Bölge | Durum | Olgunluk | Tür |
 |---|---|---|---|---|---|---|
+| 2026-11-30 | [Mercimek: Kaynak tüketimi takibi (su, enerji, girdi) işinde yazılım & yapay zekâ: dünyada yalnızca 2 yayın; aynı gruptaki ürünlerde bu iş için ortanca 45 yayın](2026-11-30-trg-052-mercimek.md) | Mercimek | TR+EU | D | insufficient_evidence | Otomatik tarama |
+| 2026-11-30 | [Buğday: Kuru tarımda kuraklık stresi, anız yakma yasağı ve toprak organik karbon kaybı — su kullanımı ve su kirliliğiyle kesişimi](2026-11-30-trg-023-bugday.md) | Buğday | TR+EU | C | field_reported | Otomatik tarama |
+| 2026-11-30 | [Domates: AB pestisit azaltımı (Farm to Fork) ve sera içi işçilik/iklimlendirme maliyetleri — hastalık ve zararlı riskiyle kesişimi](2026-11-30-trg-022-domates.md) | Domates | TR+EU | A | field_reported | Otomatik tarama |
 | 2026-11-27 | [İncir: İlaçlama (bitki koruma) işinde makine & donanım: dünyada yalnızca 2 yayın; aynı gruptaki ürünlerde bu iş için ortanca 48 yayın](2026-11-27-trg-050-incir.md) | İncir | TR+EU | D | insufficient_evidence | Otomatik tarama |
 | 2026-11-27 | [Enginar: Sulama & gübreleme işinde yazılım & yapay zekâ: dünyada yalnızca 2 yayın; aynı gruptaki ürünlerde bu iş için ortanca 52 yayın](2026-11-27-trg-048-enginar.md) | Enginar | TR+EU | D | no_known | Otomatik tarama |
 | 2026-11-27 | [Muz: Muz seralarında Fusarium TR4'ün alet, su ve fide yoluyla yayılımını önleyen biyogüvenlik uygulamaları](2026-11-27-trg-021-muz.md) | Muz | TR | B | field_reported | Otomatik tarama |

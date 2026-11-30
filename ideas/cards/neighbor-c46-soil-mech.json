@@ -1,0 +1,265 @@
+{
+ "id": "neighbor:c46:soil:mech",
+ "created": "2026-11-30T08:18:18.785941+00:00",
+ "candidate": {
+  "id": "neighbor:c46:soil:mech",
+  "type": "neighbor",
+  "crop": "c46",
+  "op": "soil",
+  "layer": "mech",
+  "w": 4,
+  "tr": 0,
+  "es": 0,
+  "eu": 2,
+  "score": 0.659,
+  "regulations": [
+   "eu-machinery-2023-1230",
+   "tr-makine-emniyeti-2026",
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act",
+   "eu-soil",
+   "tr-aniz-yakma"
+  ],
+  "target": "",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ],
+  "neighbor": "c44",
+  "neighbor_w": 13,
+  "expected": 22
+ },
+ "query": "(walnut) AND (tillage OR \"soil preparation\" OR seedbed OR plough OR plow OR subsoiler OR \"soil sampling\") AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)",
+ "published": true,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.6-flash",
+   "date": "2026-11-30",
+   "status": "ok",
+   "reason": "",
+   "content": {
+    "relevant": true,
+    "relevance_reason": {
+     "tr": "Ceviz yetiştiriciliğinde tesis öncesi ve sıra arası toprak fiziksel özelliklerinin (ECa, tekstür, su tutma) haritalanması ve toprak yapısının iyileştirilmesi verimlilik açısından temel bir adımdır.",
+     "en": "Mapping and improving soil physical characteristics (ECa, texture, water holding capacity) before planting and between rows in walnut orchards is a fundamental step for productivity."
+    },
+    "tr": {
+     "title": "Ceviz Bahçelerinde Sensör Güdümlü Toprak İşleme ve Yapı İyileştirme Çözümleri",
+     "finding": "Bu analize göre ceviz yetiştiriciliğinde toprak işleme ve analiz süreçleri; EM38 ve VERIS sensörleri ile elektriksel iletkenlik (ECa) haritalaması, ağır metal analizi ve toprak yapısını destekleyen biyoçar uygulamaları üzerinden incelenmiştir.",
+     "problem": "Ceviz bahçelerinde dikim öncesi ve işletme sürecinde toprak içi değişkenliğin (tekstür, su tutma kapasitesi, sıkışma) tespit edilmesi ve buna uygun değişken oranlı toprak işleme/ıslahı yapılmaması verim kaybına ve yüksek yatırım maliyetlerine yol açmaktadır.",
+     "existing": [
+      {
+       "what": "EM38 ve VERIS (dört problu direnç sensörü) teknolojisi ve GPS ile toprağın görünür elektriksel iletkenliğinin (ECa) haritalanması",
+       "where": "ABD",
+       "how": "Meyve ve bağ bahçelerinde dikim öncesi arazi uygunluğunu, toprak tekstürünü ve su tutma kapasitesini belirlemek için ECa haritalaması yapılmıştır.",
+       "pros": "Hızlı, yerinde (in situ) ve görece düşük maliyetli fiziksel toprak değişkenliği haritalama olanağı sunar.",
+       "cons": "Bitki ve ürün değişkenliği ile yüksek maliyet ve yatırım gereksinimleri dikkate alınmalıdır.",
+       "source_dois": [
+        "10.1007/s00271-010-0253-1"
+       ]
+      },
+      {
+       "what": "Çok değişkenli istatistiksel analiz, jeoistatistik ve GIS teknikleri ile toprak profili ve yüzey ağır metal haritalaması",
+       "where": "Çin",
+       "how": "Tarım arazilerinde yüzey ve profil toprak örnekleri alınarak kirlilik birikimi ve mekânsal dağılım incelenmiştir.",
+       "pros": "Topraktaki bölgesel riskleri ve mekânsal dağılım sınırlarını belirlemede etkilidir.",
+       "cons": "Yoğun fiziksel toprak örneklemesi ve laboratuvar analizi gerektirir.",
+       "source_dois": [
+        "10.13227/j.hjkx.201907016"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Ceviz Bahçeleri İçin Entegre ECa Sensörlü Değişken Derinlikli Toprak İşleme Ekipmanı",
+       "how": "Mevcut ceviz bahçelerinde sıra aralarında hareket ederken EM38 ve VERIS direnç sensörleri ile anlık toprağın görünür elektriksel iletkenliğini (ECa) okuyan ve toprak sıkışıklığına göre dipkazan/yırtıcı ayak derinliğini otomatik ayarlayan bir makine donanımı geliştirilmesi.",
+       "difference": "Mevcut ECa haritalama yöntemleri taranan kaynaklarda sadece teşhis amacıyla bağımsız kullanılırken, bu sistem teşhis ile doğrudan toprak işleme müdahalesini eş zamanlı birleştirir.",
+       "overcomes": [
+        "Bitki ve ürün değişkenliği",
+        "Maliyet & yatırım"
+       ],
+       "effect_assumptions": "Çiftçinin analiz ve toprak işleme için ayrı traktör seferi yapmaması ve yakıt/zaman harcamasını düşürmesi varsayımına bağlıdır.",
+       "regulation_fit": "2027'de yürürlüğe girecek AB Makine Tüzüğü (eu-machinery-2023-1230), Türkiye Makine Emniyeti Yönetmeliği (tr-makine-emniyeti-2026) ve makine veri erişimi için AB Veri Yasası (eu-data-act) ile uyum zorunludur.",
+       "premortem": "Aşırı taşlı ve nemli toprak koşullarında temaslı sensörlerin hızlı aşınması ve veri iletim kesintisi yaşanması.",
+       "min_experiment": "10 dekarlık ceviz bahçesinde sensör entegre dipkazan sisteminin 3 gün boyunca veri sürekliliği ve derinlik ayar hassasiyetinin sahada doğrulanması."
+      },
+      {
+       "title": "ECa Harita Tabanlı Bölgesel Biyoçar ve Organik Madde Uygulama Yöntemi",
+       "how": "EM/VERIS sensör haritalarından elde edilen zayıf su tutma kapasiteli veya zayıf agregat yapılı ceviz toprağı bölgelerine nokta atışı biyoçar ve organik gübre karıştırma uygulaması yapılması.",
+       "difference": "Biyoçarın tüm alana homojen uygulanması yerine ECa sensör haritaları ile belirlenen sorunlu bölgelere hedeflenerek harcanması.",
+       "overcomes": [
+        "Maliyet & yatırım"
+       ],
+       "effect_assumptions": "Biyoçarın toprak yapısını ve agregasyonu iyileştirici etkisinin hedeflenen ceviz kök bölgesinde organik madde birikimi sağlaması varsayımına bağlıdır.",
+       "regulation_fit": "AB Toprak İzleme ve Dayanıklılık Direktifi (eu-soil) çerçevesindeki toprak sağlığı ve organik madde iyileştirme hedefleri ile uyumludur.",
+       "premortem": "Biyoçar temin maliyetinin yüksek olması ve reçeteli toprak ıslahı yapacak donanımlı ekipman eksikliği.",
+       "min_experiment": "5 farklı ceviz test parselinde ECa haritasına göre değişken oranlı biyoçar uygulanıp 6 ay sonra agregat stabilitesinin ölçülmesi."
+      }
+     ]
+    },
+    "en": {
+     "title": "Sensor-Guided Tillage and Soil Structure Improvement Solutions for Walnut Orchards",
+     "finding": "According to this analysis, tillage and soil analysis processes in walnut cultivation were examined through apparent electrical conductivity (ECa) mapping with EM38 and VERIS sensors, heavy metal analysis, and biochar applications supporting soil structure.",
+     "problem": "Failure to detect soil spatial variability (texture, water-holding capacity, compaction) during pre-planting and management in walnut orchards and adapt site-specific variable-rate tillage/amendment leads to yield loss and high investment costs.",
+     "existing": [
+      {
+       "what": "Mapping spatial variability of apparent soil electrical conductivity (ECa) using EM38 and VERIS (four-probe resistance sensors) technology combined with GPS",
+       "where": "USA",
+       "how": "ECa mapping was conducted before planting orchards and vineyards to assess land suitability, soil texture, and water-holding capacity.",
+       "pros": "Provides a rapid, in situ, and relatively low-cost method to map physical soil variability.",
+       "cons": "Plant and crop variability as well as high cost and investment requirements must be considered.",
+       "source_dois": [
+        "10.1007/s00271-010-0253-1"
+       ]
+      },
+      {
+       "what": "Soil profile and surface heavy metal mapping using multivariate statistics, geostatistics, and GIS techniques",
+       "where": "China",
+       "how": "Surface and profile soil samples were collected in agricultural lands to assess contamination accumulation and spatial distribution.",
+       "pros": "Effective in identifying regional soil risks and spatial distribution boundaries.",
+       "cons": "Requires intensive physical soil sampling and laboratory analysis.",
+       "source_dois": [
+        "10.13227/j.hjkx.201907016"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Integrated ECa Sensor-Equipped Variable-Depth Tillage Equipment for Walnut Orchards",
+       "how": "Developing tractor implement hardware that measures real-time apparent soil electrical conductivity (ECa) using EM38 and VERIS sensors while moving between walnut rows and automatically adjusts ripper depth based on soil compaction.",
+       "difference": "While existing ECa mapping technologies are used independently for diagnostic purposes in reviewed literature, this system combines real-time diagnosis directly with active tillage execution.",
+       "overcomes": [
+        "Plant and crop variability",
+        "Cost & investment"
+       ],
+       "effect_assumptions": "Relies on the assumption that farmers eliminate separate passes for mapping and tilling, thereby reducing fuel and operational time.",
+       "regulation_fit": "Must comply with EU Machinery Regulation (eu-machinery-2023-1230), Turkey Machinery Safety Regulation (tr-makine-emniyeti-2026), and EU Data Act (eu-data-act) for connected machine data access.",
+       "premortem": "Rapid sensor probe wear and data signal interruption in excessively rocky or wet soil conditions.",
+       "min_experiment": "Validating data continuity and working depth control accuracy of the sensor-integrated subsoiler equipment in a 10-decare walnut orchard over 3 days."
+      },
+      {
+       "title": "ECa Map-Guided Site-Specific Biochar and Organic Matter Application Practice",
+       "how": "Applying targeted biochar and organic fertilizer incorporation into walnut orchard zones identified via EM/VERIS sensor maps as having low water-holding capacity or poor aggregate structure.",
+       "difference": "Targeting biochar application strictly to problematic zones identified by ECa sensor maps rather than uniform field-wide application.",
+       "overcomes": [
+        "Cost & investment"
+       ],
+       "effect_assumptions": "Relies on the assumption that biochar's positive effect on soil aggregation consistently improves soil organic matter in targeted walnut root zones.",
+       "regulation_fit": "Aligns with soil health and organic matter improvement goals under the EU Soil Monitoring Directive (eu-soil).",
+       "premortem": "High cost of biochar procurement and lack of specialized machinery for site-specific soil amendment.",
+       "min_experiment": "Applying variable-rate biochar based on ECa maps across 5 walnut test plots and comparing aggregate stability after 6 months."
+      }
+     ]
+    },
+    "proposals_meta": [
+     {
+      "type": "machine",
+      "grades": {
+       "problem": "medium",
+       "evidence": "strong",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-machinery-2023-1230",
+       "tr-makine-emniyeti-2026",
+       "eu-data-act"
+      ],
+      "source_dois": [
+       "10.1007/s00271-010-0253-1"
+      ],
+      "novelty_query": "walnut AND tillage AND EM38 AND VERIS AND sensor"
+     },
+     {
+      "type": "practice",
+      "grades": {
+       "problem": "medium",
+       "evidence": "medium",
+       "regulation": "weak",
+       "field": "strong",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-soil"
+      ],
+      "source_dois": [
+       "10.1007/s00271-010-0253-1",
+       "10.15414/afz.2018.21.01.11-19"
+      ],
+      "novelty_query": "biochar AND electrical conductivity AND orchard AND soil structure"
+     }
+    ]
+   },
+   "relevance": {
+    "tr": "Ceviz yetiştiriciliğinde tesis öncesi ve sıra arası toprak fiziksel özelliklerinin (ECa, tekstür, su tutma) haritalanması ve toprak yapısının iyileştirilmesi verimlilik açısından temel bir adımdır.",
+    "en": "Mapping and improving soil physical characteristics (ECa, texture, water holding capacity) before planting and between rows in walnut orchards is a fundamental step for productivity."
+   },
+   "sources": [
+    {
+     "doi": "10.1007/s00271-010-0253-1",
+     "title": "Using EM and VERIS technology to assess land suitability for orchard and vineyard development",
+     "year": 2010,
+     "countries": [
+      "US"
+     ]
+    },
+    {
+     "doi": "10.13227/j.hjkx.201907016",
+     "title": "Spatial Distribution of Soil Arsenic and Arsenic Enrichment in Crops in the Oasis Region of the Southeastern Tarim Basin",
+     "year": 2020,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.15414/afz.2018.21.01.11-19",
+     "title": "Effect of biochar on soil structure - review",
+     "year": 2018,
+     "countries": [
+      "SK"
+     ]
+    },
+    {
+     "doi": "10.5325/pennhistory.80.1.0085",
+     "title": "Tending Our Vines:",
+     "year": 2013,
+     "countries": []
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "Bitki ve ürün değişkenliği",
+     "en": "Plant and produce variability",
+     "n": 1
+    },
+    {
+     "tr": "Maliyet & yatırım",
+     "en": "Cost & investment",
+     "n": 1
+    }
+   ],
+   "novelty": [
+    {
+     "query": "walnut AND tillage AND EM38 AND VERIS AND sensor",
+     "count": 1,
+     "seen": false
+    },
+    {
+     "query": "biochar AND electrical conductivity AND orchard AND soil structure",
+     "count": 0,
+     "seen": false
+    }
+   ],
+   "checks": {
+    "issues": []
+   }
+  },
+  "audit": null
+ }
+}

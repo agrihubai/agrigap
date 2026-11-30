@@ -1,0 +1,368 @@
+{
+ "id": "transfer:c34:scout:digi",
+ "created": "2026-11-30T08:13:41.137495+00:00",
+ "candidate": {
+  "id": "transfer:c34:scout:digi",
+  "type": "transfer",
+  "crop": "c34",
+  "op": "scout",
+  "layer": "digi",
+  "w": 255,
+  "tr": 1,
+  "es": 14,
+  "eu": 106,
+  "score": 2.408,
+  "regulations": [
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act",
+   "eu-soil"
+  ],
+  "target": "",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ]
+ },
+ "query": "(barley) AND (monitoring OR \"disease detection\" OR \"yield estimation\" OR \"yield prediction\" OR phenotyping OR scouting) AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+ "published": true,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.6-flash",
+   "date": "2026-11-30",
+   "status": "ok",
+   "reason": "",
+   "content": {
+    "relevant": true,
+    "relevance_reason": {
+     "tr": "Arpa yetiştiriciliğinde hastalık tespiti ve verim izleme, rekolte tahmini ve girdi optimizasyonu açısından kritik bir saha iş adımıdır.",
+     "en": "Field monitoring for disease detection and yield forecasting in barley is a critical field operation for harvest estimation and input optimization."
+    },
+    "tr": {
+     "title": "Arpa Saha Gözlemi ve Verim İzlemede Yazılım ve Yapay Zekâ Çözümleri",
+     "finding": "Bu analize göre, arpa tarlalarında verim ve hastalık izleme çalışmaları uydu verileri, sokak seviyesi görüntüler, meteoroloji ve toprak verilerini işleyen makine öğrenimi modelleri üzerinde yoğunlaşmaktadır.",
+     "problem": "Arpa üretiminde verim tahminlerinin sezonda erken dönemde yüksek hata payına sahip olması (örn. 3 hafta önce MAE hatasının 0.68 Mg/ha seviyesine çıkması), Pyrenophora teres gibi mantarsı hastalıkların uzman gerektiren manuel gözlemlerle geç fark edilmesi ve karmaşık çok modlu yapay zekâ sistemlerinin yüksek donanım/hesaplama maliyeti getirmesidir.",
+     "existing": [
+      {
+       "what": "Uydu ve Meteoroloji Verileriyle Erken Verim Tahmini",
+       "where": "İran ve Danimarka",
+       "how": "İran'da Gaussian process regression modeli ile uydu, saha ve meteoroloji verileri birleştirilerek r2 = 0.84 ve RMSE = 737 kg/ha ile verim tahmini yapılmıştır. Danimarka'da ise RVI indeksi ile yağış ve evapotranspirasyon verileri H2O AutoML yazılımı ile işlenerek hasattan 1 ay önce 0.38 Mg/ha MAE hatası ile verim tahmini elde edilmiştir.",
+       "pros": "Geniş alanlarda ve erim döneminde vejetatif indeksler üzerinden otomatik rekolte tahmini yapılabilmesi.",
+       "cons": "Tahmin zamanı erkene çekildikçe (örn. 10 Haziran) MAE hatasının 0.68 Mg/ha düzeyine yükselmesi ve iklim dalgalanmalarına duyarlılık.",
+       "source_dois": [
+        "10.1002/jsfa.10696",
+        "10.1111/sum.12902"
+       ]
+      },
+      {
+       "what": "Bilgisayarlı Görme ile Hastalık Teşhisi ve Saha İzleme",
+       "where": "Rusya ve Hollanda",
+       "how": "Rusya'da kışlık arpa yapraklarında Pyrenophora teres (ağ benekli yaprak lekesi) tespiti için insan uzmana ihtiyaç duymayan bilgisayarlı görme modelleri geliştirilmiştir. Hollanda'da ise araçlara monte edilen aksiyon kameralarıyla 200 km'lik rotada 400.000 coğrafi etiketli resim toplanarak ürün fenolojisi takip edilmiştir.",
+       "pros": "Saha düzeyinde doğrudan görsel hastalık tanısı ve araç üzeri ucuz kameralarla geniş ölçekli veri toplama imkanı.",
+       "cons": "Yol kenarı kameraların tarlanın derinliklerini kapsayamaması, drone/kamera görüntülerinde veri işleme hızı ve çözünürlük değişkenliği zorlukları.",
+       "source_dois": [
+        "10.35330/1991-6639-2024-26-2-72-79",
+        "10.1016/j.compag.2022.106866"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Sokak Seviyesi Görseller ve Uydu İndekslerini Birleştiren Hibrit Erken Uyarı Yazılımı",
+       "how": "Saha kenarındaki araç aksiyon kameralarından alınan görüntülerle Pyrenophora teres tespiti yapılırken, Sentinel/Planet uydu verilerinden elde edilen RVI/LAI indeksleri ve iklim verileri Gradient Boosting veya H2O AutoML algoritmalarıyla işlenerek çok ölçekli hastalık ve verim haritaları üretilir.",
+       "difference": "Tek başına uydunun çözünürlük yetersizliğini sokak seviyesi görüntülerle kapatır; tek başına kameraların alan kısıtını ise uydu indeksleriyle aşar.",
+       "overcomes": [
+        "Doğruluk & hata payı",
+        "Bitki ve ürün değişkenliği"
+       ],
+       "effect_assumptions": "Tahmin başarısı, sokak seviyesi kameraların arpa parselini yeterli açıdan görmesine ve düzenli meteorolojik veri akışına bağlıdır.",
+       "regulation_fit": "AB Siber Dayanıklılık Yasası (eu-cra) uyarınca yazılımın siber güvenlik ve zafiyet bildirimi yükümlülüklerine uygun tasarlanması gerekir.",
+       "premortem": "En kritik varsayım yol kenarı kameralarının tarlanın iç kısımlarındaki yaprak lekesini yakalayabilmesidir; tarlanın ortasında başlayan enfeksiyon yol kenarına ulaşana kadar fark edilemezse sistem yanlış negatif verir.",
+       "min_experiment": "10 farklı arpa tarlasında yol kenarı aksiyon kamerası ve uydu verilerini 30 gün boyunca eşzamanlı işleyip MAE değerinin 0.40 Mg/ha altında kalıp kalmadığını doğrulamak."
+      },
+      {
+       "title": "Toprak Verisi ve Ekipman Entegrasyonlu Hizmet Olarak Verim Tahmin Platformu (SaaS)",
+       "how": "Toprağın pH, EC, N, P, K ve organik karbon değerlerini çevre sıcaklık/nem verileriyle birleştiren Random Forest ve XGBoost topluluk modelleri bulut üzerinde çalıştırılır. Çiftçiler AB Veri Yasası uyumlu makinelerinden telemetri verisini platforma aktararak verim tahmini alır.",
+       "difference": "Çiftçinin pahalı lokal GPU/hesaplama altyapısı kurma ihtiyacını ortadan kaldırır; toprak analizleri ve bağlı makine verilerini bulutta işler.",
+       "overcomes": [
+        "Maliyet & yatırım",
+        "Veri & bağlantı"
+       ],
+       "effect_assumptions": "Maliyet tasarrufu ve tahmin isabeti, çiftçilerin güncel toprak analizi girmesine ve bağlantılı makinelerin veri paylaşım yeteneğine bağlıdır.",
+       "regulation_fit": "AB Veri Yasası (eu-data-act) kapsamında bağlı ekipman verilerine ücretsiz ve doğrudan erişim hakkından yararlanır; AB Toprak İzleme Direktifi (eu-soil) hedefleriyle uyumlu izleme sunar.",
+       "premortem": "En kritik varsayım çiftçilerin laboratuvar onaylı toprak verilerini eksiksiz girmesidir; veri girişindeki eksiklikler modelin tahmin doğruluğunu düşürebilir.",
+       "min_experiment": "30 farklı arpa üreticisinin toprak test verileri ve telemetrisi ile bulut modelini çalıştırıp 1 sezonda verim tahmininde r2 > 0.80 başarısını doğrulamak."
+      }
+     ]
+    },
+    "en": {
+     "title": "Software & AI Solutions for Barley Field Monitoring and Yield Prediction",
+     "finding": "According to this analysis, field monitoring and yield forecasting in barley focus on machine learning models integrating satellite remote sensing, street-level imagery, weather, and soil data.",
+     "problem": "Barley production faces high prediction error margins in early season (e.g. MAE increasing to 0.68 Mg/ha 3 weeks earlier), delayed manual detection of fungal diseases like Pyrenophora teres requiring experts, and high hardware/compute costs of complex multimodal AI systems.",
+     "existing": [
+      {
+       "what": "Early Yield Prediction via Satellite and Weather Data",
+       "where": "Iran and Denmark",
+       "how": "In Iran, Gaussian process regression integrated satellite, field, and meteorological data achieving yield prediction with r2 = 0.84 and RMSE = 737 kg/ha. In Denmark, RVI spectral reflectance and weather data were processed via H2O AutoML software, achieving yield prediction 1 month before harvest with an MAE of 0.38 Mg/ha.",
+       "pros": "Automated regional yield forecasting across broad field areas early in the season using vegetation indices.",
+       "cons": "MAE error increases to 0.68 Mg/ha when evaluated earlier in the season (e.g. June 10), alongside sensitivity to weather fluctuations.",
+       "source_dois": [
+        "10.1002/jsfa.10696",
+        "10.1111/sum.12902"
+       ]
+      },
+      {
+       "what": "Computer Vision for Disease Diagnosis and Phenology Monitoring",
+       "where": "Russia and Netherlands",
+       "how": "In Russia, automated computer vision models were developed to detect Pyrenophora teres (net blotch) in winter barley without human experts. In the Netherlands, crop phenology was monitored along a 200-km route using vehicle-mounted action cameras capturing 400,000 geotagged images.",
+       "pros": "Direct visual disease diagnosis at field scale and low-cost scalable data collection using ground vehicle cameras.",
+       "cons": "Street-level cameras fail to capture field interiors, alongside image resolution variations and drone/camera processing speed bottlenecks.",
+       "source_dois": [
+        "10.35330/1991-6639-2024-26-2-72-79",
+        "10.1016/j.compag.2022.106866"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Hybrid Early Warning Software Fusing Street-Level Imagery and Satellite Indices",
+       "how": "Vehicle-mounted action cameras along field borders detect Pyrenophora teres symptoms, while Sentinel/Planet satellite RVI/LAI indices and weather data are ingested by Gradient Boosting or H2O AutoML models to generate multi-scale disease and yield maps.",
+       "difference": "Compensates for satellite spatial resolution limits using ground imagery, while overcoming the spatial coverage limits of ground cameras using satellite indices.",
+       "overcomes": [
+        "Accuracy & error",
+        "Crop variability"
+       ],
+       "effect_assumptions": "Prediction accuracy depends on roadside cameras having an unobstructed view of the barley parcel and uninterrupted weather data streams.",
+       "regulation_fit": "Must comply with EU Cyber Resilience Act (eu-cra) requirements regarding cybersecurity standards and vulnerability reporting for software components.",
+       "premortem": "The most critical assumption is that roadside cameras can detect leaf spot inside the field; if infection originates in field centers without reaching borders, the system will output false negatives.",
+       "min_experiment": "Process roadside action camera and satellite data simultaneously across 10 barley fields over 30 days to verify if prediction error remains under MAE 0.40 Mg/ha."
+      },
+      {
+       "title": "Soil-Integrated SaaS Yield Prediction and Stress Monitoring Platform",
+       "how": "A cloud platform runs Random Forest and XGBoost ensemble models blending soil pH, EC, N, P, K, and organic carbon with temperature/humidity metrics. Farmers ingest machinery telemetry via EU Data Act APIs to receive automated yield predictions.",
+       "difference": "Eliminates the need for farmers to maintain expensive local GPU/compute infrastructure by running ensemble learning on soil and machinery data in the cloud.",
+       "overcomes": [
+        "Cost & investment",
+        "Data & connectivity"
+       ],
+       "effect_assumptions": "Cost benefits and accuracy depend on farmers submitting timely soil analysis data and connected machinery sharing operational telemetry.",
+       "regulation_fit": "Leverages right to access connected device data under the EU Data Act (eu-data-act) and aligns with monitoring objectives under the EU Soil Directive (eu-soil).",
+       "premortem": "The most critical assumption is that farmers provide accurate lab soil analysis data; missing or inaccurate inputs will degrade model yield estimates.",
+       "min_experiment": "Run the cloud model using soil test data and telemetry from 30 barley growers across 1 season to validate yield prediction accuracy above r2 > 0.80."
+      }
+     ]
+    },
+    "proposals_meta": [
+     {
+      "type": "software",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "medium",
+       "field": "strong",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-cra"
+      ],
+      "source_dois": [
+       "10.1111/sum.12902",
+       "10.35330/1991-6639-2024-26-2-72-79",
+       "10.1016/j.compag.2022.106866",
+       "10.3390/rs14215443"
+      ],
+      "novelty_query": "barley AND yield prediction AND AutoML AND Pyrenophora"
+     },
+     {
+      "type": "business",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "strong",
+       "field": "strong",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-data-act",
+       "eu-soil"
+      ],
+      "source_dois": [
+       "10.1109/icisessc68634.2026.11542774",
+       "10.1109/imc-ssgp63352.2024.10919552",
+       "10.3103/s1068367421020117"
+      ],
+      "novelty_query": "barley AND yield prediction AND soil fertility AND machine learning"
+     }
+    ]
+   },
+   "relevance": {
+    "tr": "Arpa yetiştiriciliğinde hastalık tespiti ve verim izleme, rekolte tahmini ve girdi optimizasyonu açısından kritik bir saha iş adımıdır.",
+    "en": "Field monitoring for disease detection and yield forecasting in barley is a critical field operation for harvest estimation and input optimization."
+   },
+   "sources": [
+    {
+     "doi": "10.1016/j.compag.2018.08.001",
+     "title": "Computer vision and artificial intelligence in precision agriculture for grain crops: A systematic review",
+     "year": 2018,
+     "countries": [
+      "BR"
+     ]
+    },
+    {
+     "doi": "10.1002/jsfa.10696",
+     "title": "Yield prediction with machine learning algorithms and satellite images",
+     "year": 2020,
+     "countries": [
+      "IR"
+     ]
+    },
+    {
+     "doi": "10.1111/sum.12902",
+     "title": "Yield prediction in spring barley from spectral reflectance and weather data using machine learning",
+     "year": 2023,
+     "countries": [
+      "DK"
+     ]
+    },
+    {
+     "doi": "10.35330/1991-6639-2024-26-2-72-79",
+     "title": "Computer vision for monitoring and accounting Pyrenophora teres of winter barley",
+     "year": 2024,
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "doi": "10.1093/jxb/eraf268",
+     "title": "Phenotyping the hidden half: combining UAV phenotyping and machine learning to predict barley root traits in the field",
+     "year": 2025,
+     "countries": [
+      "AU",
+      "DE"
+     ]
+    },
+    {
+     "doi": "10.3103/s1068367421020117",
+     "title": "Machine Learning as a Tool for Crop Yield Prediction",
+     "year": 2021,
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "doi": "10.52113/mjas04/12.2/50",
+     "title": "Detecting Cereal Crop Pests Using Artificial Intelligence and Computer Vision: A Community Study.",
+     "year": 2026,
+     "countries": [
+      "IQ"
+     ]
+    },
+    {
+     "doi": "10.1016/j.compag.2022.106866",
+     "title": "Monitoring crop phenology with street-level imagery using computer vision",
+     "year": 2022,
+     "countries": [
+      "IT"
+     ]
+    },
+    {
+     "doi": "10.3389/fpls.2025.1686506",
+     "title": "Prediction of harvest-related traits in barley using high-throughput phenotyping data and machine learning",
+     "year": 2025,
+     "countries": [
+      "CZ",
+      "DE",
+      "IL"
+     ]
+    },
+    {
+     "doi": "10.1109/icisessc68634.2026.11542774",
+     "title": "Soil-Fertility-Based Yield Prediction for Rice (BPT-5204), Wheat (HD-2967), and Barley (RD-2035) Using Ensemble Machine Learning Models",
+     "year": 2026,
+     "countries": [
+      "IN"
+     ]
+    },
+    {
+     "doi": "10.3390/rs14215443",
+     "title": "Assimilation of Deep Learning and Machine Learning Schemes into a Remote Sensing-Incorporated Crop Model to Simulate Barley and Wheat Productivities",
+     "year": 2022,
+     "countries": [
+      "KR"
+     ]
+    },
+    {
+     "doi": "10.1016/j.eswa.2025.129930",
+     "title": "Rootex 2.0: Multi-head deep learning and graph-based analysis for automated barley root phenotyping",
+     "year": 2025,
+     "countries": [
+      "IT"
+     ]
+    },
+    {
+     "doi": "10.1109/cai64502.2025.00059",
+     "title": "A Multimodal Deep Learning End-to-End Model for Improving Barley Genotype-to-Phenotype Prediction Using Heterogeneous Data",
+     "year": 2025,
+     "countries": [
+      "AU"
+     ]
+    },
+    {
+     "doi": "10.1109/imc-ssgp63352.2024.10919552",
+     "title": "Deep Learning for Stress Plant Phenotyping",
+     "year": 2024,
+     "countries": [
+      "TN"
+     ]
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "Doğruluk & hata payı",
+     "en": "Accuracy & error rate",
+     "n": 5
+    },
+    {
+     "tr": "Bitki ve ürün değişkenliği",
+     "en": "Plant and produce variability",
+     "n": 2
+    },
+    {
+     "tr": "Veri & bağlantı",
+     "en": "Data & connectivity",
+     "n": 2
+    },
+    {
+     "tr": "Hız & kapasite",
+     "en": "Speed & capacity",
+     "n": 1
+    },
+    {
+     "tr": "Maliyet & yatırım",
+     "en": "Cost & investment",
+     "n": 1
+    }
+   ],
+   "novelty": [
+    {
+     "query": "barley AND yield prediction AND AutoML AND Pyrenophora",
+     "count": 0,
+     "seen": false
+    },
+    {
+     "query": "barley AND yield prediction AND soil fertility AND machine learning",
+     "count": 1,
+     "seen": false
+    }
+   ],
+   "checks": {
+    "issues": []
+   }
+  },
+  "audit": null
+ }
+}

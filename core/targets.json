@@ -348,10 +348,12 @@
     "focus": "AB pestisit azaltımı (Farm to Fork) ve sera içi işçilik/iklimlendirme maliyetleri — hastalık ve zararlı riskiyle kesişimi",
     "query": "(tomato AND greenhouse AND (\"biological control\" OR \"pesticide reduction\" OR robot OR labour OR labor OR \"climate control\" OR heating)) AND (pathogen OR disease OR Fusarium OR virus OR nematode OR pest)",
     "link_domain": "disease",
-    "status": "pending",
+    "status": "published",
     "suggested_by": "TRG-001",
     "crop_label_en": "Tomato",
-    "focus_en": "EU pesticide reduction (Farm to Fork) and greenhouse labour and climate-control costs — overlap with disease and pest risk"
+    "focus_en": "EU pesticide reduction (Farm to Fork) and greenhouse labour and climate-control costs — overlap with disease and pest risk",
+    "report": "discoveries/2026-11-30-trg-022-domates.md",
+    "processed_at": "2026-11-30T08:18:28.977473+00:00"
   },
   {
     "id": "TRG-023",
@@ -364,10 +366,12 @@
     "focus": "Kuru tarımda kuraklık stresi, anız yakma yasağı ve toprak organik karbon kaybı — su kullanımı ve su kirliliğiyle kesişimi",
     "query": "(wheat AND (\"stubble burning\" OR \"crop residue\" OR \"soil organic carbon\") AND (drought OR rainfed OR dryland)) AND (water OR irrigation OR wastewater OR leaching OR salinity)",
     "link_domain": "water",
-    "status": "pending",
+    "status": "published",
     "suggested_by": "TRG-004",
     "crop_label_en": "Wheat",
-    "focus_en": "Drought stress in rainfed farming, the stubble-burning ban and soil organic carbon loss — overlap with water use and water pollution"
+    "focus_en": "Drought stress in rainfed farming, the stubble-burning ban and soil organic carbon loss — overlap with water use and water pollution",
+    "report": "discoveries/2026-11-30-trg-023-bugday.md",
+    "processed_at": "2026-11-30T08:18:35.055944+00:00"
   },
   {
     "id": "TRG-024",
@@ -801,5 +805,40 @@
     "d_candidate": true,
     "report": "discoveries/2026-11-27-trg-050-incir.md",
     "processed_at": "2026-11-27T08:25:33.218413+00:00"
+  },
+  {
+    "id": "TRG-051",
+    "production_system": "Sebze Yetiştiriciliği",
+    "crop_group": "Sebzeler",
+    "crop": "Ispanak",
+    "crop_en": "spinach",
+    "stage": "Hasat Sonrası & Biyo-Atık",
+    "region": "TR",
+    "focus": "Tasnif, paketleme & izlenebilirlik işinde makine & donanım: dünyada 122 yayın var, TR kaynaklı yayın yok",
+    "focus_en": "Grading, packing & traceability — machinery & hardware: 122 publications worldwide, none from TR",
+    "crop_label_en": "Spinach",
+    "query": "(spinach) AND (grading OR sorting OR packaging OR packing OR labelling OR labeling OR traceability) AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)",
+    "status": "pending",
+    "suggested_by": "Teknoloji Boşluk Haritası",
+    "matrix_cell": "c15|pack|mech"
+  },
+  {
+    "id": "TRG-052",
+    "production_system": "Açık Tarla Tarımı",
+    "crop_group": "Tarla Bitkileri",
+    "crop": "Mercimek",
+    "crop_en": "lentil",
+    "stage": "Toprak & Girdi",
+    "region": "TR+EU",
+    "focus": "Kaynak tüketimi takibi (su, enerji, girdi) işinde yazılım & yapay zekâ: dünyada yalnızca 2 yayın; aynı gruptaki ürünlerde bu iş için ortanca 45 yayın",
+    "focus_en": "Resource-use tracking (water, energy, inputs) — Software & AI: only 2 publications worldwide; median of 45 for this task in the same crop group",
+    "crop_label_en": "Lentil",
+    "query": "(lentil) AND (\"water consumption\" OR \"energy consumption\" OR \"fuel consumption\" OR \"input use\" OR \"resource use efficiency\" OR \"carbon footprint\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+    "status": "published",
+    "suggested_by": "Teknoloji Boşluk Haritası (D adayı)",
+    "matrix_cell": "c41|resource|digi",
+    "d_candidate": true,
+    "report": "discoveries/2026-11-30-trg-052-mercimek.md",
+    "processed_at": "2026-11-30T08:18:22.547550+00:00"
   }
 ]

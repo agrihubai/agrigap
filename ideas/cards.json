@@ -1,6 +1,32 @@
 {
- "generated": "2026-11-27T08:25:29.550472+00:00",
+ "generated": "2026-11-30T08:18:18.790989+00:00",
  "cards": [
+  {
+   "id": "neighbor:c46:soil:mech",
+   "file": "neighbor-c46-soil-mech.json",
+   "type": "neighbor",
+   "crop": "c46",
+   "op": "soil",
+   "layer": "mech",
+   "status": "ok",
+   "published": true,
+   "created": "2026-11-30T08:18:18.785941+00:00",
+   "title_tr": "Ceviz Bahçelerinde Sensör Güdümlü Toprak İşleme ve Yapı İyileştirme Çözümleri",
+   "title_en": "Sensor-Guided Tillage and Soil Structure Improvement Solutions for Walnut Orchards"
+  },
+  {
+   "id": "transfer:c34:scout:digi",
+   "file": "transfer-c34-scout-digi.json",
+   "type": "transfer",
+   "crop": "c34",
+   "op": "scout",
+   "layer": "digi",
+   "status": "ok",
+   "published": true,
+   "created": "2026-11-30T08:13:41.137495+00:00",
+   "title_tr": "Arpa Saha Gözlemi ve Verim İzlemede Yazılım ve Yapay Zekâ Çözümleri",
+   "title_en": "Software & AI Solutions for Barley Field Monitoring and Yield Prediction"
+  },
   {
    "id": "neighbor:c47:process:mech",
    "file": "neighbor-c47-process-mech.json",

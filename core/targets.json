@@ -384,10 +384,12 @@
     "focus": "Eğimli arazilerde mekanize hasat eksikliği ve kahverengi kokarca biyolojik mücadelesi — hastalık ve zararlı riskiyle kesişimi",
     "query": "(hazelnut AND (harvesting OR mechanization OR harvester OR \"Halyomorpha halys\" OR \"stink bug\")) AND (pathogen OR disease OR Fusarium OR virus OR nematode OR pest)",
     "link_domain": "disease",
-    "status": "pending",
+    "status": "published",
     "suggested_by": "TRG-005",
     "crop_label_en": "Hazelnut",
-    "focus_en": "Lack of mechanised harvesting on steep land and biological control of the brown marmorated stink bug — overlap with disease and pest risk"
+    "focus_en": "Lack of mechanised harvesting on steep land and biological control of the brown marmorated stink bug — overlap with disease and pest risk",
+    "report": "discoveries/2026-12-02-trg-024-findik.md",
+    "processed_at": "2026-12-02T21:45:33.036046+00:00"
   },
   {
     "id": "TRG-025",
@@ -399,11 +401,13 @@
     "region": "TR",
     "focus": "Stok & lojistik işinde yazılım & yapay zekâ: dünyada 87 yayın var, TR kaynaklı yayın yok",
     "query": "(tomato) AND (inventory OR \"supply chain\" OR logistics OR \"stock management\" OR \"cold chain\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
-    "status": "pending",
+    "status": "published",
     "suggested_by": "Teknoloji Boşluk Haritası",
     "matrix_cell": "c00|stock|digi",
     "crop_label_en": "Tomato",
-    "focus_en": "Inventory & logistics — software & AI: 87 publications worldwide, none from TR"
+    "focus_en": "Inventory & logistics — software & AI: 87 publications worldwide, none from TR",
+    "report": "discoveries/2026-12-02-trg-025-domates.md",
+    "processed_at": "2026-12-02T21:45:36.366804+00:00"
   },
   {
     "id": "TRG-026",
@@ -840,5 +844,56 @@
     "d_candidate": true,
     "report": "discoveries/2026-11-30-trg-052-mercimek.md",
     "processed_at": "2026-11-30T08:18:22.547550+00:00"
+  },
+  {
+    "id": "TRG-053",
+    "production_system": "Çok Yıllık Bahçe & Bağcılık",
+    "crop_group": "Meyveler",
+    "crop": "Nar",
+    "crop_en": "pomegranate",
+    "stage": "Toprak & Girdi",
+    "region": "TR",
+    "focus": "Ekim, dikim & aşılama işinde yazılım & yapay zekâ: dünyada 122 yayın var, TR kaynaklı yayın yok",
+    "focus_en": "Sowing, planting & grafting — software & ai: 122 publications worldwide, none from TR",
+    "crop_label_en": "Pomegranate",
+    "query": "(pomegranate) AND (sowing OR seeding OR seeder OR transplanting OR transplanter OR planting OR grafting) AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+    "status": "pending",
+    "suggested_by": "Teknoloji Boşluk Haritası",
+    "matrix_cell": "c27|plant|digi"
+  },
+  {
+    "id": "TRG-054",
+    "production_system": "Açık Tarla Tarımı",
+    "crop_group": "Tarla Bitkileri",
+    "crop": "Nohut",
+    "crop_en": "chickpea",
+    "stage": "Hasat Sonrası & Biyo-Atık",
+    "region": "TR+EU",
+    "focus": "Artık & atık işleme işinde yazılım & yapay zekâ: dünyada yalnızca 4 yayın; aynı gruptaki ürünlerde bu iş için ortanca 46 yayın",
+    "focus_en": "Residue & waste processing — Software & AI: only 4 publications worldwide; median of 46 for this task in the same crop group",
+    "crop_label_en": "Chickpea",
+    "query": "(chickpea) AND (\"crop residue\" OR residues OR \"agricultural waste\" OR \"pruning residues\" OR byproduct OR \"by-product\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+    "status": "published",
+    "suggested_by": "Teknoloji Boşluk Haritası (D adayı)",
+    "matrix_cell": "c40|residue|digi",
+    "d_candidate": true,
+    "report": "discoveries/2026-12-02-trg-054-nohut.md",
+    "processed_at": "2026-12-02T21:45:30.464165+00:00"
+  },
+  {
+    "id": "TRG-055",
+    "production_system": "Sebze Yetiştiriciliği",
+    "crop_group": "Sebzeler",
+    "crop": "Domates",
+    "crop_en": "tomato",
+    "crop_label_en": "Tomato",
+    "stage": "Hasat Sonrası & Biyo-Atık",
+    "region": "TR",
+    "focus": "Stok & lojistik işinde yazılım & yapay zekâ: dünyada 87 yayın var, TR kaynaklı yayın yok — işçilik ihtiyacıyla kesişimi",
+    "focus_en": "Inventory & logistics — software & AI: 87 publications worldwide, none from TR — overlap with labour needs",
+    "query": "((tomato) AND (inventory OR \"supply chain\" OR logistics OR \"stock management\" OR \"cold chain\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)) AND (labor OR labour OR workforce OR worker)",
+    "link_domain": "labour",
+    "status": "pending",
+    "suggested_by": "TRG-025"
   }
 ]

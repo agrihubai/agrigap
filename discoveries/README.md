@@ -7,6 +7,9 @@ Durum kararı: **A** çözüm var ve yaygın · **B** çözüm başka yerde var 
 
 | Tarih | Rapor | Ürün | Bölge | Durum | Olgunluk | Tür |
 |---|---|---|---|---|---|---|
+| 2026-12-02 | [Nohut: Artık & atık işleme işinde yazılım & yapay zekâ: dünyada yalnızca 4 yayın; aynı gruptaki ürünlerde bu iş için ortanca 46 yayın](2026-12-02-trg-054-nohut.md) | Nohut | TR+EU | D | insufficient_evidence | Otomatik tarama |
+| 2026-12-02 | [Domates: Stok & lojistik işinde yazılım & yapay zekâ: dünyada 87 yayın var, TR kaynaklı yayın yok](2026-12-02-trg-025-domates.md) | Domates | TR | B | no_field_proven | Otomatik tarama |
+| 2026-12-02 | [Fındık: Eğimli arazilerde mekanize hasat eksikliği ve kahverengi kokarca biyolojik mücadelesi — hastalık ve zararlı riskiyle kesişimi](2026-12-02-trg-024-findik.md) | Fındık | TR | C | field_reported | Otomatik tarama |
 | 2026-11-30 | [Mercimek: Kaynak tüketimi takibi (su, enerji, girdi) işinde yazılım & yapay zekâ: dünyada yalnızca 2 yayın; aynı gruptaki ürünlerde bu iş için ortanca 45 yayın](2026-11-30-trg-052-mercimek.md) | Mercimek | TR+EU | D | insufficient_evidence | Otomatik tarama |
 | 2026-11-30 | [Buğday: Kuru tarımda kuraklık stresi, anız yakma yasağı ve toprak organik karbon kaybı — su kullanımı ve su kirliliğiyle kesişimi](2026-11-30-trg-023-bugday.md) | Buğday | TR+EU | C | field_reported | Otomatik tarama |
 | 2026-11-30 | [Domates: AB pestisit azaltımı (Farm to Fork) ve sera içi işçilik/iklimlendirme maliyetleri — hastalık ve zararlı riskiyle kesişimi](2026-11-30-trg-022-domates.md) | Domates | TR+EU | A | field_reported | Otomatik tarama |

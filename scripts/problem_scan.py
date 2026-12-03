@@ -372,6 +372,8 @@ def scan(key, models, log, fixture=None, mock=False):
 def rebuild_index():
     rows = []
     for p in sorted(PDIR.glob("c*.json")):
+        if not re.fullmatch(r"c\d+\.json", p.name):  # config.json vb. atla
+            continue
         d = load(p)
         rows.append({"crop": d["crop"], "tr": d["tr"], "en": d["en"], "date": d["date"], "status": d.get("status"),
                      "problems": len(d.get("problems", [])), "rejected": len(d.get("rejected", [])),
@@ -422,8 +424,8 @@ def main():
         time.sleep(3)
     run["finished"] = now().isoformat(timespec="seconds")
     if not args.mock:
-        rebuild_index()
         save(PDIR / "last_run.json", run)
+        rebuild_index()
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:
             f.write(f"problems_written={written}\n")

@@ -1,0 +1,67 @@
+{
+ "started": "2026-12-03T14:07:20+00:00",
+ "crops": [
+  "c40",
+  "c43",
+  "c18"
+ ],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.7-flash",
+  "gemini-3.6-flash",
+  "gemini-3.5-flash",
+  "gemini-2.5-flash"
+ ],
+ "results": {
+  "c40": {
+   "status": "error",
+   "error": "RuntimeError: Gemini yanıt vermedi (gemini-3.8-flash: HTTP 503; gemini-3.8-flash: HTTP 503; gemini-3.7-flash: HTTP 429; gemini-3.6-flash: HTTP 429; gemini-3.5-flash: HTTP 429; gemini-2.5-flash: HTTP 404)",
+   "log": [
+    "google_news/tr: 30",
+    "google_news/es: 30",
+    "google_news/en: 19",
+    "google_news 4s",
+    "gdelt: 0",
+    "gdelt 15s",
+    "openalex/tr: 20",
+    "openalex/es: 5",
+    "openalex/en: 25",
+    "openalex 2s"
+   ]
+  },
+  "c43": {
+   "status": "error",
+   "error": "TypeError: Object of type set is not JSON serializable",
+   "log": [
+    "google_news/tr: 30",
+    "google_news/es: 30",
+    "google_news/en: 30",
+    "google_news 5s",
+    "gdelt: HTTPError",
+    "gdelt 12s",
+    "openalex/tr: 20",
+    "openalex/es: 4",
+    "openalex/en: 25",
+    "openalex 1s",
+    "gemini 75s"
+   ]
+  },
+  "c18": {
+   "status": "error",
+   "error": "RuntimeError: Gemini yanıt vermedi (gemini-3.8-flash: HTTP 429; gemini-3.7-flash: HTTP 503; gemini-3.7-flash: HTTP 429; gemini-3.6-flash: HTTP 429; gemini-3.5-flash: HTTP 503; gemini-3.5-flash: HTTP 429; gemini-2.5-flash: HTTP 404)",
+   "log": [
+    "google_news/tr: 30",
+    "google_news/es: 25",
+    "google_news/en: 30",
+    "google_news 5s",
+    "gdelt: HTTPError",
+    "gdelt 15s",
+    "openalex/tr: 20",
+    "openalex/es: 12",
+    "openalex/en: 25",
+    "openalex 1s"
+   ]
+  }
+ },
+ "finished": "2026-12-03T14:11:03+00:00"
+}

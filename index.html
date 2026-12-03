@@ -962,7 +962,7 @@ function loadCrop(k){
 }
 function problemsPage(){
   if(!pb.index){ app.innerHTML = `<p class="id-intro">${t("pbIntro")}</p>`; return; }
-  const rows = pb.index.crops||[], have = new Set(rows.map(r=>r.crop));
+  const ord = pb.index.order||[], rows = (pb.index.crops||[]).slice().sort((x,y)=>ord.indexOf(x.crop)-ord.indexOf(y.crop)), have = new Set(rows.map(r=>r.crop));
   const name = r => lang==="en" ? r.en : r.tr;
   const cm = mx.data ? Object.fromEntries((mx.data.crops||[]).map(c=>[c.key,c])) : {};
   const qn = k => cm[k] ? (lang==="en" ? (cm[k].label_en||cm[k].tr) : cm[k].tr) : k;
@@ -990,7 +990,7 @@ function problemsPage(){
     const nf = L(d.not_found);
     body = `<p class="pb-meta">${t("pbMeta")(d.date,d.counts.news,d.counts.paper,d.model)}</p>
       ${d.status==="sources_only"?`<p class="why">${t("pbSrcOnly")}</p>`:d.status==="gemini_failed"?`<p class="why">${t("pbFailed")}</p>`:""}
-      ${list.length?list.map(card).join(""):`<p class="why">${t("pbEmpty")}</p>`}
+      ${list.length?list.map(card).join(""):d.status==="ok"?`<p class="why">${t("pbEmpty")}</p>`:""}
       ${typeof nf==="string"&&nf?`<p class="pb-meta"><b>${t("pbNotFound")}:</b> ${esc(nf)}</p>`:""}
       ${d.rejected.length?`<details class="pb-meta"><summary>${t("pbRejected")(d.rejected.length)}</summary><ul>${d.rejected.map(p=>`<li>${esc(L(p).title||L(p).statement)} — ${esc(p.issues.map(i=>i.kind+(Array.isArray(i.detail)&&i.detail.length?": "+i.detail.join(", "):"")).join("; "))}</li>`).join("")}</ul></details>`:""}
       <details class="pb-meta"><summary>${t("pbSources")(d.sources.length)}</summary><ul>${d.sources.map(src).join("")}</ul></details>`;

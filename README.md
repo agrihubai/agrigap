@@ -21,6 +21,17 @@ Her Pazartesi, Çarşamba ve Cuma GitHub Actions kendiliğinden başlar, Teknolo
 
 Elle başlatmak için: **Actions → AgriGap Otomatik Tarama → Run workflow** (isteğe bağlı hedef kimliğiyle).
 
+### Gerçek Sorunlar (yeni sekme)
+
+Her ürün için sahadaki gerçek sorunlar; yalnızca makalelerden değil, haberlerden ve ulusal bildirilerden de ([`scripts/problem_scan.py`](scripts/problem_scan.py), [`agrigap-sorunlar.yml`](.github/workflows/agrigap-sorunlar.yml)).
+
+1. **Kaynak toplama (yapay zekâsız, ücretsiz, anahtarsız):** Google News RSS (Türkçe, İspanyolca, İngilizce; son 3 yıl), GDELT (Türkiye ve İspanya kaynaklı son 3 ayın haberleri), OpenAlex (Türkçe ve İspanyolca ulusal yayın/bildiriler + TR/ES yazarlı İngilizce "sorun/kısıt" yayınları).
+2. **Sorun çıkarma:** Gemini'nin ücretsiz katmanı (`GEMINI_API_KEY`) yalnızca bu kaynakları okur, en fazla 8 somut sorun çıkarır; çözüm önermez. Her sorun: başlık, tanım, kaynaklarda geçen mevcut çözüm ve eksikliği, "çözüm sanılan ama yetmeyen", ölçek/etki, makine adayı olup olmadığı, kimin dile getirdiği.
+3. **Otomatik kontroller:** kaynağı olmayan, pakette olmayan kaynağa atıf yapan ya da atıf yaptığı kaynakta geçmeyen sayı yazan sorun reddedilir ve gerekçesiyle kayıtta kalır.
+4. **Kanıt gücü (kural):** güçlü = en az 3 kaynak, hem haber hem yayın; orta = 2 kaynak; zayıf = 1 kaynak.
+
+Pazartesi, Çarşamba ve Cuma sabahı sıradaki 3 ürün taranır; sıra [`problems/config.json`](problems/config.json) içindedir (önce C ve D raporlarındaki ürünler). Veri: `problems/<ürün>.json`, `problems/index.json`, son çalışma günlüğü `problems/last_run.json`. Bu adım sonraki aşamaların (sorun kartları, makine tasarımcıları için çözüm önerileri) temelidir.
+
 ### Teknoloji Boşluk Haritası
 
 Uygulamanın ikinci sekmesi. 48 ürün × 18 iş adımı (toprak işlemeden hasada, depolamadan stok ve maliyet takibine) tablosunun her hücresi için iki katmanda yayın sayar: **makine & donanım** ve **yazılım & yapay zekâ**. Sayılar yazar ülkesine göre bölünür (dünya, Türkiye, İspanya, AB). Mor hücreler dünyada neredeyse hiç çalışılmamış konuları, sarı hücreler dünyada çalışılmış ama seçilen bölgede yayını olmayan (aktarım adayı) konuları gösterir.

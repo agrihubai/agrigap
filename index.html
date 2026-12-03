@@ -179,6 +179,23 @@ table.mx td.sel button{outline:3px solid var(--loam);outline-offset:-3px}
 
 
 /* yeni öneriler */
+/* gerçek sorunlar */
+.pb-crops{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px}
+.pb-crops button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 11px;font:inherit;font-size:14px;cursor:pointer}
+.pb-crops button[aria-pressed="true"]{background:var(--loam);color:var(--film);border-color:var(--loam)}
+.pb-crops button:disabled{opacity:.5;cursor:default}
+.pb-crops small{opacity:.75}
+.pb-card{font-family:var(--ui);background:var(--sheet);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:0 0 12px;max-width:900px;line-height:1.5}
+.pb-card h3{font-size:17px;margin:6px 0 4px}
+.pb-card .st{margin:0 0 8px;font-family:var(--read);font-size:16px}
+.pb-card dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;margin:8px 0;font-size:14px}
+.pb-card dt{font-weight:700;color:var(--mute)}.pb-card dd{margin:0}
+.pb-card dd.doubt{color:#7A3B10}
+.pb-tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;margin:0 6px 4px 0;background:#E1E8E2}
+.pb-tag.strong{background:var(--leaf);color:#fff}.pb-tag.medium{background:#F4E9CF;color:#7A5E10}.pb-tag.weak{background:#ECEFEC;color:var(--mute)}
+.pb-tag.mach{background:var(--loam);color:var(--film)}
+.pb-card details{font-size:13px}.pb-card details li{margin:3px 0}
+.pb-meta{color:var(--mute);font-size:14px;margin:4px 0 14px}
 .id-intro{max-width:72ch;color:var(--mute);margin:20px 0 10px}
 .id-stage{display:flex;gap:10px;align-items:flex-start;background:var(--sheet);border:1px dashed var(--line);border-radius:12px;padding:12px 14px;margin:0 0 16px;font-size:14px;max-width:760px}
 .id-sec{margin:22px 0 0}
@@ -322,6 +339,7 @@ tr.det dt{color:var(--mute)}tr.det dd{margin:0;word-break:break-word}
   </header>
   <nav class="tabs" aria-label="AgriGap">
     <a href="#/" data-tab="reports" data-i18n="tabReports"></a>
+    <a href="#/sorunlar" data-tab="problems" data-i18n="tabProb"></a>
     <a href="#/harita" data-tab="map" data-i18n="tabMap"></a>
     <a href="#/atlas" data-tab="atlas" data-i18n="tabAtlas"></a>
     <a href="#/oneriler" data-tab="ideas" data-i18n="tabIdeas"></a>
@@ -356,6 +374,17 @@ const T = {
     back:"Tüm raporlar", decision:"Durum kararı", crop:"Ürün", region:"Bölge", solution:"Çözüm türü", date:"Tarih",
     md:"Raporun Markdown dosyası", enNote:"", trOnly:"", link:"Görünmeyen bağlantı",
     auto:"Otomatik tarama", deep:"Derin rapor", kind:"Rapor türü",
+    tabProb:"Gerçek Sorunlar",
+    pbIntro:"Her ürün için sahadaki gerçek sorunlar. Kaynaklar haberler (Google News, GDELT) ile Türkçe, İspanyolca ve İngilizce yayın ve bildirilerdir (OpenAlex). Ücretsiz bir yapay zekâ (Gemini) yalnızca bu kaynakları okur ve sorunları çıkarır; çözüm önermez. Kaynağı olmayan ya da kaynağında geçmeyen sayı yazan sorun otomatik olarak reddedilir. Kanıt gücü kural tabanlıdır: güçlü = en az 3 kaynak, hem haber hem yayın; orta = 2 kaynak; zayıf = 1 kaynak. İnsan tarafından doğrulanmamıştır.",
+    pbPick:"Ürün seç", pbQueued:"sırada", pbNone:"Henüz taranmış ürün yok. İlk tarama tamamlanınca burada görünecek.",
+    pbMeta:(d,n,p,m)=>`Tarama: ${d} · ${n} haber, ${p} yayın · model: ${m||"—"}`, pbMachOnly:"Yalnızca makine/ekipmanla çözülebilecekler",
+    pbStr:{strong:"Güçlü kanıt",medium:"Orta kanıt",weak:"Zayıf kanıt"}, pbMach:"Makine adayı",
+    pbExisting:"Mevcut çözüm", pbShort:"Eksikliği", pbDoubt:"Çözüm sanılan ama yetmeyen", pbImpact:"Ölçek / etki",
+    pbSources:n=>`Kaynaklar (${n})`, pbRejected:n=>`Kontrolden geçemeyen ${n} sorun (yayınlanmadı)`, pbNotFound:"Kaynaklarda bulunamayan",
+    pbEmpty:"Bu üründe kontrolden geçen sorun yok.", pbSrcOnly:"Bu ürün için yalnızca kaynaklar toplandı; yapay zekâ anahtarı yokken sorun çıkarılmaz.",
+    pbCat:{harvest_mech:"Hasat & mekanizasyon",labour:"İşçilik",pest_disease:"Hastalık & zararlı",water_climate:"Su & iklim",input_cost:"Girdi maliyeti",postharvest_storage:"Hasat sonrası & depolama",market_price:"Pazar & fiyat",regulation:"Mevzuat",quality_safety:"Kalite & gıda güvenliği",soil:"Toprak",other:"Diğer"},
+    pbVoice:{farmer:"üretici",federation:"birlik/oda",researcher:"araştırmacı",government:"kamu",industry:"sanayi",media:"basın"},
+    pbType:{news:"haber",paper:"yayın"},
     tabReports:"Raporlar", tabMap:"Teknoloji Boşluk Haritası", tabReg:"Mevzuat listesi (TR + AB)", tabIdeas:"Yeni Öneriler",
     idIntro:"Haritadan kurallarla çıkarılan öneri adayları. Bunlar henüz öneri değil, \"burada bir fırsat olabilir\" işaretleridir. Sayılar yayın sayısıdır; bazı adaylar o ürün için anlamsız bir iş adımı olabilir.",
     idStage:"Aşama 2 (yapay zekâ ile öneri kartları) henüz açık değil. Açıldığında her çalışmada en güçlü 2 aday için makine, yazılım/yapay zekâ, uygulama/yöntem, biyolojik girdi/enzim ya da iş modeli önerisi yazılacak; her kart \"denenmemiş fikir, kanıt değil\" etiketi taşıyacak.",
@@ -404,6 +433,17 @@ const T = {
     back:"All reports", decision:"Decision", crop:"Crop", region:"Region", solution:"Solution type", date:"Date",
     md:"Markdown source of this report", enNote:"This in-depth report is available in Turkish only.", trOnly:"Turkish only", link:"Hidden link",
     auto:"Automatic scan", deep:"In-depth report", kind:"Report type",
+    tabProb:"Real Problems",
+    pbIntro:"Real field problems for each crop. Sources are news (Google News, GDELT) and Turkish, Spanish and English papers and proceedings (OpenAlex). A free AI (Gemini) only reads these sources and extracts the problems; it does not propose solutions. A problem with no source, or with a number that its source does not contain, is rejected automatically. Evidence strength is rule-based: strong = at least 3 sources, both news and papers; medium = 2 sources; weak = 1 source. Not verified by a human.",
+    pbPick:"Pick a crop", pbQueued:"queued", pbNone:"No crop scanned yet. Results will appear here after the first scan.",
+    pbMeta:(d,n,p,m)=>`Scanned: ${d} · ${n} news, ${p} papers · model: ${m||"—"}`, pbMachOnly:"Only problems a machine or equipment could solve",
+    pbStr:{strong:"Strong evidence",medium:"Medium evidence",weak:"Weak evidence"}, pbMach:"Machine candidate",
+    pbExisting:"Existing solution", pbShort:"Shortcoming", pbDoubt:"Believed solution that falls short", pbImpact:"Scale / impact",
+    pbSources:n=>`Sources (${n})`, pbRejected:n=>`${n} problems failed the checks (not published)`, pbNotFound:"Not found in the sources",
+    pbEmpty:"No problem passed the checks for this crop.", pbSrcOnly:"Only sources were collected for this crop; no problems are extracted without an AI key.",
+    pbCat:{harvest_mech:"Harvest & mechanisation",labour:"Labour",pest_disease:"Pests & diseases",water_climate:"Water & climate",input_cost:"Input costs",postharvest_storage:"Post-harvest & storage",market_price:"Market & price",regulation:"Regulation",quality_safety:"Quality & food safety",soil:"Soil",other:"Other"},
+    pbVoice:{farmer:"farmers",federation:"associations",researcher:"researchers",government:"government",industry:"industry",media:"media"},
+    pbType:{news:"news",paper:"paper"},
     tabReports:"Reports", tabMap:"Technology Gap Map", tabReg:"Regulation list (TR + EU)", tabIdeas:"New Ideas",
     idIntro:"Idea candidates derived from the map by fixed rules. They are not proposals yet, only signs that there may be an opportunity. Counts are publications; some candidates may be tasks that make no sense for that crop.",
     idStage:"Stage 2 (AI-written idea cards) is not active yet. Once it is, each run will write a machinery, software/AI, practice, bio-input/enzyme or business-model idea for the 2 strongest candidates; every card will be labelled \"untested idea, not evidence\".",
@@ -910,6 +950,65 @@ function ideasPage(){
   app.querySelector("#idt").onchange=e=>{idv.type=e.target.value;ideasPage();};
 }
 
+/* ---------- Gerçek Sorunlar ---------- */
+const pb = {index:null, data:{}, sel:"", mach:false};
+function loadProblems(){
+  if(pb.index) return Promise.resolve();
+  return fetch("problems/index.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{pb.index=d||{crops:[],order:[]};}).catch(()=>{pb.index={crops:[],order:[]};});
+}
+function loadCrop(k){
+  if(pb.data[k]) return Promise.resolve();
+  return fetch(`problems/${k}.json`,{cache:"no-store"}).then(r=>r.json()).then(d=>{pb.data[k]=d;});
+}
+function problemsPage(){
+  if(!pb.index){ app.innerHTML = `<p class="id-intro">${t("pbIntro")}</p>`; return; }
+  const rows = pb.index.crops||[], have = new Set(rows.map(r=>r.crop));
+  const name = r => lang==="en" ? r.en : r.tr;
+  const cm = mx.data ? Object.fromEntries((mx.data.crops||[]).map(c=>[c.key,c])) : {};
+  const qn = k => cm[k] ? (lang==="en" ? (cm[k].label_en||cm[k].tr) : cm[k].tr) : k;
+  if(!pb.sel && rows.length){ const first=(pb.index.order||[]).find(k=>have.has(k)); pb.sel = first || rows[0].crop; }
+  const chips = rows.map(r=>`<button type="button" data-k="${r.crop}" aria-pressed="${r.crop===pb.sel}">${esc(name(r))} <small>${r.problems}</small></button>`).join("")
+    + (pb.index.order||[]).filter(k=>!have.has(k)).slice(0,8).map(k=>`<button type="button" disabled title="${t("pbQueued")}">${esc(qn(k))} <small>${t("pbQueued")}</small></button>`).join("");
+  let body = "";
+  const d = pb.data[pb.sel];
+  if(!rows.length) body = `<p class="why">${t("pbNone")}</p>`;
+  else if(!d) body = `<p class="why" role="status">…</p>`;
+  else {
+    const L = x => (x&&x[lang]) || (x&&x.tr) || {};
+    const by = Object.fromEntries(d.sources.map(s=>[s.id,s]));
+    const src = s => `<li>[${s.id}] <span class="pb-tag">${t("pbType")[s.type]||s.type}</span>${s.url?`<a href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.title)}</a>`:esc(s.title)} <span class="pb-meta">${esc([s.outlet,s.date].filter(Boolean).join(" · "))}</span></li>`;
+    const card = p => { const x = L(p);
+      return `<article class="pb-card">
+        <span class="pb-tag ${p.strength}">${t("pbStr")[p.strength]}</span>${p.machine?`<span class="pb-tag mach">${t("pbMach")}</span>`:""}<span class="pb-tag">${esc(t("pbCat")[p.category]||p.category)}</span>${(p.region||[]).map(r=>`<span class="pb-tag">${esc(r)}</span>`).join("")}
+        <h3>${esc(x.title)}</h3><p class="st">${esc(x.statement)}</p>
+        <dl>${x.existing?`<dt>${t("pbExisting")}</dt><dd>${esc(x.existing)}</dd>`:""}${x.shortcoming?`<dt>${t("pbShort")}</dt><dd>${esc(x.shortcoming)}</dd>`:""}
+        ${x.doubt?`<dt>${t("pbDoubt")}</dt><dd class="doubt">${esc(x.doubt)}</dd>`:""}${x.impact?`<dt>${t("pbImpact")}</dt><dd>${esc(x.impact)}</dd>`:""}</dl>
+        ${(p.voices||[]).length?`<div class="pb-meta">${(p.voices||[]).map(v=>t("pbVoice")[v]||v).join(" · ")}</div>`:""}
+        <details><summary>${t("pbSources")(p.sources.length)}</summary><ul>${p.sources.map(id=>by[id]).filter(Boolean).map(src).join("")}</ul></details>
+      </article>`; };
+    const list = d.problems.filter(p=>!pb.mach||p.machine);
+    const nf = L(d.not_found);
+    body = `<p class="pb-meta">${t("pbMeta")(d.date,d.counts.news,d.counts.paper,d.model)}</p>
+      ${d.status==="sources_only"?`<p class="why">${t("pbSrcOnly")}</p>`:""}
+      ${list.length?list.map(card).join(""):`<p class="why">${t("pbEmpty")}</p>`}
+      ${typeof nf==="string"&&nf?`<p class="pb-meta"><b>${t("pbNotFound")}:</b> ${esc(nf)}</p>`:""}
+      ${d.rejected.length?`<details class="pb-meta"><summary>${t("pbRejected")(d.rejected.length)}</summary><ul>${d.rejected.map(p=>`<li>${esc(L(p).title||L(p).statement)} — ${esc(p.issues.map(i=>i.kind+(Array.isArray(i.detail)&&i.detail.length?": "+i.detail.join(", "):"")).join("; "))}</li>`).join("")}</ul></details>`:""}
+      <details class="pb-meta"><summary>${t("pbSources")(d.sources.length)}</summary><ul>${d.sources.map(src).join("")}</ul></details>`;
+  }
+  app.innerHTML = `<p class="id-intro">${t("pbIntro")}</p>
+    <div class="pb-crops" role="group" aria-label="${t("pbPick")}">${chips}</div>
+    <div class="chipset"><label><input type="checkbox" id="pbm" ${pb.mach?"checked":""}> ${t("pbMachOnly")}</label></div>
+    <section class="id-sec">${body}</section>`;
+  app.querySelectorAll(".pb-crops button[data-k]").forEach(b=>b.onclick=()=>{pb.sel=b.dataset.k; showCrop();});
+  app.querySelector("#pbm").onchange=e=>{pb.mach=e.target.checked; problemsPage();};
+  if(pb.sel && !pb.data[pb.sel] && !pb.loading) showCrop();
+}
+function showCrop(){
+  if(!pb.data[pb.sel]){ pb.loading = true;
+    const k = pb.sel; loadCrop(k).catch(()=>{ pb.data[k] = {sources:[],problems:[],rejected:[],counts:{news:0,paper:0},date:"—",not_found:{}}; }).then(()=>{ pb.loading = false; if(location.hash.startsWith("#/sorunlar")) problemsPage(); }); }
+  problemsPage();
+}
+
 /* ---------- Etki ve Değer Atlası ---------- */
 const atl = {loaded:false, err:false, promise:null, cfg:null, src:{}, obs:[], checks:[], techs:{}, products:[],
   sel:{p:[], r:[], s:[], c:[], i:[]}, sub:null, res:null, open:new Set()};
@@ -1296,7 +1395,7 @@ function oppsHtml(){
 }
 
 function route(){
-  const tab = location.hash.startsWith("#/harita") ? "map" : location.hash.startsWith("#/mevzuat") ? "reg" : location.hash.startsWith("#/oneriler") ? "ideas" : location.hash.startsWith("#/atlas") ? "atlas" : "reports";
+  const tab = location.hash.startsWith("#/harita") ? "map" : location.hash.startsWith("#/mevzuat") ? "reg" : location.hash.startsWith("#/oneriler") ? "ideas" : location.hash.startsWith("#/atlas") ? "atlas" : location.hash.startsWith("#/sorunlar") ? "problems" : "reports";
   document.querySelectorAll(".tabs a").forEach(a=>a.setAttribute("aria-current", a.dataset.tab===tab ? "page" : "false"));
   if(tab==="map"){
     const mm = location.hash.match(/^#\/harita\/([^/]+)\/([^/]+)(?:\/([^/]+))?/);
@@ -1308,6 +1407,8 @@ function route(){
   if(tab==="ideas"){ document.title = t("tabIdeas")+" — AgriGap";
     const again = ()=>{ if(location.hash.startsWith("#/oneriler")) ideasPage(); };
     loadCards().then(again); loadAtlas().then(again).catch(again); ideasPage(); return; }
+  if(tab==="problems"){ document.title = t("tabProb")+" — AgriGap";
+    loadProblems().then(()=>{ if(location.hash.startsWith("#/sorunlar")) problemsPage(); }); problemsPage(); return; }
   if(tab==="reg"){ document.title = t("tabReg")+" — AgriGap"; regPage(); return; }
   const m = location.hash.match(/^#\/r\/(.+)$/);
   if(m) report(decodeURIComponent(m[1]));

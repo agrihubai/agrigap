@@ -1,0 +1,30 @@
+{
+  "_note": "Gerçek Sorunlar taraması (scripts/problem_scan.py) ayarları. 'order': önce C ve D raporlarındaki ürünler, sonra diğerleri. Her çalışmada henüz taranmamış ya da en eski taranmış 'per_run' ürün alınır.",
+  "per_run": 3,
+  "since_years": 3,
+  "paper_from_year": 2015,
+  "max_sources": 90,
+  "order": ["c40", "c43", "c18", "c28", "c14", "c16", "c41", "c26", "c33", "c37", "c35", "c36", "c44", "c19", "c02", "c29",
+            "c00", "c01", "c03", "c04", "c05", "c06", "c07", "c08", "c09", "c10", "c11", "c12", "c13", "c15", "c17",
+            "c20", "c21", "c22", "c23", "c24", "c25", "c27", "c30", "c31", "c32", "c34", "c38", "c39", "c42", "c45", "c46", "c47"],
+  "es_names": {
+    "c00": "tomate", "c01": "pimiento", "c02": "pepino", "c03": "berenjena", "c04": "calabacín", "c05": "sandía",
+    "c06": "melón", "c07": "judía verde", "c08": "lechuga", "c09": "col", "c10": "brócoli", "c11": "zanahoria",
+    "c12": "cebolla", "c13": "ajo", "c14": "patata", "c15": "espinaca", "c16": "alcachofa", "c17": "champiñón",
+    "c18": "fresa", "c19": "manzana", "c20": "pera", "c21": "cereza", "c22": "albaricoque", "c23": "melocotón",
+    "c24": "ciruela", "c25": "uva", "c26": "cítricos", "c27": "granada", "c28": "higo", "c29": "plátano",
+    "c30": "aguacate", "c31": "kiwi", "c32": "caqui", "c33": "trigo", "c34": "cebada", "c35": "maíz", "c36": "arroz",
+    "c37": "algodón", "c38": "girasol", "c39": "remolacha azucarera", "c40": "garbanzo", "c41": "lenteja",
+    "c42": "olivar", "c43": "avellana", "c44": "pistacho", "c45": "almendra", "c46": "nogal", "c47": "té"
+  },
+  "news_terms": {
+    "tr": ["sorun", "kayıp", "zarar", "mağdur", "maliyet", "işçi", "hasat", "hastalık", "zararlı", "kuraklık"],
+    "es": ["problema", "pérdidas", "plaga", "costes", "mano de obra", "cosecha", "agricultores", "sequía"],
+    "en": ["farmers", "losses", "problem", "shortage", "pest", "harvest", "costs"]
+  },
+  "paper_terms": {
+    "tr": ["sorun", "sorunları", "kayıp", "kayıpları", "maliyet", "mekanizasyon", "üretici", "darboğaz"],
+    "es": ["problemas", "pérdidas", "costes", "mecanización", "agricultores", "limitaciones"],
+    "en": ["constraints", "problems", "\"farmer survey\"", "losses", "\"yield gap\"", "bottleneck", "challenges"]
+  }
+}

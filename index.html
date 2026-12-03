@@ -381,7 +381,7 @@ const T = {
     pbStr:{strong:"Güçlü kanıt",medium:"Orta kanıt",weak:"Zayıf kanıt"}, pbMach:"Makine adayı",
     pbExisting:"Mevcut çözüm", pbShort:"Eksikliği", pbDoubt:"Çözüm sanılan ama yetmeyen", pbImpact:"Ölçek / etki",
     pbSources:n=>`Kaynaklar (${n})`, pbRejected:n=>`Kontrolden geçemeyen ${n} sorun (yayınlanmadı)`, pbNotFound:"Kaynaklarda bulunamayan",
-    pbEmpty:"Bu üründe kontrolden geçen sorun yok.", pbSrcOnly:"Bu ürün için yalnızca kaynaklar toplandı; yapay zekâ anahtarı yokken sorun çıkarılmaz.",
+    pbEmpty:"Bu üründe kontrolden geçen sorun yok.", pbSrcOnly:"Bu ürün için yalnızca kaynaklar toplandı; yapay zekâ anahtarı yokken sorun çıkarılmaz.", pbFailed:"Kaynaklar toplandı ama yapay zekâ adımı bu kez çalışmadı (ücretsiz kota ya da yoğunluk). Ürün bir sonraki çalışmada yeniden denenecek.",
     pbCat:{harvest_mech:"Hasat & mekanizasyon",labour:"İşçilik",pest_disease:"Hastalık & zararlı",water_climate:"Su & iklim",input_cost:"Girdi maliyeti",postharvest_storage:"Hasat sonrası & depolama",market_price:"Pazar & fiyat",regulation:"Mevzuat",quality_safety:"Kalite & gıda güvenliği",soil:"Toprak",other:"Diğer"},
     pbVoice:{farmer:"üretici",federation:"birlik/oda",researcher:"araştırmacı",government:"kamu",industry:"sanayi",media:"basın"},
     pbType:{news:"haber",paper:"yayın"},
@@ -440,7 +440,7 @@ const T = {
     pbStr:{strong:"Strong evidence",medium:"Medium evidence",weak:"Weak evidence"}, pbMach:"Machine candidate",
     pbExisting:"Existing solution", pbShort:"Shortcoming", pbDoubt:"Believed solution that falls short", pbImpact:"Scale / impact",
     pbSources:n=>`Sources (${n})`, pbRejected:n=>`${n} problems failed the checks (not published)`, pbNotFound:"Not found in the sources",
-    pbEmpty:"No problem passed the checks for this crop.", pbSrcOnly:"Only sources were collected for this crop; no problems are extracted without an AI key.",
+    pbEmpty:"No problem passed the checks for this crop.", pbSrcOnly:"Only sources were collected for this crop; no problems are extracted without an AI key.", pbFailed:"Sources were collected but the AI step did not run this time (free quota or overload). The crop will be retried in the next run.",
     pbCat:{harvest_mech:"Harvest & mechanisation",labour:"Labour",pest_disease:"Pests & diseases",water_climate:"Water & climate",input_cost:"Input costs",postharvest_storage:"Post-harvest & storage",market_price:"Market & price",regulation:"Regulation",quality_safety:"Quality & food safety",soil:"Soil",other:"Other"},
     pbVoice:{farmer:"farmers",federation:"associations",researcher:"researchers",government:"government",industry:"industry",media:"media"},
     pbType:{news:"news",paper:"paper"},
@@ -989,7 +989,7 @@ function problemsPage(){
     const list = d.problems.filter(p=>!pb.mach||p.machine);
     const nf = L(d.not_found);
     body = `<p class="pb-meta">${t("pbMeta")(d.date,d.counts.news,d.counts.paper,d.model)}</p>
-      ${d.status==="sources_only"?`<p class="why">${t("pbSrcOnly")}</p>`:""}
+      ${d.status==="sources_only"?`<p class="why">${t("pbSrcOnly")}</p>`:d.status==="gemini_failed"?`<p class="why">${t("pbFailed")}</p>`:""}
       ${list.length?list.map(card).join(""):`<p class="why">${t("pbEmpty")}</p>`}
       ${typeof nf==="string"&&nf?`<p class="pb-meta"><b>${t("pbNotFound")}:</b> ${esc(nf)}</p>`:""}
       ${d.rejected.length?`<details class="pb-meta"><summary>${t("pbRejected")(d.rejected.length)}</summary><ul>${d.rejected.map(p=>`<li>${esc(L(p).title||L(p).statement)} — ${esc(p.issues.map(i=>i.kind+(Array.isArray(i.detail)&&i.detail.length?": "+i.detail.join(", "):"")).join("; "))}</li>`).join("")}</ul></details>`:""}

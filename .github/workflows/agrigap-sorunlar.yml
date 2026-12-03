@@ -8,8 +8,9 @@ name: AgriGap Gerçek Sorunlar (ücretsiz)
 
 on:
   schedule:
-    # 04:41 UTC (Madrid 05:41 kış); gecikmeye karşı 07:41 ve 12:41 yedek denemeleri. O gün ilk çalışan tarar.
-    - cron: '41 4,7,12 * * 1,3,5'
+    # Gemini'nin günlük ücretsiz kotası 08:00 UTC'de (Pasifik gece yarısı) yenilenir; tarama hemen sonrasında:
+    # 08:41 UTC (Madrid 09:41 kış), gecikmeye karşı 11:41 ve 15:41 yedek denemeleri. O gün ilk başarılı çalışan tarar.
+    - cron: '41 8,11,15 * * 1,3,5'
   push:
     branches: [main]
     paths: ['problems/config.json', 'scripts/problem_scan.py']
@@ -51,7 +52,8 @@ jobs:
           EVENT: ${{ github.event_name }}
         run: |
           TODAY=$(date -u +%Y-%m-%d)
-          LAST=$(python -c "import json;print(json.load(open('problems/last_run.json')).get('started','')[:10])" 2>/dev/null || true)
+          # Bugün çalışıp tüm ürünlerde başarılı olduysa atla; yapay zekâ adımı kota yüzünden düştüyse yedek deneme yeniden dener.
+          LAST=$(python -c "import json;d=json.load(open('problems/last_run.json'));ok=all(r.get('status')=='ok' for r in d['results'].values());print(d.get('started','')[:10] if ok else '')" 2>/dev/null || true)
           if [ "$EVENT" = "schedule" ] && [ "$LAST" = "$TODAY" ]; then
             echo "Bugün zaten çalıştı."; echo "skip=true" >> "$GITHUB_OUTPUT"
           else

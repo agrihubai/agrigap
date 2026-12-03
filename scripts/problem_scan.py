@@ -176,7 +176,7 @@ def openalex(key, log):
             out.append({"type": "paper", "lang": lang, "title": clean(w.get("display_name"), 300),
                         "text": clean(ss.abstract(w), 900), "outlet": loc.get("display_name") or "",
                         "date": str(w.get("publication_year") or ""), "url": ss.link_of(w),
-                        "countries": ss.countries(w), "via": "OpenAlex"})
+                        "countries": sorted(ss.countries(w)), "via": "OpenAlex"})
         log.append(f"openalex/{lang}: {len(data.get('results', []))}")
     return out
 
@@ -263,9 +263,11 @@ def gemini_extract(models, prompt):
                 tried.append(f"{model}: HTTP {e.code}")
                 if e.code in (400, 401, 403):
                     raise RuntimeError(f"Gemini isteği reddedildi ({model}: HTTP {e.code})")
-                if e.code in (404, 429):
+                if e.code == 404:
                     break
-                time.sleep(15 * (attempt + 1))
+                if e.code == 429 and attempt == 1:  # dakikalık sınır değil, günlük kota: sıradaki model
+                    break
+                time.sleep(65 if e.code == 429 else 30 * (attempt + 1))  # 429: dakika dolsun; 503: yoğunluk geçsin
             except (KeyError, IndexError, json.JSONDecodeError, urllib.error.URLError, TimeoutError) as e:
                 tried.append(f"{model}: {type(e).__name__}")
                 time.sleep(5)
@@ -348,7 +350,13 @@ def scan(key, models, log, fixture=None, mock=False):
         rec["status"] = "sources_only"
         return rec
     t0 = time.time()
-    model, out = mock_extract(sources) if mock else gemini_extract(models, build_prompt(key, sources))
+    try:
+        model, out = mock_extract(sources) if mock else gemini_extract(models, build_prompt(key, sources))
+    except RuntimeError as e:  # kaynaklar boşa gitmesin; ürün bir sonraki çalışmada yeniden denenir
+        log.append(f"gemini {time.time() - t0:.0f}s: {e}")
+        rec["status"] = "gemini_failed"
+        rec["error"] = str(e)
+        return rec
     log.append(f"gemini {time.time() - t0:.0f}s")
     rec["model"] = model
     by_id = {s["id"]: s for s in sources}
@@ -421,7 +429,7 @@ def main():
             run["results"][key] = {"status": "error", "error": f"{type(e).__name__}: {e}", "log": log}
             print(f"  {key}: HATA {e}")
             traceback.print_exc()
-        time.sleep(3)
+        time.sleep(20)  # ücretsiz katmanın dakikalık sınırı için
     run["finished"] = now().isoformat(timespec="seconds")
     if not args.mock:
         save(PDIR / "last_run.json", run)

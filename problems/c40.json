@@ -1,0 +1,1145 @@
+{
+ "crop": "c40",
+ "tr": "Nohut",
+ "en": "Chickpea",
+ "date": "2026-12-03",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Haberler",
+   "text": "",
+   "outlet": "Ankara Büyükşehir Belediyesi",
+   "date": "2026-09-01",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT1pNRU80OHhHdjRtNThkbWdaMjlzbUt2dnNPNjFyOXhNQTVFSDFQai1vRFllTXBldnBYYTR5RVliUy1ETEVndWJsSjV4enZqRVpRd2hFaDJwMF9JYjJra3pjRU1xcnNDLVlMRVhycHNBVUZOVHVPRjJDcUJKWndvd3BGM3NtTmpKOFVhS19JcnV6ZmtPUnZ3N09XMWZtNE1WRGRIc3JB?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yerli nohut çeşidinde hasat zinciri büyüyor",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-09-01",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPblJTRExxQ3gxODBxcTk4cGxUaks1c1JuNGhwVmdnTGFLNk1KeXFIMU1qcmdSbWJlcVdtTzBJZU5jSXFRakRaV3cwR21QeTljRGZsNldoaHY4UC02VTJJWkEzVFExQy05eGNqMVVYR0lOQzJCOE1HUFhVbl9sU3RWYzRkVER3VU84dDFMNTJQT05hcERrRUU5RkVpV2VLcE5pWmpyU1kwTmhaLVB5?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "TMO’nun nohut alımı yapmasını isteyen çiftçi: \"Nohutun kilosu geçen sene 38 liraydı, bu sene 28 liradan başlıyor\"",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-09-08",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaWxIUks0eWZDTkVhQmpreHhqYW9XdVIybzNLX25VSGdnbVhyWVViTFZLWm15ZmJRQnVYTmt0Um1mUi10MGgzSWlwVjZVbENYcGVrXzhCalAtREtVQTQ0RUFVS2NpQUhEUFZGY1JJMUNFSUNIM0owbDA3UGRLQ2VNeTlwd3lMbmtDY0tYcEZKR1Z2dUJGbmNwc3M2d25fMFFfVnlGY0VvcW9CZEtNV2lrQzFhejloNzU0SDVDOU9EX1hnRkRjRWhLTHNEX1pkWUhKZjlMYjdwbEN3UWtlOEJF?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Adana'da nohut için vakit geldi: Hasat sırasında alıcısını buluyor",
+   "text": "",
+   "outlet": "Gazete Vatan",
+   "date": "2026-08-30",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNUlHRGlrQnl6eWE0enprcjM0SUt4UzZJWE5xMUpFMktJZ2FpR1NGY2dqSUo3c3F1R1V1WFN1VW1WeFR5WlFMalotdFFBLXVvMUhyR3cxallNeVlnMk0yZGhyajVSS2dTdC1IcEd5azBWRVBUajZ1YlR2RF9pZ3dnS2ZiRHVCUDZndkVpbTFuTFVSOXJoRGlDOExXMHBiWkZHTFJHS1pGQWpFTUE?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yozgat'ta nohut hasadına başlayan üreticiler dert yandı: 'Borcumu ödemek için traktörümü sattım'",
+   "text": "",
+   "outlet": "Evrensel",
+   "date": "2026-08-21",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPN3YyTjhteTh2eEYtRllQS2tlMko3M212ZGZkekJkVFFnNWdGSGwzcjlTYjdDb0lBa0lnRnBsbVpKQWtBOGdoYjRRZGswcG1ab3owU2NIWUdqdkgyYTRjU0FPSl9Ddlo1bldXNk96QUp6SFAwVk85UlFKeTBtQXRVRzdzMmxLb2ZIZHk0bVp2ZjYzZTZFSG9ScnJnZFlZR1pkYVIzTnRUOTVOY0U0cy0yZnpTY0xjcXFIXzlYUEppUjZrVVlFeGpQLVZTa1E?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yüzde 75 hibeli nohut projesinde verimli hasat",
+   "text": "",
+   "outlet": "Kütahya'dan Haber",
+   "date": "2026-08-17",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR3VWZFdnd0ZPSDcwcG9uTzV6MFlXd19naXJEVzd0Q2xfUW1xVDRXdDloWUMxdVRfbDNkU2tWN1FUVHg5bHlBaVJ5bXB1ZEJMMWtVVWZ2Y002SVhTSFJiTUVsOGt3S092elViaXhiX3F6VHZMeTRIUGhrenA3cUE0Ug?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yerli nohut çeşidi Borsa-20’de hasat zinciri büyüyor",
+   "text": "",
+   "outlet": "Denizli Haber",
+   "date": "2026-09-01",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSE9PYk5CY3VCTGxfNjdPYUstZEdyei1sSmc3VXhwQ1dkRmI5OEVjWVZyTVo4RldfdXNKVVdFQnJ1SWtoeTVZYVI0RVllWFA2eUVhdVB1Y1VJRmhKNHJ3dUgyT1RKQUU2Vk4yMy03eHFKR3d6Z0RIQmtyTXRMa0NiVzBqS3h4SjNwa0QxUmNsYUpKbWc?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ağın’da Tüylü Nohut Hasadı Devam Ediyor",
+   "text": "",
+   "outlet": "Kanal23",
+   "date": "2026-08-13",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWW5kcUpYOXBsdnd5N1lqWnpOMm5HRk5vbENpbm1fY216NXU5aW9WSHh0OEVuSzdZaTFPMGU2Nl9PRGhtREs4R0JIZ2RUWXFsVTBWbVBPR1pEbHBodEdPaWlIYzFYOHZnVlBJcDBzanZ6SVV4UGZFZFlzR0Juay1oWnJZcFlvSjFjOTRVbw?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Elazığ Ağın Bahadırlar Köyünde Nohut Hasadı gerçekleştirildi",
+   "text": "",
+   "outlet": "KEBAN GAZETESİ",
+   "date": "2026-07-20",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeFIwQllMVHRjdzF1aTY1TzdFV2ZsbDM5RE1ldk9EbWpMNUNON3lHbWlNb2ZaOE1ScnptRF9oWHhuOXdveFlXd0xNSHlwdFR0YmxYZkRjVmFoRFMyVW9KRE9Xd0EzY0dmNi1DbVdCU3hCUGFvTkljVm1Pb2hTM3lhX3hzSjNhSFlHU3JGZ1ZQQUxaZkFPSUdMdGZIWWE4V0Jv?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "AKSARAY BELEDİYESİNE AİT NOHUT TARLASINDA HASAT BAŞLADI",
+   "text": "",
+   "outlet": "Aksaray Belediyesi",
+   "date": "2025-07-17",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXRHYk1NN2ozSmJEX25TblVXYmtHYnNCY21ZWHVfaml3VnJiUEsyZ0hsUmpOQU9qaURWZ1ZLeVUtRmNYeE1Tb1VGMlVXbFdPbVVHdGVmY1pIZVk1dVVTcnNlTnFfRElmcV91R0tTbGpGRTNNTEFmSWF3Z3NvTXRMVC1mZ2s1YTZPZ0dYakhhakc4SnJLc1pFdktFTnl2YmhDS0R0Wk00QjRsZm9D?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Gülnar’lı Üreticilerden Türkülerle Şenlik Havasında Nohut Hasadı",
+   "text": "",
+   "outlet": "Mersin Büyükşehir Belediyesi",
+   "date": "2024-07-25",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbUMtMDhSNmZEcEkzbjM5WHJqTFBpZUVFSVcwb3ZIMGpkNWIxZzhCb1R0cWdHeEJuWUYwMmlHZS1RSEtQWndUZUg0WWYwU3l1NVVIaGM0YTFPRWdBRkJaNUkzYnBHalIwcXpqV2JUM09XWDJ4elYyNHZNUzRZbzVqTks0UkZick42OW9RM0JnRUZNM19VQTFkMVpGMFBCQmxWbUZQbDZyZlpiUQ?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yozgat’ta dolu yağışından zarar gören çiftçiler destek bekliyor",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-09-07",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUkM2YkFoSl9rUTJzalBkSzJPYTdqM0pTRzluUnk3LVJOV1NYOUZueWh3T2MtQ0hPQ0pGcVk5bXRhWHRLT1ZORmttRDRrRGM2Vk5QdThROHlnQURQcndNSGJ6UUl0Z1hpcmo4WlBzSGkyRzlXdkVxV3FvWUg1bTFYN2hzcHE3dFJrblRoWTY5T2lId3VLZ1J5UEhDQTR1U3hQT1E?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Denizli’de geliştirilen Borsa-20 nohut çeşidinde ilk hasat heyecanı yaşandı",
+   "text": "",
+   "outlet": "Gazete Vatan",
+   "date": "2026-08-07",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV1dBM2k2RWlmTklaZDlLeUpJdkU1cTNsd1BxRWw3Qjk2MnJaeGQydm00R2VqcWNKZWYzQkczazA3VEF6ZFBtWkQ5Rkd2b1l1V2U4NGVfeS1BQlU2M21IYTJ3VWdnaDVXR3VXVFRFbzZTRkxDU2VONWdYY2wtcHRoZkV3M3QzaEs3elk1bkZqQ3BNUHlDcUt6NlJUQ3ExTUN0N09sdnFqdjdYbllfbS1EZHZKaXFhZmtG?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kuraklığın vurduğu nohutta tohumluk dahi alınamadı",
+   "text": "",
+   "outlet": "Ekonomi Gazetesi",
+   "date": "2025-09-01",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWWlDclRKbW9VSm5iaUN0ZjJfa2lyRjZfZjRNOXlHT1FsY1RjVmhUUkttcGs2d0lHMjFkQzU3eGhQSk1pZm5yRkNIRDJkQzVYTVpNbVpDU0VEeXQ0YUhWTE1zRmJWcXdEaVBmSEJjd0NrMXVPOGlGQ1VLbzlvRUdmVzVWOGR2ZnBvME9VMXFVMFVpWk1KbzN2TzV0UExlT0lXcF93TnhRd3M?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İBB’den çiftçilere tohum ve hasat makinesi desteği",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-03-25",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON054aWpXMUR2STFfaS1ZQXE5VzFmS2pmR1dOSWMxbUs1Y2RCY1g5bko2cWRleFYzaVNoOTZSaWNjVlJqcmVud2REbllCZ3pocklwN1BYTHdoWHNOaWM4bkRYZ0FoQVF3MlNsWnpzTi1GOVc5MkVZWC1GTmIxREY4cnFHOTJwSE80X1VKUjVqc0tHZ05U?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yüksekova’da nohut hasat şenliği düzenlendi",
+   "text": "",
+   "outlet": "Yüksekova Haber",
+   "date": "2026-08-18",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYXlDYWFENWtBNjlTY0ZyYzJzNnlSVTFNRDRfdDg5Nk90a00wVDFMVUdZUWQ1ZVZzUXFGWFhrMHc5MEpkVkxhUFNrbmcwdHZDRmVOTEg2U29paFpOQ0RJUmhXSll0eE5GM3NZYzJmZGw3LTNXTDh1R0JiVGRmZGpFTEVzV1VSTHBwSDNsSV9qOFlhTkdNclpoV9IBqAFBVV95cUxQS0lfMTQycnYwT29WcVJ4SVZ5U0JqMTl2UHRXQkpwNTJMc3QydmQ2c2pYU2V6MlN3UmU3YnZKMnJmeTk1c3IzeHprdUdBallkdkpEdG5FNHBnWUhWb1VNMGo1NU1udmhDNnp4VzNodXZTaDN1dDZZT29UUkVTS0M1cl9zcmt5bTQybHRmcEM2OHU4eF81UHlEWDItZEl4VnhMUGVWRmxwakY?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kütahya’da yüzde 75 hibeli nohut projesinde verimli hasat İhlas Haber Ajansı",
+   "text": "",
+   "outlet": "İhlas Haber Ajansı",
+   "date": "2026-08-17",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVzVDUUVaZmRWM01WNFdaWjV6SnljNklKVmpJa3ZNVHhmQ3VCUy1LdnpEZjFxeFM0ZElBY05jckhDS0l4dllJOGE0VU1TWGRNNE9KZGpsX1hady15VEFDNzFWNXN5RUF4R0VIaTlhWDRhQzEycjNGNEE3dG1JV3JEeTJPcUlXQ2o3eDUxMmdqclMzVkZaT1Z0MXk1WUhzNW1PZklFZm81dkNHSXc?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Nohut üretiminin önemli merkezlerinden Yozgat’ta hasat zamanı",
+   "text": "",
+   "outlet": "İleri Gazetesi",
+   "date": "2026-09-02",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWFdZS2VKazVPNWo3NXVRcWdoeGhCblBkSVNnZjRIX2N4ZjlvM1o1MnpoTWpfN3pHbDdPbjh6Z2lmdnJ5NFFYX0tLS2YzdG9WQTV2N0dhNDlETkkwdWFTb0NKSzBnMElDbEQ4UWY1bWVMSUd6NHo5U3NaY2ZrQWp2NDk4cHVraXJ3dmZTRlhjUmgzUWx5a0s2aA?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bu nohut 1800 rakımda yetiştirildi: İlk hasat Başkan Mehmet Ali Yılmaz'dan",
+   "text": "",
+   "outlet": "Antalya Körfez Gazetesi",
+   "date": "2026-09-28",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZnBlRXY5QUZzQVRCMzNaUWZvd3hJQ19pa1lpdGVhbFpsdk5nUXdGY2FtRTFwQjJNcUpwV2pxNGxxb1NtMnF6NVVxeGtyTFJ2Nk5jVnItLVNkci1Qa2R1M0RkUTljYU5UVjA1OE9pak9xckUwS1hBWEVwUURWcEdVeW1rR2k3TnFUSEtWNm10R2lPU1I4aEpUQUs0Z04yUGZZZUFLVw?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "20 nohut çeşidinde ilk hasat yüzleri güldürdü",
+   "text": "",
+   "outlet": "Afyon Haber",
+   "date": "2026-07-29",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CUXhST2pDUVZleU1HQnUzaTU3YjdzMEVtVUdlMGdHMlRiMXRZQWVJcFgwLVhlQnZVTExJLW9KX1ltMmE5aDhrVl9LUmdoMm5peGF0bkNqaDhiZmJRN0s3TERvazRtRGd1UHhNYndWSjczS2p4WkxjbkJDRTg?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Nohut tarlalarında hasat telaşı! Konya bakın kaçıncı sırada",
+   "text": "",
+   "outlet": "Konya Hakimiyet Gazetesi",
+   "date": "2026-09-09",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMW9qcnowVTlvamNCNzlXb0Q5RkY5VFZaWjlpbENkZ3M2cUdNUXBXblpfU1dJeGNmNmxxSFlNSEF1cVZBUW9aUTQ5NlVzbndjdi1kV0dGRHZBX3l3aTFMQmQ4OGRkQVd4MUVDeTJFV0xCbUFBWGR1S25ReUtjWk5ka3gxRW94TXl4ZzZyUUhranVGdUQ2bTkw?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Denizli’de Geliştirilen Borsa-20 Nohut Çeşidinde İlk Hasat Yapıldı",
+   "text": "",
+   "outlet": "Haber Denizli",
+   "date": "2026-08-07",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcENJcmU0LU9Nc0JQRWpIMUlQN3R3eE5MQXRMWWtCTXo5WGR4Y3lERXV0Zi1sTk83Tkh0c3J1VWVLV3dxYmhwOE02N3VySENiSUtxWnBPanJBOVhyNUxveUpFMG9ReW1xU29jS0RSakN2Z0NhazRITUxtVllwdEZ6cEI3NlJnZzNRVWJsZHpSYUVCdC1jdzRTSG13?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Borsa-20 nohut çeşidinde ilk hasat Afyonkarahisar'da yapıldı",
+   "text": "",
+   "outlet": "Afyon Ana Haber",
+   "date": "2026-08-07",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU0ZQRnJ3QlB4dktySkRrd0RlZEdZQllMTTl5TzJsUVd2ZTAxMUJCeGNsSkFzVjFhdXlnRHB5TGR3SGJJMEY2aV9xSXFpWUpfSEVXYUdjTkQtRkI3Qloyd3dGOE1JenllVGlEMUctQmt6WGpUT1YzUzZQNWRYRW5PSmhteHN4M3NzSjNEWUJRaFlrNHBlNG9aT0l2bFc4cWxSMG0wQXk5YzlLV0p1Xy1KQQ?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'nin yerli nohut çeşidinde hasat genişliyor: 6 ile ulaştı",
+   "text": "",
+   "outlet": "GZT",
+   "date": "2026-09-01",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMm5fdWRhdmgwdEdzMUhONHNhYWgwWnFwSV8zWkFrUTdpUmNzT2tFbWM4VG5GSGg3MlpIb0JFb3hfQV9jZE93RDFXYnJabVNkYktvMm14U0tSdGRJczM2eExoclUxbmZhV1lZeFR6cV9Uc3J3YmxEak9yWTlBYTl0dEJubElVV3dkSjJUOFUzMGJyWlZvTHVGUk5FbFZ3WVE?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Nohut Hasadı İçin Adana Kozan'da Mesai Başladı: Tarladaki Hasat Sonrası Güncel Fiyatlar 30-35 TL | Yerel Haberler",
+   "text": "",
+   "outlet": "GZT",
+   "date": "2026-07-26",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeWdLLXl4eDBJZld2ZURScS1hVzMwYXF4NHJoYlZiem9Qdi03WDdvNi1wS09KWHI1bXBKbDNXTlEyMlRxMGdyN1VoeFlqWXAzNklRUVhTSHRrN1JWeUxORk1OQjFXODB1cTNEOHZzUU9DeXB3MEtzTUhMRXd2Y21JRC1HcnBBT2tOMFM0VUhIaWVZd0o0NXdXYU1UN1l4Ty1RdmFBTDVSajk5eHE2ZDYzWU00NHNCSk5TV3pneGY1UXo4YkZLbnBORA?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya'da nohut üreticilerinin korkulu rüyası kapıda! Önlem almayan zarar edecek",
+   "text": "",
+   "outlet": "hakimiyet.com",
+   "date": "2026-05-20",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcjlqSHBzcGR2aVYxeHZnc3JTdGJHWDI4cE43LWpjZGhQY19vQkNHN0lROGNMQVJpOXM4cV9hNUhjM1NFWUI0U2tZa21NRF9QVF9HUENqSFZHUWU1RTdOVFI3blhMY3VRNWJNUFFkRlMzQU5QNk5ZX01CSUVXeHJIbWprU2U1M21lalBremVsYnFmcVVrYUhLSDFTUHM3c1JlVG9IXzlsMm43enVock12c1RR?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El garbanzo de Fuentesaúco se hunde en 2026: apenas 200 toneladas y pérdidas para los agricultores",
+   "text": "",
+   "outlet": "Agronews Castilla y León",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IUlhrQm5QMXE1U3A4cWMzaG1LSDlnaFFLWkpmLVg2WjlndTNVbkNjOUVfRkl2RkVrTDNKcEdxU2piRFlVdEtZY1JoVFRCaEdiQmI4WU9vTGdNTElIYm9UMDdSSktZeDhCWjNIR0JnYkJLWC1fOFV2bzE3SFQ?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Una nueva variedad de garbanzo impulsa la resiliencia climática en África",
+   "text": "",
+   "outlet": "IPS Agencia de Noticias",
+   "date": "2026-08-05",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlNUWEpQcWRFdnFnWnFEejdOamR6T0pFRlcyS2pHOGFZVjVOelRiTUFobXJRV3NJeXBGMHZIRFdvSVVtWjVibkR4anM1S1MxaW9YNWROckhoZl9fMGdDTWhrU2VLQWZiN1BMa3VyY05veFpXaUNtY1hYQXF3a3puaUVzaklBd0MzblNaMVFMeTRvSzQ1eWRERUhwUDJyLTVKZ1drcmNfcEpoQQ?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un garbanzo, la concordia y el mundo: así es la obra que gana el certamen de poesía del Desarme en Oviedo",
+   "text": "",
+   "outlet": "La Nueva España",
+   "date": "2026-10-02",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZG5wZzAyRlJ0cV93RUdHQkZUV0ZyQlpJbEFjRTE2OG1icVktSHA5OHdTNzhrV2VPcFl5R19JWmNKMl9SaFhpMEt0MmlaTTN0Wmdja3FoYmVxVkZydlVxQU9ydy1mSEQwRldiMGJ5bERXOVJtMzBaN2JfQjl1aUx2RWVwMVpQWm1mRktQb3hZa9IBlAFBVV95cUxNVTVnTWc3b2swNWxNRGFRQjM0UkNnbW1VZ2FMTHJuc29WNl9pUjNURlp5VWdOOGcybXd1YS1XYUpELU9wcnlhcVJUSXBlUGRNakpteVVsNkxISDAwTjNkNHdmQmRFOER2NmVrWkFfSmp1Z216cW1VN0FmVGVqY1NiTjdKMmNtZnBRenF1OHZtaGY0MWpB?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Fiesta de la cosecha. XVII jornada del Garbanzo de Valseca",
+   "text": "",
+   "outlet": "Segoviadirecto.com",
+   "date": "2024-10-04",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdzNJZzFiMWxoZXNFU2xwZFRFZEVrbllCcktKU2dnSDEwaTVJc2RXcUZqY2dKWk5ONTRTcHotb29qUmdOOHVZc2tGNHNSQlpWREhkQ1BFV1d1TEZONUFrNzZMYVl5cW1xVExGdXhQcFJGeVpqQkRWaW5sbXhPT0V0Ui01Z1d3cFpIdUVCRGVkSFRrYk96NVlBMjVvc2N4dnM?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "En Córdoba, el garbanzo se recupera con fuerza, tras los bajos resultados de la campaña anterior",
+   "text": "",
+   "outlet": "Infobae",
+   "date": "2025-01-18",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVnB5ZGR4RzdTMUp4RU9FRkxJaEJGTVBDMUNsQ3FCLVVtUlgwTHcxOHdtZWFkTENNMlBBSUZ1ck5jYTd6NUxmeWFiLVI0aVhZSkJOc3hNX0NlTUNTWWhybUJBaFlWSXYwZ29hMi1LNXlCLWxmdmFaeG9jSHZtNVV2VVlHWEpXYnBxOVlRR0c0Y1RtMUdMcWpob3hxTVYzWjZyaF8xTjVrdVF0OUt1TnJNb09zTjNrdDdjeGhRa2FJa0JScmFrOU5GOEN1NGRLVDlCbDh6M0N5TFVYWV9zX0HSAfgBQVVfeXFMTUJqdXFSR1A4ZG02VTEtRlAydl9ZbHVmeU5KcmNJNmo1a3h6UHBqSGU1X0hYSElyTzBtZDdaRkFvOXZ0Zmg2eXo2bUl5b2JFZ3M3dFZkLXJ2aUdPdHR2czR2SWxSVzg0ZF95S1BxUjhRMHpqelgzUXM5ZTgzdTF5NkpYMVVfbnNEUUZvc01uV1NGVDFDZGhLdlJPUG95MWd4ZnZ6UnpDZm1iSWZzeXo3a1pyOWFwRDh4N2pwQ0ZFdnBCdm1RSVdJU0ctSFFhOUo3aTdrWWw3NlhQa3RfWTBSMGRsX09NNVpfVGZWZ0dQSXE5aGJ6aVIxMUM?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Alertan de la presencia de Helicoverpa en Girasol y Garbanzo",
+   "text": "",
+   "outlet": "Agronews Castilla y León",
+   "date": "2024-06-26",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pazdoMVBhN1lvSi1wMnVUbUJuOG5RWG9HeW1YbHhkUEVINk9NRHp3Uk80QkduTldBTUFZZnNDODFydzZSV01TZU0wMU1MTElrczJjUkwxOUVMTmE0Y28xTkxDNU5GMGpDaVdKd3dreHRlOHVD?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La campaña 2025/26 del garbanzo finalizó con una producción histórica",
+   "text": "",
+   "outlet": "Infobae",
+   "date": "2025-11-18",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0JCQUliNWE1S2FSdmdpdmR4a3dQelI3c2hJY1hzbEFiQzd3ZXhFNHRza1VGWm82Rm02MmVkRGtqcjVOSUxIZnVMaHdBYk91MnRFN1VxY2lJNU8ydjg5LWdGT00tS0ppVm1VcDBuMVlKUVJIaHVQeTk1ZjhqQkl4MGY3UUhEWGJreHRzV1BncTBfZndobXY0TWtlbVA3RTV0YTFUS0J1MGFBa0ZWcHQ3a1BIUkljWTkzNkhz0gHWAUFVX3lxTFBxRXhfYjZLMWIzRXJyWFo3cl9jLXFNVUJ4ZmU2MUVTbndXanF5SVczQXNYd3l0dnpBZWhlZ0Robzk2SHJNeS10MGNqSy15cHNfNTdDTmhHcjlTYXQ0c1h2b3A1T3owRmVlUWZQWUJTOHF0U0J5RlB0SnM5YlNMMUp4T1ZMSTFFVGtsbzJzc0hBVW5DTG9GMzB2RmxTMEpOMmZENm9HYjEzQnJEZ3JTYVNNclY4TEV0V09WSThPNFU2aVo2TENBWENHWlNjS0RaQVRMMkJxZ0E?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El calor recorta la cosecha del garbanzo de Valseca, pero favorece “una calidad excepcional”",
+   "text": "",
+   "outlet": "El Adelantado",
+   "date": "2026-10-19",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVVBDWkNUbkVrZnZOWEZCV3RLLThReVFrUi13R1d3OHR3VTJwdHN4VVBNTGlfOUMydUlYYW1zNERSajl3QkpCRkRiWFRhcVo2MWkwR3dfUlU3TGV2a29EMDNyZGt1OW5Lc1FsdDdaQUJMRE5qejZsUHk0TVFKeEs1dk5QVDFkM2NPdmtxNS1BTHVPYnVjZVJOTDBsZGw4Y2EwQmY1N0JzZVhQV01TR1ZibFZuTGwzWW5fVnptYVk0cG1BZU9mNnFPcW9VYXlMSEtEVHc?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Esta semana inicia la cosecha de garbanzo en El Carrizo",
+   "text": "",
+   "outlet": "Línea Directa Portal",
+   "date": "2026-03-09",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYmNyRWxHOFB4Y1UwR2tUM1FBQklmUmw5a0RZV05ZZjEtZGVKdEhpdFNIeTlvS09hVUNZSndXbUpRUE81eF9zazRWWjByY1o5TXN5VVU3UHRyaWREcnY4dVd0MlNLNXNMZHNVdTNFVUo2cjBHY3pqYV9yMzRiUDBpcUpMbU12cmJsQXJpaTc4ZTVtaV9Rck5FeTlxSVhXNGhkMEU3SzNzVkpQRU9tWnQtb2hyUlg?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Global chickpea market faces risk of large-caliber supply shortage",
+   "text": "",
+   "outlet": "УкрАгроКонсалт",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLWtRWGtFUlRRZUkwSUExSkVJTXp2a0NDdGF1WklLS25fVEtsMUg4R3pTQ0E0N2tSQWNMV1ZyODJXWUlYQXRTb1lvM0s5MHVzU3ZMb2h3QmhDYlFkbjNKbUZKblhkckx5U21XUEdvUWE0MUVMZGUwY2hSbHQ0WVhxaldQbDhUWjYxdjhDVENyQ2hjSzVTYnYxY2U2UFdFS0ZPajltSQ?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "UK trials seek to unlock chickpea break crop potential",
+   "text": "",
+   "outlet": "Farmers Weekly",
+   "date": "2026-09-23",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVXY0dDZhWE1hcElicHNlaEFJRG5wbm1tSUh5RmRSVHp5T1F1Z2ozLUs2VWxKeXhSRVp3bmo5RHk0S1dZajF2R0FhV0ZSelZuZHgybWdNc1NpaWtxTUV5TldLRnZ0NExlWHhZVmtObW5iVlJSU21FdGhhdXB6bnFTdlRjVmRvZUtnR3Y1TmFNcHA0eXBGbVdXVnhyN0FyMEFlM0ZySkNQaDNrUWxFZlpRMXV2dEV6R1dlbjVGREFCVEJ4YTBfYUtiRw?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Kabuli chickpea production concerns boost prices",
+   "text": "",
+   "outlet": "The Western Producer",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFdLZHB2dWYwUGdoR0cyZF9aTkhOcEFOdC1yWUNqWkxNR0xEbFNFR1ZrUkpSUFNoQXlGLVk0NDJJalJWUWhPQjQ2YWdWdmUzNlMwYU9QZ3RKM3Z4Q2t0a01vY2ZIemF2VkJvNlhZWjF3azgtYTYzcWFyaXRwRFBMd2kyQVdjM2JaNWc?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Chickpea prices rise amid artificial shortage fears despite normal imports",
+   "text": "",
+   "outlet": "The Business Standard",
+   "date": "2026-10-24",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRUVXVzllTm5QVndfbE5LQ2hXVTA3RHh6ZVRJMmVVRHllS2hscFdLcG5iME45bzhFLWNYLW40S3ZYdldXaW42aTVJN0VyTS12M2JQSXNHdzF1djh3aVFLRmpfN0ZMT1RwTFNqU19JUFRJbkpTNTJBRVhMX05wdC04WG9jbTRrdFg4MlJPVDBBcWE2UWJ0cGhBMXNibXIxaFoyWnVoZi1PdkEtS2VyMjFmOFlhVFo?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "VSU grant aims to jumpstart commercial chickpea production in Virginia",
+   "text": "",
+   "outlet": "FoodNavigator.com",
+   "date": "2026-08-01",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdFdyajRzbDRsQnFQdWlaa3dscUJNNlhJMHFEZDhjeFptU0ViaHhLc0VKUUYzMHVBc3lXVE9LQU1fM3cxQzM1UmlHQ1dWNkJPQzdMZ2NldDV0Y0lUcS1rV3JJaDVHOEtGNVNkOWpfZFdBbkFodFdMcXlXMm5jNExZc2ZOa19KYm5MN0UzV2R2cU5RRVFXcG9aY2Yzc3g3dWJxNExZRVlFSHp2dE1kdGxyUERUbjZwQi1pbTAwYg?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "New Chickpea Variety to Drive Climate Resilience in Africa",
+   "text": "",
+   "outlet": "Global Issues.org",
+   "date": "2026-08-05",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wTzRONjl3R3dHdkFwbXFFdFZzYVV1ckE3d1JqaENJRjJ3dThwbGczVnlrLU9WU0JmVHJ3aHRva01fcDVjWldURERzMnhLODdiZ1VSNWk0ZVJyeU0yenFv0gFkQVVfeXFMTk9iREtsTTZQS21XZG1LQXBiMFlwdHJGa05fRC1CeS0tckhUcWk4R1plbGhoR1BGVlFqLTM0RWIxanhGeGotX1RhNGJnUUFtS0JPTnlvaEtreXRuTEJwTEJSOVZHZQ?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Chickpea Market Tightens as Australian Rains Delay Harvest",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-10-27",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeDRkVnRjZHFtVkxJWXdCVnpNVVFpalNGZ0JPQ0p5di1PeWhOWWlfT1lJMi0yZ3d1NXdfTUI0OUx5enlDZzhQWmZiMU1ycmFZNnY4Sy1sLUh3empiekJ1ZVNnNmkxRHoyUzF0SHdIbnR3cTdSOFAwam9TaW9xZ0F4X2dWNkp5UkFodWxEdGN3MmloZ2Nx?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Govt readies contingency plan as chickpea sowing lags, raising concerns",
+   "text": "",
+   "outlet": "Business Standard",
+   "date": "2026-11-17",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdmk0Slo3QzBvRHFYZmRHblRxZTNVRDRqdG9mRFIxVHJPRE9wbW03VWQ0X0c2WUlVVVJjbkFrWmlxbWdUNzBET29iT0N6N3BsbmFTcklqd0J1bUZyWW9NN0cyVUQ3Rm50UXlFbktJUDJYcktJNFFub1RIc0JEN0h6Y0szRGhnek5fdlJXRm80eUQ2LXE1VGM0clJRcjRMM0FXdkJqUzNhMEpoVkZwUG1iU0lmNG1NWkM1S3pBTng4Qk5tVEZBa3JRR0s4b0gwVVJKTlljU2xSNERucUk4Z3fSAeMBQVVfeXFMTk9PMTI2YTN1WHk1SHBjM0JWUUl3VU9LUE9tRTFCcXlRNHR4ZFZVSXNIcC1qOE95b1cxYkVlMmZ3NExXaXIzQmxocHVCeXRRUGhjTnN6d2ZoODc4WUJuczZ0aF8tekFZOU8yempWSEY2dWpFcm53Zjl5aVJqcTV1UVdYOHVXRTBiZUVaSU1QMVg0WFZ1UUJRS2RvZWVXdUxiNjhEZWY4R3BkZ2JiSDRzMUpjMW83eVAwVmpFU0dKR0hrazZyZE5RSG8zNGxlalQxNVV2QTVNOGFpNWN2TjVHWVZuQUU?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Scientists successfully harvest chickpeas from “moon dirt”",
+   "text": "",
+   "outlet": "EurekAlert!",
+   "date": "2026-03-05",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaWEtvUU5NT0lnSzZ3MFJ4T0hnMUpqeHZwS3RvcGlobXhTUnUwdmRqMWpMYjJqVmEtdzE2d19JN3dVaG8xMnVTZGZ6SzdVUzVfRDNGSlhwZnoxNXJw?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "ICRISAT Expands Climate-Resilient Chickpea Production in Southern Africa Amid Rising Market Demand",
+   "text": "",
+   "outlet": "CGIAR",
+   "date": "2026-05-25",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY2RKWFdPZXZfSkM3M1NLMmp5YWczVGw3S3N4MGU3UU5fdE4xUV9sRDZMcF81MERmaV9VQ3hPYlNBZmVHV05YdjNKTjZLS29sRUNIb1RPMWd6V3VBZnJnWFNmRnFXSk9pemFmdkwwSUFUNDlsZTVpRFhXX0twcTlaRkhiMWttTzBYOEFsNUt2LV8xeWwxejRjTU9NX0lNSThnbXplNTAtMUZickpIck93dnVsT1d0ZjRmX0dBRA?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kütahya ilinde nohut üretiminin üretim maliyeti ve sorunları",
+   "text": "Türkiye nohut üretiminde son yıllarda kendine yeterli durumda değildir. Çiftçi eline geçen fiyatlarda da istikrarsızlık söz konusudur. Araştırma sahası olarak Türkiye'de, nohut ekim alanı ve üretim miktarı açısından önemli illerden birisi olan Kütahya ili seçilmiştir. Türkiye'de nohut üretiminin daha çok teknik yönü ile ilgili çalışmalar bulunmaktadır. Bu projenin amaçları, (i) Kütahya ilinde nohut üreten işletmelerin sosyo-ekonomik yapılarının incelenmesi, (ii) üretiminin fonksiyonel analizi, (iii) üretim ile ilgili sorunlarının belirlenmesi ve çözüm önerilerinde geliştirilmesi şeklindedir. Veriler tabakalı örnekleme Neyman yöntemi ile hesap edilen 85 işletmeden anket yöntemi ile elde edilmiştir. İşletmelerde maliyet hesaplanmasında tek ürün bütçe analizi yöntemi kullanılmıştır. Cobb-Douglas üretim fonksiyonu ile üretim ve girdiler arasındaki ilişki irdelenmiştir. Görüşülen nohut üretic",
+   "outlet": "Isparta University of Applied Sciences - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7238667007",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Nohut Üretiminde Sorun Olan Yabancı Otlar ve Kimyasal Mücadele Çalışmaları",
+   "text": "Dünya nüfusundaki hızlı artış bir taraftan doğal kaynaklar ve çevre üzerinde tahribatlar oluştururken, diğer taraftan gıdaya ulaşma ve gıda güvenilirliği açısından sorunları gündeme getirmektedir. Yeterli ve kaliteli beslenmede önemli bir yeri olan, geniş adaptasyon yeteneğine sahip, birçok iklimde yetişebilme özelliği ile toprak isteği açısından seçici olmayan nohut yetiştiriciliğini sınırlandıran ve verim kayıplarına sebep olan faktörlerden biri de yabancı otlardır. Bu çalışmada nohut üretiminde sorun olan yabancı otların türleri ve kimyasal mücadele yöntemleri hakkında yapılan araştırmalar derlenmiştir. Bu bilgiler ışığında, tarımsal üretimde tüm kültür bitkilerinde olduğu gibi nohut üretim alanlarında da yabancı otlardan kaynaklı verim kayıplarının yadsınamaz olduğu, sorun olan türlerin erken dönemde teşhislerinin ve uygun mücadele/mücadele tekniklerinin uygun zamanda yapılması gerek",
+   "outlet": "Uşak Üniversitesi Fen ve Doğa Bilimleri Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.47137/usufedbid.979509",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Uşak ili nohut ekiliş alanlarında sorun olan yabancı otlar, yoğunlukları ve rastlanma sıklıklarının belirlenmesi",
+   "text": "Uşak iline bağlı Merkez, Banaz, Eşme, Karahallı, Sivaslı ve Ulubey ilçelerinde 2015 yılında yürütülen bu çalışmada, nohut tarlalarında bulunan yabancı otlar, yoğunlukları ve rastlanma sıklıkları belirlenmiştir. Araştırmanın yürütüldüğü alanlarda, 23 familyaya ait, 67 cinse giren 83 farklı yabancı ot türünün bulunduğu ve yabancı ot yoğunluğunun 21.565 adet/m² olduğu saptanmıştır. Araştırmanın yapıldığı ilçeler içerisinde en fazla yabancı ot tür sayısına Ulubey ilçesinde rastlanmış olup (79), bunu sırasıyla Merkez (74), Banaz (62), Eşme (56), Karahallı (50) ve Sivaslı (50) takip etmiştir. Araştırmada, ortalama olarak m²'de en yoğun türün Chenopodium album L. (10.020 adet/m²) olduğu belirlenmiş, bunu sırasıyla Avena sterilis L. (4.290 adet/m²), Convolvulus arvensis L. (3.592 adet/m²) ve Sinapis arvensis L. (1.048 adet/m²) takip etmiştir; rastlanma sıklığında ise en yaygın türler sırasıyla C",
+   "outlet": "Süleyman Demirel Üniversitesi - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7240870273",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Nohut Ekim Alanlarında Sorun Olan Sinapis arvensis L. (Yabani hardal)Mücadelesinde Aclonifen Etkinliği",
+   "text": "",
+   "outlet": "Usak University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7238708769",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Nohutta sorun olan Rhizoctonia tür ve anastomosis gruplarına karşı bazı nohut çeşitlerinin reaksiyonlarının belirlenmesi",
+   "text": "Bu çalışma nohutta kök ve kök boğazı çürüklüğüne neden olan Rhizoctonia solani AG-4, AG-5, binükleat Rhizoctonia spp. ve R. bataticola (Sin: Macrophomina phaseolina) etmenlerine karşı bazı nohut çeşitlerinin reaksiyonlarının belirlenmesi amacıyla in vitro ve in vivo (petri ve saksı) denemeleri şeklinde yürütülmüştür. R. solani AG-4 ve AG-5 izolatlarına karşı test edilen tüm nohut çeşitleri her iki çalışmada da hassas reaksiyon göstermiş olup, bu etmenlerin test edilen tüm bitkilerde çıkış öncesi çökertene neden olduğu belirlenmiştir. Binükleat Rhizoctonia sp. izolatına karşı Gökçe çeşidinin her iki çalışmada da dayanıklı reaksiyon gösterdiği gözlenmiştir. R. bataticola izolatına karşı ise in vitro da tüm çeşitler hassas reaksiyon gösterirken, in vivo da Aksu çeşidi dayanıklı olarak değerlendirilmiştir. Bilgilerimize göre bu çalışma, ülkemizde Rhizoctonia spp. izolatlarına karşı nohut çeş",
+   "outlet": "Bitki Koruma Bülteni",
+   "date": "2020",
+   "url": "https://doi.org/10.16955/bitkorb.682217",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Uşak ili nohut (Cicer arietinum L.) ekim alanlarında sorun olan yabancı otların, yabancı ot sorunlarının ve herbisitlerin etkinliğinin belirlenmesi",
+   "text": "",
+   "outlet": "Usak University - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7238590241",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’nin Nohut Dış Ticaretinde Karşılaştırmalı Üstünlüğünün Analizi",
+   "text": "Türkiye’de ekim alanı ve üretim miktarı en yüksek kuru baklagil olan nohut, bu yönüyle ülke ekonomisi ve üretimi gerçekleştirilen coğrafyalardaki üretici açısından önemli bir tarımsal üründür. Bu çalışmada Türkiye’nin 2010-2020 yıllarında nohut sektöründeki karşılaştırmalı üstünlüğünün değerlendirilmesi amaçlanmıştır. Çalışmada kullanılan veriler TRADEMAP ve TÜİK istatistiklerinden temin edilmiştir. Karşılaştırmalı üstünlüğün hesaplanmasında Balassa indeksi olarak da bilinen açıklanmış karşılaştırmalı üstünlükler (RCA) indeksi ve Vollrath İndeksleri olarak da adlandırılan Nispi Ticaret Üstünlüğü (RTA), Nispi İhracat Üstünlüğü’nün logaritması (lnRXA) ve Açıklanmış Rekabetçilik (RC) indeksleri kullanılmıştır. Karşılaştırmalı üstünlüğü ölçmek için yararlanılan indeksler incelendiğinde, Türkiye nohut sektörünün RCA ve lnRXA indekslerine incelenen her yıl için karşılaştırmalı üstünlüğe sahip ",
+   "outlet": "Kahramanmaraş Sütçü İmam Üniversitesi Tarım ve Doğa Dergisi",
+   "date": "2023",
+   "url": "https://doi.org/10.18016/ksutarimdoga.vi.1118116",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Revani Tatlısında Nohut Haşlama Suyunun Yumurta Yerine Kullanımı",
+   "text": "Atık suların geri kazanımı ve yeniden kullanımı sürdürülebilir bir gelecek için önemli bir konudur. Bu çalışmada, revani tatlısında yumurta yerine atık su olarak da kullanılan konserve nohut suyu (aquafaba) kullanılmış ve aquafabanın revani tatlısı örneklerindeki fiziksel, kimyasal ve duyusal kalite parametreleri üzerindeki etkileri kapsamlı bir şekilde incelenmiştir. Çalışmada sadece üç yumurta içeren kontrol grubu (C), üç yumurta yerine 135 mL aquafaba kullanılan örnek (S1), bir yumurta ve 90 mL aquafaba içeren karışım örneği (S2) ve iki yumurta ve 45 mL aquafaba kullanılan örnek (S3) olmak üzere dört farklı örnek hazırlanmıştır. Pişmiş revani tatlısı örneklerinde ağırlık kaybı ve kabarma yüksekliği açısından en düşük kayıp (13,78%) ve en yüksek kabarma (33,33 mm) değerleri S3'te gözlemlenirken, S1'in en yüksek ağırlık kaybı (%18,97) ve en az kabarma (23,00 mm) verdiği belirlendi. Duyu",
+   "outlet": "İYTE (İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ)",
+   "date": "2025",
+   "url": "https://openalex.org/W7155113215",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "PİRİNÇ SÜTÜ VE NOHUT SÜTÜ KULLANILARAK PROBİYOTİK FERMENTE İÇECEK ÜRETİMİ",
+   "text": "Çalışmada, bitkisel süt olarak kullanılmak üzere pirinç sütü ve nohutsütü üretimi yapılmıştır. Hazırlanan biktisel sütler, sırasıyla pirinç sütü,nohut sütü ve pirinç-nohut sütü karışımı, daha önce üretici firma tarafındanbelirtilen talimatlara göre aktivasyonu yapılan YoFlex® YF-L02 DA termofilik laktik asit vegan kültürkarışımı ile %1 ve %5 oranlarında fermente edilmiştir. Fermantasyon boyunca bitkisel süt numunelerinin; renk, pH, briks, organik asit,optik densite ölçümleri yapılmış, 7 günlük depolama süresince de bu analizlereek olarak mikrobiyolojik canlılıkları incelenmiştir. Analiz sonuçlarına göre; bitkiselprobiyotik süt örneklerinin fermantasyon ve 7 gün depolama süresince fiziko-kimyasalanalizler olan pH, briks, optikdensite ve renk değişimleri sırasıyla 4,95-6,68, 1,7-3,6, 7,36-12,5 ve55,79-70,29 (L), -1,39- -3,84 (a) ve -1,71 -8,51(b) değerleri arasındadeğişmiştir. Mikrobiyoloj",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7132314318",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yozgat İlinde Yetiştirilen Bazı Tarla Ürünlerinin Maliyet Analizi",
+   "text": "Bu çalışmada Yozgat ilinde bazı tarla ürünlerinin (buğday, şeker pancarı, arpa, yeşil mercimek ve nohut) üretim maliyetleri hesaplanmış ve karlılık durumları analiz edilmiştir. Tabakalı Tesadüfi Örnekleme Yöntemi kullanılarak belirlenen 137 bitkisel üretim yapan işletmeden yüz yüze görüşme yoluyla veri toplanarak analiz edilmiştir. Elde edilen bulgulara göre, incelenen ürünlerde en yüksek üretim masrafına sahip üretim dalının şeker pancarı (2 941.40 TL da-1) olduğu görülmektedir. Bununla birlikte en fazla gayri safi üretim değerine sahip üretim dalı yine şeker pancarıdır (3 176.37 TL da-1). Bu beş üretim dalının dekara kârlılıkları karşılaştırıldığında dekara en fazla getirisi olan üretim dalının şeker pancarı (237.44 TL da-1) ve bunu sırasıyla yeşil mercimek (146.83 TL da-1), buğday (80.21 TL da-1) nohut (74.42 TL da-1) ve arpa (47.89 TL da-1) üretim dallarının takip ettiği görülmektedi",
+   "outlet": "Gaziosmanpaşa Bilimsel Araştırma Dergisi",
+   "date": "2022",
+   "url": "https://openalex.org/W4385621085",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye'de iklim değişikliğinin baklagil tarımına ekonomik etkisi ve uyum politikaları: Nohut örneği",
+   "text": "Bu çalışmanın amacı, Türkiye'de iklim değişikliğinin nohut tarımı üzerine ekonomik etkilerini tespit etmek ve iklim değişikliğine uyuma yönelik politika önerileri geliştirmektir. Çalışmada araştırma alanı olarak Yozgat ili belirlenmiştir. Yozgat ilini temsil eden, Merkez ve Sorgun ilçeleri ile bunlara bağlı köyler seçilmiştir. Tarım ve Orman Bakanlığı'ndan elde edilen veriler doğrultusunda; seçilen ilçelerde Çiftçi Kayıt Sistemine kayıtlı üreticiler anakitleyi oluşturmuş, tabakalı tesadüfi örnekleme yöntemiyle seçilen 119 nohut üreticisi ile 2018 yılında yüz yüze anket çalışmaları gerçekleştirilmiştir. Çalışmada; üreticilerin iklim değişikliği konusunda düşünceleri, beklentileri, uyum ve mücadele yöntemlerinin tespitinde tanımlayıcı istatistikler ve Likert ölçeği kullanılmıştır. İklim değişikliği üretici algısını ve her bir uyum stratejisinin uygulanmasını etkileyen faktörlerin belirlenm",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7241177793",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Nohut (Cicer arietinum L.) Tarımında Farklı Toprak İşleme Yöntemlerinin Karşılaştırılması",
+   "text": "Bu çalışmada; nohut tarımında 6 farklı toprak işleme yönteminin toprağın bazı fizikomekanik özellikleri, ürün verimi, verim unsurları, işletme karakteristikleri ve maliyet üzerindeki etkilerinin belirlenmesi amaçlanmıştır. Üç yıl süreyle Tokat ili Kazova Bölgesinde yürütülen çalışmada Gökçe çeşidi nohut kullanılmıştır. Uygulanan toprak işleme yöntemleri; A (sonbaharda kulaklı pulluk, ilkbaharda tarla kültivatörü ve dişli tırmık), B (kulaklı pulluk, tarla kültivatörü ve dişli tırmık), C (toprak frezesi), D (çizel, diskli tırmık ve sürgü), E (frezeli ara çapa makinasıyla şeritsel toprak işleme) ve F (doğrudan ekim)' den oluşmaktadır. Denemeler, tesadüf blokları deneme desenine göre 3' er tekerrürlü olarak düzenlenmiştir. Araştırma sonucunda; incelenen toprak işleme yöntemleriyle toprağın işlenmesinden sonraki gravimetrik nem içeriği sırasıyla en düşük ve en yüksek değer olmak üzere % 22.17",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7241699630",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Nohut Üreticilerinin Yabancı Otlar ve Mücadelesi Hakkında Bilinç Düzeylerinin Belirlenmesi: Uşak İli Örneği",
+   "text": "Bu çalışmada; Uşak ili Merkez, Ulubey, Eşme, Karahallı ve Banaz ilçelerinde nohut üretimi yapan üreticilerin yetiştiricilik deneyimleri, yabancı otlar ve mücadelesindeki yaklaşımlarının ortaya konulması amaçlanmıştır. Bu amaçla, 2019 yılında nohut üretimi yapan rastgele seçilen 87 üreticiyle birebir görüşmeler yapılarak anket çalışması yürütülmüştür. Elde edilen sonuçlara göre, üreticilerinden 10 kişiden 8’inin sadece ilkokul seviyesinde eğitim gördüğü, büyük çoğunluğunun (% 75,90) 100 da ve altında yetiştiricilik yaptığı ve % 52,90’lık kısmının kendi arazilerinde yetiştiricilik yaptığı belirlenmiştir. Üreticilerin dekara ortalama 12-15 kg nohut kullandıkları, genel olarak mibzer ile ekim yaptıkları ve 101-150 kg/da civarında verim elde ettikleri belirtilmiştir. Nohut üreticilerinin % 98,90’ının ekim nöbeti uygulaması yaptığı, genel olarak arpa (% 33,3), buğday (% 35,6) hem buğday hem de",
+   "outlet": "Uşak Üniversitesi Fen ve Doğa Bilimleri Dergisi",
+   "date": "2023",
+   "url": "https://doi.org/10.47137/usufedbid.1212855",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Nohut Ekim Alanlarında Yabancı Ot Mücadelesinde Farklı Meme Tiplerinin Uygulama Zamanlarına Göre Etkinliğinin Belirlenmesi",
+   "text": "Bu çalışmada, kışlık nohut yetiştiriciliğinde sorun olan yabancı otlara karşı bazı çıkış öncesi ve çıkış sonrası ilaçlama yöntemlerinin başarısı saptanmıştır. Araştırmada kullanılan yöntemler; (M1) standart yelpaze hüzmeli meme (çıkış öncesi), (M2) çıkış öncesi meme tipi (çıkış öncesi) ,(M3) çarpmalı meme tipi (Çıkış öncesi), (M4) hava emişli meme (çıkış sonrası), (M5) ikiz hüzmeli hava emişli meme (çıkış sonrası) iki farklı uygulama hacminde (200 ve 400 l/ha) uygulanmıştır. Yöntemlere ait ilaçlama başarısı iki aşamalı olarak ölçülmüştür. Birinci aşamada, iz maddesi (BSF) uygulamaları yapılmış, burada parsellere yerleştirilen filtre kâğıtları ile kalıntı (birikim) miktarları ve suya duyarlı kartlar ile kaplama oranları belirlenmiştir. İkinci aşamada, iz maddesi sonrası gerçek herbisit uygulamaları yapılmıştır. Herbisit uygulamalarında çıkış öncesi seçilen meme tipleri ile Linuron ve çıkı",
+   "outlet": "Yüzüncü Yıl Üniversitesi Tarım Bilimleri Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.29133/yyutbd.563192",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kırşehir ili nohut üretim alanlarında antraknoz (Ascochyta rabiei (Pass) Labr.) hastalığının yaygınlık ve bulunma oranlarının belirlenmesi",
+   "text": "Kırşehir ili Türkiye'de, nohut (Cicer arietinum L.) ekiliş alanı ve üretimi olarak değerlendirildiğinde ilk sıralarda yer almaktadır. Nohut bitkisinde üretimi ve kaliteyi sınırlayan abiyotik ve biyotik birçok etmenin varlığı bilinmekle birlikte, en önemli biyotik etmenlerden birisi antraknoz hastalığı (Etmen: Ascochyta rabiei (Pass) Labr.)’dır. Epidemi için uygun koşulların oluştuğu yetiştiricilik sezonlarında %100’e varan ürün kayıpları meydana gelmektedir. Oluşan kayıpların engellenebilmesi için hastalığın kontrolünde yoğun şekilde fungusit uygulamaları yapılmaktadır. Kimyasal kullanımına karar verilmesinde hastalığın tarlada bulunma oranı ve yaygınlığının belirlenmesi önem arz etmektedir. Bu çalışma, 2021 yılı Kırşehir ili nohut üretim alanlarında nohut antraknozu hastalığının bulunma oranı ve yaygınlığını tespit etmek amacıyla Akçakent, Akpınar, Boztepe, Çiçekdağı, Kaman, Merkez, Muc",
+   "outlet": "Gümüşhane Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+   "date": "2023",
+   "url": "https://doi.org/10.17714/gumusfenbil.1113908",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yüksekova Havzasında Nohutta (Cicer arietinum L.) Sorun Olan Yabancı Ot Türlerin Yoğunluk ve Rastlama Sıklığının Araştırılması",
+   "text": "Baklagiller, bilhassa toprak verimliliğini artırmaları ve bitki koruma sorunlarının çözümüne katkıları yönüyle, kurak ve yarı kurak iklim bölgelerinde vazgeçilmez münavebe bitkileri arasında yer almaktadırlar. Bu nedenle yazın kurak geçen iklimi ve oldukça kısa olan vejetasyon dönemi nedeniyle Yüksekova Havzasında tarımsal sürdürülebilirlik için nohut (Cicer arietinum L.) başta olmak üzere baklagil bitkilerinin yaygınlaştırılması bir zorunluluk olarak karşımıza çıkmaktadır. Diğer kültür bitkilerinde olduğu gibi baklagil kültür bitkilerinde de verimi etkileyen sorunların başında yabancı otlar gelmektedir. Bu çalışma, Yüksekova Havzasında 50 nohut tarlasında yabancı ot tür, yoğunluk ve rastlama sıklığının belirlenmesi amacıyla 2022 ve 2023 yıllarında yürütülmüştür. Çalışma sonucunda 18 farklı familyaya dahil toplam 37 yabancı ot türü tespit edilmiştir. Tespit edilen yabancı otların 1’inin ",
+   "outlet": "Türk Tarım ve Doğa Bilimleri Dergisi",
+   "date": "2024",
+   "url": "https://doi.org/10.30910/turkjans.1481223",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Nohut bitkisinin mevcut üretim durumu ve üretim esnasında yaşanan sorunlar (Çorum ili Alaca ilçesi örneği)",
+   "text": "Bu çalışmada önemli baklagillerden olan nohut bitkisinin üretim anından itibaren hasat zamanına kadar olan süreçte yaşanan üretim durumu ve sorunlar ele alınmıştır. Bölge olarak ise yer yer tarımsal alan bakımından sulama alanlarının kısıtlı olduğu, nohut bitkisi üretimine müsait olan Çorum ili Alaca ilçesi seçilmiştir. Çorum ili Alaca ilçesinde nohut bitkisinin üretim anından başlayarak pazarlama sürecine kadar olan dönemde mevcut üretim durumu ve üretim sürecinde yaşanan sorunlar analiz edilmeye çalışılmış, ortaya çıkan sorunların nohut üretiminde; girdi maliyetleri, hastalık, zararlılar, yabancı otlar ve hasat sırasında olduğu tespit edilmiştir. Araştırmaya başlamadan önce Alaca Tarım İlçe Müdürlüğü'nden nohut üretimiyle ilgili alınan bilgilerde, nohut bitkisi üretimi yapan 87 köyde toplam 1079 çiftçinin kayıtlı olduğu öğrenilmiş ve 2022 yılında toplam 87.244 dönüm nohut bitkisi ekild",
+   "outlet": "Yozgat Bozok Üniversitesi - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7240417301",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yozgat ilinde yetiştirilen önemli tarla bitkilerinin üretimi ve karşılaştırmalı maliyet, gelir ve kâr analizi",
+   "text": "Amaç: Bu çalışmanın amacı, Yozgat ilinde yetiştirilen önemli tarla bitkilerinin üretim ve verim durumları ile, masraf, maliyet, gelir ve kâr analizinin yapılarak, Türkiye ortalaması ve diğer araştırma sonuçları ile karşılaştırmaktır. Tasarım/Metodoloji /Yaklaşım: Çalışmada, incelenen tarla bitkilerinin yetiştirildiği Yozgat ili Merkez ilçesi incelenmiştir. Çalışmanın ana materyalini, hem birincil veriler ve hem de ikincil veriler oluşturmuştur. Birincil veriler, Yozgat ili Merkez ilçesinde üreticilerle yüz yüze görüşmeler sonucu doldurulan “Ürün Maliyet Çizelgesi”nden oluşmaktadır. Ürün Maliyet Çizelgesi İl Tarım ve Orman Müdürlüğünden temin edilmiş olup, 2023 yılına ait verileri kapsamaktadır. İkincil veriler ise, Türkiye İstatistik Kurumundan elde edilen “Bitkisel Üretim İstatistikleri”, “Tarım Ürünleri Fiyat İstatistikleri” ve “Tarımsal Girdi Fiyat Endeksi”nden oluşmaktadır. Çalışmada",
+   "outlet": "Tarım Ekonomisi Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.24181/tarekoder.1640889",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Uşak, Kütahya, Isparta ve Denizli illerinde nohutta sorun olan rhizoctonia tür ve anastomosis gruplarının karakterizasyonu ile bazı çeşitlerin reaksiyonlarının belirlenmesi",
+   "text": "Uşak, Kütahya, Denizli ve Isparta illerinde 2016-2017 yıllarında gerçekleştirilen survey çalışmaları sonucunda 226 adet Rhizoctonia spp. izolatı elde edilmiş olup, bunların 187 tanesini (%82.74) multinükleat (MN) Rhizoctonia (R. solani), 18 tanesini (%7.96) binükleat (BN) Rhizoctonia ve 21 tanesini (%9.29) R. bataticola izolatları oluşturmuştur. Klasik tür teşhisine göre R. solani izolatlarının AG-4 ve AG-5 anastomosis gruplarına ait oldukları belirlenmiştir. Moleküler tür teşhisine göre ise, ITS gen bölgesi sekans analizine tabi tutulan 96 izolatın 23 tanesi R. solani AG-4-HGII, 50 tanesi R. solani AG-5, 4 tanesi binükleat Rhizoctonia AG-K ve 19 tanesi ise R. bataticola olarak tanılanmıştır. Tüm izolatlar morfolojik karakterler bakımından incelenerek farklılıkları ortaya konulmuştur. In vitro patojenisite testi sonucunda en virülent fungus grubu %84.51 hastalık şiddeti ortalaması ile R.",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2020",
+   "url": "https://openalex.org/W7241417152",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Recomendaciones para la elección varietal en garbanzo",
+   "text": "La elección varietal constituye una de las decisiones con mayor influencia sobre el comportamiento agronómico y económico del cultivo del garbanzo. Aunque tradicionalmente se ha asociado principalmente al rendimiento, factores como la adaptación al ambiente, la estabilidad entre campañas, la fecha de floración, el comportamiento frente a enfermedades o el tipo comercial pueden condicionar de forma significativa los resultados obtenidos en cada explotación. Con el objetivo de generar información útil para agricultores y técnicos, IFAPA desarrolló durante las campañas 2023/2024 y 2024/2025 ensayos de evaluación de variedades comerciales de garbanzo tipo Kabuli bajo condiciones mediterráneas de secano representativas de la provincia de Córdoba. Los ensayos se realizaron en cuatro ambientes diferentes, incluyendo tanto finca experimental como parcelas comerciales, lo que permitió evaluar la ",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2026",
+   "url": "https://doi.org/10.5281/zenodo.21389372",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Efecto del cambio climático en cultivos herbáceos de secano",
+   "text": "Los cultivos herbáceos en ambientes mediterráneos de secano se enfrentan a un gran desafío por la pervivencia ante el cambio climático. La intensificación de los déficits hídricos y los eventos más frecuentes de alta temperatura durante finales de la primavera (abril-junio), coincidiendo con la etapa de llenado del grano de muchas especies, producen pérdidas medias continuas de rendimiento. En la Finca Experimental La Higueruela (Toledo, España) ubicada en un entorno agrícola mediterráneo típico del secano español, se analiza cómo diferentes variables meteorológicas están afectando a los cultivos de cereal, garbanzo, girasol y veza en manejos convencional y ecológico. Para ello se han utilizado dos experimentos de larga duración (27 años), uno con manejo convencional y otro con ecológico, en los que se han ensayado cuatro rotaciones: Cebada-Cebada (C-C), Cebada-Garbanzo (C-GAR), Cebada-G",
+   "outlet": "Informacion Tecnica Economica Agraria",
+   "date": "2020",
+   "url": "https://doi.org/10.12706/itea.2020.037",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Utilización de material didáctico en la introducción al sistema de numeración decimal y operaciones básicas con alumnos con ACIS u otras dificultades",
+   "text": "La temática de este Trabajo de Final de Grado de tipo experimental va dirigida a los maestros que imparten la asignatura de matemáticas en los primeros cursos de educación primaria, en especial, para alumnos de posteriores cursos que tengan dificultades, una Adaptación Curricular Individual Significativa (ACIS), o diferentes necesidades especiales que les impida tener un nivel cognitivo equitativo al de los niños de su edad. El objetivo de este trabajo es crear un material didáctico semejante a los Bloques Multibase con material no estructurado como son los garbanzos, con la ayuda de dos alumnos de cuarto de Primaria que tienen un ACIS de primer curso. El material nos ayudará a profundizar en el concepto de número, introducir el Sistema de Numeración Decimal, conocer los diferentes órdenes del sistema de numeración, reforzar las operaciones básicas como son la adición y la sustracción, y",
+   "outlet": "Repositori UJI (Universitat Jaume I)",
+   "date": "2015",
+   "url": "https://openalex.org/W2522188714",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Creación y uso de los flujos de trabajo bioinformáticos",
+   "text": "En el año 2012 comencé mi doctorado en el Departamento de Biología Molecular y Bioquímica, aunque alojado en la Plataforma Andaluza de Bioinformática (PAB), emplazado en el edificio de Supercomputación y Bioinnovación sito en el Parque Tecnológico de Andalucía. En esta institución de la Universidad de Málaga se encuentran los recursos de supercomputación y de ultrasecuenciación (por aquel entonces equipada con un equipo Titanium FLX+ de ROCHE y a la que se ha añadido recientemente un NextSeq550 de Illumina). En agradecimiento a poder trabajar en semejante entorno, he ido poniendo a disposición de la PAB las herramientas que he desarrollado, sobre todo las que servían para automatizar y optimizar los protocolos usados en la manipulación de la información procedente de los experimentos de secuenciación. De ahí que el trabajo de mi tesis doctoral se haya encaminado a desarrollar las herrami",
+   "outlet": "Repositorio Institucional de la Universidad de Málaga (University of Málaga)",
+   "date": "2016",
+   "url": "https://openalex.org/W2810452668",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "GU2 GAL y GU2 TUR: una aportación a la controversia sobre la identidad de las legumbres consumidas en la antigua Mesopotamia",
+   "text": "A pesar de su modesta apariencia, las legumbres se encuentran entre 10s alimentos m6s nutritivos disponibles para el ser humano. Su alto contenido en proteinas, aminoicidos esenciales y vitamina B I 1 hace que Sean un aliment0 especialmente valioso, que a lo largo de la historia ha representado en muchos lugares del mundo un sustitutivo de la came para amplias capas de la poblaci6n.Por otro lado una vez secas pueden almacenarse por periodos prolongados, lo que las convierte en un importante factor de la seguridad alimentaria de las poblaciones campesinas. Aunque cuando son muy tiemas algunas puedan tomarse crudas (habas, guisantes), en general necesitan una cocci611 prolongada para ser aptas para el consumo humano, por lo que su utilizaci6n exige el conocimiento y el control de las ttcnicas culinarias. De ahi que probablemente no se contaran entre 10s alimentos consumidos durante las eta",
+   "outlet": "ISIMU Revista sobre Oriente Próximo y Egipto en la antigüedad",
+   "date": "2016",
+   "url": "https://doi.org/10.15366/isimu1999.2.008",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A techno-sustainable bio-waste management strategy for closing chickpea yield gap",
+   "text": "",
+   "outlet": "Waste Management",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.wasman.2020.10.030",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development of measurement system for grain loss of some chickpea varieties",
+   "text": "",
+   "outlet": "Measurement",
+   "date": "2015",
+   "url": "https://doi.org/10.1016/j.measurement.2015.01.025",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A kabuli chickpea ideotype",
+   "text": "The concept of 'crop ideotype' is coined as a desirable plant model expected to better perform for seed yield, oils and other useful characteristics when developed as a cultivar, and it consists of two major approaches, namely, (i) 'defect elimination', that is, integration of disease resistance to a susceptible genotype from a resistant genotype and (ii) 'selection for yield' by improving yield after crosses between desirable parents. For consideration of these approaches, here we introduced an ideotype in kabuli chickpea (Cicer arietinum L.) which is high-yielding, extra-large-seeded, and double- or multi-podded, has high plant height and imparipinnate-leafed traits, and is heat tolerant and resistant to ascochyta blight [Ascochyta rabiei (Pass.) Labr.], which causes considerable yield losses, via marker-assisted selection. F3 and F4 lines were evaluated for agro-morphological traits d",
+   "outlet": "Scientific Reports",
+   "date": "2022",
+   "url": "https://doi.org/10.1038/s41598-022-05559-3",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Diseases of Chickpea",
+   "text": "",
+   "outlet": "Handbook of plant disease management",
+   "date": "2023",
+   "url": "https://doi.org/10.1007/978-3-030-35512-8_26-1",
+   "countries": [
+    "BR",
+    "ES",
+    "IN",
+    "ML",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Chickpea Wild Relatives: Potential Hidden Source for the Development of Climate Resilient Chickpea Varieties",
+   "text": "",
+   "outlet": "Elsevier eBooks",
+   "date": "2021",
+   "url": "https://doi.org/10.1016/b978-0-12-822137-2.00015-1",
+   "countries": [
+    "PK",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Determination of the Problems Seen in Chickpea Production Areas in the Central Black Sea Region in Türkiye",
+   "text": "The aim of this study is to determine some crucial issues in chickpea farming and some characteristics of chickpea producing agricultural enterprises in Samsun, Amasya, and Tokat provinces in the Middle of Black Sea Region in Türkiye. For this purpose, 3 districts where chickpea production is made in these provinces were selected and a survey study was conducted according to the sampling system. Frequency analyzes were made according to simple statistical methods in Microsoft_Excel and the problems encountered were evaluated according to weighted rating. Thus, it has been tried to determine the problems encountered in chickpea production in the region and according to separate provinces. The survey was revealed that the major issues are 45% disease (chickpea blight), 21.47% vertebrate (pig) damage, 8.59% effect of marketing, 7.09% weed infestation, and 6.66% in the ecological conditon, a",
+   "outlet": "Ekin Journal of Crop Breeding and Genetics",
+   "date": "2024",
+   "url": "https://openalex.org/W4407088049",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Chickpea Diseases: Breeding and “Omics” Approaches for Designing Next-Generation Disease-Resistant Chickpea Cultivar",
+   "text": "",
+   "outlet": "Springer eBooks",
+   "date": "2023",
+   "url": "https://doi.org/10.1007/978-981-99-3358-7_1",
+   "countries": [
+    "AU",
+    "IN",
+    "TR",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Smart chickpea seed classification system based on machine vision and deep learning along with a review of challenges, limitations and future trends",
+   "text": "The classification of chickpea seeds is essential for agricultural productivity, food processing, and consumer choice. Conventional manual classification techniques are typically subjective, labor-intensive, and prone to errors. Employing novel methodologies for categorizing nutritionally rich and economically significant items offers efficiency and practicality. This study classified 13 chickpea cultivars, cultivated under similar ecological conditions without chemical inputs, utilizing deep learning (DL) and image processing techniques. ResNet-18 and ConvNeXt_Tiny were employed to evaluate the classification efficacy of two pre-trained convolutional neural network (CNN) models. The chickpea seed images were labeled and resized to dimensions of 403 × 365 pixels, with each variation organized in folders and submitted as entries to the DL models. Experimental findings demonstrated that th",
+   "outlet": "Smart Agricultural Technology",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/j.atech.2025.101093",
+   "countries": [
+    "IR",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mitigation of Salinity Stress on Chickpea Germination by Salicylic Acid Priming",
+   "text": "Salinity is a global problem that threatens chickpea (Cicer arietinum L.) cultivation in all stages from germination to maturity. Also, salt-affected areas in the World are increasing by the day. Germination is one of the primary stages affecting plant growth and seed yield. Thus, germination performance of seeds has a vital role in vegetative and productive stages. Seed priming, a cheap and easily applicable technique, improves the germination performance by regulating enzymatic reactions and controlling water intake. Seed priming is controlled hydration of seeds soaked in a solution that has low osmotic potential to start the germination metabolism without elongation of radical. The aim of the study was to investigate the effects of different priming treatments on germination traits of chickpea under saline conditions. Three levels of salinity (control, 50 mM and 100 mM NaCl) and 5 pri",
+   "outlet": "Uluslararası Tarım ve Yaban Hayatı Bilimleri Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.24180/ijaws.774969",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Data-Driven Simulator: Redesign of Chickpea Harvester Reels",
+   "text": "Conventional redesign methodologies applied on the grain harvester headers for the mechanical harvesting of chickpeas cause its progress to not be as rapid and technological. This paper presents a hybrid modeling-optimization methodology to design harvester reels for efficient chickpea harvesting. The five fabricated headers were tested in both real and virtual modeling environments to optimize the operational parameters of the reel for minimum losses. Harvesting losses data gathered from chickpea fields over ten years of trials were fed into a fuzzy logic model, which in turn was merged with simulated annealing to develop a simulator. To this end, simulated annealing was used to produce combinations of reel diameter and number of bats, to be fed into the fuzzy model until achieving a minimum harvesting loss. The proposed model predicts the reel structure measured in-field evaluation, wh",
+   "outlet": "Agriculture",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/agriculture12020264",
+   "countries": [
+    "ES",
+    "IR"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of controlled atmospheres on the insect Callosobruchus maculatus Fab. in stored chickpea",
+   "text": "",
+   "outlet": "Journal of Stored Products Research",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.jspr.2016.06.004",
+   "countries": [
+    "ES",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mathematical model-based redesign of chickpea harvester reel",
+   "text": "Aim of study: This paper presents a mathematical modeling approach to redesign the reels of chickpea harvesters for harvest efficiency. Area of study: A prototype chickpea harvester was designed and evaluated on the Dooshan farm of the University of Kurdistan, Sanandaj, Iran. Material and methods: The strategy used for reducing harvesting losses derived from the dynamic study of the reel applied to the chickpea harvester. The machine was designed such that bats of a power take-off (PTO)-powered reel, in conjunction with passive fingers, harvest pods from anchored plants and throw the pods into a hopper. The trochoid trajectory of the reel bats concerning reel kinematic index, and plant height and spacing was determined for redesigning the reel. Main results: This kinematic design allowed an estimation of the reel orientation at the time of impact. The experimentally validated model offer",
+   "outlet": "Spanish Journal of Agricultural Research",
+   "date": "2021",
+   "url": "https://doi.org/10.5424/sjar/2021191-16391",
+   "countries": [
+    "ES",
+    "IR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A vision transformer approach for fusarium wilt of chickpea classification",
+   "text": "",
+   "outlet": "Multimedia Tools and Applications",
+   "date": "2024",
+   "url": "https://doi.org/10.1007/s11042-024-20224-9",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Chickpea Protein: Sustainable Production, Functionality, Modification, and Applications",
+   "text": "",
+   "outlet": "Elsevier eBooks",
+   "date": "2024",
+   "url": "https://doi.org/10.1016/b978-0-323-91652-3.00007-1",
+   "countries": [
+    "CA",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Genomic-Mediated Breeding Strategies for Global Warming in Chickpeas (Cicer arietinum L.)",
+   "text": "Although chickpea (Cicer arietinum L.) has high yield potential, its seed yield is often low and unstable due to the impact of abiotic stresses, such as drought and heat. As a result of global warming, both drought and heat are estimated to be major yield constraints between one-quarter and one-third per annum. In the present review, genomic-mediated breeding strategies to increase resilience against global warming. Exacerbated drought and heat stresses have been examined to understand the latest advancement happening for better management of these challenges. Resistance mechanisms for drought and heat stresses consist of (i) escape via earliness, (ii) avoidance via morphological traits such as better root traits, compound leaves, or multipinnate leaves and double-/multiple-podded traits, and (iii) tolerance via molecular and physiological traits, such as special tissue and cellular abil",
+   "outlet": "Agriculture",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/agriculture13091721",
+   "countries": [
+    "IN",
+    "TR",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Sorption of carbon dioxide by chickpeas packaged in modified atmospheres",
+   "text": "",
+   "outlet": "Journal of Stored Products Research",
+   "date": "2019",
+   "url": "https://doi.org/10.1016/j.jspr.2019.05.008",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Integrated Management of Ascochyta Blight on Chickpea Germplasm in Pakistan",
+   "text": "Chickpea, an important pulses product of Pakistan, ranks 3rd among legumes in the world. The most important fungal disease agent of chickpea Ascochyta rabiei is anthracnose, which causes 50 - 70% yield losses in chickpeas. In this study, 10 chickpea genotypes inoculated with A. rabiei were screened. Under artificial inoculum pressure, agronomic and physiological data were recorded. To manage this disease, the commercial preparation of the biocontrol antagonist Trichoderma harzianum and some fungicides were then applied to these genotypes. The resistivity of pathogen spores to T. harzianum antagonist and fungicides was tested in vitro. While the chemical fungicides performed equal inhibition with the 1st and 2nd levels, the 3rd and 4th levels of inhibition differed from each other. The biological antagonist commercial T. harzianum was found to be effective in anthracnose disease control.",
+   "outlet": "Çukurova Üniversitesi Ziraat Fakültesi dergisi/Çukurova tarım ve gıda bilimleri dergisi :/Çukurova tarım ve gıda bilimleri dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.36846/cjafs.2022.73",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Integrated Breeding Approaches for Ascochyta Blight Resistance in Chickpea",
+   "text": "Ascochyta blight (AB), caused by the necrotrophic fungus [Ascochyta rabiei (Pass.) Labr.], is one of the most destructive diseases of chickpea (Cicer arietinum L.), causing yield losses of up to 100% under favorable conditions. The pathogen possesses a heterothallic mating system with two mating-type idiomorphs, MAT1-1 and MAT1-2, which contribute to high genetic diversity and the frequent breakdown of host resistance. This review summarizes current knowledge of AB biology, epidemiology, and management, highlighting recent advances in molecular diagnostics, host-pathogen interactions, and population dynamics. Conventional and modern detection methods, including PCR-based assays, field-deployable diagnostic tools, and high-throughput phenotyping approaches, are discussed. Resistance to AB is genetically complex and predominantly polygenic, involving multiple quantitative trait loci (QTLs)",
+   "outlet": "International Journal of Molecular Sciences",
+   "date": "2026",
+   "url": "https://doi.org/10.3390/ijms27157006",
+   "countries": [
+    "CA",
+    "KZ",
+    "TR",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Classification of Chickpea Varieties Based on Convolutional Neural Networks",
+   "text": "Agriculture 4.0, in essence, means the integration of the knowledge obtained through technology to agricultural works and activities with technology opportunities. Seed quality is one of the main problems of crop production in agriculture. Seed classification can provide information on seed purity and is traditionally performed by visual inspection by experts. This study aims to classify chickpea seed varieties using Convolutional Neural Networks (CNNs). The performances of the developed CNN models have been compared using various metrics. The highest result obtained using the CNN models is 0.98 of test accuracy.",
+   "outlet": "Innovations in Intelligent Systems and Applications Conference (ASYU)",
+   "date": "2023",
+   "url": "https://doi.org/10.1109/asyu58738.2023.10296680",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of Salinity on Germination and Some Agro-morphological Traits in Chickpea Seedlings",
+   "text": "Salinity is a global problem threatening all agriculture lands on the World. The 700 x 107 ha land is arable on the world, of which 150 x 107 ha can be cultivated, 34 x 107 ha is saline and, 56 x 107 ha is sodic. Moreover, it was reported that salt-affected areas are increasing by the day. Chickpea which is one of the most produced agricultural products overall the World is a sensitive genus to salt stress, like the other members of grain legumes. So, the aim of the study is to understand the effects of salinity on chickpea and variations in showed responses by cultivars in the early seedling stage. The 7 cultivars, including Diyar-95, Arda, Sarı-98, Yaşa-05, Hisar, Çakır and Aydın-92 and 3 NaCl doses (control, 50 mM and 100 mM) were used as a factor in the study. The experiment laid out in completely randomized design (CRD) with 6 replications. The investigated traits in the study were ",
+   "outlet": "ISPEC Journal of Agricultural Sciences",
+   "date": "2020",
+   "url": "https://doi.org/10.46291/ispecjasvol4iss1pp82-96",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Genetic analysis reveals PDH1 as a candidate gene for control of pod dehiscence in chickpea",
+   "text": "",
+   "outlet": "Molecular Breeding",
+   "date": "2020",
+   "url": "https://doi.org/10.1007/s11032-020-01117-9",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [],
+ "rejected": [],
+ "not_found": {},
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "status": "gemini_failed",
+ "error": "Gemini yanıt vermedi (gemini-3.8-flash: HTTP 503; gemini-3.8-flash: HTTP 429; gemini-3.7-flash: HTTP 429; gemini-3.7-flash: HTTP 429; gemini-3.6-flash: HTTP 429; gemini-3.6-flash: HTTP 429; gemini-3.5-flash: HTTP 503; gemini-3.5-flash: HTTP 429; gemini-2.5-flash: HTTP 404)"
+}

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T14:11:03+00:00",
+ "generated": "2026-12-03T14:29:29+00:00",
  "order": [
   "c40",
   "c43",
@@ -50,5 +50,45 @@
   "c46",
   "c47"
  ],
- "crops": []
+ "crops": [
+  {
+   "crop": "c18",
+   "tr": "Çilek",
+   "en": "Strawberry",
+   "date": "2026-12-03",
+   "status": "gemini_failed",
+   "problems": 0,
+   "rejected": 0,
+   "machine": 0,
+   "news": 45,
+   "papers": 45,
+   "model": ""
+  },
+  {
+   "crop": "c40",
+   "tr": "Nohut",
+   "en": "Chickpea",
+   "date": "2026-12-03",
+   "status": "gemini_failed",
+   "problems": 0,
+   "rejected": 0,
+   "machine": 0,
+   "news": 45,
+   "papers": 45,
+   "model": ""
+  },
+  {
+   "crop": "c43",
+   "tr": "Fındık",
+   "en": "Hazelnut",
+   "date": "2026-12-03",
+   "status": "gemini_failed",
+   "problems": 0,
+   "rejected": 0,
+   "machine": 0,
+   "news": 45,
+   "papers": 45,
+   "model": ""
+  }
+ ]
 }

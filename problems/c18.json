@@ -1,0 +1,1138 @@
+{
+ "crop": "c18",
+ "tr": "Çilek",
+ "en": "Strawberry",
+ "date": "2026-12-03",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarlaya serdikleri örtü çilek verimini uçurdu: Hasat 3,5 katına çıktı",
+   "text": "",
+   "outlet": "Sözcü Gazetesi",
+   "date": "2026-10-04",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYXBnUFJGQk42cUpRNGtKcnZFRVdRZTZjemkySTZOYnhCa2x0NWJEMTltal9xY0hwMlVTb2dqTVdKclRSMTJUZk40S2FEYWtzaEFfVXJxdXg4d3hNNjg0V1FiLXNMWUhoa0JycnE5bFBpSE91TXNTU3hIWEJwWXdMQk5XNDVPUkdIZGphc1JJQlM3WHFwM205dEZfcnUwQnAwZkxN?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "YENİCE ÇİLEK HASADI ŞENLİĞİ",
+   "text": "",
+   "outlet": "MEB",
+   "date": "2026-06-24",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2UnNBZkFUdUNyLVZEZXlLSW1ZREpiVExzcFF6Nk02RzFod3FuaURPbFF0R1JIekVFQjdoNmJZRzAyNm1iY3Q1QkZ6aTJkanhPOFJ2ZDBneHFhREhPM3Z5ME9rLTIwcUpjXzJJdEU5NmYtRjhRTkE4WnBZVQ?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yozgat’ta 400 dönümlük alanda kurulan çilek bahçesinde hasat başladı",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-08-19",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcU85QjZQWW1hZkl6X0lQYXB6STh4bzA3RGZaWVV5em9Rd2FRTDdMdzBpYlFGVi1sZ245VE9ySV9kd1VzNkxJQ1lhejZfTGhoRGQwNkFtQ3JIM2ZYSVFDYVAzeXltUEpYbnNJSHdLYmkxWHVrc0VJRHBXMks1Z0szNFVodzVodUdFNUtqSTE2OGhGR3A5SnhBTXZ2cjhBSVh0YlNremZkdzU?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Serik’te çilek sezonu başladı, hasat aralıkta",
+   "text": "",
+   "outlet": "antalyabihaber.com",
+   "date": "2026-10-12",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lSWNzUG8yVl9YdC00QllBT2lrLWVDRzJaQkxfVnk0RHpYUF9DMllBN1FaNng5eFlJeFhNUTVLOXU5RV9FUE84NlZHRGZMNTR6SVlSelN5N2toaWkycjRacE8zcjcwcGIxRUc0?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aydın'da çilek tarlalarında hareketlilik başladı! Üreticiler bu kez işçi arıyor - Finans haberlerinin doğru adresi - Mynet Finans Haber",
+   "text": "",
+   "outlet": "Mynet Finans",
+   "date": "2026-10-30",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV3ZuV1JMMVZHUFllUFJhSnIySTY4ZjlOekRTT3NkS2V2LUFRLWQxTUMxZks5bXF1M2ZJZVp0T0UzcmwyTmR5X3g1MktBY0RPcmN5MldBaWg3LUFEWXc3NEUyN3JWQlJ0c05RdF95c3FqRzc3YUFlT09JaTlYNlFTV0d6eURGSkNIYUIxaDA3Y0ozRFEwRFE1dGUwVEpWZ29NZ3pXR1d0bnJlZW1GY0dmMkxhalhnRFk0N1dsSjk0UzJWbWIxUDFaNEZ5a9IBugFBVV95cUxPeDVRWVFBb0ZubldTREYtNURCSFlfeGluX05MWUFWYVZBbFFpa3FtU3BCdWc2ZHFuVnpnX0NZSTJOamwwWmpvWGtFR0FiNUh2V3pDb2VGSHJlQVdqMWJyVXR0cjhpZmk3enlzdTJfMVpKcEZHaFZIMnFlU293V19SRXFQMVd2UGcyRWw0eV84MnZ6VE55SklTOWFDaHRyY3kzaWtGOFdDSmd1OUZjN0RNeDdnRnVsb2V0b3c?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ağrı'da devlet desteğiyle kurulan çilek bahçelerinde hasat zamanı",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-08-18",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWYzQ2QzTzRHV1cxd21PNWJZYnlkWTM4UERmZXViVjBBZEZyc2tzdENjMVBkcGtlVUxzUEdRd3dHckRXR2FQdFJzTEkzUnByS3hpeDBrTVZZbl9KZmNJTEpOUFlhY1dka2ZVcmVRWld6c0JwUmtHSUx6SnZ0clVoREJ4YnFsUl9VYVRhU2x6Mk9OTG95d21od2ZORHIxaDQ2YWlySVhpWGNocnFCQVFWMEEwX0RDTWZUbVkxNHRLT2hnekE?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Üzüm gibi görünüyor, çilek gibi tadı var! Manisa’da çilek tadı veren üzüm hasat edildi",
+   "text": "",
+   "outlet": "Yeni Asır",
+   "date": "2026-08-23",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcC1PQnl5VU5ra1lLcmkxbW9UN1ZnN3NIMWo5aUZWOVpSSDYwU2tTSFNQam9PMzlDWXZxMEpSelpUenVRbjh3VHU2Q1RCUGstYWp6MzFtaGtLbll0Z1piR2RDdlBHclJpRElKWi1EelJsMENxYmF5bnRRMjlabkEzT3kzZ3hJbEh1N2p4NGdMbE9KYWZuVzJFNzhUajB0a09RSDdjUDlTZXZiU3NDN0JNQzhYamd2RUFEZENvM2IycGgxaGx5WjdwX2lmZko3UQ?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Niğde’nin Çamardı ilçesinde çilek hasadı coşkuyla başladı",
+   "text": "",
+   "outlet": "İletişim Başkanlığı",
+   "date": "2026-07-06",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdEdvNGs3bUZoa2Vsa2VXVkRjaS10R2JycGVvOVVua1dscmlVd0hwX0xGemlURTNIeklRM0hOQVNpeldtYmtoN2x2RnJFZ3ZyTFFTeGxFczF3WTZQSHhnaUxkZmhrckc0NHA4eWdqbzFSLTRzdmI2eC1NaVhVdXQ5M3dZYjNpcVdPQlIyMWxCNUw2ZWFJdGZEX21ONlF3ZFVfQVhNWTJ3U0ZyekNRelE?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ağrı'da devlet desteğiyle bin 840 metre rakımda tonlarca çilek hasat etti",
+   "text": "",
+   "outlet": "Yeni Şafak",
+   "date": "2026-08-18",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOUo1amt3OXNaNng3WXdzR0twdEo4RFduOVJyREFNd19TaUVLWG43MUFHdlo2UGE3Y1Q5ZFlOb2VmLXlCM1E5VENDUkFMRU9yRjNLT1FTLUxyREs0RHBkSUFROXZEUXdwTkJha3VVVzNIa2xxSHpsOElVdkI4MUpzYTlRT1ppR1h2ZmQzSkplQVprcmJFUUo2QnlTZGhzaWcwQTBvU3JVUDU3ZlJOS285NzZYTTBvWHBLRGtr?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Antalya'da çilekte son hasat zamanı",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-06-07",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd2R6bTNsVEZKQmkyYVFieGE2UDgwSl9kVmdhY2ZKb0ZCOXVwdFdyQ2J4R2hYOXVMdkQ2TlRValJEOHQtWmVJNktVci1iQ2hCSmhjS2ZPV2NsV2FWb29xdG1LMzYybUd6Ym5mNzExRlZONVNyQlJGNzhSZmxacE9jYUkxWdIBhwFBVV95cUxOVUNkQ2c2NURSMWx0dklSTjhEWTd0Vm5RWmpxcWRwUllWdE5uM2VCYV81Ykk2U2JZRzlBaXZvcjItQThvU3puS3lpVU5fQXlkNDJwUTVkdUpYZFAzcEZlUDBzNFdoM0s5bjNOcGkwVlIxQndVMlcwNExUbUJ2X1lsZzB4MGFqeGM?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yapay zeka ile çilek hasadı! 21 yaşındaki genç ihracata başladı",
+   "text": "",
+   "outlet": "Uzmanpara",
+   "date": "2026-05-23",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM1hmajFKTzVtSlM2aDRPc0J6SzV4ZHlxQXk0LUJ2RGtYN3BPdkxjZGhGMEE3VXNxMnNVYWRCeTEwXzBkWFpSV3JnY0EzRWN4WXlYRUpBbkRhdmdsbDA4VjZuQTZlTDlBaXBrSWZmSmJuMi1zZ1FIYkxMb3JVeWctVlBIdXQ5cmgxLV9wTmY3QjVvN0NpaGNSaXczbFl5dGJGMkljVnJPYlRxeUJ2N25jMmltYlM?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çilek üreticisinden zekice hasat hamlesi: 'Yediğin senin, topladığın benim'",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-06-06",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNczB6UG9xb2FmRjBWU183cFpCOXZBaVBZcTNjR1pLS3BmZDA2alZiWm0zTkFzS3Y4ZzNqT3o1ODRxZlRjRXpRcVl1ajExRmMxSXBJYWhKal83QWhZTGV5ZkJENjItU2hicER6YTFJczhMb1FNOEJWUHQwYmd0enFYMW1JRmMydWd0bVpNempaMzZkd1lxOGtmVFhDc2hGcXJWTmRqV1R0LTlhVTV4emVoeVFWYXBMQQ?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aydın'da hasat öncesi çilek bahçeleri kontrol edildi",
+   "text": "",
+   "outlet": "Aydın Denge Haber",
+   "date": "2026-03-04",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWHE1MjJhbmlINlctTHVDTUtmS2dWS050aENqVFJtOFRNVmtOd0F0RnNIVFJ5NC1MNjZXaHFfSVJYWlV0dUJRMzl1Y1d0U3VjbUhTVkVMbnlkaDN5dXhCc1lzNjl3VDNic24zaFo0Tnh0UTNrM3BqQ0ltalpmMlVSRVhJNWJGMWVFV1dvbkMzQTVHU1VuMFdhWlpRMG5HUQ?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Dünyanın ilk ticari çilek hasat robotu Türkiye’de",
+   "text": "",
+   "outlet": "Ekonomi Gazetesi",
+   "date": "2025-12-05",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX0FVWmV1a25YbHFVSGhQRUZtUU05d2N0d2ZoMlExSXU3dlhVY0hjc1paVUY1MHI2VWtkVWRMWHJHaUFYMDE3cElNc000OXEtNllKd3ViQVh5YXdUZExfYVlWemhkSWU3NHlURWN0aS1URkJFbXVjNWJRZDVPUVctQkRQTVFSQ08xdWI4WVlFSVdhVkNWTENMR0FrbWxNVDdtOFNBUm1B?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mersin Anamur’da dolu muz ve çilek seralarına zarar verdi",
+   "text": "",
+   "outlet": "Tarımdan Haber",
+   "date": "2026-01-28",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSkdOWF90YkQwNU9uMjJTMnUwYnd6TXVPVWlXdHprZWstUy1tNS12dFVNNHFxZEREc1B0Zm1McjFaN1JjMG8xN3JkLXRQTWxRd1M0Sl9scWt4RGRnRFQ3YzNWQnVBbHFCY3E2WDNRaUxZYjB5aHp1MklrZExIdk93bTJkazF1Y1JZLXlBZEZvWQ?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hobiyle başladılar, servet kazanıyorlar: 20 dönüm araziden 70 ton hasat ediyorlar",
+   "text": "",
+   "outlet": "Sözcü Gazetesi",
+   "date": "2026-06-02",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVzdya1VfWTNZV3VpQVpFOWpuSXczdW5tU2dHOF9tVWZielNucndpQmNtZGFhS3IzcF95R1BvaGhGaXBRbzdJYmxBSTM3ODFwMG43OC1FWEpKc2VLRTNzaGhHYjVLWXdaRDg1SmJ5RndxT01zLWZ0QlBXLWI5RnBSQUZTWTdXSldwX1c4aHExVHZYYkVvbzdkQmF6Y1hXVUZKMVVveDE2eDlLTkZENjJZb2tn?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Volkanik cürufta çilek yetiştiren liselilerden ilk hasat",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2024-04-29",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdV9pVUZXR2xEdDJ2M0kzM0NRWlU2cmxyWmpobWgwWi1JeUV6WHZjbkVzRUVsTloxTXJIUERvXzZkb0J0dmdKR0NTZkJNUVEzYUhLQjVYcHI3UGd1WWVlclJvVDVCQmVVVzBPWFJUYVdLQTFKMW1wZWo4REhvY2Jqcmk2QWNEeEtTSnJBN01hcld3VC1NTHZsVzNkc0lMQQ?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aydın'da çilek üreticisi ve işçisi ortak dertte: \"Üreten de kazanamıyor, emekçi de\"",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-03-26",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdlhyQlJmeGVKQXVmOWFTZVU1bGsxYU5wOWhkVER0R0FwNnhhakZGWTFpUkNFNVdiSHRsV2tFSUJzUnl4M2lyWHliSVYtX2tOeU9DVnJmMmJfM3BIOFRuMHQ1VTltVG9iSHR6bDZUNDc4R01fbTZSU0NvSlI0TUdJUnFSUnNkNHIxZm1RZlY5ME9uazJLR2RVd0hEc25MdW56T1V2ajh0NjZzaXdYanFoS3RXaTBCVUQ4dmow?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çilek bahçesinde hem hasat hem piknik keyfi",
+   "text": "",
+   "outlet": "Yeni Şafak",
+   "date": "2026-06-05",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObUw3Y2ZpT0hET2hubUpoN1lnZzNqaFdUSHF2c0RlajdyS3lCbmp2emM3MHlHSEswRzJTYUxWQkc4YTJxdm1sVVBMa3ktQjJTc0RJUFVIeTllY25uWksycWtsQmg0S3FrTVR5MEQtenZjWjlKaEhaUTNhaXZQU1FQRUw4NHVubkpGeW5WZ3NMTGU2THFpYlE?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Samandağ’da kayıp köpek aranıyor: 'Çilek’i bulana 40 bin TL ödül",
+   "text": "",
+   "outlet": "BirGün Gazetesi",
+   "date": "2025-02-27",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRHppRjd0QlgxZ3ZRVmlUa2pXWjJXdHY4dTdTSDNJYUJBRUdZRmo4LTViMXBkYjVHb1FpOTdqd3ZqQ2FxRVg1Sm5DU3d0RUd2cW9UWEtzV1lUeEJkZVItTTRJOGdTeEZMYURtWFZsOVdtX1U4UlEwcXQ4M1VWWmpQNHJaZUJZZGRKVnJEMzZYdVBKUWJrdlNNN25VMkQ?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "3 aydır kayıp olan köpeği Çilek'i bulana 40 bin lira ödül verecek",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2025-04-20",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ3FMREd3TWpwYm0tU19STXo4UDBydGg1T0tQOEVKY09zZlI4NUt6TTliT3hmam5lQkVqMzdicGZFcG5ETVc5Mk1mWWtKRFh1R196Yi1QVDZYZmtNYnFqN1hudFhPeEYwUzZVTVRkWERGNktsbXduMHpQVkRhSzBJdzN4a2ZkdHg5bnJsVk1iUTg2aUdoTWlqdnVxTzdsNXZJeGxVb2NZdXp4cU3SAa8BQVVfeXFMTU80RnM2bkRKMVJ2WWNMVTV3RFF4Sl91YWE1QWkwRm4xdmFfZGdNa3N3RE0weVpmM1ptazNQeGNSNzlfRDVMTHNIblpZWHpUYUpCTGxUSG4xMnp1em9idmJ2YlRoNUdhZEZGM2ZyQTkxVGZ1RUFycUp2a1IxSEpzNl90eUxadWVIRWNhQjE1bGNPSHg5eG9ySm9hMHh2bm90UjU4ZE5EWkJnbDRXU2VFYw?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Köpeği Çilek, 3 aydır kayıp: Bulana ödül verecek!",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2025-04-20",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa3VZODROeHVBTjJsb3JBWV90R2ZhaURwTHlFTEJZc0lGMjNXRDZEcjhJVVYycjRwZmxyS21tTFVxLURKNl9XY3FZa19qeEhMaFM4VjVDTVZHREJidHY2UFhBcDVXZFgtLWhvYmVORWwzVHh3TzVhcnRnS1NRdTZmT1MybWU3VTlObE02Rk5LbXVVZGRSeVlZ?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tire’de ilk kez organik çilek hasat edildi",
+   "text": "",
+   "outlet": "yerelguc.com",
+   "date": "2024-04-27",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DdEVYd0pONHlqQVJhYUxKTWhnWm5INFJhRGI3NFJmTEdDdnp3MWpGOFlrclRQeUF6di1fMHZVNk1jdUVRR3Y4ckpfT3dGS2NuMFJjYWJrQjBHUHlfTWF2aGtpOGxuZWwwR2hFcTVzYTJZeHdn?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Pamukova'da hasat başladı: 1000 rakımdaki tarlada müşteriler elleriyle topluyorlar",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2024-08-13",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQTQzYjVtTzUwNERDSWNhZmdKa1RxdWcweHBRejcxa2lqZkxvMDRTeUdIa2VZV1hzQ19IWGtRdnpLT1lHM2JPY2d2eFhUbzU2d1pKOWctcVF4ekk5blE4dzdRVC1yM0xZMTROaFpxa0FvTEJUdDBOX1F0NTZpZW45Qm9JZjRxcEZnUFg5dzkwQzdfa0VEbWotbWdlbmlKQnlyS2N5NGxQX0lyTXA1UTZzYm1n?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya’da örtü altı çilek üretimi fark yarattı: Hasat uzadı, kazanç arttı!",
+   "text": "",
+   "outlet": "Konya Postası Gazetesi",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRnJONklYWGIwcjhvd1hCRmpGX21Lc3NsRzRxaF81RVl1dndLMHU0cmJwbGQ2bEdRVXVQVm1QR2MwZ0JvMkJRTWVrSUllcmx1UXp4UWQzaElidzNlZ0VnUG5LSEpqd0lUZDR5Uko3MDhGUHFtTmo0WlJCNUdQSkxvR0M0NHVaaWJnbEJqdG1BbUotREdaOGdpT2RzemkwODZtV3J0QUlTamM4X0ZYdHRGWXQyM21yeWMwVmdqU2w2NEZ0UQ?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya’nın kırmızı altınında hasat bereketi! Sezon uzadı",
+   "text": "",
+   "outlet": "Saray Medya",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY3lqRE9RMzVYRGkxVUs5Rjhtc2VNWmhrcGliZ1dlV0ktbFB5UXFGOGtvaEFqVk84bHBfRllFZmUtWWE2djF6OUdSZUtsMlNpOUVPXy1XRmRraW5GV293c1ZsYWo4YmRNbm9TRl85ZDFpbVdyazNwUEFDOXd4b0c1NE5aeGZadTJCSzU1VHBqMDgxYjdmN3hjSzNSNA?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya’da yaz meyvesi kışa meydan okudu! Son hasat üreticiyi sevindirdi",
+   "text": "",
+   "outlet": "Haber Dairesi",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQzRENGFXOHVMVkt1a3hBWjJLQ0Jlb01ILVd6eUQxak9MN3JheG5HOFI5d0JlM1ptdk56clc1SjQ4NVVBMnlBTnREMHBqX0JOa2pEb0pPTjV1N2ZUai1Ra1hxa0NzeDY5aVc5NXZpTXFQTmJLWW1vRDNZNnAzYUg1UlNzTWVmSVprQ0FWeUcxZmdYNW1MTThzN1J5aGUwX2ROUTBVZDdrUFFKNVk?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aydın'da kış bereketi: Çilek tarlalarında hasat dönemi başladı",
+   "text": "",
+   "outlet": "Eskişehir Durum",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU2cxU3Vial9QWHBTVG5VWDNaQ09jOXBSV2dZQzRZVUxMTWJyWWxuRWl4ZEUwWE03V2Q0R2ppX28wVGVyX1F2NnZ4X3NWb0x2eTJScUZ0a0tpMWV0alJZdlVXbElpQUVocU1iV0xGVHR0TnhRTmlUZUVkOU5xeE5RYWVxWGVGaC1FcnhpVVJ2TXVoMnE1ei1sYlZENmlzc1VOT0E?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yenice kırmızıya boyanıyor: Çilek Hasat Şenliği için geri sayım başladı",
+   "text": "",
+   "outlet": "Çanakkale Olay",
+   "date": "2026-06-22",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTDJoejM1RHBMa2UtNTEzOGE5R3lRRzBBT0dhVmtLcWc0VjNnX0RPOGgxV19WaFpmUVl5M1NvSEpHRW5UN3Q2UHUxbGs4eDR1cTFoUHY4Ym8tT0dtUHlMQUZfbzB3azVUNmlrem1BTThuaERLNmdJdlVLNC12bjhlbks5dEtTaHVIaTBkaEY3alJaVF9CVF9md09FNzM3aDRNUFZVdDJGdThxb0NwT3hIc2JVRQ?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa'da bereketli hasat! Çilek tarlada altın değerinde",
+   "text": "",
+   "outlet": "Bursada Bugün",
+   "date": "2026-06-04",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeVhHcGtvVVFUUVAySnpkTUtJOEtZc0tDTEtvNnE2N1E5TmtZWG9nWFhJdTkydjcwQjBIOEgwR1QwTzJCenc3dnl4STgzNkdUeFFqVThyLTV3MHBydDExbE1mU0JSRkVHZ1Fub2xHeThFMXBGaHBKeE11ZzVueU9sUFdoOWE0Z2NENkFZTEpBeWNjaXFoTV9JRXg1MWFxcHpYN2Q3edIBpwFBVV95cUxPUjhfQUZjRmNhaW5mN2xJT1EtTUc1cmxDUlpYeXlsRDlBWjBWOVhVLVc3elU5REFqSmV4MmdFenFRcjRpSFYybDJqdkcwanlhZk1qY3ZhM2ZNR3NlbGNGTVdvcHhVcWE0REVpa2NBeGttWWU0dHpWRWVFbEdOb1FaWXVsQmhKbk9ZbjZMbmg2MjFSVjdsMXh5MElENkNsN3JUZ1pfS3JkNA?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"La fresa importa más que la mano de obra\": los abusos detrás del millonario negocio de los frutos rojos en Huelva",
+   "text": "",
+   "outlet": "elDiario.es",
+   "date": "2026-03-13",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSmVHVFdrLVJ6eTVnek1CM0M4WjBuVFFyNUtycTFvYXpqSnpHaWhXemVBQUZfTzVCT2gzdzVOYjFWbk91V1JMdDRQeG5RcEUtTFVSRDhaZEVHRnUzb29xaU51V21CQWNJZlpHajFHbGszYXU3LUR5QmJ0THNDTTdzc2l2d1BfUU81V0lvUVpDUms1T0NMS0xHQ0g5a01mVW1DRTFhQl83bVliOFdoQ0haUE9pS0JoQnI0aTlYUGVscUhUZDhTcnprY0ZQTHpnUdIB0wFBVV95cUxQTGJXT1NxU0MtOTlMMXBFSU5BVUhVZ3Etakp5ZmUxajh2UnVJdlJmM2ZNcVJrZ0R1OTMwRmJXT21ZT3ZCNFBFWEoyTXhQc05scHkzckxkdncxdGdvdnV1djhrZktTZjNncmlpcTBLLTNfZHlaekVfdW1xTU5mSXVweTFpekVOYlpSc2pkRzJyZU1YaFVmZlNpZnlvMk1OTDRMZWw3ZVd2WV84RVlLUW1WQnRQM2sxSHExUGsxT1FkYThVcTNNVmV5akxfZmdsWlJWNzA4?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Cultivar una hectárea de fresa en Huelva cuesta casi 78.000 €",
+   "text": "",
+   "outlet": "Revista Mercados",
+   "date": "2025-12-23",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNRjFvRV9WYU03UVhTb3BGTkhOYXZKS21sOWh5V2MtOU9tREoxYnpIUlY0bmt5bkJPeVJ6cW5rWDRacE1NVHM5TEw5alVBS001WEl2cmNOVWlEUEFuaWpSMVJ0OWFzdGQ4WTJXc19oNTVkQQ?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Cultivar una hectárea de fresa en Huelva cuesta ya 77.969 euros: la mano de obra concentra el 57% del gasto",
+   "text": "",
+   "outlet": "El Conciso",
+   "date": "2025-12-22",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOHpxOHo2WDhMdjhpVTliQ1A5cTZ4RnljRXV6WWNtbmtkdWY2WGtYX2MycVVWR0k0X182akdTdkFQVmVRb2FhdmZkWW9HV1VHWHRwS09UWjF0SUlXX180U0hBdUlaWVBzMGh6ZXo0Y2dvNmo3c25CMXhScnJTeFZJNGJfWGtoc1BZLVpoaklIYTFabzF3MjBZ0gGcAUFVX3lxTE04STNwOTN4SG1qUkpuOTNxTWxIMi1KSDlVeVluYWdRYUR6TU5teGUtQXhseUpBN21OUkV1MFhER015azl3VUd1bE9FdWtoUkZpSjN0Y3VJd3FGaVo3bTY2NmtSZlZ4d3daUHM1SjVfdWhoaVlLRWg1dzdnbFB6dThVVTV4WGJqU0JwNk90ZG5sZkZsUXkzd1RzS0NmaQ?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Antonio Cabrera, agricultor: “Con la fresa gano 55 euros al día, que son como unos 1.200 euros al mes, y solo trabajamos como máximo 5 meses al año”",
+   "text": "",
+   "outlet": "Noticias Trabajo",
+   "date": "2026-01-12",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQc1JzRnNKeXJxNFlrU1hjRzBFSjVjNVYwdGFNSms2QXFyZnFZZV93U0RsTXhkZ2VmaVJOT1JIU2dQcHE5TUZvMnowOFktY19QNXB0ekdpQVo2TmgxeVQwUDJqZVFtSEhqVktyRk9tZ3FEQ2dJMVpLdl9xZXYtUmtLaVdEVGJseXFSUWxfSzNyNTZyYXFIcVBHaUd3cFdBTUtPRnRyQmN5LUJ6bjdYQ1JQaEhhQk84dHUtcklhbzZhR3hmSEpISEdmR1A1cHJKcEhYZHBDNHBuRVhXZzIwVDByUm9GTldXbXVNOFJwYldDbDNnNjNLQkQzZnprcG1nM2wzdTlGNGZMOVE0U3dHaVpN0gGUAkFVX3lxTE1WNC1WYTB5cXJQdEc3WkRnREdYTUpheFNjbFRVVFZnNmU0SzY1dUk4Nk5NeTdyamhWM1kxbGF0NDdqc1ZqTnJzQmZ0cHYwZFZpOUpBT2NJQ29NR05RaWZtcGZWa0hhMkZhR2NFOUZxN2VhZ2J3QUR0bkJaanZsWlhzMS0xbktmdnFYdHQ5ZDQzMXp0WU4xRG1ZUURtb214Z01CeGtQQm5mSFg4QWhWSGJZQ2pRUkRqQVI2bU03TWhoYTRlUWttZkItUFJJQm9aZF9hb0RDeVZOTFpKSUtpWmkyX3FIMUFvaHh3RllNT09ybEpHSHk2aWxmU2pUM1Ixa1dYVUJZcERaby1zZ2JtaTBKeUItSA?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los productores de fresa de Huelva piden más marroquíes para la recogida de la fruta",
+   "text": "",
+   "outlet": "La Razón",
+   "date": "2025-10-03",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa29YbHF1bHc2cXQwS3NwNzRKM3ZSU3NyTld3RUtvZk1fQ18tZ0FlSnQ3S2xUc0ltcTBpOHlsUHlVdjYyU2NrT3U5SXRDMmJLWV9IeEthbkJadGtyX1ZDd2VIQ2RWb3VScklNYUhQRWlsZXdEUENpclRXZ1k5WVoxcDNjT0N6ZV84X3RBakVlSHlWb0I5TVFjM0M3eDFvOUhRZUxvZlFoaTJaTlg0dUxKcFpkYjRXTGNEWUxmTG1OR1czQ0lyT0tpZGx30gHeAUFVX3lxTE5naHpLdVdCWndGTmlkeXpEUnNEZVlpVG1YWl9iVmM3a0pweUpZbFhQRmpvY1pZQ0R6STl3SFJsWVROczBQMVNhS3NNODlqaFJQVXlxTEhkcDJFcVNGVUVZb0dPeWVGdUp3Y1lXVUFZT2NsX3RETGc3U0VBd0NfWXB5bkZQOFM3Qmp4LVBYR1cyRWprbHdxZ19kOW9udGJuOE15VDF4Q1ZyUTFNNHNHYXdpN1dVN2FiQ08zVXgzeDBfS1BTX1hXaElJamstcEJkUGV3d1RERklHNWVTaFB5UQ?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Fin de campaña de fresa en Andalucía: ¿qué responsabilidades legales deben cumplir los agricultores?",
+   "text": "",
+   "outlet": "Agronews Castilla y León",
+   "date": "2025-06-13",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Qb3pVOWh1OFJvMHV0R016SVlYdWxGdTFEZFhZQk54d1p3NHViNm5ZNlFXaGdVb25wb081NmgyVDFmb1drMUxFRjgzeklybGdWLWhmM0tVbl9MV2YxVmNCajRzQ3Z6NDlwbExnNFFMTWdYOG5T?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La fresa de Aranjuez se enfrenta a temporadas más cortas y la falta de mano de obra",
+   "text": "",
+   "outlet": "Telemadrid",
+   "date": "2025-06-06",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSWZza3VJbGQzZ25tb2VhVXhpQnZmVFdvbWxlbWZfdGt6cjZSODVJd2UwN3ZiMTRuMkZXck9fZU8xMnNYMy1sZ1dYaEE4b0Z4eDVoMU5DSXlHQVJjcTJXYV9vYmwwWUJhZEhCVGRtM1ZpLTFuN2t2OHN4STV2dGpvNk45Z1MtbklpWEJra0VrNlNERWs4SGhIRVhOZnVWV0dKY2tXYUtidlI2YUU2c2lINkUzZkJKa0hxamRTdG1VSVplbG45RURVdldUVVI4TFB0Y0RHazkydFlnSTQ2M3BWcW1vQ2N4SWw4TUt0WWQ1anQwZzVEVGpId0N0bVHSAYICQVVfeXFMUHhPQlBTRVBGTUVjYXNtaVlqOXBlTTUxR1FIejNpVUk1NTBvbmwzSng0WnhHaEMtM3NEY2UyamFtaUJ3bXFPNXROTmxpX0Q2czhFNXdlWDh1VjF5Q2ljT3JQNEFjUUNsX2JIcEJEejZsaHdoTzdrZGVkenFmaFZ6YjVtZVNDUUZmc1V4ZTQ0UkRvSTJUNFdCb1lsLUE0S3hibVZBVXZxeGFSRFpYMnZ5S3A4Mk1sZS1RZTF6RXB0bV9BVjQ4Q2VkWnZpV0RJN3d0cVVEVGliQTJYemJMZXAwc2RLbThCVWNHeVNqLWNmSWpId2xSUVhYdHFXS3Z5VzY4eTJn?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Producción de fresa en riesgo; agricultores pronostican disminución de cosecha",
+   "text": "",
+   "outlet": "El Sol de México",
+   "date": "2024-08-14",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRHNLZXNNWmQxR0ZYSklrMlg5bUdtelpoZ0ZRa1MwSVYtZjByRWE2NHdEdGhFYUZmOV8ybzMtM2hKT0xPcUhsaDhXekJ3akxyRnYxaXp5QTVwOEVwNWljU1NyVGJpZ0EtMjVPN2FROEZpeTRUbUFZcVdpazgxRDFpYnZhbGM1VGdyTi00Ni12M1RnYm1fdVF2Z0k0MEVzNUFlaXRfMVBTV25ONGV2VlFoZEV0OWhSMmx5cnB0U2RMdEgxMm8?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El sector de la fresa de Huelva reclama al Gobierno que autorice más mano de obra de Marruecos y Sudamérica para la próxima campaña",
+   "text": "",
+   "outlet": "Huelva24",
+   "date": "2025-10-02",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVzRwY2tsVm9QRTdjaGRaRlBLWE02N2J4M2hQcFBCbkQ3d0RfRU1od1V6VG9WNVN6T21Remo5TDZXSHV4U2xVVVVrcEJRRWhWYjI0N05zdFdDd0hWZ1R0MXBRRC1fUUtRRmdmM1Jwb2hSQ0xUWVBHWGJ5WHhMZmZmVmE5N2VnUjA3NkRQOUNjQmtxWjlTdGxlQUlVWHhndDVxWGJqdEVvSWxlZlBV?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Rainfall in California is causing a strawberry shortage nationwide",
+   "text": "",
+   "outlet": "Yahoo News UK",
+   "date": "2026-11-13",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTkRoNGR3Q3Bxd1k5bFhjUHhtLXh5RDhyaHU2R2tlU0c1Q0ljaVZyZU5CN3pPSlFnTjlvUEZ4bktaS2R5ZXB0Y1IyS0t0MV82TXpUOE43YVQ2S243U25lTW9VdkFubkZzWVhwakRKZUZYcVR4RUNncXo5ZG1JYmxUU0NaZXVyYnZHYVoyZTJ4SVZYZw?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Britain risks strawberry shortage after floods hit Spain and Morocco",
+   "text": "",
+   "outlet": "The Telegraph",
+   "date": "2026-02-18",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTUN6U3pXX3ZwNm1oN2tCQ18tUmk0VUlOVTdDUTJfeEFGRzF4QXhzZDZ3RkZrRzQzNTNkM0ZkTWlLbFlDdk9ubUVUeHdDR2t4V2Q4TDdxOFR6Q2hSOFVKOW1LdUY1VXRKN3NGOWVVVzRoRUpjMTMyVFNHNy16RGh2a3p5a29kaGlJOEEwY19kN1BoV2dhS0VQd2RwNA?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Healthier Groves and Early Strawberry Promise Fuel Florida Harvest Hopes",
+   "text": "",
+   "outlet": "The Packer",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ3JQQk9ZQ08xYVRHVmtwQnZpaTU1VGxqRXVhSXkwVjdQb1drOHZfMVNMOVVDYVM0TXMyZnZvTjB4MC1GX1dlazJnNDh6MENEVDlsVHBFS0NnVlhlalhvQjNKQjRrZFk5UklWR2lGc2p0a3dpYkc0UVdEUUtya1FtWWYyOGZGWTZIQUQ3VHJFYlU2U2pLSFVaLXJKaEJzQk5oT0NJUDFB?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Proof-of-concept of harvest peak control using a strawberry cultivation emulator with artificial weather chambers",
+   "text": "",
+   "outlet": "Nature",
+   "date": "2026-04-03",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nQ1NJTzdSQWwxSVo1OGhTYnJnbW9PbEs5VzNNdWRueUYzNll1RUVTRm91V1hTS1FjbFhmeWhCVVdyQnJ3RXNOX3NsWVE4SXVQVlJOeGJaUDhyMVJ4UWNJ?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Swiss strawberry harvest set to exceed five-year average",
+   "text": "",
+   "outlet": "Fruitnet",
+   "date": "2026-05-26",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2pWYTgtdkRkczR4cTRDTUdOOWl4ZkkxbTRaLVhLN2NmMXYxdldrWHRJa0dsaTl6Q2tvUnl4ZjRWei0zQWlFTmQyY2ktZk9JWU55ZXNHTUIwYWNfUHhPR09SUVdGOTh4eEZMMTRYRlFqb0FWZGltblF3ZmZNRjVVcl82cDBWWmRHV1lINFI1TE5WQzhuQ3hUazhYVjNSTGlTRlNKVVd1cnlMZw?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Strawberry Season May Be Over, But These 5 Jobs Will Set You Up for a Bigger, Better Harvest Next Year",
+   "text": "",
+   "outlet": "Homes and Gardens",
+   "date": "2026-09-14",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUVpwbDNkRWZKcjExZnFCclZtcnRDWWN5ZV9xRFFlMUUxOUkzdUxNbmM3Q1dpaktJR25zMDJ5M1J6RVh3dWQxSEVpZDh5Sno4WnlHSGQxbUo1bl9GRmhWQU1NS1dwcUdoSi03MzNCdl9Ra0dacDR2YlQ1NENUaG1ET0ROT3BjdHF3UEpEejdMTQ?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çilek Yetiştiriciliğinde Plastik Kullanımı ve Mikroplastik Kirliliği: Üretici Algı ve Tutumları",
+   "text": "Tarımda plastik kullanımının artması, toprak ekosistemlerinde mikroplastik (MP) kirliliği konusunda ciddi endişelere yol açmaktadır. Bu çalışma, Türkiye’nin yoğun örtü altı üretim bölgelerinden biri olan Mersin ili Anamur ve Bozyazı ilçesinde üreticilerin toprak mikroplastik kirliliğine yönelik bilgi, algı ve tutumlarını belirlemek için yürütülmüştür. 2022 yılında 37 çilek ve muz üreticisiyle yüz yüze anketler yapılmıştır. Bulgular, üreticilerin genel çevre bilincinin nispeten yüksek olmasına karşın, mikroplastiklere dair bilgi düzeylerinin oldukça sınırlı olduğunu göstermiştir. Anket sonuçlarına göre üreticilerin %70.3’ünün mikroplastikler hakkında hiçbir fikri olmadığı belirlenmiştir. Buna rağmen, çevresel zararların azaltılmasının gerekliliği konusunda ortak görüşe sahip oldukları, eğitim (%83.8) ve teşviklerin (%70.3) bu konuda etkili araçlar olduğu tespit edilmiştir. Atık plastikler",
+   "outlet": "Ziraat Mühendisliği",
+   "date": "2026",
+   "url": "https://doi.org/10.33724/zm.1817088",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’de Çilek Fidelerinde Karşılaşılan Sorunlar",
+   "text": "Çalışma, Türkiye’de çilek fidelerinde karşılaşılan sorunları ortaya koymak amacıyla ele alınmıştır. Türkiye’de 2015 yılı itibarıyla sertifikalı çilek fidesi miktarı, toplam çilek dikilecek alanlar için gerekli sertifikalı fide miktarının ancak %24’ünü karşılamaktadır. Geri kalan %76’lık kısım üreticinin koldan aldığı fide ile karşılanmaktadır. Üreticilerin koldan elde ettiği fidelerdeki patojen Fusarium spp.’nin bulunma oranı, sertifikalı frigo fidelerdekinin 3-4 katı, patojen Rhizoctonia spp.’nin üreticilerin koldan elde ettiği fidelerdeki bulunma oranı sertifikalı frigo fidelerdekinin 2-4.5 katıdır. Çilek fideliğinde kullanılan methyl bromide alternatifi fumigantlar, toprak kaynaklı fungal patojenler açısından sorunları tam olarak çözememektedir. Ülkemizde halen yürürlükte olan “Çilek Fidesi Üretimi, Sertifikasyonu ve Pazarlaması Yönetmeliği”nin Türkiye’de varlığı tespit edilmiş bazı h",
+   "outlet": "Adnan Menderes Üniversitesi Ziraat Fakültesi Dergisi",
+   "date": "2018",
+   "url": "https://doi.org/10.25308/aduziraat.359955",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Örtüaltı Çilek Üretiminde Zararli Böcek Türleri ve Popülasyon Değişimleri",
+   "text": "Türkiye, çilek üretiminde dünyanın önde gelen ülkelerinden biridir. Antalya ili Türkiye çilek üretiminde üçüncü, örtüaltı çilek üretiminde ise ikinci sırada yer almaktadır. Örtüaltı çilek üretiminde sorun olan zararlı böcek türlerini belirlemek amacıyla ele alınan bu çalışma, Antalya’da 2019-2020 ve 2020-2021 üretim sezonunda yürütülmüştür. Çalışmada, örtüaltı topraksız üretim serasında haftalık olarak bitki örneklemeleri yapılmış ve zararlı takibinde yapışkan tuzaklardan yararlanılmıştır. Çalışma sonucunda örtüaltı çilek üretiminde Crysodeixis chalcites (Esper, 1789), Autographa gamma (Linnaeus, 1758), Spodoptera littoralis (Boisduval, 1833) (Lepidoptera, Noctuidae), Aulacorthum solani (Kaltenbach, 1843) (Hemiptera: Aphididae), Frankliniella occidentalis (Pergande, 1895) ve Thrips tabaci (Lindeman 1889) (Thysanoptera: Thripidae)’nin öne çıkan türler olduğu tespit edilmiştir. Çalışmada C",
+   "outlet": "Türk Tarım ve Doğa Bilimleri Dergisi",
+   "date": "2023",
+   "url": "https://doi.org/10.30910/turkjans.1201603",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bursa ilinde üretilen yaş meyvelerin uluslararası pazarlamasında üretici örgütlerinin rolü",
+   "text": "Bursa ili Türkiye'nin hem tarımsal üretim hem de sanayi üretimi açısından önemli illerinden biridir. Bursa ili genel tarımsal üretiminin yanı sıra meyve üretiminde de önemli bir potansiyele sahiptir. Günümüzde üreticiler üretim sürecinde ve hastalık, zararlı mücadelesi konusunda büyük başarı sağlayabilmektedir. Ancak ürettikleri ürünü pazarlama konusunda yeterli teknik bilgi ve birikime sahip değillerdir. Oysaki üreticinin kendi ürününü pazarlayabilmesi onu doğru teknikler kullanılarak üretebilmesi kadar önemlidir. Ancak özellikle pazarlama konusu günümüzde halen üreticiler tarafından profesyonelce yapılamamaktadır. Araştırma süresince Bursa'da üretilen yaş meyvelerin üretim miktarları değerlendirilmiş ve ortaya üretim çoğunluğuna sahip yedi önemli tür çıkmıştır. Bunlar sırasıyla armut, şeftali, elma, üzüm, kiraz, çilek ve incirdir. Bursa ilindeki toplam meyve üretiminin %80,1'lik kısmın",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2015",
+   "url": "https://openalex.org/W3146090047",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Laktik Asit Bazlı Propolis İlavesinin Taze Çilek Suyunun Raf Ömrüne Etkisi",
+   "text": "Çilek antosiyaninler, karotenoidler, vitaminler, flavonoidler, aroma uçucuları ve fenolik madde içeriği yüksek doğal bir antioksidan ve diğer biyoaktif fitokimyasalları içermektedir. Çilek çabuk bozulan bir meyvedir ve depolama süresince antioksidan kaybı, insan sağlığına olan faydalarını azaltmaktadır. Günümüzde çilek, meyve suyu olarak da çokça tercih edilmekte ancak raf ömrünün kısa olması önemli bir sorun teşkil etmektedir. Meyve suyu işleme teknolojisi ve kullanılan kimyasal maddeler, ürünün besin içeriğine olumsuz etkisi olabilir. Bu çalışmada, çilek suyuna doğal bir koruyucu madde olarak laktik asit bazlı propolis ekstraktı farklı oranlarda (%0, %0.4, %0.7 ve %1) ilave edilmiştir. Çalışmada propolis solüsyonunun koruyucu etkisi 14 güne kadar test edilmiştir. Elde edilen örneklerde pH, toplam aerobik mezofilik bakteri (TMAB), küf-maya, renk, toplam fenolik madde ve duyusal analizle",
+   "outlet": "Tekirdağ Ziraat Fakültesi Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.33462/jotaf.1078584",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Leonardit Uygulamasının Albion ve Sweet Ann Çilek Çeşitlerinde Bitki Gelişimi ve Verime Etkileri",
+   "text": "Bu araştırma 2012-2015 yılları arasında, Çanakkale İli, Merkez İlçesi Çınarlı Köyünde özel üretici bahçesinde yürütülmüştür. Çalışmada çilek yetiştiriciliğinde katı ve sıvı leonardit uygulamasının bitkilerin gelişimine ve verimine etkisini saptamak amaçlanmıştır. Araştırmada Albion ve Sweet Ann çilek çeşitlerinin taze fideleri kullanılmıştır. Dikim öncesi oluşturulan yastıklar damla sulama sistemi kurulduktan sonra delikli siyah malçla (0.03 mm, PE) kaplanmış ve bitki başına 100 g hesabı ile katı leonardit uygulanmıştır. Fidelerin dikiminden (30 x 25 cm üçgen dikim) sonra vegetasyon süresince her sulamada parsel başına 50 cc sıvı leonardit uygulaması yapılmıştır. Kontrol bitkilere dikim öncesi ve sonrası leonardit uygulaması yapılmamıştır. Tesadüf bloklarında bölünmüş parseller deneme deseninde 4 yinelemeli olarak kurulan denemede kenar tesirleri ile birlikte her parselde 100 bitki yer a",
+   "outlet": "Çanakkale Onsekiz Mart University AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W3184331250",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Doğu Akdeniz Bölgesi’nde Sera Alanında Çilek Yaprak Nematodu (Aphelenchoides fragariae) (Nemata: Aphelenchida)’nun Tespiti",
+   "text": "Aphelenchoides fragariae çilek bitkisinin en önemli bir zararlısı ve çilek fidesi üretiminde de en sık karşılaşılan sorunların başında gelmektedir. 2015 yılında Adana’da saksılı çilek satışı için üretim yapan seradan alınan örnekte nematod analizi yapılmıştır. Çilek yaprakları küçük parçalara ayrılarak Geliştirilmiş Baermann huni yöntemine göre nematodlar elde edilmiştir. Elde edilen nematodların dişi ve larvaların morfolojik analizine göre A. fragariae olduğu tespit edilmiştir. Bu nematodun yapraklarda suya batırılmış gibi bir simptom oluşturmuş olduğu gözlenmiştir. Akdeniz Bölgesi’nde açıkta yetişen çilek alanlarında damlama sulama sisteminin kullanılması ve düzenli yağışın olmaması ilgili nematod için ciddi bir sorun teşkil etmemektedir. Ancak, özellikle çatı yüksekliği standartlara uygun olmayan (engin olan) ve havalandırma sisteminin yetersiz olduğu sera alanlarında çilek bitkisinin",
+   "outlet": "Kahramanmaraş Sütçü İmam Üniversitesi Tarım ve Doğa Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.18016/ksutarimdoga.vi.456130",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Malatya İli Kale ve Doğanşehir İlçelerinde Deprem Sonrası Çilek Üretiminin Sosyo-Ekonomik Analizi",
+   "text": "Bu çalışma, Malatya iline bağlı Kale ve Doğanşehir ilçelerinde ekonomik olarak gerçekleştirilen çilek üretiminin, 6 Şubat 2023 tarihinde meydana gelen Kahramanmaraş merkezli depremler sonrasında sosyo-ekonomik analizini yapmayı amaçlamaktadır. Araştırma, çilek üreticilerinden elde edilen birincil veriler ile farklı kaynaklardan sağlanan verilerin değerlendirilmesi yoluyla çilek üretiminin çeşitli yönlerini incelemektedir. Tam sayım yöntemiyle belirlenen işletmeler üzerinde gerçekleştirilen anketler, yüz yüze görüşme yoluyla yapılmış ve 2022-2023 üretim sezonunu kapsayan veriler elde edilmiştir. Araştırma bulgularına göre, işletmelerde toplam üretim maliyetinin 10,864.43 TL/da, değişken maliyetlerin 6,704.26 TL/da, sabit maliyetlerin ise 4,160.17 TL/da olduğu saptanmıştır. Çilek üretim değeri 23,646.81 TL/da, brüt kar 19,486.44 TL/da, mutlak kar 12,782.18 TL/da ve nispi kar ise 2.18 olara",
+   "outlet": "DergiPark",
+   "date": "2024",
+   "url": "https://openalex.org/W4405918977",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Hasat Öncesi Farklı Uçucu Yağ Uygulamalarının ‘Rubygem’ Çilek Çeşidinin Muhafazası Üzerine Etkileri",
+   "text": "Bahçe ürünlerinde hasat sonrası kayıpların önlenmesinde bitkisel uçucu yağların da içerisinde yer aldığı kimyasallara alternatif uygulamalar giderek popüler hale gelmektedir. Bu çalışmada, hasattan önce uygulanan okaliptüs (Eucalyptus camaldulensis Dehnh), kekik (Origanum onites L.) ve kayısı çekirdeği (Prunus armeniaca L.) yağlarının (2 mL L-1) ‘Rubygem’ çilek çeşidi meyvelerinin muhafaza süresi ve kalitesi üzerine etkileri incelenmiştir. Hasattan 3 gün önce uygulama yapılan çilekler 0ºC sıcaklık ve %90-95 oransal nemde 10 gün süreyle depolanmıştır. Ayrıca, meyvelerin manav koşullarındaki dayanma durumlarının belirlenmesi için 20±2°C sıcaklık ve %60±5 oransal nemde 3 gün süreyle bekletilmiştir. Soğukta muhafaza sırasında kayısı çekirdeği ve okaliptüs yağları ağırlık kabını engellemede etkili bulunurken, manav koşullarında ise kayısı çekirdeği yağı daha başarılı bulunmuştur. Meyve sertli",
+   "outlet": "ÇOMÜ Ziraat Fakültesi Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.33202/comuagri.1019597",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "MODİFİYE ATMOSFERDE PAKETLENEN SWEET CHARLİE VE CAMAROSA ÇİLEK ÇEŞİTLERİNİN SOĞUKTA MUHAFAZA VE RAF ÖMÜRLERİNİN BELİRLENMESİ",
+   "text": "Denemede materyal olarak Sweet Charlie ve Camarosa çeşitleri kullanılmıştır. Meyveler daha sonra tüketici ambalajı olarak kullanılan 250 g’lık köpük tabaklara yerleştirilmiş ve 12.5, 14 ve 16 ? kalınlığında polivinil klorit (PVC) modifiye atmosferde paketleme (MAP) filmleri ısı ile paketleme makinesi kullanılarak sarılmıştır. Meyveler 0? sıcaklık ve %90?95 ve oransal nem ve 6? sıcaklık ve %75?80 oransal nem koşullarında 15 gün tutulmuştur. Soğukta muhafaza ve raf ömrü koşullarında bekletme sırasında 0, 3, 6, 9, 12 ve 15. günlerde kalite analizleri yapılmıştır. Elde edilen bulgulara göre, tüm uygulamalarda muhafaza süresi arttıkça ağırlık kayıpları artarken, meyve eti sertliği azalmıştır. MAP uygulamalarında 6? sıcaklıkta 15 gün bekletilen her iki çeşidin meyvelerinin tamamı çürümüştür. 0 ve 6?’de depolama sırasında 16 ? kalınlığındaki PVC MAP filmleriyle sarılan meyvelerde en düşük ağırl",
+   "outlet": "Malatya Turgut Özal University Institutional Repository",
+   "date": "2019",
+   "url": "https://openalex.org/W7216713403",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Silifke çilek alanlarında fungal sorunların saptanması ve botrytis cinerea izolatlarının bazı fungisitlere duyarlılığının belirlenmesi",
+   "text": "Mersin ilinin Silifke ilçesinde 2019 yılında gerçekleştirilen bu çalışmada, hasat döneminde çilek alanlarında sorun olan fungal patojenler ve Botrytis cinerea izolatlarının bazı fungisitlere in vitro'da duyarlılıkları belirlenmeye çalışılmıştır. 1 ve 2 yaşındaki çilek bitkilerinin bulunduğu tarla ve sera alanlarında sorun olan fungal patojenler, patojenlerin hastalık oranları ve kuru bitki oranları belirlenmiştir. Farklı üretim alanlarından toplanan 20 Botrytis cinerea izolatı fluazinam, imazalil, fenhexamid, cyprodinil+fludioxonil ve pyrimethanil etkili maddelerini içeren fungisitlere in vitro'da duyarlılıkları açısından testlenmiştir. Çalışma alanlarında belirlenen örnekleme noktalarında Botrytis cinerea (kurşuni küf), Mycosphaerella fragariae (yaprak leke hastalığı) ve Sphaerotheca macularis (külleme) etmenleri yaygın olarak belirlenmiştir. Çilek üretim alanlarında kök çürüklüğü göste",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7241909993",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Farklı kökenli pestisitlerin Konya ili derbent ilçesi çilek üretim alanında bulunan emici zararlı türlerinin popülasyonları üzerine etkileri",
+   "text": "Bu çalışmada, farklı kökenli pestisitlerin kabarla çilek çeşidi üzerinde Frankliniella occidentalis Pergande, (Thysanoptera: Thripidae) Tetranychus urticae Koch, (Aracnida: Acari) Chaetosiphon fragaefolii (Pentatrichopus) Cockerell (Hemiptera: Aphididae)'in popülasyon seviyelerine etkisi araştırılmış ve ayrıca, farklı pestisit uygulamalarının kâr, verim ve maliyet analizleri de gerçekleştirilmiştir. Araştırma 2016 ve 2017 yılları arasında, Konya'nın Derbent ilçesinde 1 da alanda yürütülmüştür. Tesadüf blokları deneme desenine göre dizayn edilen çalışmada, haftalık olarak gerçekleştirilen çiçek yaprak ve meyve örneklemeleriyle zararlı türlerin ekonomik zarar eşiklerini geçip geçmedikleri belirlenmiş ve buna göre pestisit uygulamaları gerçekleştirilmiştir. Muameleler çevre dostu (K+) (Lecanicillium lecani, Azadiracthin, Paecilomyces fumosoroseus), konvansiyonel preparatlardan (K-) (Deltame",
+   "outlet": "Isparta University of Applied Sciences - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7238628997",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Google earth ortamında farklı makine öğrenme algoritmaları ve bitki örtüsü indeksleri kullanılarak çilek tarlası tespitinin doğruluk analizi",
+   "text": "Bu çalışmada, ticari çilek (Fragaria × ananassa) ekiminin yoğun olduğu Manisa ili Köprübaşı ilçesinde, ekili çilek tarlalarının uzaktan algılama (UA) teknikleri ile tespitinde optimum yöntemin belirlenmesi amaçlanmıştır. Bu amaçla, çeşitli makine öğrenme (MÖ) algoritmaları, spektral bantlar ve bitki indekslerinin kullanımıyla en iyi sonuçları sağlayacak senaryolar araştırılmıştır. Ayrıca, bölgenin arazi örtüsü ve kullanımı dikkate alınarak ormanlar, boş araziler, çilek tarlaları, su yüzeyleri, diğer tarım alanları ve şehir alanları olmak üzere altı sınıf belirlenmiştir. Bu sınıflar, Google Earth Engine (GEE) platformunda Sentinel-2 görüntüleri kullanılarak sınıflandırılmıştır. Sınıflandırma için, Rastgele Orman (RO), Destek Vektör Makineleri (DVM), Sınıflandırma ve Regresyon Ağaçları (CART) ve Naïve Bayes (NAIV) algoritmaları kullanılmıştır. Sınıflandırma amaçlı kullanılan geleneksel ban",
+   "outlet": "Yildiz Technical University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7239912543",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çilek Üretim Alanlarından İzole Edilen Trichoderma İzolatlarının Çilekte (cv. Rubygem) Macrophomina phaseolina ’ya Karşı Etkinliğinin Değerlendirilmesi",
+   "text": "Bu çalışma, Aydın ili çilek üretim alanlarından toprağın 5-20 cm derinliğinden alınan toprak örneklerinden izole edilen 10 adet Trichoderma izolatın çilekte sorun olan Macrophomina phaseolina’ya karşı etkililiğinin belirlenmesi amacıyla yürütülmüştür. Trichoderma spp. ile yürütülen ikili kültür çalışmalarında %25.9-59.1 oranında M. phaseolina’nın miselyal gelişimi sınırladığı belirlenmiştir. Tüm izolatlarda hiperparazitizim görülmüştür. Ayrıca ilk kez bu çalışmada Trichoderma izolatlarının oluşturduğu uçucu bileşiklerin patojenin oluşturduğu mikrosklerot miktarını önemli derecede azalttığı tespit edilmiştir. Saksı çalışmaları ise Trichoderma spp.’nin M. phaseolina’ya etkisini ortaya koymak amacıyla antagonist ve patojenin aynı anda (Tr+Mp), antagonist inokulasyonundan 15 gün sonra patojenin uygulanması [Tr+Mp(15)] şeklinde yapılmıştır. Mikrosklerot inokulasyonu 50 ml 1.6x103sklerot/g, Tr",
+   "outlet": "Adnan Menderes Üniversitesi Ziraat Fakültesi Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.25308/aduziraat.619308",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Örtüaltı çilek yetiştiriciliğinde farklı renkteki plastik malç ve kısıntılı sulama uygulamalarının verim ve kalite parametreleri üzerine olan etkilerinin belirlenmesi",
+   "text": "Son yıllarda küresel olarak ciddi bir tehdit oluşturan iklim değişikliğinin en önemli etkilerinden birisi de kuraklık sorunudur. Kuraklığın bitkisel üretim üzerinde verim ve kalite düşüklüğü gibi önemli etkileri günden güne artmaktadır. Üretim ve tüketim değerleri sürekli olarak artan çilek bitkisinin yetiştiriciliği de yaşanan olumsuz iklim koşullarından etkilenmektedir. Kurak ve yarı kurak bölgeler için verim kayıpları yaşamadan sulama yapmak için önlem alınacak çalışmalar yapılmalıdır. Araştırma 2021-2022 yıllarında Akdeniz Üniversitesi Ziraat Fakültesi Araştırma ve Uygulama Alanı'nda yer alan cam serada yürütülmüştür. Çalışmada farklı renkteki plastik malç uygulamalarının (kahverengi, yeşil, kırmızı, sarı, mavi ve siyah) ve farklı sulama muamelelerinin; (%100 Tam Sulama, %80 Kısıntılı Sulama, %60 Kısıntılı Sulama) örtüaltı çilek yetiştiriciliğinde bitkilerin vejetatif gelişiminin yan",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7241016740",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kiraz ve Kayısı Ağacı Reçinelerinden Elde Edilen Yenilebilir Filmlerin Çilek (Fragaria ananassa) ve Yenidünya (Eriobotrya japonica) Meyvelerinin Kaplanmasında Kullanımları",
+   "text": "Bu çalışmada kiraz ve kayısı ağaçlarından sızan reçineler yenilebilir kaplama materyali olarak kullanıldı. Reçinelerin yenilebilir kaplama olarak uygun olup olmadıkları bazı kimyasal özellikleriyle incelendi. Karbon, hidrojen, azot ve kükürt yüzdeleri elementel analiz ile belirlendi. Yapılan analizler sonucunda her iki reçinenin de fenolik madde bakımından zengin olduğu bulundu ve antioksidan kapasitelerinin yüksek olduğu tespit edildi. Termal analizlerle reçinelerden elde edilen filmlerin ısıya karşı davranışları ve ağırlık kayıpları belirlendi. Bu analizlere göre, filmlerin 400Â°C‘ye kadar ısıya dayanıklı oldukları bulundu. Filmlerin SEM ile elde edilen yüzey görüntülerinin homojen ve düzgün bir yapıda oldukları görüldü. Daha sonra, reçinelerden elde edilen film çözeltileriyle çilek ve yenidünya meyveleri kaplandı. 4±1Â°C‘de buzdolabında muhafaza edilen kaplamalı/kaplamasız meyveler; r",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2018",
+   "url": "https://doi.org/10.24925/turjaf.v6i5.561-569.1768",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Farklı renklerde malç ve sulama düzeylerinin rubygem çilek çeşidinde verim, morfo-fizyolojik ve biyokimyasal özellikler üzerine etkileri ile uygulamaların ekonomik analizi",
+   "text": "Bu tez çalışması, iki farklı sulama seviyesi (IR100 ve IR50) ile birlikte farklı renkte malç uygulamaları (gri, siyah, mavi, kırmızı, sarı, yeşil, pembe, kahverengi) kullanılarak, Rubygem çilek türü üzerinde İspanyol tipi yüksek tüneller altında 2022-2023 yetiştiricilik dönemlerinde yürütülmüştür. Çalışma sonucunda, IR100 (593 mm) sulama seviyesinde mavi malç (ortalama, %32.26) altında toprak nemi dönem boyunca en yüksek seviyede tutulmuş olup sırası ile kırmızı (%32.08), yeşil (%31.41), kahverengi (%31.37), gri (%30.35), pembe (%30.33), siyah (%29.54) ve sarı (%29.22) uygulamaları gelmektedir. IR50 (355 mm) sulama rejiminde ise en fazla toprak su içeriğinin sırasıyla kahverengi (%28.46), mavi (%25.38), kırmızı (%24.9), yeşil (%24.24), gri (%23.91), pembe (%23.22), siyah (%22.63) ve sarı (%20.18) olarak gözlemlenmiştir. Verimle ilgili tüm parametreler su stresinden olumsuz etkilenmiştir.",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7241007087",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "ELAZIĞ İLİNİN TARIMSAL ÜRETİM POTANSİYELİ VE SORUNLARI",
+   "text": "Elazığ İli, Doğu Anadolu Bölgesinin güneybatısında, YukarıFırat Bölümü olarak adlandırılan alan içerisinde yeralmaktadır. Toplam 286 bin ha tarım alanının %55.4’ü tarımsalüretimde kullanılmaktadır. Kullanılan 158 bin haalanın %66’sında sulu, geri kalanında kuru tarım yapılmaktadır. Toplam tarım alanının %12.1’i I. sınıf, %20.3’ü II.sınıf arazi vasfındadır. Tarım alanı içerisinde tarla bitkileriyetiştiriciliği %81.5, bahçe bitkileri %18.5 paya sahiptir. Buğday ve arpa, yoğun yetiştiricilik yapılan tarla bitkileridir. Tarla bitkileri ekim alanı bakımından buğday %41.4,arpa %39.1 paya sahiptir. Yılda yaklaşık 114 bin ton buğday,115 bin ton arpa üretimi yapılmaktadır. Şeker pancarı,mısır ve mürdümük, yetiştiriciliği yapılan diğer tarla bitkileridir. İlin en önemli tarımsal ürünlerinden biri de kayısıdır.29.3 bin ha’lık bahçe bitkileri ekim alanının %28.3’ündeyapılan yetiştiricilikte yıllık 3",
+   "outlet": "Ziraat Mühendisliği",
+   "date": "2016",
+   "url": "https://openalex.org/W2940418144",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Molecular diagnosis of several fungi causing disease in berry fruits",
+   "text": "Üzümsü meyve yetiştiriciliğinin önemli sorunlarından birisi de fungal hastalıklardır. Fungus hastalıklarından dolayı üzümsü meyvelerde önemli verim kayıpları yaşanmaktadır. Bu çalışmada, Doğu Karadeniz Bölgesi ve Kahramanmaraş ilindeki yabani üzümsü meyve bitkileri (çilek, ahududu, böğürtlen, maviyemiş, mürver) ve Akdeniz Bölgesi çilek yetiştiriciliği yapılan alanlardan toplanan çilek bitkileri ile PCR ve DNA dizi analizleri gibi moleküler tanı teknikleri kullanılarak fungal türler belirlenmiştir. Funguslar, PDA besi ortamında geliştirildikten sonra DNA'ları izole edilmiştir. Multi-lokus sekans tiplendirme yöntemi ile ITS ve LSU gen bölgeleri PCR ile çoğaltılmış ve elde edilen DNA dizilerinden fungal türler tespit edilmiştir. BLAST analizlerine göre, izole edilen fungusların Boeremia exigua, Colletotrichum gloeosporioides, Epicoccum nigrum, Didymella glomerata, Preussia minima, Peyronell",
+   "outlet": "Niğde Üniversitesi Açık Erişim Sistemi",
+   "date": "2019",
+   "url": "https://openalex.org/W7219445635",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Utilidades y limitaciones del indicador Huella de Agua de Riego aplicado al cultivo de fresa en el entorno del Parque Nacional Doñana",
+   "text": "Premio extraordinario de Trabajo Fin de Máster curso 2015-2016. Tecnología del Agua en Ingeniería Civil",
+   "outlet": "Universidad de Córdoba Insitutional Repository (Universidad de Córdoba)",
+   "date": "2018",
+   "url": "https://openalex.org/W2783789446",
+   "countries": [
+    "AR",
+    "CO",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Efecto de elementos traza en la digestión anaerobia del residuo de fresa",
+   "text": "La deficiencia de elementos traza en los microorganismos que realizan tratamientos biológicos de aguas residuales es más común de lo que se podría esperar. En el presente trabajo, se ha estudiado si existe una deficiencia de elementos traza en la digestión anaerobia de extrusionado de fresa residual en régimen discontinuo. Es importante comprender los requisitos específicos de elementos traza en los microorganismos anaerobios con el objetivo de añadir sólo los elementos traza que pudiesen ser necesarios para mejorar el rendimiento de degradación del sustrato y su conversión a metano, así como reducir los costes operativos de esta adición de elementos traza. El objetivo de este trabajo fue evaluar la adición de seis metales esenciales (Co, Ni, Fe, Cu, Mn y Zn) para mejorar el rendimiento de la producción de metano en la digestión anaerobia de extrusionado de fresa residual. La evaluación ",
+   "outlet": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+   "date": "2019",
+   "url": "https://openalex.org/W3044616725",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "EL RIEGO DE PRECISIÓN EN EL CULTIVO DE FRESA EN LA PROVINCIA DE HUELVA",
+   "text": "1.- Introducción. Objetivo del trabajo España es el principal productor de fresa ( Fragaria x ananassa ) fresca de Europa y el segundo del mundo, detrás de Estados Unidos, con una producción cercana a las 300000 t/año. De esta producción, el 95% se sitúa en la provincia de Huelva, que se ha convertido en la mayor concentración productora de fresas del mundo. Por una parte, el cultivo de fresa es el cultivo con mayor repercusión económica y social en la zona, y por otra parte, la zona donde se desarrolla el cultivo, el entorno del Parque Nacional de Doñana, es una de las zonas de mayor sensibilidad ambiental de Europa, siendo el agua el elemento que vincula los ecosistemas (marismas, lagunas) y de la economía (fresas, arrozales). La relación del agua con el territorio genera importantes tensiones y problemas ambientales, especialmente en épocas de escasez del recurso, y cualquier activida",
+   "outlet": "Congreso Nacional de Riegos",
+   "date": "2015",
+   "url": "https://doi.org/10.4995/cnriegos.2015.1462",
+   "countries": [
+    "CO",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Hacia el riego de precisión en el cultivo de fresa en el entorno de Doñana",
+   "text": "España es el principal productor de fresa (Fragaria x ananassa) fresca de Europa, con una producción cercana a las 300.000 t/año. Esta producción se concentra en la provincia de Huelva, destinándose el 95% de la misma a mercados internacionales cada vez más exigentes con las condiciones y técnicas de producción, que deben ir orientadas a un uso eficiente de los recursos empleados y a minimizar el impacto ambiental derivado de dicha actividad. El cultivo intensivo de fresa, que se desarrolla en macrotúneles de plástico sobre lomos acolchados, demanda volúmenes importantes de agua para satisfacer las necesidades hídricas del cultivo así como para labores de preparación del suelo o alomado y riego de apoyo en la fase de plantación. El carácter intensivo del cultivo ha suscitado críticas medioambientales en torno al uso del agua y la gestión que se realiza de ésta, que se han acentuado en pa",
+   "outlet": "Universidad de Córdoba Insitutional Repository (Universidad de Córdoba)",
+   "date": "2015",
+   "url": "https://openalex.org/W1532217482",
+   "countries": [
+    "CO",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "SOFTWARE PARA LA PROGRAMACIÓN DE UN RIEGO DE PRECISIÓN EN EL CULTIVO DE LA FRESA",
+   "text": "1- Introducción La escasez de agua y la creciente preocupación sobre el impacto que el uso excesivo de esta agua puede ocasionar en el medio ambiente hace que la agricultura de regadío se encuentre amenazada. En un escenario de menor disponibilidad de agua, aumento de la frecuencia de las sequías y las incertidumbres asociadas al cambio climático, el sector del riego en Europa tiene que aumentar la productividad del agua mediante una mejora de la eficiencia en el uso de la misma. La producción de fresas es un buen ejemplo de cultivo intensivo de regadío que está muy demandado por los mercados europeos tanto para consumo en fresco como para industria. La mayor concentración de la producción de fresas en Europa y la segunda en el mundo se encuentra en Huelva (Sureste de España). Más del 90% de la producción es destinada a mercados internacionales que demandan fresas de alta calidad, produc",
+   "outlet": "Congreso Nacional de Riegos",
+   "date": "2015",
+   "url": "https://doi.org/10.4995/cnriegos.2015.1452",
+   "countries": [
+    "CO",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Revalorización de excedentes de fresa. Biotransformación de su contenido en glucosa a ácido glucónico mediante gluconobacter japonicus",
+   "text": "La generación de excedentes y residuos agroindustriales es un problema muy habitual en países desarrollados. La problemática se agrava si nos referimos, por ejemplo, al caso de excedentes de productos perecederos. Entre los principales aspectos negativos que se podrían citar, cabe destacar la utilización no sostenible que se hace de recursos naturales, afectando de modo muy negativo a nuestra capacidad de garantizar las producciones futuras. Dependiendo de la zona geográfica, se pueden encontrar múltiples ejemplos; en España, son especialmente importantes los excedentes de frutas y verduras, y una fruta que destaca en este contexto, por su carácter perecedero y niveles de producción, es la fresa. La producción española se concentra en Andalucía, donde el cultivo de la fresa se ha consolidado como sector estratégico y motor de desarrollo económico en la zona de Huelva. No obstante, el det",
+   "outlet": "Universidad de Córdoba Insitutional Repository (Universidad de Córdoba)",
+   "date": "2016",
+   "url": "https://openalex.org/W2559843740",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "DISEÑO DEL PULSO ÓPTIMO DE RIEGO EN EL CULTIVO DE FRESA CON EL MODELO NUMÉRICO HYDRUS 2D",
+   "text": "1- Introducción. Objetivo del trabajo. El riego por goteo está considerado como uno de los sistemas de riego más eficiente dado que permite tener un mayor control sobre las aplicaciones de agua, fertilizantes y pesticidas. El conocimiento del perímetro de bulbo húmedo que genera es crítico para manejar el sistema de riego por goteo de manera eficiente (Samadianfard, et al ., 2012). Los modelos numéricos de simulación son una herramienta útil para analizar la evolución del bulbo húmedo durante el riego a fin de explorar estrategias de manejo del riego por goteo que determinen el tiempo de riego y optimicen la eficiencia del uso del agua. HYDRUS 2D (Šimůnek et al , 1999) es un modelo que permite simular el movimiento del agua, temperatura y solutos en dos dimensiones en un suelo no saturado. La precisión del modelo para simular el movimiento del agua en el suelo ha sido puesta de manifiest",
+   "outlet": "Congreso Nacional de Riegos",
+   "date": "2015",
+   "url": "https://doi.org/10.4995/cnriegos.2015.1472",
+   "countries": [
+    "CO",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "OPTIMIZACION DE LA FERTIRRIGACION DE LA FRESA EN LA PROVINCIA DE HUELVA. EFICIENCIA EN EL USO DEL ABONADO",
+   "text": "1- Introducción y Objetivos En el cultivo protegido de la fresa está muy extendido el control de los parámetros climáticos y de humedad del suelo. Sin embargo, los sistemas para el control de la nutrición han tenido menor grado de desarrollo. La fresa, en gran parte de la provincia de Huelva, se cultiva en suelos arenosos, con escaso poder de retención de agua y nutrientes, y con agua de riego que tampoco aporta nutrientes. Se riega con alta frecuencia y, en cierto modo, se puede considerar como un cultivo hidropónico en suelo. Por todo ello, la tendencia en la zona es abonar por concentración de nutrientes equilibrados en el agua de riego. En colaboración con el IFAPA, que realiza estudios sobre las necesidades de riego del cultivo, Gat Fertiliquidos, empresa fabricante de fertilizantes líquidos, estudia su fertilización, para poder ayudar a los agricultores a fertirrigar de forma más e",
+   "outlet": "Congreso Nacional de Riegos",
+   "date": "2015",
+   "url": "https://doi.org/10.4995/cnriegos.2015.1437",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación del impacto de tratamientos foliares con microalgas en la productividad y calidad de frutos de fresa",
+   "text": "Trabajo de Máster Universitario en Tecnología Ambiental (2023/24). Director: Dr. Pedro Palencia García. La búsqueda de prácticas agrícolas sostenibles ha impulsado el interés en las microalgas las cuales muestran un potencial significativo para mejorar tanto el rendimiento como la calidad de diversos cultivos, lo que las convierte en una alternativa atractiva para los agricultores que buscan métodos más ecológicos y eficientes. En este contexto, el presente trabajo tiene como objetivo evaluar cómo los tratamientos foliares con microalgas afectan el rendimiento y la calidad de los frutos de fresa (Fragaria x ananassa). Particularmente, se analizan dos tratamientos para determinar su impacto en el rendimiento de las plantas y en la calidad de los frutos obtenidos. Se midieron diversos parámetros de calidad y productividad de las fresas. Los datos se analizaron usando ANOVA para identificar",
+   "outlet": "Repositorio Abierto (Universidad Internacional de Andalucía)",
+   "date": "2024",
+   "url": "https://openalex.org/W7127249480",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estudio preliminar de la optimización de consumo nutricional en el cultivo de la fresa en Tenerife.",
+   "text": "El cultivo de la fresa en Tenerife enfrenta desafíos como la competencia, la escasez de agua y la degradación del suelo. En respuesta a estos problemas, este estudio busca identificar las necesidades nutricionales del cultivo y la eficiencia en el uso de agua y proponer estrategias para optimizar su uso. Esta experiencia fue realizada en una parcela en Güímar, Tenerife, perteneciente a la empresa IZAÑA SAT. El sustrato empleado fue fibra de coco y el cultivo se realizó en mesas de cultivo en invernadero de malla. El cultivar empleado fue “Portola”. Cada saco de sustrato contenía 12 plantas y la densidad de plantación era de 16 plantas/m2. En esta explotación, el agua de drenaje es recogida y reciclada en otros cultivos con menores exigencias. Para la experiencia se colocaron tres estaciones de drenaje, que consistían en una caja debajo de un saco de cultivo conectada a una garrafa para m",
+   "outlet": "RIULL (Universidad de La Laguna)",
+   "date": "2024",
+   "url": "https://openalex.org/W7225493472",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estrategias sostenibles para el control de hongos fitopatógenos vasculares en fresa y lechuga: desinfestación anaeróbica y enmiendas supresivas",
+   "text": "Desde la entrada en vigor de la nueva normativa europea, donde se impusieron severas restricciones para el uso de los principales fumigantes químicos, se hizo primordial la búsqueda de nuevas alternativas al uso de estos. La desinfestación anaeróbica de suelo (DAS) y el uso de enmiendas supresivas se plantean como opciones al haber demostrado su eficacia contra un gran número de enfermedades de suelo de cultivos hortícolas. En la presente tesis doctoral se optimizaron estas técnicas para su futuro uso en cultivos de gran relevancia económica para España, como el cultivo de la fresa y el de la lechuga. En el capítulo 2 de esta tesis doctoral se optimizó el uso de residuos (tiempo en anaerobiosis y dosis de enmienda) cercanas a la zona fresera de Huelva como enmiendas para la DAS en el cultivo de la fresa contra la fusariosis vascular y la verticilosis. Las enmiendas propuestas fueron el s",
+   "outlet": "Deposito de Investigacion Universidad de Sevilla (University of Seville)",
+   "date": "2025",
+   "url": "https://openalex.org/W7198471094",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Caracterización de indicadores de la calidad del fruto en líneas de fresa transgénicas con genes silenciados que codifican para enzimas pectinolíticas",
+   "text": "Se han evaluado algunos indicadores de calidad del fruto en líneas transgénicas de fresa con los genes de poligalacturonasa FaPG1 (líneas PG) o pectato liasa FaplC (líneas APEL) silenciados. Se analizaron dos líneas independientes por genotipo transgénico. No se observaron diferencias en el contenido de sólidos solubles entre las líneas transgénicas y el control. De igual forma, la acidez total y el pH fueron similares en las líneas PG29, APEL21 y el control; sin embargo, la acidez de los frutos de las líneas PG62 y APEL39 fue superior al control. Los parámetros de color L*, a* y b* fueron similares en todos los genotipos; sin embargo, el contenido en antocianos fue menor en la línea APEL21. Los valores más altos de firmeza de fruto, estimada mediante un ensayo de extrusión, se observaron en las dos líneas transgénicas PG y en la línea APEL39. En cuanto a las pérdidas por goteo (drip los",
+   "outlet": "Revista Colombiana de Biotecnología",
+   "date": "2018",
+   "url": "https://doi.org/10.15446/rev.colomb.biote.v20n1.73673",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Strawberry Production Problems and Management",
+   "text": "Soil pathogens cause economic yield losses in strawberry production areas. At the same time, Strawberry leaf nematode causes loss of yield and quality. Fumigant applications should be done by solarization against soil pathogens. Seedlings not smeared with strawberry leaf nematode should be used. Leaf wetness and moisture should be reduced to prevent the proliferation of strawberry leaf nematodes. According to the climate in which the producers are located, they have to struggle integratedly to grow the plant healthy. . Integrated struggle should be done to increase the yield and quality in the strawberry fields.",
+   "outlet": "Modern Concepts & Developments in Agronomy",
+   "date": "2020",
+   "url": "https://doi.org/10.31031/mcda.2020.05.000624",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Current Challenges of Strawberry Production in Spain",
+   "text": "Strawberry production in Spain is especially exposed to hotter summers and warmer autumns as part of climate change. In addition, most strawberry crop areas share water resources at the basin level with Guadalquivir marshes, a wetland of international importance, including the Doñana National Park, which is also threatened by a long drought period and the extensive use of its resources. Additionally, stricter regulations and consumer demands for eco-friendly and high-quality products are additional challenges for the sector. This scenario entails a serious risk for the future of strawberry production in the region and claims for the obtention of new varieties more resistant to abiotic stress, including extreme temperatures and water deficit. In response to this, current breeding programmes are pursuing “rustic” varieties defined by greater resilience to abiotic stress in general and less",
+   "outlet": "Food science and nutrition",
+   "date": "2025",
+   "url": "https://doi.org/10.5772/intechopen.1010743",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The shallow domestication bottleneck of strawberry: recovering secondary metabolite-based defenses from wild Fragaria species",
+   "text": "Strawberry (Fragaria x ananassa) domestication bottleneck is unique among major fruit crops with a domestication history of merely ~300 years. Unlike wheat, apple, or tomato, whose domestication spans millennia, this shallow bottleneck allows quantification and recovery of the metabolic diversity eroded during selection. The selection for commercial traits, such as color and dimension, inadvertently compromised plant resistance to biotic stresses by reducing key secondary metabolites involved in the defense mechanism. Since the last comprehensive survey of strawberry metabolome, new analytical platforms have substantially expanded the known chemical space of Fragaria. This review examines current multi-omics approaches, now aided by the availability of high-quality reference genomes for multiple Fragaria species, that enable in-depth characterization of the volatilome by GC-MS, integrati",
+   "outlet": "Frontiers in Plant Science",
+   "date": "2026",
+   "url": "https://doi.org/10.3389/fpls.2026.1875182",
+   "countries": [
+    "ES",
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Hybrid differential evolutionary strawberry algorithm for real-parameter optimization problems",
+   "text": "Evolutionary algorithms (EAs) is a family of population-based nature optimization methods. In contrast to classical optimization techniques, EAs provide a set of approximated solutions for different test suites of optimization and real-world problems in single simulation. In the last few years, hybrid EAs have received much attention by utilizing the valuable aspects of different nature of search strategies. Hybrid EAs are quite efficient in handling various optimization and search problems having had high complexity, noisy environment, imprecision, uncertainty and vagueness. In this article, a hybrid differential evolutionary strawberry algorithm (HDEA) is suggested to utilize the propagating behavior of the strawberry plant and perturbation process of differential evolution (DE) algorithm in order to evolve their population set of solutions. The proposed algorithm employs DE as a subst",
+   "outlet": "Communication in Statistics- Theory and Methods",
+   "date": "2020",
+   "url": "https://doi.org/10.1080/03610926.2020.1783559",
+   "countries": [
+    "PK",
+    "QA",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of Biofilm Treatment on Quality Losses and Biochemical Properties of Strawberries During Cold Storage",
+   "text": "",
+   "outlet": "Applied Fruit Science",
+   "date": "2026",
+   "url": "https://doi.org/10.1007/s10341-026-01964-4",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Consumptive water use and irrigation performance of strawberries",
+   "text": "",
+   "outlet": "Agricultural Water Management",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.agwat.2016.02.011",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A Deployment-Oriented Tiny Machine Learning Framework for Strawberry Ripeness Classification Under Limited Data and Resource Constraints",
+   "text": "",
+   "outlet": "Applied Fruit Science",
+   "date": "2026",
+   "url": "https://doi.org/10.1007/s10341-026-01839-8",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Elucidating the role of polygalacturonase genes in strawberry fruit softening",
+   "text": "To disentangle the role of polygalacturonase (PG) genes in strawberry softening, the two PG genes most expressed in ripe receptacles, FaPG1 and FaPG2, were down-regulated. Transgenic ripe fruits were firmer than those of the wild type when PG genes were silenced individually. Simultaneous silencing of both PG genes by transgene stacking did not result in an additional increase in firmness. Cell walls from ripe fruits were characterized by a carbohydrate microarray. Higher signals of homogalacturonan and rhamnogalacturonan I pectin epitopes in polysaccharide fractions tightly bound to the cell wall were observed in the transgenic genotypes, suggesting a lower pectin solubilization. At the transcriptomic level, the suppression of FaPG1 or FaPG2 alone induced few transcriptomic changes in the ripe receptacle, but the amount of differentially expressed genes increased notably when both genes",
+   "outlet": "Journal of Experimental Botany",
+   "date": "2020",
+   "url": "https://doi.org/10.1093/jxb/eraa398",
+   "countries": [
+    "DK",
+    "ES",
+    "GB"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Structural changes in cell wall pectins during strawberry fruit development",
+   "text": "",
+   "outlet": "Plant Physiology and Biochemistry",
+   "date": "2017",
+   "url": "https://doi.org/10.1016/j.plaphy.2017.06.001",
+   "countries": [
+    "ES",
+    "GB"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Strawberry Ripeness Assessment Via Camouflage-Based Data Augmentation for Automated Strawberry Picking Robot",
+   "text": "Vision-based strawberry picking and placing is one of the main objectives for strawberry harvesting robots to complete visual servoing procedures accurately. Occlusion is the main challenge in strawberry ripeness detection for agriculture robots. In this study, strawberry ripeness detection was proposed using a camouflage-based data augmentation strategy to simulate the natural environment of strawberry harvesting conditions. Yolov4, Yolov4 tiny and Yolov4 scaled, and their traditional data augmentation and camouflage-based data augmentation derivatives were used to find out the effect of camouflage-based augmentation technique in overcoming the occlusion issue. Then the results were mainly evaluated based on mean Intersection over Union (IoU), F-1 score, average precision (AP) for ripe and unripe strawberries and frame per second (fps). Yolov4 tiny with camouflage-based data augmentatio",
+   "outlet": "Düzce Üniversitesi Bilim ve Teknoloji Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.29130/dubited.1075572",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Impact of drying techniques on strawberry powder characteristics",
+   "text": "Convection dryers are cost-effective and widely used, but they present challenges for fruit and vegetable powders. High temperatures or prolonged drying times can cause browning and nutrient degradation, leading to a loss in color vibrancy and nutritional value. These limitations reduce their suitability for functional applications that require high-quality powders with preserved bioactive integrity. This study examines the effects of freeze-drying and air-drying on the physicochemical properties, color attributes, and phenolic composition of strawberries. Both drying methods resulted in similar moisture (~ 6.5%) and ash (~ 3.5%) contents. However, freeze-dried samples retained higher potassium and magnesium levels, while air-dried strawberries exhibited higher iron content. Color analysis showed that freeze-drying better preserved redness (a* value: 29.14 vs. 24.04) and resulted in a lo",
+   "outlet": "Journal of Food Measurement & Characterization",
+   "date": "2025",
+   "url": "https://doi.org/10.1007/s11694-025-03430-3",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "CRISPR/Cas9 editing of the polygalacturonase FaPG1gene improves strawberry fruit firmness",
+   "text": "Firmness is one of the most important fruit quality traits in strawberries. The postharvest shelf life of this soft fruit is highly limited by the loss of firmness, where cell wall disassembly plays an important role. Previous studies demonstrated that the polygalacturonase FaPG1 has a key role in remodelling pectins during strawberry softening. In this study, FaPG1 knockout strawberry plants have been generated using the CRISPR/Cas9 system delivered via Agrobacterium tumefaciens. Ten independent lines, cv. \"Chandler\", were obtained, and all of them were successfully edited as determined by PCR amplification and T7 endonuclease assay. The targeted mutagenesis insertion and deletion rates were analyzed using targeted deep sequencing. The percentage of edited sequences varied from 47% up to almost 100%, being higher than 95% for seven of the selected lines. Phenotypic analyses showed that ",
+   "outlet": "Horticulture Research",
+   "date": "2023",
+   "url": "https://doi.org/10.1093/hr/uhad011",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A Comprehensive Study of the WRKY Transcription Factor Family in Strawberry",
+   "text": "WRKY transcription factors play critical roles in plant growth and development or stress responses. Using up-to-date genomic data, a total of 64 and 257 WRKY genes have been identified in the diploid woodland strawberry, Fragaria vesca, and the more complex allo-octoploid commercial strawberry, Fragaria × ananassa cv. Camarosa, respectively. The completeness of the new genomes and annotations has enabled us to perform a more detailed evolutionary and functional study of the strawberry WRKY family members, particularly in the case of the cultivated hybrid, in which homoeologous and paralogous FaWRKY genes have been characterized. Analysis of the available expression profiles has revealed that many strawberry WRKY genes show preferential or tissue-specific expression. Furthermore, significant differential expression of several FaWRKY genes has been clearly detected in fruit receptacles and",
+   "outlet": "Plants",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/plants11121585",
+   "countries": [
+    "AR",
+    "ES",
+    "FR",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Yield and Fruit Quality of Strawberry Cultivars under Different Irrigation Regimes",
+   "text": "Strawberry (Fragaria×ananassa Duch.) production requires the input of large amounts of water provided by irrigation during the entire production cycle. However, water availability is shrinking in many important strawberry cropping areas, such as Huelva (in Europe), compromising the environmental sustainability and economic viability of strawberry production. Besides technical approaches, water-saving strategies are necessary for improving strawberry water productivity such as the use of low water-consumptive cultivars with high productivity or cultivars allowing deficit irrigation (DI) strategies. A two-year field experiment was conducted to compare the physiological and agronomical response of six commercial strawberry cultivars (‘Sabrina’, ‘Fortuna’, ‘Splendor’, ‘Primoris’, ‘Rabida’ and ‘Rociera’) to six different water treatments ranging from 65% to 140% of estimated ‘Sabrina’ evapotr",
+   "outlet": "Agronomy",
+   "date": "2021",
+   "url": "https://doi.org/10.3390/agronomy11020261",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [],
+ "rejected": [],
+ "not_found": {},
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "status": "gemini_failed",
+ "error": "Gemini yanıt vermedi (gemini-3.8-flash: HTTP 429; gemini-3.8-flash: HTTP 429; gemini-3.7-flash: HTTP 429; gemini-3.7-flash: HTTP 429; gemini-3.6-flash: HTTP 429; gemini-3.6-flash: HTTP 429; gemini-3.5-flash: HTTP 429; gemini-3.5-flash: HTTP 503; gemini-2.5-flash: HTTP 404)"
+}

@@ -1,0 +1,1132 @@
+{
+ "crop": "c43",
+ "tr": "Fındık",
+ "en": "Hazelnut",
+ "date": "2026-12-03",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Avrupa Fındık Fiyatı, 30 Nov 2026: EUR 6.826/kg FOB",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSnY4ZTI2Y2RjVXQ1LVNDdnVTRGxWeElvVHcxaVJhdUI2aGFJNkNtMElnN0xpSGlCcWV4NEtkSTFEUG85azFEYnZ5WXQzYWJRTzFhVWJ2QVVxZk10MVg2NjJWaDVhLTdkWG5VX2MzSlhUdnA2S2kwMTBHNW1SNUMwS3oxaVktbGZZRU0yclU5bXVNVnBEWk1OU29vV3BoQnNtMzBUa3NCMlA5Zw?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fındık Hasat Filesi İle Maliyetler Düşüyor",
+   "text": "",
+   "outlet": "Ordu İl Tarım ve Orman Müdürlüğü",
+   "date": "2026-09-09",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOF9tUUFKVktCQnh3ZTdhYUlDMjB2a1JRMEtvSUR6eDZxcHJlSVBSWW92NDQ5LVdXWnpXS1pnWTNDdk5kNzRzckZXZS1ZSlhnSG9tYmwyQ1RwdUZjNEt5dC1jZDFMRmRESF9uWXlSR3llR0ZXOEx4X1NXRVhxbHdZOXRjTHpvTGRXZHJ3ZQ?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "MUSA Ö. KIROĞLU / Fındıkta asıl sorun fiyat değil rekabet!",
+   "text": "",
+   "outlet": "Ünye Kent Gazetesi",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORVhzMDhzbUNaQy1UeXdjQ0pwb1JqR2lhZjJrZ2I0NmsxWlpfUkhsTkxQbnpjN2F4emhmUEk5MkZDVk1oM3lUSGJtWXUwLWVrTjhja243aUxxdlRwYlBfaW9Gb3k5ekFkTTFXYm5jeUJFcXlNcUkyazRGOUJ1bDJTYWtpV25vZw?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fındık hasadında iş gücünü azaltan yerli makine geliştirdiler",
+   "text": "",
+   "outlet": "Haber 1",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3QtRzcyNnJTRDlnWjdQRDFBYzNhWFl3S011c005MDlvdExtVXcwcElXRF9Kc1VJNkVrOUd6NWxjNnhoRkg1TVMwQ284ZUwyQnZpbnhtZm0tUElxWlZxSVMxVzhOX2dIdXhmTVB3ZjVXazFLU2NFYzFVNDRaTlVTTjhneE9MUVFVXzhjMXdDeTd1dlA2eEdfTA?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "File örtü ile fındık hasadı maliyet ve zaman avantajı sağlıyor",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2026-09-04",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYVRHdlc2a183ajB4ZFBwS3hlbmJNX2xsdE9vaGQ0UnBqM05RVFotMUhSWkxkMlZHdkxMN09zRWsyZHZPdXUtakVaRU12OW5PaTdJbGRQTER3SmVPVmk0T0ZoMHpyWVRBX2Y0RlVnMXc5YWwxSUJYbHZ2TzNKZ2RFMmliVTItaFlaNXdBRy1PV0pNT3JlcUlBMUtlN1lTeU04aUNhLURCTQ?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Niksar'ın Yanıbaşında Ev Yangınında Tonlarca Fındık Zarar Gördü - YEREL - Niksar Danişmend Gazetesi",
+   "text": "",
+   "outlet": "Niksar Danişmend",
+   "date": "2026-11-14",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONDZRbHh5dFM2SW9idzhEdUpOdWVKLW5ndWthUU4zejRwczNGRXhUazdJOW5uUnlGaUFfaHpIR1YwY2RlbVpBM3o2eElHQzdnS0F0T2c5R3FTQkYzb2xkZnZLdENlZVhueGYzZTI3TFk3QjNxMmpJR29vdW9hTHYzVEZUcWhyTjA4SHpCQUwtc3pwNVc4emFtaVRYN0gtMU9mRGo5aA?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Giresun Valiliği 2026 yılı fındık işçi ücretlerini açıkladı",
+   "text": "",
+   "outlet": "MİA Haber",
+   "date": "2026-11-25",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa3RGOWZ0TzdzVDQzVDc0aF9oemRHc2VlVXNKT3lpVURDam5NTzdqZ3YyUDVlS2dOSDZFVkp0dDYxdlVxUktUUmUzMnJCTHhsSkJrNE5McWt4aHh6ajdQZy1xeTNqSUtGaE55YU1NQVJ1UkhnUU1oTklGOWYwRVhOcnVwSDk5cFgyWHNzVjg3amFOTWNiWHVJSWF2TFg?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ahşap evde çıkan yangında 4 ton fındık zarar gördü",
+   "text": "",
+   "outlet": "Haberton",
+   "date": "2026-11-09",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Da3ExRVZUdWtwS1JSMmJCS0tIRG9oOHRuR0p3cVBpNEliY0hKcXp5R2l1NTZWbVk4SkVPb0h5YW1rVmxwRU9FVlEzdHV0a09pc0s2RHBjbzFKMTYxN3BwRUFkSG1FajlOenE4WHREU2hpdzBrM0dnd0E1TzE?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ordu'da evde çıkan yangında 5 ton fındık zarar gördü",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-11-09",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPODlJMVVkblUySlp0NzltVGxkS1NqSGhLa3hoY1BXejBUOXFwUGYycHlUT1VxYVRfbWxFRjNfMDhkYzNhVzZPSkRUOElNTnVrTUVISGtpX1F3eDRlb0k2TXJoSWFyd2otb29BNkQ1ZHBxNHN3N0NzU0pLN2l5Y0lNS2ZvOEZKN3pwT3RZa29iNmx3MDF4MnpxTjJJUkhJRHA0X1JyX0dTbVRTeVJrOUkzak8wZw?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ordu’da yaklaşık 5 ton fındık, yangında zarar gördü",
+   "text": "",
+   "outlet": "Haber7",
+   "date": "2026-11-09",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTmo4aHNkbGlzOW5hX1dVa1gtTVhjU1oxTnNIXzhiODhRLVRRbEhkX0lCU3BqSFlQQldTeWYxemVHYUVKOUl3UHRYakZVc1ZtVmw3OF9xalowSVd4Ql9IUGpKXzFfcVFrZVE5VllZNk1FOFBxNHhTWW1pZVBvLXZIalcyQzk1X1VIUWNka2gzQjctR3JMUnQtetIBoAFBVV95cUxObmdvM1BwNFcyYTFFcGJ1SWhHaHFpWjNKbDU2Qlh6NHBfRFgwUVoybXFyamtEaS1SeE9LMTlwaE05Y0VwTVdPb0dTZi1UMVlQMkJYbFpZRGdGNUhKUXQ2Wk1qcGJiWkZXRy1Tdkd6cWVKWFNRY1VRQV9CbkN1LVdQYjNJU0xEUUlUTGprRk1VRU9qNF9LSElyUWdQYXNERHR5?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fındık hasadında file kullanımı işçi maliyetlerini düşürüyor - Finans haberlerinin doğru adresi - Mynet Finans Haber",
+   "text": "",
+   "outlet": "Mynet Finans",
+   "date": "2026-09-12",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWG90OGVZTTFBYlUySy1mMWI1UWt2NTkxS2ljUE5WNXNmb25pSkMyNXV0UERncWZRU3RiaFdhWk53dDNuSG1tTGtYQmtyY3d2UXpHN19VbGR5VmNNZHZ1RlJzbnFTNXdUMWF3VV9pRm1vdDBKUE1vZUFxY0o2dFh4WnlfWlcwTnJxMlE1XzlqZGxvNWs3VUJwbk1LX3VoVzc1UlZUUlNWX2ctY3prVzA0N2N5WdIBogFBVV95cUxNbDh2UnFJZ2JYQ0EzaDctWHhfVElPSnZNNjFIQ3ZQYnkxWXdnRlJlamZiM3NyM01LcnN2OVBlSGdxNExJcW9QMUNUYVRFSlEyNnFuM3A4MU1GUzlzR3NwdDkxN2ZOVFN2RTNDbnV6aEFsYmt1V0oxb1Fkbm51cXl1NmVoZFk0dzkwOThMZ0RWWjN5ZWV0djVaeFR6WHBkYUFiQ0E?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fındık hasadında çocuk işçiliğiyle mücadelede 13 yıllık birikim geleceğe taşınıyor",
+   "text": "",
+   "outlet": "International Labour Organization",
+   "date": "2026-09-02",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNalV0WWFfdDFwdjFBTE1Gd1VDc2tqMHFuZmc4d2F5NU0tbG1KdkVqT3dfS3dFUHJHU1R5VDNpLTBvc2Y5OENRQlRHLXBpcVNUTlROOXNQQzdmbElGdE1hUXhtZTM5UHFhLVVvbUx5dDBIOEJFSnlKSVZEY1ZzNzJ0VFZQdzlGTkxOcnhFdEZlUUJCSmprVkZZU2ZTeV9fV0VNZUNoNzBOYXlXa2Qzb2pXSV9RM2lCcTVkVGd4ZzROX3F5VVNpZ1pEakVQZXgwTzgtSW10VnZ6Y3JaMGZxRkRLaTMxckUwTDdCUUFpQ1VhUlNpMHdwNHN0WFI3cEk?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fındık hasat filesi desteğiyle maliyetler azalıyor - Ordu GÜLYALI Haberleri",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-09-09",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRms4UmZYMXJoajRybjVzVEZ5YnZYckZkMzBldDhCM3BwbnljYkNrNVZMWW5HX2E3TmNQWjlmTVRWSE1VQ1NvWEZKWWNRZWJVQWdJTkJXZFkxMzRiQzN2aU5UeUxlNnJ4VXV5Z2NPRFJNcDlBNWxwUmRYOEtycWRXeVQ2TjlxNUU4SkpZVHd0OXJsclFnSGRnVzc2NmNVbFNYTW1IUFduQkRMdw?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ordu’da fındık hasat sezonu başladı",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-08-10",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeXFhZkdNeUlvaU9NOVVIeVNkcUpwNkJ5TGE3V1FDTXZtTkFNeHM1M0l2TXlTN040NERnOVUtTUswWWpwRXhHVTJYb0Q2RjJLbEZUX1M0V1FwSFRfUDQ3RmtPdTV3djFYWUZBTmswOVBTaHVLdU84MGlhcHA5V2RUZEhGZDJWZ1ROcjRGU1ZB?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "'Fındık hasat filesi maliyetleri yüzde 80 düşürüyor' Ordu'da 2026 yılında 262 üreticiye file hibe desteği",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-09-09",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdHZqZGl3OVlDMl9UeGdvc0RuUU8taEc1a3oybENTQk1xOW5yRGZiX1o1QS05OGtZNmgybUlZeF9NNGowVmtmOWxUakMzWFlndUowRkh5anJtOVdZZDFXMkh5WUVWeGE0TWwxV2QxUnllLWNKSllfTF9IWWNhVDFFR3dweHVQbS1ycWRoRW5NTVJTSXRQejZ5c2IyRk1jZXJwZ2NsVmRuVUVzTkJSMUpiWUNTdnJBaXNaM0lCQ1dzUnRONjFXQ3FwNkIxeHViNnBvbUs5Vzg1YzJHTXZaa1VwYjJMSzJyZw?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yeşil altında hasat zamanı. Geçen yıla oranla 3 kat arttı",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-08-21",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaXktaFdCVHlKQ3hZUmFEczFub3dubzE4Y3doNVROLVRHODFmZzBNSEdlR19EWUNkbEtGd1N4NWRHSFg0c0R1Qk5SclE3bzAzZVgzVHlJOHR6ZFJqbDVIdTFNcGpVbU5HeVd2ZkRGek5Udl9CWUNSMGlyUUpDQWpRTlkwRzJsbEgxR3hLRU5ud3JUUHVIZGhFVW1OWHM3NVZuM09lelVDU2x5TnBVb2c?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "ORDU’DA YAKLAŞIK 1000 DÖNÜMLÜK FINDIK BAHÇESİNDE HASAT SÜRÜYOR",
+   "text": "",
+   "outlet": "Ordu Büyükşehir Belediyesi",
+   "date": "2026-08-25",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ2RUcEF3UVp5RURRTERNcVkzVXF3My05eDhtM1VKVWVwbU1VLVN2c3BUN3hXS1YwNURCT0tCbTRVY1FqZVptaHNvMGdLSkdwMl9GWkU5VmZITWVTZzZYYzBVdWkwMnhSTU1tWkVfd05MbExXNUw1dGFBSFd1UEZRLUVteWgwTlFEdmZFSmRDNDNSVkhveFAyZ3V3?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ünye'deki fındık hasat sezonu dualarla başladı",
+   "text": "",
+   "outlet": "Ünye Kent Gazetesi",
+   "date": "2026-08-10",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdGp5eHh3bE1LUngxckRNWXRaS1pwZGN0cHJGbW5Yd3JlajE0VVhFekRuNFVSU09FaVl6S0U2OWZyRzdoaWVuQ1ZSTWp1TjdOa2dFQ1lUSGN5Y1ZmT05uTkpaZ045cWt0ZDI0UTlfWUZaeGVINF92R291YmdYSGxkdzRtWFY?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fındık hasat filesi maliyetleri yüzde 80 düşürüyor",
+   "text": "",
+   "outlet": "halk54.com",
+   "date": "2026-09-09",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5INlNtRmFnRENrR2FNRFBsZVQyUmtTQWdLMEw0MnAwdzRwZ0hhOXplSm1LOF8ySHBTOGkzNXB6RVA4bDF4MTRkSF9NTkIzblBsbnBFMmJxWld5VTk0OXVVd3FVQ2ZWdEVKelZTenBKVEJlSFdPMjJPeUdIMzN4Zw?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ordu'da hasat tamamlandı fındık üreticileri ürünlerini işleyerek değerlendiriyor",
+   "text": "",
+   "outlet": "Gazete Vatan",
+   "date": "2026-10-01",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOelMtVXh0OEdfelpfbEJ0X3dvbW9JRTNUZmZCM0tETE5saE9qX0x4dDN1a19oU3l0R1NZMnR0WGl1OE41RXZncGZ6OEFaYU5PVVNQSzAtcDJUaXBQLTMyTzZUc2dWMmw1cVZpNjk5TVMzVEs5RFk1MllyYnBpbkZpamxQcUdZUnlzU3djejIwNHBxTjBIbUVlS3dhX1REVkJsNU5OaXR6ZlBSRW5VUzNHdExOU2tueUNCSUN4WFdncw?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Artvin Ticaret Borsası Başkanı Akyürek: \"Fındık üreticisini mağdur etmeyin ki yarın ihtiyacımız olduğunda onları yerinde bulalım\"",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-09-19",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPejROWGMxZkYyNW5QemlhaXpDd2d5R2ljQU1xSXBYNkczYkkySF9jN0I3dV84RGZBTjdzQTFzVjY1MEZJLXluVjdPWUc1V2NZTEprd01tRjdBX0pBXzJSQ09HNXhXckVGTEpYdFdrU21GcnJYd1UzTF85MGhiTHNEbnU2dUgzcTktMHhFMW9TdkUwcXhIdDl1bGdJWmZ6LVhmQ2hUc21rQ0hPem9ITVdQbTBiR01QOHU3ZExjckdjV2o2azc4SjRYSDQxUHNfNjluLWF5RTZDMC1hdVlwVHlUTHVBQTY2eng0LUlRY2RBdnk2UkV2Y3c?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Akçakoca'da fındık bereketi Geleneksel hasat şenliği coşkuyla gerçekleşti",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-08-22",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTF9Ea2hDLVlBU2RMVHBPQUFBczUwUktzYmFmamZjWDRtSUtoRGMtQ040a1NiRnZGUGkyU2NwSWhnbEc3c2FJOWlpam5xdkpFX2NMeFAtRC1sb1JzVzkwVzQ2R3QwWHZtRFBZSUtnZlZEM3pSQkp0YjF3M0N2UmhfVDFwVFJPZFNuaVdaRzd6bDVuRDRSb0NoYVpKM21WX2lQNDNrelJsV2RORzd6NHd3aUFlc3JBbE9DN1F6MDVyazVvdk9Pay1sWUlnZ0lXNUdu?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Espiye'de \"4. Fındık Hasat ve Harman Festivali\" düzenlendi",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-08-24",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbG0xeFlJemhfMWx1SjhGeF80emxTV20ySkp3azNfenhCcUxOQzVPOWlISFRTWGhVTkpta0NKalc2MHJVaUw2dzRSSkVOZ2Jtb3hTc2hRSldLYWNVUnk1M0VrSTh3TkdicGlFQXNXN0w1ZzVwZ2E2ZVhET1BqT2lSWGpDa2FrSV9Od0p2Zlg3czVtaWk5bTVFNjV1d2xtWkJ2YWY0QjhKUV9pQjZob3Z2UVFUVFFjd1o0TUE?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fındık üreticisine dev müjde! Hasat maliyetini tam yüzde 80 oranında düşürüyor...",
+   "text": "",
+   "outlet": "Posta",
+   "date": "2026-09-10",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGFaNWxBeGRKUm4xZ3lQb0Npd1pTRkRnVlJ2dTFid2lBQTBhNXFKcEVwLVRBSkJlcWVhWFFJYU82akVMc3VvTzdrbU1GeWo2U3hMdWFDVmotOUkwZ1ptSjhhM0JJdDVzdW1sYjl2TXlRdDB5NWwtVExsT3dreG5NaThuTVo5TkZYX2pfNnE2azdsN2l2cUtGVXI5VFliUFJzbDY2MEo0anJqb1lUdE5CYTRrWkFlcVh0?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ordu'da fındık hasat tarihleri açıklandı: Sahil kesimi 10 Ağustos'ta başlayacak",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-08-04",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZlpCeUpLcFV4RUlKZElRNktMZGxoV2FQVVhIRkdPWlE1OWc4NHl2V3IzdElvSEhjWkpEOUU2MENTNFNBcWdKM0Zlck1WdnhZWVVuUE85cE9KZzY1YmtrSDVIRVIwMzg5bUNhb3RqeGRpVDF6M2FFTk44R1NqaVRNeFhreVRQdUw4Z3JOTkwwSnA5TlRIdy1YLWtVMWs5d0ZXQXdNUUVjSFVlVzEwMHJ2TW44eFprRFhVQXJLdlUxQlZxWEtZcTU2M1VsZnA3dW8zTFBmUg?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Zonguldak’ta mevsimlik Kürt fındık işçilerine saldırı: DEM Partili vekil çağrı yaptı",
+   "text": "",
+   "outlet": "Rudaw",
+   "date": "2026-08-22",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85dVl1TDVuYjVPZ3ROX2xKUG1QNm1XQ0hBNU5xbFgzMDlUMHVYeTRmYWE1ZDhlRkx1RkhfV0tXV000OHdXRDlNM0RpY2dISzRLam9FM3VVNm1BeU82M0ZDWWFjU0dOdw?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Actualización de precios de la avellana turca: la presión de la cosecha suaviza el mercado de grano",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-08-20",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3B6UUl3ZU5hVFFYeWNxM2pNaXYydm9TcjF1M0VtTFFKbWJVbURjNUdCS1Z4MmFzdmNzYXZqREpLc2pkZm00bXlReEZiU2p1TzVTNnNkdEFIOXFwN29CeHlBTVJqY1lMUXBwRmp1NU5YUTVxQlRXbTlCM19TckxvcDlfLUM5UEMzT0RKNEFESnR2T2xHVFl5c25FeW4tN2FuMVJzWUJwdzRNMUVyY0R3WVR5bXdDUUgwQXpXQkhhLVBPejdQbHc?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El sector de la avellana se recupera tras la crisis de \"Halyomorpha halys\"",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2025-07-14",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzJYUVhYcUotU003UVc0Nkp6ZXRCMzJkbUlnenRFQk05Q2NaazFDemtGT0xrRUt3X2Fqcl9yM2NUQ0ZVYXY3NDBvN0VZZF9Qb19EN3FFYXV3WjV5dDFYel9ObjBWa0ZVZXRiNGNBazVjdktwcWJQM29MdFo0aXVxb09IdFM4ejdXSU5JYVMxNjFkaUdxQ1kyUnZtYkN2S3ZXcl8xNFFkdWVzRHR4aVhEQ2tFS2Y4WGRGS3NLTUZn?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Mercado de la avellana: impacto laboral en Georgia y precios turcos estables — CMB News",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-10-07",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSmNkWC1jc0V5SHRPMy1jdENrTzVNZG94WnlNWUtQb01DWkw5SUNfcjE1WlB5MWJxYnAtXy1nbk43N2lHeUlBUnpOYjNiOEhlcUp3ZnJGNUxXUEVzU2VpODh2cVhrcFptb1gzeWVzcFU2YXU0WUVTZ3k4OHJzWVIzc1JtTlBhNXRNVk5ZUG9FdkNsUkFkQ1lIRG4tTWp0eG9Tdy1OQU5wNUFiRmdaaWtneg?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "¿Es negocio la producción de avellanas en la Patagonia?",
+   "text": "",
+   "outlet": "Lmneuquen.com",
+   "date": "2024-05-06",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYmtadElxSGVadU45dE5NOVVIR28xUW5QR25td1l0WnRySEhHY2U1eUpKS3BvSjcyU0dZcUVPU0M4VkNFdWFfRXdFaS1pTE9qTEZWUEJBclllQ28ybjZTcXg5LWdQWndyRnZHTjdFWHpYdmRQZjRWRVB3SmRaRjRHZGt2cXZLOTBXS0gzUkROdUdhNXZYQUhPb0poUEfSAaIBQVVfeXFMTjJBZjU4TS1PcENoUWpxU0dvM2dtUUd3bGpVM2dfWTI5d3Nsc2ZWVWlGVEZTTGR6X0RJMGdqSEJFLTNxQ2dXZ1JEMWJkMzdDdXEyQ0I2enYwTEtOV2FFdG1xcWpNaldCN3lBdjExWXRyTkszOEJyTGZEOENSY2lyUTViR1A4c3ZWODZGNWJ3eWxCcVhTUFIxZHNnNDVlYlU4OTJB?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Crisis en el boom de la avellana: calidad, dependencia de Ferrero y US$50 millones en riesgo",
+   "text": "",
+   "outlet": "Publimicro",
+   "date": "2026-07-30",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYXBHbnkwUER0ZDNOVWU3c2R4alRvYzlHN3JkZWhiWGpTdnJkTWtpU205bDJwS1k4c1AyeGtiZUVibnZQWUt2TXRBN05jVVRraVJYYTFJeTNoTDEwS2k1d3RZMzB4b2djQWQySzVSYUx1d0R4YTBXQjA2STdUbHkxOUVYZTlEb0ZUakdDS1o4aFNZMDlLbnV2OHZvQlV2WTNIUjNXZ0Vzeno5RUJITXJ6eWlR?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Avellanas: una apuesta de largo plazo que crece en silencio en el Valle Inferior del Río Negro",
+   "text": "",
+   "outlet": "Agrovalle",
+   "date": "2026-02-02",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQXFUWWVoXzVUYUNYb0ZlZmlnUXZBN3c1MlpHREUyeTlVSjlPeXVLWTFrREpMaDJqYldiUUw3bWoxTXVITldiTmtvdUdGWHFVSzJjeGFHUkNhUklLdnRxVHg1aVJVM2ZudTg2aTV6QTQ2Y3Y3QjBESXJIVEY5SmVrVWhJci1JbzFmWjNpdWxjSkxaYlpZYU1nV3g2b2ExRVlwOGhSYkhfblF5ZENWNHl6YVZEX1lWaW15Q1BV?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Productores de Ñuble anticipan precios históricos para la avellana europea esta temporada",
+   "text": "",
+   "outlet": "La Discusión",
+   "date": "2025-11-08",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkdhVk52dV9BZXc0LUZXdEtOTWt5RFhBT2ExZWl3bnhMWnN3TmFZQ2tHczAtWFZRVDYwbk15d0M1OXdQYzkzYVB2X2g3aEwzSUFYVUE5WVIzOVFjbjhOc25ab2pZMWpxQmlaNDloNlVZQlFLZjQtMmdUYzhvTnNlV1ZlbUlsU1FGS1lDc3hIRDNudW04MDR5RF9MNEtLZ2ttaFJlUDFKM1l2M1pkTmpvZmdscw?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "ofi doubles reach of livelihood support for cashew and hazelnut farmers as climate and economic pressures challenge supply chains",
+   "text": "",
+   "outlet": "Asia Food Journal",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYm1ndkItWmtEaVV5a2ppNGpXbmtTa3lHaFJKSWZRVGw0ZFNZUnQ1MUM2U1UxazdRYzJ2TkotTTY1TUZlNWFqeFZlRzZmMEJqamRqVmtsc2wyNkwweEZLcVJSa3dqN0dpcllPUkxGc1NXTlVfQXFRb0RqZlBYX2lzUDV5LW5BTzhWNjdPNDNMTV9XZGd1MlNhaUwtSzFzeVBxU3kteUdseTluRk5XcjQxSU4yNjA2UTlxcWN4aktmVjhsUWh6Tm83TGRMYkQzcjhXelJ1WVN0akppMmh2SjloSVJYOFVUejRnMVlLUVFwMA?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "What opportunities do hazelnuts offer farmers?",
+   "text": "",
+   "outlet": "MODUS | RICS",
+   "date": "2026-07-10",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWWl6dklPc1ByNEJIdDNzRVpPVDFiMGlydW83YjVGMXNxaE9BdlBBV1VZdDlndWdoX0VILWxYYktLMGk4RzJ1OFJxeWlZcS1zUi01czdVOFBTTURvQmtoUVFSc01VblRwcUZHOHEtUjBCckh5UFNlNzhiRUlsS0s1MEFJMm9LRkhB?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Sustaining 13 years of action against child labour in Türkiye’s hazelnut harvest",
+   "text": "",
+   "outlet": "International Labour Organization",
+   "date": "2026-09-02",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYnlIOHVWT253czdfTEJwcS1aWFh4ejJoVDhVNzd1RXZraWtjRHNnR0Y0XzVTVWNwcjIwWHNDak1mVnRxTEVLa3kzaVdvUWd2bmhsSkZldWlFdzJDd09YemlZMmxSY0Nla1haSTNzdFJlWHRQM2NLMmd4U2M0SUhSLXRBekNTcnhjR1NmeUg5Yl9JdURITU1tVkxzZlhXUlpoTmRaektFVEpfN1dndld2bmc1dUpyQ2xZSkY4MHJB?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Hazelnut harvest in U.S. forecast to reach record 144,000 tons",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-10-09",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaHVSRkl2Wk1Zdl9adU9XUFllOU5LWmpQTElhVi1PVnZhNl9XTmZrTktOR0JYY29WdXowYXJXMnFPakx1dk1EcHFFOEV5SUU3US1KRno0VDZsaV9BSGtoSnpaRnkxSHd5WU9McWdiT3lQQWFaOGdnMFFNRGNRLUJJcFJIQmVYM2tCV05Hc2FXUFJkcXdjR3JkekxHVzU5aDF2X1k1LVlkWFA2MGtSQjltd001enFWdkVpT24w?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "World hazelnut market ‘frozen’ as Oregon prepares for harvest",
+   "text": "",
+   "outlet": "Capital Press",
+   "date": "2026-08-27",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb2dWMFVDNEtHaDBhNzZFd0FKWHZsNEYycEVkTU1yYzBoNGlPX0JuMHcxMXN1NFBEanFxRW9rYVJqMFpRRERjdVhhcF9hOFRRMnRQYkhKenpqNXZUZEp6T0laV0R4WXNhMHRSUGxoTXcwbjJKckU0QjdTampFZTIzNVZsMmFLVHhra1A5RGU4R1dpWVlEaFRHSlFvYjM?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Hazelnut grower partners harvest 32 tonnes in 2026, nearly four times more than last year",
+   "text": "",
+   "outlet": "Kuensel Online",
+   "date": "2026-11-28",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV3M3TDhMaEkySk5pbHplcmJGaDdINkxKOVJJNzFZTmdfTjRLOEI3Ukt4dXlyMVBIRjBHbUY4WVptcFpsVDFBemdWZUZVN3ZWVlk2M0lCNmZsRlRDeDlnUl9URXdxdFcwQTRrdmFCLVBHNS1VR2V2aEJEOUhXTk9YQ0loQWx5OTFaRHZaMkNtUTBXSkRNbVVDZEJTQ1A1MDYwWE0wdDI1TkgxMlJkRHR3bUhrTTJhZFdTYlZV?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Egg-Derived Bacteria Reduce Hazelnut Acceptance and Increase Apparent Beta-Pinene Emissions",
+   "text": "",
+   "outlet": "Bioengineer.org",
+   "date": "2026-11-27",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTThiQVpSeU1lYVRTMFhmUE9aY2Y0eERWNEVMbFNBdjhudG41d3NfdnRSTTlaTl9PZ2kwaUZxOUZCSllDcUhpdHUtcHBVLWctbGtDbnpYV3ljZkl6RUg5ZlhHRlhqYXBCSVdKZWtudS1KbGhIY041Q0s4SUlWU3Z6ZFkzamJjZ0lOQ1FtSW1RVEdYdFNnNWVQNHBVLWdhY0dRMFVfOGR0aHFMT1VZZmpCWDBDeC1QMHM?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Growing Hazelnuts in the Pacific Northwest: Integrated Pest Management",
+   "text": "",
+   "outlet": "OSU Extension Service",
+   "date": "2026-03-29",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUDRJaGlqTEZaazE1OWdjLTNkek9Wb29xUmV1eDJSV2lud0dUS0lRSU5WLVEzRWRaMTFuSnI4NDByZjJDN0lsdVNQX0diTXY0TDlPcEpwU01Tai02c2luamgwTFR0eHdhVU9Kc0l1a0dqM3B2cElkRHRKemVkTnVkX0NkalZDTjgtVkRySVlNdUdRaTBpbFRJbTBKclJ4Y05uYnhFR3o4cXduTDdoNmRVb1FR?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Hazelnut Harvest Expected to Rise By 5–7% This Year as Growers Await Turkish Price Benchmark",
+   "text": "",
+   "outlet": "BM.GE",
+   "date": "2026-08-07",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSjJwM1BSM2tHSDZaUzZFR1lYUjZPR1BGaVhmWXAtNWZKMTNFSE91TVN2V1lrSVVwOTBoRy1XRVF0b01BcE1lM0hhMlBZMXUxN3JNZ2Z5dnN1WTh5YmdFZmhYVWZvX1loUlFhVXZMQzFrb2QwUVlSRUpZeGVZWW5ObWp4TDVOd0dLQnBza0hmRkNVdnpQdlo2cUF0MWNqeTNtWjNoVlAxUklfMWxHV3UxYkF1NA?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Turkey's hazelnut frost threatens chocolate supply chains",
+   "text": "",
+   "outlet": "DW.com",
+   "date": "2025-08-12",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sVkRFOHp0MGhSNHVPcXNQQlJDQXEyZG5fNHNtYW4tcHdESkc1czFOQl9oNi03SjhMUm12czdqYlpGRXRySVJSN0hIaGxicm5oZXBDNTJHSkdiY1FnR0RxaVdCNTBjNVNTeGI1LV94TjRqX0nSAXNBVV95cUxNQW1MRkxfS1pxQzZLUVpvdW9nSlZXMXVway1vZTBMcUNkTi1qRDhjSDNPZE9ONU14QVItcUFhNE9aVXdXMnU3RFZpQ0ZwTkd0TjVKbHBpZTZrVkpFdC1rVUw3VnNBeFlOZTQ1VHJuOHJFTDVB?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Transnational labour governance in hazelnut value chain: farmers and seasonal migrant workers at the nexus of market and politics in Turkey",
+   "text": "",
+   "outlet": "Frontiers",
+   "date": "2025-07-15",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSjVTZWlWakNUekdlWko2TUYzXzc2bmhqcFpzdlBDSEhPeUp1RTZTZkktaHRjY1dJYkN6ZHV4WEVHWEhWYzdpWHhOT2FIVTZZcWtKa2hTSTR5QjRDS05mWjVudFZ6bTV4Nm52ODNkWlljajNCZm9iQUdPcW9PYzFTdGw1OFY3WkdKdVZFWEdweEQteHQ0QThTUzR5QzFqUWhSSC1LRQ?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Another record Oregon hazelnut crop expected",
+   "text": "",
+   "outlet": "Capital Press",
+   "date": "2026-09-29",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM2tkeU9lb0hEVXV1dk1zWkJJcDY1TWdRZnBMYkhGbmFZc0RwOE1WUUxaTk90Tjc5ZnNJZXUwTGIyM3FFbkRURWRsZDcycUhHVWN4UHY3dndpcVMwMUg0TE83ZkpwUDlZUThmR1Y1WklrQUIzdGF1OV9YLVhKRTk4bGpLQ0E3WHVu?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye Fındık Üretici Fiyatlarındaki Dalgalanmaların Analizi",
+   "text": "Türkiye’nin önemli bir ihracat ürünü ve Karadeniz’de yaşayan çok sayıdahanehalkının gelir kaynağı olan fındık piyasası fiyat oluşumuna, 2009 yılınakadar devlet çeşitli yöntemlerle az ya da çok müdahale etmiştir. Yeni FındıkStratejisi politikası uygulaması sonrasında ise fındık fiyatları, serbestpiyasa koşullarında oluşmaya başlamıştır. Liberal tarım politikalarıuygulamaları ile birlikte ürün fiyatlarında oynaklık daha da artmakta ve bu daüretici gelirinde dalgalanmalara ve belirsizliklere neden olmaktadır. Buçalışmada, fındık üretici aylık fiyatlarının hareketliliği, 2003-2016 dönemleriarasında volatilite tahmin modelleme uygulaması ile analiz edilmiştir. ARCH tipimodeller içinde TARCH (Eşikli Otoregresif Koşullu Değişen Varyans) modeli,fiyatlardaki oynaklığı açıklayan en uygun model olduğu tespit edilmiştir. TARCHmodeli sonuçları fındık reel fiyatlarında yüksek volatilitenin varlığına v",
+   "outlet": "DergiPark",
+   "date": "2018",
+   "url": "https://openalex.org/W2939113935",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’de Fındık Tarımında Mekanizasyon Durumu",
+   "text": "",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2018",
+   "url": "https://openalex.org/W7241279752",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Samsun İlindeki Fındık Tarımsal Üretici Birliklerinin Mevcut Durum Analizi",
+   "text": "Türkiye’de fındık, sağladığı üretim değeri, istihdam ve ihracat geliriyle stratejik bir öneme sahiptir. Türkiye’nin fındık üretiminin %14’ü ise Samsun İlinde gerçekleştirilmektedir. Fındık piyasalarının etkin olarakişleyebilmesi için üreticilerin yaygın ve etkili bir şekilde örgütlenmelerine ihtiyaç duyulmaktadır. Araştırmanıntemel amacı, Samsun İlindeki Fındık Tarımsal Üretici Birliklerinin mevcut durumu ve sorunlarının ortayakonulmasıdır. Araştırmanın ana materyalini, Samsun İlinde faaliyet gösteren 3 Organik Fındık Tarımsal ÜreticiBirliği yöneticilerinden ve bu birliklerin üyeleri arasından Basit Tesadüfi Örnekleme yöntemlerine göre seçilen 92çiftçiyle yapılan anketlerden elde edilen veriler oluşturmaktadır. Araştırmada fındık üreticilerinin birlik şeklindeörgütlenmelerinin yaygın olmadığı, birliklerin gelirleri ve kârlarının çok düşük olduğu, birliklerin ’sinin üstörgütlenmesinin olm",
+   "outlet": "Iğdır Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+   "date": "2018",
+   "url": "https://doi.org/10.21597/jist.410734",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Member Satisfaction with the Organic Hazelnut Agricultural Producer Union in the Samsun Province, Turkey",
+   "text": "The objective of this study was to examine the level of member satisfaction and its influencing factors in the Organic Hazelnut Agricultural Producer Union (OHAPU) of the Samsun Province. The data of this study was collected through surveys from 92 members in the Samsun Province using the Simple Random Sampling Method. The factors affecting the levels of the members’ satisfaction were analyzed by the Ordered Probit Model. The research results showed that while 52% of the members were highly satisfied with the union, 30% and 18% of the members were satisfied at moderate and low levels, respectively. The empirical model results showed also that while the variables of the education level of the member, marketing hazelnut through the unions, participation in education, the member’s commitment to the union and the trust level of the member in other members had statistically positive effects o",
+   "outlet": "Kahramanmaraş Sütçü İmam Üniversitesi Tarım ve Doğa Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.18016/ksutarimdoga.vi.752291",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Fındık üretiminde maliyet ve kârlılık analizi, Giresun İli örneği",
+   "text": "Amaç: Bu araştırmada, Türkiye fındık üretiminde ikinci sırada yer alan Giresun İli’nde fındık üretim faaliyetinin üretim yapısı analiz edilmeye çalışılmıştır. Materyal ve Yöntem: Araştırma verileri Giresun ili Merkez ilçesi havzasında fındık yetiştiriciliği yapan 227 tarım işletmesi arasından basit tesadüfi örnekleme yönetimi ile seçilmiş 53 işletmeden anket yoluyla toplanmıştır. Fındık üretim maliyetinin belirlenmesinde tek ürün bütçe analiz yöntemi kullanılmış, fındık üretiminde brüt kâr ve net kâr hesaplanmıştır. Araştırma Bulguları: Fındık yetiştiren tarım işletmeleri, fındık yetiştirmek üzere yaptıkları 1 TL’lik masrafa karşılık 0.97 TL elde etmektedir. Yapılan çalışma sonucunda üreticilerin devlet desteği olmadan fındık üretiminden zarar ettikleri, ancak desteklemelerle birlikte 1 kg kabuklu fındığın masraflarını karşılayabildikleri tespit edilmiştir. Üretici tarımsal desteklerle k",
+   "outlet": "Ege Üniversitesi Ziraat Fakültesi Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.20289/zfdergi.996921",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Fındık Hasadında Üretici ve Mevsimlik İşçi İlişkileri(Ordu İli İkizce İlçesi Örneği)",
+   "text": "",
+   "outlet": "Yozgat Bozok Üniversitesi - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7240457498",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Fındık üretiminde enerji ve maliyet analizleri",
+   "text": "Bu çalışmada, Kocaeli ili Kandıra ilçesi civarında Fındık üretiminde enerji ve maliyet analizleri üzerine araştırma yapılarak, üretimdeki girdilerin birim üretim alanı başına düşen enerji karşılıkları, elde edilen ürünün enerji verimi ve toplam maliyet ve kazanç değerleri hesaplanmıştır. Araştırmada kullanılan veriler 50 farklı Fındık üretimi yapan işletmeden, anket yöntemiyle elde edilmiştir. Araştırma 'da Fındık üretiminde doğrudan ve dolaylı enerji kullanım miktarları ve toplam enerji tüketimindeki payları belirlenmiştir. Araştırma sonuçlarına göre, Fındık üretiminde toplam enerji tüketimi 20093,69 MJ/ha olarak hesaplanmıştır. Enerji tüketiminin en fazla olduğu girdi 7400,34 MJ/ha değerleri ile gübrelemeye ait olduğu belirlenmiştir. Enerji tüketim değeri olarak ikinci sırada yakıt, üçüncü ilaç enerjisi olduğu belirlenmiştir. Maliyet (gider) analizi sonucu; toplam üretim giderlerinin 5",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2020",
+   "url": "https://openalex.org/W7241298450",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’de Fındıkta Uygulanan Tarım Politikaları ve Sakarya İli Fındık Üreticilerinin Sorunları",
+   "text": "Dünya fındık üretimini elinde bulunduran Türkiye’de fındık tarımının tamamına yakını Karadeniz bölgesinde yapılmaktadır. Fındığın en çok üretildiği iller sıralamasında, Sakarya ili %13’lük pay ile 3.sırada yer almaktadır. Sakarya ilindeki tarımsal gelirde en yüksek pay hayvancılık sektörüne aittir. Meyvecilik gelirleri içinde ise en büyük pay fındık üretimine aittir. Fındık üretiminin yapıldığı Sakarya ilinde, bu ürünün bölge ekonomisine yapacağı katkılar son derece önemlidir. Bu araştırmanın amacı, Türkiye’de fındıkta uygulanan tarım politikalarını incelemek, Sakarya İlinde fındık üreticilerinin sorunlarını tespit ederek sorunlara çözüm önerileri getirmektir. Araştırma kapsamında 2018 yılında 166 fındık üreticisi ile anket çalışması yapılmıştır. Fındık üreticilerin %21.7’si fındığını Toprak Mahsulleri Ofisi’ne, %15.1’i Fiskobirlik’e, %1.2’si Tarım Kredi Kooperatifine, %59’u tüccara ve %",
+   "outlet": "DergiPark",
+   "date": "2024",
+   "url": "https://doi.org/10.22004/ag.econ.382399",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Samsun ilinde faaliyet gösteren fındık harman makinaları imalat sanayinin sorunları ve çözüm önerileri",
+   "text": "Türkiye yıllara göre değişmekle birlikte, ortalama 500-600 bin ton ile dünya fındık üretiminin yaklaşık %65-70'lik oranını üretmektedir. Ancak bunun karşılığında mekanizasyon uygulamaları özellikle hasat döneminde son derece kısıtlı durumdadır. Fındıkta toplam maliyetin yaklaşık %50'sini oluşturan hasat mekanizasyonu mevcut uygulamalarda kullanılan makinalarla beklentileri karşılamamaktadır. Fındıkta hasat sonu mekanizasyon uygulamalarındaki gelişmeler ışığında ülkemizde de bu konudaki araştırmalar güncelliğini korumaktadır. Ülkemiz açısından stratejik öneme sahip olan fındık tarımı konusunda ihtiyaç duyulan ekipmanların imal edilmesinde birçok sorunlar bulunmaktadır. Fındık tarımının yoğun olarak yapıldığı Samsun İlinde fındık harman makinalarındaki imalat sektörünün sorunları ve çözüm önerileri de bu çalışma kapsamında değerlendirilmiştir. Bu çalışmada yörede bulunan 12 işletme sahibiy",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7241868731",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bazı Alternatif Yöntemlerin Fındık Bahçelerinde Sorun Olan Yabancı Otlara Etkisi",
+   "text": "Fındık geleneksel ihraç ürünlerinden biri olup, Dünya fındık üretiminin önemli miktarını Türkiye tek başına karşılamaktadır. Bu çalışma, fındık üretiminde sorun olan yabancı otlara karşı bazı fiziksel, mekanik, biyolojik ve kimyasal mücadele yöntemlerin etkinliğinin belirlenmesi amacıyla, 2020-2022 yılları arasında Düzce Merkez ve Akçakoca ilçelerindeki fındık bahçelerinde yürütülmüştür. Bu amaçla, Tesadüf Blokları Deneme Deseni’ne göre 9 karakterli ve 4 tekerrürlü olarak kurulan üç bahçe denemesi yürütülmüştür. Fındık zürufu, mısır sapı, mantar kompostu, biçme, çapalama, glyphosate potasyum tuzu, foramsulfuron+iodosulfuron+thiencarbazone (FSM+IMS+TCM) ve pelargonik asit etkisi araştırılan uygulamalardır. Yaygın uygulanan total herbisitlere alternatif olarak farklı etki mekanizmasına sahip bir herbisit, bir biyoherbisit ve tarımsal atık olan üç malç materyali, Türkiye’de ilk kez çok yıll",
+   "outlet": "Van Yüzüncü Yıl University Academic Data Management System",
+   "date": "2023",
+   "url": "https://openalex.org/W7239671149",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye'de mevsimlik tarım işçileri: Temel eğitim sorunları ve çözüm önerileri; fındık tarımı örneği",
+   "text": "Bu araştırmanın amacı, mevsimlik tarım işçiliğine giden ailelerin temel eğitim çağındaki çocuklarının çalışma koşullarından dolayı; eğitime erişim, okula devam, sağlık ve gelişim hakları bakımından nasıl etkilendiklerinin belirlenmesi ve yaşam koşullarını iyileştirmeye yönelik çözüm önerileri sunmaktır. Araştırma nitel olarak tasarlanmış ve araştırmada olgubilim deseni kullanılmıştır. Araştırma kapsamında Şanlıurfa ve Diyarbakır illeri ile Şanlıurfaznın Siverek ilçesi ve Diyarbakırzın Çınar ilçesinde amaçlı örnekleme yöntemi ile seçilen 11 okulda 28 okul yöneticisi 88 öğretmen ile bu illerden Ordu iline fındık toplamaya giden 150 mevsimlik tarım işçisi olmak üzere toplam 266 kişi ile görüşmeler gerçekleşmiştir. Toplanan veriler betimsel analiz ve içerik analizi teknikleriyle çözümlenmiştir. Araştırmada Mevsimlik Tarım İşçisi (MTİ) ailelerin çocuklarının eğitimde yaşadıkları zorluklar ele",
+   "outlet": "Gazi University - AVESIS",
+   "date": "2015",
+   "url": "https://openalex.org/W7241280176",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Ordu ili ve ilçelerinde fındık üretiminde enerji ve maliyet analizleri",
+   "text": "Türkiye, dünya fındık üretiminin ve ihracatının büyük bir kısmını gerçekleştirmekte olup, bu alanda lider konumundadır. Fındık, yüksek besin değeri ve lezzeti ile dünya çapında geniş bir tüketici kitlesine hitap etmektedir. Özellikle çikolata ve pastacılık sanayisinde vazgeçilmez bir bileşen olan fındık, aynı zamanda sağlığa faydalı özellikleri ile de dikkat çekmektedir. Ordu ili ve yöresi Karadeniz Bölgesinde fındık yetiştiriciliğinde önemli bir yere sahiptir. Türkiye'nin en önemli fındık üretim bölgelerinden biridir ve ayrıca fındık yetiştiriciliği ekonomik olarak büyük bir paya sahiptir. Fındık hem iç piyasada tüketilen hem de dışarıya ihraç edilen bir üründür bu sebeple, ülkemizin başlıca tarımsal ürün kalemlerinden biridir. Fındık yetiştiriciliği, bölgenin tarımsal ve ekonomik yapılanmasında merkezi bir rol oynamaktadır. Yapılan çalışmada, Ordu İli ve İlçelerinde fındık üretiminin m",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7241746607",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Zonguldak ilinde organik ve geleneksel fındık yetiştiriciliği yapan işletmelerin tarımsal mekanizasyon durumu",
+   "text": "",
+   "outlet": "Isparta University of Applied Sciences - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7238582006",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "GİRESUN’DA FINDIK İLE İLGİLİ ETKİNLİKLER VE FINDIK TARIMININ GÜNCEL SORUNLARI",
+   "text": "This article is based on observations and analyzes from the activities carried out on hazelnut farming in Giresun on different dates. The first of the activities that make up the content of the article is the Licensed Warehousing Workshop in Hazelnut, which was held on November 1, 2021 with the cooperation of Giresun Commodity Exchange and the Ministry of Internal Trade, and the second was the Strategic Product of Our Country, Hazelnut, which was held on February 24, 2022 in cooperation with Giresun University and TUGİP (Turkish Food Innovation Platform): Its Importance and its Future is a seminar and panel event. The author participated in both events as an observer, and this article was created with the notes recorded by the speaker and participants from the narratives and presentations. This article consists of introduction, conclusion and a section. In the introduction, the latest in",
+   "outlet": "Hars Akademi Uluslararası Hakemli Kültür Sanat Mimarlık Dergisi",
+   "date": "2022",
+   "url": "https://openalex.org/W4283735550",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Fındık ıslahında gelişmeler",
+   "text": "Dünya fındık üretimi son yılların ortalamalarına göre yaklaşık olarak 900 bin ton olup bu üretim sürekli artış eğilimindedir. En önemli fındık çeşitleri doğal yetişme alanlarındaki geniş bir popülasyon içerisinden üretici gözlemlerine dayalı seleksiyonlarla ortaya çıkarılmıştır. Buna en güzel örnek üstün kalitesi ile ‘Tombul’ çeşidi verilebilir. Fındık ıslahında dikkate alınan temel özellikler meyve ve verim özellikleri, morfolojik ve fenolojik özellikler, dayanıklılık ve anaç üzerine yoğunlaşmaktadır. Türkiye ve İtalya en büyük üretici ülke olmasına rağmen son yıllarda fındık ıslahı konusunda en geniş çalışmalar ABD’de yürütülmektedir. Son yıllarda moleküler marker tekniklerine dayalı çalışmalar üzerine yoğunlaşılmış ve önemli ilerlemeler kaydedilmiştir. EFB ye dayanıklı yeni çeşit olarak ‘Gasaway’ geliştirilmiş ve sonraki çalışmalarda bu dayanıklılık genleri kullanılmıştır. ‘Okay28’, ‘",
+   "outlet": "Akademik Ziraat Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.29278/azd.667662",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Ferrero'nun Fındık Zirvesinden Türkiye'nin Fındık Geleceğine: Giresun Kalite Fındık İçin Yeni Bir Yol Şart",
+   "text": "Fındıkta sürdürülebilirlik, üretici emeği ve Giresun kalite fındığı üzerine değerlendirme yazısının yazar kopyası. Yazı Yeşilgiresun ve Academia.edu’da paylaşılmıştır. Gazete kaydı: https://www.yesilgiresun.com.tr/makale/28115362/omur-yuksel/ferreronun-findik-zirvesinden-turkiyenin-findik-gelecegine-giresun-kalite-findik-icin-yeni-bir-yol-sart",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2026",
+   "url": "https://doi.org/10.5281/zenodo.24577942",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Fındık tarımına küçük ölçekli fındık işletmeleri perspektifinden bir bakış: Giresun-Piraziz örneği",
+   "text": "Amaç: Bu araştırmada, fındık tarım süreci, küçük ölçekli fındık üreticisi perspektifinden; dünya çapında kaliteli fındık üreten bölgelerden biri olan Giresun ilinin Piraziz ilçesi özelinde, güncel sorunları, potansiyelleri ve işleyişi bağlamında irdelenmiştir. Materyal ve Yöntem: Öncelikle, Türkiye ve Giresun bağlamında fındık tarımının genel durumu değerlendirildi. Saha çalışması kapsamında, olasılıksal örnekleme yöntemlerinden biri olan rastgele örnekleme yöntemi kullanılarak, Piraziz ilçesinde belirlenen 200 fındık üreticisi ile anket yapıldı. Üreticilerle yapılan anket ve görüşmelere ek olarak, süreç hakkındaki gözlemler, ilgili kurumlardan alınan veriler ve yetkililerle yapılan görüşmeler de çalışmanın kapsamı içinde değerlendirildi. Araştırma Bulguları: Fındık taban fiyatının düşüklüğü, maliyetlerin yüksekliği, devlet desteğinin yetersizliği, tarımsal örgütlenmenin etkinsizliği, ür",
+   "outlet": "Ege Üniversitesi Ziraat Fakültesi Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.20289/zfdergi.1378059",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’de fındık üretim alanlarının daraltılması politikası",
+   "text": "Türkiye’de fındık; milli gelir, istihdam ve ihracattaki öneminden dolayı stratejik bir konuma sahiptir. Türkiye’nin dünya fındık üretimindeki payı 2017’de 675 bin ton ile %67.1 olup, bunu %13.1 ile İtalya, %4.3 ile Azerbaycan ve %2.9 ile ABD takip etmektedir. Fındık alanlarının plansız bir şekilde artması, özellikle 1980’den sonra arz fazlası sorununu ortaya çıkarmıştır. Arz fazlasının her yıl devam eden bir sorun haline gelmesi nedeniyle, 1983’de çıkarılan 2844 sayılı kanunla fındık alanlarının kontrol altına alınması amaçlanmıştır. Bu makalede, Türkiye’de fındık üretiminin önemi ve kanun sonrası illere göre fındık sökümünün yapıldığı alanlar ile fındık yerine tercih edilen ürünler ortaya konulmuştur. Fındık alanlarının kontrol altına alınmasını amaçlayan kanun, fındık alanlarının daraltılmasında etkili olamadığı gibi, yeni fındık bahçelerinin kurulmasına da engel olamamıştır. Aksine, s",
+   "outlet": "Akademik Ziraat Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.29278/azd.594060",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Advances in Hazelnut (Corylus avellana L.) Rootstocks Worldwide",
+   "text": "Studies on hazelnut (Corylus avellana L.) rootstocks have been limited to date. However, the use of vigorous, non-suckering rootstocks for this species could increase the cost-effectiveness of orchards by reducing the annual need to prune suckers, thus facilitating mechanical harvesting, and reducing orchard management costs and environmental impact. Seedlings of the non-suckering Turkish tree hazel (C. colurna L.) have been used traditionally in Serbia. In the 1970s, the United States Department of Agriculture in Corvallis, Oregon (USA) released the first two non-suckering clonal rootstocks—‘Dundee’ and ‘Newberg’—from open-pollinated seeds of C. colurna. Moreover, selection of C. avellana cvs. with few suckers is continuing. Trials carried out in different countries with own-rooted and grafted plants have shown good performance of grafted hazelnuts. Currently, some nurseries in several ",
+   "outlet": "Horticulturae",
+   "date": "2021",
+   "url": "https://doi.org/10.3390/horticulturae7090267",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Taxol from Corylus avellana: paving the way for a new source of this anti-cancer drug",
+   "text": "",
+   "outlet": "Plant Cell Tissue and Organ Culture (PCTOC)",
+   "date": "2017",
+   "url": "https://doi.org/10.1007/s11240-016-1164-5",
+   "countries": [
+    "BR",
+    "CA",
+    "ES",
+    "FR",
+    "IR"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estudio analítico de la fracción transesterificada del aceite de oliva. aplicación en problemas de autentificación de aceite de oliva",
+   "text": "Esta Tesis Doctoral describe, desarrolla y aplica la metodología de huellas dactilares cromatográficas y espectroscópicas en el ámbito de la autentificación de aceite de oliva. Las aplicaciones se centran en la obtención de datos derivados de la medida instrumental de la fracción metil-transesterificada de muestras de aceite de oliva de diferentes categorías comerciales (virgen extra, virgen y oliva), aceite de orujo de oliva y muestras de otros quince tipos de aceites vegetales comestibles en los que se incluyen aceites de (por orden alfabético): avellana, cacahuete, canola, cártamo, colza, girasol, girasol alto oleico, lino, maíz, palma, semillas, sésamo, soja, trigo (germen), y uva (pepita). El objetivo principal es el desarrollo de métodos analíticos rápidos que conlleven el empleo de diferentes técnicas analíticas como la cromatografía de líquidos acoplada a diferentes detectores o ",
+   "outlet": "Institutional Repository of the University of Granada (University of Granada)",
+   "date": "2019",
+   "url": "https://openalex.org/W2955777534",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Optimization of the fermentation media, mathematical modeling, and enhancement of paclitaxel production by Alternaria alternata after elicitation with pectin",
+   "text": "Alternaria alternata fungus is a potent paclitaxel producer isolated from Corylus avellana. The major challenge is the lack of optimized media for endophytic fungi productivity. In the effort to maximize the production of taxoids by A. alternata, several fermentation conditions, including pH (pH 4.0-7.0), different types and concentrations of carbon (fructose, glucose, sucrose, mannitol, sorbitol, and malt extract), and nitrogen (urea, ammonium nitrate, potassium nitrate, ammonium phosphate, and ammonium sulfate) were applied step by step. Based on the results, A. alternata in a medium containing sucrose 5% (w/v) and ammonium phosphate 2.5 mM at pH 6.0 showed a rapid and sustainable growth rate, the highest paclitaxel yield (94.8 µg gFW-1 vs 2.8 µg gFW-1 in controls), and the maximum content of amino acids. Additionally, the effect of pectin was evaluated on fungus, and mycelia harvested",
+   "outlet": "Scientific Reports",
+   "date": "2024",
+   "url": "https://doi.org/10.1038/s41598-024-63681-w",
+   "countries": [
+    "ES",
+    "IR"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Sustainable Management of Sucker Problem in Hazelnut Cultivation",
+   "text": "Suckers that develop rapidly in hazelnut bottoms compete with the main branches, resulting in yield and quality losses as well as a risk for pest and diseases. Hazelnut suckers are controlled by mechanical, physical and chemical methods. A majority of mechanical methods are impractical in large production areas and physical and chemical methods come to the forefront. Among the physical methods, flaming is an effective method preferred for this purpose. As a result of studies carried out in different countries on the effect of herbicides on suckers, 2.4-D, glufosinate ammonium, paraquat, carfentrazone-ethyl, and saflufenacil have been recommended. For this purpose, 2.4-D, diquat and glyphosate are applied in Türkiye. Aside from herbicides, some nitrogen fertilizers and plant growth regulators were also effective. In Türkiye, hazelnut growers prefer mechanical and chemical applications for",
+   "outlet": "Black Sea Journal of Agriculture",
+   "date": "2023",
+   "url": "https://doi.org/10.47115/bsagriculture.1340757",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mycotoxin contamination in hazelnuts: Food safety challenges in a changing climate",
+   "text": "",
+   "outlet": "Journal of Food Composition and Analysis",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/j.jfca.2025.107699",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Meeting the challenge of varietal and geographical authentication of hazelnuts through lipid metabolite fingerprinting",
+   "text": "Hazelnuts are high-quality products with significant economic importance in many European countries. Their market price depends on their qualitative characteristics, which are driven by cultivar and geographical origin, making hazelnuts susceptible to fraud. This study systematically compared two lipidomic fingerprinting strategies for the simultaneous authentication of hazelnut cultivar and provenance, based on the analysis of the unsaponifiable fraction (UF) and triacylglycerol (TAG) profiles by gas chromatography-mass spectrometry coupled with chemometrics. PLS-DA classification models were developed using a large sample set with high natural variability (n = 309) to discriminate hazelnuts by cultivar and origin. External validation results demonstrated the suitability of the UF fingerprint as a hazelnut authentication tool, both tested models showing a high efficiency (>94 %). The co",
+   "outlet": "Food Chemistry",
+   "date": "2024",
+   "url": "https://doi.org/10.1016/j.foodchem.2024.141203",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Analysis of the Challenges in the Sustainable Hazelnut Supply Chain in Türkiye: A FUCOM-Based Approach",
+   "text": "Although Türkiye is a leader in global hazelnut production and exports, the functioning of a sustainable hazelnut supply chain faces many economic, social, environmental, and structural challenges. The aim of this study is to systematically analyze the sustainable hazelnut supply chain challenges in Türkiye and determine their importance levels. In the study, firstly, the relevant literature was reviewed, and the prominent challenges were identified through expert opinions. Then, the importance weights of the identified challenges were calculated using the Full Consistency Method (FUCOM), one of the multi-criteria decision-making (MCDM) methods. The results indicated that the top three most significant challenges are: “High labor and orchard maintenance costs,” “Yield fluctuations due to climate change,” and “Overuse of pesticides leading to soil and water pollution.” The findings are ex",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2025",
+   "url": "https://doi.org/10.24925/turjaf.v13is2.3651-3662.8267",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Fındıkta Depo Yer Seçimi Sorunsalının Çok Kriterli Karar Verme Teknikleri ile Analizi",
+   "text": "Bu çalışma, işletmelerin fiziksel dağıtım sistemlerini etkin bir şekilde planlamaları için depolama yerlerinin seçimi sorunsalını ele almaktadır. Depo yerlerinin uygun seçilmemesi, işletmelerin rekabet gücünü olumsuz etkileyebilir ve operasyonların başarısız olmasına yol açabilir. Özellikle tarımsal ürünlerin lisanslı depolarda depolanması, ürünlerin kalitesinin korunması ve gıda güvenliğinin sağlanması gibi faktörler açısından hayati öneme sahiptir. Bu çalışmanın odak noktası, Türkiye'nin fındık sektöründe lisanslı depolamanın etkin bir şekilde kullanılması gerekliliğidir. Fındık, uluslararası piyasada önemli bir ürün olup, kalite, fiyat ve üretimde liderliği sürdürme gerekliliği vardır. Ancak sektördeki sorunlar, fiyat dalgalanmaları ve düşük üretim kapasitesi gibi hızla çözülmesi gereken konuları içermektedir. Lisanslı depoculuk sistemi, bu sorunlara çözüm getirebilecek bir yapıya sah",
+   "outlet": "3 SEKTÖR SOSYAL EKONOMİ DERGİSİ",
+   "date": "2025",
+   "url": "https://doi.org/10.63556/tisej.2025.1438",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Classification of hazelnut kernels with deep learning",
+   "text": "",
+   "outlet": "Postharvest Biology and Technology",
+   "date": "2022",
+   "url": "https://doi.org/10.1016/j.postharvbio.2022.112225",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development of a microwave heater system for roasting of hazelnuts: effects on the hazelnut quality characteristics",
+   "text": "Hazelnuts are an important additive in many industrial foods and are consumed as a snack due to their high nutrient content. Due to the increasing energy costs caused by global warming and the high world population, the low-cost and high-quality roasting of hazelnut kernels is gaining industrial importance. In this study, a microwave heater was designed, and its performance characteristics were investigated to roast hazelnut kernels at a low cost without compromising their quality. The prototype microwave heater was modeled in 3D and then manufactured as an experimental setup by selecting the appropriate material. The hazelnut kernels of the Giresun variety (Corylus avellana L.) roasted according to the prototype were analyzed for moisture, ash, color, water activity, free fatty acids, total phenolic content, and aflatoxins. Although the water activity value decreased on average by 34.4%",
+   "outlet": "Journal of Microwave Power and Electromagnetic Energy",
+   "date": "2025",
+   "url": "https://doi.org/10.1080/08327823.2025.2532538",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Postharvest quality losses in hazelnuts: Effects of the Indian meal moth Plodia interpunctella infestation on the chemical quality and nutritional profile",
+   "text": "",
+   "outlet": "Journal of Stored Products Research",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/j.jspr.2025.102896",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of high pressure homogenization (HPH) on microstructure and rheological properties of hazelnut milk",
+   "text": "",
+   "outlet": "Innovative Food Science & Emerging Technologies",
+   "date": "2017",
+   "url": "https://doi.org/10.1016/j.ifset.2017.05.002",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of multi-pass high pressure homogenization on physicochemical properties of hazelnut milk from hazelnut cake: An investigation by response surface methodology",
+   "text": "The effects of high pressure homogenization conditions (pressure, temperature, and hazelnut concentration) on physicochemical properties of hazelnut milks were evaluated, and process parameters were optimized using response surface methodology. Also, the effect of low- and high-temperature heat treatments on properties of hazelnut milk processed according to optimum conditions was investigated. The influence of homogenization pressure was greatest on properties of hazelnut milk followed by hazelnut cake concentration and homogenization temperature within the experimental domain. The optimized experimental conditions for the homogenization of hazelnut milk were 1,140 bar for homogenization pressure, 38.1 °C for homogenization temperature, and 12.97% for hazelnut cake concentration. Under optimized conditions, homogenization process was validated by comparing the quality attributes of opti",
+   "outlet": "Journal of Food Processing and Preservation",
+   "date": "2018",
+   "url": "https://doi.org/10.1111/jfpp.13615",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Examination of modern and traditional applications in hazelnut production",
+   "text": "Hazelnut production in Turkey, which is carried out in a land area of approximately 700 thousand ha and yields ~600 thousand t year-1 of in shell nuts, makes up about 70% of the worldÂs hazelnut production. Turkey is followed by Italy, Georgia, USA, Azerbaijan, China, Iran, Spain, respectively, in terms of major hazelnut producing countries. Italy is the second largest hazelnut producing country with a production area of 70 thousand ha. Its share of world production is approximately 10%. Spain is one other main hazelnut producing country with 14 thousand t year-1. A new European ERASMUS + Project ÂExamination of modern and traditional applications in hazelnut productionÂ was prepared highlighting a ÂCooperation for Innovation and the Exchange of Good PracticesÂ. Four partners from Turkey (Ordu Commercial Exchange, Ordu University, Ordu Governor and Altınordu Chamber of Agriculture),",
+   "outlet": "Acta Horticulturae",
+   "date": "2018",
+   "url": "https://doi.org/10.17660/actahortic.2018.1226.49",
+   "countries": [
+    "ES",
+    "IT",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Comparison of nut losses and foreign material separation efficiencies of hazelnut harvesting machines under different orchard yield conditions",
+   "text": "In this study, the possibilities of using the prototype manufactured hazelnut harvesting machine with a mechanical efficient harvesting unit and hazelnut harvesting machine with a pneumatic efficient harvesting unit in the mechanical harvesting of hazelnuts grown in flat and near flat land conditions were examined and the nut losses and the efficiency values of separating foreign materials were determined to reveal how these machines affect the hazelnut harvesting system. For this purpose, the trials were carried out under five different orchard yield conditions (71.74, 143.48, 215.23, 286.97, and 358.72 kg ha-1). As a result of the experiments, the nut loss and foreign material removal efficiency obtained by hazelnut harvesting with a hazelnut harvesting machine with a mechanical effective harvesting unit were determined between 34.39-37.92% and 96.91-95.62%, respectively. The nut losse",
+   "outlet": "Turkish Journal of Food and Agriculture Sciences",
+   "date": "2024",
+   "url": "https://doi.org/10.53663/turjfas.1432844",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Responsible sourcing practices in hazelnut industry",
+   "text": "Companies may play an important role to guarantee the supply of their basic raw ma terials and hereby to support sustainability. The aim of this study is to investigate the companies’ responsible sourcing practices in hazelnut industry in Turkey. Turkey is the world’s leading producer and exporter of hazelnuts, accounting for around 75% of the world’s supply. Survey, interview and analysis of secondary data method were used together. Responsible sourcing practices of companies were analysed into two parts as assessment and collaboration. Besides, under-age workers on hazelnut production are one of the major problems that companies ha ve to struggle to prevent it in the context of responsible sourcing. Keywords: Responsible sourcing, hazelnut, Turkey",
+   "outlet": "Global Journal of Business Economics and Management Current Issues",
+   "date": "2018",
+   "url": "https://doi.org/10.18844/gjbem.v8i1.3294",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Genetic diversity and domestication of hazelnut (Corylus avellana L.) in Turkey",
+   "text": "Societal Impact Statement Hazelnut is consumed worldwide and is of critical economic importance to the rural communities of Turkey's northern coast. A new disease outbreak has drastically decreased yields across Turkey and climate change is emerging as a new threat to cultivation. Our study is the first to provide a genomic perspective on diversity in this vulnerable crop, which will prove valuable for future breeding efforts. Such research into perennial crops like hazelnut can help to improve farmer livelihoods and ensure the sustainability of crop production in a changing world. Summary Assessing and describing genetic diversity in crop plants is a crucial first step toward their improvement. The European hazelnut, Corylus avellana L., is one of the most economically important tree nut crops worldwide. It is primarily produced in Turkey where rural communities depend on it for their l",
+   "outlet": "Plants People Planet",
+   "date": "2020",
+   "url": "https://doi.org/10.1002/ppp3.10078",
+   "countries": [
+    "FR",
+    "GB",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Aspergillus decontamination in hazelnuts: Evaluation of atmospheric and low-pressure plasma technology",
+   "text": "",
+   "outlet": "Innovative Food Science & Emerging Technologies",
+   "date": "2019",
+   "url": "https://doi.org/10.1016/j.ifset.2019.04.014",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Powdery Mildew Detection in Hazelnut with Deep Learning",
+   "text": "Hazelnut cultivation is widely practiced in our country. One of the major problems in hazelnut cultivation is powdery mildew disease on hazelnut tree leaves. In this study, the early detection of powdery mildew disease with the YOLO model based on machine learning was tested on a unique data set. Object detection on the image, which is widely applied in the detection of plant diseases, has been applied for the detection of powdery mildew diseases. According to the results obtained, it has been seen that powdery mildew disease can be detected on the image. In the network trained with the Yolov5 model, diseased areas were detected with 95% accuracy in leaf images containing many diseases. Detection of healthy leaves, on the other hand, was tried on images with complex backgrounds and could detect more than one leaf on an image with 85% accuracy. The Yolov5 model, which has been used in man",
+   "outlet": "Hittite Journal of Science & Engineering",
+   "date": "2022",
+   "url": "https://doi.org/10.17350/hjse.1115215",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Utilization of different oils and fats in cocoa hazelnut cream production",
+   "text": "In this study, textural, rheological, particle size distribution (PSD), and sensory analyzes were performed to determine the possibility of using different oils or fats in production of cocoa hazelnut cream. The cream sample containing the margarine did not show oil separation as in the control samples. The closest accelerated fat separation values to the control samples were observed in cream samples containing margarine (6.87%) and sunflower seed oil (9.87%). The numerical D[4,3] values, represent the volume weighted mean particle diameter, obtained in samples with olive, sunflower seed, and palm super olein oils resembled results for control samples. Among the experimental samples, cream samples with hazelnut, margarine, and sunflower seed oils had the highest flavor and aroma scores. As fat or oil solidity increased, the oil separations and the flow behavior index decreased; however,",
+   "outlet": "Journal of Food Processing and Preservation",
+   "date": "2019",
+   "url": "https://doi.org/10.1111/jfpp.13930",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Bleaching of Hazelnut Oil Before and After Deacidification",
+   "text": "Hazelnut oil extracted from hazelnut fruits is refined to enhance its edible properties. Bleaching is one of the key refining steps for high‐acid oils such as hazelnut oil because they are generally subjected to physical refining. This study aimed to investigate the effects of earth type and deacidification on hazelnut oil quality during bleaching. For this purpose, degummed and deacidified hazelnut oils were subjected to bleaching using neutral and acid‐activated clays at various ratios (1.25%, 2.50%, and 3.75%). Deacidification was achieved using a molecular distillation (MD) unit, and the free fatty acid (FFA) content of degummed hazelnut oil was reduced from 12.6% to 2.24%. The MD process also effectively decreased peroxide value (PV) and tocopherol content, which were also reduced by bleaching treatments. More tocopherol loss and peroxide decomposition were also observed with acid‐a",
+   "outlet": "European Journal of Lipid Science and Technology",
+   "date": "2025",
+   "url": "https://doi.org/10.1002/ejlt.70080",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Application of TOPSIS methodology to determine optimum hazelnut cake concentration and high pressure homogenization condition for hazelnut milk production based on physicochemical, structural and sensory properties",
+   "text": "",
+   "outlet": "Journal of Food Measurement & Characterization",
+   "date": "2018",
+   "url": "https://doi.org/10.1007/s11694-018-9857-6",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Hazelnut Cultivation in Kalekaya Neighborhood (Onikişubat/Kahramanmaraş)",
+   "text": "The hazelnut plant, which is suitable for growing in humid climatic regions in terms of its geographical features, has started to be produced in Giresun for the first time in Turkey and has taken its place among the products that are important in the country’s foreign trade. Hazelnut, which has been known since ancient times and has a special place in the historical process, has now become an economic product for the Kahramanmaraş Kalekaya Neighborhood. In the study, it is aimed to increase the recognition and awareness of hazelnut production in Kalekaya in the region, to determine the contribution of hazelnut to the local economy and employment, and to reveal the problems encountered in the production process. In the study, a semi-structured interview form was used as a data collection tool, and the interviews with hazelnut producers were evaluated in tables. Participants stated that th",
+   "outlet": "",
+   "date": "2023",
+   "url": "https://doi.org/10.5152/egj.2023.23053",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Regional foods in the tourism value chain: the case of Hazelnut of Brunyola",
+   "text": "This paper aims to analyse the participation of a local product in the tourism value chain, from the supply perspective. Based on a qualitative case study, interviews were carried out with hazelnut producers from Brunyola, in Girona, north-eastern Catalonia. The results showed the influences of internal and external factors, such as climate change, on the present and future conditions of the value chain in the context of food tourism management and marketing. Stronger collaboration between public and private stakeholders would help the producers face the challenges of the transforming hazelnuts, and the region, into a tourist attraction.",
+   "outlet": "Miscellanea Geographica",
+   "date": "2023",
+   "url": "https://doi.org/10.2478/mgrsd-2023-0003",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development of Pretreatment Strategies for the Fractionation of Hazelnut Shells in the Scope of Biorefinery",
+   "text": "Hazelnut shells are an important waste from the hazelnut processing industry that could be valorized in a multi-product biorefinery. Individual or combined pretreatments may be integrated in processes enabling the integral fractionation of biomass. In this study, fractionation methods based on alkaline, alkaline-organosolv, organosolv, or acid-catalyzed organosolv treatments were applied to raw or autohydrolyzed hazelnut shells. A comparative analysis of results confirmed that the highest lignin removal was achieved with the acid-catalyzed organosolv delignification, which also allowed limited cellulose losses. When this treatment was applied to raw hazelnut shells, 65.3% of the lignin was removed, valuable hemicellulose-derived products were obtained, and the cellulose content of the processed solids increased up to 54%. Autohydrolysis of hazelnut shells resulted in the partial solubili",
+   "outlet": "Agronomy",
+   "date": "2020",
+   "url": "https://doi.org/10.3390/agronomy10101568",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of torrefaction on lignin-rich biomass (hazelnut shell): Structural variations",
+   "text": "Although the role of torrefaction on individual macromolecules of biomass including hemicellulose, cellulose, and lignin has been studied in detail, the behavior of lignin-rich biomass during torrefaction has not been identified properly. Therefore, this study focuses on the determination of the effects of torrefaction on a high-lignin content hazelnut shell (HS) at 300 °C that is regarded as the upper temperature limit for torrefaction. In this way, the fuel properties, chemical composition, and the functional groups of biochar produced from torrefaction were compared with those of the untreated HS. Upon torrefaction, the carbon content increased 34.5% and the oxygen content decreased 33% which means an improvement in fuel properties at the expense of a 19.7% loss in hydrogen content. Accordingly, the torrefaction process changed the chemical composition of biomass from C6H9.95O4.26 to ",
+   "outlet": "Journal of Renewable and Sustainable Energy",
+   "date": "2017",
+   "url": "https://doi.org/10.1063/1.4997824",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [],
+ "rejected": [],
+ "not_found": {},
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "status": "gemini_failed",
+ "error": "Gemini yanıt vermedi (gemini-3.8-flash: HTTP 429; gemini-3.8-flash: HTTP 429; gemini-3.7-flash: HTTP 429; gemini-3.7-flash: HTTP 429; gemini-3.6-flash: HTTP 503; gemini-3.6-flash: HTTP 503; gemini-3.5-flash: HTTP 429; gemini-3.5-flash: HTTP 503; gemini-2.5-flash: HTTP 404)"
+}

@@ -181,8 +181,15 @@ def openalex(key, log):
     return out
 
 
+def timed(fn, key, log):
+    t0 = time.time()
+    out = fn(key, log)
+    log.append(f"{fn.__name__} {time.time() - t0:.0f}s")
+    return out
+
+
 def collect(key, log):
-    raw = google_news(key, log) + gdelt(key, log) + openalex(key, log)
+    raw = timed(google_news, key, log) + timed(gdelt, key, log) + timed(openalex, key, log)
     seen, out = set(), []
     for s in raw:
         k = re.sub(r"\W+", "", s["title"].lower())[:90]
@@ -340,7 +347,9 @@ def scan(key, models, log, fixture=None, mock=False):
     if not models:
         rec["status"] = "sources_only"
         return rec
+    t0 = time.time()
     model, out = mock_extract(sources) if mock else gemini_extract(models, build_prompt(key, sources))
+    log.append(f"gemini {time.time() - t0:.0f}s")
     rec["model"] = model
     by_id = {s["id"]: s for s in sources}
     for i, p in enumerate(out.get("problems", [])[:8], 1):

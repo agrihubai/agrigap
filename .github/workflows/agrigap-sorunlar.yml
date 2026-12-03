@@ -38,6 +38,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -74,8 +76,11 @@ jobs:
           git add problems
           git diff --cached --quiet && { echo "Değişiklik yok."; exit 0; }
           git commit -m "sorunlar: $(python -c "import json;print(', '.join(json.load(open('problems/last_run.json'))['crops']))")"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            echo "Yükleme denemesi $i başarısız; tekrar deneniyor."; sleep 10
+          done
+          exit 1
 
       - name: Siteyi yenile (GitHub Pages)
         if: steps.guard.outputs.skip != 'true'

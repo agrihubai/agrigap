@@ -420,10 +420,12 @@
     "focus": "Eğimli arazilerde mekanize hasat eksikliği ve kahverengi kokarca biyolojik mücadelesi — işçilik ihtiyacıyla kesişimi",
     "query": "(hazelnut AND (harvesting OR mechanization OR harvester OR \"Halyomorpha halys\" OR \"stink bug\")) AND (labor OR labour OR workforce OR worker)",
     "link_domain": "labour",
-    "status": "pending",
+    "status": "published",
     "suggested_by": "TRG-005",
     "crop_label_en": "Hazelnut",
-    "focus_en": "Lack of mechanised harvesting on steep land and biological control of the brown marmorated stink bug — overlap with labour needs"
+    "focus_en": "Lack of mechanised harvesting on steep land and biological control of the brown marmorated stink bug — overlap with labour needs",
+    "report": "discoveries/2026-12-04-trg-026-findik.md",
+    "processed_at": "2026-12-04T01:07:59.566849+00:00"
   },
   {
     "id": "TRG-027",
@@ -435,11 +437,13 @@
     "region": "TR",
     "focus": "Tasnif, paketleme & izlenebilirlik işinde makine & donanım: dünyada 151 yayın var, TR kaynaklı yayın yok",
     "query": "(lettuce) AND (grading OR sorting OR packaging OR packing OR labelling OR labeling OR traceability) AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)",
-    "status": "pending",
+    "status": "published",
     "suggested_by": "Teknoloji Boşluk Haritası",
     "matrix_cell": "c08|pack|mech",
     "crop_label_en": "Lettuce",
-    "focus_en": "Grading, packing & traceability — machinery & hardware: 151 publications worldwide, none from TR"
+    "focus_en": "Grading, packing & traceability — machinery & hardware: 151 publications worldwide, none from TR",
+    "report": "discoveries/2026-12-04-trg-027-marul.md",
+    "processed_at": "2026-12-04T01:08:03.704636+00:00"
   },
   {
     "id": "TRG-028",
@@ -895,5 +899,72 @@
     "link_domain": "labour",
     "status": "pending",
     "suggested_by": "TRG-025"
+  },
+  {
+    "id": "TRG-056",
+    "production_system": "Sebze Yetiştiriciliği",
+    "crop_group": "Sebzeler",
+    "crop": "Brokoli & karnabahar",
+    "crop_en": "broccoli OR cauliflower",
+    "stage": "Hasat & Mekanizasyon",
+    "region": "TR",
+    "focus": "Hasat işinde makine & donanım: dünyada 115 yayın var, TR kaynaklı yayın yok",
+    "focus_en": "Harvesting — machinery & hardware: 115 publications worldwide, none from TR",
+    "crop_label_en": "Broccoli & cauliflower",
+    "query": "(broccoli OR cauliflower) AND (harvesting OR harvester OR harvest OR picking) AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor) NOT (\"energy harvesting\" OR \"energy harvester\" OR \"energy harvesters\" OR \"pick and place\" OR \"pick-and-place\")",
+    "status": "pending",
+    "suggested_by": "Teknoloji Boşluk Haritası",
+    "matrix_cell": "c10|harvest|mech"
+  },
+  {
+    "id": "TRG-057",
+    "production_system": "Açık Tarla Tarımı",
+    "crop_group": "Tarla Bitkileri",
+    "crop": "Mercimek",
+    "crop_en": "lentil",
+    "stage": "Toprak & Girdi",
+    "region": "TR+EU",
+    "focus": "Toprak işleme & analiz işinde yazılım & yapay zekâ: dünyada yalnızca 4 yayın; aynı gruptaki ürünlerde bu iş için ortanca 49 yayın",
+    "focus_en": "Tillage & soil analysis — Software & AI: only 4 publications worldwide; median of 49 for this task in the same crop group",
+    "crop_label_en": "Lentil",
+    "query": "(lentil) AND (tillage OR \"soil preparation\" OR seedbed OR plough OR plow OR subsoiler OR \"soil sampling\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+    "status": "published",
+    "suggested_by": "Teknoloji Boşluk Haritası (D adayı)",
+    "matrix_cell": "c41|soil|digi",
+    "d_candidate": true,
+    "report": "discoveries/2026-12-04-trg-057-mercimek.md",
+    "processed_at": "2026-12-04T01:07:57.168248+00:00"
+  },
+  {
+    "id": "TRG-058",
+    "production_system": "Çok Yıllık Bahçe & Bağcılık",
+    "crop_group": "Meyveler",
+    "crop": "Fındık",
+    "crop_en": "hazelnut",
+    "crop_label_en": "Hazelnut",
+    "stage": "Hasat & Mekanizasyon",
+    "region": "TR",
+    "focus": "Eğimli arazilerde mekanize hasat eksikliği ve kahverengi kokarca biyolojik mücadelesi — işçilik ihtiyacıyla kesişimi — pazar ve maliyet yapısıyla kesişimi",
+    "focus_en": "Lack of mechanised harvesting on steep land and biological control of the brown marmorated stink bug — overlap with labour needs — overlap with market and cost structure",
+    "query": "((hazelnut AND (harvesting OR mechanization OR harvester OR \"Halyomorpha halys\" OR \"stink bug\")) AND (labor OR labour OR workforce OR worker)) AND (price OR market OR consumer OR economic OR cost OR profitability)",
+    "link_domain": "market",
+    "status": "pending",
+    "suggested_by": "TRG-026"
+  },
+  {
+    "id": "TRG-059",
+    "production_system": "Sebze Yetiştiriciliği",
+    "crop_group": "Sebzeler",
+    "crop": "Marul",
+    "crop_en": "lettuce",
+    "crop_label_en": "Lettuce",
+    "stage": "Hasat Sonrası & Biyo-Atık",
+    "region": "TR",
+    "focus": "Tasnif, paketleme & izlenebilirlik işinde makine & donanım: dünyada 151 yayın var, TR kaynaklı yayın yok — işçilik ihtiyacıyla kesişimi",
+    "focus_en": "Grading, packing & traceability — machinery & hardware: 151 publications worldwide, none from TR — overlap with labour needs",
+    "query": "((lettuce) AND (grading OR sorting OR packaging OR packing OR labelling OR labeling OR traceability) AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)) AND (labor OR labour OR workforce OR worker)",
+    "link_domain": "labour",
+    "status": "pending",
+    "suggested_by": "TRG-027"
   }
 ]

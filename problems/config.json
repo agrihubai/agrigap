@@ -1,5 +1,5 @@
 {
-  "_note": "Gerçek Sorunlar taraması (scripts/problem_scan.py) ayarları. 'order': önce C ve D raporlarındaki ürünler, sonra diğerleri. Her çalışmada henüz taranmamış ya da en eski taranmış 'per_run' ürün alınır.",
+  "_note": "Gerçek Sorunlar taraması (scripts/problem_scan.py) ayarları. 'order': önce C ve D raporlarındaki ürünler, sonra diğerleri. Her çalışmada henüz taranmamış ya da en eski taranmış 'per_run' ürün alınır. Yapay zekâ adımı düşen ürünler bir sonraki çalışmada yeniden denenir.",
   "per_run": 3,
   "since_years": 3,
   "paper_from_year": 2015,

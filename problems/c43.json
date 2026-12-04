@@ -2,20 +2,9 @@
  "crop": "c43",
  "tr": "Fındık",
  "en": "Hazelnut",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "method": "problem_scan v1",
  "sources": [
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Avrupa Fındık Fiyatı, 30 Nov 2026: EUR 6.826/kg FOB",
-   "text": "",
-   "outlet": "CMB News",
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSnY4ZTI2Y2RjVXQ1LVNDdnVTRGxWeElvVHcxaVJhdUI2aGFJNkNtMElnN0xpSGlCcWV4NEtkSTFEUG85azFEYnZ5WXQzYWJRTzFhVWJ2QVVxZk10MVg2NjJWaDVhLTdkWG5VX2MzSlhUdnA2S2kwMTBHNW1SNUMwS3oxaVktbGZZRU0yclU5bXVNVnBEWk1OU29vV3BoQnNtMzBUa3NCMlA5Zw?oc=5",
-   "via": "Google News",
-   "id": "S1"
-  },
   {
    "type": "news",
    "lang": "tr",
@@ -25,29 +14,18 @@
    "date": "2026-09-09",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOF9tUUFKVktCQnh3ZTdhYUlDMjB2a1JRMEtvSUR6eDZxcHJlSVBSWW92NDQ5LVdXWnpXS1pnWTNDdk5kNzRzckZXZS1ZSlhnSG9tYmwyQ1RwdUZjNEt5dC1jZDFMRmRESF9uWXlSR3llR0ZXOEx4X1NXRVhxbHdZOXRjTHpvTGRXZHJ3ZQ?oc=5",
    "via": "Google News",
-   "id": "S2"
+   "id": "S1"
   },
   {
    "type": "news",
    "lang": "tr",
-   "title": "MUSA Ö. KIROĞLU / Fındıkta asıl sorun fiyat değil rekabet!",
+   "title": "Yerli Bir Firma Fındık Hasadı İçin Makine Geliştirdi",
    "text": "",
-   "outlet": "Ünye Kent Gazetesi",
+   "outlet": "Yeşilgiresun Gazetesi",
    "date": "2026-12-01",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORVhzMDhzbUNaQy1UeXdjQ0pwb1JqR2lhZjJrZ2I0NmsxWlpfUkhsTkxQbnpjN2F4emhmUEk5MkZDVk1oM3lUSGJtWXUwLWVrTjhja243aUxxdlRwYlBfaW9Gb3k5ekFkTTFXYm5jeUJFcXlNcUkyazRGOUJ1bDJTYWtpV25vZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZFhyUXdoNXRSZmx3MmR0YWFFRno1MEcyekFERDYyMUQyZUowWVpldDVpR1gyUi1uMTBlVXFFWFZaZjl3SVR4MHZab200eXZucG4ycGdxZkRQeUM5SmR3RzgyRTVjbE1BejJqR09wMkVWendfZVpTN1V0MndTaUI1SWNVMXRPUVU3U1JDaENSeTQ4ZUU4RmJRbXJvTzVzUVox0gGmAUFVX3lxTE9NSGxJbWlzQVloT2RDQUZ4cE1DRGJLeWxlM2I5TkRZeHUyVDg5c1luM3NEeUZWbTNzN3VmckNVOGh6cVVBN09Ld28tNWVwenVBWWh1VzIzQWpQNlJYelZ1aEZibnFCNG5pckY0SzRBNC1BdExZWW5BeHBvYlMxWHQ1M25tY0RjZWRTM0ZhNjQwMWlFV05NV1p2UzFFckFLZUtXeWRtdVE?oc=5",
    "via": "Google News",
-   "id": "S3"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Fındık hasadında iş gücünü azaltan yerli makine geliştirdiler",
-   "text": "",
-   "outlet": "Haber 1",
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3QtRzcyNnJTRDlnWjdQRDFBYzNhWFl3S011c005MDlvdExtVXcwcElXRF9Kc1VJNkVrOUd6NWxjNnhoRkg1TVMwQ284ZUwyQnZpbnhtZm0tUElxWlZxSVMxVzhOX2dIdXhmTVB3ZjVXazFLU2NFYzFVNDRaTlVTTjhneE9MUVFVXzhjMXdDeTd1dlA2eEdfTA?oc=5",
-   "via": "Google News",
-   "id": "S4"
+   "id": "S2"
   },
   {
    "type": "news",
@@ -58,95 +36,40 @@
    "date": "2026-09-04",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYVRHdlc2a183ajB4ZFBwS3hlbmJNX2xsdE9vaGQ0UnBqM05RVFotMUhSWkxkMlZHdkxMN09zRWsyZHZPdXUtakVaRU12OW5PaTdJbGRQTER3SmVPVmk0T0ZoMHpyWVRBX2Y0RlVnMXc5YWwxSUJYbHZ2TzNKZ2RFMmliVTItaFlaNXdBRy1PV0pNT3JlcUlBMUtlN1lTeU04aUNhLURCTQ?oc=5",
    "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "MUSA Ö. KIROĞLU / Fındıkta asıl sorun fiyat değil rekabet!",
+   "text": "",
+   "outlet": "Ünye Kent Gazetesi",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORVhzMDhzbUNaQy1UeXdjQ0pwb1JqR2lhZjJrZ2I0NmsxWlpfUkhsTkxQbnpjN2F4emhmUEk5MkZDVk1oM3lUSGJtWXUwLWVrTjhja243aUxxdlRwYlBfaW9Gb3k5ekFkTTFXYm5jeUJFcXlNcUkyazRGOUJ1bDJTYWtpV25vZw?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ordu’da fındık, kışın da patoza girdi İhlas Haber Ajansı",
+   "text": "",
+   "outlet": "İhlas Haber Ajansı",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM1ZZcjR1M3hMbldsNVQ1ODBRTmJlRnFiZlROTnpXVG5TbEVlcW1iYk9MTkNoZlgtdExSMFFYMFA3LXhIODdEemQyUnpsUXdJVEFSRkp1bWhjM0ZFbUxtUnhVeXUxbHR6X0FFZ2ZrSlJGWU4yaG45bFhQdU00Mkt3VzIyWWtSLVFvcUNZ?oc=5",
+   "via": "Google News",
    "id": "S5"
   },
   {
    "type": "news",
    "lang": "tr",
-   "title": "Niksar'ın Yanıbaşında Ev Yangınında Tonlarca Fındık Zarar Gördü - YEREL - Niksar Danişmend Gazetesi",
+   "title": "Giresun'da fındık işçi yevmiyesi bin 101 lira olarak belirlendi",
    "text": "",
-   "outlet": "Niksar Danişmend",
-   "date": "2026-11-14",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONDZRbHh5dFM2SW9idzhEdUpOdWVKLW5ndWthUU4zejRwczNGRXhUazdJOW5uUnlGaUFfaHpIR1YwY2RlbVpBM3o2eElHQzdnS0F0T2c5R3FTQkYzb2xkZnZLdENlZVhueGYzZTI3TFk3QjNxMmpJR29vdW9hTHYzVEZUcWhyTjA4SHpCQUwtc3pwNVc4emFtaVRYN0gtMU9mRGo5aA?oc=5",
+   "outlet": "Uzmanpara",
+   "date": "2026-07-18",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORkpHbEhwMEpwTW9lYzNHMnl6UDdBNXFnNTg2N1hueExuTXZtNmw3a0hRVnByWm82VnVTRm45R1FKaGdwSGRES1VWMzR5dVZxcG1yZjcySFpKdk5kc3RBRk8yeTU0NnM5QjRxNlZCTlJWYmJTeGZHYTQtalJaTUxXZURVRlFIWHZRbGNNTVJFa1BlbmM3VU5SNVVMcTJRVkprWXhyaGdSanZWd19PNkZOTUJ2SUU?oc=5",
    "via": "Google News",
    "id": "S6"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Giresun Valiliği 2026 yılı fındık işçi ücretlerini açıkladı",
-   "text": "",
-   "outlet": "MİA Haber",
-   "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa3RGOWZ0TzdzVDQzVDc0aF9oemRHc2VlVXNKT3lpVURDam5NTzdqZ3YyUDVlS2dOSDZFVkp0dDYxdlVxUktUUmUzMnJCTHhsSkJrNE5McWt4aHh6ajdQZy1xeTNqSUtGaE55YU1NQVJ1UkhnUU1oTklGOWYwRVhOcnVwSDk5cFgyWHNzVjg3amFOTWNiWHVJSWF2TFg?oc=5",
-   "via": "Google News",
-   "id": "S7"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Ahşap evde çıkan yangında 4 ton fındık zarar gördü",
-   "text": "",
-   "outlet": "Haberton",
-   "date": "2026-11-09",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Da3ExRVZUdWtwS1JSMmJCS0tIRG9oOHRuR0p3cVBpNEliY0hKcXp5R2l1NTZWbVk4SkVPb0h5YW1rVmxwRU9FVlEzdHV0a09pc0s2RHBjbzFKMTYxN3BwRUFkSG1FajlOenE4WHREU2hpdzBrM0dnd0E1TzE?oc=5",
-   "via": "Google News",
-   "id": "S8"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Ordu'da evde çıkan yangında 5 ton fındık zarar gördü",
-   "text": "",
-   "outlet": "Habertürk",
-   "date": "2026-11-09",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPODlJMVVkblUySlp0NzltVGxkS1NqSGhLa3hoY1BXejBUOXFwUGYycHlUT1VxYVRfbWxFRjNfMDhkYzNhVzZPSkRUOElNTnVrTUVISGtpX1F3eDRlb0k2TXJoSWFyd2otb29BNkQ1ZHBxNHN3N0NzU0pLN2l5Y0lNS2ZvOEZKN3pwT3RZa29iNmx3MDF4MnpxTjJJUkhJRHA0X1JyX0dTbVRTeVJrOUkzak8wZw?oc=5",
-   "via": "Google News",
-   "id": "S9"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Ordu’da yaklaşık 5 ton fındık, yangında zarar gördü",
-   "text": "",
-   "outlet": "Haber7",
-   "date": "2026-11-09",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTmo4aHNkbGlzOW5hX1dVa1gtTVhjU1oxTnNIXzhiODhRLVRRbEhkX0lCU3BqSFlQQldTeWYxemVHYUVKOUl3UHRYakZVc1ZtVmw3OF9xalowSVd4Ql9IUGpKXzFfcVFrZVE5VllZNk1FOFBxNHhTWW1pZVBvLXZIalcyQzk1X1VIUWNka2gzQjctR3JMUnQtetIBoAFBVV95cUxObmdvM1BwNFcyYTFFcGJ1SWhHaHFpWjNKbDU2Qlh6NHBfRFgwUVoybXFyamtEaS1SeE9LMTlwaE05Y0VwTVdPb0dTZi1UMVlQMkJYbFpZRGdGNUhKUXQ2Wk1qcGJiWkZXRy1Tdkd6cWVKWFNRY1VRQV9CbkN1LVdQYjNJU0xEUUlUTGprRk1VRU9qNF9LSElyUWdQYXNERHR5?oc=5",
-   "via": "Google News",
-   "id": "S10"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Fındık hasadında file kullanımı işçi maliyetlerini düşürüyor - Finans haberlerinin doğru adresi - Mynet Finans Haber",
-   "text": "",
-   "outlet": "Mynet Finans",
-   "date": "2026-09-12",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWG90OGVZTTFBYlUySy1mMWI1UWt2NTkxS2ljUE5WNXNmb25pSkMyNXV0UERncWZRU3RiaFdhWk53dDNuSG1tTGtYQmtyY3d2UXpHN19VbGR5VmNNZHZ1RlJzbnFTNXdUMWF3VV9pRm1vdDBKUE1vZUFxY0o2dFh4WnlfWlcwTnJxMlE1XzlqZGxvNWs3VUJwbk1LX3VoVzc1UlZUUlNWX2ctY3prVzA0N2N5WdIBogFBVV95cUxNbDh2UnFJZ2JYQ0EzaDctWHhfVElPSnZNNjFIQ3ZQYnkxWXdnRlJlamZiM3NyM01LcnN2OVBlSGdxNExJcW9QMUNUYVRFSlEyNnFuM3A4MU1GUzlzR3NwdDkxN2ZOVFN2RTNDbnV6aEFsYmt1V0oxb1Fkbm51cXl1NmVoZFk0dzkwOThMZ0RWWjN5ZWV0djVaeFR6WHBkYUFiQ0E?oc=5",
-   "via": "Google News",
-   "id": "S11"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Fındık hasadında çocuk işçiliğiyle mücadelede 13 yıllık birikim geleceğe taşınıyor",
-   "text": "",
-   "outlet": "International Labour Organization",
-   "date": "2026-09-02",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNalV0WWFfdDFwdjFBTE1Gd1VDc2tqMHFuZmc4d2F5NU0tbG1KdkVqT3dfS3dFUHJHU1R5VDNpLTBvc2Y5OENRQlRHLXBpcVNUTlROOXNQQzdmbElGdE1hUXhtZTM5UHFhLVVvbUx5dDBIOEJFSnlKSVZEY1ZzNzJ0VFZQdzlGTkxOcnhFdEZlUUJCSmprVkZZU2ZTeV9fV0VNZUNoNzBOYXlXa2Qzb2pXSV9RM2lCcTVkVGd4ZzROX3F5VVNpZ1pEakVQZXgwTzgtSW10VnZ6Y3JaMGZxRkRLaTMxckUwTDdCUUFpQ1VhUlNpMHdwNHN0WFI3cEk?oc=5",
-   "via": "Google News",
-   "id": "S12"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Fındık hasat filesi desteğiyle maliyetler azalıyor - Ordu GÜLYALI Haberleri",
-   "text": "",
-   "outlet": "DHA | Demirören Haber Ajansı",
-   "date": "2026-09-09",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRms4UmZYMXJoajRybjVzVEZ5YnZYckZkMzBldDhCM3BwbnljYkNrNVZMWW5HX2E3TmNQWjlmTVRWSE1VQ1NvWEZKWWNRZWJVQWdJTkJXZFkxMzRiQzN2aU5UeUxlNnJ4VXV5Z2NPRFJNcDlBNWxwUmRYOEtycWRXeVQ2TjlxNUU4SkpZVHd0OXJsclFnSGRnVzc2NmNVbFNYTW1IUFduQkRMdw?oc=5",
-   "via": "Google News",
-   "id": "S13"
   },
   {
    "type": "news",
@@ -157,7 +80,29 @@
    "date": "2026-08-10",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeXFhZkdNeUlvaU9NOVVIeVNkcUpwNkJ5TGE3V1FDTXZtTkFNeHM1M0l2TXlTN040NERnOVUtTUswWWpwRXhHVTJYb0Q2RjJLbEZUX1M0V1FwSFRfUDQ3RmtPdTV3djFYWUZBTmswOVBTaHVLdU84MGlhcHA5V2RUZEhGZDJWZ1ROcjRGU1ZB?oc=5",
    "via": "Google News",
-   "id": "S14"
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Trabzon il ve ilçeleri için 2026 yılı fındık hasat tarihleri belli oldu",
+   "text": "",
+   "outlet": "61SAAT",
+   "date": "2026-07-27",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSHh2NFFmOTNkQ1J2aU5MM3VUbFAyOUlocElCWkswdnV1WEhoZ09xUEpKTjlOdU9YZWdjcGtfTVd1ZG1NWEVtVVVaT0czUkJpcUFXRUpFcEdrbkpRaXc2cmlWTlRFOWJ3ZGxFa0wxZXBDVHYtS1pERTN3OHBSb1F0alVCYW9nWkZ1bF9yWVZFZFB5MkQ0OG9Sckln?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Trabzon'da fındık hasat tarihleri belli oldu",
+   "text": "",
+   "outlet": "Dünya Gazetesi",
+   "date": "2026-07-27",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY0ZibXF5WDJhNDFvcG5SeV9obTZla29nazhSOFJENlh3T2xXMVl6VHRPeVk4LW5xeEV3Z01pa3Znd3hvekJOTE5WM0czekROOXl3LVd4X0FmUGJzWDZsOUp6NkhKbDMtOEQ2WjU3M2JqMkVzVnFjaTFFTEdncGl1cm4tSDktZFIxT3NFYVBIaVA?oc=5",
+   "via": "Google News",
+   "id": "S9"
   },
   {
    "type": "news",
@@ -168,84 +113,84 @@
    "date": "2026-09-09",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdHZqZGl3OVlDMl9UeGdvc0RuUU8taEc1a3oybENTQk1xOW5yRGZiX1o1QS05OGtZNmgybUlZeF9NNGowVmtmOWxUakMzWFlndUowRkh5anJtOVdZZDFXMkh5WUVWeGE0TWwxV2QxUnllLWNKSllfTF9IWWNhVDFFR3dweHVQbS1ycWRoRW5NTVJTSXRQejZ5c2IyRk1jZXJwZ2NsVmRuVUVzTkJSMUpiWUNTdnJBaXNaM0lCQ1dzUnRONjFXQ3FwNkIxeHViNnBvbUs5Vzg1YzJHTXZaa1VwYjJMSzJyZw?oc=5",
    "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Trabzon'da fındık hasat tarihleri belli oldu - Finans haberlerinin doğru adresi - Mynet Finans Haber",
+   "text": "",
+   "outlet": "Mynet Finans",
+   "date": "2026-07-27",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdVNIc2ZpWEhxWmxZai1aS0tiNGZMSktzeS1PMEFrNml5QVlPUmdSbm1KREprb09WX1FMaWRuSUwwaHlTM0VzMVF3QUxIcjJVb3ZPck1DSmp5QUpjb1FzdEs1aGZMblp5ZU5ndHFNUmxaU2J1ck9GSWlQLTJjdEN2OEVnTTZCMTlPODlheE9oODk5RDNSbHo2RzVDTU5NZ9IBjAFBVV95cUxOTERMN0x2N1FZQU50N1BNdFBjcjZMbE9PTnlSZUxsMFFlZlVXSUh6STlLbHlLdjhUY3VrbHI4OENBWVdZYVZjUDVSU1Vlc3lGXzlrMUhrMUhMQmZ6Q2V2dWs2Uy14eUg0WDZzRnVDekRYZ0xld2xnQ0ktNjN0VDhqc1FMNmJsUXV5VEV4Yg?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Giresun'da fındık işçi yevmiyesi belli oldu! 2026 hasat ücretleri açıklandı",
+   "text": "",
+   "outlet": "Manşet Haber",
+   "date": "2026-07-19",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdVpvQnUtaGQ1MmpQUmxEdExzRFE3X240NFVKemNRM0ZraVZrTU9yQXVHejhwS2tnYW5PSFBudFRSNFFyaUJ4RXpQLW94OF9JSURCX0VMM09yUXZiUjhTNUVtb3haTHZoejlLUFhvUnRhQl9Eamc2NjVOLS1uSzBaUW9CS2Y1ZWVmdXRuM2xKV0VDQ09VbDVIbDE2ajZBVHo0cjRwS1dOa2g?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Düzce’de fındık hasat şenliği düzenlendi: Hedef 103 bin ton",
+   "text": "",
+   "outlet": "Gazete Vatan",
+   "date": "2026-08-18",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb24yX0lYd0NHN2d2VGRMS3RqN1dXTWZkMXNlR3dGVlpzWFRDNDNOS0RUcU8xNTdIbWVmZ0tuM1FpUUJibkN1ZlJGZkpxYzE0NEFHWDNRT3k5djVMMUxzSzRKbUhlZFRtTXRzWVUwRUFaTHlTTFBKRk9RNjU5bktwczR0UWlvcG5tTXR1Q19UVjBHOUpHY2h4aGt1aG1VY2VRMFE?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ordu’da fındık hasat tarihleri açıklandı: Sahil kesimi 10 Ağustos’ta başlayacak",
+   "text": "",
+   "outlet": "Yeni Şafak",
+   "date": "2026-08-04",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT1BYMWZVNHZ0ZEVObEVJbkljQl9WWmZQdUI5SERtazFjcW1ycHI3VGVxd3d6d1k0dk1VazRfTHRkTkdtTTF4WEFBT3MyTTNWVVR1dE1KSkozdC1jWDA3cnhIX0xaT0dFVmNkTUdGdWJCX3lOQVdqOXllWTRlWXRpc0tFa0NKcy1OYzFfN1YzYUh1TU5VTmw0MkVlaWJEZ210bXdGMmNFN1lfdFR5Q1piRDFEcVhsT21r?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "82 Üreticimize Fındık Hasat Filesi Dağıtıldı",
+   "text": "",
+   "outlet": "Ordu İl Tarım ve Orman Müdürlüğü",
+   "date": "2026-07-14",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOFlDbWxpT3F3VXVkNl9oczlSQVBNbEVSRzdyV1JQSHg1OHZNM3BXb3M3U1ZFb2NKaDFKeXRyQ1RaSkpfQkt0WFVoS1RqTjVaNzFTZW80dDVocUc0MUFXTmJycnFGZTNaMTUxeENhMlBGYlFoSjRaVWo2VTEweW80THBwcXlfbHZBeWhFdjlmZw?oc=5",
+   "via": "Google News",
    "id": "S15"
   },
   {
    "type": "news",
    "lang": "tr",
-   "title": "Yeşil altında hasat zamanı. Geçen yıla oranla 3 kat arttı",
+   "title": "Ordu'da fındıkta işçi yevmiyesi ve diğer ücretler açıklandı",
    "text": "",
-   "outlet": "NTV Haber",
-   "date": "2026-08-21",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaXktaFdCVHlKQ3hZUmFEczFub3dubzE4Y3doNVROLVRHODFmZzBNSEdlR19EWUNkbEtGd1N4NWRHSFg0c0R1Qk5SclE3bzAzZVgzVHlJOHR6ZFJqbDVIdTFNcGpVbU5HeVd2ZkRGek5Udl9CWUNSMGlyUUpDQWpRTlkwRzJsbEgxR3hLRU5ud3JUUHVIZGhFVW1OWHM3NVZuM09lelVDU2x5TnBVb2c?oc=5",
+   "outlet": "Uzmanpara",
+   "date": "2026-07-16",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYlRaSDBqbkZwWHgybWZBZVBSMXFzQzV4ZmxQRjlEZTNtN08yQzFvUE9VX3N5REd1WURNMGJGdEk3d0NMc3A4Sm1mWW9EUG1VWnBIUml4Um1IakRoSFdWNjBpWlNoVUFaWk9DZmQ0czZPb29qVFRkZDlWTFliNW82MG5hNDFOVnF5T3dMZjEzV0JDUXd4dzhycFZZa3JEX3ZZbk1SZGY0ZDdDUVRvSEVN?oc=5",
    "via": "Google News",
    "id": "S16"
   },
   {
    "type": "news",
    "lang": "tr",
-   "title": "ORDU’DA YAKLAŞIK 1000 DÖNÜMLÜK FINDIK BAHÇESİNDE HASAT SÜRÜYOR",
-   "text": "",
-   "outlet": "Ordu Büyükşehir Belediyesi",
-   "date": "2026-08-25",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ2RUcEF3UVp5RURRTERNcVkzVXF3My05eDhtM1VKVWVwbU1VLVN2c3BUN3hXS1YwNURCT0tCbTRVY1FqZVptaHNvMGdLSkdwMl9GWkU5VmZITWVTZzZYYzBVdWkwMnhSTU1tWkVfd05MbExXNUw1dGFBSFd1UEZRLUVteWgwTlFEdmZFSmRDNDNSVkhveFAyZ3V3?oc=5",
-   "via": "Google News",
-   "id": "S17"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Ünye'deki fındık hasat sezonu dualarla başladı",
-   "text": "",
-   "outlet": "Ünye Kent Gazetesi",
-   "date": "2026-08-10",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdGp5eHh3bE1LUngxckRNWXRaS1pwZGN0cHJGbW5Yd3JlajE0VVhFekRuNFVSU09FaVl6S0U2OWZyRzdoaWVuQ1ZSTWp1TjdOa2dFQ1lUSGN5Y1ZmT05uTkpaZ045cWt0ZDI0UTlfWUZaeGVINF92R291YmdYSGxkdzRtWFY?oc=5",
-   "via": "Google News",
-   "id": "S18"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Fındık hasat filesi maliyetleri yüzde 80 düşürüyor",
-   "text": "",
-   "outlet": "halk54.com",
-   "date": "2026-09-09",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5INlNtRmFnRENrR2FNRFBsZVQyUmtTQWdLMEw0MnAwdzRwZ0hhOXplSm1LOF8ySHBTOGkzNXB6RVA4bDF4MTRkSF9NTkIzblBsbnBFMmJxWld5VTk0OXVVd3FVQ2ZWdEVKelZTenBKVEJlSFdPMjJPeUdIMzN4Zw?oc=5",
-   "via": "Google News",
-   "id": "S19"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Ordu'da hasat tamamlandı fındık üreticileri ürünlerini işleyerek değerlendiriyor",
-   "text": "",
-   "outlet": "Gazete Vatan",
-   "date": "2026-10-01",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOelMtVXh0OEdfelpfbEJ0X3dvbW9JRTNUZmZCM0tETE5saE9qX0x4dDN1a19oU3l0R1NZMnR0WGl1OE41RXZncGZ6OEFaYU5PVVNQSzAtcDJUaXBQLTMyTzZUc2dWMmw1cVZpNjk5TVMzVEs5RFk1MllyYnBpbkZpamxQcUdZUnlzU3djejIwNHBxTjBIbUVlS3dhX1REVkJsNU5OaXR6ZlBSRW5VUzNHdExOU2tueUNCSUN4WFdncw?oc=5",
-   "via": "Google News",
-   "id": "S20"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Artvin Ticaret Borsası Başkanı Akyürek: \"Fındık üreticisini mağdur etmeyin ki yarın ihtiyacımız olduğunda onları yerinde bulalım\"",
-   "text": "",
-   "outlet": "Anka Haber",
-   "date": "2026-09-19",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPejROWGMxZkYyNW5QemlhaXpDd2d5R2ljQU1xSXBYNkczYkkySF9jN0I3dV84RGZBTjdzQTFzVjY1MEZJLXluVjdPWUc1V2NZTEprd01tRjdBX0pBXzJSQ09HNXhXckVGTEpYdFdrU21GcnJYd1UzTF85MGhiTHNEbnU2dUgzcTktMHhFMW9TdkUwcXhIdDl1bGdJWmZ6LVhmQ2hUc21rQ0hPem9ITVdQbTBiR01QOHU3ZExjckdjV2o2azc4SjRYSDQxUHNfNjluLWF5RTZDMC1hdVlwVHlUTHVBQTY2eng0LUlRY2RBdnk2UkV2Y3c?oc=5",
-   "via": "Google News",
-   "id": "S21"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Akçakoca'da fındık bereketi Geleneksel hasat şenliği coşkuyla gerçekleşti",
+   "title": "Espiye'de fındık hasat etkinliği düzenlendi",
    "text": "",
    "outlet": "Habertürk",
-   "date": "2026-08-22",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTF9Ea2hDLVlBU2RMVHBPQUFBczUwUktzYmFmamZjWDRtSUtoRGMtQ040a1NiRnZGUGkyU2NwSWhnbEc3c2FJOWlpam5xdkpFX2NMeFAtRC1sb1JzVzkwVzQ2R3QwWHZtRFBZSUtnZlZEM3pSQkp0YjF3M0N2UmhfVDFwVFJPZFNuaVdaRzd6bDVuRDRSb0NoYVpKM21WX2lQNDNrelJsV2RORzd6NHd3aUFlc3JBbE9DN1F6MDVyazVvdk9Pay1sWUlnZ0lXNUdu?oc=5",
+   "date": "2026-08-07",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDNaSXBfMERkc0RmV3d5bnpMYy1SNURaSkdITC1TcDNwS2tpVHlQWUx6Q1ZUX1phT1cySTJaVWxCX24ybll6b0J2YU9IZ2lJbkFiRkYteW1Pc0lfZ3ZrOU45NmI1Nkd4SmhXNWpWMk8teDg5akNRNHQ2MVhDSVFZN2htek9aOFFPRVhRbVFUa0xaUkhqZ0ZRbXdmUFd4OXI4dkUzU2s1RzR1dw?oc=5",
    "via": "Google News",
-   "id": "S22"
+   "id": "S17"
   },
   {
    "type": "news",
@@ -256,40 +201,128 @@
    "date": "2026-08-24",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbG0xeFlJemhfMWx1SjhGeF80emxTV20ySkp3azNfenhCcUxOQzVPOWlISFRTWGhVTkpta0NKalc2MHJVaUw2dzRSSkVOZ2Jtb3hTc2hRSldLYWNVUnk1M0VrSTh3TkdicGlFQXNXN0w1ZzVwZ2E2ZVhET1BqT2lSWGpDa2FrSV9Od0p2Zlg3czVtaWk5bTVFNjV1d2xtWkJ2YWY0QjhKUV9pQjZob3Z2UVFUVFFjd1o0TUE?oc=5",
    "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hasat döneminde çocuklarda nefes borusuna fındık kaçma riski artıyor",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2025-08-26",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZkFjeVAxdjUxa2tHRFhTckZnMUxCQjctWWQ0VDNKUWI1U0JpNWtaVnRRNUtxUC1RSlhWZkZwMGJOS0tNaF9ScUx6dl9POXdEWUF0Z0NLMnRtNHVESjZJRTExUkRrLXQxRmtnTFBFc2o5VWdrRGw0UzRYSW9SMkQ3Sm1yQUIzQzBhMENXVE9JLTFJVTQ2WDhRZUZtM1llaU1fWmY0aXY4czJxcEFi?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fındık üreticilerine hasat uyarısı",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2024-07-17",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUjBqdy05aVYxZ3Zock81XzY4VlU3N0JIWE1PZzBvQldQRVg5eHA4MGJrVFp3cXdKSnRMSWJDTjJVbFFyY0lKVk1oX0JueVJ6VDJaUkI4ZjZvYVhYenJoTWlTbjVOelF6U19VanUtSkFCcVJ5M3dHR2J1MEwyZElWU2ktSGhER3c?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fındık üreticileri yerden hasat yöntemiyle maliyet ve zamandan tasarruf ediyor",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2024-08-15",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNEtqSWllVjNQWnV6VG5CaFZSZnlNYmhlSzBxTmdyS1Vma3N1ejZ4enU4ZnBqVXJvSlBVOUxVM3loN3BqUDAxU0JzUnYwZHhXN3hzTk1aYTNCQXdVT0hkSmMtV0lPdXFZWEJoSW0zQk5FZi1MVElpZkVJNVRGcHVkZHlOVXdoS1FaaW9OX0JJVnRSZmYxVExTbS0zb1JDc0RSUWhacG5haWlHWENHM1FtWVBxcWZMb0dYSWJ3?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "FINDIK KURDU ve KAHVERENGİ KOKARCA İLE KİMYASAL MÜCADELE BAŞLIYOR",
+   "text": "",
+   "outlet": "Ordu İl Tarım ve Orman Müdürlüğü",
+   "date": "2025-05-08",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeU50SURGaU43UHM4NTBpZDFjOWpXTTBwb1A4cURoTFZzX2NRekJHV29ueS1wZmdfd0JuaWl1eldHQ1BVMGJHTWptbV9XQTZXemppa2d6MUZBWlc5MG1GSHJCTExOSF9uVk41Q2RJUUlRemdvb0VHZ2pXalRqZ1c3UFZpRUs1QXNsN2w5d3NEZ1hoVGFKRk9Ga1hVd3ZZZVVjMzZFMWtCVjM4Vm8?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ordu'da fındık hasat tarihleri açıklandı",
+   "text": "",
+   "outlet": "Ekonomim",
+   "date": "2025-07-29",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN24yd2NVS3hKeE1OUTdCUHQ0V2hMZ2wyX1JuQkNzR202Q0xfRS1tY200enVTRTFDdURORHNNSU5GV0VpaXBwX2FBQ1o2WHFpdnIzRXlWRXlYc1hqVmhJOW1QbU53d3lVU0dMMXFISkdXMFd5OWYwcDBzeEc1VXVadE02VWhkM2Y5cG5fVnJ3NVZQRG1oQUFjN0dn?oc=5",
+   "via": "Google News",
    "id": "S23"
   },
   {
    "type": "news",
    "lang": "tr",
-   "title": "Fındık üreticisine dev müjde! Hasat maliyetini tam yüzde 80 oranında düşürüyor...",
+   "title": "ORDU’DA FINDIK HASADINDA FİLE SİSTEMİ YAYGINLAŞIYOR",
    "text": "",
-   "outlet": "Posta",
-   "date": "2026-09-10",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGFaNWxBeGRKUm4xZ3lQb0Npd1pTRkRnVlJ2dTFid2lBQTBhNXFKcEVwLVRBSkJlcWVhWFFJYU82akVMc3VvTzdrbU1GeWo2U3hMdWFDVmotOUkwZ1ptSjhhM0JJdDVzdW1sYjl2TXlRdDB5NWwtVExsT3dreG5NaThuTVo5TkZYX2pfNnE2azdsN2l2cUtGVXI5VFliUFJzbDY2MEo0anJqb1lUdE5CYTRrWkFlcVh0?oc=5",
+   "outlet": "Ordu İl Tarım ve Orman Müdürlüğü",
+   "date": "2025-08-27",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbE91eE0tRUNHcmhrT0twZEtqTUNoUHZzMFM3YTllb2U1TGRvekx6N3BWMkU2ZndoSzlHSU5TWFpwYVJTNXNDM1Rhb011ZEM0bnlGTkxaVWVRTTd3S2xrUUJWNjg0M181SHBLUk1kVGpHVEpza29ORHV0Nm5sVGJEdmRGUkFhMGpEWlZza280SkFsT3VrYWlN?oc=5",
    "via": "Google News",
    "id": "S24"
   },
   {
    "type": "news",
    "lang": "tr",
-   "title": "Ordu'da fındık hasat tarihleri açıklandı: Sahil kesimi 10 Ağustos'ta başlayacak",
+   "title": "ORDU’DA FINDIK HASADINDA FİLE SİSTEMİ KULLANIMI YAYGINLAŞIYOR",
    "text": "",
-   "outlet": "Habertürk",
-   "date": "2026-08-04",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZlpCeUpLcFV4RUlKZElRNktMZGxoV2FQVVhIRkdPWlE1OWc4NHl2V3IzdElvSEhjWkpEOUU2MENTNFNBcWdKM0Zlck1WdnhZWVVuUE85cE9KZzY1YmtrSDVIRVIwMzg5bUNhb3RqeGRpVDF6M2FFTk44R1NqaVRNeFhreVRQdUw4Z3JOTkwwSnA5TlRIdy1YLWtVMWs5d0ZXQXdNUUVjSFVlVzEwMHJ2TW44eFprRFhVQXJLdlUxQlZxWEtZcTU2M1VsZnA3dW8zTFBmUg?oc=5",
+   "outlet": "Ordu İl Tarım ve Orman Müdürlüğü",
+   "date": "2024-08-08",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWjNWeTFGWW9STzhVZTdVTUx5elFNVzlxSVhxQm1BQ0ZkdUE0ajlhUEdsWFphR1MxSHFzU2lCTXZobTUxWnB4ZklIYlZ0bDFaTHZ4Z1lEQkMtTkVVaDlBUWMzOWJFaUYxNU9XSDczYmJ6NV85R0NsT0c4bGJUbXlQNWtkYzRkazhkU1ZuUk5mRjktMUowQ2c3SXJIb3NFcEkxNXdFWA?oc=5",
    "via": "Google News",
    "id": "S25"
   },
   {
    "type": "news",
    "lang": "tr",
-   "title": "Zonguldak’ta mevsimlik Kürt fındık işçilerine saldırı: DEM Partili vekil çağrı yaptı",
+   "title": "Fındıkta kriz! 4 Aralık 2026 fındık fiyatları...",
    "text": "",
-   "outlet": "Rudaw",
-   "date": "2026-08-22",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85dVl1TDVuYjVPZ3ROX2xKUG1QNm1XQ0hBNU5xbFgzMDlUMHVYeTRmYWE1ZDhlRkx1RkhfV0tXV000OHdXRDlNM0RpY2dISzRLam9FM3VVNm1BeU82M0ZDWWFjU0dOdw?oc=5",
+   "outlet": "Düzce Parantez Gazetesi",
+   "date": "2026-12-04",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWpFc2dfVEIzS0pXWjNXcTdtb19DZU9zczAxWGh3X2JabFJEaDZucHphNURFWUlJUU56Wjh1UUw2ZVg5bGMzelZXWHNrN2lhYjlZa0R5dktlZmY4UE9EWGNkV2tneVBrN0VFdVJZTzJQbDU5aGo0VGI1XzNPcXVqUFJONVNvOW4wa0tfZi01VEZ3dTjSAZgBQVVfeXFMUGZQdlQ5dEE3NVJDUWZrZWZDLVJMMkZsVTBwQ3U2WUdVWUJHMDhobDdFeWYzYS1jdklhM1lIaV9FdkNhZ2VLQlU0UlIyS1hJbWVxdGRyYldiUXRyR0Q5NGsyUmZiUGszbnJPcDFjVFFUbFJyQm5TV3RtQUt0RXNhX0RtdlJVM2ZrbV82Nzhlc0FiOWdScnZQWTQ?oc=5",
    "via": "Google News",
    "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ordu'da kış ortasında patoz mesaisi: Fındık işleniyor",
+   "text": "",
+   "outlet": "Saray Medya",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYlhaYWdxOEhVcGpnTDdCcEg0eGVMTDFTT0VndG9PQ0JhTm9Wa3A1cUhTWk9MeklwTkdCTVk5amtTX0JrdkYyNkZfbWx2ZjBodjRHMEVnOGFRNlFESjA5Q0JjcnJNMXBtaG5FZzhwQVljNnNMWlBoeVlVcW5zVjRJby1wMVowVkhKWG1wYUNQSk40by1rajgzaw?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ordu’da kış aylarında demlenen fındık, patozda kurutuluyor",
+   "text": "",
+   "outlet": "Aksiyon.com.TR",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaVBhSkt2TGdVWVMyUE5QaGFlZU9fcExTLWxkM3lieHZpSkNUZENMTlh3T3RUc1dCYnNEUGp5dDNFMEZtcjZ4UkRmaUYwbFZ2a0dHOG9zSlhWMWw1eE03UHh0bUtVc2JXWlUtVDE0MklVRFUzWGxJZENFaVhFdVBqU2JUX3paNzd4dkJrcFF6ei1DbDNjS2fSAZsBQVVfeXFMT1pUS25RbGs1eGZCOUtUZnljNDI0YmtDdUNUODNNbWIyU0JmZ1JESFhYZ1ZOV1FOclR6eG1INEp6Yms1SlZhbWd4cHA1VUphSUMxZXFONUtOdVZjODRnRThlcUtRemd0c01fb1JaaXNyUERra2k4OC1pS1M4dW9HaktqclBNSWY3V0ItRzZHWXhBRGdXNkpucVZwYlE?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "2026 Fındık Hasat Tarihleri Belirlendi",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-08-03",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaHdwbmhfbGlleWNqZjNNdlpGUmk3YU9CUTE0QmRHZjhHQzhXR2RkdXpuRjdWUks0SDdnVVk5Y2drRTQtMGItcExFYzNOTXBvajV1Ry1Ed0doSzdFS0dINmVtN0gxVFM3bF92dlhPNk4zNGNkTG8xMzE1enF0c2JMcW5Md1lXVGNUMEs3c0pEVdIBjAFBVV95cUxPY0NKX1d4dWxpTVRveXphVEhOazZvWjkyZlE3cnAzc0lCbHg1UE5tQjhScDljTS10Q1piY08ydjk4TVlUd2RkX2dOc2IyZlhaTnUwN1QyaFBKM1JQMlpYZ2luVjFkaDJYQkpKMkYxYWRhY2xac3JRWGp1S2Fla2duc3I5ZzNRNkNDUzBHNg?oc=5",
+   "via": "Google News",
+   "id": "S29"
   },
   {
    "type": "news",
@@ -300,18 +333,7 @@
    "date": "2026-08-20",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3B6UUl3ZU5hVFFYeWNxM2pNaXYydm9TcjF1M0VtTFFKbWJVbURjNUdCS1Z4MmFzdmNzYXZqREpLc2pkZm00bXlReEZiU2p1TzVTNnNkdEFIOXFwN29CeHlBTVJqY1lMUXBwRmp1NU5YUTVxQlRXbTlCM19TckxvcDlfLUM5UEMzT0RKNEFESnR2T2xHVFl5c25FeW4tN2FuMVJzWUJwdzRNMUVyY0R3WVR5bXdDUUgwQXpXQkhhLVBPejdQbHc?oc=5",
    "via": "Google News",
-   "id": "S27"
-  },
-  {
-   "type": "news",
-   "lang": "es",
-   "title": "El sector de la avellana se recupera tras la crisis de \"Halyomorpha halys\"",
-   "text": "",
-   "outlet": "FreshPlaza",
-   "date": "2025-07-14",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzJYUVhYcUotU003UVc0Nkp6ZXRCMzJkbUlnenRFQk05Q2NaazFDemtGT0xrRUt3X2Fqcl9yM2NUQ0ZVYXY3NDBvN0VZZF9Qb19EN3FFYXV3WjV5dDFYel9ObjBWa0ZVZXRiNGNBazVjdktwcWJQM29MdFo0aXVxb09IdFM4ejdXSU5JYVMxNjFkaUdxQ1kyUnZtYkN2S3ZXcl8xNFFkdWVzRHR4aVhEQ2tFS2Y4WGRGS3NLTUZn?oc=5",
-   "via": "Google News",
-   "id": "S28"
+   "id": "S30"
   },
   {
    "type": "news",
@@ -322,7 +344,29 @@
    "date": "2026-10-07",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSmNkWC1jc0V5SHRPMy1jdENrTzVNZG94WnlNWUtQb01DWkw5SUNfcjE1WlB5MWJxYnAtXy1nbk43N2lHeUlBUnpOYjNiOEhlcUp3ZnJGNUxXUEVzU2VpODh2cVhrcFptb1gzeWVzcFU2YXU0WUVTZ3k4OHJzWVIzc1JtTlBhNXRNVk5ZUG9FdkNsUkFkQ1lIRG4tTWp0eG9Tdy1OQU5wNUFiRmdaaWtneg?oc=5",
    "via": "Google News",
-   "id": "S29"
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El sector de la avellana se recupera tras la crisis de \"Halyomorpha halys\"",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2025-07-14",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzJYUVhYcUotU003UVc0Nkp6ZXRCMzJkbUlnenRFQk05Q2NaazFDemtGT0xrRUt3X2Fqcl9yM2NUQ0ZVYXY3NDBvN0VZZF9Qb19EN3FFYXV3WjV5dDFYel9ObjBWa0ZVZXRiNGNBazVjdktwcWJQM29MdFo0aXVxb09IdFM4ejdXSU5JYVMxNjFkaUdxQ1kyUnZtYkN2S3ZXcl8xNFFkdWVzRHR4aVhEQ2tFS2Y4WGRGS3NLTUZn?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "De 30.000 a 9.000 hectáreas: el cambio climático pone en jaque a la avellana de Tarragona",
+   "text": "",
+   "outlet": "El Confidencial",
+   "date": "2025-10-03",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2ZrRG00NHNTczJIa3ZvcVh4U1p3aDFjeGVlQkxuV2dVbE9rQ2tZMGRYT3p0cE45LU5qWXQtM05UZnd3d2xlY0RncGJlRi0yWVM4RTlnNVlSQlBiTmdBdG5Cdk8xLTRlNkk2RUNRZlU5Y1p0MEVyVlVlYVE4V1JwT3dodFc4dlgxbUtyWjNjOXRWdXVlaUxYaUxnT1Y5em9NZllscElhQzNwUzc4azA1Yg?oc=5",
+   "via": "Google News",
+   "id": "S33"
   },
   {
    "type": "news",
@@ -333,29 +377,7 @@
    "date": "2024-05-06",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYmtadElxSGVadU45dE5NOVVIR28xUW5QR25td1l0WnRySEhHY2U1eUpKS3BvSjcyU0dZcUVPU0M4VkNFdWFfRXdFaS1pTE9qTEZWUEJBclllQ28ybjZTcXg5LWdQWndyRnZHTjdFWHpYdmRQZjRWRVB3SmRaRjRHZGt2cXZLOTBXS0gzUkROdUdhNXZYQUhPb0poUEfSAaIBQVVfeXFMTjJBZjU4TS1PcENoUWpxU0dvM2dtUUd3bGpVM2dfWTI5d3Nsc2ZWVWlGVEZTTGR6X0RJMGdqSEJFLTNxQ2dXZ1JEMWJkMzdDdXEyQ0I2enYwTEtOV2FFdG1xcWpNaldCN3lBdjExWXRyTkszOEJyTGZEOENSY2lyUTViR1A4c3ZWODZGNWJ3eWxCcVhTUFIxZHNnNDVlYlU4OTJB?oc=5",
    "via": "Google News",
-   "id": "S30"
-  },
-  {
-   "type": "news",
-   "lang": "es",
-   "title": "Crisis en el boom de la avellana: calidad, dependencia de Ferrero y US$50 millones en riesgo",
-   "text": "",
-   "outlet": "Publimicro",
-   "date": "2026-07-30",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYXBHbnkwUER0ZDNOVWU3c2R4alRvYzlHN3JkZWhiWGpTdnJkTWtpU205bDJwS1k4c1AyeGtiZUVibnZQWUt2TXRBN05jVVRraVJYYTFJeTNoTDEwS2k1d3RZMzB4b2djQWQySzVSYUx1d0R4YTBXQjA2STdUbHkxOUVYZTlEb0ZUakdDS1o4aFNZMDlLbnV2OHZvQlV2WTNIUjNXZ0Vzeno5RUJITXJ6eWlR?oc=5",
-   "via": "Google News",
-   "id": "S31"
-  },
-  {
-   "type": "news",
-   "lang": "es",
-   "title": "Avellanas: una apuesta de largo plazo que crece en silencio en el Valle Inferior del Río Negro",
-   "text": "",
-   "outlet": "Agrovalle",
-   "date": "2026-02-02",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQXFUWWVoXzVUYUNYb0ZlZmlnUXZBN3c1MlpHREUyeTlVSjlPeXVLWTFrREpMaDJqYldiUUw3bWoxTXVITldiTmtvdUdGWHFVSzJjeGFHUkNhUklLdnRxVHg1aVJVM2ZudTg2aTV6QTQ2Y3Y3QjBESXJIVEY5SmVrVWhJci1JbzFmWjNpdWxjSkxaYlpZYU1nV3g2b2ExRVlwOGhSYkhfblF5ZENWNHl6YVZEX1lWaW15Q1BV?oc=5",
-   "via": "Google News",
-   "id": "S32"
+   "id": "S34"
   },
   {
    "type": "news",
@@ -366,29 +388,29 @@
    "date": "2025-11-08",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkdhVk52dV9BZXc0LUZXdEtOTWt5RFhBT2ExZWl3bnhMWnN3TmFZQ2tHczAtWFZRVDYwbk15d0M1OXdQYzkzYVB2X2g3aEwzSUFYVUE5WVIzOVFjbjhOc25ab2pZMWpxQmlaNDloNlVZQlFLZjQtMmdUYzhvTnNlV1ZlbUlsU1FGS1lDc3hIRDNudW04MDR5RF9MNEtLZ2ttaFJlUDFKM1l2M1pkTmpvZmdscw?oc=5",
    "via": "Google News",
-   "id": "S33"
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cotorra argentina destroza la almendra y la avellana en el Camp de Tarragona: ¿qué respuesta hay?",
+   "text": "",
+   "outlet": "Modernet Digital",
+   "date": "2026-08-12",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUVR4MGhzU241bERNRWRBM2sydUJZNVlqWmVBTG5JOXhxRE9JMTBTNEItdWp1dmI4Y0Q1VFJKZ2dXTlZwRm1pTUxpaHJTQmFCWDI2Yk5wMnQyWFc3RFU0MXc5RWN2ZnRGS2JqXy0xbFpHY1hBeFZQN2x2b3JVb3pqS0ZVN0ZHbGN0bTVlbGxrcFJRNWJsVm9ZWURDa0NBenNvdHR1cnlGclRkV3kxd1FjN2tnbHc2VE1fWkRWcllDVEJpd3MtNmlXbGZIT3ZObTlFX19MM0szSno5aHQ3ZDJjQ2xzbEhBRklFQk5sUEFfQUNpUQ?oc=5",
+   "via": "Google News",
+   "id": "S36"
   },
   {
    "type": "news",
    "lang": "en",
    "title": "ofi doubles reach of livelihood support for cashew and hazelnut farmers as climate and economic pressures challenge supply chains",
    "text": "",
-   "outlet": "Asia Food Journal",
-   "date": "2026-12-03",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYm1ndkItWmtEaVV5a2ppNGpXbmtTa3lHaFJKSWZRVGw0ZFNZUnQ1MUM2U1UxazdRYzJ2TkotTTY1TUZlNWFqeFZlRzZmMEJqamRqVmtsc2wyNkwweEZLcVJSa3dqN0dpcllPUkxGc1NXTlVfQXFRb0RqZlBYX2lzUDV5LW5BTzhWNjdPNDNMTV9XZGd1MlNhaUwtSzFzeVBxU3kteUdseTluRk5XcjQxSU4yNjA2UTlxcWN4aktmVjhsUWh6Tm83TGRMYkQzcjhXelJ1WVN0akppMmh2SjloSVJYOFVUejRnMVlLUVFwMA?oc=5",
+   "outlet": "Comunicaffe International",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTTR2S1RRWUZqcGhhU0VpZV9seWNNVGhvb29oSmo4VDZ4STIxMzNsVHBISmc0a3VtTVJSVWswMkpwTHRIb2pmbkswUjJlLWZPT0ZhTGdWVVcxMFJSQTFRMDJyWU8zSzk1TVBxR05pdk1hWm91THhkNWZjVkhXbjN2dFN5UGk1aElnS0hESm9RSHVoM2JvSlNQdlo1N1NiX1ZVUHNPSWcyNnhqY3laMUxWZk4xM2xncFZOd09fUVRFdDVLRWEzRWlLRjdUTjEyQ245U1M1WkxwZDhSZ2drcGhaUzJ5eEpRSXdNMTBObHU5cw?oc=5",
    "via": "Google News",
-   "id": "S34"
-  },
-  {
-   "type": "news",
-   "lang": "en",
-   "title": "What opportunities do hazelnuts offer farmers?",
-   "text": "",
-   "outlet": "MODUS | RICS",
-   "date": "2026-07-10",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWWl6dklPc1ByNEJIdDNzRVpPVDFiMGlydW83YjVGMXNxaE9BdlBBV1VZdDlndWdoX0VILWxYYktLMGk4RzJ1OFJxeWlZcS1zUi01czdVOFBTTURvQmtoUVFSc01VblRwcUZHOHEtUjBCckh5UFNlNzhiRUlsS0s1MEFJMm9LRkhB?oc=5",
-   "via": "Google News",
-   "id": "S35"
+   "id": "S37"
   },
   {
    "type": "news",
@@ -399,7 +421,7 @@
    "date": "2026-09-02",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYnlIOHVWT253czdfTEJwcS1aWFh4ejJoVDhVNzd1RXZraWtjRHNnR0Y0XzVTVWNwcjIwWHNDak1mVnRxTEVLa3kzaVdvUWd2bmhsSkZldWlFdzJDd09YemlZMmxSY0Nla1haSTNzdFJlWHRQM2NLMmd4U2M0SUhSLXRBekNTcnhjR1NmeUg5Yl9JdURITU1tVkxzZlhXUlpoTmRaektFVEpfN1dndld2bmc1dUpyQ2xZSkY4MHJB?oc=5",
    "via": "Google News",
-   "id": "S36"
+   "id": "S38"
   },
   {
    "type": "news",
@@ -410,7 +432,7 @@
    "date": "2026-10-09",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaHVSRkl2Wk1Zdl9adU9XUFllOU5LWmpQTElhVi1PVnZhNl9XTmZrTktOR0JYY29WdXowYXJXMnFPakx1dk1EcHFFOEV5SUU3US1KRno0VDZsaV9BSGtoSnpaRnkxSHd5WU9McWdiT3lQQWFaOGdnMFFNRGNRLUJJcFJIQmVYM2tCV05Hc2FXUFJkcXdjR3JkekxHVzU5aDF2X1k1LVlkWFA2MGtSQjltd001enFWdkVpT24w?oc=5",
    "via": "Google News",
-   "id": "S37"
+   "id": "S39"
   },
   {
    "type": "news",
@@ -421,7 +443,7 @@
    "date": "2026-08-27",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb2dWMFVDNEtHaDBhNzZFd0FKWHZsNEYycEVkTU1yYzBoNGlPX0JuMHcxMXN1NFBEanFxRW9rYVJqMFpRRERjdVhhcF9hOFRRMnRQYkhKenpqNXZUZEp6T0laV0R4WXNhMHRSUGxoTXcwbjJKckU0QjdTampFZTIzNVZsMmFLVHhra1A5RGU4R1dpWVlEaFRHSlFvYjM?oc=5",
    "via": "Google News",
-   "id": "S38"
+   "id": "S40"
   },
   {
    "type": "news",
@@ -432,18 +454,7 @@
    "date": "2026-11-28",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV3M3TDhMaEkySk5pbHplcmJGaDdINkxKOVJJNzFZTmdfTjRLOEI3Ukt4dXlyMVBIRjBHbUY4WVptcFpsVDFBemdWZUZVN3ZWVlk2M0lCNmZsRlRDeDlnUl9URXdxdFcwQTRrdmFCLVBHNS1VR2V2aEJEOUhXTk9YQ0loQWx5OTFaRHZaMkNtUTBXSkRNbVVDZEJTQ1A1MDYwWE0wdDI1TkgxMlJkRHR3bUhrTTJhZFdTYlZV?oc=5",
    "via": "Google News",
-   "id": "S39"
-  },
-  {
-   "type": "news",
-   "lang": "en",
-   "title": "Egg-Derived Bacteria Reduce Hazelnut Acceptance and Increase Apparent Beta-Pinene Emissions",
-   "text": "",
-   "outlet": "Bioengineer.org",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTThiQVpSeU1lYVRTMFhmUE9aY2Y0eERWNEVMbFNBdjhudG41d3NfdnRSTTlaTl9PZ2kwaUZxOUZCSllDcUhpdHUtcHBVLWctbGtDbnpYV3ljZkl6RUg5ZlhHRlhqYXBCSVdKZWtudS1KbGhIY041Q0s4SUlWU3Z6ZFkzamJjZ0lOQ1FtSW1RVEdYdFNnNWVQNHBVLWdhY0dRMFVfOGR0aHFMT1VZZmpCWDBDeC1QMHM?oc=5",
-   "via": "Google News",
-   "id": "S40"
+   "id": "S41"
   },
   {
    "type": "news",
@@ -454,7 +465,7 @@
    "date": "2026-03-29",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUDRJaGlqTEZaazE1OWdjLTNkek9Wb29xUmV1eDJSV2lud0dUS0lRSU5WLVEzRWRaMTFuSnI4NDByZjJDN0lsdVNQX0diTXY0TDlPcEpwU01Tai02c2luamgwTFR0eHdhVU9Kc0l1a0dqM3B2cElkRHRKemVkTnVkX0NkalZDTjgtVkRySVlNdUdRaTBpbFRJbTBKclJ4Y05uYnhFR3o4cXduTDdoNmRVb1FR?oc=5",
    "via": "Google News",
-   "id": "S41"
+   "id": "S42"
   },
   {
    "type": "news",
@@ -465,7 +476,7 @@
    "date": "2026-08-07",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSjJwM1BSM2tHSDZaUzZFR1lYUjZPR1BGaVhmWXAtNWZKMTNFSE91TVN2V1lrSVVwOTBoRy1XRVF0b01BcE1lM0hhMlBZMXUxN3JNZ2Z5dnN1WTh5YmdFZmhYVWZvX1loUlFhVXZMQzFrb2QwUVlSRUpZeGVZWW5ObWp4TDVOd0dLQnBza0hmRkNVdnpQdlo2cUF0MWNqeTNtWjNoVlAxUklfMWxHV3UxYkF1NA?oc=5",
    "via": "Google News",
-   "id": "S42"
+   "id": "S43"
   },
   {
    "type": "news",
@@ -476,7 +487,7 @@
    "date": "2025-08-12",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sVkRFOHp0MGhSNHVPcXNQQlJDQXEyZG5fNHNtYW4tcHdESkc1czFOQl9oNi03SjhMUm12czdqYlpGRXRySVJSN0hIaGxicm5oZXBDNTJHSkdiY1FnR0RxaVdCNTBjNVNTeGI1LV94TjRqX0nSAXNBVV95cUxNQW1MRkxfS1pxQzZLUVpvdW9nSlZXMXVway1vZTBMcUNkTi1qRDhjSDNPZE9ONU14QVItcUFhNE9aVXdXMnU3RFZpQ0ZwTkd0TjVKbHBpZTZrVkpFdC1rVUw3VnNBeFlOZTQ1VHJuOHJFTDVB?oc=5",
    "via": "Google News",
-   "id": "S43"
+   "id": "S44"
   },
   {
    "type": "news",
@@ -486,17 +497,6 @@
    "outlet": "Frontiers",
    "date": "2025-07-15",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSjVTZWlWakNUekdlWko2TUYzXzc2bmhqcFpzdlBDSEhPeUp1RTZTZkktaHRjY1dJYkN6ZHV4WEVHWEhWYzdpWHhOT2FIVTZZcWtKa2hTSTR5QjRDS05mWjVudFZ6bTV4Nm52ODNkWlljajNCZm9iQUdPcW9PYzFTdGw1OFY3WkdKdVZFWEdweEQteHQ0QThTUzR5QzFqUWhSSC1LRQ?oc=5",
-   "via": "Google News",
-   "id": "S44"
-  },
-  {
-   "type": "news",
-   "lang": "en",
-   "title": "Another record Oregon hazelnut crop expected",
-   "text": "",
-   "outlet": "Capital Press",
-   "date": "2026-09-29",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM2tkeU9lb0hEVXV1dk1zWkJJcDY1TWdRZnBMYkhGbmFZc0RwOE1WUUxaTk90Tjc5ZnNJZXUwTGIyM3FFbkRURWRsZDcycUhHVWN4UHY3dndpcVMwMUg0TE83ZkpwUDlZUThmR1Y1WklrQUIzdGF1OV9YLVhKRTk4bGpLQ0E3WHVu?oc=5",
    "via": "Google News",
    "id": "S45"
   },
@@ -612,7 +612,9 @@
    "outlet": "Ondokuz Mayıs University - AVESIS",
    "date": "2022",
    "url": "https://openalex.org/W7241868731",
-   "countries": [],
+   "countries": [
+    "TR"
+   ],
    "via": "OpenAlex",
    "id": "S54"
   },
@@ -707,11 +709,11 @@
   {
    "type": "paper",
    "lang": "tr",
-   "title": "Fındık tarımına küçük ölçekli fındık işletmeleri perspektifinden bir bakış: Giresun-Piraziz örneği",
-   "text": "Amaç: Bu araştırmada, fındık tarım süreci, küçük ölçekli fındık üreticisi perspektifinden; dünya çapında kaliteli fındık üreten bölgelerden biri olan Giresun ilinin Piraziz ilçesi özelinde, güncel sorunları, potansiyelleri ve işleyişi bağlamında irdelenmiştir. Materyal ve Yöntem: Öncelikle, Türkiye ve Giresun bağlamında fındık tarımının genel durumu değerlendirildi. Saha çalışması kapsamında, olasılıksal örnekleme yöntemlerinden biri olan rastgele örnekleme yöntemi kullanılarak, Piraziz ilçesinde belirlenen 200 fındık üreticisi ile anket yapıldı. Üreticilerle yapılan anket ve görüşmelere ek olarak, süreç hakkındaki gözlemler, ilgili kurumlardan alınan veriler ve yetkililerle yapılan görüşmeler de çalışmanın kapsamı içinde değerlendirildi. Araştırma Bulguları: Fındık taban fiyatının düşüklüğü, maliyetlerin yüksekliği, devlet desteğinin yetersizliği, tarımsal örgütlenmenin etkinsizliği, ür",
-   "outlet": "Ege Üniversitesi Ziraat Fakültesi Dergisi",
-   "date": "2025",
-   "url": "https://doi.org/10.20289/zfdergi.1378059",
+   "title": "Türkiye’de fındık üretim alanlarının daraltılması politikası",
+   "text": "Türkiye’de fındık; milli gelir, istihdam ve ihracattaki öneminden dolayı stratejik bir konuma sahiptir. Türkiye’nin dünya fındık üretimindeki payı 2017’de 675 bin ton ile %67.1 olup, bunu %13.1 ile İtalya, %4.3 ile Azerbaycan ve %2.9 ile ABD takip etmektedir. Fındık alanlarının plansız bir şekilde artması, özellikle 1980’den sonra arz fazlası sorununu ortaya çıkarmıştır. Arz fazlasının her yıl devam eden bir sorun haline gelmesi nedeniyle, 1983’de çıkarılan 2844 sayılı kanunla fındık alanlarının kontrol altına alınması amaçlanmıştır. Bu makalede, Türkiye’de fındık üretiminin önemi ve kanun sonrası illere göre fındık sökümünün yapıldığı alanlar ile fındık yerine tercih edilen ürünler ortaya konulmuştur. Fındık alanlarının kontrol altına alınmasını amaçlayan kanun, fındık alanlarının daraltılmasında etkili olamadığı gibi, yeni fındık bahçelerinin kurulmasına da engel olamamıştır. Aksine, s",
+   "outlet": "Akademik Ziraat Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.29278/azd.594060",
    "countries": [
     "TR"
    ],
@@ -721,11 +723,11 @@
   {
    "type": "paper",
    "lang": "tr",
-   "title": "Türkiye’de fındık üretim alanlarının daraltılması politikası",
-   "text": "Türkiye’de fındık; milli gelir, istihdam ve ihracattaki öneminden dolayı stratejik bir konuma sahiptir. Türkiye’nin dünya fındık üretimindeki payı 2017’de 675 bin ton ile %67.1 olup, bunu %13.1 ile İtalya, %4.3 ile Azerbaycan ve %2.9 ile ABD takip etmektedir. Fındık alanlarının plansız bir şekilde artması, özellikle 1980’den sonra arz fazlası sorununu ortaya çıkarmıştır. Arz fazlasının her yıl devam eden bir sorun haline gelmesi nedeniyle, 1983’de çıkarılan 2844 sayılı kanunla fındık alanlarının kontrol altına alınması amaçlanmıştır. Bu makalede, Türkiye’de fındık üretiminin önemi ve kanun sonrası illere göre fındık sökümünün yapıldığı alanlar ile fındık yerine tercih edilen ürünler ortaya konulmuştur. Fındık alanlarının kontrol altına alınmasını amaçlayan kanun, fındık alanlarının daraltılmasında etkili olamadığı gibi, yeni fındık bahçelerinin kurulmasına da engel olamamıştır. Aksine, s",
-   "outlet": "Akademik Ziraat Dergisi",
-   "date": "2019",
-   "url": "https://doi.org/10.29278/azd.594060",
+   "title": "Fındık tarımına küçük ölçekli fındık işletmeleri perspektifinden bir bakış: Giresun-Piraziz örneği",
+   "text": "Amaç: Bu araştırmada, fındık tarım süreci, küçük ölçekli fındık üreticisi perspektifinden; dünya çapında kaliteli fındık üreten bölgelerden biri olan Giresun ilinin Piraziz ilçesi özelinde, güncel sorunları, potansiyelleri ve işleyişi bağlamında irdelenmiştir. Materyal ve Yöntem: Öncelikle, Türkiye ve Giresun bağlamında fındık tarımının genel durumu değerlendirildi. Saha çalışması kapsamında, olasılıksal örnekleme yöntemlerinden biri olan rastgele örnekleme yöntemi kullanılarak, Piraziz ilçesinde belirlenen 200 fındık üreticisi ile anket yapıldı. Üreticilerle yapılan anket ve görüşmelere ek olarak, süreç hakkındaki gözlemler, ilgili kurumlardan alınan veriler ve yetkililerle yapılan görüşmeler de çalışmanın kapsamı içinde değerlendirildi. Araştırma Bulguları: Fındık taban fiyatının düşüklüğü, maliyetlerin yüksekliği, devlet desteğinin yetersizliği, tarımsal örgütlenmenin etkinsizliği, ür",
+   "outlet": "Ege Üniversitesi Ziraat Fakültesi Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.20289/zfdergi.1378059",
    "countries": [
     "TR"
    ],
@@ -980,14 +982,12 @@
   {
    "type": "paper",
    "lang": "en",
-   "title": "Genetic diversity and domestication of hazelnut (Corylus avellana L.) in Turkey",
-   "text": "Societal Impact Statement Hazelnut is consumed worldwide and is of critical economic importance to the rural communities of Turkey's northern coast. A new disease outbreak has drastically decreased yields across Turkey and climate change is emerging as a new threat to cultivation. Our study is the first to provide a genomic perspective on diversity in this vulnerable crop, which will prove valuable for future breeding efforts. Such research into perennial crops like hazelnut can help to improve farmer livelihoods and ensure the sustainability of crop production in a changing world. Summary Assessing and describing genetic diversity in crop plants is a crucial first step toward their improvement. The European hazelnut, Corylus avellana L., is one of the most economically important tree nut crops worldwide. It is primarily produced in Turkey where rural communities depend on it for their l",
-   "outlet": "Plants People Planet",
-   "date": "2020",
-   "url": "https://doi.org/10.1002/ppp3.10078",
+   "title": "Composting of Hazelnut Husk and Prunning Residues",
+   "text": "Composting agricultural waste and residues and returning them to agricultural lands and nature is important both to compensate for the lack of organic matter in the soil and to prevent environmental problems. In this study, hazelnut husk and pruning waste obtained from a hazelnut orchard were composted under aerobic conditions by inoculating with microorganisms extracted from forest soil and fresh farmyard manure. The organic waste materials were laid down as a pile in the windrow composting unit and composted around 60-70% moisture condition. Temperature, pH, EC, organic C, C/N ratio, total P, total K, CO2 production and microbial biomass C contents of the compost pile were determined during the 45-day composting period. According to the results, the temperature of compost pile reached thermophilic phase after 6 days, and the highest temperature was measured as 56°C at the 14th day. The",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7241716427",
    "countries": [
-    "FR",
-    "GB",
     "TR"
    ],
    "via": "OpenAlex",
@@ -1010,6 +1010,22 @@
   {
    "type": "paper",
    "lang": "en",
+   "title": "Genetic diversity and domestication of hazelnut (Corylus avellana L.) in Turkey",
+   "text": "Societal Impact Statement Hazelnut is consumed worldwide and is of critical economic importance to the rural communities of Turkey's northern coast. A new disease outbreak has drastically decreased yields across Turkey and climate change is emerging as a new threat to cultivation. Our study is the first to provide a genomic perspective on diversity in this vulnerable crop, which will prove valuable for future breeding efforts. Such research into perennial crops like hazelnut can help to improve farmer livelihoods and ensure the sustainability of crop production in a changing world. Summary Assessing and describing genetic diversity in crop plants is a crucial first step toward their improvement. The European hazelnut, Corylus avellana L., is one of the most economically important tree nut crops worldwide. It is primarily produced in Turkey where rural communities depend on it for their l",
+   "outlet": "Plants People Planet",
+   "date": "2020",
+   "url": "https://doi.org/10.1002/ppp3.10078",
+   "countries": [
+    "FR",
+    "GB",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
    "title": "Powdery Mildew Detection in Hazelnut with Deep Learning",
    "text": "Hazelnut cultivation is widely practiced in our country. One of the major problems in hazelnut cultivation is powdery mildew disease on hazelnut tree leaves. In this study, the early detection of powdery mildew disease with the YOLO model based on machine learning was tested on a unique data set. Object detection on the image, which is widely applied in the detection of plant diseases, has been applied for the detection of powdery mildew diseases. According to the results obtained, it has been seen that powdery mildew disease can be detected on the image. In the network trained with the Yolov5 model, diseased areas were detected with 95% accuracy in leaf images containing many diseases. Detection of healthy leaves, on the other hand, was tried on images with complex backgrounds and could detect more than one leaf on an image with 85% accuracy. The Yolov5 model, which has been used in man",
    "outlet": "Hittite Journal of Science & Engineering",
@@ -1019,7 +1035,7 @@
     "TR"
    ],
    "via": "OpenAlex",
-   "id": "S83"
+   "id": "S84"
   },
   {
    "type": "paper",
@@ -1033,7 +1049,7 @@
     "TR"
    ],
    "via": "OpenAlex",
-   "id": "S84"
+   "id": "S85"
   },
   {
    "type": "paper",
@@ -1047,7 +1063,7 @@
     "TR"
    ],
    "via": "OpenAlex",
-   "id": "S85"
+   "id": "S86"
   },
   {
    "type": "paper",
@@ -1061,7 +1077,7 @@
     "TR"
    ],
    "via": "OpenAlex",
-   "id": "S86"
+   "id": "S87"
   },
   {
    "type": "paper",
@@ -1075,7 +1091,7 @@
     "TR"
    ],
    "via": "OpenAlex",
-   "id": "S87"
+   "id": "S88"
   },
   {
    "type": "paper",
@@ -1089,7 +1105,7 @@
     "ES"
    ],
    "via": "OpenAlex",
-   "id": "S88"
+   "id": "S89"
   },
   {
    "type": "paper",
@@ -1103,30 +1119,292 @@
     "ES"
    ],
    "via": "OpenAlex",
-   "id": "S89"
-  },
-  {
-   "type": "paper",
-   "lang": "en",
-   "title": "Effects of torrefaction on lignin-rich biomass (hazelnut shell): Structural variations",
-   "text": "Although the role of torrefaction on individual macromolecules of biomass including hemicellulose, cellulose, and lignin has been studied in detail, the behavior of lignin-rich biomass during torrefaction has not been identified properly. Therefore, this study focuses on the determination of the effects of torrefaction on a high-lignin content hazelnut shell (HS) at 300 °C that is regarded as the upper temperature limit for torrefaction. In this way, the fuel properties, chemical composition, and the functional groups of biochar produced from torrefaction were compared with those of the untreated HS. Upon torrefaction, the carbon content increased 34.5% and the oxygen content decreased 33% which means an improvement in fuel properties at the expense of a 19.7% loss in hydrogen content. Accordingly, the torrefaction process changed the chemical composition of biomass from C6H9.95O4.26 to ",
-   "outlet": "Journal of Renewable and Sustainable Energy",
-   "date": "2017",
-   "url": "https://doi.org/10.1063/1.4997824",
-   "countries": [
-    "TR"
-   ],
-   "via": "OpenAlex",
    "id": "S90"
   }
  ],
- "problems": [],
- "rejected": [],
- "not_found": {},
+ "problems": [
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "researcher",
+    "industry"
+   ],
+   "sources": [
+    "S4",
+    "S46",
+    "S53",
+    "S62",
+    "S63",
+    "S72"
+   ],
+   "tr": {
+    "title": "Fiyat Volatilitesi, Tüccara Bağımlılık ve Üretim Alanı Kontrol Politikalarının Başarısızlığı",
+    "statement": "Serbest piyasa koşullarında fındık fiyatlarındaki yüksek volatilite üretici gelirinde belirsizlik yaratmakta, 2844 sayılı kanun alan genişlemesini önleyememekte ve üreticiler ürünlerini tüccara satmak zorunda kalmaktadır.",
+    "existing": "TMO ve Fiskobirlik alımları, lisanslı depoculuk sistemi ve 2844 sayılı fındık alanlarının daraltılması kanunu.",
+    "shortcoming": "2844 sayılı kanun fındık alanlarının daraltılmasında ve yeni bahçe kurulmasının önlenmesinde etkili olamamış, arz fazlası ve tüccara bağımlılık sürmüştür.",
+    "doubt": "",
+    "impact": "Sakarya'da fındık üreticilerinin %59'u ürününü tüccara satmaktadır."
+   },
+   "en": {
+    "title": "Price Volatility, Trader Dependence, and Ineffective Orchard Control Policies",
+    "statement": "High price volatility under free-market conditions generates income uncertainty for growers; Law No. 2844 failed to prevent unplanned orchard expansion, leaving most growers reliant on private merchants.",
+    "existing": "State intervention purchases (TMO, Fiskobirlik), licensed warehousing, and Law No. 2844 for land-use control.",
+    "shortcoming": "Law No. 2844 failed to limit uncontrolled orchard expansion, leaving structural oversupply and merchant reliance intact.",
+    "doubt": "",
+    "impact": "In Sakarya, 59% of hazelnut producers sell their harvest directly to private merchants."
+   },
+   "strength": "strong",
+   "id": "c43-P1"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR",
+    "global"
+   ],
+   "voices": [
+    "farmer",
+    "government",
+    "researcher"
+   ],
+   "sources": [
+    "S22",
+    "S32",
+    "S68",
+    "S83",
+    "S84"
+   ],
+   "tr": {
+    "title": "Fındık Zararlıları, Külleme Hastalığı ve Kök Sürgünü (Işkın) İle Mücadele Zorlukları",
+    "statement": "Kahverengi kokarca (Halyomorpha halys), fındık kurdu ve külleme hastalığı verim ve kalite kaybına yol açmakta; dipte hızla büyüyen kök sürgünleri (ışkınlar) ana dallarla rekabet etmektedir.",
+    "existing": "Kimyasal ilaçlama (2,4-D, glifosat vb.), alevleme ile fiziksel kök sürgünü kontrolü ve YOLOv5 tabanlı yapay zeka hastalık tespit modelleri.",
+    "shortcoming": "Mekanik ışkın temizliği geniş alanlarda pratik değildir; aşırı pestisit kullanımı ise toprak ve su kirliliği riski yaratmaktadır.",
+    "doubt": "",
+    "impact": ""
+   },
+   "en": {
+    "title": "Management Challenges of Hazelnut Pests, Powdery Mildew, and Root Suckers",
+    "statement": "Pests like the brown marmorated stink bug (Halyomorpha halys), hazelnut weevil, and powdery mildew cause significant yield and quality loss, while rapidly growing root suckers compete with main branches.",
+    "existing": "Chemical spraying (2,4-D, glyphosate), physical sucker control by flaming, and YOLOv5 deep-learning disease detection systems.",
+    "shortcoming": "Mechanical sucker control is impractical in large orchards, while chemical overuse poses soil and water pollution risks.",
+    "doubt": "",
+    "impact": ""
+   },
+   "strength": "strong",
+   "id": "c43-P2"
+  },
+  {
+   "category": "labour",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "federation",
+    "researcher",
+    "industry"
+   ],
+   "sources": [
+    "S38",
+    "S45",
+    "S56",
+    "S80"
+   ],
+   "tr": {
+    "title": "Mevsimlik Tarım İşçilerinin Çocuklarının Eğitim Sorunları ve Çocuk İşçiliği Riski",
+    "statement": "Fındık hasadında çalışan mevsimlik tarım işçilerinin çocukları eğitime erişim, okula devam ve sağlık alanında engellerle karşılaşmakta, sektörde çocuk işçiliği riski sürdürülebilirlik sorunu oluşturmaktadır.",
+    "existing": "Uluslararası Çalışma Örgütü (ILO) projeleri ve özel sektör firmalarının sorumlu tedarik (responsible sourcing) denetimleri.",
+    "shortcoming": "Tedarik zinciri denetimlerine ve projelere rağmen mevsimlik işçi ailelerin ve çocuklarının yaşam ile eğitim koşullarındaki sorunlar devam etmektedir.",
+    "doubt": "",
+    "impact": ""
+   },
+   "en": {
+    "title": "Educational Access Challenges and Child Labor Risks Among Seasonal Migrant Workers",
+    "statement": "Children of seasonal agricultural workers in hazelnut harvesting face major barriers to education access, school attendance, and health, while child labor risks persist as a sustainability issue.",
+    "existing": "International Labour Organization (ILO) multi-year projects and corporate responsible sourcing programs.",
+    "shortcoming": "Structural challenges regarding the living and educational conditions of seasonal worker families persist despite supply chain audits and intervention programs.",
+    "doubt": "",
+    "impact": ""
+   },
+   "strength": "strong",
+   "id": "c43-P3"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "ES",
+    "TR",
+    "global"
+   ],
+   "voices": [
+    "farmer",
+    "researcher",
+    "media"
+   ],
+   "sources": [
+    "S33",
+    "S36",
+    "S44",
+    "S71"
+   ],
+   "tr": {
+    "title": "İklim Değişikliği, Don Olayları ve Üretim Alanlarının Gerilemesi",
+    "statement": "Don olayları ve iklim değişikliği fındık rekoltesinde dalgalanmalar yaratmakta; İspanya Tarragona'da fındık alanları daralırken Arjantin papağanı (cotorra argentina) gibi kuş zararlıları da fındık bahçelerine zarar vermektedir.",
+    "existing": "İklim değişikliğine dayanıklı çeşit ıslah çalışmaları ve yerel gastronomi/turizm entegrasyonu.",
+    "shortcoming": "İklim baskıları ve sıcaklık artışları geleneksel üretim bölgelerinde dikim alanlarının hızla erimesine yol açmaktadır.",
+    "doubt": "",
+    "impact": "İspanya Tarragona'da fındık dikim alanı iklim değişikliği nedeniyle 30.000 hektardan 9.000 hektara gerilemiştir."
+   },
+   "en": {
+    "title": "Climate Change, Frost Threats, and Shrinking Cultivation Acreage",
+    "statement": "Frost events and climate change drive yield volatility in hazelnuts; in Tarragona (Spain), hazelnut acreage has declined sharply while invasive birds (monk parakeet) cause crop damage.",
+    "existing": "Climate-resilient cultivar breeding and integration into local food tourism.",
+    "shortcoming": "Climatic pressures and warming temperatures continue to shrink viable production acreage in traditional growing areas.",
+    "doubt": "",
+    "impact": "Hazelnut cultivation area in Tarragona, Spain fell from 30,000 to 9,000 hectares."
+   },
+   "strength": "strong",
+   "id": "c43-P4"
+  },
+  {
+   "category": "harvest_mech",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher",
+    "industry"
+   ],
+   "sources": [
+    "S47",
+    "S54",
+    "S79"
+   ],
+   "tr": {
+    "title": "Fındık Hasat Makinelerinde Yüksek Ürün Kaybı ve Mekanizasyon Yetersizliği",
+    "statement": "Fındık tarımında mekanizasyon uygulamaları son derece kısıtlıdır; geliştirilen prototip fındık toplama makinelerinde mekanik ünitelerde %34,39 ile %37,92 arasında değişen yüksek meyve kayıpları yaşanmaktadır.",
+    "existing": "Mekanik ve pnömatik toplama üniteli prototip fındık hasat makineleri ve harman makineleri üretimi.",
+    "shortcoming": "Mevcut harman ve hasat makineleri beklentileri tam karşılamamakta, mekanik toplama ünitelerinde ciddi ürün kaybı yaşanmakta ve imalat sektöründe yapısal sorunlar bulunmaktadır.",
+    "doubt": "",
+    "impact": "Hasat mekanizması fındık üretimindeki toplam maliyetin yaklaşık %50'sini oluşturmaktadır; test edilen mekanik makinelerde ürün kaybı %34,39-%37,92 arasındadır."
+   },
+   "en": {
+    "title": "High Nut Losses in Hazelnut Harvesting Machinery and Limited Orchard Mechanization",
+    "statement": "Mechanization in hazelnut farming remains extremely limited, and tested prototype harvesting machines with mechanical units suffer high nut losses ranging from 34.39% to 37.92%.",
+    "existing": "Manufacturing of prototype hazelnut harvesters and threshing machines with mechanical and pneumatic harvesting units.",
+    "shortcoming": "Existing harvesting and threshing machinery fails to meet field expectations, creating substantial nut losses during mechanical gathering.",
+    "doubt": "",
+    "impact": "Harvesting accounts for approximately 50% of total hazelnut production costs; machine nut loss ranges between 34.39% and 37.92%."
+   },
+   "strength": "medium",
+   "id": "c43-P5"
+  }
+ ],
+ "rejected": [
+  {
+   "category": "labour",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "government",
+    "researcher",
+    "media"
+   ],
+   "sources": [
+    "S1",
+    "S3",
+    "S6",
+    "S10",
+    "S12",
+    "S16",
+    "S50",
+    "S71"
+   ],
+   "tr": {
+    "title": "Fındık Hasadında Yüksek İşçilik Maliyetleri ve Üretim Giderleri",
+    "statement": "Fındık üretiminde işçilik ve bahçe bakım maliyetleri üreticilerin en büyük yükünü oluşturmaktadır. 2026 yılında Giresun ve Ordu'da işçi yevmiyeleri 1.101 TL olarak belirlenmiş olup yüksek yevmiyeler ve elle toplama meşakkati kârlılığı düşürmektedir.",
+    "existing": "Hasat filesi kullanımı, hibe desteği projeleri ve yerden/makineyle toplama yöntemleri.",
+    "shortcoming": "Hasat filesi ve mekanizasyon henüz tüm bahçelerde yaygınlaşmamış olup geleneksel el ile toplama yüksek maliyet yaratmaya devam etmektedir.",
+    "doubt": "",
+    "impact": "Giresun'da yapılan araştırmada üreticilerin devlet desteği olmadan yaptıkları 1 TL masrafa karşılık 0,97 TL gelir elde ettikleri (zarar ettikleri) tespit edilmiştir."
+   },
+   "en": {
+    "title": "High Labor Costs and Manual Harvest Burden in Hazelnut Farming",
+    "statement": "Labor daily wages and orchard maintenance costs constitute the primary financial burden for hazelnut growers. In 2026, daily worker wages were set at 1,101 TL in Giresun and Ordu, severely suppressing profitability under traditional hand-harvesting.",
+    "existing": "Harvest net utilization, grant support projects, and ground/mechanized harvest methods.",
+    "shortcoming": "Harvest nets and mechanization are not yet widespread across all orchards, leaving traditional hand-picking costly.",
+    "doubt": "",
+    "impact": "In a study conducted in Giresun, hazelnut farms generate 0.97 TL revenue per 1 TL expense without government support, operating at a net loss."
+   },
+   "issues": [
+    {
+     "kind": "unsourced_number",
+     "detail": [
+      "1.101"
+     ]
+    }
+   ]
+  },
+  {
+   "category": "other",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "researcher"
+   ],
+   "sources": [
+    "S48",
+    "S49",
+    "S63"
+   ],
+   "tr": {
+    "title": "Fındık Üretici Birliklerinin Yetersizliği ve Örgütlenme Eksikliği",
+    "statement": "Fındık üreticileri arasında birlik şeklinde örgütlenme yaygın değildir; var olan Organik Fındık Tarımsal Üretici Birliklerinin gelirleri ve kârları çok düşük olup üst örgütlenmeleri bulunmamaktadır.",
+    "existing": "Organik Fındık Tarımsal Üretici Birlikleri ve yerel kooperatifler.",
+    "shortcoming": "Birliklerin kârlılığının düşük olması ve üst örgütlenme eksikliği üreticilerin pazarlama gücünü ve pazarlık imkanını kısıtlamaktadır.",
+    "doubt": "",
+    "impact": "Samsun ilinde faaliyet gösteren organik fındık tarımsal üretici birliklerinin %80'inin üst örgütlenmesi bulunmamaktadır."
+   },
+   "en": {
+    "title": "Weak Hazelnut Producer Unions and Lack of Upper-Level Organization",
+    "statement": "Farmer organization through unions remains low in hazelnut production; existing organic hazelnut producer unions suffer from low revenues/profits and lack upper-level umbrella organizations.",
+    "existing": "Organic Hazelnut Agricultural Producer Unions and local cooperatives.",
+    "shortcoming": "Low Union profitability and an 80% lack of upper-level organization limit farmers' collective bargaining and marketing power.",
+    "doubt": "",
+    "impact": "80% of organic hazelnut agricultural producer unions in Samsun province lack an upper-level umbrella organization."
+   },
+   "issues": [
+    {
+     "kind": "unsourced_number",
+     "detail": [
+      "80"
+     ]
+    }
+   ]
+  }
+ ],
+ "not_found": {
+  "tr": "İspanya dışındaki AB üyesi ülkelerdeki fındık üretimi sorunlarına ilişkin somut veriler kaynak paketinde yer almamaktadır.",
+  "en": "Concrete data regarding hazelnut production challenges in EU member states other than Spain is not present in the source packet."
+ },
  "counts": {
   "news": 45,
   "paper": 45
  },
- "status": "gemini_failed",
- "error": "Gemini yanıt vermedi (gemini-3.8-flash: HTTP 429; gemini-3.8-flash: HTTP 429; gemini-3.7-flash: HTTP 429; gemini-3.7-flash: HTTP 429; gemini-3.6-flash: HTTP 503; gemini-3.6-flash: HTTP 503; gemini-3.5-flash: HTTP 429; gemini-3.5-flash: HTTP 503; gemini-2.5-flash: HTTP 404)"
+ "model": "gemini-3.6-flash",
+ "status": "ok"
 }

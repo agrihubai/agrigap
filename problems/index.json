@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T14:29:29+00:00",
+ "generated": "2026-12-04T12:29:58+00:00",
  "order": [
   "c40",
   "c43",
@@ -55,40 +55,40 @@
    "crop": "c18",
    "tr": "Çilek",
    "en": "Strawberry",
-   "date": "2026-12-03",
-   "status": "gemini_failed",
-   "problems": 0,
+   "date": "2026-12-04",
+   "status": "ok",
+   "problems": 6,
    "rejected": 0,
-   "machine": 0,
+   "machine": 1,
    "news": 45,
    "papers": 45,
-   "model": ""
+   "model": "gemini-3.8-flash"
   },
   {
    "crop": "c40",
    "tr": "Nohut",
    "en": "Chickpea",
-   "date": "2026-12-03",
-   "status": "gemini_failed",
-   "problems": 0,
+   "date": "2026-12-04",
+   "status": "ok",
+   "problems": 7,
    "rejected": 0,
-   "machine": 0,
+   "machine": 1,
    "news": 45,
    "papers": 45,
-   "model": ""
+   "model": "gemini-3.7-flash"
   },
   {
    "crop": "c43",
    "tr": "Fındık",
    "en": "Hazelnut",
-   "date": "2026-12-03",
-   "status": "gemini_failed",
-   "problems": 0,
-   "rejected": 0,
-   "machine": 0,
+   "date": "2026-12-04",
+   "status": "ok",
+   "problems": 5,
+   "rejected": 2,
+   "machine": 1,
    "news": 45,
    "papers": 45,
-   "model": ""
+   "model": "gemini-3.6-flash"
   }
  ]
 }

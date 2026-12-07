@@ -1,0 +1,1453 @@
+{
+ "crop": "c14",
+ "tr": "Patates",
+ "en": "Potato",
+ "date": "2026-12-07",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Küba'ya broşür ve patates püresi yağdırmıştı. Uçak düştü, pilot kayıp",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT3VobVZMRUFteFhaWk9MdTM4Q0RSTFFKSnY3c3hCS0hUSVppQnJGVDdKcmNnbm1Ia1RPQlFWVFhwdzB1aVk3bzU2cnUzUGVPd1JuU2JTRmpiUUJQcFdyQko4ZWVXVE5HWjJFVHFaa1RPeVpJOWVUUmtWTm1mTnpJVWZvbUJwakoxYmttR1NkQ1hLZ0JUYmxNaFFVbzJMamcwUm1lVm42SGc2cE9CYmdB0gG0AUFVX3lxTE1fOEI5OFBzWm05QlBqY1dkMGlXQnFCUk8zbXEzN0xibG9VMGVSbFhHRVFKeDVhTVRLTmFBWGZyM0hJVFE1ZHFSc1Z2eEZEQ2ZyTFMwbFRGc29GQS1tZDN4MVp5NEt4VlU5NnZWYWZRY2Rub1VubWVkUmVqQS1sS2Y0UjZ2WGdTeWVMNzZWak5SNHlSVDRCTENKN0NQZHF4RkMtOGlJRHFtTmNNcEpkNzQwNTFpNQ?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Polonya patates nişastası fiyatı, 2 Aralık 2026: EUR 0.66/kg FCA",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-12-02",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMFBkcEJhb1o5Rm9jdklxUVdnLUhQRXN2VzBfZ01iUzA4VTdZSllWdHJpYkpSamlGUjhtSGNLTEZHUWd2T1E2ckRnLWxXbjh4V1owd2E2OUE5bjhadGVPLVVqTmEzVEpPaHFTUEM4UVNISzBCbEZ6Q3VWZG05T1MwRE9WZmc1Tl92elNMcHhrSjNmeXM3Z2JIYQ?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Zirai don: Patates tarlada, çiftçi zararda",
+   "text": "",
+   "outlet": "Bianet",
+   "date": "2026-11-14",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lTFJXVWtXQ1NNWXFHay1XSXJCR0JLQjVzLWRYTURGRU5DWGEwYTlXaTFyOUkycnIzZnZSaUhYSTlrbmFCb3hfenZKSmhTd3JHalZBa093ZTZrc056VXU3dXdNZTViMldDU0VEVFJ6QmdwVV9Zc2RadnFTS28?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "don felaketi! Patates tarlalarının yüzde 30'u zarar gördü",
+   "text": "",
+   "outlet": "Yeşil Afşin Gazetesi",
+   "date": "2026-11-15",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMVcyNmFvdnd2VGhmVFgtOUo2Z2FfQkM3a096TVIyZFpfRzRReHN4aDBrVENCOHBMaUhnVmNpVU1LdEJnc1RwMlV3em93WDN6RlhObzJRWkY0ZFc2dmlJc0lvc3dXeDNkSzZjSmc4cXRPZUxobm5ROHg3UmhfQ2xmbWdzTDhLb0dvcFE?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sivas’ta don patates ekili alanlara zarar verdi",
+   "text": "",
+   "outlet": "Canlı Gaste",
+   "date": "2026-11-14",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUmVTS3VZS2JPWk02VHUxN0NfbXh0eTdoV05URHJyMEFHZW5oTE10ak5BZ3d0cXIxY25HVjdPa2JlNlJhYUNoU2p3ckZHVzZFUmxZU0FvQ01LOVRJaEZvWEljYzJ0WU9xYXU0VnZRckFQUFpkVWtkd2ZiT1BJeVl6QTJ4U0pua1pMaXc?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Üniversite tarlasından hasat edilen patatesler, öğrencilere burs oluyor",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-11-15",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTV90eHdnN1NBTU5vLTdXZWktOXFGQ3QtYlZubTZhU2c3aE5NZFdXcnhwdlB2TVRGVDUzdENPRWd5YXhhX01HNlp3MWFWdnVsRTQzSThIaUFYajVqV1l4c3FiM3otSGdDQ1JERjMzcFE0QzVjYVFzeGpaZGZqYVRnLXVqOUNYWkJRTk1zZTR1aEs2cUdXQzRWaHJfaFA3cjhHdGtaRmUzSjg?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bakanlıktan yeşil patates uyarısı: Sakın yemeyin!",
+   "text": "",
+   "outlet": "Gıda Bülteni",
+   "date": "2026-11-13",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQclc5c2lXYzVFM3Y3Qm9qR28tdEhoOTJVNVN3dnZXWEtLdXFqOHpTbnZyQzFWczFqSThKejIzNFVOcXB3OVVkU3gzZHh6ZURpNmtpUWNkZDE3cThjN1RSaEs2QnFRVjdobnVYVXlmQjhVRUFQT09sSk1abXJ3VEI0OENOTkpKUUEzUGl3LXFn?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "BOZKÖY’DE PATATES HASADI SOĞUK HAVAYA TAKILDI: ÜRÜNÜN YARISI TARLADA KALDI",
+   "text": "",
+   "outlet": "niğde günaydın gazetesi",
+   "date": "2026-11-22",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUEyb293RVlOeW5HZkpmdUFodTU2UlZ3akRLRktZTHlqYVdVdGxGcEZRMS00MWs0NDRQckUyM3c0N1V5LWlMblhhSnBCXzNmUEt1ejh6S0FORE04UTNkcDhUMnd2dHF2a3VHd3RjN2l6Vl9ZNVVja0s0dTNiNF9lUGNiRkVhakM5UkViUWVJY09Za2loVkc5aFE1a1pZYkk2Sy11ZHZZbjBBOW1IWnZF?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Niğde’de don vurdu: Patates verimi yüzde 50 düştü",
+   "text": "",
+   "outlet": "dikGAZETE.com",
+   "date": "2026-11-22",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdHR4ZEN0T2J4aGlORGpwVFZSeWprVmtIVjd4ODh3NnN1dVQ3UXZfbC0wQUtlc081Qk0zdVZHZDFEOTNQVG5vTEpHSTRzcV8zUHZWU0QwZ1dWMEVBM280X19VN2U0SWdERmVXVWE0bm43eEx0bDV0OG10dkItMjZxS1pCTExLM3VCWmdnbktIWWhFUFZlTkUybA?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sivas'ta don patateslere zarar verdi | Son dakika haberleri",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-11-14",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcUp6bFYtUmltRi1mSDFwR0tEajJDYTVYa3FJSTFXMmhabklYR29QS2RrNzM2Xzg2ekVtTDJDM0JjWU9paV91QTNPV0NpRUN6RVRwOG40Q2FKS1JUS2xDeGxYbXAyTWoxbWZnblc3bV9iUXRvWEJRQ3dmX0dfMmowT0Zodw?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kayseri'de çiftçilerin zor günleri! Kabaklar tarlada kaldı",
+   "text": "",
+   "outlet": "Kayseri Olay Haber",
+   "date": "2026-11-19",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ3M2bjlRTF9ZODZubmM4MFJGVW4wSVpBakpNM0syRy1hbHFJZ0lzSURjbFFZSWxrNURTMkRfdE4zT1ZTZGdUQUdvUW9RUmhXSWtmRGVEcHNTVTJJblk2SWcyT2pNcVRFY1ZpUVVVTWhGam9vVmR3c01JZEFaSjJ3ZzI5MldEVXIxMVkwR2xTVUhEWWxNWTlOdA?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ahlat'ta çiftçinin hasat umudu dondu! 15 bin dekarlık alanda büyük zarar",
+   "text": "",
+   "outlet": "ekovitrin",
+   "date": "2026-11-14",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWhDd1BwQ2FjYWNYMXlLekpWMnFVTEpHMzl1ekxJNno4OXZXd3o2VUxWTXoxSDkwb2J2c21DVEN0dHdzMFFpQTQwUFI3UVlGNHR4UndEOHpyRnlneXVCbVVZZWVadG5YcnFiLW5QVEFDMjYzdzB2cm52M2xuT1liZnptcWw1MnlwMzRobWhjYjk5MEZRaTNZN0k1ZEk?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Almanya'da patates fiyatları tırmanıyor",
+   "text": "",
+   "outlet": "Bloomberght",
+   "date": "2026-10-15",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYVoxeEpfTWpFTFplYmtsemI3LVZ6QV9PTE5ERjc4clgydHY0Qm1UdElua2tKRl8zeDZKQzlLUmM5Nlo1Tk40MUtpcXp2Sk5TQ1NGLVNlNnQzXzlnOE9ZRkdSTGpBVkZLNXdVWTJTSEpudi1INWhsMWZLZUhwUGJDQg?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Talas’ta patates tarlalarını zirai don vurdu! Hasar tespiti başladı",
+   "text": "",
+   "outlet": "kayserihaber.com",
+   "date": "2026-11-14",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNkVCV0pHZG56NHVHc2NncU1COTk2dHFZY2dkWHdoOWxJS2VZOXk1YTlrV1hzYi1SU3lZc1NsbEZSRHEwcXdBOHUxN05ibktmR1R2aWh2NWdTRlUyb2ZUamVnYlZCY2o1anVZaXdrM3ZBYXNUWWczeWlIUnlKOENWZzZHaUF5NUNrZ1l0VzBreUV0ZHFHN3c2V0lB?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "15 Bin Dekar Patates Ve Fasulye Toprak Altında Dondu",
+   "text": "",
+   "outlet": "Akdeniz Gazetesi",
+   "date": "2026-11-13",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONHllYjRSMVVIeDlVT3MtQmxjb19aY1VKaVplQ0hHc3FKVTA4S1NKQ0xPRy0xTFFmMjJSUnJaeklkUjNPNzBPazdZNXBnZVo1Mkw5U2w0RFZPelVNbW9qQjBFUkhNTHVfb0RiakNQVUx5dmozWjVkakpTSGhMeGFRazhUWFBBczNWLVVsVQ?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Polonya Patates Nişastası Fiyatı, 1 Ara 2026: EUR 0.66/kg FCA",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcWpobUpLU1pZS0RFRGZIMk81aDhocHg0MmRwOTBfeS0xdW9TalhhcGozM2VqVDZzUmJfb1BPMXFSNmRFWm1RUmoyQVIyQU9FbkJNT3F5TGlsNHhFOXJaNnE1M0Y3RmxhVG0xTHU3RkZlVHhLU1V0WmtDV2lIY3dQQS1lQnROTkFQcXN6Mnc0dmlNVGpHTE53dEVKNXIxaXQxd1Y4RmYzMUxMZmM?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye’nin patates ambarı Ahlat’ta hasat başladı! Üreticiler yoğun mesai harcıyor",
+   "text": "",
+   "outlet": "Gazete Vatan",
+   "date": "2026-11-05",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTFZpdkZxZ2VRcVlsWkJES3RSY3ZPU2lfVnBjenRXbGZyYVRDd3BVbDUycXI3eDA2R1BnRUU3QnNDWVE0UmJFeEg1VEV3cXZuemFrM3VrVzE0Q0hSNFQzQ25XV2pnck5LenloMHhWUzNwWXE5WlhiYkZPdU9yNHQ4Q3dyQ3ptdG0tOHNkenI4WXhtZWM5TU42X1ZuRVRMRHdrNlJNNy0tN0JhWGZ4ZkRobndHanNFQkZxcEdTOXJoQQ?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kayseri’de 45 bin dekarlık sorun! Selçuk Türkoğlu Bakanlığa 20 soru yöneltti",
+   "text": "",
+   "outlet": "kayserihaber.com",
+   "date": "2026-11-11",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVnFZblhnd3RUamM4Nl9HbVZPYnA1X1Y1R3pYRFM2UGcxS3Nic28yb2hEcVpFdDJJdllSczFkbFE1aU1VeWVhTnRORWJYUWlock83M2x2RDk5WGNpUUg2dWliNWxGSFNKcTFYN3pMSFRGY0o2MHc0MmltWGZaNkJGSy0tQVFheWh2bjRqSDZKRHFIZEI0Y3B6UFBB?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Devrekani'de patates hasat şenliği düzenlendi",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-10-08",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTUdNQmV4OUNLbW5JUjFtbzhBaE9HeDRjWXdmZXV2Tzh2N09wVHJqb2FtNkpnSUhDNFh1N2FzSVV1RHJQWEFXTnVqZWVYa19SZWNOSHdXR09hbWNmelF5dHJERzdfRWRPOTlhWjJ5dzJ3Q1hzb0ZndEJheHF1TUNGQ2JkS0hVTDZkUWl2enNKSEtSTXY3Mlg0MmxJWGJ6Nkw1bTg0YW9SSzFwbW9vUHNj?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Patates piyasası: Hasat ve depolama ilerlerken istikrarlı fiyatlar — CMB News",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-10-02",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbTJyY0tRdDJJSmFsd1U1eUw1RnFORG9lYWZLTU5yWTJTQzBOb3VXclV3VzlMRV9XRTVFYzlJUDVzeTF4Z1lDa0FlUlFFRlRFREhvb01EM1VGS1JBSzlfdjlhbFJBWXNzcUFiRFFHbkctclhTbTdsdnZzcUo3WmN0eE5TcW5pU2dVSmNTeEc1N21CY2k2blE?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ahlat’ı don vurdu: Binlerce dekarlık alanda patates tarlada kaldı İhlas Haber Ajansı",
+   "text": "",
+   "outlet": "İhlas Haber Ajansı",
+   "date": "2026-11-13",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORURYMzlxRVE0ZGFuaEpGNHdWQnpjS0RHMG1qVTZ5aGJyTUk5RmRkZnNIclRab1JJYXdsZDZWZXNjMEZnTkFxSENaeFNiSW43M2t3N0RYbmdLNjQ2OWtzMjJXajBzSERDTk45VVdDdnZONHZYTF9sbEhRTUp1MnRFRU1ZYmtlQlliSzJVb3AxcU05M09OMzBEcVBQQTh3S2FiRThnei1ydXJCVHdueHoyZUhLNA?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Avrupa’daki Kuraklık Polonya ve AB’de Patates Arz Şokuna ve Fiyat Sıçramasına Yol Açıyor",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-09-02",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWjlyR0NXQVFFX0xMUXRNSEtNdTRhelNkV050LXU1amRrc1F0bEY1dHBXempzLTJmQlFlMzVYNjNZSUNsVDJHakxnOGN6YkR4YWNxdmtDZl9pNldKZWlYcEZqVUlCYUgxTFRWZzg2QkRVbWFxTElpakNFdjh5V3VnUU9xZHlYVkR5V3pTTWk2M05USXBWbkhYY2hFQVVoajh5cW9qVWhQT3psYzBOdXhFSEI2bnY4QlNtdGpmNA?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kuraklık: Fransız patates üreticileri rekor hasatta büyük düşüşten endişeli",
+   "text": "",
+   "outlet": "Euronews.com",
+   "date": "2026-08-24",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbDM4QndxenA0VjIzbjRYeUIzM1dmem0xQVhGdGw2M1AzWXhfSnRFQ1BhWmpOSFJyZzVfZG1pRDc1Wk5yWkRQcVd2RmtfMW5iNV9LQTZUbUpIQUdvanRzOW1KdG1qRmszUDN0NnNvRUh3aG44V1dqS1lNYkhhSG1VQUxqZDU5bHl4Z3NWMGpQR2xYVHppbkJaOURpNUdSMmRZdjNBb2taejE0UGZoc0E?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Antalya' Korkuteli'de yayla patatesinde hasat başladı",
+   "text": "",
+   "outlet": "Haber Antalya",
+   "date": "2026-11-21",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVDRubzlHVmZoTUpIOWRjVnVXc0FzendZRFJhZTJwMjlrczBjSmhuYVZabGhhcVZVWVc0UEZLRlo3eTF5MThYNVpydDZfZC1RZXFhUzNvLWtMZzlvWVV5VTE5eEM2eXlOTE9zMXlXNVJ5TlVLWFNLbkthaGZzVEh0LTdXRWNFQzVFcG4yXzN0N07SAZYBQVVfeXFMTVB5RUlOY3Y0QVZiQnJxeGVvcEt4NV95c3FocFdJcFVGaUtYcnBGejBkQW5nVF9FRkRkUE1FQjBadXB6c1JfQndWN3c5NVMwbERjc3ZodUl4Q2Jnd1kwQ0lBUVljWkpxZTl3U2xPRlV0QlFtdFNRNTBNajB5WnIwelFPbVNZMGVhNzNCeGloazFTc0Z5bzR3?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Altıntaş’ta patates tarlalarında METİP denetimi",
+   "text": "",
+   "outlet": "Haber 26",
+   "date": "2026-11-11",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTXJReERXRXI3cVlhN24tRmZVdURsRzVCQTlKNWlXTm90TldnczJLWlQwM1hTM000M1JiZWRnNU9IODI3anhGQjYxOW5EU3pfci1rWnoyekdqdHFlM2lhM2gyYlFJM1FERE92c2NsdDJsbUcyb2pIMDVKZEd1cDA0R2w4cFRDS2dfVGc?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fehmi Güray Çakır: Patates Üreticisi Emeğinin Karşılığını Almalı",
+   "text": "",
+   "outlet": "afyonhaberturk.com",
+   "date": "2026-11-21",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT2YzU0Y1N2RKNF9oeUp1VDhob3ZFV1VrVHBCcFNhaDRBMU9WQnVmVHpFdk9xYmtVY2RJTHczaXdFQlR6MmFvMHhTaEZzM1ZlU0dURW5ZVW01eDZkM1dRNElGV1BjNlhHQkRkMU9YX3BKUHRPRGlTSmZ3NnJQR3AwZTY2Z3VzU0ZGWXl3WWQ4cjRBTTZhQm1ESG0wckdORHVRZHpkdHlhTFM4ck9hS2gxcw?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sivas'ta patates hasadı öğrencilere burs desteği oluyor | Eğitim Haberleri",
+   "text": "",
+   "outlet": "Yeni Şafak",
+   "date": "2026-11-15",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVFZrYWEtQzNEdHpmeUl6azlKanFfUmdsWWZFUGFnNzg0YnB0R2NNa1pGdmZPRmhLWDltaFhkbXI0eVppYkNMSTFMMVZNRllxeE0xTXhlSXpEU1laQkEwX2lDSEZYTUljU1I0UGdKSFcwRVNSNXVTaUNDMkE3SkFRdW9YX3IxdFpVSEJmNnhnWldzZTYwQnpFRjhKZw?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye’nin Patates Ambarı Ahlat’ta Hasat Mesaisi: 120 Bin Ton Rekolte Bekleniyor",
+   "text": "",
+   "outlet": "Bitlis Haber",
+   "date": "2026-11-05",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVnA1VzNaTlhHRmVibUtXa1lVUi1SMHRTbTRxME5mNVdCX3lKeDdqVHA4b3huTFBCbi03YXNLaFZSeWpGZ0lfNDFiM1prRU1yYm5aZ0UyQnkxY095dnREcE1UczJPLWY3YTVEQUNvLXptX3drX05CblZVMy1sSEhsZ1llM2wwWlI1cnlVNVkyaDl3enJPT0FoSm9aWlg5TDJ6dkl2MFJIeG5VZjBP?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kayseri'de çiftçi perişan! Kayserili vekil Meclis'ten seslendi",
+   "text": "",
+   "outlet": "Kayseri Olay Haber",
+   "date": "2026-11-10",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNFc0bHNpdlVhZUYyQm02Q2tFbnVpQjliVDV0OVJHRVNOMUxPN1pyY1FLMzdVOUR3STlYR0pobjhUbHBiWnZSS1ZoODM5TGphZ0pHOFlyVktBWWdjbEZ3WFE2SmdqV05fMHBmQmdOVFo4NHIxLUQwVnRQTlZqclBVcTVvRlBLUV9oNHhLX1hIUEpPUUhoaFB1ZUxWU2FJdw?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Don ve yağış Ahlat'ta 15 bin dekara zarar verdi",
+   "text": "",
+   "outlet": "Ege Alternatif",
+   "date": "2026-11-14",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNHNoekhPQWJhWnF6UmI2YXdYaUF3YTRXX003NlpnbXhzRWV2S3c3aXQzWUFvOFJmM0hiN3V6M012M21HQzcwTC1LZEpGTWFqeVliLVJ5TGdaMWRwVW05RDhjN2xkaG1tdF9aS2ZGcXJneDFJcGtsWlRZYnM4YnZUN2dwQ1ViRzFJSHV5R1dPNk10WDQ0TFE?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La sequía y el aumento de costes amenazan la patata de Naxos",
+   "text": "",
+   "outlet": "Euronews.com",
+   "date": "2026-09-20",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3BOTWJQOVhMYmJzMWVEWlBkaGRuaGxQWk0ySk1xWldqOVNybFY0ZzJkVms0cmdBSG90Mm1qY3JHOEZtUTgtSW1zaGpsTjZ0SUlVY1pvY1ZCQTVVMnBjRTQ5RklpTVlfeXZhMVFGTzQ0VjZBSVUzSkNRZl9pdWxZbWNOQXZmRDY1ZlVpbGIxQXN1VWRNQmdGZTlhZ1Q4eW0xUnNJa3YtaFhsb2ViVTVSNw?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Crisis de la patata en Francia: la sequía y el calor hunden los rendimientos y ponen en riesgo los contratos en 2026",
+   "text": "",
+   "outlet": "Agronews Castilla y León",
+   "date": "2026-08-22",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVjFYbC1rdG1wUDNZeFNJSHZ5NTVoNWhmSHFMRUFwM0c0bXlqN2ZFWTNJdmtBZG1KZVJER2NVdWdDZ05yNUF3OXRMSkpJMWdDOURpZXZqVnB5MDJJSnEtbHdMSFJqdWNYYXI4dy1TMHBGWHZ1QkR6bkZJLV85NERCRVFoU1RoTDJmUXpySEVXRVgyZmV1UVE?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La patata de Castilla y León afronta una campaña crítica por el calor, los costes y los bajos precios",
+   "text": "",
+   "outlet": "Zamora News",
+   "date": "2026-08-21",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVk4yWkhIaFkyTVFYcUxkVjBVT1NWV0d2SEthUElZcV9yaWhZSXQ4eGdqMEFLMVozT1lybXZTUzdQalpoQVB6cXBPTVBzcm5XWVBfVV9YYzJneG9TejVzelFYdUltYk83Zzk1cGZMaThhTlhHY1h3QnAxRzB5ZDNVUzFnR1g2VV9nVFZuZEMwRnloOVNncWtjbWt0WWZjSl9ZTmRNd1FPNmRtVzR0a3loT09IM243NU96Yy1BQTAxTU1obFBLblZ1RmdVdmlJY1RBaW9BdWkwZGhqaExuNmhwTNIB2gFBVV95cUxNeWhzVGRhT0lpZFNMNDU2aHJaOUVQdGYxalR3TWZKZzNLTF8xLW95UFNEZ2VPdHBPV2tpd3hmUk5WZDJZS19UeXN6SUdUQ1J0NkVicklUNEdKWHlzd0IzSk1raFpxMjRoSkNKZ3k0NG9KcjU5aHdOaWJlMmVSVmR2ckNyRlE5c0t0b2ZNTzA5VVIycTNtMDB2YU5NVmpwS2ZuWmxBOXhPTE9ValRiZm51TFB5cFBIQlNlYllFWHVDOFM1bkNxb2trMXlhcFlyZlJDVGlRanQ1TVRFZw?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Mercado europeo de la patata: restricción de la oferta por la sequía y riesgo de precios invernales",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-09-25",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmNIZmxKcl9HNEVEcndwcDBKcF94MDJIU3I1NzZzejFoZ3pkRzdfSDAyaERCNVR5bjhua3FOVDRxaE9DRHpPd2VMTGgtUVBIQmp4V1U2MktkekszUHlkcXBScFBaUkFPYVktUmdSVmVaekJhTXplXzZrVFlsTzBjTFphejF0WXlxLXJid0ZucVdqZWwwOV9uNXdqMFdJRHhNR2hvWDFQUGxDYWRWUjhQUklB?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El sector de la patata cree que el estudio de costes se sitúa más de un 30% a la baja",
+   "text": "",
+   "outlet": "El Norte de Castilla",
+   "date": "2026-08-27",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZXJuQU56a2JZZXRBMTByOW9hd0hfNHlKcHlDTjVUb1d1NnhnaVMxU3psTW14Rk5uNzhLcjAzaFFOLVBWTVRZRlRDN05NTUREVW1ySFNpZUM2ekwxRkRoQXlfR0t5NkNGTXdQanktM2pPbW5hQm5QVG5Cd0pTeG5Zdnd1R1c0aElIWTZiQ3JBV2lyamdwaXIwNzJOQ3VGb0lsRFVRaWQzUHZwMFBlcU5hVNIBtgFBVV95cUxQU2dEakhYTmFma0lMXzZndHk5Q29LMGZQek4wQmZRZzVMd3BZN1hhV2luRjVXaUIyZUl5N0ZGN1pSZDBnRUZpVmItOUJMVnJzbTZBMjdOS1dEOWM4NTlWOWtjUTRIdDBwcDhOa2lfWndHM3NwSVdIeXhLTDJUZU1yM1JTVlBXVjZlUG1TZXBvNy14QUlDNDdnbXY1UmFRSHNmeVVqUzJ5LVhzQ1FfSWdndjNiQk1oQQ?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "España: comienza la cosecha en Castilla y León",
+   "text": "",
+   "outlet": "PotatoPro",
+   "date": "2026-07-22",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRVpIdmhHLXpBclkyV1NQbEF6T1NMYk9xaC0zeElZdW56VURSd0ZxOTBLNWppdmdYYTJmdlJ2dGFfXzVfdlVJbWp4SFlRUjc4N2N3Q1RPaVg0eVhBVW5qcXdDbUFGZjJQb0lrZVNleEx6UklNSTVSZU9FRzRGaTNiUmVJSzlPa0gyOXliSmVLS3FyXzREUzgwZFln?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Difícil inicio para la patata con ventas por debajo de los costes de producción",
+   "text": "",
+   "outlet": "La Gaceta de Salamanca",
+   "date": "2026-07-25",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ1dhakpCNkppeFV5Tzh3LUZ4OWxINzAwMHdnbkZjYkhYRnpUYXVCN0ctc3lxaV93Z0dlX1Q2UVZncE9nY3ljVUhpMFptb0R6NGhYTkxHb2xJWVV2cHUtUjc3MkNILXFIc2NnSVFPYnpuQkhKV1Vad1hDc3VLcTJnUlRRRWRDYVloX0J0S0NjYmhtOXhidnEzcEJpNGIyY0dPY0I2NEdNUkhBU01Gc0FQaEhnT1ZGdjlO0gG-AUFVX3lxTFB0RHFSZmhDdjczbHVjcGRyZlBZZTBlbDF3T1N4bEROM002VWQ0dEpOOHgwQmV0dWhTNFhjYUthYXhiUGc0dU1MRGh6aHJQbno1QXVDWTdLNTNQQ1VXTlhiTmZQZXZfZXl1a1Y5c1RhQ1AxRDFGcmhNang0REpybzIxTUJuT0ZfZ3prVG5idk9vYXpaNVJJZnJ5cXU0MkpzTXlGVFM5bGtuX0hxN3RfYkE5M3ZNOENLeWFsWUZ5dWc?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La patata de Castilla y León afronta la campaña con costes de hasta 0,20 €/kg",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-08-21",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaXBreVp5Tmk4SUd3bXowTTd3ZGtlanJZQW5xdzhvWHdnZzJBeTQ4bmFaQnh0LTRFbUxTMEh5dzhtTWZ1dURjdUJqblFCZ0dGNmV6VHluei1IOHMxUkM2NzV4YTdxVDVnSEE2SkhRdFJuaEx1VmhpbjNHdTJ1eEpKVHVyZ2FUa1pMMDZMTjNPUnRxb0x4VjR3ekQ2QXBJQ21UMVJnMVVfd19QOGkzVUtrdXU3d1ptSDFSZHExcndSN3kxUVFvSlkw?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Baleares destinará más de 9 millones a combatir la plaga que amenaza el cultivo de la patata",
+   "text": "",
+   "outlet": "Mallorcadiario.com",
+   "date": "2026-08-15",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMTJXellfSkZHMzdHRTFSODYydlRyc0NUS0wyT3l3WEloWjI4YzBhdm5heWI3LVpvWjYweHZRaTFBcURCY0Y5Tm9qM1JSYjZKWnI4M2xFVlQ5Q0NySW5LU2Y3ektuTmtKdHRhcVJ3OTdTMkd6NUFzQVZhajV5aXpXcTQ2VE5SeWs0cjhwSEdDNmsxQmc3YktPdlNrRzF4aGxsVEhKRnRvSUNqNnNJQ3ZUMlJucmsyOHMyYnVWSHd0VznSAcYBQVVfeXFMTVhlc2lMaXZKMW9vbHRhYng4NkQ5WmhsdC1GMEctUm9LOVJQbkZKWkItSzBRUzZPeXc5clVRVlItYUJJSDZUV3d0QmtmQlk4SlZHS2cxcHhjTjlIMHpIU2NOU1ctZllhZjZBU0l1cDlyY1BTU1dIVHJsZmFqWVh6X0tyaE1oTXdhTWFxVjc3Tnk2dmFjN2xpaGdmWENreTFjUDBfLVZpQXNHbzVTa180eVc0OXdRWndFdl80QTdqXzU4UVhBYWxB?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La campaña de la patata comienza en Castilla y León con buenas perspectivas y esperanzas en Salamanca",
+   "text": "",
+   "outlet": "Tribuna de Salamanca.",
+   "date": "2026-07-17",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcGsxcGlzVWVydFVDd2ttbHQ3Qm9MQTl0T1VrbVZjOU9RWEtRWklBT0hwWFFkV3lsNWxLVkJTRFFPWUFRdjZGUzRQTWlhRXhMRFFveUlWb2FjaDUtTmdiTEZSanNPZU1yRnlsZU5tM3V3bUUwTE4xMEI0UjVsTEFYbHZwWkJjaGdrUklpY2ZCVGl1QlFVQ3BKRXNyY0gtaU5vdGNqOHFYUVlpeGt1OFo0WjNQTDVWV2FyR0loeE5YdlpiNnotakpnOFBXVUswVHlmaEp6dzZtQUl6b2pyTUtQb1Z3LVA?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"El sector de la patata está al borde de la ruina\": los agricultores españoles están perdiendo millones. Francia los está ganando",
+   "text": "",
+   "outlet": "Xataka",
+   "date": "2026-07-06",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeDB1QTk0d2xqMlVpMmhRckJtcFBaM2RlQTVncTNlN2JiWkdDV2NmcW5oVG9BeDFZVHFLR0c0ZUV3RGFBRkEyUlN6WDZqaTZodWJyNGNIOGVYSkJlOTZnUW10OUVqMHZoOHNHYUdRNnBXQmtXcl8yd0dEN0t5clJKdXdpZFBkZlE1UVE0UlV1eTNLMHR1V2pWc3RobExPTm1mZ001b0oyaUdfS0syLXNycDNDYXJINnM4S2tEelg2WGE2d2ctZ21FdUp3TGptSnB1ak5z0gHYAUFVX3lxTE53OVpydUpiNVVhS21yUjhENXZqWjZ6Z2tEWVhIWnh2MDBzd05CVndPUGx5RXVFTENvcl9LV28zbkMyTmxiTE1VUG5tWk1SOGRSS0JVTWlsbms2TW90RXBuYzg0MnBiN3h1RzB6YTFENHBTUHFNYWRXZzNaQWd4MXJ2eDBHbWNIRnd1bmVXc1hYWURFNE5VM3YzUEhUNm1sNGpoeGl3b1FSVmtsVTQ5cWVFdDdsWkJqaWpxNV9tOVVFc0p4RmluaGt5OGY5ZHpVbm41OEM0MXZreA?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La patata de Castilla y León cuesta ya hasta 0,20 €/kg producirla: la Junta anuncia inspecciones para evitar ventas por debajo de costes",
+   "text": "",
+   "outlet": "Agronews Castilla y León",
+   "date": "2026-08-19",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1pjUlV2MzJZQmppWkp1UW9OMkNsMFFQZlJ6SVRxRUh0dlllZkpweUZ4czV2dmZocjZtLU5YcnBuQ3NPOERLMzZzT2JwMVlpMVVvS2p2UlVlNmtNZjRZY0dkaU5WZVlRWjBmVVFBZEw3U3kxLUF0RDlPN1lpQjdCLVNqNnJuSHI1ZVBJdi03WThsLU0ybG05ZTV0NThqZ25i?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Producir patata en Castilla y León cuesta 8.024 €/ha: el coste medio alcanza los 0,1793 €/kg",
+   "text": "",
+   "outlet": "Agronews Castilla y León",
+   "date": "2026-08-21",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaEFrT3NNdUFqdGpfLWpBeVNyR1ZEemNPRE9DVWJJNWZ5RHRWbVBmQUVYY1dER1JKZmJHUXlHd2xfU3gza05CX2JIc3F0VlpULVA2TjlXUHlSWEtXNzhFZXRmMGhrVVY1eTVCVWhJR3hLc21IaHlodmN5UjcwcHRXM1RtVGpPY3hwRjhjVDFGYmttcUhkQUNRaGYxMWNrQQ?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Incertidumbre entre los agricultores por la presencia masiva de patata vieja francesa en los supermercados",
+   "text": "",
+   "outlet": "El Economista",
+   "date": "2026-06-03",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPak9GcjA5ZnYwcDR5SC1DVlRXX3g0YUhob0pHQWFYbmxRcGotZl9DLUlsMGE3OTZ6d292WURDcEdxZlNDVGZ5dWI2c2ZPVXZUUGFuU1dlUDh5TDdOTW1zLUlyU08wU1B0SVNQSkF4aTJ0YWpMeHZESVItWFdDRWEtQ002OS1yVmRwWmNUMnFES2x2aVVTRDlycHVidk5ueFNvX013OFpnbzJQV3FReF9wcm9iUkg2b3pFVXExWTg5cGc0b215MjUzNXFTR2N6Ukl3WTRWeWVDWEwxdUZ4MVRJeUVnN1FJZzB0bkhldUtMZFBKZnRWN21LaWR0WXFkVE9GeXc?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La patata nueva valenciana sufre la competencia de Francia y Egipto",
+   "text": "",
+   "outlet": "Agrodigital",
+   "date": "2026-05-11",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU3ZhV0NDS2drUEZEUkdqQVVPS0g0OHlUX3Rqak1pRFF4alhRcWVmYm5hbTJwdmtQQmY3ZExQd253V0o0bGxZNENuQm5hM25yRUwySVUzUDZidlRuY0xNZlJIMTZxUFBEWHVGUG1JalRGX2VfSGFrQTNpbDVJRUEzeUM4dHY2N3ptYnUw?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’de Patates Üretimi, Sorunları, Fiyat-Miktar-Maliyet İlişkisi",
+   "text": "Patates bitkisi, sahip olduğu önemli besin maddeleri; nişasta halinde karbonhidrat, protein, vitaminler, demir ve farklı iklim şartlarına kolaylıkla uyum sağlayabilmesi nedeni ile dünya üzerinde var olan neredeyse tüm coğrafyalarda kolaylıkla ve başarı ile yetiştirilen ve insanların tahıllardan sonra beslenmesinde önemli bir paya sahip olan bir bitkidir. Bu çalışmanın amacı, Türkiye için de son derece önemli bir besin kaynağı olan patatesin üretim sorunlarına çözüm önerileri sunmaktadır. Bu amaç kapsamında patates bitkisine ilişkin üretimi fiyat, miktar ve maliyet verilerine ilişkin zaman serileri analiz edilmiş ve patates ile ilgili önemli iktisadi ilişki elde edilmiştir",
+   "outlet": "Ataturk University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7239598935",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "İleri Islah Kademesindeki Patates Klonlarının Üretici Koşullarında Performanslarının Belirlenmesi",
+   "text": "This study has been conducted to determine the suitibility of regional ecology and performance of advanced potato breeding clones in farming conditions at Erzurum (Pasinler) and Bitlis (Ahlat) provinces during 2014. Five advanced breeding clone, developed within Eastern Anatolia Agricultural Research Institute potato breeding programme, and three control varieties (Agria, Granola, Soleia) were planted in the first week of May and the experimental design was r andomized complete block design (RCBD) with 4 replicates. Total and marketable tuber yields per hectare, specific gravity, dry matter and starch content were examined. As a result of the study, significant effects of genotypes were determined on total and marketable tuber yields per hectare, specific gravity and dry matter content. Tuber yield of the genotypes were changed between 52.0 - 32.5 ton/ha and 26.6-17.4 ton/ha under Ahlat ",
+   "outlet": "Tarla Bitkileri Merkez Araştırma Enstitüsü Dergisi",
+   "date": "2016",
+   "url": "https://doi.org/10.21566/tarbitderg.281833",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye'de Patates Üretimi-Fiyat-Maliyet İlişkisi",
+   "text": "",
+   "outlet": "Ataturk University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7239958909",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "“Türkiye’de Patates Üretim Miktarı – Fiyat - Maliyet İlişkisi”",
+   "text": "",
+   "outlet": "Ataturk University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7239994594",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Afyonkarahisar İlinde Patates Üreticilerinin Sosyo-Demografik Özellikleri ve Pazarlama Sorunları",
+   "text": "In this study, it was emphasized that the socio-demographic structure and marketing problems of potato producing enterprises in Afyonkarahisar province, Sandıklı and Şuhut districts, where potato production is intense, and propose suggestions for these problems. The enterprises were determined according to the stratified random sampling method. The data of the main material were obtained by face-to-face survey method from 79 enterprises producing potatoes in the 2019 production period. According to the research findings, It has been determined that the average farm width, age of producers, education level are 34.67 decares, 47.65 years, and 8.27 years, respectively. The farming and potato production experience period 25.78 years and 19.14 years, respectively. The average household size of the enterprises was 5.07 people. It was determined that 83.54% of the enterprises in potato marketin",
+   "outlet": "Türk Bilim ve Mühendislik Dergisi",
+   "date": "2021",
+   "url": "https://openalex.org/W4291468689",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Orta Anadolu Bölgesinde Son Yıllarda Patates Depolarında Sorun Olan Fungal Hastalıklar,",
+   "text": "",
+   "outlet": "Eskişehir Osmangazi University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7240782549",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Afyonkarahisar-Sandıklı Ovası yağmurlama sulamalarında uygulama sorunları",
+   "text": "Bu çalışma, Afyonkarahisar – Sandıklı ovasında kullanılan yağmurlama sulama sistemlerinin performanslarını değerlendirmek, uygulanan sistemlerin etkinliğini belirlemek ve kullanılan sistemlerin performansını arttırmak için ne gibi önlemlerin alınması gerektiğini belirlemek amacıyla yürütülmüştür. Bu amaçla Sandıklı ovasını temsil edecek şekilde patates ekiminin yoğun olduğu bölgelerde 15 yağmurlama sulama sistemi seçilmiştir. Çalışmada Christiansen türdeşlik katsayısı (CU), dağılım türdeşliği (DU), su uygulama randımanı, yağmurlama başlık basınçları, yağmurlama başlık debisi ve değişimi, sulama aralığı ve sulama sayıları her bir sistem için değerlendirilmiştir. Sulamalarda su dağılım türdeşliği tekil lateral su dağılım testleri yapılarak belirlenmiştir. Sulama sırasında doğrudan buharlaşma ve rüzgarla sürüklenme miktarları konuyla ilgili ampirik eşitliklerle saptanmıştır. Araştırmada tar",
+   "outlet": "Süleyman Demirel Üniversitesi - AVESIS",
+   "date": "2018",
+   "url": "https://openalex.org/W7240625875",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "TÜRKİYE’ DE 1991’DEN 2015’E UZANAN ÇİZGİDE PATATES ÜRETİMİ – ÇİFTÇİ ELİNE GEÇEN FİYAT VE SORUNLARI",
+   "text": "",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7131991289",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Nevşehir ilinde patates üreticilerinin bitki koruma uygulamaları",
+   "text": "Bu çalışma, Nevşehir ilinde patates üreticilerinintarımsal mücadelede bitki koruma uygulamalarını belirlemek amacıyla elealınmıştır. Bu amaçla, 2016 yılında oransal örnekleme yöntemine göre Merkez,Derinkuyu ve Ürgüp ilçelerinde, her ilçeden tesadüfi olarak seçilen 9 köy olmaküzere toplam 27 köyde, 189 üretici ile 20 sorudan oluşan anket çalışmasıyapılmıştır. Araştırma sonucunda, üreticilerin eğitim seviyesinin düşük olduğu,pek çoğunun tarım dışı gelire sahip olmadığı ve gelir miktarının açlık sınırıseviyesinde olduğu belirlenmiştir. Üreticiler, pestisit seçimi ve pestisitdozunu belirlemede ilaç bayilerinden destek aldıklarını, fiyatın pestisitseçiminde önemli bir faktör olduğunu, hastalık ve zararlıları görmeden ilaçlamayaptıklarını, önerilen dozun üzerinde uygulama yaptıklarını, pestisitlerinüründe kalıntı bırakmadığını, bekleme süresine dikkat ettiklerini, ilaçlamaesnasında koruyucu el",
+   "outlet": "Derim",
+   "date": "2017",
+   "url": "https://doi.org/10.16882/derim.2017.305448",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Nevşehi̇r i̇li̇ doğalsoğutmalı yer altı depolarının mevcut durumu, sorunları ve çözüm öneri̇leri",
+   "text": "Bu araştırma Nevşehir ilindeki 90 adet doğal soğutmalı yer altı deposu işletmecisi ile yüz yüze yapılan anket uygulamasıyla gerçekleştirilmiştir. Uygun iklim ve jeolojik özelliğe sahip Nevşehir yöresinde; doğal yollarla oluşmuş volkanik tüflerin belirli büyüklükte kazılarak açılmasıyla toplam 1141 adet ve 1.281.100 ton kapasitede doğal soğutmalı yer altı deposu bulunmaktadır. Bu depolarda ağırlıklı olarak yemeklik, tohumluk patates ve limon depolanmaktadır. Yörede doğal soğutmalı yer altı deposu işletmecilerinin büyük bölümünü erkek nüfus oluşturmaktadır. Depo işletmecilerinin yarıdan fazlası 5-20 yıl arasında depoculuk deneyime sahip olmasına rağmen büyük bir kısmının depolama hakkında ciddi bir eğitim eksikliği bulunmaktadır. Yöredeki depoların %87,8’nin mülkiyetiişletmecilere aittir. Nevşehir ilinde doğal soğutmalı yer altı deposu işletmecilerinin büyük çoğunluğu aynı zamanda üretici ",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2020",
+   "url": "https://openalex.org/W3138834095",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "PATATES CİPSİ ATIKSULARININ MİKROALG İLE ARITIMI",
+   "text": "Hızlı nüfus artışı ve buna paralel gıda endüstrisinin üretim artışı doğrudan çevre kirliliğine yol açmaktadır. Atıksu miktarının artışı ve uygun arıtma sistemleri kullanılarak arıtılmadan önce alıcı ortama verilen atıksularda yüksek miktarda bulunan azot ve fosfor elementleri ötrofikasyona neden olarak ekosisteme zarar vermektedir. Alıcı ortama verilen sular, farklı pH aralığı ve toksik etkisiyle çevre kirliliğine yol açmaktadır. Gıda endüstrisi atıksularında yoğun olarak bulunan nütrientleri uzaklaştırmak için çeşitli prosesler geliştirilmiştir. Fakat bu yöntemler maliyet olarak ve uygulama açısından kolaylık sağlamaması nedeniyle tercih edilmemektedir. Çevreye zararının olmamasından ve atıksularda başlıca yer alan azot, fosfor ve nütrientler için giderim veriminin çok yüksek olmasından dolayı mikroalgler tercih edilmektedir. Bu çalışmada gıda endüstrisinde olan patates cipsi ve türevle",
+   "outlet": "Kocaeli Üniversitesi - AVESİS",
+   "date": "2019",
+   "url": "https://openalex.org/W7131956699",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çiftçilerin pazarlama süreçlerinin modellenmesi: Çorum ili patates sektörü örneği",
+   "text": "Her bir aktörün tarımsal ürünlerin nihai fiyatlarındaki payları hakkındaki birçok rapor ve hesaplama üretici fiyatlarının baskılandığını göstermektedir. Türkiye'deki tarım sektörü hakkındaki çalışmaların önemli bir kısmı üreticilerin pazarlama kanallarını ele alsa ve düşük üretici fiyatlarının sebeplerini ortaya koysa da teorik modeller geliştirmemektedirler. Teorik model içeren diğer çalışmalar ise az gelişmiş bölgelerde gerçekleştirilmiş ve fiyat bilgisinin üretici fiyatlarına etkisine odaklanmıştır. Bu çalışma, Çorum ilindeki 35 patates üreticisi, dört tüccar, iki zabıta ve bir hal müdürü ile yapılan mülakatlar esas alınarak hem tacirlere hem de firmalara satış gerçekleştiren patates üreticilerinin iki aşamalı optimizasyon problemi bünyesinde bir pazarlık modeli ortaya koymaktadır. Çalışmanın amacı üretici fiyatlarının baskılanmasının muhtemel nedenlerini tespit etmektir. Modelin çıkt",
+   "outlet": "Boğaziçi University - AVESIS",
+   "date": "2020",
+   "url": "https://openalex.org/W7240307226",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Sandıklı Ovası Patates Yetiştirme Sahalarında Su Kullanım Etkinliğinin Belirlenmesi",
+   "text": "Bu çalışma, Afyonkarahisar-Sandıklı ovasında patates ekim alanlarında su uygulama randımanlarının ve çiftçilerin sulama zamanını belirleme yeteneklerinin araştırılması amacıyla 2012 yılında yürütülmüştür. Bu amaçla, Sandıklı ovasında bulunan Koçhisar, Ülfeciler, Örenkaya, Kusura ve Ballık köylerinde patates ekim sahalarını temsil edecek şekilde alanları 10 000 m² ile 40 350 m² arasında değişen 15 parsel seçilmiştir. Araştırma, yağmurlama sulama ile sulanan parsellerde gerçekleştirilmiştir. Araştırma sonucunda seçilen parselde su uygulama randımanı % 57.85 - % 87.34 arasında değişmiş, ortalama % 70.74 olarak bulunmuştur. Başlıklardan gerçekleşen doğrudan buharlaşma kayıpları ise % 0.85 ile % 1.55 arasında değişmiştir. Çiftçilerin sulamaya genellikle toprağı el ile kontrol ederek ya da bitkiye bakarak karar verdikleri gözlenmiştir. Bu nedenle, incelenen parsellerin % 60’ında çiftçilerin su",
+   "outlet": "Yüzüncü Yıl Üniversitesi Tarım Bilimleri Dergisi",
+   "date": "2018",
+   "url": "https://doi.org/10.29133/yyutbd.409159",
+   "countries": [
+    "KG",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Sözleşmeli patates yetiştiriciliği sisteminin üreticiler açısından değerlendirilmesi: Tomarza ilçesi örneği",
+   "text": "Dünyada ve Türkiye’de patatese yönelik ciddi talep artışı karşısında arz güvencesinin sağlanması önem arz etmektedir. Bu noktada tarımda sözleşmeli üretim modeli etkili araçlardan biri olarak öne çıkmaktadır. Sözleşmeli üretim modelinin yaygınlaşması, geliştirilmesi ve iyileştirilmesi sürdürülebilir tarım ve tarıma dayalı sanayi açısından önemlidir. Bu çalışmada Kayseri ili Tomarza ilçesinde sözleşmeli patates yetiştiriciliği yapan üreticilerden yüz yüze anket yoluyla 2023 yılında elde edilen veriler ışığında mevcut durum ortaya konulmuştur. Araştırma sonuçlarına göre, üreticilerin patates yetiştiriciliğindeki tecrübesi ortalama 5.8 yıl, sözleşmeli patates yetiştiriciliğinde 2.9 yıl olduğu belirlenmiştir. İşletmelerin ortalama 286.1 da olan arazi varlığının %48.8’inin patates ekimine ayrıldığı ve 114.5 da alanda sözleşmeli ekim yapıldığı tespit edilmiştir. Bölgedeki üreticilerin %57’sini",
+   "outlet": "Mustafa Kemal Üniversitesi Tarım Bilimleri Dergisi",
+   "date": "2024",
+   "url": "https://doi.org/10.37908/mkutbd.1429618",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Patates Üretiminde Sertifikalı Tohum Kullanımını Etkileyen Faktörler ve Politika Tercihlerinin Analizi",
+   "text": "Bir üretim girdisi olmanın ötesinde, bitki sağlığı, gıda güvencesi ve gıda güvenliğinin temel unsuru olan tohum, tarım politikalarının merkezinde yer almaktadır. Özellikle patates gibi vejetatif çoğaltım materyaline dayalı ve hastalık riskine duyarlı ürünlerde sertifikalı tohum kullanımı büyük önem arz etmektedir. Bu çalışmada, patates üreticilerinin sertifikalı tohum kullanımında etkili olan faktörlerin analiz edilmesi ve bu doğrultuda politika önerilerinin geliştirilmesi amaçlanmıştır. Bu kapsamda, Türkiye genelinde 8 ilde ölçüt örnekleme yöntemi kullanılarak 297 üretici ile yüz yüze anket çalışması gerçekleştirilmiştir. Olası politika seçenekleri Best-Worst yöntemi ile analiz edilmiştir. Bulgulara göre, sertifikalı tohum kullanan üreticilerin %76.74’ünün her yıl, %11.63’ünün ise iki yılda bir sertifikalı tohum kullanmayı tercih ettiği belirlenmiştir. Sertifikalı tohum kullanmayan üret",
+   "outlet": "Tarım Ekonomisi Araştırmaları Dergisi",
+   "date": "2026",
+   "url": "https://doi.org/10.61513/tead.1947964",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kayseri koşullarında sulanabilir 20-50 hektarlık tarım işletmeleri için en uygun mekanizasyon modellerinin tespiti",
+   "text": "Tarım alanları daha fazla genişletilemediği için birim alandan elde edilecek ürün veriminin artırılması gerekmektedir. Bu amaçla tarım teknolojisi uygulamalarının yaygınlaştırılması ve optimum kullanım imkanları sağlanmalıdır. Tarımsal mekanizasyon, tarım teknolojisi uygulamaları içerisinde diğer uygulamaların etkinliğini artırmak, ekonomikliğini sağlamak ve çalışma koşullarını iyileştirmek açısından önemli bir unsurdur. Tarımsal mekanizasyon uygulamalarının çok çeşitlendiği günümüzde, makine seçimi ve planlaması önemini artırmaktadır. Tarımsal mekanizasyonun hedefine ulaşabilmesi ve verimlilik artışına katkıda bulunabilmesi için, güç makinelerinin kendisine en uygun iş makineleri ile donatılması gerekmektedir. Bu amaçla oluşturulan makine setleri, belirli güç ve teknik donanıma sahip tarım traktörleri ile kullanıldığında, iş ve enerji ekonomisi yönünden en büyük faydayı sağlayacak makin",
+   "outlet": "Erciyes University - AVESIS",
+   "date": "2018",
+   "url": "https://openalex.org/W7239652460",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Orta Karadeniz bölgesinde patateste sorun olan Pectobacterium ve Dickeya spp. bakteriyel etmenleri üzerine araştırmalar",
+   "text": "Dünya genelinde geniş bir konukçu aralığına sahip olan Pectobacterium ve Dickeya spp. bakteriyel etmenleri patates bitkisinde karabacak ve yumuşak çürüklük hastalığına neden olur. 2015 - 2016 yıllarında, Orta Karadeniz Bölgesi patates üretim alanlarında enfeksiyon oluşturan Pectobacterium ve Dickeya spp. bakteriyel etmenlerinin belirlenmesi amacıyla 146 patates tarlası incelenmiş ve toplam 242 bitki örneği toplanmıştır. Birçok ticari patates çeşidinde karabacak ve yumuşak çürüklük problemi tespit edilmiştir. Bölgede hastalığın yaygınlığı % 9.08, şiddeti ise % 5.36 olarak belirlenmiştir. Elde edilen 90 adet pektinolitik izolat ile biyokimyasal, fizyolojik, patojenisite ve PCR'a dayalı tanı çalışmaları yapılmıştır. Elde edilen tanı sonuçları 16S rDNA ve recA genlerine dayalı filogenetik analizlerle kesinleşmiştir. Elde edilen 90 izolat arasından, 87 izolat Pectobacterium spp., 3 izolat ise",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7240691152",
+   "countries": [
+    "PL"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Gerçek Patates (Solanum tuberosum L.) Tohumu 101 (Nif) ve Farklı Melezlerinin Bazı Fiziksel Özellikleri",
+   "text": "Patates (Solanum tuberosum L.) dünya tarafından sevilerek üretilen ve tüketilen bir endüstri bitkisidir. Hem yumru hem de tohum olarak değerlendirilebilme özelliğine sahiptir. Ancak günümüzde patates üretiminde karşılaşılan sorunlar nedeniyle yumrudan üretimden tohumdan üretim ön plana çıkmaktadır. Bu çalışma 2019-2020 yılları arasında laboratuvar ortamında gerçekleştirilmiştir. Ege Üniversitesi Ziraat Fakültesi Tarla Bitkileri Bölümü tarafından tescil edilen101 (Nif) genotipi ile bu genotipin farklı melez kombinasyonlarından elde edilen gerçek patates tohumlarının bazı fiziksel özellikleri (şekil-boyut, yüzey alan, izdüşüm alanı, ortalama aritmetik çap-geometrik çap, küresellik, bin dane ağırlığı) belirlenerek, istatistiki olarak karşılaştırılmıştır. Elde edilen verilere göre ebeveyn olarak kullanılan 101 (Nif) genotipinin özeliklerinin iyileştiği ve melezlerinin mevcut diğer özellikler",
+   "outlet": "Türk Tarım ve Doğa Bilimleri Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.30910/turkjans.902561",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Patates Üreticiliği Yapan Çiftçilerin Üretim Maliyetlerine İlişkin Algilarini Belirlemeye Yönelik Bir Araştirma: Niğde İli Örneği",
+   "text": "Patates insanların beslenmesinde önemli bir yere sahip olmakla birlikte üretim aşamasında çeşitli maliyet unsurlarını içinde barındırmaktadır. Bu bağlamda, çalışma Niğde ilinde patates üreticiliği yapan çiftçileri kapsamaktadır. Anket çalışması, SPSS 21 paket programı kullanılarak analiz edilmiştir. Bu amaç doğrultusunda, patates üreticiliği yapan çiftçiler üzerine bir araştırma gerçekleştirilmiştir. Tesadüfi olmayan örnekleme yoluyla araştırmaya katılan patates üreticilerinden alınan yanıtlardan hareketle tanımlayıcı istatistikler raporlanmış, ardından parametrik olmayan hipotez testi uygulanmıştır. Elde edilen bulgular neticesinde; patates üreticilerinin, patates üretiminin girdileri olan kredi, depolama, elektrik, gübre, mazot ve tohum maliyetlerini oldukça yüksek bulduğu ve bunların maliyetlerini karşılamakta birtakım güçlüklerle karşılaştıkları tespit edilmiştir.",
+   "outlet": "MANAS Sosyal Araştırmalar Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.33206/mjss.506626",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación de las pérdidas en patata durante su almacenamiento por punción y tecnología NIRS",
+   "text": "Actualmente la industria alimentaria se enfrenta al reto de ofrecer a los consumidores productos de mayor calidad, cumpliendo los requisitos impuestos por los organismos reguladores en temas de seguridad alimentaria y trazabilidad. Los principales atributos de calidad en la patata que condicionan su aceptabilidad en el mercado son el tamaño, el aspecto general, el color y la textura, siendo los parámetros texturales los que se utilizan generalmente para controlar la calidad a lo largo de toda la cadena de valor. Por otro lado, el tiempo óptimo de cosecha, la variedad y el almacenamiento, son factores que condicionan el destino de los tubérculos y que tienen un impacto directo sobre su calidad. Tradicionalmente la textura se ha evaluado mediante análisis sensoriales o instrumentales, que son métodos destructivos y que requieren tiempo para su realización. En los últimos años, se han incor",
+   "outlet": "Congreso Ibérico de Agroingeniería",
+   "date": "2019",
+   "url": "https://doi.org/10.26754/c_agroing.2019.com.3438",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Elaboración del proyecto: análisis del efecto de patata transgénicas en Galicia",
+   "text": "[Resumn] Actualmente nos encontramos en una situación de colapso del planeta como resultado de la explotación descontrolada y desconsiderada de la naturaleza llevada a cabo en los últimos siglos. Concluimos asi la importancia de la renovación de las técnicas de explotación como puede ser el uso de organismos transgénicos que sean resistentes a enfermedades o que mejoren su productividad. Las técnicas actuales destinadas al control de plagas y enfermedades de las plantaciones como son el uso de biocidas tienen importantes efectos medioambientales tanto a nivel ecosistémicos como en la reducción de biodiversidad. Obras como La primavera silenciosa (1962) de Rachel Carson recogen por primera vez el temor de la sociedad occidental al uso de agroquímicos como pueden ser los DDT, DDD, PCBs, etc. Así queda patente la importancia del desenvolvimiento de nuevas técnicas que sean respetuosas con e",
+   "outlet": "RUC (Universidade Da Coruña)",
+   "date": "2016",
+   "url": "https://openalex.org/W2621647787",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Manejo del riego con aguas salinas en el cultivo de la patata",
+   "text": "La costa noroeste de Cádiz es una zona que presenta problemas de salinidad tanto en suelo como el agua de riego debido a la intrusión salina procedente del mar, al aporte de fertilizantes debido a la intensificación hortícola en la zona y a la llegada aguas abajo del río Guadalquivir (o Quema) de aguas ricas en nutrientes procedentes de otras zonas agrícolas. El ensayo se llevó a cabo en una parcela experimental situada en el interior del recinto del Centro IFAPA de Chipionasituado en Camino de Esparragosa s/n, en la localidad de Chipiona, Cádiz. El suelo presente una textura franco –arenosa, con pendiente nula, por lo tanto, con escasa capacidad de retención de agua, aunque buena aireación. El objetivo general de este trabajo es la mejora de la producción de patata tomando como enfoque principal el manejo del sistema de riego y la calidad del agua en la comarca agraria de “Costa Noroest",
+   "outlet": "Deposito de Investigacion Universidad de Sevilla (University of Seville)",
+   "date": "2017",
+   "url": "https://openalex.org/W7199366533",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación económica de las estrategias de mitigación de gases de efecto invernadero en sistemas de producción de patata",
+   "text": "ResumenEl incremento de temperatura de nuestro planeta asociado al efecto invernadero antropogénico promueve interés por la búsqueda de estrategias de mitigación de gases de efecto invernadero. Puesto que la agricultura es un sector responsable de casi una quinta parte de las emisiones globales, es necesario identificar qué medidas podrían aplicarse, cuál es su potencial de mitigación y el coste estimado de la aplicación de cada medida. Nuestro estudio responde a estas preguntas comparando la producción de patata en dos sistemas productivos bien diferenciados y a partir de datos reales de campo. En una primera fase este trabajo calcula la huella de carbono en sistemas de producción modernos de la mecanización agrícola y el uso de energía para el riego (localizados en España) y en sistemas productivos que integran menos tecnologías (localizados en Perú). Los resultados muestran que en los",
+   "outlet": "Informacion Tecnica Economica Agraria",
+   "date": "2015",
+   "url": "https://doi.org/10.12706/itea.2015.011",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Nuevos biomarcadores \"-Omics\" para patatas resistentes a la enfermedad y tolerantes a la sequía",
+   "text": "[ES] La patata es uno de los cultivos alimenticios más importantes a nivel mundial, que ocupa el cuarto lugar en la producción y el tercero en el consumo a nivel mundial. Debido a la falta de diversidad genética, los cultivos de patata son vulnerables al estrés biótico y abiótico. Las variedades actuales de patatas se ven afectadas por numerosas enfermedades y también son susceptibles al estrés hídrico. Este estudio se centra en cuatro enfermedades de la patata (tizón tardío, tizón temprano, tizón tuberculoso y pierna negra) como estrés biótico y sequía como estrés abiótico. La selección directa para la resistencia a la enfermedad y la tolerancia a la sequía a través de rasgos fenotípicos visibles es un proceso complejo, laborioso y lento. Además, puede ser una tarea especialmente difícil decidir qué características medir. En contraste, la selección asistida por marcadores es más barata,",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2020",
+   "url": "https://openalex.org/W2999305867",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Ensayo experimental para testar la eficacia del uso de fungicidas biológicos y químicos frente a sclerotium rolfsii en cultivos de patata",
+   "text": "En los últimos años, en la zona de la Vega del Guadalquivir se está dando el caso de la aparición en algunas parcelas de patata temprana del hongo Sclerotium rolfsii que está causando cuantiosas pérdidas en el sector debido a que su ataque provoca pudrición en los tubérculos. Esta pudrición se empieza a ver en el momento de la recolección, por lo que es importante estudiar sus efectos para controlar pérdidas en rendimientos y en calidad. En este trabajo se ha estudiado los efectos de uso de fungicidas biológicos y químicos para evaluar las eficacias de cada uno de ellos frente al hongo. La experimentación se ha realizado mediante aplicaciones vía fertirrigacion en los últimos estadios fenológicos de la patata en un campo experimental diseñado en una finca en el T.M. de Carmona. Esta comarca tiene un microclima que permite el cultivo de patata temprana, con siembra en Diciembre y recolecc",
+   "outlet": "Deposito de Investigacion Universidad de Sevilla (University of Seville)",
+   "date": "2018",
+   "url": "https://openalex.org/W2899946490",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Respuesta al riego y abonado nitrogenado del cultivo de la patata (Solanum tuberosum L.) variedad Spunta",
+   "text": "Desde el origen de la patata como planta silvestre hace unos 13.000 años (sudoeste de los EEUU y el centro de Argentina y Chile) hasta su domesticación (área del lago Titicaca), pasaron unos 5.000 años. El descubrimiento de la patata por los españoles fue en el 1551 y 1552, comenzando su expansión al resto del Mundo al llegar al Puerto de Sevilla en torno al 1569. La aparición del mildiu de la patata (Phytophthora infestans) en el siglo XIX, arrasó la mitad de la cosecha, con las consecuentes pérdidas humanas y económicas. Situándonos más en la actualidad, es un cultivo de importancia a nivel mundial y local, con mejoras en su rendimiento debido a la aplicación de diversas tecnologías (NIRS, termómetro infrarrojo, cámara termográfica, medición de potenciales hídricos con la cámara de Scholander y la programación de riegos deficitarios entre otros) y mejoras agronómicas. Su destino para c",
+   "outlet": "Deposito de Investigacion Universidad de Sevilla (University of Seville)",
+   "date": "2018",
+   "url": "https://openalex.org/W2988427624",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "«Los Comedores de Patatas» de Vincent van Gogh, ejemplo visual de las carencias vitales durante la Revolución Industrial en Europa",
+   "text": "El cuadro al óleo de Vincent van Gogh Los comedores de patatas tiene una riqueza expresiva única. Representa a su vez una de las preocupaciones del pintor y que no era otra que las malas condiciones de vida de la gente que habitaba en la escala más baja de la sociedad: los agricultores y el proletariado. Estampa visual que nos sirve perfectamente para entender la dureza de estas personas condenadas a mantenerse en la miseria más absoluta por la escasez retributiva de los responsables políticos durante la fase de afianzamiento de la Revolución industrial alemana y extensible a toda Europa.",
+   "outlet": "Revista de Medicina y Cine",
+   "date": "2023",
+   "url": "https://doi.org/10.14201/rmc.31629",
+   "countries": [
+    "ES",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Study of effects of cooking methods on physical properties and bioactive compounds in selected potato cultivars (Solanum tuberosum L)",
+   "text": "La patata es una fuente de carbohidratos, de versátil preparación y presentación. Dependiendo del proceso de cocción y de las características morfológicas y nutricionales de la patata estos efectos pueden ser positivos o negativos, especialmente en los compuestos bioactivos. La formación de acrilamida en la fritura es otro problema sin resolver, por ello la investigación de cómo prevenir y/o reducir su contenido es un objetivo para la industria alimentaria. Sin embargo, no existen límites legales para este contaminante, especialmente en productos de patata fritos. Por otra parte, un mayor conocimiento del efecto de la cocción en los compuestos bioactivos de la patata permitiría mejorar sus niveles en los productos procesados. El objetivo de esta tesis ha sido estudiar el efecto de la cocción: hervido, horneado, fritura y cocción en microondas en las propiedades físicas y químicas en pata",
+   "outlet": "UPCommons institutional repository (Universitat Politècnica de Catalunya)",
+   "date": "2015",
+   "url": "https://doi.org/10.5821/dissertation-2117-95815",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Análisis de contabilidad de gestión en una empresa agrícola",
+   "text": "El planteamiento inicial surge tras el estudio de la asignatura Contabilidad de Gestión o de Costes, que en comparación con la Contabilidad Financiera, pone de manifiesto importantes diferencias en el tipo de información que elaboran en las empresas. La Contabilidad de Gestión o de Costes aporta una información más detallada sobre la rentabilidad que se obtiene en el proceso de producción, información que resulta muy útil en la planificación del proceso productivo y en la toma de decisiones. La empresa Gayca y Meseguer, S.L. desarrolla sus actividades en el mercado de la patata fresca de consumo, a los que aprovechamos para agradecer la colaboración que han mostrado en el desarrollo de este trabajo. Se van a aportar datos en particular del sector del comercio al por mayor, vamos a mostrar la evolución del mercado de la patata de consumo a nivel Nacional y de la Región de Murcia, del merc",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2015",
+   "url": "https://openalex.org/W2265606847",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "PROSPECCIÓN E IDENTIFICACIÓN DE AISLADOS DE Phyphthora infestans EN EL NORTE DE ESPAÑA",
+   "text": "El Oomycete Phytophthora infestans (Mont.) de Bary, especie de distribución mundial, es una amenaza para la seguridad alimentaria mundial. En los últimos años en España se ha detectado una mayor agresividad de esta enfermedad debido a las variaciones genéticas del patógeno, y causando importantes pérdidas en la producción de patata y tomate. El objetivo fue realizar una prospección e identificación del tipo de apareamiento en 5 aislados P. infestans en Álava (País Vasco, Norte de España). Para ello, se realizó una caracterización fenotípica mediante cruzamientos In vitro con cepas de referencia de tipo sexual conocido A1 y A2. Posteriormente se caracterizaron genotípicamente mediante marcadores moleculares específicos, tipo CAPS. Los resultados mostraron que los aislados Gau-1301, Her-1301 y Zua-1301 pertenecen al tipo de apareamiento A1 , y los aislados Itu-1203 y Ark-1301 al tipo de ap",
+   "outlet": "CIENCIA & DESARROLLO",
+   "date": "2019",
+   "url": "https://doi.org/10.33326/26176033.2014.17.363",
+   "countries": [
+    "ES",
+    "PE"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Selección de recubrimientos comestibles para extender la vida útil de manzana y pera",
+   "text": "En los últimos años, el creciente interés de los consumidores por productos saludables, sanos y seguros ha impulsado el desarrollo de recubrimientos comestibles como tecnología poscosecha que permite reducir las pérdidas de calidad y prolongar el periodo de vida de la fruta. La efectividad de los recubrimientos depende principalmente de la composición del recubrimiento, tipo de fruto y condiciones de almacenamiento. En este trabajo, se evalúa el efecto de 14 recubrimientos comestibles formulados con diferentes biopolímeros (almidón de maíz, almidón de patata (PS), hidroxipropilmetilcelulosa (HPMC), carboximetilcelulosa (CMC), goma arábiga (GA) y la combinación de almidón de yuca con goma gelano), lípidos (cera de abeja, ácidos grasos, mono y diglicéridos de ácidos grasos y aceite esencial de tomillo) y emulsificantes (Tween85, Span80 y lecitina) en la pérdida de peso, la firmeza y la pro",
+   "outlet": "Redivia (Instituto Valenciano de Investigaciones Agrarias (IVIA))",
+   "date": "2018",
+   "url": "https://openalex.org/W2963981941",
+   "countries": [
+    "EC",
+    "ES",
+    "GB"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Peach–Potato Aphid Myzus persicae: Current Management Strategies, Challenges, and Proposed Solutions",
+   "text": "The peach–potato aphid, Myzus persicae (Sulzer), is one of the most important pests of economic crops. It damages the plant directly by consuming nutrients and water and indirectly by transmitting plant viruses. This pest has the unenviable title of having resistance to more insecticides than any other herbivorous insect pest. Due to the development of its resistance to chemical pesticides, it is necessary to find other control options. Consequently, increased efforts worldwide have been undertaken to develop new management approaches for M. persicae. In this review, we highlight the problems associated with the peach–potato aphid, its economic importance, and current management approaches. This review also describes the challenges with current management approaches and their potential solutions, with special focus given to the evolution of insecticidal resistance and sustainable pest ma",
+   "outlet": "Sustainability",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/su151411150",
+   "countries": [
+    "CN",
+    "EG",
+    "GB",
+    "MY",
+    "PK",
+    "SA",
+    "SK",
+    "TR",
+    "ZA"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A review on challenges and prospects of potato (Solanum tuberosum) production systems in Rwanda",
+   "text": "Purpose: Potato (Solanum tuberosum) is an important food and cash crop globally, particularly in Rwanda whereby it is ranked fourth most grown food crops after banana, sweet potato and cassava. The purpose of this review study is to analyze and understand potato yield production systems in Rwanda and to find out related constraints. Main findings: After key informants and various research work, it was found that the low potato yield (with on average 11.6 t/ha compared to yield potential of 50.6 t/ha), pests and diseases are the main constraints for potato production in Rwanda. However, it was revealed that the later are highly related to an inadequate supply of good seed tubers. Indeed, it is was reported that the actual mini-tubers seed production systems can cover up to 30% of the national demand; and hence farmers recycle their own seeds or get them from informal sources. This situati",
+   "outlet": "Journal of Horticulture and Postharvest Research",
+   "date": "2020",
+   "url": "https://doi.org/10.22077/jhpr.2020.2854.1099",
+   "countries": [
+    "BJ",
+    "RW",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Soil losses due to potato harvesting: a case study in western Turkey",
+   "text": "Harvesting of potato (Solanum tuberosum L.) may cause soil losses, but the magnitude of such losses has not been widely documented. We quantified the amount of soil lost with the mechanical harvesting of potatoes in 39 fields in western Turkey in 2013. The amount of soil lost was 1.81 Mg/ha/harvest and increased with increased gravimetric water content and plant density. The cost to replace nutrients lost with soil was about US $3 per hectare. Overall, soil loss due to potato harvesting is an important component of total erosion in the study region.",
+   "outlet": "Soil Use and Management",
+   "date": "2015",
+   "url": "https://doi.org/10.1111/sum.12225",
+   "countries": [
+    "TR",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Proteomic insights into the immune response of the Colorado potato beetle larvae challenged with Bacillus thuringiensis",
+   "text": "",
+   "outlet": "Developmental & Comparative Immunology",
+   "date": "2019",
+   "url": "https://doi.org/10.1016/j.dci.2019.103525",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Innovative non-thermal technologies affecting potato tuber and fried potato quality",
+   "text": "",
+   "outlet": "Trends in Food Science & Technology",
+   "date": "2019",
+   "url": "https://doi.org/10.1016/j.tifs.2019.03.015",
+   "countries": [
+    "ES",
+    "PT"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Transmission modes affect the population structure of potato virus Y in potato",
+   "text": "Transmission is a crucial part of a viral life cycle and transmission mode can have an important impact on virus biology. It was demonstrated that transmission mode can influence the virulence and evolution of a virus; however, few empirical data are available to describe the direct underlying changes in virus population structure dynamics within the host. Potato virus Y (PVY) is an RNA virus and one of the most damaging pathogens of potato. It comprises several genetically variable strains that are transmitted between plants via different transmission modes. To investigate how transmission modes affect the within-plant viral population structure, we have used a deep sequencing approach to examine the changes in the genetic structure of populations (in leaves and tubers) of three PVY strains after successive passages by horizontal (aphid and mechanical) and vertical (via tubers) transmis",
+   "outlet": "PLoS Pathogens",
+   "date": "2020",
+   "url": "https://doi.org/10.1371/journal.ppat.1008608",
+   "countries": [
+    "CN",
+    "ES",
+    "SI",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Editorial: Perspective challenges for applied research in potato pathogens: From molecular biology to bioinformatics",
+   "text": "Editorial on the Research Topic Perspective challenges for applied research in potato pathogens: From molecular biology to bioinformaticsThe potato crop is prone to infection by an estimated 50 different categories of pests and diseases whose causal agents are either viruses, bacteria, nematodes, insects, or fungi (Hussain and Singh, 2016;Jansson and Raman, 2019;Mangal et al., 2022;Munyaneza and Bizimungu, 2022). These pathogenic organisms are either soil or air-borne and usually inflict harm on all plant parts. The most commonly encountered diseases that affect potato growth and development include common scab, dry rot, black scurf, late blight, stem canker, premature deaths, and a wide array of nematodes. Soil-based infections that affect the quality of tubers include pink rot, common scab, leak, black scurf, powdery scab, black dot, Fusarium dry rot, and root knot nematode (Fiers et a",
+   "outlet": "Frontiers in Microbiology",
+   "date": "2023",
+   "url": "https://doi.org/10.3389/fmicb.2023.1140107",
+   "countries": [
+    "MA",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Challenges and innovations in potato harvester design: the role of artificial intelligence in improving crop sorting",
+   "text": "As population growth increases the demand for crops increases and their quality improves, and it becomes necessary to find innovative and modern solutions to enhance production. In this context, artificial intelligence plays a pivotal role in developing new technologies to improve crop sorting and increase agricultural yields. The present review discusses the main differences between manual and mechanical potato harvesting, explaining the advantages and disadvantages of each method. Manual harvesting is highlighted as a traditional method that allows for greater precision in handling the crop, but it requires more time and effort. In contrast, mechanical harvesting provides greater efficiency and speed in the process, but it may damage some tubers due to the design of the machines. The present study also reviews the challenges facing the design of potato harvesting machines, such as the ",
+   "outlet": "Technology in Agronomy",
+   "date": "2025",
+   "url": "https://doi.org/10.48130/tia-0025-0001",
+   "countries": [
+    "IQ",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Weed management in potato",
+   "text": "",
+   "outlet": "Elsevier eBooks",
+   "date": "2022",
+   "url": "https://doi.org/10.1016/b978-0-12-822925-5.00013-x",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Potato improvement through genetic engineering",
+   "text": "Potato (Solanum tuberosum L.) is the third most important crop worldwide and a staple food for many people worldwide. Genetically, it poses many challenges for traditional breeding due to its autotetraploid nature and its tendency toward inbreeding depression. Breeding programs have focused on productivity, nutritional quality, and disease resistance. Some of these traits exist in wild potato relatives but their introgression into elite cultivars can take many years and, for traits such as pest resistance, their effect is often short-lasting. These problems can be addressed by genetic modification (GM) or gene editing (GE) and open a wide horizon for potato crop improvement. Current genetically modified and gene edited varieties include those with Colorado potato beetle and late blight resistance, reduction in acrylamide, and modified starch content. RNAi hairpin technology can be used t",
+   "outlet": "GM crops & food",
+   "date": "2021",
+   "url": "https://doi.org/10.1080/21645698.2021.1993688",
+   "countries": [
+    "ES",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Non-resonant air-coupled ultrasound for quantifying leaf hydration dynamics and turgor loss in potato leaves",
+   "text": "This study investigates the use of non-resonant air-coupled ultrasound technique as a non-destructive tool for quantifying leaf water status dynamics in potato (Solanum tuberosum) leaves. Conventional methods for measuring leaf water status, such as relative water content or pressure–volume (P–V) curves, are destructive and labor-intensive, whereas ultrasound can probe internal tissue structure through mechanical wave propagation. In this work, freshly detached potato leaves were gradually dehydrated under controlled laboratory conditions while ultrasonic transmission signals were recorded using broadband air-coupled transducers operating between 250 kHz and 900 kHz. Time-domain and frequency-domain features, including peak-to-peak amplitude, time-of-flight (ToF), spectral amplitude, and transmission coefficient, were extracted and analyzed as a function of relative water content (RWC). ",
+   "outlet": "Scientific Reports",
+   "date": "2026",
+   "url": "https://doi.org/10.1038/s41598-026-72465-3",
+   "countries": [
+    "ES",
+    "SE"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Response of Potato Late Blight to Potato varieties and Fungicide Spraying Frequencies at Meket, Ethiopia",
+   "text": "Potato late blight (Phytophthora infestans (Mont.) De Bary) is the major constraint of potato production in Ethiopia. The field experiment was done at Meket district during 2018 cropping season, to determine appropriate spraying frequency combined with different levels of resistance variety. The experiment had 15 treatments with a combination of three potato varieties (Belete, Gudene, and Jalene) and five spraying frequencies (zero, one, two, three, and four times spray). The experiment was arranged in a randomized complete block design in factorial combination with three replications. The combination of potato varieties and spraying frequencies of Ridomil applications showed statistically significant on the disease, yield, and yield component parameters. The highest disease severity (84.76%) was obtained from untreated Jalene variety. The maximum tuber yield (29.62 t ha −1) was obtained",
+   "outlet": "Cogent Food & Agriculture",
+   "date": "2021",
+   "url": "https://doi.org/10.1080/23311932.2020.1870309",
+   "countries": [
+    "ET",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Problems and Solutions for Sustainable Potato Cropping as Perceived by European Stakeholders Across Different Pedoclimatic Areas",
+   "text": "",
+   "outlet": "SSRN Electronic Journal",
+   "date": "2023",
+   "url": "https://doi.org/10.2139/ssrn.4604341",
+   "countries": [
+    "EE",
+    "ES",
+    "FI"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The phased pan-genome of tetraploid European potato",
+   "text": "Potatoes were first brought to Europe in the sixteenth century1,2. Two hundred years later, one of the species had become one of the most important food sources across the entire continent and, later, even the entire world3. However, its highly heterozygous, autotetraploid genome has complicated its improvement since then4-7. Here we present the pan-genome of European potatoes generated from phased genome assemblies of ten historical potato cultivars, which includes approximately 85% of all haplotypes segregating in Europe. Sequence diversity between the haplotypes was extremely high (for example, 20× higher than in humans), owing to numerous introgressions from wild potato species. By contrast, haplotype diversity was very low, in agreement with the population bottlenecks caused by domestication and transition to Europe. To illustrate a practical application of the pan-genome, we conver",
+   "outlet": "Nature",
+   "date": "2025",
+   "url": "https://doi.org/10.1038/s41586-025-08843-0",
+   "countries": [
+    "CN",
+    "DE",
+    "ES",
+    "NL"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "media",
+    "government"
+   ],
+   "sources": [
+    "S4",
+    "S8",
+    "S9",
+    "S12",
+    "S15",
+    "S21",
+    "S30"
+   ],
+   "tr": {
+    "title": "Erken Zirai Don Nedeniyle Patatesin Toprak Altında Donması ve Hasat Kayıpları",
+    "statement": "Türkiye'nin önemli patates üretim merkezlerinde (Bitlis Ahlat, Niğde Bozköy, Kahramanmaraş Afşin, Kayseri, Sivas) sonbahar döneminde yaşanan ani zirai don ve erken soğuk hava dalgası, hasadı tamamlanmamış patateslerin toprak altında donmasına ve çürümesine yol açmaktadır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Ahlat'ta yaklaşık 15 bin dekarlık alanda patates tarlada kalarak zarar görmüş, Afşin'de ekili tarlaların yüzde 30'u dondan etkilenmiş, Niğde Bozköy'de ürünün yarısı tarlada kalarak verim yüzde 50 düşmüştür."
+   },
+   "en": {
+    "title": "Crop Losses from Unharvested Potatoes Freezing Due to Early Frost",
+    "statement": "In major Turkish potato growing regions (Bitlis Ahlat, Niğde Bozköy, Kahramanmaraş Afşin, Kayseri, Sivas), sudden early autumn frosts and freezing weather caused late-maturing or unharvested potatoes to freeze and rot in the soil.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "In Ahlat, around 15,000 decares of potato fields suffered severe damage; in Afşin, 30% of potato fields were hit by frost; and in Bozköy (Niğde), half of the crop was trapped in the field, cutting yields by 50%."
+   },
+   "strength": "medium",
+   "id": "c14-P1"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "EU"
+   ],
+   "voices": [
+    "farmer",
+    "industry",
+    "media"
+   ],
+   "sources": [
+    "S22",
+    "S23",
+    "S31",
+    "S32",
+    "S34"
+   ],
+   "tr": {
+    "title": "Avrupa Genelinde Şiddetli Kuraklık ve Sıcak Dalgalarının Patates Verimini Düşürmesi",
+    "statement": "Fransa, Polonya ve Yunanistan gibi başlıca Avrupa üretim merkezlerinde yaşanan aşırı sıcaklar ve kuraklık, sulama kısıtları ve su açığı ile birleşerek yumru gelişimini durdurmakta, rekolteyi ciddi şekilde düşürerek sanayi teslimat sözleşmelerini riske sokmaktadır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Avrupa pazarında arz şokuna, kışlık patates arzında daralmaya ve fiyatlarda keskin artışlara neden olmaktadır."
+   },
+   "en": {
+    "title": "Depressed Potato Yields and Broken Contracts Caused by EU-Wide Drought and Heat",
+    "statement": "Severe heatwaves and prolonged drought across key European producing countries (France, Poland, Greece) have restricted tuber development, leading to sharp yield drops and jeopardizing contract fulfillments.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Triggered supply shocks, restricted winter supply volumes, and induced sharp price volatility in European wholesale markets."
+   },
+   "strength": "medium",
+   "id": "c14-P2"
+  },
+  {
+   "category": "water_climate",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S52",
+    "S58"
+   ],
+   "tr": {
+    "title": "Yağmurlama Sulama Sistemlerinde Düşük Randıman ve Göz Kararı Sulama Zamanlaması",
+    "statement": "Afyonkarahisar Sandıklı Ovası'ndaki patates alanlarında kullanılan yağmurlama sulama sistemlerinde başlık basıncı ve debi düzensizlikleri su uygulama randımanını düşürmekte; çiftçilerin sulama zamanlamasını bilimsel ölçümler yerine gözle veya elle kontrol ederek belirlemesi su israfına yol açmaktadır.",
+    "existing": "Taşınabilir yağmurlama sulama sistemleri yaygın olarak kullanılmaktadır.",
+    "shortcoming": "Sistemler optimize edilmediği için dağılım türdeşliği düşmekte, rüzgar ve doğrudan buharlaşma kayıpları yaşanmaktadır.",
+    "doubt": "",
+    "impact": "İncelenen 15 parselde su uygulama randımanı %57,85 ile %87,34 arasında (ortalama %70,74) kalmış, çiftçilerin %60'ının sulamaya yalnızca toprağı elle kontrol ederek veya bitkiye bakarak karar verdiği tespit edilmiştir."
+   },
+   "en": {
+    "title": "Suboptimal Sprinkler Irrigation Efficiency and Empirical Irrigation Scheduling",
+    "statement": "In the potato producing fields of the Sandıklı Plain (Afyonkarahisar), pressure and flow variability in sprinkler systems lower water application efficiency, while growers determine irrigation timing based on visual or tactile soil inspection rather than scientific sensors.",
+    "existing": "Portable sprinkler irrigation systems are widely deployed.",
+    "shortcoming": "Suboptimal equipment layout and pressure variation cause uneven distribution along with evaporation and wind drift losses.",
+    "doubt": "",
+    "impact": "Water application efficiency in 15 inspected parcels ranged from 57.85% to 87.34% (average 70.74%), and 60% of growers scheduled irrigation strictly through manual soil handling or visual crop inspection."
+   },
+   "strength": "medium",
+   "id": "c14-P3"
+  },
+  {
+   "category": "soil",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S79"
+   ],
+   "tr": {
+    "title": "Mekanik Patates Hasadına Bağlı Tarla Toprağı ve Besin Maddesi Kaybı",
+    "statement": "Patatesin mekanik olarak sökülüp hasat edilmesi sırasında nemli toprak yumrulara ve hasat makinesine yapışarak parsel dışına taşınmakta, bu durum ciddi bir erozyon ve toprak kaybı kaynağı oluşturmaktadır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Batı Türkiye'de 39 parselde yapılan ölçümlerde, mekanik hasat başına toprak kaybı ortalama 1,81 Mg/ha olarak belirlenmiş; kaybolan besin elementlerini yerine koymanın maliyeti hektar başına yaklaşık 3 ABD doları olarak hesaplanmıştır."
+   },
+   "en": {
+    "title": "Soil and Nutrient Depletion Caused by Mechanical Potato Harvesting",
+    "statement": "During mechanical potato harvesting, moist soil adheres to tubers and harvesting equipment and is exported off the field, representing a significant form of agricultural erosion.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Measurements across 39 fields in western Turkey showed an average soil loss of 1.81 Mg/ha per mechanical harvest, with an estimated replacement cost for lost nutrients of roughly $3/ha."
+   },
+   "strength": "weak",
+   "id": "c14-P4"
+  },
+  {
+   "category": "quality_safety",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S54"
+   ],
+   "tr": {
+    "title": "Nevşehir'de Ezbere Bitki Koruma ve Tavsiye Edilen Doz Üzerinde Pestisit Kullanımı",
+    "statement": "Nevşehir'deki patates üreticileri hastalık ve zararlıları tarlada teşhis etmeden koruyucu ilaçlama yapmakta, kimyasal seçiminde ve doz belirlemede teknik rehberlik yerine bayilere bağımlı kalmakta ve etiket dozunun üzerinde uygulama yapmaktadır.",
+    "existing": "İlaç bayilerinin yönlendirmeleriyle kimyasal mücadele yürütülmektedir.",
+    "shortcoming": "Bayi odaklı yönlendirmeler hastalık/zararlı görülmeden takvimsel veya aşırı dozda ilaçlamaya yol açmakta, maliyetleri artırıp direnç ve kalıntı riski doğurmaktadır.",
+    "doubt": "Üreticiler aşırı doza rağmen pestisitlerin üründe kalıntı bırakmadığı yanılgısına sahiptir.",
+    "impact": "Nevşehir genelinde 27 köyde 189 üretici ile yapılan anket çalışmasında, üreticilerin düşük gelir seviyesinde olduğu ve önerilen dozun üzerinde kimyasal uyguladığı belgelenmiştir."
+   },
+   "en": {
+    "title": "Off-Label Overdosing and Prophylactic Pesticide Applications in Nevşehir",
+    "statement": "Potato producers in Nevşehir routinely apply crop protection chemicals prophylactically before pests or diseases are identified, relying primarily on chemical pesticide dealers and frequently exceeding recommended label dosages.",
+    "existing": "Chemical spraying programs guided by local agrochemical retailers.",
+    "shortcoming": "Retailer reliance leads to calendar-based spraying and overdosing, increasing input costs while elevating chemical resistance and residue hazards.",
+    "doubt": "Farmers mistakenly believe that applying above-recommended dosages causes no pesticide residues in tubers.",
+    "impact": "Surveys across 27 villages and 189 growers confirmed systematic application of chemical dosages above officially recommended rates."
+   },
+   "strength": "weak",
+   "id": "c14-P5"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S62"
+   ],
+   "tr": {
+    "title": "Orta Karadeniz Patates Alanlarında Bakteriyel Karabacak ve Yumuşak Çürüklük Yaygınlığı",
+    "statement": "Orta Karadeniz Bölgesi ticari patates ekim alanlarında Pectobacterium ve Dickeya türü bakteriyel etmenler karabacak ve yumru yumuşak çürüklüğüne neden olarak vejetasyon döneminde ve hasat sonrasında ürün kayıplarına yol açmaktadır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Bölgede incelenen 146 patates tarlasında hastalığın yaygınlığı %9,08, hastalık şiddeti ise %5,36 olarak tespit edilmiş; toplanan örneklerden 87 Pectobacterium spp. ve 3 Dickeya spp. izolatı doğrulanmıştır."
+   },
+   "en": {
+    "title": "Prevalence of Bacterial Blackleg and Soft Rot in Central Black Sea Potato Fields",
+    "statement": "In commercial potato plantings across the Central Black Sea region of Turkey, Pectobacterium and Dickeya bacterial pathogens cause widespread blackleg and soft rot, undermining plant health and tuber soundness.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Across 146 potato fields sampled, disease prevalence reached 9.08% and disease severity was 5.36%, with 87 Pectobacterium and 3 Dickeya isolates positively confirmed."
+   },
+   "strength": "weak",
+   "id": "c14-P6"
+  }
+ ],
+ "rejected": [
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "government",
+    "industry",
+    "media"
+   ],
+   "sources": [
+    "S33",
+    "S37",
+    "S42",
+    "S43",
+    "S44",
+    "S45"
+   ],
+   "tr": {
+    "title": "İspanya'da Yüksek Üretim Maliyetleri ve İthalat Baskısıyla Zararına Satış",
+    "statement": "İspanya'da (özellikle Castilla y León) patates üretim maliyetleri dikkate değer seviyelere çıkmışken, market raflarını dolduran eski Fransız patatesleri ve Mısır ithalatı yerli erken patates fiyatlarını ezmekte, üreticiler maliyetin altında satış yapmak zorunda kalmaktadır.",
+    "existing": "Bölgesel yönetim (Junta de Castilla y León) maliyet altı satışları önlemek amacıyla denetimler başlatacağını açıklamıştır.",
+    "shortcoming": "Denetim duyurularına rağmen üretici fiyatları maliyet eşiğinin altında kalmakta, üreticiler resmi maliyet çalışmalarının gerçek harcamaları en az %30 oranında eksik yansıttığını belirtmektedir.",
+    "doubt": "",
+    "impact": "Castilla y León'da üretim maliyeti hektar başına 8.024 € ve kilogram başına 0,1793 € ila 0,20 € seviyesine ulaşmıştır; üreticiler milyonlarca avro zarar ettiklerini bildirmektedir."
+   },
+   "en": {
+    "title": "Below-Cost Sales Driven by High Production Costs and Import Pressure in Spain",
+    "statement": "In Spain (particularly Castilla y León), escalating production costs coupled with an influx of stored French potatoes and Egyptian imports on supermarket shelves have severely suppressed fresh domestic potato prices, compelling growers to sell below costs.",
+    "existing": "The regional government (Junta de Castilla y León) announced official inspections to enforce compliance against sales below cost.",
+    "shortcoming": "Despite announced inspections, farmgate prices remain below breakeven, and growers argue that official cost calculations underestimate real field costs by more than 30%.",
+    "doubt": "",
+    "impact": "Production costs in Castilla y León reach 8,024 €/ha and between 0.1793 €/kg and 0.20 €/kg, leaving growers with losses amounting to millions of euros."
+   },
+   "issues": [
+    {
+     "kind": "unknown_source",
+     "detail": [
+      "S38, S41"
+     ]
+    },
+    {
+     "kind": "unsourced_number",
+     "detail": [
+      "30"
+     ]
+    }
+   ]
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S55"
+   ],
+   "tr": {
+    "title": "Nevşehir Doğal Soğutmalı Yeraltı Depolarında Teknik Eğitim Eksikliği",
+    "statement": "Nevşehir yöresindeki tüf kayalara oyulmuş doğal soğutmalı yeraltı depoları Türkiye patates stokunun önemli bir kısmını barındırmasına karşın, depo işletmecilerinin uzun yıllara dayanan deneyimlerine rağmen modern depo yönetimi ve muhafaza teknikleri konusunda ciddi bir eğitim açığı bulunmaktadır.",
+    "existing": "Volkanik tüf oyularak açılan geleneksel doğal soğutmalı yeraltı depoları kullanılmaktadır.",
+    "shortcoming": "Depo işletmecilerinin yarıdan fazlası 5-20 yıl deneyime sahip olmasına rağmen depolama süreçleri ve kalite koruma konularında kurumsal/teknik eğitimden yoksundur.",
+    "doubt": "",
+    "impact": "Bölgede toplam 1.141 adet ve 1.281.100 ton kapasiteye sahip doğal depolama alanı bulunmakta olup depolanan ürünlerin büyük çoğunluğunu yemeklik ve tohumluk patates oluşturmaktadır."
+   },
+   "en": {
+    "title": "Lack of Technical Training Among Underground Natural Storage Operators in Nevşehir",
+    "statement": "Although naturally cooled underground volcanic tuff caves in Nevşehir store a massive share of national potato stocks, facility operators suffer from a critical deficit in technical training regarding modern postharvest and storage management despite their extensive empirical experience.",
+    "existing": "Traditional underground caves carved into volcanic tuff providing natural cooling.",
+    "shortcoming": "Over half of storage managers have 5 to 20 years of hands-on experience but lack formal technical education in postharvest storage science and climate management.",
+    "doubt": "",
+    "impact": "Affects an underground storage capacity of 1,281,100 metric tons across 1,141 individual facilities primarily handling ware and seed potatoes."
+   },
+   "issues": [
+    {
+     "kind": "unsourced_number",
+     "detail": [
+      "281.1"
+     ]
+    }
+   ]
+  }
+ ],
+ "not_found": {
+  "tr": "Hasat işçiliği ücretleri ve işgücü tedarik sorunlarına dair somut sayısal veriler kaynak paketinde bulunamamıştır.",
+  "en": "Quantitative data regarding harvest labor wage rates and agricultural labor supply shortages were not found in the source packet."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

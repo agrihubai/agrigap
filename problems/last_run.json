@@ -1,9 +1,9 @@
 {
- "started": "2026-12-04T12:16:07+00:00",
+ "started": "2026-12-07T22:07:52+00:00",
  "crops": [
-  "c40",
-  "c43",
-  "c18"
+  "c28",
+  "c14",
+  "c16"
  ],
  "models": [
   "gemini-3.8-flash",
@@ -13,63 +13,63 @@
   "gemini-2.5-flash"
  ],
  "results": {
-  "c40": {
+  "c28": {
    "status": "ok",
    "sources": 90,
-   "problems": 7,
-   "rejected": 0,
+   "problems": 6,
+   "rejected": 1,
    "log": [
-    "google_news/tr: 26",
-    "google_news/es: 9",
+    "google_news/tr: 30",
+    "google_news/es: 29",
     "google_news/en: 30",
     "google_news 4s",
     "gdelt: HTTPError",
     "gdelt 12s",
     "openalex/tr: 20",
-    "openalex/es: 5",
-    "openalex/en: 25",
-    "openalex 2s",
-    "gemini 229s"
-   ]
-  },
-  "c43": {
-   "status": "ok",
-   "sources": 90,
-   "problems": 5,
-   "rejected": 2,
-   "log": [
-    "google_news/tr: 30",
-    "google_news/es: 7",
-    "google_news/en: 25",
-    "google_news 4s",
-    "gdelt: HTTPError",
-    "gdelt 11s",
-    "openalex/tr: 20",
-    "openalex/es: 4",
+    "openalex/es: 3",
     "openalex/en: 25",
     "openalex 1s",
-    "gemini 398s"
+    "gemini 185s"
    ]
   },
-  "c18": {
+  "c14": {
    "status": "ok",
    "sources": 90,
    "problems": 6,
-   "rejected": 0,
+   "rejected": 2,
    "log": [
-    "google_news/tr: 26",
-    "google_news/es: 23",
+    "google_news/tr: 30",
+    "google_news/es: 30",
     "google_news/en: 30",
-    "google_news 4s",
+    "google_news 5s",
     "gdelt: HTTPError",
-    "gdelt 13s",
+    "gdelt 11s",
     "openalex/tr: 20",
     "openalex/es: 12",
     "openalex/en: 25",
     "openalex 1s",
-    "gemini 91s"
+    "gemini 177s"
+   ]
+  },
+  "c16": {
+   "status": "ok",
+   "sources": 90,
+   "problems": 8,
+   "rejected": 0,
+   "log": [
+    "google_news/tr: 30",
+    "google_news/es: 29",
+    "google_news/en: 30",
+    "google_news 4s",
+    "gdelt: HTTPError",
+    "gdelt 14s",
+    "openalex/tr: 8",
+    "openalex/es: 8",
+    "openalex/en: 25",
+    "openalex 1s",
+    "gemini 51s"
    ]
   }
  },
- "finished": "2026-12-04T12:29:58+00:00"
+ "finished": "2026-12-07T22:16:39+00:00"
 }

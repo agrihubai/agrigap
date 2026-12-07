@@ -1,0 +1,1407 @@
+{
+ "crop": "c16",
+ "tr": "Enginar",
+ "en": "Artichoke",
+ "date": "2026-12-07",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aydın’da Vali Varol tarlaya girdi, enginar hasat etti",
+   "text": "",
+   "outlet": "Aydın Denge Haber",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPXzQzdURDMDVZbHI5ekFFMERsS0kxODBvVjE4emphTEFjS0ZFTnBHLXBic0JOLUpxblZlU3E0clVhMmNWSW51RjAzY0hFLTVGWDdDOGlqVVlhcURQY1VRc0ItWEhKZU01UGxkMldKRTQ1X05QbzJYdzFHdHo0N0N1NkZDZ1ZwNWwweWZmbzdkZENRZjFKZzBsdlVKMGFTalYy?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Coğrafi İşaretli Aydın Enginarı'nda hasat heyecanı yaşandı Vali Varol kolları sıvadı, üreticilerle enginar hasat etti",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbVdtREhlWXYzcDNwenNQZDZkc0EzYVl4SFFfTzZNZElxQzIzSHBNZzNFZnlza01CSV9PM0RqYjhFMC16X2huUHBwSElkZ2o3YVk2blIwUXI1MFE3V01FeDktd3BWMkdUbmRWdHY5dUw1MmozTkdqWWdCVkxWWmV0N1c1YV9qN2Q1TTdMM0ZMVE02Wnp0dUVmX0pfaklqUjZ3X19MamE4Q2dSeVYxU1Q2US1nQ2hTOS0xZWZNTjcyTzhxOGtMRmdKWmVQaUNZbG9VZVNDQlRVNFhyTWstVVJN?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa'nın tescilli lezzetinde hasat zamanı",
+   "text": "",
+   "outlet": "BURSA BÜYÜKŞEHİR BELEDİYESİ",
+   "date": "2026-06-05",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ0FuWHBkbEJ1UlV3ZzExQ0syY0hDUk5KQ1EyUWxWVGVzVEt1emlWWFY5NU9tMk5jODNEdkxZd3B5NjBLeHNCejR3N0p6RXR5Nkcxb1c5VjFqS2tta3M0bThpbzhrYlRuSFl6V3B5X3Fqbk9JMW1Id0dkdi0zMGtReEh4d0E?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aydın’da enginar hasadı için geri sayım! İlk hasat tarihi belli oldu",
+   "text": "",
+   "outlet": "Gazete Vatan",
+   "date": "2026-10-14",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPemc0ZVlmejItUVplemJpREFyWFdFOWRYS1V0SWhrVVlEbmFySGhzcFkxTG40TUJlVm9hQkpkZ1R1QzYtMF9DWERLZElhREo2QUFXb2tUazUtT3ZjVEpySlV0YThXc0xHOF9lUldvTUlRazF5VnZOSWU0R0ZpTno4ZnVDOVpQNzNrMkw2ZUgzM1lhTzJGM1dsaFB2MXpiXzBfYWtianZBRFAtN2tzTGc?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aydın’da Türkiye’nin enginar ihtiyacının yüzde 42’sini karşılayan üreticiler, yeni sezonun ilk hasadına başladı. Sabahın erken saatlerinde tarlaya giren üreticiler yoğun mesai harcarken Gölhisar Mahallesi’nden Gülten Savran enginarın yaprağından sapına kad",
+   "text": "",
+   "outlet": "Instagram",
+   "date": "2026-11-18",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tUEJlVldOTGtvbjZXZzhzMUxkOXhpTDMzbkp6QW1mS19oRFBNME5ySkNSVWx4cVpnVm1yM0VKRGNPQ2dPc0NuMkRJX2FMOVpKMHJIYldB?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Vali Varol, enginar hasadına katıldı",
+   "text": "",
+   "outlet": "Aydın Ses Gazetesi",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4bWRzYnFaSDNQRUFaYUN3TnhnYlpHdzQ4UFMzUkVHdDkyemVzN0ZDaHhQNkE5R0lzVmg5RmMyM3pXMDBQRTFBaG1yeUpDdEJtcUFSOUozOXB5MTI3MnZoMXA2ZzBueTFtckM1cW5IMTN0c0pi?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aydın'da enginar tarlalarında yoğun mesai",
+   "text": "",
+   "outlet": "Aydın Kulis",
+   "date": "2026-11-18",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mTHJJNFlfVFByVHdIZjgtTjEzdWhBck9zc0hRdENla04wczVudDVWUy0zaGU3V2gwYnFmcW1BMExLSlMtLWJJMm1Va1F0WWc0OE13N0NteUFsSWg0U3FMdXdRbngwdG55WklpWEg5V2pGSVBDdXc?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aydın enginarında ilk hasat yapıldı",
+   "text": "",
+   "outlet": "Ege Alternatif",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbHc3ZFJTbTA0bTZ3MWtkQzJGRmRpOW9FLTJSNUowTDkyMEU1T09SbmtEUUpMU0IxeTQxbm5fRmhCTWFBUTdHT2hqSE5xZVdoUmVVc3ZHeU91eWpjcFRjTHI2SkxaQ1lfeEVCdm0wYmpnTnduLS1hYjZWYTdsVTZHTEEzYmhTUQ?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Dünyanın en kalitelisi. Hasat Bursa'da başladı, üretim 200 dönüme ulaştı",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-05-24",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM3Exb3VjdEdjN2dyblNSUUJtcUF6a2lYbHVpVGFUZUh3VXhYTlFQOVpCc0hFd1Q4dEIyQzFkN3p3aG5mT3R0cVNVaGlOV1RpR0VpU244cElRVEtnbENIeWJ6N21VMGdvZXJPbTZOQU5Tanh0dWVaNlJpOV9kOVJ6MVpiSWJfTU5fVGQyMDVEZ3pSV1FZTGJZb05zMXU5V2ZiVllpY0xlVENaZlA2Z2R0cnVMRTEwUWFmR3pFYks4SQ?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ne doktor ne mühendis... Enginar soyarak ayda 240 bin lira kazanıyor",
+   "text": "",
+   "outlet": "Odatv",
+   "date": "2026-06-08",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOUJsWTg0S2dSdzJPTUpHX3hIdkVYeEdkS3RzcVYydW5MbGRwWnR6OWIwM1dyaXpqNUI4eHFoRHh4d2dtMU00U0lOVDB2Y0pTY2d2ZmdOTU1aR2pJSGRyNkhtMTFyWWdDTWx1cllZQTctSDJHb256Y1RWbFEtbEJWeG11VF8zMXZtdVRobU45M0RldGlnbUFXS2x2WGMzZ3A2Z19Qd2VRZw?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Amik Ovası'nda ezber bozan hasat: 5 dönümle başladı, şimdi yurtdışına gönderiyor",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-05-03",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZjEta3M0QUJxLTNaR0ZPTjRJUUVBWDRsRlZPV1JfdVdhYWFSR1hTRjU0ZWtjMDFJc1J5cGZRWmpEZWlvWXpNWkZfY2ZRcG4yYl9EbVdVXzNhVWRyWENqcm5qdFlYNXVoR2lUcXNHRWk4ZWRwdWtSOXNTN1VsWTVFLWFIVTU0ZkY2XzBvd2NKM0hqRHIxYVZvcnJPTnJZVl9VUlg0bzZ3cHFyTWgzTlhER3dQZmlqMjg5X0h0YjRGUQ?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Asgari ücretin 4 katı kazandırıyor: Hasat başladı, İstanbul'dan gelen var",
+   "text": "",
+   "outlet": "Memurlar.Net",
+   "date": "2026-05-17",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd0VpaldpcXpvZFdUZlZDUDc1VWx6ZVdSZW5qcEhra1hTRmN1M0VHTnRfcEtnMnEzOWVwQXFNUGl0b0laXzRZVnNrbklUZ2pWNEZjUTlvN2tnZWxzSVk2TkRvV3dRejYybVZVWjFFM3RnMVp2cFNuWS1HU1hiYWQxWG1tTVNBcEl2THRXdDlxczZjMmlrc2p6Rkw5Yk81SXZmRFFSeXdwMUVKRHVLUnJmalFGeHMxZ9IBvgFBVV95cUxOeWtTbF9za2VOcGZxS3dlNGJzeDBhU2FmVGlOdlc3ZUpXeGgtdnRPUl9YNEdTNzl4VjdMMzFQY2FEM0xKRW1LaXJWWWFIUm9GMmhOR01Rc3pfTXo0dTZZN09Zc3Q0eGMwQ1dyaFdKTU81Vm1mZmpoVDZTOFhQRmh6ZDRQUEtReGVBRXBwWmNxWHgzY3hsUHZLRUdWOG8zSWpSa2x1TzR4REM0TExTYTBqd2I2WjZOSVRXZzU3T1Z3?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Urla'da sakız enginarın hasat zamanı başladı",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-04-30",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU2lRS2FXdEI2eGF0VERhRTVSOUE1T2dscWlySXN6T2lLT0pseFo3RVBrM24zLXlGZ2ltc3NPQkQxRXhIQlRCYlVoUjAzRGhsNDVYbmFGcjRZcW5rZEFNUHhNYW1tb1RSWjBfV2VUbExJSkxXcFV4SGZZQ21UQVAwSXhSTm1Sb3dLX3d6QkJrMTc?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Soyulmuşu 35, kabuklusu 20 liraya satılıyor. Yeşil elmasta zorlu hasat",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-05-07",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOak8teVlvTTBLSWQyMkRaSVZDakJ4NXA1b3B1VW5OUWFZbWNsTENCX2d4SEVjTERVT1V5dTFGZnhkQWR2TTA0cU42Q3ptRUlQVWlRQmVLZmdSNlUtUUhjRGtCNVk1UVp1ZmtndE1zOWZpRDU1Mk13a0hpZ21vY0pVUkRpbHZwa2RzaHpSMUMzd0ZhRnUwQ2QtUnlLUzRSWGlESzVEYVE0WW9mZU5fRGJaMHN2dnBjcGJaTnAwVFVB?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "En çok İzmir’de yetişiyor! Enginar’ın faydaları nedir? Enginar nasıl tüketilmeli?",
+   "text": "",
+   "outlet": "Yeni Asır",
+   "date": "2026-04-09",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMkpZZ1NHZVBrbnRSU2ZyemZNRFFkcWxQUFB6azlBdGdsVThObml4VDFtaUZLUjhGRjNIVzE3MFc4SHV3S3Q1MXJya0EzWTMwdmoyRnVGZUZINEV4ZndzaXlKVGlhaHJheUV1cENlNnNTUGFxeC01cktNZWhPV2JZRVFtYVA2Umh0R2Z4V2ZpMVRFeWVEM3djXzZoZnpVSHM5SkF1dTNHNVFNZUFFWkUzbFN2c1ZIam9nemtSTF93?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aydın enginarında hasat sürüyor",
+   "text": "",
+   "outlet": "Aydın Kulis",
+   "date": "2026-05-07",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWVV1YmZWRXFudnZZdUFXR0RoSHdqNHFhczVISElzUERZRjUyaFZicEJZTnJMc2ZiM1J5ZmlCWkpPM05OTU83VkZsdFVZNG51dGJlSUJKQndlLVRYaWd2YllfN1hOYzRid0E?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bolu Göynük’te Enginar Hasadı Başladı",
+   "text": "",
+   "outlet": "TarımTR",
+   "date": "2026-06-26",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEQnlYcmN6dk1xNW1MN1pRd25keGFSeDRDV2hFSmpiU1FtdzZyZW5qX0NUUV9oc3lTSEdsbnRNLUF5Q2Q4UV9iZVR5TU9DdE5OWGZfX1RvUm5oOUNoTnZaMEtnb1kzaUNoR0ZzeA?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Enginar soyarak ayda 240 bin lira kazanıyor",
+   "text": "",
+   "outlet": "Memleket",
+   "date": "2026-06-07",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT0lQY2dHalpFcVFXUFpaUUFEN2ZCcUEzaTkxNjc4aU4wcnA3ZE9hbnM2NFFMM1QxT3hFRHB0MGN4YVo5V1A0T2EwdFZSSlhBMi0yQVh4RjhMMHAxYnI5UUo4OFFvaFRZRERiYkQ1ckxjUmRpcmhYaGZBYXBFTlB6bi1RRmhsS0EybkF5cA?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Enginar soyarak ayda 240 bin lira kazanıyor! videosunu izle | Son Dakika Haberleri",
+   "text": "",
+   "outlet": "Sabah",
+   "date": "2026-06-07",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN0I3dzM4Rm5iS0pZaWdwcWVNMlZValVJekgzNnB1anUwQkhpYzlwd2puLXJXUFdfczdRMGlNcDcyUV9tQUktLTZoVm5IUUVTcnk0d0ppYzFjQUlMdFh0bFNuZ3lzRUJLaXcyLXRGaVB2cFNkVXowZ2dZQUZ1S09lYWpLZ2ZHSDjSAYoBQVVfeXFMT2FiXzJLaHhScnBYZGE2VUhZMXVUM3lydnd5MjZOZ2FLMnVPVEcxTDhxcy1HOGVFejNTZE83ZzZ6V1F0WWl1TWZFUThLSEVKSnAxOXZNeHhwdG9mMkE2N29ZZ1BZa1RHU3J1dEdDdG1ZN19ia0hQMW5hbHJZVEE0YlYxanZidFdNZ0ln?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa’nın bu köyü altın değerinde! 4 milyon adet enginarla rekor hasada imza attılar",
+   "text": "",
+   "outlet": "bursa tv",
+   "date": "2026-06-08",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYlpWenBVcmlqRW8taUdGbTNnZDE2OGpPWlRKWmszVkluZjUwSXFHWkdPRUdabTQ5UWxjbUp5VjNiNW96djNDamNLb0YzdldVc1ZTVGZNZWtBVHNud2ZNUkNKWnlZOENoVVVoVHZUVlJFRmxuNlVGQXZ2VTc0WEdnZTNVczZLQVpkaU1iOVpvVE5CN3dsbUZWdmtSVTJfQmpOMVVpdlE4NlUyOXhMcHc?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Seferihisar’da enginar hasadı başladı",
+   "text": "",
+   "outlet": "İzmir Time 35",
+   "date": "2026-05-05",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HQ1l1eHpfaUVocGhUZTZqbENwam5uYlB5ZWJraGo1WWdyWm1oVU1IYjV3NnlVYnNqbVhBRnJtM3A1RENGdjdhMEQySkhXUVpVcW9qSjUweFo4MlhSUXo3c19rYkNxSWIzRFppUEhNNFRpUQ?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Taze enginar ne zaman toplanır? Enginar Hangi Mevsimde Yetişir? | Türkiye Ekonomisi Haberleri",
+   "text": "",
+   "outlet": "Yeni Şafak",
+   "date": "2026-04-08",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdFhhbVRodzF4N2UyVWxGcjNTWC16ZWV0VnEzczEtSkJzTkloWERDeHU2TE1hXzRaVDEtQkN6MjhFVWEyWGo4cHdoOTdKaWxxRGZaMDdoUkFyV3ZMdFdiZmVyVkFmaTYzOTgwM0VQckJrdThkdzZkbVlNM21keHRRLWpVU05nbmJSWWc3akt4UXJQdk82UDZDZjJYWlRidFFxOXN2bVozWWxrVzkzMVpR?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hasanağa enginarı hasat programı, Bursa'da coşkuyla kutlandı",
+   "text": "",
+   "outlet": "Ege Alternatif",
+   "date": "2026-06-05",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcWdpbThzX0NjMHRCNnhfRXhUZVB5M200Ul9USnYwbElLRWp4aUhjbWlraGZqR1hpSzlLZ1ZGTVZqZGJoVVZnVGJjdFJqcjhTd2p4aC1wazRjRUdnOGttZkxHNWxfMnVISjNRQTgxdDBORXQ1TUtBelZhWjF4eHpVdjVyVXBROUNNeEdOU3o1dHdyckR4N3dIUkFTZlltTWd5anJR?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Enginarın üretim üssü İzmir'de üreticinin hasat mesaisi arttı",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2024-04-20",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjByVk84TGcxZlFiVWJfckhYTW5VVkMtM09wT0ZhZnBnVzRrRGFNUUR4cXVYbUJScklzSG1aazNlVTVmek1BNHhOM2lwWjNVREdFZFBJMG1rVUZuak53MGlnTElLVUZoSmp4WExjdFZMUjU2cGxzYzVQSGY5YWd1MmFQZUdJQlJkMzFuMnR6b0poR3hWRmlGR2FsbnRKc3pyTmtV?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İlginç Meslekle Kazandığı Para Şaşırttı: Enginar Soyarak Ayda 240 Bin TL Kazanıyor",
+   "text": "",
+   "outlet": "Onedio",
+   "date": "2026-06-07",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVGRodUMtcFNMX21UaEdnRkNZejduMVpkWHVwQ3BiMzZwck91aVJKT3VrVlRiM3VMN3Q1X0pIQ0dVQml4ZElNVVNTbVp3V1Vyd0Vxa3kzVmU4UkN5NFE2VlFSUzRucloxZDdiZ1hzVEpqVTY1cHFQcmNCT0tFMUt1Q0JBSlJLcWpXcC13QnhDX1BUZDZmZWJYY3FDNWhBTGxGT21lcFhFcWVYWmtRX3hpU3BUMWc?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Enginar bıçakçılarında hasat yoğunluğu: ''Alışkanlık ve el becerisi gerekiyor''",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2025-05-23",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaTFNTV8wRl83WHVrM1ZFUm92NUV5THFtR1pFQjdTMHc2QVVMM29tbDVfZW5jZHRnRjdNRTBKOGJnSVpxcWxEcmpQT1JFc1pCNjJXeFFENXVHODhEblF5VWVDWS1Od0loMi03bm1MZklHR1lLZVNjdzAwNmJDM1lWZm5qbk1rdU94bExqa1JTVl8xMVlQVzZ1ZE5FNVBFTE5PZWRmSG5ZQ0NsdG9xSTBOeHNxcGM4N0RzN19sbk9CQk1WMEVuQ2RIZEtFbjFwdw?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sa Pa'da enginar hasat mevsimi",
+   "text": "",
+   "outlet": "Vietnam.vn",
+   "date": "2025-12-12",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JMTJBZkRsYUV0Y2czVUVwVWNHRmx2ckVPY2lXWEttRzhsVklQckNMR05zT0Nma0dKZ3NNV3kxanZWS29MN3NCdnVFRUNPb2dPQzgzZDJncDhXZ1RBR1ZCWVd1Yw?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Enginarın üretim üssünde hasat başladı: 11 ton üretim bekleniyor",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2024-04-22",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWnpTOWsxVDl6djRlRDFOb1FBaDBJRXl3VlFHWUpMRG1qWnl5c2RnS0tHVkQ0eFlFWjFTYmNPdnkwOFhXR054eXZyVzBIak5iRWpmUnpGYjZFU2U2Z1NEUUZtNFZLWklEeS01bksxNzZUMDNNVzYwVC1IUy1SVHlLVHI1RE1KaVpVelhzRy10eTVjeXZaY3Z0WlN5SW1BczF2czBXQjZvSExDMUE?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yeşil elmas 'enginar' tarlada 20, tabakta 400 lira",
+   "text": "",
+   "outlet": "Aydın Denge Haber",
+   "date": "2024-03-18",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcjFSUWI0TXNzaEtLS3VMN0NmdzhLRGxObXJBT3RVRFkydHljM09zaGdYZEhmTmU4U1BvMDUzUG1wWFVGUzA5QjBnY29Hdkx4Qm12WmI4UTFUTFNadlk5MmM0UEJnYkhzSUktbjJJYVJBWHl2d0tuWEh1SFY1OGFLRFBmcVJVUi1PY1BidUhzQm5Qc0JicGxkMU1B?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Enginar soyuculuğu! Günde 2 bin TL kazanmak mümkün",
+   "text": "",
+   "outlet": "Milliyet",
+   "date": "2024-03-25",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMjhWbFdGVlctREY4UVA0ZU44MDZ0QVhybzBBYmN6NXUzX0FWaXI1ZGRERE9EYjNpaXliLXpTYzg1TFF6TmFtdDVFbktZVlUyNFZ0SVNabGNmREhmR1dQT3dGSUFhdnRQZmVUYy1PS3daSTdLaHNSUjE1dUszeWdTWTl6djdLODJfTS1UQkFwcnM2M2VNN2xn?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El sector de la alcachofa reclama estabilidad ante los costes y la falta de relevo generacional",
+   "text": "",
+   "outlet": "LasNoticiasRM",
+   "date": "2026-10-16",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RRG1pZ1JuUG1OR0YyX3d4bkRMNkMtekp1elhGOU03MC1BdXN1TWk0OFhEVHRtNlJ3VzRiV2JoRUVaajcwMmRVa05SZVBMcUtBZ0NUdE5jQ3hBRzlaSGVxaTI2YjB5Qko2Szh4Z0ZPR1d1Mkl1R0hwU3Jn?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Alcachofa de España pide estabilidad ante costes y presión normativa en la nueva campaña",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-10-19",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa1FZa1RoN1oxSWw0Q1NrTUIwSkZKQzdBSk44Y2tPeENTOFhjTkE5ZTBvVmJZUGlFaVNFd2N0RXoyTEhXLWhYQ2RPZEttMXlDV0UzaHJjYjNKWk1rMGNhZURzZGZ1emJyNTJxNU1EalpoLUp4Szg4RUk1VHJ1VWZ6YXROLWFxaUFFV3lXTXVfbnY1XzMtUV9RTVVtNFBtOF9yVk1wRTdxeGpjVUl0Y0xvNGpaZjgyYXFhM1hrVndnakdYckhISlh1WVdaZW4ySldJd3Vn?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La debacle de remolacha y algodón da paso a nuevos cultivos en el Bajo Guadalquivir: quinoa, alcachofa y olivar ganan terreno",
+   "text": "",
+   "outlet": "El Correo de Andalucía",
+   "date": "2026-09-28",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ2Z5MWJPeE1YYmJpQ3hCWHlReERXT2ZzdlVlUDB6YU92dUhTSU9XX3VwLXg4M3FUdnlDX0hMWWZjZUcxSnhqZnNzbkNkdnQtb29NazIzSjlJSDBnMHQyNVNTSzYwNWNqZ1V4SzdZNzBmaHJwU0xfYXdUYjBjY2E0Rm5nNkxONzB4dTFhSWp0NFhUX25OVmVHUnBrTUNRWUtqOEhBb3I5cGFmTnZ3UUHSAbMBQVVfeXFMT0Rpemw3Wk8tYUF5X2c3cUdpN3FvTXdKNkh3Z3RUMVR0NUg4VHVVbWp0cmZWeVRGMlN2VjdNZ0VWYnd0VXZWRE84SUxpb2VBTVNwVVVZMmo3M0RqSE9yM0o5NFVxSENhakI1UEp4ZWRvaXFiWDlQTWVqQm5DdjJPcjB2TUVXNk12SXhnUzJoQ09FZVJXZmtQNUxJb2tpYkhiTDRjWG1VbGJVY19DSERaaVlZRFk?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Tudela: el huerto como experiencia gastronómica",
+   "text": "",
+   "outlet": "7 Caníbales",
+   "date": "2026-04-03",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FeElaVWctZF8tank3MU5rOHZEaUZDZzZ4X3hOak5EbThISUN1VDZienBybjdjUmctbWNrNFJSbG13cEx5TnhoSmdROEdpS2xuOWUwT1Z6bEU4aF9MeVdtUExwT3hXcnZpNXZtTDMwVU1FcXpWanc?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los agricultores de Lorca dan por perdida parte de la cosecha tras una plaga de pulgón que afecta a más de 6.000 hectáreas",
+   "text": "",
+   "outlet": "Cadena SER",
+   "date": "2026-04-13",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRFNSLXMtUXhxNHZfcmNXOVBza3pBa3A4bzE4V1lGREk0Wm1xQmxpT0ZndlQxbHVrWDMycl9aekotTnI4blctQ0dFOEJ4X1l6ZmEzODI2MVd0RERTTFNydmVJQnBUa3ZqVXg5dXZaTXlCc2ZCbVZpTjNOWmlNaXJ6a1ozajl0SGhERHdONmkxeEVDNVBvWmRGalY2MjdNUkFxQTRjZS1aZ3VQdE12QzdRbXRISkdNR1luYm1TMmdmSVB4cmc3ZzN4RjVZSG9vaWN5YXRqbllXS3ZkNUsxeEMtLVcxZE5QSUZMd1BpelZ0SFhVdXg4Sl9B0gGLAkFVX3lxTE9RVF9tT2Nnd09jV3FydkgxdUl4RXVkNm5yTF9DZGxRY3ZPNUNPSEVmX3dXdWh5MkxheGxFRnhoYmRDWXhnbDJXcFhPRDNEbFlaTmxQSThqY2NuQTlnMDhTZGdlNjFhNmkySVQ5a2FCTmpwYWl1Y0JGUkdmek14NDR5bnk5ay02MzA1djVVWnQ0bGhYSTVvYjFVSjNDaVVwWERzWEpVVEFJc0RsbUNubmJKMC0zSTI2ZE4ySnI0bnJpQTZfc1NyQVlOZTFmWDNTbXEwdk9LOGhhZWozZHJCZzdEZ3VOblYwTG81WmZZUTkxaFUzVE4ySkFHU2ozTDRhV3p0RkV4clhMWW91SQ?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La alcachofa de Tudela, el secreto de una ciudad que une turismo, huerta y alta cocina",
+   "text": "",
+   "outlet": "Elplural.com",
+   "date": "2026-03-28",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNFQtU2M1M3NoTWY0S3liVkdvYkdVSVRwZDI5WS1NQTNUdnlwYjVEdC1MbDVzdGR3elc5a0tKVmFqX0VqTU4xalY3cTBoekJ4V1puc3k1UFN1cGR3UWpUZlUxSHVfcUFhTlB5eVJ0OWpIb0Q1Tm9WTTFyOUFMdTBONTREWVBoc0pudlc0cVZ2bnZ1T1ZySVo1b0dDYldqbFI2WnpIQ3dDMmxJNVNBWi1HamlEc9IBuAFBVV95cUxQNDlxd2dnZnVFekRRLUpYOUlzc0JWdzJFUlpkZGU2X1M0NVFGdmQ0cC1iWkZmLWtmXzZNY0pIdkt2UU5veXplTXNGM1JCdy13dUdJckUxa0xrbEpBaGZTVzJMQVRfZ0NkN2pRQXE4UmYwN1V0MFpvN183WG1LbllxSXpfVzFuRzJDc25WZURsdzhtVTFpT2NGVktsQmdvTWJnTGVDT3g1NG1IdjAybjdCZDdGVHdXb1hU?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Las borrascas provocan daños en los cultivos del país y los agricultores piden ayudas para hacer frente a las pérdidas",
+   "text": "",
+   "outlet": "RTVE.es",
+   "date": "2026-02-06",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTnJkUEJJNjF0dUE0SmhzM2tlbTJUaWJMc3E0VzRnbVQ0OG1HdGJEeUtyOHZJZ19vdVpqYk42dE41d1pOcXp5elItWEtCMWV6cmpLYkgtV1l2VU5vUlg2TVJxamRiU0JjQnlHcm02LTNNYzdkNFV5MW5ua0xQTUZ2VldzaFZQWFNGbGtZTHhkZnZiZjRmTi00?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Alarma en el campo murciano: el pulgón arrasa cultivos y el sector exige soluciones urgentes al Ministerio",
+   "text": "",
+   "outlet": "La Opinión de Murcia",
+   "date": "2026-03-04",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVZ4TG9CTm9LQmVUYnZYVEFGT0VUQ2YxTXdLTVE5TGtHMl9OMjlNeUU3eHFXdzZvUDVQblVFa0t6ZzVNSExDSDJuSE4za0tOSmhPQXo1MUE4ZUFZSkMwZE9xNFhfdVVJYmh6Z2wtVGtoSVRSZWFMdF9GM0UzaThJbWRvSjJEdmI4Nkk0NlVOcWljT3c1WnloQ1E1TlNvRDVpbDdwNHl2Y9IBrAFBVV95cUxOLUhHMmJCZEx6aG9kZkZqWjJVVnQ0VGw3LVV0U3N4aW83VE9MUjN4TDZ6a1VWeGJ1MlMzejV2T1ctaGZaOHdlWXJURzQ2SXRIdDN6R196QURjT3A2VkdidlRPcWk5WTN0X1VPa0lUdXJSczNiQzZTeF9lUnFwSUY1SjRoVTVfMzBJRG1Ha1luOGdxZTVpdjBBT2pvbXZ3N2JhSExUMTVrNUZabzB3?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Las hortalizas de Elche se salvan de la sequía extraordinaria en la cuenca del Segura",
+   "text": "",
+   "outlet": "EL PAÍS",
+   "date": "2024-08-29",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRXpqYVhvdnVxZWI1dUhHMkVJZWQyUTVncnlOLUZ3RVhBR1dlZVgxNVJTNmdjS1Z4aG1pQ2kyU3EyQkxZUXh6OXp2Y1lLSW1PdVYtSTZNRTBSWC1XbkgwTU92UE5PeXVMR3dSYXZ0cnJ4Zy1tYXU3QlR3WlVmbk5ma2xnX0hkTnlycVZMRVNwZU9seUZYRHZpWE5kcW9UdTBHaW83c0J1M2pVeFhkQ2xGaFE1WEtHMjJhenhjdmdVcjZnQlQwbW5VQXZraGFXUXhCVXFyV1lBWDBRc01IWXhzZ2V30gH2AUFVX3lxTE5RM2FpRGR4cDdpYmpNMHppUmJiN1R1X290cjhZVHV1YjY1UGh2RG0xRWQ4OUY4TWNPZDBZdkV1VjBEOTg5SmN0djBicHN2d1FjZ0pnbFhhZTZiUmhBSW9oOTNaY2FaV1VkNHFVTUhOSzVuTDk3UUZpSFQ1cFNGQmoxaXhsTHpLaHRKdmhTTmc1SzVqdnBjTHIwZ1RpVFFraGxlc1FfZUs0MjZrUTRwRHMwQUoxYnhoX3VjZUNfUjdiRDFKLXZXVGFTcjlGVEtHdS05eEdCMFhLdE8xUkM0d1JaYlptOUpFb0kzT1FjMDNKUS1ueFoxZw?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Adra respalda las reivindicaciones de agricultores y pescadores ante el aumento de los costes de producción",
+   "text": "",
+   "outlet": "Fhalmeria",
+   "date": "2026-10-13",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOak41UXRDTE9naUZlMTJmRzNQODVfempNVE5KUTFoSWNRc3hGS2ZPUjZwZy1ReVNNU1Q4QzhCZ1Axakt3YjIzQXhsRkZIWmFNUEljUl9pOWdlYUNlS3B2YUhvWGV0MmxvOHViTXRBU18ycWptWFBwWGxBdWw0czl4dUtBelQ1VEJjaExWdTl6c3NBVEN1aWVGWTN6aWpKZHFqSS0zR2JCLWF4X0lab1BvRG53dnRSeTgwZmppQlBqNUpTaTdwUzlqY2cwWFFUcTI5bUdnQlRHOGEwM1ptU3B5Q1NwUUE?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La alcachofa de Castellón apunta a una campaña estable en producción, pero pendiente de los precios",
+   "text": "",
+   "outlet": "Valencia Plaza",
+   "date": "2026-11-14",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcVFCR0RoVXM0X3hlb2NvUFpOV1JQVEk3V0tLcmRVZ21rSGFVdnlDSXd3U2dsT05QOW1MaDlnbFZBRlNHanZGYWRuYTJ5UHM3NWJxaThiVUY4NjVQUF9kbnhObmNwcXV1T1IzbzJ3ZDFFWHJRNk1BZ2Jfc0ZxXzIxRHp0aXBXb0E4R0s1cDJaamxqdmZOb1dQR1Z6c3lwR0dBTFlMd1N2UFNONERXdW5zMXNGMkZGUFlYek9VRWE2LUpBZjFLU0VKNTJVRWdDcEJIU29KUEFlbHN6bXUzUmhkQXRtQl9UbkhhQzlVWUl3?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Benicarló cultiva un 12% más de alcachofa por su alta rentabilidad",
+   "text": "",
+   "outlet": "castellonaldia.elmundo.es",
+   "date": "2025-11-18",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObWYxQndMV1FkTW9naTY5RVlHVTZ2LUFaV0tPY3Rha240cktJV3N5RWN2N3paWEkzYjA2ZEhmMjNXY0N1aVRZdmtCWGlaVW9ubi1XZmlQYndHaWtJSkozX2tfQnlyLVRkRTBiNGdqbmxlMGl3d2ZvLW5tSVVOSWNzTnBRa2JwNWZPVzJjUTN4a1ZtYnVHck0xb2xHUzU2M0JFSERMZGQ2TEtPRnViRUpmNm95eDFibGZfTW53RWdkZnNMMmVXeXJoSFZiUQ?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El temporal deja sin cosecha de lechuga, brócoli o alcachofa en Totana y Alhama",
+   "text": "",
+   "outlet": "La Opinión de Murcia",
+   "date": "2025-12-17",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORjN3bk1mMXdJejU1bGtRa0k5TDBDekd3QnJEVUlOMXZUa1ozM3JIVU9nLWZWU1NJSlRGclF1WjlCU2lKWWlQcWQ4a1p6N1NpOEhvOWhiSGhYV28tYTVsQXhqek1PdUgtVVYyVU5lTGxLNDlUOVZFMUFQWU5CNVlGUER2eDlQaW5YTHRCZUo3aEVxcUFLREhEMUhEVmtwRmxLSm5NMmdTZnNVZ9IBrwFBVV95cUxQNklQOFY3UUtqRXZsN0laUXpiWkxCNkdqMmEwV0swOHhLR1dJX2JSV3VWbks3a2NqeC1TeGEweFhCUk02ekI3SFhLdzJ5dXNDZ0xKRGVuQ1phcTN0cWl0ODRJV2NJNU82QUhvb01ueERTMUNqVHk1OWoxZzdzT0Y3RHlDZlI1XzhIMW9BZ0I0MjN6Yk1FUmF3bVo0UnJPRFhuREZuX0VtdHVENDRzYmVn?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Alcachofa de la Vega Baja pone en valor el trabajo en la huerta a través de 3 generaciones",
+   "text": "",
+   "outlet": "Revista Mercados",
+   "date": "2024-02-09",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ3FldzBLMjhTYXFYaEdRLXBlalNNU3BsMTVxNzdydDlORGpyQS10ZlFvLWp4aUxXUWlsRmVRckVOU2hScG9SLTMyQTdWVVRXRldaVVg1TlVPSzlqTG5udk45eFhQQWZ1cmYxNFhRSXFDTC1PZ2VQcnB2THRwS1hSaWRIcXd2dGcwVlJmMVkzLVpvWjJQVFd1cE1TbWRXRUtHaUNEZm5OYmtZX1JWLWlTY1dOS2YwdmZlZG84?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "ASAJA Almería denuncia que el rechazo del Ministerio al spirotetramat deja a los agricultores sin herramientas suficientes frente al parvispinus - Noticias - fhalmería",
+   "text": "",
+   "outlet": "Fhalmeria",
+   "date": "2026-10-30",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQdUJXcGpXNVR2YlZFZkhHaWZXb1ZsRWVQeEt0Tmh6MlpIbHhscWNJdnRab1F4THlTaDBGLXo5RHZ3RXdySHNSR0wya0RYTlYxUkxTVEo5OTZxdkhIa1QwbGNUdVdNQXgwVTZXN2RickRETFUyNm9OWHk3eDhfVUxKeENUb0trSXN2WmtQQ2YxeHpCUDVZbmNMNGVsQm92VWZlOEdnV0NpUllQRVVuSUEzeTdFT09EZzRLMmZjc0hyVWxDZmJJUEtiamdkSzhSNjBkUEJnYmR6Yk9oQW44MC1makRlVTNrdVJWRVR2MkJPZUc4QWRvZ2VSbkF1WExUSGpiU3dZaUVsendLa1NDTlpibm5MT25oQQ?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "PİYASADA SATILAN BAZI ENGİNAR YAPRAK VE ENGİNAR EKSTRESİ İÇEREN ÖRNEKLERİN KALİTE KONTROL ANALİZLERİ",
+   "text": "Amaç: Son yıllarda ülkemizde ve dünyada fitoterapi uygulamaları giderek yaygınlaşmaktadır. Enginar ismi ile bilinen Cynara scolymus L. Akdeniz bölgesinde yaygın olarak kültürü yapılan bir bitkidir. Enginar yaprakları fitoterapide karaciğer problemlerinde, hiperlipidemi ve dispepside kullanılır ve Avrupa Farmakopesi’nde kayıtlı bir drogdur. Türkiye'de bitkinin yapraklarından üretilen çaylar ve gıda takviyeleri eczanelerde, aktarlarda ve internette yaygın olarak satılmaktadır. Bu çalışmada aktar ve internet üzerinden temin edilen bu ürünlerin Avrupa Farmakopesi’ne uygunluğu araştırılarak kalite kontrollerinin yapılması amaçlanmıştır. Yöntem: Enginar örneklerinin standartlara uygunluğunu belirlemek için Avrupa Farmakopesi’nde yer alan “Cynarae folium’’ ve “Cynarae folii extractum siccum“ monografları kullanılmıştır. Aktardan satın alınan dört adet yaprak örneğinin mikroskobik analizleri, in",
+   "outlet": "Uluslararası hakemli akademik spor sağlık ve tıp bilimleri dergisi",
+   "date": "2024",
+   "url": "https://doi.org/10.17363/sstb.2024/abcd89/.53.4",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Enginar (Cynara scolymus L.) Yetiştiriciliği Yapılan Bursa İli Kestel İlçesi Seymen Bölgesi Topraklarının Verimlilik Durumu",
+   "text": "Bursa ili Kestel ilçesi Seymen yöresindeki enginar arazilerinin verimlilik durumlarının belirlenmesi amaçlanmıştır. 20 bahçeden iki farklı derinlikten (0-30 cm ve 30-60 cm) toplam 40 toprak örneği alınarak analizleri yapılmıştır. Çalışma sonucunda enginar bahçelerinin genel olarak orta tekstürde ve toprak reaksiyonlarının çoğunlukla nötr olduğu belirlenmiştir. Toprakların tuzsuz olduğu belirlenirken, %65'inin az kireçli, %30'unun ise orta kireçli olduğu belirlenmiştir. Toprakların organik madde kapsamları orta düzeydedir. Toplam azot (N) her iki derinlikte de yeterli olup, fosforun (P) %75'i birinci derinlikte, tamamı ise 30-60 cm derinlikte yeterli bulunmuştur. Potasyum (K) çoğunlukla eksik ve düşük belirlenmiştir. Kalsiyum (Ca) her iki derinlikte de toprakların çoğunda düşük bulunmuştur. Toprakların magnezyum (Mg) kapsamları iyi olup, sodyumlu değildir. Toprak örneklerinin mikro besin ",
+   "outlet": "Türk Tarım ve Doğa Bilimleri Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.30910/turkjans.1547184",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bazı Toprak Herbisitlerinin, Siyah Polietilen Örtü ile Malçlamanın ve Elle Çapalamanın Yabancı Otlara ve Enginara (Cynara scolymus L.) Etkileri",
+   "text": "Bu çalışmada enginar yetiştiriciliğinde sorun olan yabancı otlara karşı herbisitlerin (aclonifen (çıkış öncesi) ve pendimethalin (dikim öncesi ve çıkış öncesi)), siyah polietilen örtü ile malçlamanın ve iki kez el çapasının yabancı otlara ve enginara etkileri değerlendirilmiştir. Uygulamalardan 40-50 gün sonra yabancı otların kaplama alanı açısından yapılan değerlendirmelerde ilk yıl el çapası (%93.3) ve siyah polietilen örtü ile malçlama (%95.1) uygulamaları en etkili bulunurken, ikinci yıl aclonifen uygulaması (%90) daha etkili olmuştur. Ancak hasat dönemi değerlendirmelerinde her iki yılda da sadece siyah polietilen örtü ile malçlama uygulamasının (%47.3-100) yabancı otların kuru ağırlıkları üzerindeki etkisi görülmüştür. Enginar verim parametreleri açısından da en etkili uygulama ortalama %228 verim artışı ile siyah polietilen örtü ile malçlama olarak tespit edilmiştir. Çalışmada kul",
+   "outlet": "Adnan Menderes Üniversitesi Ziraat Fakültesi Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.25308/aduziraat.1767783",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Doğal atık adsorbanlar kullanarak sulardan toksik metal giderimi",
+   "text": "Ağır metallerin yol açtığı su kirliliği ciddi çevresel problemlere yol açmakta ve canlılar üzerinde öldürücü etkileri olmaktadır. Bunlardan özellikle Pb2+ ortamda düşük miktarda bulunsa bile canlılar üzerine olumsuz tesirlere sahiptir ve belli bir değerin üzerinde bulunursa toksik etki gösterir. Bu yüzden atıkların çevreye salınmadan önce metal iyonlarının ortamdan uzaklaştırılması önemlidir. Ağır metallerin giderimi için günümüzde yaygın olarak kullanılan yöntemlerden birisi de ağır metallerin adsorpsiyonudur. Son yapılan çalışmalarda doğal atık adsorbanların kullanılması, düşük maliyet ve çevreye katkı sağlaması açısından öne çıkmaktadır. Bu çalışmada, limon kabuğu, enginar yaprağı ve bakla kabuğu sulu çözeltilerden kurşunun giderilmesi için doğal adsorban olarak kullanılmıştır. Doğal adsorbanlar ile metalin bağlama kapasitesi için optimizasyon çalışmalarının ilk aşamasında optimum tem",
+   "outlet": "Manisa Celal Bayar University - AVESIS",
+   "date": "2015",
+   "url": "https://openalex.org/W7240431590",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yeni Bir Kırsal Kalkınma, Bilindik Bir Kırsal Annelik: Ticarileşen Yöresel Yemeklerin Toplumsal Cinsiyet Rollerine Etkisi",
+   "text": "Kırsal alanlarda kadınların güçlendirilmesi ve küçük ölçekli tarımsal işletmelerin tarım dışı gelirlerinin artırılması için son yıllarda yerel gıda, yöresel mutfakları teşvik eden kırsal kalkınma projeleri hız kazanmıştır. Bu makale kırsal alanlardaki kadınların yöresel yemek ve ev eksenli üretime dayalı girişimcilik serüvenini biçimlendiren ideolojik, kültürel, sosyal ve ekonomik bariyerleri tartışmayı amaçlamaktadır. Çalışma, kadınların girişimcilik faaliyetlerini biçimlendiren ve sınırlandıran hane-içi ve iş yaşamındaki gündelik yaşam pratiklerine odaklanarak yöresel yemeklerin ticarileşmesinin toplumsal cinsiyet rollerini dönüştürücü etkisini tartışmayı amaçlamaktadır. Bu amaçla, İzmir’in Seferihisar ilçesinde, kırsal kadınların daha çok ev eksenli üretimine dayalı olarak ürettikleri gıda ve yemeklerin (sarma, enginar dolması, börek, baklava, ekmek, salça gibi) ağırlıklı olarak satıl",
+   "outlet": "İstanbul Üniversitesi Sosyoloji Dergisi / İstanbul University Journal of Sociology",
+   "date": "2020",
+   "url": "https://doi.org/10.26650/sj.2020.40.1.0018",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Üzüm Posası ve Yaprağından Yeşil Sentez Yolu ile Elde Edilen Gümüş Nanopartiküllerin Bazı Meyve Sebzelerin Aktif Ambalajlanmasında Kullanımı",
+   "text": "Üzüm posası ve yaprağı, dünyada en büyük üzüm üreticileri arasında yer alan ülkemizin önemli atık çıktılarındandır. Günümüzde bu atıklar genel olarak toprak düzenleyici, organik gübre, doğal boyaların elde edilmesi ve gıdalarda koruyucu olarak değerlendirilmektedir. Ancak bu tür uygulamalar katma değerli ürünlerin israfına yol açabilmektedir. Üzüm atıkları polifenoller, diyet lifleri ve vitaminler dahil olmak üzere iyi bir besin ve biyoaktif bileşen kaynağı olmaları nedeniyle katma değerli fonksiyonel gıda özellikleri açısından önemli bir role sahiptir. Bu bilgiler ışığında bu çalışmada üzüm posası ve yaprağından elde edilen antimikrobiyal ve antioksidan gümüş nanopartiküllerin (AgNP) aktif meyve sebze ambalajı üretiminde kullanımı ile ürünlerin raf ömrünün ve kalitesinin arttırılması amaçlanmıştır. Çalışmada, kurutulan üzüm posası ve üzüm yapraklarından yeşil sentez yöntemi ile gümüş na",
+   "outlet": "Manisa Celal Bayar University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7240419601",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Antioksidan kapasite ölçümü için doğal polimer film esaslı optik sensör geliştirilmesi",
+   "text": "Günümüzde reaktif oksijen türlerinin (ROS) canlı organizmalardan uzaklaştırılması ve bu türleri süpürebilen antioksidanların araştırılmasına olan ilgi giderek artmaktadır. Literatürde gıda özütlerinin antioksidan kapasite/aktivitelerinin belirlenmesi amacıyla birçok yöntem bulunmasına karşın optik sensör esaslı tayin yöntemleri ile ilgili yapılan çalışmalar oldukça sınırlıdır. Optik sensörler, minyatürize edilebilmeleri ve esneklikleri gibi birçok avantajlarının yanında yerinde analiz için de sıklıkla kullanılabilmektedirler. Ayrıca elektromanyetik spektrumun görünür bölgesinde çalışan optik sensörler ultra viyole (UV) alanda bitki pigmentlerinden gelebilecek olası interferanslardan etkilenmezler ve tayinin hassasiyetini oldukça arttırırlar. Günümüzde antioksidan kapasite tayininde kullanılan ve laboratuvarımızda geliştirilen optik sensör esaslı CUPRAC yöntemleri (CUPRAC Antioksidan Sens",
+   "outlet": "Istanbul University - AVESIS",
+   "date": "2018",
+   "url": "https://openalex.org/W7241917355",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "YEŞİL SENTEZ İLE ELDE EDİLEN METAL NANOPARTİKÜLLERİN ANTİMİKROBİYAL VE ANTİBİYOFİLM ETKİNLİKLERİNİN DEĞERLENDİRİLMESİ",
+   "text": "Nanoteknoloji alanındaki son gelişmeler, nano boyuttaki yapıların artan yüzey alanı ve sahip oldukları birçok farklı özellik nedeniyle günümüzde dikkat çekmektedir. Nanopartikül (NP) araştırmaları, bilim dünyasını dönüştürmeye katkıda bulunan çalışma alanlarına olağanüstü katkılar sağlamaktadır. NP'ler; tüketim ve endüstriyel ürünlerde uygulama alanı bulurken, benzersiz özellikleri ile çok önemli değişikliklere yol açacak ölçüde teknolojiyi geliştirmeye devam etmektedir. Ancak, NP'lerin artan üretimi, bunların kullanımı veya çevrede istenmeyen bir şekilde serbest bırakılmaları, tüketici ve çevre güvenliğini sağlayan süreçlere ve politikalara duyulan ihtiyaçları ortaya çıkarmaktadır. NP'lerin potansiyel olarak güvenli bir şekilde hazırlanması ve güvenli kullanım yöntemlerini bir araya getirdiğimizde oluşabilecek herhangi zararlı bir etkinin ortadan kaldırılması mümkün olacaktır. Farklı bi",
+   "outlet": "Yildiz Technical University - AVESIS",
+   "date": "2018",
+   "url": "https://openalex.org/W7239483799",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Caracterización biológica del taladro de la alcachofa (gortyna xanthenes) y evaluación del baculovirus nativo Gx-25 como herramienta de control biológico",
+   "text": "El taladro de la alcachofa, Gortyna xanthenes (Germar, 1842), representa la plaga más limitante del cultivo de la alcachofa (Cynara scolymus L.) en la cuenca del Mediterráneo y, específicamente, en la Comunidad Foral de Navarra, donde es un cultivo emblemático protegido por la IGP Alcachofa de Tudela. Debido a los hábitos endofíticos de sus larvas, que barrenan los tallos de las plantas y descienden hasta la base y raíces (zuecas), el control químico convencional tiene limitaciones. Este trabajo hace un seguimiento del ciclo biológico del taladro de la alcachofa, evalúa el baculovirus nativo Gx-25 como herramienta de control biológico, determinando la patogenicidad de Gx-25 en los noctuidos plaga alternativos Mamestra brassicae y Spodoptera exigua, además de analizar la prevalencia y carga viral natural del aislado por qPCR para evaluar su capacidad de transmisión vertical. Para ello, se",
+   "outlet": "Academica-e (Universidad Pública de Navarra)",
+   "date": "2026",
+   "url": "https://openalex.org/W7224148377",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "La rentabilidad en las explotaciones hortícolas del levante español y su conexión con la dimensión empresarial. Efectos favorables que ejerce el cooperativismo",
+   "text": "Se analiza cómo ha cambiado la rentabilidad de las hortalizas cultivadas al aire libre entre los años 2018 y 2022, y la relación que tiene la dimensión de las explotaciones en dicha rentabilidad, valorando el papel del cooperativismo. Se eligieron como referencia tres hortalizas muy extendidas en la comarca del Baix Maestrat (Castellón). Para los datos de costes de producción, rendimientos de cosecha y precios de liquidación de las cosechas, se tomaron los valores medios de 63 ha de alcachofa, 38 de lechuga y 30 de sandía que es la superficie que está siendo gestionada por una gran cooperativa de la zona. Se compararon esos resultados con los resultantes en 13 explotaciones gestionadas por profesionales que fueron clasificadas por su dimensión, según ingresos medios, superficie, volumen del parque de maquinaria, etc. Los resultados mostraon el incremento de costes y la bajada de rentabil",
+   "outlet": "",
+   "date": "2025",
+   "url": "https://doi.org/10.4995/ciedeac2025.2025.19256",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estudio del hidroacolchado ecológico como alternativa sostenible al acolchado plástico en horticultura: efectos sobre la calidad del suelo, el crecimiento y la fisiología de la planta",
+   "text": "Uno de los problemas más importantes que limita el desarrollo de los cultivos en la cuenca Mediterránea es la escasez de recursos hídricos. El cambio climático está agravando este fenómeno. Además, el crecimiento exponencial de la población mundial conlleva una demanda creciente de alimentos, en su mayoría cultivos muy exigentes en recursos hídricos y nutricionales, donde destacan los cultivos hortícolas. Se espera que la exposición al déficit hídrico aumente debido al cambio climático y, junto con la baja disponibilidad de nutrientes en el suelo, el crecimiento y desarrollo de las plantas se verá gravemente afectado, lo que se traducirá en una reducción de los rendimientos de los cultivos y grandes pérdidas económicas. En concreto, las zonas áridas y semiáridas, como las pertenecientes a la cuenca mediterránea, se ven especialmente afectadas por el déficit hídrico. Por lo tanto, el estu",
+   "outlet": "Hispana",
+   "date": "2023",
+   "url": "https://openalex.org/W7206433346",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Improving water resource quality through the circular economy. Nitrate removal from groundwater by treatment with specific adsorbents",
+   "text": "[ESP] La contaminación por nitratos en aguas subterráneas representa uno de los principales problemas ambientales en zonas de agricultura intensiva, especialmente en la cuenca mediterránea. Esta tesis doctoral aborda dicha problemática mediante el desarrollo y evaluación de bioadsorbentes obtenidos a partir de residuos agroalimentarios generados en la Región de Murcia, en el marco de los principios de la economía circular. Se seleccionaron tres tipos de biomasa lignocelulósica: residuos de cítricos, residuos de almazara y restos de alcachofa. Estas biomasas fueron caracterizadas estructural y químicamente mediante técnicas como FTIR, SEM, XRD, TGA y análisis elemental, confirmándose su naturaleza lignocelulósica, su porosidad y la presencia de grupos funcionales activos. Posteriormente, se sometieron a modificación química mediante funcionalización con aminas con el objetivo de increment",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2026",
+   "url": "https://openalex.org/W7242068203",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Biomass treatment of agri-food waste with cationic surfactants for application as nitrate sorbents",
+   "text": "El agua es uno de los recursos más presentes en los seres vivos, esencial para el funcionamiento y desarrollo de los mismos. Gracias al agua se mantiene el equilibrio necesario para la sobrevivencia animal y vegetal, ya que actúa como una reguladora de los ecosistemas terrestres y del clima. La contaminación por nitratos lleva consigo la degradación de las aguas terrestres, tanto superficiales como subterráneas, convirtiéndose en uno de los problemas medioambientales más preocupantes en la actualidad. Los nitratos se depositan en la superficie de la tierra naturalmente por deposición atmosférica de los compuestos nitrogenados o por la descomposición del nitrógeno gaseoso por parte de microorganismos presentes en suelo y agua (nitrificación); aunque ninguno de estos dos procesos son los responsables de la gravedad del asunto, sino que es la actividad humana quien ha aumentado su carga con",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2024",
+   "url": "https://openalex.org/W7111576325",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "paralaje regenerativo",
+   "text": "La justicia ambiental explora las interrelaciones entre las opresiones sociales y los conflictos ambientales, un enfoque que surge principalmente de movimientos sociales de las décadas de 1970 y 1980. Partiendo de esta base, el presente trabajo se sitúa en el ámbito académico, recogiendo y desarrollando algunas de las interpretaciones teóricas sobre justicia ambiental. La literatura en este campo es diversa y ha experimentado una importante proliferación en los últimos años, abarcando de forma extensiva los componentes estructurales, culturales, ecológicos e interdisciplinarios que configuran las discusiones actuales. Esta tesis construye un marco teórico que combina la Teoría Crítica de las Relaciones Internacionales, el ecofeminismo y las teorías de justicia ambiental. Además, examina la política ambiental global como un eje importante para comprender la justicia ambiental, destacando ",
+   "outlet": "Communities in ADDI (University of the Basque Country)",
+   "date": "2025",
+   "url": "https://openalex.org/W7124234559",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Caracterización de la cocción de alimentos en placa de inducción orientada al cocinado asistido",
+   "text": "El cocinado de los alimentos es una operación culinaria que pretende, mediante la aplicación de calor, facilitar alimentos seguros, digeribles y sensorialmente aceptables. En el entorno doméstico, una alternativa es el calentamiento por inducción. Las últimas innovaciones en las placas de inducción se orientan a la búsqueda de flexibilidad y del control del cocinado. La asistencia al cocinado pretende obtener soluciones, basadas en un mayor conocimiento de las transformaciones del alimento y, en la información obtenida del propio sistema y de fuentes externas, que permitan asegurar la calidad del alimento cocinado y mejorar la eficiencia y seguridad de uso. El objetivo principal de esta Tesis Doctoral fue caracterizar los cambios físico-químicos, organolépticos y nutricionales que experimentan diferentes matrices alimentarias durante su cocinado, con el propósito de proporcionar informac",
+   "outlet": "Zaguan (Universidad de Zaragoza)",
+   "date": "2023",
+   "url": "https://openalex.org/W7112042145",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Mejora de la composición y calidad nutritiva del pastel de carne de Murcia y su repercusión sobre la salud",
+   "text": "Los alimentos artesanales son ampliamente reconocidos como una parte importante del patrimonio nutricional, gastronómico y cultural de los diferentes países. Sin embargo, muchos de estos productos artesanales, tales como los productos procesados de carne picada, a veces son percibidos como nutricionalmente desequilibrados, debido a su alto valor calórico y contenido de grasa. En la actualidad, el Pastel de carne de Murcia es un alimento típico de la gastronomía de la Región de Murcia, que se elabora diariamente en obradores artesanales, localizados en los propios establecimientos, donde se vende directamente al consumidor. En general, se tratan de pequeños negocios familiares o con un escaso número de trabajadores, que elaboran sus productos con materias primas naturales, mediante procesos manuales o con ayuda de pequeños utensilios y equipos. Según la información aportada por la Asociac",
+   "outlet": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+   "date": "2016",
+   "url": "https://openalex.org/W2481320028",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Economic Viability of the Hydromulching in Artichokes",
+   "text": "Although its utility, excessive use of low-density polyethylene mulches is contributing to the accumulation of high amounts of plastic wastes and environmental problems for agricultural ecosystems. The objective of this work was to study the economic viability of the use of different hydromulches in an artichoke crop. Three blends were prepared by mixing paper pulp and cardboard with different additives: wheat straw (WS), rice hulls (RH), and substrate used for mushroom cultivation (MS). These were compared with low-density polyethylene (Pe), a treatment without mulching on bare soil where hand weeding was performed (HW), and treatment without mulching on bare soil where herbicide was applied (H). The results indicate that the use of hydromulch in an artichoke crop represents a good alternative for reducing plastic waste in agriculture. The net profits of the hydromulch treatments (MS, W",
+   "outlet": "International Scientific Conference ITEMA. Recent Advances in Information Technology, Tourism, Economics, Management and Agriculture",
+   "date": "2021",
+   "url": "https://doi.org/10.31410/itema.2021.183",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Artichoke by-products: Promising ingredients for breadstick fortification",
+   "text": "The globe artichoke industry produces significant losses, amounting to 60–80% of the biomass. These losses represent a natural source of high-value compounds. To mitigate the environmental impact of these wastes, this study evaluated the effect of adding different concentrations (3 and 5%) of powders obtained from two main artichoke by-products, stems and outer bracts, on the nutritional, bioactive, textural, aromatic and organoleptic properties of conventional breadsticks. Compared to the control, all fortified samples showed increased contents of dietary fiber, ash, flavonoids, and soluble polyphenols, especially at high addition levels. Stem powder supplementation resulted in the highest antioxidant capacity, with values of +527% and +114% in DPPH and ABTS assays, respectively. Fortification reduced the moisture and water activity of the breadsticks and improved their brittleness but ",
+   "outlet": "LWT",
+   "date": "2024",
+   "url": "https://doi.org/10.1016/j.lwt.2024.116307",
+   "countries": [
+    "ES",
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Ensiling Process in Commercial Bales of Horticultural By-Products from Artichoke and Broccoli",
+   "text": "Wastes from artichoke and broccoli crops and cannery industries represent an environmental problem. A viable option to this problem is ensiling them for use as ruminants feed. The aim of this study was to characterise the ensiling process of broccoli and artichoke by-products and assess their suitability to be part of the ruminant diet, as well their minimum shelf life. Twenty-one commercial round bale silos (300 kg and 0.64 m3) of each by-product were made. Samples were analysed at days 0, 7, 15, 30, 60, and 200 to determine microbial populations, fermentation metabolites, nutritional components, and phytosanitary residues. Feedstuffs showed good suitability for ensiling, and stabilisation was achieved on day 30. The variables with the greatest significant differences among sampling times were microbial populations and fermentative components. There were no important dry matter losses, ",
+   "outlet": "Animals",
+   "date": "2020",
+   "url": "https://doi.org/10.3390/ani10050831",
+   "countries": [
+    "ES",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Influence of Artichoke Antioxidant Activity in Their Susceptibility to Suffer Frost Injury",
+   "text": "In the northern hemisphere countries, artichoke harvest occurs in winter months; consequently, they are exposed to cold temperatures. This can lead to frost injury, such as triggering the blistering of the cuticle and detachment of outer bracts, which eventually could display brown or black discolouration. This can cause major economic and production losses. As far as we know, no literature is available about this problem in artichokes. Thus, the main aim of this study was to evaluate the effect of total phenolic content and the antioxidant potential of 'Blanca de Tudela' artichokes in their capacity to tolerate frost injury when they are exposed to low temperatures. Several factors were analysed, including floral head order, weight and size of artichokes, total phenolic content, phenolic profile and total antioxidant activity. Results showed that tertiary heads, which are the smallest i",
+   "outlet": "Antioxidants",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/antiox12111960",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Influence of culinary process on free and bound (poly)phenolic compounds and antioxidant capacity of artichokes",
+   "text": "Artichokes are an important source of (poly)phenolic compounds, mainly caffeoylquinic acids, which consumption has been associated with health benefits. However, heat treatments have shown to affect the amounts of these bioactive food compounds. In the present study the influence of culinary techniques (boiling, griddling, and frying) on the total (poly)phenolic content of artichokes (Cynara Scolymus cv. Blanca de Tudela) was evaluated by LC-MS/MS. Additionally, the antioxidant capacity of cooked artichokes was evaluated by spectrophotometric methods. A total of 31 (poly)phenols were identified and quantified, being caffeoylquinic acids the most abundant compounds in raw artichokes accounting for more than 95% of total (poly)phenolic compounds. With the different culinary techniques, these compounds suffered degradation but also redistribution, probably due to isomerization and hydrolysi",
+   "outlet": "International Journal of Gastronomy and Food Science",
+   "date": "2021",
+   "url": "https://doi.org/10.1016/j.ijgfs.2021.100389",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A protocol on in vitro rooting of ‘Bayrampaşa’ artichoke (Cynara scolymus L.)",
+   "text": "Artichoke, belongs to the family Asteraceae (Compositae), is cultivated in a very wide area in the world and regarded as a functional food due to the bioactive components. The propagation of artichoke via tissue culture offers considerable advantages. However one of the most important problem is in vitro rooting. Therefore, the main purpose of the present study was to develop an effective protocol on in vitro rooting of ‘Bayrampaşa’ cultivar which is one of the important local artichoke cultivar. To serve the purpose, after a successful micropropagation process, involving 3 subculture stages, well-developed plantlets were selected and rooted in different media compositions as ten different media including control group were used in present study. The differences between the media were provided by adding different growth regulators such as 10.0 mg l-1 indole-3-acetic acid (IAA), 6.0 mg l-",
+   "outlet": "Mediterranean Agricultural Sciences",
+   "date": "2019",
+   "url": "https://doi.org/10.29136/mediterranean.559194",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Understanding the Culinary Gap: Why Artichoke is Missing in Hatay’s Gastronomic Heritage",
+   "text": "The objective of this study is to examine the reasons why artichokes, a symbolic product of Mediterranean cuisine, have not been incorporated into the cuisine of Hatay, a city that holds the UNESCO Creative Gastronomy City designation. Additionally, the study will explore the concept of “absence” in gastronomic culture. An open-ended investigation involving 102 participants residing in Antakya, Defne, and Samandağ has revealed that the absence of artichokes in the daily culinary practices of the region cannot be attributed exclusively to structural constraints, such as accessibility and cost. The findings indicate intertwined dynamics, including weak intergenerational transmission, negative taste perceptions, a lack of cooking knowledge, and the symbolic exclusion of artichokes from the local culinary repertoire. In this context, artichokes are not merely a vegetable that is not consumed",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2026",
+   "url": "https://doi.org/10.24925/turjaf.v14i1.197-205.8291",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Promoting rural development through gastronomic Heritage: the case of the Cerda Artichoke in northwestern Sicily",
+   "text": "In recent years, gastronomic tourism has emerged as a powerful driver of territorial enhancement, intertwining food, culture, and local development. This study explores the case of the Cerda Artichoke, an emblematic agri-food product of northwestern Sicily, by analyzing its symbolic value, economic role, and promotional strategies through qualitative research based on semi-structured interviews with producers, restaurateurs, and institutional representatives. The results highlight that the artichoke, although lacking formal certification, represents a strong element of community cohesion and territorial identity, reinforced by events such as the Artichoke Festival and traditional culinary practices. Nevertheless, structural challenges emerge, including a lack of supply chain organization, the absence of young farmers, and the need for integrated valorization strategies. The study propose",
+   "outlet": "International Journal of Gastronomy and Food Science",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/j.ijgfs.2025.101246",
+   "countries": [
+    "ES",
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Integrated water, nutrient, and mulch management enhances yield efficiency and quality in globe artichoke",
+   "text": "The effect of two variables interacting on crops has been the focus of most agronomic research. This study looked into how three factors interact to affect artichokes. The purpose of this study was to investigate how mulching, fertilizer, and irrigation affected artichoke yield (Ya) and quality characteristics between 2019 and 2020. Three mulching treatments, three fertilization levels, and three irrigation levels were combined to yield 27 study conditions. To carry out fertilization and irrigation processes in a controlled manner, the study recommended the use of drip irrigation systems. For the 2019-2020 study years, the Ya values were a minimum of 20.7-30.5 t ha–1 and a maximum of 48.6-50 t ha–1, respectively. Comparing the greatest artichoke head Ya data from 2019-2020 with those from other study subjects revealed Ya losses ranging from 2.7 to 57.4 and 4.0 to 39.2, respectively. The ",
+   "outlet": "Scientia Agricola",
+   "date": "2026",
+   "url": "https://doi.org/10.1590/1678-992x-2024-0277",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Improving Accuracy in Agricultural Forecasts: Evaluation of SARIMA and Forecast Models for Artichoke Prices",
+   "text": "The volatility of agricultural prices in Peru poses a critical challenge to food security and economic stability, particularly for key crops such as artichoke, whose price fluctuations directly affect producers’ incomes and the accessibility of food for the population. This study evaluates the accuracy of several time series forecasting models—namely, SARIMA, ARIMA, Holt-Winters, Holt, and Naive—in predicting the average monthly price of artichoke in Lima, using historical data collected between January 2021 and December 2024. A comprehensive methodological approach was implemented that combines automated parameter optimization (using the Akaike Information Criterion, AIC), a 12-month retrospective validation, and the assessment of percentage errors against actual price values observed in January and February 2025. The results indicate that the SARIMA model ((0,0,1)(0,1,0),12) achieved t",
+   "outlet": "Research on World Agricultural Economy",
+   "date": "2025",
+   "url": "https://doi.org/10.36956/rwae.v6i3.1880",
+   "countries": [
+    "ES",
+    "PE"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluating solar drying effects and machine learning models for nutritional quality of Jerusalem artichoke",
+   "text": "",
+   "outlet": "Journal of Food Composition and Analysis",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/j.jfca.2025.108086",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Use of direct marketing strategies by farmers in Izmir, Turkey: a case study of artichoke growers",
+   "text": "This study was carried out in Balikliova-Urla, Izmir Province of Turkey to determine artichoke growers' direct farm marketing options, future plans, and challenges. The most common direct marketing strategy employed by growers was roadside stands. Roadside stands and community supported agriculture were emerged as the most drawn attention among possible direct marketing strategies. As farm size and gross farm income increased, average direct marketing revenues per farm also increased. However, there was no statistically significant difference found between the farms, in terms of both direct sales as a share of gross farm income and direct marketing share of total artichokes sales. Reaching consumers directly was identified as the most significant challenge by growers.",
+   "outlet": "Hungarian Agricultural Engineering",
+   "date": "2016",
+   "url": "https://doi.org/10.17676/hae.2016.29.32",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Preharvest application of oxalic acid improves quality and phytochemical content of artichoke ( Cynara scolymus L.) at harvest and during storage",
+   "text": "",
+   "outlet": "Food Chemistry",
+   "date": "2017",
+   "url": "https://doi.org/10.1016/j.foodchem.2017.03.051",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Cryoprotective role of vacuum infused inulin on the quality of artichoke: Interactive effects of freezing, thawing and storage period",
+   "text": "",
+   "outlet": "Cryobiology",
+   "date": "2024",
+   "url": "https://doi.org/10.1016/j.cryobiol.2024.104914",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Determination of the DNA changes in the artichoke seedlings (Cynara scolymus L.) subjected to lead and copper stresses",
+   "text": "This study aims at determining the effects of lead (Pb) and copper (Cu) on the hyperaccumulator artichoke. The effect of Pb and Cu toxicity with different levels of concentrations (20, 40, 80, 160, 240, 320, 640 and 1280 ppm) caused a decrease in the root length and total soluble protein of the artichoke. As a result of treatment with the Pb and Cu solutions, the changes occurred in RAPD profiles of seedlings and revealed variations like increment and/or loss of bands compared to the control plants. These changes showed a decrease in genomic template stability (GTS, changes in RAPD profile) caused by genotoxicity. RAPD data and GTS values seemed consistent with the results of the root length measurements and total soluble protein analysis. In addition, it was seen that the genomic template stability was significantly affected by direct proportion of primary root length, root dry weight a",
+   "outlet": "Plant Soil and Environment",
+   "date": "2016",
+   "url": "https://doi.org/10.17221/679/2015-pse",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of Cysteine with Essential Oils on Quality Attributes and Functional Properties of ‘Blanca de Tudela’ Fresh-Cut Artichoke",
+   "text": "The commercialisation of fresh-cut artichokes with optimal quality and appearance and a maximum shelf-life is a great challenge for the artichoke market. The use of different anti-browning agents has been previously studied; however, their effect is still limited. Therefore, the objective of this study is the evaluation of the effect of L-cysteine and, in combination with a mixture of essential oils components (eugenol, thymol and carvacrol) on browning, quality and bioactive compounds of fresh-cut artichokes stored for 9 days at 2 °C. Four different treatments were applied to 'Blanca de Tudela' fresh-cut artichokes: cysteine and cysteine with 75, 150 and 300 µL of the essential oils components (EOs) mixture. After 2, 4 and 9 days of storage, physicochemical parameters (weight loss, colour, respiration rate) and functional (total phenolic content, antioxidant activity) were studied. A de",
+   "outlet": "Foods",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/foods12244414",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Use of Hydromulching as an Alternative to Plastic Films in an Artichoke (Cynara cardunculus cv. Symphony) Crop: A Study of the Economic Viability",
+   "text": "The use of mulching in agriculture suppresses the weeds around crop plants, enhances the nutrients status of soil, controls the soil structure and temperature, and reduces soil water evaporation. Excessive use of low-density polyethylene mulches is contributing to the accumulation of high amounts of plastic wastes, an environmental problem for agricultural ecosystems. Fragments of plastic from such wastes can be found in soils, in water resources, and in organisms, including humans. The objective of this work was to study the economic viability of the use of different hydromulches in an artichoke crop. Three blends were prepared by mixing paper pulp (recycled from used paper) and cardboard (from paper mills) with different additives: wheat straw (WS), rice hulls (RH), and substrate used for mushroom cultivation (MS). These were compared with low-density polyethylene (Pe), a treatment wit",
+   "outlet": "Sustainability",
+   "date": "2021",
+   "url": "https://doi.org/10.3390/su13095313",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Preharvest application of an artichoke derived blanching extract as a sustainable tool to enhance cold storage quality of 'Fino' lemon",
+   "text": "The fresh lemon industry requires sustainable alternatives to synthetic agrochemicals to maintain fruit quality during cold storage. This study evaluates the efficacy of preharvest applications of chlorogenic acid (CGA; 5 mg L⁻¹) and an agro-industrial artichoke blanching extract (ABE; 7.70 mL L⁻¹) on the quality traits of 'Fino' lemons stored at 8 °C for 30 d. At harvest, CGA- and ABE-treated lemons showed significantly higher total phenolic content, determined by the accumulation of eriocitrin and hesperidin. This enhanced non-enzymatic antioxidant profile coincided with lower catalase and ascorbate peroxidase activities compared to controls. In addition, ABE-treated fruits maintained higher peroxidase activity. Lower respiration rates and a reduced consumption of sucrose, glucose, and citric acid were observed in lemons treated with CGA and ABE. Furthermore, CGA- and ABE-treated lemon",
+   "outlet": "Postharvest Biology and Technology",
+   "date": "2026",
+   "url": "https://doi.org/10.1016/j.postharvbio.2026.114729",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Synergistic Effects of Pre-Cooling and MAP on Postharvest Quality During Storage of ‘Blanca de Tudela’ Globe Artichokes",
+   "text": "The globe artichoke (Cynara cardunculus var. scolymus L.) is one of the most economically important vegetable crops in Spain. ‘Blanca de Tudela’ is the most widely grown and consumed cultivar and it is also highly valued on international export markets. Postharvest preservation is crucial for maintaining the quality of this highly perishable product. This study focused on comparing the effectiveness of two different postharvest strategies in preserving the quality of whole artichokes and extending their shelf-life: packaging in modified atmosphere packaging (MAP), and pre-cooling to 4 °C followed by MAP. In addition, one batch of artichokes was stored under refrigeration conditions, i.e., without packaging, at a temperature of 2 °C and a relative humidity of 85%. Parameters such as respiration rate, weight loss, firmness, total phenolic content, chlorophyll levels and visual sensorial qu",
+   "outlet": "Agriculture",
+   "date": "2026",
+   "url": "https://doi.org/10.3390/agriculture16030317",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Influence of flower head order on phenolic content and quality of globe artichoke at harvest and during twenty-one days of cold storage",
+   "text": "Artichoke is one of the vegetables with higher content in phenolic compounds, which are responsible for their taste, flavor and health beneficial effects. However, phenolic profile and concentration depends on many factors, such as genotype, harvest date, and environmental and agronomical conditions. The main aim of this study was to perform a phytochemical characterization of artichoke heads, based on their position on plant (main, secondary and tertiary head) and harvest date, during a complete growing season. Results showed that total identified polyphenol concentration was higher in tertiary heads than secondary and main heads, due to their higher concentration in hydroxycinnamic acid and luteolin derivatives. On the other hand, two postharvest storage experiments with main, secondary and tertiary artichoke heads, harvested in winter and spring, were performed. In addition, tertiary ",
+   "outlet": "Scientia Horticulturae",
+   "date": "2021",
+   "url": "https://doi.org/10.1016/j.scienta.2021.110846",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Gluten‐Free Turkish Noodle (Erişte) Fortified With Artichoke Leaf and Green Lentil Protein Isolate: Textural and Nutritional Properties",
+   "text": "Gluten‐free products are increasingly sought after due to dietary restrictions and health trends, but improving their nutritional and functional properties remains a challenge. The aim of this article was to develop gluten‐free Turkish noodle (erişte) made from quinoa and rice flours fortified with artichoke leaves (ALs) at three concentrations (5%, 10%, and 15%) and green lentil protein isolate (GLPI) at a concentration of 10%. According to the results, the moisture content of gluten‐free erişte samples was between 8.1% and 9.6%. The addition of GLPI to the formulation increased the protein content, while the incorporation of AL did not significantly affect the protein content compared to the GLPI control (PC). The highest carbohydrate content was found in the control sample, and the amount decreased when GLPI was added to the formulation. The addition of GLPI did not significantly chan",
+   "outlet": "Journal of Food Processing and Preservation",
+   "date": "2026",
+   "url": "https://doi.org/10.1155/jfpp/8506566",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Prevalence of artichoke head rot (Botrytis cinerea Pers.) disease and determining its effect on production in the Western Mediterranean Region of Turkey",
+   "text": "Globe artichoke (Cynara scolymus L.) is an herbaceous, edible plant and is cultivated for its immature head (bud) part. In 2016 and 2017, significant damages due to rots on the heads of globe artichoke plants were observed in the farmer fields in the Western Mediterranean Region of Turkey. To determine the cause of the rots, samples were taken from necrotic tissues. Fungal isolates were obtained by the agar-plate method and examined in detail. Based on the morphological and ITS region of the rDNA of the isolates, the causal agent of the disease was determined as Botrytis cinerea Pers. that was previously reported in the USA and Argentina. To our knowledge, this is the first publication that reports the occurrence and prevalence of B. cinerea that causes head rots and economic losses in globe artichoke production in the Western Mediterranean region of Turkey. Although B. cinerea is a comm",
+   "outlet": "Bitki Koruma Bülteni",
+   "date": "2020",
+   "url": "https://doi.org/10.16955/bitkorb.713361",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Formulation and testing of cutting-edge food supplements tailored for glucose and oxidation controlling, converting artichoke by-products in inulin-rich antioxidant phytocomplex loaded into zein liposomes",
+   "text": "",
+   "outlet": "Food Bioscience",
+   "date": "2024",
+   "url": "https://doi.org/10.1016/j.fbio.2024.105482",
+   "countries": [
+    "ES",
+    "IT",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Dietary Artichoke (Cynara scolymus) Extract Ameliorated the Growth Performance, Humoral Immune Parameters and Resistance Against Aeromonas hydrophila in Goldfish (Carassius auratus)",
+   "text": "This trial investigated the efficacy of artichoke (Cynara scolymus) extract (AE) on the growth performance, immunity, antioxidant parameters, and resistance against Aeromonas hydrophila of goldfish (Carassius auratus). For this purpose, a total number of 470 goldfish with initial weight 5.70±0.2 g were fed with four experimental diets including 0 (T0), 100 (T1), 150 (T2), and 200 (T3) mg kg −1 diet AE for 8 weeks. At the end of feeding trial, growth performances, serum immune parameters, and mucus antioxidant enzymes were measured. Fish were challenged with A. hydrophila, and the antioxidant and immunity-related gene expression were investigated. Based on the results, the highest final weight (FW) and weight gain (WG) were attained in T2 and T3 (P<0.05). Immune factors including ACH50, lysozyme, and total immunoglobulin in T2 and T3 showed the highest values (P<0.05). The expression of G",
+   "outlet": "Annals of Animal Science",
+   "date": "2024",
+   "url": "https://doi.org/10.2478/aoas-2024-0043",
+   "countries": [
+    "IR",
+    "IT",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Modeling and optimization of dynamic-mechanical properties of hybrid polymer composites by multiple nonlinear neuro-regression method",
+   "text": "The purpose of this research is to improve the dynamic-mechanical properties of the polypropylene filled by artichoke stem (AS) particles and wollastonite (W) in different weight fractions. The effect of weight ratios of fillers in polypropylene was mathematically modeled using the data obtained as a result of the experimental work. In the modeling phase, multiple nonlinear neuro-regression analysis was used. In this context, proposed linear and nonlinear models have been examined by performing R 2 training , R 2 adjusted , R 2 testing , and boundedness check. The models that satisfy these four criteria were selected as the objective functions for the optimization phase. Finally, Modified Differential Evolution Algorithm was used to obtain maximum storage modulus and loss modulus by adjusting weight percent ratio of artichoke stem particle and wollastonite. The experimental results and t",
+   "outlet": "Sigma Journal of Engineering and Natural Sciences – Sigma Mühendislik ve Fen Bilimleri Dergisi",
+   "date": "2023",
+   "url": "https://doi.org/10.14744/sigma.2023.00143",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El Grupo de Expertos de Tomate de la Comisión Europea alerta del aumento de costes, la competencia de terceros países y la incertidumbre productiva - Noticias - fhalmería",
+   "text": "",
+   "outlet": "Fhalmeria",
+   "date": "2026-10-19",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOblVoekh1RXdtZ3gzMF9JUG1iNVltUTNOSmFncUV2aWxXMDh1OHVHcjFEZVdudEt5MGpaR0FtQTVFRzB3QjhFUzNoMzlCeUZiZ0hFb1d6X0FNSi1kUFdjcU0zcVR3RlZ3bFVJVjYtTGhnYTZONGFraUI4dm02OHRWZnoyX2VSMzU0Q0ZqRUF1Y25jWDVtRjBkbEtqdFdnckxyeVNFZzhtQ3liekxXZUlOb0s2b3JIWHhfNS1tdXVnM3RxR20tTFpNajVMYlZsS0llc19FSy1TNXhfRkVqOGxqMFIxTDE1RVo4ZUVWQi1FZFNnbm1kT0x3SmFHMzNQeGtYZ0hPZWRWZ3FXZHd3YnQ3cklSNDBkTFV0OFE?oc=5",
+   "via": "Google News",
+   "id": "S87"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Ayudas por 22,5 M€ para el sector agrario ante problemas sanitarios como el parvispinus",
+   "text": "",
+   "outlet": "Fhalmeria",
+   "date": "2025-11-27",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTFpvalRjdk85ZGlrbUZmRm9PT1Y0eTFlbk90RlpLdWtRa3ZiazBUZTlwYXUwTzNRN1hyZ0xSWU8wSUNydXB0bFhPTzI4RUNUeXZQVnItNDVXVld5NnQzS193OEREZnNJbV9qdGNtRnNYTUJDMTVBby1nRmVDQno4N1VVN0FvTFd4MnNrSFY0OXBEYVBocWZ6ak5BVzdDalN6TUo5V3dUMXUxbERFY2tGbTktQTRZb2d0cFBZUUl6SXRUUEN0ZUpZTw?oc=5",
+   "via": "Google News",
+   "id": "S88"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Parvispinus: el miedo que recorre los invernaderos de Almería",
+   "text": "",
+   "outlet": "Fhalmeria",
+   "date": "2026-09-30",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSnhHeTBlWmlzUHRJcHlOQmhybFlfdUVSSHpGNUpCTnFlWE1wYU5pc0FkeEdNQThTVjF6Z3p5OUlGaVRhQ2pTZ1k3cmRpbmt0cS1GZ2pHWjU2cHBucFhTU0NwQmQxMnE5b0NsV2xaX01jYkdHYUQ3UlFZTnlybnR6bjk5dklnMWI1ZXJjUVROc2NHTEtBZlZqQ0JpRHZDREQwOXdsTnlR?oc=5",
+   "via": "Google News",
+   "id": "S89"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Una nueva oportunidad para la alcachofa",
+   "text": "",
+   "outlet": "Redagrícola",
+   "date": "2024-12-02",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBleEVYdzh2RUNxSHFsZ1BBVzhwdnZQUW5fUk9ZNVJWOThrUVlhaV84bDhXUF9XdUd6Zkp1NWZkclgydUdMSXpUejlmV0xyMjIyS1FaSUxuMzE1aWl6MktDUVpmWE0tcUFEWEFPVXJ6eTJlZw?oc=5",
+   "via": "Google News",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "input_cost",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "federation",
+    "researcher"
+   ],
+   "sources": [
+    "S31",
+    "S32",
+    "S55"
+   ],
+   "tr": {
+    "title": "Artan üretim maliyetleri, mevzuat baskısı ve kârlılığın düşmesi",
+    "statement": "İspanya'da (özellikle Baix Maestrat ve Murcia'da) enginar yetiştiriciliğinde üretim maliyetlerindeki belirgin artış ve katı mevzuat gereklilikleri üretici kârlılığını düşürmüş; sektörde nesil yenilenmesi (genç çiftçi eksikliği) sorunu ile birleşerek üretim istikrarını tehdit etmeye başlamıştır.",
+    "existing": "Kooperatifleşme yoluyla ölçek büyütme ve maliyet paylaşımı.",
+    "shortcoming": "Büyüyen maliyet artışları ve fiyat dalgalanmaları karşısında kooperatif desteği dahi üretici gelirindeki aşınmayı ve genç çiftçi eksikliğini tek başına telafi edememektedir.",
+    "doubt": "",
+    "impact": "2018-2022 döneminde 63 hektarlık alanda incelenen enginar işletmelerinde maliyet artışı ve net kârlılık düşüşü belgelenmiştir."
+   },
+   "en": {
+    "title": "Rising production costs, regulatory pressure, and declining crop profitability",
+    "statement": "In Spain (notably Baix Maestrat and Levante), sharp increases in input costs combined with regulatory burdens have eroded artichoke profitability, compounded by a lack of generational renewal among farm operators.",
+    "existing": "Cooperative management and joint scaling to absorb costs.",
+    "shortcoming": "Even cooperative structures struggle to offset input inflation and volatile liquidation prices, leaving farms vulnerable to generational abandonment.",
+    "doubt": "",
+    "impact": "Data covering 63 ha of artichokes between 2018 and 2022 documented rising costs and falling net profit margins."
+   },
+   "strength": "strong",
+   "id": "c16-P1"
+  },
+  {
+   "category": "labour",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S10",
+    "S14",
+    "S18",
+    "S19",
+    "S25",
+    "S26",
+    "S30"
+   ],
+   "tr": {
+    "title": "Enginar işleme ve soyumunda el becerisi gerektiren yoğun iş gücü bağımlılığı",
+    "statement": "Enginarın pazara taze veya çanak olarak sunulabilmesi için uygulanan soyum işlemi yüksek düzeyde el yatkınlığı ve tecrübe ('bıçakçılık') gerektirmekte; zorlu hasat ve temizleme sürecinde vasıflı işçilik maliyeti ve iş gücü temini üreticiler için darboğaz yaratmaktadır.",
+    "existing": "Geleneksel olarak el bıçaklarıyla usta soyucular tarafından manuel işleme yapılması.",
+    "shortcoming": "İşlemin tamamen el emeğine bağımlı olması, soyucu yevmiyelerinin yüksekliği (günde 2.000 TL, ayda 240.000 TL kazanç bildirilmektedir) ve nitelikli usta bulunamaması hasat sonrası arzı kısıtlamaktadır.",
+    "doubt": "",
+    "impact": "Kabuklu enginar 20 TL'ye satılırken soyulmuşunun 35 TL'ye çıkması aradaki yüksek işçilik maliyetini ve katma değer bağımlılığını yansıtmaktadır."
+   },
+   "en": {
+    "title": "High labor dependency and specialized manual skill required for artichoke peeling and trimming",
+    "statement": "Preparing fresh artichoke hearts requires intensive manual labor and high knife dexterity ('bıçakçılık'). The demanding manual peeling process creates a severe bottleneck and high labor costs for growers during peak harvest periods.",
+    "existing": "Manual processing using specialized hand knives by experienced peelers.",
+    "shortcoming": "Total reliance on manual skill, high daily earnings/labor costs (reported up to 2,000 TL daily or 240,000 TL monthly), and limited availability of experienced workers constrain postharvest throughput.",
+    "doubt": "",
+    "impact": "Artichokes sold at 20 TL in the shell vs. 35 TL peeled reflects the heavy processing labor cost."
+   },
+   "strength": "medium",
+   "id": "c16-P2"
+  },
+  {
+   "category": "soil",
+   "machine": true,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S48",
+    "S62",
+    "S78"
+   ],
+   "tr": {
+    "title": "Yabancı ot mücadelesinde kullanılan polietilen plastik malçların çevre kirliliği ve atık yükü oluşturması",
+    "statement": "Enginarda yabancı otlar verimi düşürdüğü için siyah polietilen örtü ile malçlama %228'e varan verim artışı sağlamakta; ancak alçak yoğunluklu polietilen plastiklerin aşırı kullanımı tarım ekosistemlerinde yüksek miktarda plastik atık birikimine ve çevre sorunlarına yol açmaktadır.",
+    "existing": "Geleneksel düşük yoğunluklu polietilen (PE) plastik örtüler, el çapası, herbisit uygulamaları ve atık kağıt/karton bazlı hidromalç (hydromulch) denemeleri.",
+    "shortcoming": "Plastik malçlar mikroplastik ve toprak/su kirliliği yaratmakta; el çapası yüksek iş gücü gerektirmekte; hidromalç çözümleri ise henüz ticari ölçekte yaygınlaşmamaktadır.",
+    "doubt": "",
+    "impact": "Plastik malçlama verimi ortalama %228 artırırken geride çevre ve toprak sağlığını tehdit eden plastik kalıntıları bırakmaktadır."
+   },
+   "en": {
+    "title": "Environmental plastic pollution and waste from polyethylene mulches used for weed control",
+    "statement": "Weeds severely constrain artichoke yield, making black polyethylene mulch a common solution that can boost yield by up to 228%; however, excessive use of low-density polyethylene film creates severe plastic waste accumulation in agricultural ecosystems.",
+    "existing": "Low-density polyethylene (PE) mulching, manual hand weeding, herbicides, and experimental paper/cardboard-based hydromulching.",
+    "shortcoming": "Plastic mulching leaves persistent plastic wastes polluting soil and water resources; hand weeding is labor-intensive; hydromulches lack widespread commercial adoption.",
+    "doubt": "",
+    "impact": "Mulching drives up to a 228% yield increase but generates significant environmental waste burden."
+   },
+   "strength": "medium",
+   "id": "c16-P3"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": true,
+   "region": [
+    "ES",
+    "EU"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S65",
+    "S77",
+    "S80"
+   ],
+   "tr": {
+    "title": "Taze kesilmiş ve depolanan enginarlarda enzimatik kararma ve soğuk zararlanması",
+    "statement": "Yüksek oranda bozulabilir bir ürün olan enginarda taze doğranmış (fresh-cut) ürünlerin hızla enzimatik kararmaya uğraması raf ömrünü kısıtlamakta; kış hasadı döneminde ise tarlada ve depolamada maruz kalınan düşük sıcaklıklar dış brakte ayrılmasına ve siyahlaşmaya yol açmaktadır.",
+    "existing": "L-sistein ve uçucu yağ bileşenleri gibi kararma önleyiciler, modifiye atmosfer paketleme (MAP) ve 4 °C ön soğutma uygulamaları.",
+    "shortcoming": "Mevcut kararma önleyici kimyasalların etkisi sınırlı kalmakta; soğuk zararlanması kütikül kabarması ve siyahlaşma yaratarak ticari değeri yok etmektedir.",
+    "doubt": "",
+    "impact": "Kış hasadında soğuk zararı ve depolamadaki kararma büyük ekonomik ve ürün kayıplarına yol açmaktadır."
+   },
+   "en": {
+    "title": "Enzymatic browning and frost injury during cold storage and fresh-cut processing",
+    "statement": "Artichokes are highly perishable. Fresh-cut artichokes suffer from rapid enzymatic browning, while winter harvest temperatures cause frost injury including cuticle blistering, bract detachment, and dark discoloration, severely curtailing market life.",
+    "existing": "Anti-browning agents (L-cysteine combined with essential oil components), modified atmosphere packaging (MAP), and pre-cooling at 4 °C.",
+    "shortcoming": "Existing chemical anti-browning treatments show limited duration of efficacy, and low temperature chilling injury causes severe aesthetic and commercial degradation.",
+    "doubt": "",
+    "impact": "Frost injury and postharvest discoloration cause major economic and product losses in fresh market chains."
+   },
+   "strength": "medium",
+   "id": "c16-P4"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "federation",
+    "media"
+   ],
+   "sources": [
+    "S35",
+    "S38"
+   ],
+   "tr": {
+    "title": "Murcia'da yaprak biti (pulgón) salgınının enginar hasadını tahrip etmesi",
+    "statement": "İspanya Murcia bölgesinde (özellikle Lorca'da) baş gösteren yaprak biti salgını, 6.000 hektardan fazla ekili alanı etkileyerek enginar hasadında ağır ürün kaybına yol açmakta ve üreticilerin bakanlıktan acil müdahale talep etmesine neden olmaktadır.",
+    "existing": "Mevcut kimyasal ve geleneksel mücadele yöntemleri uygulanmaktadır.",
+    "shortcoming": "Mevcut kontrol araçları salgını durdurmada yetersiz kalmakta ve üreticiler ürünlerinin bir kısmını tamamen kaybetmiş saymaktadır.",
+    "doubt": "",
+    "impact": "Lorca ve Murcia genelinde 6.000 hektardan fazla alan etkilenmiş, hasatta ciddi kayıplar meydana gelmiştir."
+   },
+   "en": {
+    "title": "Aphid (pulgón) infestation devastating artichoke crops in Murcia",
+    "statement": "In the Murcia region of Spain (particularly Lorca), a severe aphid infestation has affected more than 6,000 hectares, causing heavy crop losses and prompting growers to demand urgent solutions from the Ministry.",
+    "existing": "Conventional chemical and management interventions.",
+    "shortcoming": "Available control tools fail to contain the outbreak, leading farmers to write off part of their harvest.",
+    "doubt": "",
+    "impact": "Over 6,000 hectares affected across Lorca and Murcia, resulting in substantial harvest losses."
+   },
+   "strength": "medium",
+   "id": "c16-P5"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S37",
+    "S43"
+   ],
+   "tr": {
+    "title": "Şiddetli kış fırtınalarının (borrascas) enginar tarlalarını su altında bırakarak hasadı yok etmesi",
+    "statement": "İspanya'nın güneydoğusunda (özellikle Totana ve Alhama gibi Murcia havzalarında) kış aylarında görülen şiddetli yağışlı fırtınalar ve sert hava dalgaları enginar tarlalarında su baskınlarına ve ürün kaybına neden olarak çiftçileri tamamen hasatsız bırakmaktadır.",
+    "existing": "Afet sonrası acil durum kamu yardım talepleri.",
+    "shortcoming": "Aşırı hava olaylarına karşı sahada koruyucu fiziksel altyapının bulunmaması ve açık tarla üretiminin fırtınalara tümüyle savunmasız olması.",
+    "doubt": "",
+    "impact": "Fırtınalar Totana ve Alhama bölgelerinde enginar hasadını tamamen bitirmiş, çiftçileri hasatsız bırakmıştır."
+   },
+   "en": {
+    "title": "Severe winter storms (borrascas) flooding fields and destroying artichoke harvests",
+    "statement": "Severe storm systems and adverse weather events in southeastern Spain (specifically Totana and Alhama in Murcia) flood open fields, damaging or completely ruining standing artichoke crops.",
+    "existing": "Growers requesting post-disaster governmental relief aids.",
+    "shortcoming": "Lack of protective field infrastructure leaves open-air artichoke plantations entirely vulnerable to severe meteorological disruptions.",
+    "doubt": "",
+    "impact": "Storms completely eliminated artichoke harvests in Totana and Alhama, leaving growers without marketable crop."
+   },
+   "strength": "medium",
+   "id": "c16-P6"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S54"
+   ],
+   "tr": {
+    "title": "Enginar kurdunun (Gortyna xanthenes) gövde içi beslenmesi nedeniyle kimyasal mücadelenin yetersiz kalması",
+    "statement": "Akdeniz havzası ve Navarra'da (Tudela enginarı) en sınırlayıcı zararlı olan Gortyna xanthenes larvalarının bitki sapı ve kök boğazı içine (zuecas) girerek endofitik beslenmesi, geleneksel kimyasal mücadelenin etkinliğini ciddi şekilde sınırlandırmaktadır.",
+    "existing": "Geleneksel kimyasal insektisit uygulamaları ve yerli baculovirus (Gx-25) biyolojik mücadele denemeleri.",
+    "shortcoming": "Larvalar bitki dokusu içinde gömülü yaşadığından kimyasal ilaçlar hedefe ulaşamamakta, zararlı kök ve gövdede tahribatı sürdürmektedir.",
+    "doubt": "",
+    "impact": "Tudela Coğrafi İşareti bölgesinde ve Akdeniz havzasında enginar üretimini en çok kısıtlayan ana zararlıdır."
+   },
+   "en": {
+    "title": "Artichoke borer (Gortyna xanthenes) endophytic feeding limiting chemical control",
+    "statement": "In the Mediterranean basin and Navarre (IGP Alcachofa de Tudela), Gortyna xanthenes is the most limiting pest. Due to the endophytic habit of larvae boring stems down into the roots, conventional chemical insecticides have severe efficacy limitations.",
+    "existing": "Conventional chemical insecticide spraying and experimental biological control with native baculovirus (Gx-25).",
+    "shortcoming": "Larvae develop protected inside stems and rootstocks, preventing chemical treatments from contacting the pest.",
+    "doubt": "",
+    "impact": "Identified as the single most limiting pest for artichoke production in Navarre and the Mediterranean basin."
+   },
+   "strength": "weak",
+   "id": "c16-P7"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S83"
+   ],
+   "tr": {
+    "title": "Batı Akdeniz'de Botrytis cinerea kaynaklı enginar baş çürüklüğü zararı",
+    "statement": "Türkiye'nin Batı Akdeniz Bölgesi'ndeki enginar üretim alanlarında Botrytis cinerea fungal etmeninin neden olduğu baş (tomurcuk) çürüklüğü, hasat edilecek yenilebilir baş kısımlarında nekrotik dokular oluşturarak ekonomik ürün kaybına yol açmaktadır.",
+    "existing": "Standart fungal koruma uygulamaları.",
+    "shortcoming": "Bölgede etmenin yaygınlığı ve hasat edilebilir baş organlarını doğrudan tahrip etmesi nedeniyle pazar değerini sıfırlaması.",
+    "doubt": "",
+    "impact": "2016-2017 saha tespitlerinde üretici tarlalarında belirgin baş çürüklüğü ve ekonomik kayıplar kaydedilmiştir."
+   },
+   "en": {
+    "title": "Artichoke head rot caused by Botrytis cinerea in the Western Mediterranean region of Turkey",
+    "statement": "In the Western Mediterranean region of Turkey, head rot caused by the fungus Botrytis cinerea infects developing edible buds, resulting in necrotic tissue and substantial economic yield loss.",
+    "existing": "Standard fungal protection practices.",
+    "shortcoming": "Direct pathogen infection on the harvested head destroys the marketable part of the crop.",
+    "doubt": "",
+    "impact": "Significant damages and economic losses documented in farmer fields across 2016 and 2017."
+   },
+   "strength": "weak",
+   "id": "c16-P8"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "Pakette enginar hasat mekanizasyonuna (hasat makineleri) veya Türkiye'deki resmi ihracat geri bildirimlerine/engellerine dair somut saha verisi bulunamadı.",
+  "en": "No concrete field data was found in the source packet regarding artichoke mechanical harvesting machinery or formal export rejection data from Turkey."
+ },
+ "counts": {
+  "news": 49,
+  "paper": 41
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

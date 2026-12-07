@@ -1,0 +1,1411 @@
+{
+ "crop": "c28",
+ "tr": "İncir",
+ "en": "Fig",
+ "date": "2026-12-07",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yenipazar’da Zeytin İncir Hasat ve Yörük Şenliği düzenlendi",
+   "text": "",
+   "outlet": "Kars Manşet",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRU5XQXBLcjMxblB5ZWxya3FDeXY5WmlEWkxTZ1hPZFFhSmpYLWY4OTEwZ1luRDMwSjRNM2VmX3kwYlNoWVdxRDlxQzdaX1hVTUY4TUxSSmVLOHVHOTA5N0dWTHljWWp3U0sxN09CRnlBVGl5cU9EcXhiQTYxM0xkU2FqOFNsWGdReVdtR3VrNjFLRWx3Vi1GQmZFRGVEdEtkc1BhZE9CQ0hTbE1Sb0xuUnRJcHBtQdIBtgFBVV95cUxQRU5XQXBLcjMxblB5ZWxya3FDeXY5WmlEWkxTZ1hPZFFhSmpYLWY4OTEwZ1luRDMwSjRNM2VmX3kwYlNoWVdxRDlxQzdaX1hVTUY4TUxSSmVLOHVHOTA5N0dWTHljWWp3U0sxN09CRnlBVGl5cU9EcXhiQTYxM0xkU2FqOFNsWGdReVdtR3VrNjFLRWx3Vi1GQmZFRGVEdEtkc1BhZE9CQ0hTbE1Sb0xuUnRJcHBtQQ?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aydınlı incir üreticisi: 'Maliyet yüksek, ürün para etmiyor'",
+   "text": "",
+   "outlet": "Evrensel",
+   "date": "2026-08-27",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTlhcUN1Y01Nb1hsUDFJMHdfZzRIMjl5b2RYQXBlNmU1RHgtWUZqTTJBbVRFaDJqZGtIb2VnZjdkbVk4ME5FLUZ1UE8tZ0M1SXVFTGlzX2h6Mkp3SFpkUGFSclQ4WUdvb0pEMGY3Vk1oeWdwWW9PbHc3YThXZ1kyMGZ4NWZKdXpPejROUEZpQzBHazQ2V2lUcy1fTQ?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Her hasat aynı hayal kırıklığı: İncir oldu, fiyat olmadı",
+   "text": "",
+   "outlet": "BirGün Gazetesi",
+   "date": "2026-08-27",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVVNBbmQ3eEpRUWRTUlltSVdLZ2lGRDFFaDdVVU53VGVveUdMNENiUlAyRk5PaG9leFR1dmxWdlZLelZJWFNXbjZMMTJqNmhyWGhuQ1NlREh2emFIWjNTQXpHWDU5UUExUWtBanZUVGhtS3NTOE5wTWdQNGM3c0l0UXZibm9hTGZXbHFFakVYOS1HSVN0?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mersin'de dikenli incir üreticilerinin zorlu hasat mesaisi başladı",
+   "text": "",
+   "outlet": "TRT Haber",
+   "date": "2026-08-05",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYXBxdlprYmVSY25zWHRPbmlfa0tLdlNUWmFxaDJtNHZqNVZlNm1iMFJrV3VUNXIxQ2xPSFpPQzNlLWhWWDhFZlM5bGo3dnNkcGdjUEtpU21mUGhfZVJ2MXhhaFNJVnRycENjc1hNZmxkck1fVjNvZzdBZXMtb3hoOUlBYkVYM3JFUXNmbGYwb1MzVmYybnFqRjhvZHJXbDhZNFNBckNScEU3bnp5WXpQZEZYbw?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa’da incir üreticisinin çıkmazı: Düşük alım fiyatı, yüksek maliyet, kapalı kantarlar",
+   "text": "",
+   "outlet": "Medyascope",
+   "date": "2026-10-25",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWlJSNjU3clk4MG9tMWN4SGk1SWVIQm1DWDJacDBFSkE4cGJhcm42OFdkbFpkQ0VRTUlzdHhUcEFRSkpQZTQ0QllzNG5xall6SEk5TlhUNlpYVXZVdElXalVlREEwbUR3VjNIeHp1bUQ1U2p5d2dyR1hUeEtrSlJjUEs3ZGhHVkNZZnlMVTJfWWpmR0FocnV6Z1VaeC03NFJpRW5GT0VETnlOWVBpbjNjSVJYeUgzYW9TN2c?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Nazilli'de incir üreticisi tepkili: 'Maliyet arttı, ürün para etmiyor'",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-08-28",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc3hEc0FTcEkxU3JCdllON05PdTFYdGUwdUMxS3RXb1dfajFHOU1NQ3RRMUhCNmd2MkVjUm9Sd3ZBLTJvalZNUGNSdjBfWHJzMGRqM3BYdkNPVVFJX3VBUV9DcWc3LWlkcnFxTGN2MmJySnIxMG00ZnEtNjFZV1ZpNEMzQk9EUXAzakJxcHlTbGV5TkI2LW0zdVY3SjN5dW5wUXFqS2RVY2FEVkRjQWtwWFV3?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Buharkent'te taze incir hasadı başladı",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-08-06",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZElMMHFPQXNBVkNmeDdmM1JDZzBQOF9Sa01WMDRNT2R3U25lM3YyVjNENjZvZ2FZeUtUeUVkU0pEMVM1UnhmY09EancwckxwdElNRWVuTEZwcVZGeDFQVkxaNUtwcEpCTFZWMGVvUkNXdVU4bmV6MWsta1RPUUNDRnMxNUFQMmZx?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İncirde hasat başladı: Kurutma hatası üreticinin kazancını nasıl düşürüyor?",
+   "text": "",
+   "outlet": "TarımTR",
+   "date": "2026-08-24",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ3JvbUxKdUtZZEpOb1A4MG1LY0RLM2MtM1NKWUxMU20zS19mR1l4OTBEQ2stUWFCdFB3dUFvendwZDdSZXl1QURTSHphRHh6YVcwNzF2bFRTMVhMdVF1ZmhmQnB4VXh1Q3JhVEEtWlIxSHBNaWpyWVZhTXBxSEZ4UXJuVkZqWkFjSE53MW1LeUFFazdLWS1ueEpCVHVLUQ?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hasat Bereketi: 185 Ton İncir Bekleniyor",
+   "text": "",
+   "outlet": "Akdeniz Gazetesi",
+   "date": "2026-09-10",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsUjZkcmZDY3lYek5kNVpCZnVpRjFxN1JFcnpjR0NtUmhzdGtEZ2tWT19QX1d0Y0Z3NC1rRUI4RE56Qi04ckxpbmxoZ2V6U1lLWE5hOGsxbS12bUJLUURNaVUwWGN5ckQ5OXQxSlk5Qy1IRHN2LUJZZGROQQ?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kuru incir alım fiyatları açıklandı; Çiftçi TARİŞ'e tepkili",
+   "text": "",
+   "outlet": "Gıda Bülteni",
+   "date": "2026-10-07",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRkVOY05UV2E2cDFrTldXVFR1SHFzNDMwWUdPY3RvU0RRSVNocDZ0UGRKMkRhTERVWWs0Uk01aEtSa0FBLWhVR3dvTWxHV3dwSUFzcnF6YklfS25DV3FtVWhYb2hFRXpmU0J6UkI5OVJDQ3g4Y0dNNWxvc2ZVOEtsbWlTVG9UcUdEYzlHMk1yUjhKM0gtdk1WVWI1OTQ?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Manisa Demirci’de incir bereketi: 185 tonluk hasat başladı",
+   "text": "",
+   "outlet": "Yeni Asır",
+   "date": "2026-09-09",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQUJUeEk4TkVvRVJvb0xLNVdPVnVLNm8zMWxEem1OXzQyWFh6dEN0bzVhY3paeGZoemNjQzNKamRDQUZWUU1yQW5BbWJTdS1JTFk0MlV4eG5LeW5pNElsZWV3bk44VzNzWU5ublAwUHcxMjQyRi02LUdoZUZBc3FINjhONUhOdl9tS1ZuWk5HUlpSVTlhY1VELWVCWEVvNV9kcnBWRWZ1b3dRUQ?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Günün ilk ışıklarıyla hasat başlıyor. Yüzde 80'i döküldü ama değeri katlandı",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-08-06",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdmhqM0ZzUVQtb3dJbnQxWU1JLXplYUVobUpFc3g5c0lEVWN3b1ZWWjM3RGhrMzZYQ0JnUlJ5cVVoSzVodWpEUWNrdEhxVVNGV2hKa2Rxd3V6VExyZGg2OWtEVEM4NXJydXZibWZ6anpCUmNuNHFKQ3dpcnVQeTVFX0QtV21kNmlXT0FSRFNLc2k0OWJHX2RqVXhia29UVWs5a05pTUZSQzRsdUFrWGVDdmtTbjl6LTJHQ05xR2laUzV0TmVHMkE?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Antalya'da Bursa siyahı incirde hasat sezonu sona erdi Yaz yağmurları, iklim ve hava şartları rekolteyi olumsuz etkiledi Üretici Mesut Şanlı: \"2024 yılında 15 ton ürün aldık, bu yıl iklim ve hava şartlarından dolayı ancak 1 ton incir hasat edebildik\"",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-10-16",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZ1VqYnVlc0xSZ1FzV19ZRERPNEo2ME1Ma2RLejU5SG1PZnFpbVJFME1ON2w1cEViNHhpbWRjYUZNVGQ1eG1YcmRjbzZtY1lkN2pWcmdJd3QxdjNuWmtNdS0zWmtmUU9PRDZ5WEdnWlN2OFBJa3NJQ2NJb01WRXNHVW5KQ1EyVmRQWUFES3NXM3F2SHdDTkhHajFtblZYaUlkc2RyV2tWMWJFQ1llQklfTllZSlNnajQyaVA4aG5tTzEtN1FtZUROZDF5SzdZRVFyNXRkMFdVVl9nYVBFbkRNcA?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mudanya Belediye Başkanı Dalgıç’tan incir üreticilerine hasat ziyareti",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-08-31",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnJIel9MbmsyRVhpOEdOekdfcG9fVk8xdFdFNm5fcnhTaXZBM08xM3hoT3B2YTk4RC1zR2VJcXlreW9YSEhpR3NGaEFzZXZSNUxlVFFiTXh3NFBvZVJ5VXhrNzk4ZGc4VmZGdjg5UlFaekdncHpibjRodnhBRU5iR3V1X2pCYm5aaFRlYmt2dzZxWUc5TVcybWR6UGF6MXJFWGNrNXl2MmlLbGc?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Cami önlerinde başladı şimdi tüm Türkiye'ye satıyor. Ceplerine kazanç kapısı",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-08-24",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTmE2VnRNWkhGU0hpUGVKbFRfZDZNRVplckVwODY1cU5kM0ZSaGxtMVFaZDNlR1d1Ym1YSkxZbnpldWhOMDI2eW5wX1Y3VDdjLTFib0owX0U2NjJ3R083WkhEcUpHejkyRnYyQXNhM0V2elA2SWEyNEoxMXlCM3hvaThRclVXR2xITnhDUUtLR1VVSmwyN0JEVWY2eUl2U3NHaW8waHNBTmJuTjVOd0s0YkhuTlhaQUJMblozc9IBwgFBVV95cUxQZWpsdTJCb1BSTmlrZU14Vy1RcDVUZXhySlRDaEozcXN6cXRhWHJQOHB4eW00dWx2enBNVTdUZ3pGWGItVGlmRnJEOEthcXYzd2ZjaUIxWi1KQ1RNTXFuVXJDOEZ5UVdsMWJzem10WDkwazF3Wm5JbXpZVFRLcloyeWNLeUxPSFNLcHhibWJvWjBJNnh3Z0xQdml3V0RlYzF4aVA2MmhMQkNzc2sxTTZ2eDdwSXU3djI4aXpjV2ItYmZkdw?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Germencik'te incir üreticileri isyan etti: Geçen sene 200 liradan sattıklarımız 100 lira lira oldu",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-10-16",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQM1FIMVFTbEctR2EwNklybXBZQTlXYjZtM3NmZmNhZE9jLV9GOFE2SVQzendHNXJRZWdmdUxmZjA3UFI5dnZzdlBGa05TMGlXVFhlU2hyRTRwT1VfTGJkUzZwT25QMVFfOWx5UWUyYThkOVpmVlRqQnFvd1h5c1BxN2lvcDNmSmtxdndXVXhIOUlrM3FtSmtkOGl1NG5CS1liQmdFdWRiTEptV1V1SWdRb0xWVVJtRnFiekktZk14aDdJcmVoX2k2UzVlUll4NTQ?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Nazillili incir üreticileri: \"Ürün para etmiyor, maliyetin altında eziliyoruz\"",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-09-01",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTm5SNTlxRnlpSVhGTnRLVldEdFdya3NJR0c4Q3pULTNKUlhmYWVSeW5FSW1RSk5xZ3IzZW15dVhZalBLQlI2aFRCSXlBT25rckJ5SU94bkxVZ2JYaWpuamtDMTc4c3hPcVk5YXdrcnRQRWJuWXp1NmVrUkFUTFJVa0xCSXVnZEIwa0FHVkZ2YWlORzE3QVdrTVQyM3FuT242T1I4Z3d3WDVsLTNURDJjNQ?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İncir hasadında işçi yevmiyesi belli oldu",
+   "text": "",
+   "outlet": "Ajans Urfa",
+   "date": "2026-08-10",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQazZrQ1RqcG9OYTMxeUxuaEszUXZZTldOVUZUSjFfRGIyMUI3TTdtUTRCZGlSVmRoLVZSNlJzem15RlpQaGt3Vi1DbVhRa0puODVkeVNubUYxN0VKT2lVMVU4VlFpRHN2Z21wTnE0NmVQaEdRZVpOTndxMEVsdlZGZmFiV3ZoTDZUOWfSAY8BQVVfeXFMTlBKRXNNNjVvQ0VFc0t5UDhQUnpWYnhPQTNSMXcwVXVZeUw1cXhrcVJabXY2M1E5Zk1XbThNcFVLRlh2aXA5bkpqd21PWDh3NERzQzE0dUwyeTI1ZVFkeVNxU0YtYkRMaGhDMEN2Tmx6Qk9ra0lkS3l4dnpOOXNjOEN5VHQwdzlicnBEMVZIanc?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kürdistan Bölgesi’nde incir şöleni: Hawraman'dan Akre'ye hasat heyecanı başladı",
+   "text": "",
+   "outlet": "Rudaw",
+   "date": "2026-08-03",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHNlhfX1gwTlhHbHRnT1g1OE44bFFIX3dWSGRCVXRMVGo4di1zTGpYbW9oRms2MEdKZ3RsMXltVXNBUFA3YWtuUHNKcVNuWmsxLTAyYWs1bmZIcnVaNWs5RV9BY3JpbERydkE?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarla fareleri incir ve zeytin ağaçlarına zarar veriyor",
+   "text": "",
+   "outlet": "Ege Meclisi",
+   "date": "2026-08-31",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdV9jaDdjbk9naEw0T1NQcWRYd2IwYllFQWtUem55RVpYcTExc0FXUVBhTFZlcFY2UGVDSWcwN2tWOF9CNUlJU1JyRHJROVRDN04zcjNUT0tPZnJ1Sy1yUHBrVGR2RnJXZVl1dFJyTzU5UWxXRE54aG43V1c3R21rRXJOZjhHejczYWc?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kozan'da incir hasadı başladı",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-08-28",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYXctTnZycnB3NUNrZ3Y5NEs1VXdkNUtPclNvV0xEWG5HZlpwbW5kOHY1a1JqQWZTU3QtQXZxMXFua25YWXZXVkJ3UDNXSUluRndaOHo1Y1JiTkJYWXZoNkFMQW5GYTNiVTFiSFJjX1B0dVV3OGdHSkR4UW9NcllaX0VNblFkOWFFODRJdVVlNXlMZlFxWEE?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Dünyanın ilk hasat edilen inciri. En geç 9'da tezgahta",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-07-22",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSGxQUU5GZVZEQWI2bWlCNzI4S2hWdDY3cUw5TlpjcFAzUXNGWG1fclhQZVdQdVpuWmNXOEoyNU80S1BRajlzV2wzMG43R3p5ajFIRlRIeGtOcWFadXF6WlB3MUtGLXJ4U1ZzZTRkMmNpWmtrRkUxaV9iSlV5MHVHVlpiVzV6TFlnUGN6Q2xURlNkWlh6b0dpSTlrVGhVUEc2RnplSWtuTGg?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İncirde hasat ve ihracat tarihi belli oldu",
+   "text": "",
+   "outlet": "Ekonomim",
+   "date": "2026-07-29",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTzlLZXRxcTBZTEpVNzBrUXlvUjlCUE4yU2VFdEFCQ2FCV1VBMEJ4Vk9ZY0RSSVh4SlFFWHpHSjJlY3pBMWJSWHB5Wi1pU3ZSNVdpVEwwUE1PNG41dXYtcUUxNTg5SDJWVHFPLTRacjYxVVo2dVoxbnNqRUJ2ajJsSDhhN2lHT2ZJWV9iSzVoVGpyNGhhZEF2VTBub2U1UQ?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Antalya’da Bursa siyahı incirde hasat sezonu sona erdi",
+   "text": "",
+   "outlet": "Antalya Hürses",
+   "date": "2026-10-16",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTnhYeS1pZ0pqRnllNEZXeEtWS1hHR2lqOFJ5bkJ1NHBOOElEZ1Q1MFlsd1FWN3NRbGJ0cFhia0laYjNuanc3X3A5Y2UxcmNWVV9YR1pEUWRLNS1yLVkwTjNrdHNISjZzUXhXY01sYlh0emc3VTNsNEs5LXpxYUllbTdhUmkzS01qRDY3TG9SZDdpQTR3?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Eylül, hasat mevsimi: Türkiye’nin tarımsal üretim takvimi",
+   "text": "",
+   "outlet": "Haberton",
+   "date": "2026-09-07",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT3M0a1o3STcxR1Z0cGw1VWN6MDRxU0hhVlFUQlA5emZUeHFFckJ4Z0VGdlhEU2J0V0NwRXBhdWYyTHdiN3M2SHRTMXcteDMxUHNFZzg3bTJGQVd2SFlocnd6UWJ6MFowdjBnRzhubVpsVnB0WlJHcGtxX2lteXNnY3VB?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tire'de incir hasadı öncesi işçi ücretleri belli oldu",
+   "text": "",
+   "outlet": "Aydın Denge Haber",
+   "date": "2026-08-04",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSm5fOG9abzdYWHhzNEtkb0lsX21XOVRoY1VfeXhHTWFaT2FaUnMyRXItWVAwd0M2OThkam9sblZjRGpyTDVwam1pNTVTR05ORmMyYld5djdIRHdGeU1oYmRzRnlyeENyRl9kbEo4UnhyVlk4U29JRE9SbmxlWEVWU2NOWWswNDVON2pycUdrVDdGR2ZFbnJod04xUmVudkFJ?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Asırlık lezzette hasat başladı. Tarlada 150, pazarda 350 TL'ye satılıyor",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-08-05",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOckllQnRMR0Z3ZzJhWXAxWGJSeVdjSWZGbl9SazV3NDdnUGVJVThidWMxeDY1OEdYMG4yeVBBVDBpMnRLVHhrc2JmcGgtZzkzaEoyeVZYZms0T2tndEl5N192YVVfSVFwLU1EbHJtWVowMEcyMG45VFJESGhoaG1fTHEtZ1FVUF8zdHhIT0pUN3FWWk4wbElrajQ1OTIySnZVdmNzTW85MjlfRlh2V1BET3lSaU9SYTV4V0F3Tl91bw?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Salihli’de incir üreticisi hasat çalışmalarına başladı",
+   "text": "",
+   "outlet": "Yeni Asır",
+   "date": "2026-08-25",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWjc4aXBlT2R5NlNJa2VJbkt5Mm81aG5PNVV4ZVF6N2czdndpRzFfcm1jOE9zbzdFc1lqZlFWNzQtSElzbXFDYVJOUEVaWThsWTVTb2loc2Z3ZkN1TV8wWF9oSGktaUFDcWp6Z09hYWx6Y01Hb1UyNGdoV1BrOHhtZWJTYVNrQllVQklrYTRGU3dFeXQwSlE3U3JoSmNGN2htNW43eFRR?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La campaña del higo arranca antes de tiempo por las altas temperaturas",
+   "text": "",
+   "outlet": "Canal Extremadura",
+   "date": "2026-08-02",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeTU5bmFrWWJrclUwWDZ4YWZMZzNyUWdrOE04aC0yOTJDczRVYmdGSmh2OGFRLWNobnpRcHRYMkktSkU3akZTcmN1RE1LTHpINi1MLU1TXzdoM09YazJfZTgyMHdZek1WQjRURnBOb0tnaThBbHZyZXlDVzlzZ1lZSHlBN2drejBUcGNfd3Bzd293bEMxS3lad0c3bmVzb0RZUzh6QWRlSDVRSUI5REJTUDQwX05EbklPQWFZdUZ1RQ?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"La cosecha del higo negro de Bursa comenzará en cuestión de días\"",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-08-13",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHdObjZYQjZPZXhjUXBSQWg2cXIwRHhpU2gweG1fcXZMUEh4eVNIZHFydG9ZaFRybG5iTUhVa0ZnYnVoR3RNZzhzSkh5cWVjOHlUbU8xWGhwa3dvWGQ4cDhOaEU0enBrVnFrVkIySVp3OGQ2MDhBdG9sT0JlREcya1lNT3JCOHIxVmJuY2FEUVBaNWZrdHBOanVEWTktVnBRX2hzMWlYSzNMTnMzMnhOVEhKdw?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"El higo seco está en el suelo y no es recogido\": preocupa la falta de relevo en el cultivo del 'Higo de Gredos'",
+   "text": "",
+   "outlet": "Cadena SER",
+   "date": "2026-09-23",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSEJfd2RZUWEyRzhYLXNiSHdLSVl5RzJSSHRfMElBVk1RekFDSUYyRExEUjh0cXIwNE95c2pqM0tkc0d0clNKeXBKSDZZcm5lOGRjbjFIQlR3bW9keHMxUU9KY3lQMkkwTTdjWGtQVlFSS1BpSlJqSlVpTnFPXzhsR0pRY3M2VEhpTHV2TW5aNXRCMWJlaGpZTE9OLTIwUW9fZ085dm02cUh5cEQ4YnBwMnVKU3ZHSGs4aFh1aXVkVGJKRGxlRC1EUzdnVDhvN0dBX01LYUVSLUFva0NiYWtKSTVmcTRHZ3hvUGpnNEliaWJZMFpNbjlQONIBjAJBVV95cUxQdzFBdzFQZF91ZGFQaC12TWRib3BBQ2RRcVFNZlRnRDlQSEpvYTFmRUZLcUg1YXgxV2pQenFNcDY3d0tZZkdoYUFjUDdqc0RSUnlTS25mNDJORzVGX0c1VEVnUE5VYS1YMDZuSlZ2TzZCTGpMVEVMZDVkRGVDam1BSXRURWl3U2xibTV1Mk1CM2pIejZRT2VGTWgzejBmMnJ6ajRnc0IyekpQV2lvSzNmRVRHXzh5Y1B3a2RMX0ZuSHR6em5Tek9Yei1DWUFMQU5PNzZiWS1YZ240WS0weVVKY3dORHE4VUZkN0FXT0VIWTNFN29La2Q2UEhMRmVDejduRnVuNTh3SVRCcE92?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los higos de Ibiza llegan antes y con buena cosecha por el calor, pero bajo el ataque de las torcaces",
+   "text": "",
+   "outlet": "Diario de Ibiza",
+   "date": "2026-08-26",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGJMLUl6NGxLOGkzZHVMZjB0T09rT3ZyQktxZ3ZTUFhLdXN3TzE3Ny1GTmpSZGJmTG5FYk0tcnBfdUdwVlJWaG5MT1JQNG0zQk5meTVITEpYZXBYR1pzMXdqSWNEaklXdTFMRzBCSS1hNEloWE5VUDVoTV9JUFVFM1YwOWc1MVdGay1IdVBPck45R1dxak5JdEZB0gGfAUFVX3lxTFBVd182eUZVa091WG9yZU1ka3htZkp0WGVfQ1FPQ2p0MVNfZEFfQ3hGRFI3MDFYUTlBUGxyZHJmUW5VSmxrVHktbld1Ykc3U3lwemttQlNnNW1YY0dyaUxBamNHN0tBMllDY0UxaW9DVzZabURWbVN5OGs5N0NWMTl5Y2JldDhpY0hXYmF5T1gweWs3MlhwdUh3ZXYzYjR6MA?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El Bombón Higo de Gredos celebra su décimo aniversario",
+   "text": "",
+   "outlet": "Avilared",
+   "date": "2026-09-23",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMk5hWmMxN2VySXZTVGM0MGlLOVBzV0FyOW5SMk1hVEwyeXlndTc3YXZMREZnYkQ3ZEF1Y1VLQ2c4c1VoSGM5MXZJMjBodUM2RGhxTUZHSC0xSDNqVFZNWUprdURib1lTQTU2SUZuMFhXUDU3YkVJNXpremlOTDI4WHZ1aXdpa1BGU25RNWVuX0kzUFJWT3c?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Túnez espera una caída importante de la oferta de higo chumbo por la plaga de cochinilla",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-05-15",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZFk4WDFlWTFZN2JZNVdfbFZManNYeVFlMGVMWHRDaXZhMGI2eU53ZFB0QkRrQWd1TGFibTVyd3NmdnFvcDlSX01DWVRlUGhLZi1QWE1NWExSRTRkLW5IWFNuOTYyTnhyRTFWX1pFcGE3MEZQTzJSRHlQd3NaZmJfRlRtVDYxbV9ULWJ1bVBCak5ySDJXRGtlTEhOQm5tQkgzYVExeE5zUVFsSS1lbTg0a0dZVVRldGpISndqcjZDMmRjbXNIVGxLWjFWVlczYWtCWUZF?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Producción de durazno, higo y granada en Hidalgo podría caer en 2026 por mal clima",
+   "text": "",
+   "outlet": "El Sol de México",
+   "date": "2026-07-28",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUnBUc1JRWXFDSzdWYzJSQVdfR0UzUno3OGpKTUdNMHEzZXZUMEdlTk1pQTJUMGV1b0lWWjVHU0lNVkFIVjY0YVFFQ2hYT2ZYbUExdWNWekJTcDJHeGZ3Q2t0eVdmcWhrXzMwSS1UMVRVOTI0VUcwR29OZVh0YkZMcjF0b0hDRmdLQXFSQUFOczhNZG1kaXA0SUYyZnNwc3N0Q3haVGJHaFZreWtYZmVJdlp5UjV3UTZOYjk0VEdPRG5tU3NTd0V2VFdnTDE5MGVPbTJHUk9ucGNqaV9fZWpNMG13?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los productores de Alguaire empiezan la campaña del higo con buenas previsiones a pesar de los costes elevados",
+   "text": "",
+   "outlet": "Segre.com",
+   "date": "2025-08-24",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdmx6ekRNbjFZOTBQUU52bWpaZjI5X2QwRzNidGtCYVhWN2trc0Y2VUtKaEVBZVZKc1hpNjFDUnVJSVY4VW1mYzZUNFVSTURXTTc2T1F2a2FrQUFpUlVIczlnOWdRaGl3TVlmd242aDJoNjVSbC02dmU5UTJtT2xSSVRXODItNy1xMmFmLVVjaFpUOWJBV0NTT1gyWGdLM1NWazgxOFhYYmdPRFBKZ1dpOTBycHF4NV9jNGNVQ3RBeUNMV2RLX3JrZEhnelU0bDg?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los productores de Alguaire inician la campaña del higo con buena calidad y precios a la baja",
+   "text": "",
+   "outlet": "La Ciutat",
+   "date": "2026-08-25",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2NVYTYwTXFOMHNxVktKdmFsOU9SalN4aVZIQzlUbVNzUUhpUFpvVkxNVndzaHFpeWJydFptX3NYRkR0eUkwWnBydWxCQTBHcGt1N2xvd2xMMzNDYlQwbEpVN2Q0Y0s0cV9FLXFvQ1VoSS1uUHZReWozRHZ3bEJTYnd0NlhPYWJyZFExSF81dkNUMExGdnYxV21Sd1ZhZVZlaHhXWGJsZnNGZHB5cGozUFluTXVyR2dGaE1PU1lTbjNkR2xoX3R1VNIBzgFBVV95cUxPQXFZblVJQ2M1OGZWU0xOaVBaLVFkRHpQZnI3RW9sMHpIUk1iaXBNWi1jdGdmazk1WGtJM3VGUTFtNGtkTXFjY0ZUUjN0cVJsNWV5Q3U5cUVkZk1kMEVQN0xtVjdtTHRINXZHSFpxNmlPdllQd2tvTGZ0NVUzYnlBbkVCTGsydlY3X1VsbnpMaE00Zm1JQ2Y4T0RIMHFaN3MweHZTTlowVy1YOHNLSVBJSkxwQzA0S19RZDB2QUwtN0lCTUZWeVk5Sy1qUjBXUQ?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Higo de Gredos cumple diez años con 60 productores y un reto: el relevo generacional",
+   "text": "",
+   "outlet": "Tribuna de Ávila.",
+   "date": "2026-09-23",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON2xxUWd2TnVwbVAydmNDUjNVV1RTUTJuSl94M2Q1R1BNSlF5MEVxal9Gam1wUkVrbWR1THpfOHY4TGpla2tUSklGOWdxVlF0RGpEZDFITkFUTFp1N0J1Vk5FSDktMk5vM2ROMlZyWWRBOVpqR2hwTmZJYVNUZDJETS05UU8wMkZTM1RGaVpTZjYxOEJnU3psMmhLT3U1bjY2bGJHaEgyLTIyajNoc09sV2pRRThFTVhTUVBvc3pMYkdHYl9tMEE4?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El calor extremo arruina la temporada del higo en Ávila: los agricultores pierden la mitad de la cosecha",
+   "text": "",
+   "outlet": "atresplayer",
+   "date": "2026-08-16",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQMWJGclZMYzZ2bWVFYnJoSnFCZ2VmYkJHQjFGZDI5SXdkclZpMnZTTHc0Y2c3a2tvWm8wOWV0cUhNR1dBTXBHTjloUU90WXhOX0h5RnRWUWlIWlRaa21uN0poWDRFUmxMOW5UMTR4aENjX1ZGNEZmem5CcGV3Z09naE5fN3ZMdC0ySUp6ZW1LUFV4YjJ5QW9rRGlJeWNpc0U2VkxHVjQ0dmFhUlpsM0FZenJDMmVPbmd0Wm91U2VTWVk5aTBBOHY4aEk5clZOVGxBTEJoc1pJY0lReGVQMmkzR1YtdFVIM1I3VGNNbG1oRUtOYTE1dl93ejJXUXlyQTM0OWlST2hRa0lFdDJ2b2ZwRWVrREw1ZmFYWkNzWA?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Higos en riesgo: plaga reduce cosecha y vida de higueras en el Valle del Mezquital",
+   "text": "",
+   "outlet": "El Sol de México",
+   "date": "2026-04-23",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPREdQTlh4ekplVUxITFFzN1l3cjM1M055TXYycFJnS0QzZDVQdUMybWp5ZXRqS19wUjlpVGJXTG1DdlYyRlI5dmttZF9qdEZ1ZHBYVklQcTBjUWFZdkJldGt4NEswTzRRWUZrT3ZjS2VIZFc5UUtGMFZEYXVXTHhsb0JDRmJuWkZRczl5Nlo2TENQNmFybDFfME0ycm5BZlVSd3B3a2p3emtacXFMUWRpc2MxcXo1Tk5QVDIyaFY3Rm5oVm05TkdEcWVSV0VjYXpaTXJPeTNHVGJCVEhX?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El cultivo de la chumbera",
+   "text": "",
+   "outlet": "Canal Sur",
+   "date": "2025-06-29",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS2VjX0RHeWRWT2NiUGcyM29iYkx6WUdaSGJVcEJyeDdhQ0lkNU9uNUwyaHZxQkpUdEE2aVF2TlBLbkx1TXZUeDhlZ3NLNEQwZk1jS1VzMHpaZWdNaG0yNFVYUHRKZXZIUkF4aXBFNGtJekk3M0VmQ0tXMllHMXR3dllRd0FZUQ?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La campaña de higos, marcada por la gran calidad pese a la merma de calibre",
+   "text": "",
+   "outlet": "Segre.com",
+   "date": "2026-08-25",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYWtDNnRVQXdzeXdVdjlaQ1Uwb1JMb1RIcFVsSjNPS3VIZzJGQmY5bGdVdkZMd1pucENJM3pDejJ2M1JEclgzb2REd2VCcXpWYThsRDIxREVfUWdJZFhjRzNsOXloc0t4azhjZHhRRnJmVk1SdHk3WWFCMTRMemE4LUc1cVBYMFk4OVZTWVRjV2hSQUdVNmZXZVc4Y1l4Q2RaVnhNWHFmdGJNQjNsMUhjeGN3MThIb0lKbUJ0OA?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Ixmiquilpan: Higos se venden a 120 pesos el kilo por escasez - El Sol de Hidalgo",
+   "text": "",
+   "outlet": "El Sol de México",
+   "date": "2026-04-27",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMG9kUVg1SUhYZnNkS3lTT25PUWhrVjdZaF9JX3luNzNYMTAxOGY0c05kY3otRHdaZjNZREtSOGlVYk1SY0NVZlJqTk9wcnZKZGxOMlk4eTBZU3hFVkZDbFZ6S1pURm1pYkI2S1RZY2ZNcEd5cml0X2ZnazVqbnU1dC1WRk1nWDZodTdKNXE0a25oaThFQllnanl0YXppUlpxdHk0WktNWGhTcTBE?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"Hemos conseguido una variedad a la que la cochinilla que está acabando con el higo chumbo por todo el mundo no le afecta\"",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2024-08-20",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVEFBT1hoR1Y5NzNHU1I5QlBCc2t0c3RrS3BzaFdxUzkxRXJpbkVhSlM2M3dGbGNMdWQxenVzeDduOC1rQV85NlF3bjRrcDJsdER1M29vQWdELTIyYkNUQlQtT0ZoMDRmNG93eXNWTlJacFFQSXo0MGtHdlZTOWhudGJiSWozUnBQbFZsUE5lU1Ytb3ctaHF6OHhUT2xDWjhfb012cnF0MHFnRUdKcjRnWWxhazNPRkVuVXcwZlZ2VUdraHYzbnBuNGp6RUtyZ2F2RHh0ZGxRMzJqU2RIT0xHeGNwdXpuSmJIUTNJeTRpd25YZGFXdlRUcEJiaVduQQ?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Plaga de mosca daña cultivos de higo en Tatatila",
+   "text": "",
+   "outlet": "Crónica de Xalapa",
+   "date": "2025-12-02",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUFNRNzM4V01JUXdUVW9qXzRVVG81V2FFVG5aMnFELXBXZGNzY1Nid2dOcWZtclFQM0F5Q2ZhVTRNdG03cnhaczRvSVdxQkxwdWgxc2FLVTZuellUUnVRa1RGS01oSmU0b05BMmg4V1JTbkhuNU1HM0d4VWRSS0w5QVJpLWtOaWM?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mersin İlinde Dikenli İncir Yetiştiriciliği ve Sorunları",
+   "text": "",
+   "outlet": "Eskişehir Osmangazi University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7240571326",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "ÜZÜM-İNCİR VE YUMURTA İHRACATINDA AMBALAJ (KUTULAMA) SORUNLARI VE ORMANCILIK (1923-1937)",
+   "text": "",
+   "outlet": "Karadeniz Technical University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7240614552",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "RECLAIMING THE ETHNO-DIVIDED LAND THROUGH THE STORIED MATTER OF THE FIG TREE IN ELIF SHAFAK’S THE ISLAND OF THE MISSING TREES",
+   "text": "Elif Shafak’s The Island of Missing Trees fictionalizes the traumatic history of a partitioned Cyprus after Turkish military peace operation of the island’s North, leading to the subsequent division of the island into a Greek South and a Turkish North and the displacement of thirty percent of the population. The novel revolves around the lost land of Cyprus which has always been plagued by ethnonationalism on both sides with the characterization of never-ending confrontation. Linking “environmental dimension to co-existence and conflict” Shafak’s novel provides a palpable example of arboreal studies, where trees prompt a new way of epistemologies and ontologies for the human. This paper explores the ways and which the fig tree as a storied matter carries the transgenerational trauma and forced partition. The narrative agency of the fig tree, its narrative voice and materiality constitute",
+   "outlet": "The Journal of Social Sciences",
+   "date": "2023",
+   "url": "https://doi.org/10.29228/sobider.72523",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "İncir Araştırmalarındaki Eğilimler ve Yönelimler: Bibliyometrik Bir Değerlendirme",
+   "text": "İncir Türkiye ve dünya geneli tarımsal üretim ve ticaretinde önemli bir paya sahip olup, yapılan akademik çalışmaların bibliyometrik analizinin yapılması, mevcut durumun ortaya konması ve geleceğe dönük çıkarımlar için önem taşımaktadır. Bu araştırmada, 28 Nisan 2025 tarihinde Web of Science (WoS) - Core Collection veri tabanında, “fig*” AND “Ficus carica*” (incir) anahtar kelimelerini içeren bir tarama gerçekleştirilmiştir. Yapılan arama sonucunda 1599 kayıt elde edilmiştir. Veri setinin incelenmesinde betimsel analiz ve bibliyometrik analiz yöntemleri kullanılmıştır. Bibliyometrik analiz sürecinde VOSviewer 1.6.20 yazılımından, betimsel içerik analizi aşamasında ise WoS veri tabanındaki Analyze Results sekmesinden yararlanılmıştır. Çalışmada ortak yazar analizi, ortak kelime analizi ve atıf analizi yöntemleri uygulanmıştır. Araştırma bulguları, incir konusunda yapılan çalışmaların daha",
+   "outlet": "Anadolu Ege Tarımsal Araştırma Enstitüsü Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.18615/anadolu.1686182",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "YOLO v11 Kullanılarak İncir Fidan Yaprağından Meyve Çeşit Tahmini",
+   "text": "İncir yetiştiriciliğinde bahçe tesisinin en kritik aşamalarından biri, ismine doğru fidan kullanımıdır. Yanlış çeşit dikimi, üreticinin 3–4 yıllık verim bekleme sürecinde ciddi ekonomik kayıplara yol açmaktadır. Bu çalışmada, incir fidanlarının yaprak görüntülerinden çeşidinin otomatik olarak belirlenmesi amacıyla modern görüntü işleme ve derin öğrenme teknikleri kullanılarak kapsamlı bir sınıflandırma modeli geliştirilmiştir. Sarılop, Sarızeybek, Bardakçı, Yeşilgüz, Morgüz, Siyah Orak ve Beyaz Orak olmak üzere ülkemizde yaygın üretilen yedi çeşit için toplam 1.400 özgün yaprak görüntüsü toplanmış; rotasyon, parlaklık-kontrast, yeniden boyutlandırma ve ayna yansıtma gibi veri artırma teknikleri uygulanarak veri seti 29.400 örneğe çıkarılmıştır. YOLOv11 mimarisinin beş varyantı (YOLO11n/s/m/l/x) aynı veri seti üzerinde eğitilerek karşılaştırılmış, tüm modellerde mAP50 %99 seviyesine ulaşı",
+   "outlet": "Bilgisayar bilimleri ve mühendisliği dergisi.",
+   "date": "2026",
+   "url": "https://doi.org/10.54525/bbmd.1778562",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "İncir İşleme Tesislerinde Teknik Etkinlik ve Kalite Etkinliği Üzerine Etkili Faktörlerin Belirlenmesi",
+   "text": "Bu çalışmada, Aydın İlinde yer alan incir işleme tesislerinin teknik ve kalite etkinlik skorları ve bu skorlar üzerine etkili olan faktörler non-parametrik bir yöntem olan Veri Zarflama Analizi ve 1000 replikasyonlu truncated-regresyon modeli ile belirlenmeye çalışılmıştır. Anket yöntemi ile elde edilen veriler kullanılarak yapılan analizler sonucunda, işletmelerin neredeyse tamamının ölçeğe göre değişen getiri varsayımı altında çalıştıkları ve teknik etkinlik skorları ortalamalarının %98, kalite etkinliği skorları ortalamalarının ise %58 olduğu belirlenmiştir. Teknik etkinlik skorları üzerinde “Öğrenim Durumu”, “Sektör Tecrübesi” ve “Kendi Ürünü Olan İnciri İşleme”, kalite etkinliği skorları üzerine ise “Sektör Tecrübesi”, “Sözleşmeli Üretim” ve “Kalite Kontrol Uygulamaları” faktörlerinin pozitif yönde etkili olduğu sonucuna ulaşılmıştır. Bunun yanında, özellikle sağlıklı atıştırmalıkla",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2021",
+   "url": "https://doi.org/10.24925/turjaf.v9i5.878-886.4137",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yerel incir çeşitlerinin üretim ve pazarlama olanakları: Kahramanmaraş ili Abbas İnciri örneği",
+   "text": "Bu çalışmada Kahramanmaraş ilinde yerel birçeşit olan Abbas inciri yetiştiriciliğinin bazı sosyo-ekonomik göstergelerleincelenmesi amaçlanmıştır. Çalışmada birincil veriler basit tesadüfî örneklemeyöntemiyle belirlenen 54 incir üreticisiyle yapılan yüz yüze anket çalışmasındanelde edilmiştir. Anketlerden elde edilen verilerin değerlendirilmesindetanımlayıcı istatistiklerden yararlanılmıştır. Yapılan analizler neticesindeüreticilerin %16.67'si okuryazar olmayan, %16.67'si okuryazar, %64.81'iilköğretim mezunu ve %1.85'i ise lise mezunudur. Üreticilerin eğitimdüzeylerinin düşük olması sebebiyle modern yetiştiricilik hakkında bilgi sahibiolmadıkları ve geleneksel yöntemler kullandıkları tespit edilmiştir. Üreticilerin %9.3'ü üretici kooperatiflerine ortak iken %3.7'si birliklereüyedir, buda bölgede örgütlenmenin söz konusu olmadığı gerçeğini ortayakoymaktadır. Abbas inciri üretiminin tarımsa",
+   "outlet": "Derim",
+   "date": "2017",
+   "url": "https://doi.org/10.16882/derim.2017.288005",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Aydın İli’nde Bulunan Bazı “Sarılop” İncir (Ficus carica L.) Bahçelerinin Besin Element İçeriklerinin Belirlenmesi",
+   "text": "Suptropik iklim meyveleri arasında yer alan incirin farklı rakım koşullarında yetiştiricilik başarısını belirleyen temel faktörlerden biri, toprak özellikleri ile bitki beslenme durumunun saptanmasına yönelik gerçekleştirilen toprak ve yaprak analizleridir. Bu çalışmada Aydın İli’nin farklı bölgelerinde bulunan “Sarılop” incir bahçelerinde toprak ve yaprak analizleri değerlendirilmiştir. Araştırma kapsamında, düşük (0–200 m), orta (200–500 m) ve yüksek (>500 m) olmak üzere 3 farklı rakım grubunda ve her grupta yer alan 3 üretici incir bahçesinden, 2 farklı derinlikten 3 tekerrürlü olarak toprak ve yaprak örnekleri alınmış; makro ve mikro besin elementleri analiz edilmiştir. Veriler, yörenin 60m, 315m ve 687m rakımlarında yetiştirilen incirlerde besin elementi alımı ve toprak verimliliği açısından farklılık olduğunu ortaya koymuştur. Toprak analizleri sonucunda, rakıma bağlı olarak özelli",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2025",
+   "url": "https://doi.org/10.24925/turjaf.v13is1.2521-2528.8222",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Atmosferik soğuk plazmanın yüksek ihracat kapasitesine sahip kuru incir ve kuru üzümdeki aflatoksinler ve okratoksin a üzerine etkisi",
+   "text": "Kuru incir ve kuru üzüm ihracatında lider konumda olan ülkemizde, hasat, kurutma, depolama sırasında oluşan mikotoksinler sebebiyle gıda güvenliği açısından sorun yaşanmakta ve tonlarca ürün imha edilerek hem ekonomik hem de prestij kaybı yaşanmaktadır. Bu kayıpların önlenebilmesi adına çözüm arayışı kamu kuruluşları ve özel sektörde devam etmektedir. Isıl olmayan atmosferik soğuk plazma, sahip olduğu düşük sıcaklık uygulaması ve maliyet avantajlarından dolayı gıdaların korunmasında önemli bir potansiyele sahip olmakla birlikte, bu yenilikçi tekniğin yapılacak çalışmalarla gıda güvenliği açısından incelenmesi ve ortaya konulması önem taşımaktadır. Tez kapsamında, ısıl işleme dayanmayan çalışma prensibi, ekonomik, hızlı ve çevre dostu avantajlarıyla yaşanan sorunların çözümüne katkı sağlayabilecek potansiyele sahip olan atmosferik soğuk plazma tekniği kuru üzüm ve kuru incire uygulanmıştı",
+   "outlet": "Manisa Celal Bayar University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7240407893",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "ELİF ŞAFAK’IN KAYIP AĞAÇLAR ADASI ROMANINDA POSTMODERN EKOLOJİYİ ÇÖZÜMLEMEK",
+   "text": "Ekoeleştiri, 1970’li yıllardan itibaren disiplinlerarası bir çevresel eleştiri hareketi olarak ortaya çıkmış ve çevre aktivizmi ile ilişkilendirilmiştir. Zamanla edebiyat alanında da doğa ile kurulan ilişkiler bağlamında önemli bir tartışma ekseni hâline gelen bu yaklaşım, özellikle ekolojik temaların edebî metinlerde nasıl temsil edildiğini incelemektedir. Elif Şafak’ın Kayıp Ağaçlar Adası adlı romanı, postmodern anlatı teknikleriyle kurgulanmış bir iklimkurgu (climate fiction) örneği olarak ekolojik meseleleri merkeze almaktadır. Bu çalışmada, öncelikle 1974’te meydana gelen iç çatışmanın Kıbrıs Adası’nda yalnızca insan toplulukları üzerindeki değil, diğer canlı türleri ve romanın anlatıcısı konumundaki İncir Ağacı üzerindeki etkileri analiz edilecektir. Ardından romanın başat karakterlerinden Defne’nin ölümüyle şekillenen ekolojik keder ve yas kavramları ele alınacaktır. Son olarak ya",
+   "outlet": "International Journal Of Turkish Literature Culture Education",
+   "date": "2025",
+   "url": "https://doi.org/10.7884/teke.1622191",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "ENFLASYONUN STRATEJİK MALİYET YÖNETİMİ YÖNTEMLERİNDEN KAİZEN MALİYETLEME ÜZERİNE ETKİSİ: KARŞILAŞTIRMALI BİR SENARYO ANALİZİ",
+   "text": "Bu çalışmada, sürekli iyileştirme felsefesine dayanan Kaizen maliyetleme yönteminin bir incir işletmesinde uygulanabilirliği incelenmiştir. Rekabetin yoğun olduğu piyasa koşullarında geleneksel maliyetleme yöntemlerinin yetersiz kalması, işletmeleri daha esnek ve katılımcı maliyet yönetim yaklaşımlarına yöneltmektedir. Bu kapsamda çalışmanın amacı, Kaizen maliyetleme yönteminin bir üretim işletmesinde uygulanabilirliğini ortaya koymak ve yöntemin işletmenin maliyet yapısı üzerindeki etkilerini değerlendirmektir. Çalışma kapsamında incir işletmesinin üretim süreçleri analiz edilmiş, maliyet unsurları belirlenmiş ve iyileştirme alanları tespit edilmiştir. Uygulama aşamasında iki farklı senaryo ele alınmış, enflasyon etkileri dikkate alınarak maliyet verileri düzeltilmiş ve daha gerçekçi sonuçlara ulaşılmıştır. Elde edilen bulgular, Kaizen maliyetleme yönteminin yalnızca bir maliyet kontrol",
+   "outlet": "Muhasebe ve Denetime Bakış",
+   "date": "2026",
+   "url": "https://doi.org/10.55322/mdbakis.1872867",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türk gıda sanayiinde kümelenme ve rekabetçilik: Bursa ili örneği",
+   "text": "Kümelenme, aynı iş kolunda faaliyet gösteren ve birbirleriyle ilişki içinde olan, ancak aynı zamanda rekabet eden çok sayıda işletmenin, bu işletmelere mal satan tedarikçilerin, hizmet sağlayıcıların ve ilgili kurumların (üniversiteler, meslek kuruluşları, iş koluyla ilgili standartları belirleyen ve denetleyen kuruluşlar vb.) belirli bir coğrafi bölgede yoğunlaşması sonucunda oluşan bir grup yapısını ifade etmektedir. Türkiye'nin dünyada kuru ve sofralık incir üreten ve ihraç eden en önemli ülke olması, sofralık incir ihracatımızın neredeyse tamamının 'Bursa Siyahı' çeşidi ile yapılması ve Bursa'nın ülkemizdeki sofralık incir üretiminin en önemli merkezi olması nedeniyle araştırma konusu belirlenmiş ve çalışma kapsamında 'Bursa Siyahı' çeşidi incir sektöründe kümelenme çalışmaları yapılmaya çalışılmıştır. Bu amaçla Bursa Siyah İncir sektörünün kümelenmeye uygun olduğu 'üç yıldız' analiz",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7239480598",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tarımsal Ürünlerin İhracat Fiyatlarının Tahminlenmesinde Yapay Sinir Ağlarının Kullanımı",
+   "text": "Amaç: Günümüzde üreticiler ve işlem hacimlerine karar verme gereksinimi duyan işletmeler iyi bir plan çerçevesinde kendilerine uygun ihtiyaçları ve çözümleri tahmin etme gereksinimi duymaktadırlar. Bu tahminleme sonucunda, üreticiler, fiyat dalgalanmalarına karşı ilerleyen dönem harcamalarının, üretim kapasitelerinin ve deseninin belirlenmesine, işletmeler ise fiyat ile ilgili karşılaşılabilecek sorunları öngörerek hareket etmeye imkan bulabileceklerdir. Bunun yanında bu tahminleme sonuçları uygun fiyat politikaların oluşturulmasına da referans olabilecektir. Tahminleme uzun zamandır lineer istatistiklerin çalışma alanı olmuştur. Zaman serileri tahminleri gibi geleneksel yaklaşımlarda, ARIMA gibi metotlar kullanılmaktadır. Gerçek hayattaki sistemler genellikle doğrusal olmadığı için doğrusal yöntemlerin kullanılması hatalı sonuçların elde edilmesine de neden olabilmektedir. Dünya kuru in",
+   "outlet": "Dokuz Eylül University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7241908149",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Meyve ve sebze üretiminde ortaya çıkan kayıplar üzerinde etkili olan faktörler: İzmir ili örneği",
+   "text": "Bu çalışmanın amacı, meyve ve sebze üretiminde ortaya çıkan kayıplar üzerinde etkili olan faktörlerin belirlenmesidir. Bu amaçla, İzmir ilinde üretim değeri açısından göreli öneme sahip meyvelerden üzüm, kiraz ve incir ile sebzelerden domates, hıyar ve biber araştırmanın ürün kapsamına seçilmiştir. Bu ürünlerin üreticileri ile yüz yüze 146 anket yapılmıştır. Üretim aşaması; hasat öncesi, hasat aşaması ve hasat sonrası olmak üzere ürünlerin satışına kadar olan çiftlik süreçlerini kapsamaktadır. Araştırmada, her aşamaya ilişkin kayıplar üzerinde etkili olan faktörler ayrı ayrı incelenmiş ve birlikte değerlendirilmiştir. Araştırma sonuçlarına göre, meyve ve sebzelerde ortaya çıkan kayıplar üzerinde etkili olan faktörler mevcut literatürle uyumludur. Mevsimsel faktörler, teknik bilgi eksikliği, soğuk muhafaza olanaklarının sağlanamaması ve ekonomik faktörler belli başlı kayıp nedenleridir. A",
+   "outlet": "Mediterranean Agricultural Sciences",
+   "date": "2020",
+   "url": "https://doi.org/10.29136/mediterranean.659011",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Latest Developments in Organic Agriculture in the World and Organic Product Marketing",
+   "text": "Özet Türkiye’de AB ülkelerinden gelen taleplerin doğrultusunda 1985’li yıllarda başlayan organik tarım faaliyetleri ve ticareti yıllar içinde ilerleme kaydederek daha önemli bir konuma gelmiş durumdadır. Dünya’da yaklaşık 190 ülkede organik tarım yapılmakta ve üretim alanları her geçen gün giderek artmaktadır. İlk yıllarda sadece kuru üzüm ve kuru incir gibi birkaç geleneksel ürünle başlayan organik tarım faaliyeti, günümüzde ise bitkisel ürünler, işlenmiş gıda ürünleri ve diğer organik ürünler olarak sınıflandırabileceğimiz 260’dan fazla ürüne sahip sektörel bir yapıya ulaşmıştır. Çalışmada, Dünya ve Türkiye’deki ticaret hacmi, organik ürünlerin pazarlanma yolları ve pazarlamada karşılaşılan sorunlar ile bu sorunlara karşı alınması gereken önlemlere ilişkin bilgilere yer verilmiştir. Türkiye’de, organik ürünler çoğunlukla dış pazara sunulmakta, bir kısmı doğrudan tüketilmekte, bir kısmı",
+   "outlet": "Kayseri University - Avesis",
+   "date": "2024",
+   "url": "https://openalex.org/W7132575475",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "HİPERSPEKTRAL GÖRÜNTÜLEME VE MAKİNE ÖĞRENMESİ TEKNİKLERİ İLE KÜFLÜ KURU İNCİRLERİN TAHRİBATSIZ OLARAK TESPİTİ",
+   "text": "Günümüzde gıda kaynaklı hastalıklar, genellikle patojenik mikroorganizmalar veya kanserojen toksinler içeren gıda ürünlerinin tüketilmesinden kaynaklanmaktadır. Yüksek toksik bileşenler grubunda yer alan aflatoksinler, incir, mısır, kırmızıbiber ve fındık gibi tarımsal gıda ürünlerinin büyük bir çoğunluğunda bulunan kanserojen bileşenlerdir. Gıda ürünlerindeki aflatoksin bulaşığının tespiti için yaygın olarak uzman analizi veya mikrobiyolojik yöntemler kullanılmaktadır. Mikrobiyolojik analizler, tahribatlı ve zaman alıcı süreçler içermekte olup oldukça maliyetlidir. Uzman analizi yaklaşımında aflatoksinli örneklerin Ultraviyole (UV) ışık altında göstermiş oldukları parlak yeşilimsi-sarı ışımadan (BGYF) yararlanılmaktadır. Ancak bu yaklaşım büyük oranda uzman tecrübesine bağlı öznel bir analiz olmakla birlikte, UV aydınlatma insan sağlığını tehdit etmektedir. Bu nedenle, gıda güvenliği pr",
+   "outlet": "Süleyman Demirel Üniversitesi - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7240747737",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’de Organik Bitkisel Ürün İhracatı ve Bölgesel Fırsatlar: Akdeniz ve Ege Bölgeleri Üzerine Bir Değerlendirme",
+   "text": "Bu çalışma, Türkiye’de organik bitkisel ürün ihracatının ekonomik katkılarını ve Ege ile Akdeniz bölgeleri özelinde ortaya çıkan bölgesel fırsatları değerlendirmektedir. Organik tarım; çevresel sürdürülebilirlik, gıda güvenliği, kırsal kalkınma ve uluslararası ticarette katma değer üretimi bakımından giderek daha fazla önem kazanan bir üretim modeli hâline gelmiştir. Bu çerçevede çalışma, organik bitkisel ürün ihracatını yalnızca dış ticaret faaliyeti olarak değil, aynı zamanda bölgesel kalkınmayı destekleyen stratejik bir ekonomik alan olarak ele almaktadır. Çalışmada öncelikle organik ürün kavramı, sertifikasyon, ambalajlama, etiketleme, taşıma ve depolama süreçleri özetlenmekte; ardından dünyada ve Türkiye’de organik tarım üretimi ile organik ürün pazarının gelişimi incelenmektedir. Türkiye açısından organik bitkisel ürün ihracatı, döviz geliri yaratma, tarımsal üretimde kalite standa",
+   "outlet": "Özgür Yayınları eBooks",
+   "date": "2026",
+   "url": "https://doi.org/10.58830/ozgur.pub1347.c5430",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Seljuk architecture in representation and use:from the late Ottoman Empire to the early Turkish Republic",
+   "text": "Bu çalışmanın amacı, Selçuklu mimarisinin söylemsel gelişiminin biçimlendirici yıllarını, söz konusu yılların Geç Osmanlı İmparatorluğu'ndan erken Cumhuriyet Dönemine geçiş sürecinde akademik ve popüler söylemin bir konusu olarak ortaya çıkışını dikkate almak suretiyle yeniden araştırmaktır. Bu ortaya çıkışın, 20. yüzyılın ilk on yıllarında yürütülen ve büyük ölçüde entelektüelleştirilmiş 'tarihyazımı savaşları'ndan kaynaklanan salt bir metinsel olgu olarak temsil edilmesinin ötesinde bir değerlendirmeye tabi tutulması gerektiği kanaatindeki bu tez, 19. yüzyıldan 20. yüzyılın ilk yarısına kadar geçen süreç içerisinde \"Anadolu Selçuklu mimarisi\" ile görsel, metinsel ve maddi düzlemde tesis edilmiş ilişkilerin izini sürerek bunları incelerken daha uzun bir tarihsel bakış açısından faydalanmaktadır. Bahsedilen dönemde 'Selçuklu mimarisi' başlığı altında değerlendirilen yapıla",
+   "outlet": "Middle East Technical University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7110505385",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yerel ekonomik kalkınmada coğrafi işaretler: Güney ege (Tr32) örneği",
+   "text": "Bu çalışma, son yıllarda Türkiye’de giderek daha fazla önem kazanan coğrafi işaretlerin yerel ekonomik kalkınmadaki rolünü Güney Ege Bölgesi (Aydın, Muğla, Denizli) örneği üzerinden incelemektedir. Araştırmanın temel amacı, bölgedeki coğrafi işaretli ürünlerin yerel yönetimler tarafından ne ölçüde sahiplenildiğini ortaya koymak, tescil süreçlerine hangi kurumların öncülük ettiğini belirlemek ve coğrafi işaretlerin sosyo-ekonomik gelişmeye katkı potansiyelini değerlendirmektir. Bu kapsamda çalışma, hem Türkiye’deki yasal–kurumsal yapıyı hem de uluslararası iyi uygulamaları karşılaştırmalı biçimde ele alarak literatürde eksik olan kamu yönetimi ve yerel yönetimler boyutuna odaklanmaktadır. Coğrafi işaretler, ürünün ait olduğu bölgeyle kurduğu güçlü bağ sayesinde kaliteyi garanti eden, kültürel mirası koruyan ve yerel üreticilerin rekabet gücünü artıran önemli araçlardır. Çalışmada ayrıca c",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2025",
+   "url": "https://doi.org/10.5281/zenodo.18006976",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’de Organik Bitkisel Üretim Verileri ve Değerlendirilmesi",
+   "text": "Organik tarim, dogal kaynaklarin asiri tuketimi, girdilerin yogun kullanimi sonucu olusan tehditleri ortadan kaldirmak icin uygulamaya baslanan bir tarimsal uretim seklidir. Calismada; Bitkisel Uretim Genel Mudurlugunun verilerinden yararlanilarak organik tarimin Turkiye genelindeki , urun sayisi, uretim alani ve miktari, organik uretimde yapilan desteklemeler, sertifikasyon kuruluslari, ihracat, ithalat urunleri ve organik pazarlarin durumu incelenmistir. Organik uretimde 2002 yilinda 150 olan urun sayisi, 2016 yilinda 225’e cikmistir. 2002 yilinda 12,428 uretici organik tarim yaparken 2016 yilinda bu rakam 45,991 olmustur. Turkiye 2002 yilinda 89,827 ha alanda, 310,125 ton uretim miktarina sahipken 2016 yilinda 379,042 ha alanda 1,627,106 ton uretim miktarina ulasmistir. 2017 yilinda organik olarak uretilen meyve sebze dekara 100 TL, ekonomik degeri olan tarla bitkileri dekara 30 TL ol",
+   "outlet": "Kocaeli Üniversitesi - AVESİS",
+   "date": "2018",
+   "url": "https://openalex.org/W2944834026",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Aptitud agronómica y calidad del higo seco de la variedad calabacita cultivada en espaldera.",
+   "text": "Presentación de poster en XVIII Congreso Nacional de Ciencias Hortícolashttps://sech-vlc2025.webs.upv.es/Resumen:En los últimos años, la producción de higo seco ha evolucionado con la incorporación de importantes innovaciones, motivadas por el interés de los agricultores en optimizar tanto la productividad como la calidad final del producto. Aunque la higuera (Ficus carica L.) se ha cultivado tradicionalmente en secano y con marcos amplios, el establecimiento de plantaciones intensivas en regadío es cada vez más frecuente. En cuanto al sistema de formación, las mejoras han sido limitadas, predominando el sistema en vaso y, en menor medida, el cultivo en seto. En este contexto, en el Centro de Investigaciones Científicas y Tecnológicas de Extremadura (CICYTEX) se estableció en 2019 un ensayo con la variedad Calabacita en un sistema superintensivo (3 x 2,5 m), formada en espaldera y con ma",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2025",
+   "url": "https://doi.org/10.5281/zenodo.18982003",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Datos de calidad de higos secos recolectados mediante sistema de aspiración con diferentes proporciones de frutos de alta humedad",
+   "text": "INFORMACIÓN GENERAL------------------- 1. Título del conjunto de datos:Datos de calidad de higos secos recolectados mediante sistema de aspiración con diferentes proporciones de frutos de alta humedad 2. Autoría: Nombre: Antonio Jesús Galán JiménezInstitución: CICYTEXCorreo electrónico: antoniojesus.galan@juntaex.esORCID: 0000-0001-6337-3195 Contribuciones: redacción del borrador original, metodología, curación de datos Nombre: Mª Guadalupe Domínguez YagüeInstitución: CICYTEXCorreo electrónico: maria.dominguezy@juntaex.esORCID: 0000-0001-6675-9165Contribuciones: supervisión, revisión y edición Nombre: Carlos Moraga LozanoInstitución: CICYTEXCorreo electrónico: carlos.moraga@juntaex.esORCID: 0000-0003-1024-0529Contribuciones: conceptualización, supervisión, revisión y edición Nombre: Mª Engracia Guerra VeloInstitución: CICYTEXCorreo electrónico: engracia.guerra@gmail.comORCID: 0000-0002-2",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2026",
+   "url": "https://doi.org/10.5281/zenodo.19200823",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Datos de aplicación precosecha de ácido oxálico a higos frescos 'Calabacita': efectos sobre el perfil fisicoquímico y antioxidante durante el almacenamiento en frío.",
+   "text": "INFORMACIÓN GENERAL------------------- 1. Título del conjunto de datos:Aplicación precosecha de ácido oxálico a higos frescos ‘Calabacita’: efectos sobre el perfil fisicoquímico y antioxidante durante el almacenamiento en frío. 2. Autoría: Nombre: Carlos Moraga LozanoInstitución: CICYTEXCorreo electrónico: carlos.moraga@juntaex.esORCID: 0000-0003-1024-0529Contribuciones: redacción del borrador original, metodología, curación de datos Nombre: Ana María Fernández LeónInstitución: CICYTEXCorreo electrónico: anamaria.fernandezl@juntaex.esORCID: 0000-0003-3662-7051Contribuciones: conceptualización, supervisión, revisión y edición Nombre: Alicia Rodríguez JiménezInstitución: UNEXCorreo electrónico: aliciarj@unex.esORCID: 0000-0003-0683-7488Contribuciones: conceptualización, supervisión, revisión y edición Nombre: Mónica Palomino VascoInstitución: CICYTEXCorreo electrónico: monica.palomino@junt",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2026",
+   "url": "https://doi.org/10.5281/zenodo.19203084",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Optimal Handling and Postharvest Strategies to Reduce Losses of ‘Cuello Dama Negro’ Dark Figs (Ficus Carica L.)",
+   "text": "The optimal postharvest handling to reduce postharvest decay and maintain quality of ‘Cuello Dama Negro’ fresh dark figs grown in Spain is been studied. Different storage temperatures (0ºC and 4ºC), relative humidity (RH, 75% to 95%) and cooling strategies (delayed and intermittent cooling) were tested. Moreover, different postharvest strategies such as 1-MCP (10 ppm), two different passive modified atmosphere packaging (Xtend® and LifePack MAP), and SO2 generating pads (UVASYS, Grapetek (Pty) Ltd.), were also tested. Storage at 0ºC, 95% RH together with MAP effectively decreased postharvest rots and therefore increased the market life of ‘Cuello Dama Negro’ fresh figs, without altering the fruit quality nor the consumer liking degree. No improvement on the shelf life of the fruit was observed with the application of 1-MCP. The use of SO2 generating pads reduced the decay but detrimental",
+   "outlet": "International Journal of Fruit Science",
+   "date": "2020",
+   "url": "https://doi.org/10.1080/15538362.2020.1737303",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Fig",
+   "text": "",
+   "outlet": "Elsevier eBooks",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/b978-0-443-29137-1.00009-8",
+   "countries": [
+    "IL",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Author Correction: A genomic mutational constraint map using variation in 76,156 human genomes",
+   "text": "",
+   "outlet": "Nature",
+   "date": "2024",
+   "url": "https://doi.org/10.1038/s41586-024-07050-7",
+   "countries": [
+    "AU",
+    "CA",
+    "DE",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "HK",
+    "IL",
+    "IT",
+    "JP",
+    "MX",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "(Science for Solving Society’s Problems Challenge Grant Winner) Powerpad: Evaluation of Redox Chemistries for Disposable Power Sources",
+   "text": "During the Electrochemical Energy and Water Summit, held during the ECS Fall 2014 Meeting in Cancun, Mexico, we proposed the idea for the PowerPAD, a concept for an eco-friendly, biodegradable paper-based redox power source for water monitoring in low resource settings and the idea was awarded funding in the Science for Solving Society’s Problems Challenge. The concept leverages recent advances in microfluidic co-laminar flow cells with flow-through porous electrodes [1] and paper-based fuel cell structures [2], as shown in Fig. 1. In electrochemical energy conversion systems, various organic materials are used as fuel in electrochemical power sources such as direct methanol fuel cells or direct formic acid fuel cells. However, oxidation/reduction reactions involving these fuels often require precious metal catalysts such as platinum or palladium [2-3] as well as complex ion-conducting p",
+   "outlet": "ECS Meeting Abstracts",
+   "date": "2016",
+   "url": "https://doi.org/10.1149/ma2016-01/1/80",
+   "countries": [
+    "CA",
+    "ES",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Solved Problems",
+   "text": "",
+   "outlet": "Lecture notes in electrical engineering",
+   "date": "2024",
+   "url": "https://doi.org/10.1007/978-3-031-74909-4_2",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Riemann Problem",
+   "text": "",
+   "outlet": "Springer eBooks",
+   "date": "2019",
+   "url": "https://doi.org/10.1007/978-3-030-13073-2_8",
+   "countries": [
+    "CH",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "World Fig Production and Trade",
+   "text": "This chapter collates the available information on the current global fresh- and dried-fig production and trade to inform for the future. Similarly, to serve this aim, the chapter also discusses the major historical shifts in fig trade routes linked to problems faced in production.",
+   "outlet": "CABI eBooks",
+   "date": "2022",
+   "url": "https://doi.org/10.1079/9781789242492.0027",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Postharvest logistics performance of fresh fig varieties in Turkey",
+   "text": "",
+   "outlet": "Scientia Horticulturae",
+   "date": "2019",
+   "url": "https://doi.org/10.1016/j.scienta.2019.108769",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "(Science for Solving Society’s Problems Challenge Grant Winner) Powerpad: Non-Toxic Capillary-Based Flow Battery for Single Use Applications",
+   "text": "During the Electrochemical Energy and Water Summit, held at the ECS Fall 2014 Meeting in Cancun, Mexico, we proposed the idea for the PowerPAD, a concept for an eco-friendly, biodegradable paper-based redox power source for water monitoring in low resource settings and the idea was awarded funding in the Science for Solving Society’s Problems Challenge. The concept leverages recent advances in capillary-based paper fuel cells1 and microfluidic co-laminar flow cells with flow-through porous electrodes2, as shown in Fig. 1. In this work we present a flow battery made on cellulose and carbon materials which is completely safe and non-toxic, yet inexpensive. The power in this device is generated by flowing organic redox pairs through porous electrodes. The organic redox substances are stored in the paper device and they start flowing upon the addition of any available liquid, such as wastewa",
+   "outlet": "ECS Meeting Abstracts",
+   "date": "2016",
+   "url": "https://doi.org/10.1149/ma2016-01/5/473",
+   "countries": [
+    "CA",
+    "ES",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "New Approaches in Fig Preservation: Use of Melatonin to Maintain Postharvest Quality of Fig (Ficus Carica L.) Fruit During Cold Storage",
+   "text": "",
+   "outlet": "Erwerbs-Obstbau",
+   "date": "2023",
+   "url": "https://doi.org/10.1007/s10341-023-00958-w",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Latitudinal constraints in responsiveness of plants to arbuscular mycorrhiza: the ‘sun‐worshipper’ hypothesis",
+   "text": "Most terrestrial plants depend strongly on associations with arbuscular mycorrhizal (AM) fungi (Subphylum: Glomeromycotina) to establish and survive (van der Heijden et al., 1998; Bever, 2002; Klironomos et al., 2011; Veresoglou et al., 2017), and have evolved a nutritional mutualism. In this mutualism, the plant provides carbon to the fungus, usually subject to the availability of light (Hayman, 1974; Heinemeyer et al., 2003; Shi et al., 2014; Konvalinkova & Jansa, 2016), and the fungus provides the plant with mineral nutrients acquired from soil. Because of light constraints, it is expected that latitude exerts a strong influence on reciprocal exchange of resources between mycorrhizal plants and fungi, and this could have consequences on the responsiveness of plants to mycorrhizal fungi. Latitude induces changes in the amount of solar energy and the timing when this is made available t",
+   "outlet": "New Phytologist",
+   "date": "2019",
+   "url": "https://doi.org/10.1111/nph.15918",
+   "countries": [
+    "CN",
+    "DE",
+    "ES",
+    "GB",
+    "GR"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Eruptive style on Mercury, constraints from spectral analysis",
+   "text": "Introduction The explosive volcanism of a planet is a key process for understanding its thermal and geochemical evolution and for assessing its volatile budget over time. The MESSENGER (MErcury’s Surface, Space ENvironment GEochemistry and Ranging) spacecraft highlighted products of Mercury's explosive activity. Pit landforms are interpreted to be endogenic pyroclastic vents on the basis of their irregular and often elongated morphology and their lack of raised rim [1]. These endogenic pits are often surrounded by high albedo deposits with diffuse borders, named faculae. They are interpreted as pyroclastic deposits formed by the fragmentation and ejection of magma particles from the central volcanic vent. Faculae exhibit redder spectral slope and stronger downturn of reflectance in the ultraviolet (UV) than their background terrains [2]. Here, we present a detailed spectral analysis of 2",
+   "outlet": "",
+   "date": "2024",
+   "url": "https://doi.org/10.5194/epsc2021-592",
+   "countries": [
+    "ES",
+    "FR"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Modeling a green inventory routing problem for perishable products with horizontal collaboration",
+   "text": "",
+   "outlet": "Computers & Operations Research",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.cor.2016.02.003",
+   "countries": [
+    "NL",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of different drying systems as an alternative to sun drying for figs (Ficus carica L)",
+   "text": "",
+   "outlet": "Innovative Food Science & Emerging Technologies",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.ifset.2016.06.006",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Challenges for FAIR Digital Object Assessment",
+   "text": "A Digital Object (DO) \"is a sequence of bits, incorporating a work or portion of a work or other information in which a party has rights or interests, or in which there is value\". DOs should have persistent identifiers, meta-data and be readable by both humans and machines. A FAIR Digital Object is a DO able to interact with automated data processing systems (De Smedt et al. 2020) while following the FAIR (Findable, Accessible, Interoperable and Reusable principles) principles (Wilkinson et al. 2016). Although FAIR was originally targeted towards data artifacts, new initiatives have emerged to adapt other research digital resources such as software (Katz et al. 2021) (Lamprecht et al. 2020), ontologies (Poveda-Villalón et al. 2020), virtual research environments and even DOs (Collins et al. 2018). In this paper, we describe the challenges when assessing the level of compliance of a DO wi",
+   "outlet": "Research Ideas and Outcomes",
+   "date": "2022",
+   "url": "https://doi.org/10.3897/rio.8.e95943",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Author Correction: Feasibility of peak temperature targets in light of institutional constraints",
+   "text": "In the version of the article initially published, there was a typographical error in the main text and an error in Extended Data Fig. 1. The sentence comparing the social cost of carbon estimates had lacked the lower end of the range of values, and the figure showed means instead of medians of those social cost of carbon estimates, as well as data from an earlier version of ref. 43. The errors have been corrected in the HTML and PDF versions of the article.",
+   "outlet": "Nature Climate Change",
+   "date": "2024",
+   "url": "https://doi.org/10.1038/s41558-024-02132-w",
+   "countries": [
+    "AE",
+    "AT",
+    "BR",
+    "DE",
+    "ES",
+    "FR",
+    "GB",
+    "IT",
+    "JP",
+    "NL",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Classification of black mold contaminated figs by hyperspectral imaging",
+   "text": "With increased demands and expectations for food quality, the agricultural industry has to provide non-destructive, safe, fast and reliable methods to meet these challenges. Thus, in recent years, hyperspectral imaging systems have gained increasing importance for food quality assessment in various applications including poultry, meat, vegetables and fruits. We propose such a system for automated evaluation of dried figs. Dried figs, which are economically important for rural development, are easily affected by black mold during their process. Traditional way to detect the black mold contaminated figs, which depends on human inspection, is labour expensive, time consuming and it carries the risks of transmitting the molds to the sound figs. Our proposed system based on hyperspectral image analysis eliminates these disadvantages and provides effective discrimination of the black-mold cont",
+   "outlet": "IEEE International Symposium on Signal Processing and Information Technology (ISSPIT)",
+   "date": "2015",
+   "url": "https://doi.org/10.1109/isspit.2015.7394332",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Inovative Practices To The Sector Of Dried Fig In Turkey",
+   "text": "One of the Turkey's European Union accession process main policy areas in need of harmonization is seen in the agriculture. The problems experienced in the trade, it may be able to offer solutions for the elimination of deficiencies in infrastructure and on the other obstacles. One of the steps to be taken in this regard is the ability to get the GLOBALGAP certification cooperating with the ITU for the producers oriented manufacturing overseas markets, especially in our country. In this study, the biotechnical fighting method within the scope of good agricultural practices (pheromone bars) contributions on innovation, the contribution of the use of international trade effects of good agricultural practices, the role of good agricultural practices of international organizations, the application of our country in compliance with the EU, the adaptation stage for good agricultural practices ",
+   "outlet": "Academic Perspective Procedia",
+   "date": "2020",
+   "url": "https://doi.org/10.33793/acperpro.03.01.8",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Genomics' big data problem",
+   "text": "Topic Descrip<on Solu<ons Correla<on vs Causa<on Correla1ons do not allow making predic1ons. Theories. Sampling Bias Non--random samples. i. \"N = All\". ii. Understanding what we ask. Mul<ple comparisons Signal:noise tends to zero (6). Transparency. Theory forma<on Correla1on--causa1on itera1ve model (Fig. 4). Tools for theory developing (6). Visualiza<on Bias False paJerns appear. Modelling (6). Ethical Issues Topic Descrip<on Solu<ons Data Withholding Secrecy (Fig. 5) (9). i. Publica1on embargoes. ii. Coopera1ve. Security concerns Cloud Compu1ng perceived as insecure. Change of prac1ce.",
+   "outlet": "Dipòsit Digital de Documents de la UAB (Universitat Autònoma de Barcelona)",
+   "date": "2015",
+   "url": "https://openalex.org/W2220803081",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Use of efficient drying methods to improve the safety and quality of dried fig",
+   "text": "This study aimed to evaluate the influence of preselect artificial drying systems for figs on the safety and sensory quality of this product throughout shelf-life. Fresh figs were dried by different artificial methods and compared to traditional sun drying as the control. The microbial counts were monitored after drying and throughout storage. The fungal population was isolated and identified, and their capacity to produce mycotoxins was evaluated. Quality parameters such as moisture, weight loss, firmness, total soluble solids, titratable acidity, and sensory quality were also assessed monthly. Ultrasound treatment combined with an osmotic solution presented the lowest microbial counts, in contrast with the traditional dried. No relevant differences were found in fungal species between drying systems, being strains of the genus Penicillium the primary mycotoxin producers (penicillic aci",
+   "outlet": "Journal of Food Processing and Preservation",
+   "date": "2018",
+   "url": "https://doi.org/10.1111/jfpp.13853",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Biodiversity of Ecological Interactions: Challenges for recording and documenting the Web of Life",
+   "text": "Biodiversity is more than a collection of individual species. It is the combination of biological entities and processes supporting life on Earth: no single species persists without interacting with other species. A full account of biodiversity on Earth needs to document the essential ecological interactions that support Earth’s system through their functional outcomes. Quantifying biodiversity’s interactome (the whole suite of interactions among biotic organisms) is challenging not just because of the daunting task of describing ecosystem complexity, it’s also limited by the need to define and establish a proper grammar to record and catalog species interactions. Actually, a record of a pairwise interaction between two species can be identified as a \"tetranomial species\", with just a concatenation of the two Latin binomials. Thus sampling interactions requires solving exactly the same c",
+   "outlet": "Biodiversity Information Science and Standards",
+   "date": "2021",
+   "url": "https://doi.org/10.3897/biss.5.75564",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Yeasts isolated from figs (Ficus carica L.) as biocontrol agents of postharvest fruit diseases",
+   "text": "",
+   "outlet": "Food Microbiology",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.fm.2016.01.003",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "postharvest_storage",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher",
+    "media"
+   ],
+   "sources": [
+    "S8",
+    "S54",
+    "S61",
+    "S85"
+   ],
+   "tr": {
+    "title": "Kuru incirde kurutma hataları, küf ve mikotoksin tespiti kısıtları",
+    "statement": "Kuru incirde hasat, kurutma ve depolama süreçlerindeki hatalar siyah küf oluşumuna ve kanserojen aflatoksin ile okratoksin A bulaşısına yol açmaktadır. Bu durum tonlarca ürünün imhasına neden olmaktadır. Mevcut UV ışık altında elle inceleme yöntemi insan sağlığına zararlı, emek-yoğun ve öznelken, mikrobiyolojik testler tahribatlı ve pahalıdır.",
+    "existing": "UV ışığı altında karanlık oda tasnifi, mikrobiyolojik analizler, deneysel atmosferik soğuk plazma ve hiperspektral görüntüleme sistemleri.",
+    "shortcoming": "UV denetimi özneldir ve operatör sağlığını tehdit eder; mikrobiyolojik analizler tahribatlı ve yavaştır.",
+    "doubt": "",
+    "impact": "Aflatoksin ve mikotoksin nedeniyle tonlarca ürün imha edilmekte ve ihracat pazarlarında ret riski doğmaktadır."
+   },
+   "en": {
+    "title": "Drying errors, mold, and mycotoxin contamination with inspection limitations in dried figs",
+    "statement": "Errors during harvesting, drying, and storage of dried figs lead to black mold and carcinogenic aflatoxin and ochratoxin A contamination, causing the destruction of tons of product. Traditional visual inspection under UV light is subjective, labor-intensive, and poses health hazards to sorters, while microbiological lab testing is destructive and expensive.",
+    "existing": "Manual inspection under UV light, destructive microbiological assays, experimental atmospheric cold plasma, and hyperspectral imaging.",
+    "shortcoming": "UV sorting is subjective and poses operator health risks; microbiological methods are destructive, costly, and time-consuming.",
+    "doubt": "",
+    "impact": "Tons of contaminated fruit are discarded annually, resulting in substantial export rejections."
+   },
+   "strength": "strong",
+   "id": "c28-P1"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer"
+   ],
+   "sources": [
+    "S2",
+    "S5",
+    "S6",
+    "S10",
+    "S16",
+    "S17",
+    "S27"
+   ],
+   "tr": {
+    "title": "Artan maliyetlere karşın düşen alım fiyatları ve aracı makası",
+    "statement": "Aydın, Bursa ve Germencik'te incir üreticileri artan girdi maliyetlerine karşın alım fiyatlarının çökmesinden şikayetçidir. Germencik'te geçen sezon 200 TL'ye satılan ürünün fiyatı 100 TL'ye gerilemiş, tarlada 150 TL olan incir pazarda 350 TL'ye çıkarken üretici kantar kapanmaları ve TARİŞ'in açıkladığı alım fiyatlarıyla maliyetin altında ezilmiştir.",
+    "existing": "TARİŞ ve kooperatif alımları, yerel kantarlar.",
+    "shortcoming": "Kantarların kapanması, açıklanan alım fiyatlarının yükselen maliyetleri karşılamaması ve üretici-tüketici arasındaki yüksek fiyat farkı.",
+    "doubt": "",
+    "impact": "Fiyatlar 200 TL'den 100 TL'ye gerilemiştir; tarla ile pazar arasında 150 TL'ye 350 TL fark bulunmaktadır."
+   },
+   "en": {
+    "title": "Plummeting purchase prices against soaring costs and intermediary markups",
+    "statement": "Fig producers in Aydın, Bursa, and Germencik suffer from collapsing purchase prices despite soaring input costs. In Germencik, prices dropped from 200 TL to 100 TL compared to the previous season, while produce sold at 150 TL in the field reaches 350 TL at retail markets, leaving growers operating below cost amid closed weighing stations and dissatisfaction with TARİŞ prices.",
+    "existing": "Cooperative (TARİŞ) purchases and municipal/local weighing stations.",
+    "shortcoming": "Weighing stations closing down, cooperative baseline prices failing to cover costs, and wide price gaps between farmgate and retail.",
+    "doubt": "",
+    "impact": "Prices fell from 200 TL to 100 TL; a large disparity exists between 150 TL at field and 350 TL at retail."
+   },
+   "strength": "medium",
+   "id": "c28-P2"
+  },
+  {
+   "category": "labour",
+   "machine": true,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S31",
+    "S38"
+   ],
+   "tr": {
+    "title": "Kuşak yenilenmesi ve işgücü eksikliği nedeniyle kuru incirlerin yerde çürümesi",
+    "statement": "İspanya'nın Ávila bölgesinde 'Higo de Gredos' üretiminde genç neslin tarıma girmemesi (relevo generacional) nedeniyle olgunlaşan kuru incirler toplanamamakta ve ağaç altlarında yerde kalıp ziyan olmaktadır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Gredos bölgesinde tescilli 60 üreticiyi ve toplanmayıp yerde kalan kuru incir rekoltesini etkilemektedir."
+   },
+   "en": {
+    "title": "Dried figs left unharvested on the ground due to lack of generational renewal",
+    "statement": "In the Ávila region of Spain, the lack of generational renewal in 'Higo de Gredos' production leaves mature dried figs uncollected on the orchard floor, resulting in post-maturity crop abandonment.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Affects 60 certified growers in the Gredos area and causes substantial unharvested ground losses."
+   },
+   "strength": "medium",
+   "id": "c28-P3"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S20",
+    "S32"
+   ],
+   "tr": {
+    "title": "İncir bahçelerinde kemirgen ve yaban kuşu zararı",
+    "statement": "Ege Bölgesi'nde tarla fareleri incir ve zeytin ağaçlarına kök ve gövde düzeyinde zarar verirken, İspanya İbiza'da aşırı sıcaklar nedeniyle erken olgunlaşan incirler tahtalı güvercinlerin (torcaces) yoğun saldırısına maruz kalarak meyve hasarına uğramaktadır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": ""
+   },
+   "en": {
+    "title": "Rodent and avian pest damage in fig orchards",
+    "statement": "In the Aegean region of Turkey, field mice cause physical damage to fig and olive trees, while in Ibiza, Spain, early-maturing figs are subject to heavy attacks by wood pigeons (torcaces), damaging ripening fruits.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": ""
+   },
+   "strength": "medium",
+   "id": "c28-P4"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S69"
+   ],
+   "tr": {
+    "title": "Taze incirde hızlı hasat sonrası bozulma ve koruyucu uygulamaların yetersizliği",
+    "statement": "İspanya'da taze 'Cuello Dama Negro' incirlerinde hasat sonrası çürüme pazar ömrünü ciddi şekilde sınırlamaktadır. 1-MCP uygulaması raf ömrünü uzatmazken, çürümeyi azaltmak için kullanılan SO2 (kükürt dioksit) yayan pedler meyvede zararlı doku hasarlarına yol açmaktadır.",
+    "existing": "0°C ve %95 bağıl nemde soğuk muhafaza, modifiye atmosfer paketleme (MAP), 1-MCP ve SO2 yayan pedler.",
+    "shortcoming": "1-MCP muamelesi raf ömrüne hiçbir katkı sağlamamakta; SO2 pedleri ise çürümeyi azaltsa bile meyve dokusuna zarar vermektedir.",
+    "doubt": "1-MCP gibi standart hasat sonrası kimyasal uygulamaların incirde raf ömrünü uzatmada etkisiz kaldığı belirlenmiştir.",
+    "impact": ""
+   },
+   "en": {
+    "title": "Rapid postharvest decay of fresh figs and limitations of preservation treatments",
+    "statement": "In Spain, rapid postharvest fungal decay severely restricts the market life of fresh 'Cuello Dama Negro' figs. Experimental 1-MCP treatments yield no extension in shelf life, while SO2-generating pads, although reducing decay, cause detrimental damage to the fruit.",
+    "existing": "Cold storage at 0°C and 95% RH, modified atmosphere packaging (MAP), 1-MCP, and SO2-generating pads.",
+    "shortcoming": "1-MCP does not improve shelf life; SO2 pads cause adverse visual and physiological damage to the fruit.",
+    "doubt": "Standard postharvest gaseous treatments such as 1-MCP prove ineffective for extending fig storage viability.",
+    "impact": ""
+   },
+   "strength": "weak",
+   "id": "c28-P5"
+  },
+  {
+   "category": "quality_safety",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S50"
+   ],
+   "tr": {
+    "title": "Fidan aşamasında ismine doğruluk tespiti zorluğu ve 3-4 yıllık verim kaybı",
+    "statement": "İncir bahçesi tesisinde fidanların ismine doğru olmaması ve yapraktan ayırt edilmesindeki zorluklar, yanlış fidan dikimine yol açmaktadır. Üreticiler çeşidin yanlış olduğunu ancak 3-4 yıllık verim bekleme sürecinin ardından fark edebilmekte ve ağır ekonomik kayba uğramaktadır.",
+    "existing": "YOLOv11 tabanlı derin öğrenme ile fidan yaprağı görüntülerinden çeşit tahmini.",
+    "shortcoming": "Model araştırması aşamasındadır, fidanlıklarda standartlaşmış saha entegrasyonu henüz yaygınlaşmamıştır.",
+    "doubt": "",
+    "impact": "Yanlış çeşit dikimi üreticiye 3-4 yıllık tam verim bekleme süresi boyunca ekonomik kayba mal olmaktadır."
+   },
+   "en": {
+    "title": "Difficulty in seedling trueness-to-type identification causing 3-4 years of economic loss",
+    "statement": "The inability to reliably verify varietal identity of fig saplings at the nursery stage leads to erroneous orchard establishment. Growers only discover variety mismatches after 3 to 4 years of non-bearing growth, incurring severe long-term financial losses.",
+    "existing": "Leaf-image variety classification using YOLOv11 deep learning models.",
+    "shortcoming": "Currently limited to research prototypes without widespread operational deployment in commercial nurseries.",
+    "doubt": "",
+    "impact": "Wrong cultivar planting inflicts 3 to 4 years of unrecoverable waiting costs on growers."
+   },
+   "strength": "weak",
+   "id": "c28-P6"
+  }
+ ],
+ "rejected": [
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S13",
+    "S29",
+    "S39"
+   ],
+   "tr": {
+    "title": "Aşırı sıcak dalgaları ve zamansız yaz yağışlarının yol açtığı rekolte kaybı",
+    "statement": "İklim dalgalanmaları taze ve sofralık incir rekoltesini çökertmektedir. Antalya'da yaz yağmurları ve iklim şartları nedeniyle bir üreticinin 2024'te 15 ton olan Bursa siyahı rekoltesi 1 tona düşmüştür. İspanya Extremadura'da yüksek sıcaklıklar hasadı erkene çekerken, Ávila bölgesinde aşırı sıcaklar sezonu vurmuş ve üreticiler hasadın yarısını kaybetmiştir.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Antalya'da bir üreticide 15 tondan 1 tona gerileme; İspanya Ávila'da hasadın %50'sinin (yarısının) kaybı."
+   },
+   "en": {
+    "title": "Severe harvest losses due to heatwaves and untimely summer rainfall",
+    "statement": "Climatic anomalies are causing severe crop failures in fresh and table fig production. In Antalya, summer rains and weather conditions reduced a grower's Bursa black fig harvest from 15 tons in 2024 to just 1 ton. In Spain, high temperatures forced early harvesting in Extremadura, while extreme heat in Ávila severely damaged the crop, resulting in the loss of half the harvest.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Yield collapse from 15 tons to 1 ton for a grower in Antalya; 50% harvest loss reported by farmers in Ávila, Spain."
+   },
+   "issues": [
+    {
+     "kind": "unsourced_number",
+     "detail": [
+      "50"
+     ]
+    }
+   ]
+  }
+ ],
+ "not_found": {
+  "tr": "Mersin'deki dikenli incir hasadında yaşanan mekanizasyon güçlüklerine ve Ege'de incir kurutma kereveti/tüneli maliyetlerine dair detaylı veriler kaynaklarda bulunamadı.",
+  "en": "Detailed operational data on prickly pear mechanization constraints in Mersin and specific costs of drying tunnels or racks in the Aegean were not found in the sources."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T12:29:58+00:00",
+ "generated": "2026-12-07T22:16:39+00:00",
  "order": [
   "c40",
   "c43",
@@ -52,6 +52,32 @@
  ],
  "crops": [
   {
+   "crop": "c14",
+   "tr": "Patates",
+   "en": "Potato",
+   "date": "2026-12-07",
+   "status": "ok",
+   "problems": 6,
+   "rejected": 2,
+   "machine": 2,
+   "news": 45,
+   "papers": 45,
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "crop": "c16",
+   "tr": "Enginar",
+   "en": "Artichoke",
+   "date": "2026-12-07",
+   "status": "ok",
+   "problems": 8,
+   "rejected": 0,
+   "machine": 3,
+   "news": 49,
+   "papers": 41,
+   "model": "gemini-3.8-flash"
+  },
+  {
    "crop": "c18",
    "tr": "Çilek",
    "en": "Strawberry",
@@ -60,6 +86,19 @@
    "problems": 6,
    "rejected": 0,
    "machine": 1,
+   "news": 45,
+   "papers": 45,
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "crop": "c28",
+   "tr": "İncir",
+   "en": "Fig",
+   "date": "2026-12-07",
+   "status": "ok",
+   "problems": 6,
+   "rejected": 1,
+   "machine": 3,
    "news": 45,
    "papers": 45,
    "model": "gemini-3.8-flash"

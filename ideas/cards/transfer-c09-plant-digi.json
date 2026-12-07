@@ -1,0 +1,351 @@
+{
+ "id": "transfer:c09:plant:digi",
+ "created": "2026-12-07T08:06:03.080794+00:00",
+ "candidate": {
+  "id": "transfer:c09:plant:digi",
+  "type": "transfer",
+  "crop": "c09",
+  "op": "plant",
+  "layer": "digi",
+  "w": 224,
+  "tr": 1,
+  "es": 1,
+  "eu": 16,
+  "score": 2.352,
+  "regulations": [
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act"
+  ],
+  "target": "",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ]
+ },
+ "query": "(cabbage) AND (sowing OR seeding OR seeder OR transplanting OR transplanter OR planting OR grafting) AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+ "published": true,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.6-flash",
+   "date": "2026-12-07",
+   "status": "ok",
+   "reason": "",
+   "content": {
+    "relevant": true,
+    "relevance_reason": {
+     "tr": "Lahana yetiştiriciliğinde ekim, dikim ve fidan hazırlık süreçlerinde yapay görme, sinir ağları ve simülasyon yazılımları kullanıldığından iş adımı ve katman son derece ilgilidir.",
+     "en": "The job step and layer are directly relevant as machine vision, neural networks, and simulation software are applied in cabbage sowing, seed sorting, and transplanting processes."
+    },
+    "tr": {
+     "title": "Lahana Ekim ve Dikiminde Yapay Zekâ ve Yazılım Tabanlı Çözümler",
+     "finding": "Bu analize göre lahana ekim ve dikim aşamasında yazılım ve yapay zekâ çalışmaları; tohumların yapay sinir ağlarıyla çevrimdışı sınıflandırılması (DOI 10.3390/s17040886) ve ekim/dikim mekanizmalarının tasarım aşamasındaki bilgisayar simülasyonları (DOI 10.25165/j.ijabe.20241704.8661, DOI 10.3390/machines12120925) ile sınırlıdır.",
+     "problem": "Lahana ekiminde tohumların küçük ve düzensiz yapısı nedeniyle oluşan tekleme/çiftleme hataları, dikimde biyo-bozunur saksıların arazi ve mekanizma ile uyum zorlukları ve mevcut yazılım çözümlerinin saha operasyonu sırasında canlı geri bildirim verememesi temel zorluklardır.",
+     "existing": [
+      {
+       "what": "Yapay sinir ağı tabanlı otomatik lahana tohumu ayırma yazılımı ve sistemi",
+       "where": "Tayvan",
+       "how": "Görüntü işleme yazılımı ile tohumların şekil, renk ve doku özellikleri çıkarılarak yapay sinir ağına beslenmekte ve tohumlar kaliteli (good) veya kalitesiz (NG) olarak ayrılmaktadır.",
+       "pros": "Kaliteli tohumlarda %91.53, kalitesiz tohumlarda %88.95 sınıflandırma doğruluğu sağlamaktadır.",
+       "cons": "Ekim öncesi laboratuvar/tesis ortamında ayırma ile sınırlıdır; ekim makinesi üzerinde canlı denetim yapmamaktadır.",
+       "source_dois": [
+        "10.3390/s17040886"
+       ]
+      },
+      {
+       "what": "Havalı hassas ekim mekanizması EDEM simülasyon yazılımı optimizasyonu",
+       "where": "Çin",
+       "how": "Kesikli Elemanlar Yöntemi (DEM) ve EDEM yazılımı kullanılarak 41.5 dev/dak disk hızı ve 3.80 kPa negatif basınç şartlarında 4 sıralı ekim disk parametreleri modellenmiştir.",
+       "pros": "Tasarım aşamasında tohum atım verimliliğini ve kalitesini optimize etmiştir.",
+       "cons": "Yazılım yalnızca statik tasarım simülasyonudur; ekim esnasında dinamik toprak ve çalışma şartlarına göre kendini güncelleyememektedir.",
+       "source_dois": [
+        "10.25165/j.ijabe.20241704.8661"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Gerçek Zamanlı Havalı Ekim Denetim ve Otomatik Basınç Ayarlama Yapay Zekâ Yazılımı",
+       "how": "Havalı ekim diski hücresine yönlendirilen yüksek hızlı kamera verileri, hafifletilmiş yapay sinir ağı modelleriyle 41.5 dev/dak gibi dönme hızlarında taranır. Tohum boşluğu veya çiftleşme tespit edildiğinde vakum basıncı (3.80 kPa etrafında) veya disk dönme hızı canlı yazılım kontrolüyle anlık ayarlanır.",
+       "difference": "Çevrimdışı tohum ayırma (DOI 10.3390/s17040886) ve tasarım aşaması EDEM simülasyonları (DOI 10.25165/j.ijabe.20241704.8661) yerine ekim anında sahada canlı müdahale ve kalite kontrolü sunar.",
+       "overcomes": [
+        "Doğruluk ve hata payı sapmaları",
+        "Saha operasyonu sırasında çevrimdışı modellerin dinamik uyum sağlayamaması"
+       ],
+       "effect_assumptions": "Tohum maliyetlerinin ve boş ekim alanlarının azalması; optik kamera lenslerinin tozsuz kalmasına, makine sarsıntı toleransına ve yapay zekâ modelinin çıkarım hızına bağlıdır.",
+       "regulation_fit": "Tüzük (AB) 2024/2847 (Siber Dayanıklılık Yasası - eu-cra) siber güvenlik standartlarına uygun tasarlanır; Tüzük (AB) 2023/2854 (AB Veri Yasası - eu-data-act) uyarınca ekim verilerini çiftçiyle doğrudan paylaşır.",
+       "premortem": "Tarla ortamındaki yüksek toz ve aşırı titreşimin görüntü kalitesini bozması ve yapay zekânın hatalı tetikleme yapması.",
+       "min_experiment": "Laboratuvar ekim standında 41.5 dev/dak disk hızında optik sensör ve yapay zekâ yazılımının 1000 tohum geçişinde eksik/çift tohum tespiti doğruluğunun test edilmesi; başarı eşiği en az %90 tespit doğruluğudur."
+      },
+      {
+       "title": "Biyo-bozunur Saksılı Lahana Dikimi İçin Kinematik Veri Entegrasyonlu Hizmet Platformu (SaaS)",
+       "how": "1.54 kW gücündeki biyo-bozunur saksı dikim mekanizmalarının kinematik model verilerini (DOI 10.3390/machines12120925) telemetri ile buluta aktaran ve tarla eğimi ile fidan saksı boyutuna göre en ideal dikim derinliğini dinamik hesaplayan bir yazılım hizmet modelidir.",
+       "difference": "Statik mekanik tasarım simülasyonunu (DOI 10.3390/machines12120925) saha koşullarında çalışan ve AB Veri Yasası ile entegre bir veri paylaşım yazılım platformuna dönüştürür.",
+       "overcomes": [
+        "Eğitim ve arazi yapısından kaynaklanan dikim derinliği hataları",
+        "Görüş engeli ve saksı deformasyonundan kaynaklanan fidan tutunma sorunları"
+       ],
+       "effect_assumptions": "Dikim sonrası fidan kayıplarının azalması ve yüklenici iş verimliliği; biyo-bozunur saksı standardizasyonuna, arazi eğim verilerinin doğruluğuna ve yüklenicilerin platform abonelik modeline uyumuna bağlıdır.",
+       "regulation_fit": "Tüzük (AB) 2023/2854 (AB Veri Yasası - eu-data-act) kapsamında bağlantılı dikim makinesi verilerine kullanıcı erişimini garanti eder; Tüzük (AB) 2024/2847 (eu-cra) siber güvenlik yükümlülüklerine uyar.",
+       "premortem": "Eğimli tarlalarda mekanik aşınma ve anlık arazi engebelerinin yazılım kinematik model sınırlarını aşarak hatalı derinlik ayarı yapması.",
+       "min_experiment": "1.54 kW dikim makinesi üzerine takılan yazılım sensör kiti ile 100 biyo-bozunur saksılı fidan dikiminde hedef derinlik sapmasının ölçülmesi; başarı eşiği en fazla ±1 cm sapmadır."
+      }
+     ]
+    },
+    "en": {
+     "title": "AI and Software-Based Solutions for Cabbage Sowing and Planting",
+     "finding": "According to this analysis, research on software and AI for cabbage sowing and planting is limited to offline seed classification via neural networks (DOI 10.3390/s17040886) and design-stage computer simulations of sowing and transplanting mechanisms (DOI 10.25165/j.ijabe.20241704.8661, DOI 10.3390/machines12120925).",
+     "problem": "The main challenges include missing or double seeding caused by the small and irregular structure of cabbage seeds, alignment issues of biodegradable pots with field dynamics and mechanisms during transplanting, and the inability of current software solutions to provide live feedback during field operations.",
+     "existing": [
+      {
+       "what": "Neural network-based automated cabbage seed sorting software and system",
+       "where": "Taiwan",
+       "how": "Machine vision software extracts shape, color, and texture features of seeds and feeds them to neural networks to classify seeds as good or not good (NG).",
+       "pros": "Achieves 91.53% classification accuracy for good seeds and 88.95% for NG seeds.",
+       "cons": "Limited to pre-sowing laboratory or facility sorting; does not perform live monitoring on the seeder machine.",
+       "source_dois": [
+        "10.3390/s17040886"
+       ]
+      },
+      {
+       "what": "Pneumatic precision seed metering device optimization using EDEM simulation software",
+       "where": "China",
+       "how": "Seed dynamics for a 4-row metering disc were modeled using the Discrete Element Method (DEM) and EDEM software under conditions of 41.5 r/min disc rotational speed and 3.80 kPa negative pressure.",
+       "pros": "Optimized seed discharge efficiency and quality during the mechanical design phase.",
+       "cons": "The software is strictly a static design simulation; it cannot dynamically adapt to changing field and operational conditions during sowing.",
+       "source_dois": [
+        "10.25165/j.ijabe.20241704.8661"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Real-Time Pneumatic Sowing Control and Automated Pressure Adjustment AI Software",
+       "how": "High-speed camera feeds directed at the pneumatic seed disc cells are scanned at rotation speeds such as 41.5 r/min using lightweight neural network models. When seed missing or doubling is detected, vacuum pressure (around 3.80 kPa) or disc rotation speed is dynamically adjusted via live software control.",
+       "difference": "Provides live field intervention and quality control during sowing instead of offline seed sorting (DOI 10.3390/s17040886) or design-stage EDEM simulations (DOI 10.25165/j.ijabe.20241704.8661).",
+       "overcomes": [
+        "Accuracy and error margin deviations",
+        "Inability of offline models to dynamically adapt during field operations"
+       ],
+       "effect_assumptions": "Reduction in seed costs and unplanted gaps; dependent on keeping optical camera lenses dust-free, machine vibration tolerance, and AI model inference speed.",
+       "regulation_fit": "Designed in compliance with Regulation (EU) 2024/2847 (Cyber Resilience Act - eu-cra) cybersecurity standards; shares sowing data directly with farmers under Regulation (EU) 2023/2854 (EU Data Act - eu-data-act).",
+       "premortem": "Heavy field dust and extreme vibration degrading image quality, causing false AI triggers.",
+       "min_experiment": "Testing missing/double seed detection accuracy over 1000 seed passes using optical sensors and AI software on a lab sowing rig at 41.5 r/min disc speed; success threshold is at least 90% accuracy."
+      },
+      {
+       "title": "Kinematic Data-Integrated Software Platform (SaaS) for Biodegradable Potted Cabbage Transplanting",
+       "how": "A software service model that streams kinematic model data of 1.54 kW biodegradable potted cabbage transplanting mechanisms (DOI 10.3390/machines12120925) to the cloud via telemetry, dynamically calculating optimal planting depth based on field slope and seedling pot dimensions.",
+       "difference": "Transforms static mechanical design simulations (DOI 10.3390/machines12120925) into an operational field data-sharing software platform compliant with the EU Data Act.",
+       "overcomes": [
+        "Planting depth errors caused by slope and terrain variations",
+        "Seedling establishment failure due to visual obstruction and pot deformation"
+       ],
+       "effect_assumptions": "Reduction in post-transplant seedling loss and contractor efficiency; dependent on biodegradable pot standardization, accuracy of terrain slope data, and contractor adoption of the SaaS subscription model.",
+       "regulation_fit": "Guarantees user access to connected transplanter machine data under Regulation (EU) 2023/2854 (EU Data Act - eu-data-act); adheres to Regulation (EU) 2024/2847 (eu-cra) cybersecurity obligations.",
+       "premortem": "Mechanical wear and sudden field bumps on sloped terrain exceeding the software's kinematic model bounds, leading to incorrect depth adjustment.",
+       "min_experiment": "Measuring depth deviation across 100 biodegradable potted seedlings using a sensor kit and software mounted on a 1.54 kW transplanter; success threshold is a maximum deviation of ±1 cm."
+      }
+     ]
+    },
+    "proposals_meta": [
+     {
+      "type": "software",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-cra",
+       "eu-data-act"
+      ],
+      "source_dois": [
+       "10.3390/s17040886",
+       "10.25165/j.ijabe.20241704.8661"
+      ],
+      "novelty_query": "cabbage AND pneumatic seeder AND real time AND computer vision AND AI AND metering"
+     },
+     {
+      "type": "business",
+      "grades": {
+       "problem": "medium",
+       "evidence": "medium",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "medium"
+      },
+      "regulations": [
+       "eu-data-act",
+       "eu-cra"
+      ],
+      "source_dois": [
+       "10.3390/machines12120925"
+      ],
+      "novelty_query": "cabbage AND transplanter AND biodegradable pot AND kinematics AND SaaS AND telematics"
+     }
+    ]
+   },
+   "relevance": {
+    "tr": "Lahana yetiştiriciliğinde ekim, dikim ve fidan hazırlık süreçlerinde yapay görme, sinir ağları ve simülasyon yazılımları kullanıldığından iş adımı ve katman son derece ilgilidir.",
+    "en": "The job step and layer are directly relevant as machine vision, neural networks, and simulation software are applied in cabbage sowing, seed sorting, and transplanting processes."
+   },
+   "sources": [
+    {
+     "doi": "10.3390/s17040886",
+     "title": "A Novel Auto-Sorting System for Chinese Cabbage Seeds",
+     "year": 2017,
+     "countries": [
+      "TW"
+     ]
+    },
+    {
+     "doi": "10.1016/j.atech.2023.100181",
+     "title": "UAV-based weed detection in Chinese cabbage using deep learning",
+     "year": 2023,
+     "countries": [
+      "MY"
+     ]
+    },
+    {
+     "doi": "10.3390/machines12120925",
+     "title": "Kinematic Analysis of a Cam-Follower-Type Transplanting Mechanism for a 1.54 kW Biodegradable Potted Cabbage Transplanter",
+     "year": 2024,
+     "countries": [
+      "KR"
+     ]
+    },
+    {
+     "doi": "10.1016/j.compag.2023.108014",
+     "title": "Improved 3D point cloud segmentation for accurate phenotypic analysis of cabbage plants using deep learning and clustering algorithms",
+     "year": 2023,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.15625/vap.2026.0021",
+     "title": "Evaluation and Application of Artificial Intelligence Models for Growth Stage Recognition of Cabbage Plants in Smart Agriculture",
+     "year": 2025,
+     "countries": []
+    },
+    {
+     "doi": "10.1051/e3sconf/202345002001",
+     "title": "Decision support system as an element of web-based integrated pest control on cabbage plants",
+     "year": 2023,
+     "countries": [
+      "ID"
+     ]
+    },
+    {
+     "doi": "10.3389/fpls.2022.924973",
+     "title": "Cabbage and Weed Identification Based on Machine Learning and Target Spraying System Design",
+     "year": 2022,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.25165/j.ijabe.20241704.8661",
+     "title": "Design and experiment of the pneumatic double disc precision seed metering device for Chinese flowering cabbage",
+     "year": 2024,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.36378/jtos.v5i1.2372",
+     "title": "Application of Artificial Intelligence In The Detection Of Plant Diseases (Clubroot)",
+     "year": 2022,
+     "countries": [
+      "ID"
+     ]
+    },
+    {
+     "doi": "10.1016/j.compag.2023.107822",
+     "title": "A comparison between Pixel-based deep learning and Object-based image analysis (OBIA) for individual detection of cabbage plants based on UAV Visible-light images",
+     "year": 2023,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1002/ps.7990",
+     "title": "Evaluation of two deep learning‐based approaches for detecting weeds growing in cabbage",
+     "year": 2024,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1016/j.atech.2023.100395",
+     "title": "A novel deep learning model to predict the soil nutrient levels (N, P, and K) in cabbage cultivation",
+     "year": 2023,
+     "countries": [
+      "IE",
+      "LK"
+     ]
+    },
+    {
+     "doi": "10.68159/m371434233",
+     "title": "Explainable Machine Learning for Predicting Soil Nitrogen, Phosphorus, and Potassium in Cabbage Cultivation",
+     "year": 2022,
+     "countries": [
+      "NO"
+     ]
+    },
+    {
+     "doi": "10.1016/j.compag.2022.106814",
+     "title": "Spectral technology and multispectral imaging for estimating the photosynthetic pigments and SPAD of the Chinese cabbage based on machine learning",
+     "year": 2022,
+     "countries": [
+      "CN"
+     ]
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "Doğruluk & hata payı",
+     "en": "Accuracy & error rate",
+     "n": 4
+    },
+    {
+     "tr": "Eğim & arazi yapısı",
+     "en": "Slope & terrain",
+     "n": 1
+    },
+    {
+     "tr": "Görüş engeli (yaprak, örtüşme)",
+     "en": "Occlusion (leaves, overlap)",
+     "n": 1
+    },
+    {
+     "tr": "Maliyet & yatırım",
+     "en": "Cost & investment",
+     "n": 1
+    }
+   ],
+   "novelty": [
+    {
+     "query": "cabbage AND pneumatic seeder AND real time AND computer vision AND AI AND metering",
+     "count": 0,
+     "seen": false
+    },
+    {
+     "query": "cabbage AND transplanter AND biodegradable pot AND kinematics AND SaaS AND telematics",
+     "count": 0,
+     "seen": false
+    }
+   ],
+   "checks": {
+    "issues": []
+   }
+  },
+  "audit": null
+ }
+}

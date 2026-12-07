@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T07:20:48.784803+00:00",
+ "generated": "2026-12-07T08:02:54.131585+00:00",
  "rules": {
   "transfer": {
    "min_world": 30,
@@ -21,7 +21,7 @@
   "per_type": 40,
   "per_crop": 2
  },
- "matrix_generated": "2026-12-04T01:05:37.851143+00:00",
+ "matrix_generated": "2026-12-07T08:02:54.080580+00:00",
  "candidates": {
   "transfer": [
    {
@@ -890,6 +890,32 @@
     ]
    },
    {
+    "id": "transfer:c42:stock:digi",
+    "type": "transfer",
+    "crop": "c42",
+    "op": "stock",
+    "layer": "digi",
+    "w": 90,
+    "tr": 1,
+    "es": 7,
+    "eu": 49,
+    "score": 1.959,
+    "regulations": [
+     "eu-data-act",
+     "eu-cra",
+     "eu-ai-act",
+     "eu-eudr"
+    ],
+    "target": "",
+    "proposal_types": [
+     "machine",
+     "software",
+     "practice",
+     "bio",
+     "business"
+    ]
+   },
+   {
     "id": "transfer:c27:harvest:mech",
     "type": "transfer",
     "crop": "c27",
@@ -917,34 +943,6 @@
     ]
    },
    {
-    "id": "transfer:c42:stock:mech",
-    "type": "transfer",
-    "crop": "c42",
-    "op": "stock",
-    "layer": "mech",
-    "w": 87,
-    "tr": 0,
-    "es": 9,
-    "eu": 45,
-    "score": 1.944,
-    "regulations": [
-     "eu-machinery-2023-1230",
-     "tr-makine-emniyeti-2026",
-     "eu-data-act",
-     "eu-cra",
-     "eu-ai-act",
-     "eu-eudr"
-    ],
-    "target": "",
-    "proposal_types": [
-     "machine",
-     "software",
-     "practice",
-     "bio",
-     "business"
-    ]
-   },
-   {
     "id": "transfer:c36:prune:digi",
     "type": "transfer",
     "crop": "c36",
@@ -959,6 +957,34 @@
      "eu-data-act",
      "eu-cra",
      "eu-ai-act"
+    ],
+    "target": "",
+    "proposal_types": [
+     "machine",
+     "software",
+     "practice",
+     "bio",
+     "business"
+    ]
+   },
+   {
+    "id": "transfer:c42:stock:mech",
+    "type": "transfer",
+    "crop": "c42",
+    "op": "stock",
+    "layer": "mech",
+    "w": 86,
+    "tr": 0,
+    "es": 9,
+    "eu": 45,
+    "score": 1.94,
+    "regulations": [
+     "eu-machinery-2023-1230",
+     "tr-makine-emniyeti-2026",
+     "eu-data-act",
+     "eu-cra",
+     "eu-ai-act",
+     "eu-eudr"
     ],
     "target": "",
     "proposal_types": [
@@ -1074,33 +1100,6 @@
      "bio",
      "business"
     ]
-   },
-   {
-    "id": "transfer:c20:prune:mech",
-    "type": "transfer",
-    "crop": "c20",
-    "op": "prune",
-    "layer": "mech",
-    "w": 81,
-    "tr": 0,
-    "es": 2,
-    "eu": 17,
-    "score": 1.914,
-    "regulations": [
-     "eu-machinery-2023-1230",
-     "tr-makine-emniyeti-2026",
-     "eu-data-act",
-     "eu-cra",
-     "eu-ai-act"
-    ],
-    "target": "",
-    "proposal_types": [
-     "machine",
-     "software",
-     "practice",
-     "bio",
-     "business"
-    ]
    }
   ],
   "neighbor": [
@@ -1114,7 +1113,7 @@
     "tr": 0,
     "es": 0,
     "eu": 0,
-    "score": 1.076,
+    "score": 1.075,
     "regulations": [
      "eu-machinery-2023-1230",
      "tr-makine-emniyeti-2026",
@@ -1144,7 +1143,7 @@
     "tr": 0,
     "es": 0,
     "eu": 1,
-    "score": 0.917,
+    "score": 0.914,
     "regulations": [
      "eu-data-act",
      "eu-cra",
@@ -1168,11 +1167,11 @@
     "crop": "c47",
     "op": "process",
     "layer": "mech",
-    "w": 43,
-    "tr": 5,
+    "w": 44,
+    "tr": 8,
     "es": 0,
     "eu": 5,
-    "score": 0.823,
+    "score": 0.844,
     "regulations": [
      "eu-machinery-2023-1230",
      "tr-makine-emniyeti-2026",
@@ -1190,8 +1189,8 @@
      "business"
     ],
     "neighbor": "c46",
-    "neighbor_w": 635,
-    "expected": 292
+    "neighbor_w": 640,
+    "expected": 313
    },
    {
     "id": "neighbor:c17:weed:mech",
@@ -1254,6 +1253,35 @@
     "expected": 43
    },
    {
+    "id": "neighbor:c47:process:digi",
+    "type": "neighbor",
+    "crop": "c47",
+    "op": "process",
+    "layer": "digi",
+    "w": 20,
+    "tr": 1,
+    "es": 0,
+    "eu": 6,
+    "score": 0.707,
+    "regulations": [
+     "eu-data-act",
+     "eu-cra",
+     "eu-ai-act",
+     "eu-wfd-food-waste"
+    ],
+    "target": "",
+    "proposal_types": [
+     "machine",
+     "software",
+     "practice",
+     "bio",
+     "business"
+    ],
+    "neighbor": "c46",
+    "neighbor_w": 105,
+    "expected": 106
+   },
+   {
     "id": "neighbor:c29:climate:mech",
     "type": "neighbor",
     "crop": "c29",
@@ -1313,38 +1341,6 @@
     "neighbor": "c06",
     "neighbor_w": 12,
     "expected": 13
-   },
-   {
-    "id": "neighbor:c46:soil:mech",
-    "type": "neighbor",
-    "crop": "c46",
-    "op": "soil",
-    "layer": "mech",
-    "w": 4,
-    "tr": 0,
-    "es": 0,
-    "eu": 2,
-    "score": 0.659,
-    "regulations": [
-     "eu-machinery-2023-1230",
-     "tr-makine-emniyeti-2026",
-     "eu-data-act",
-     "eu-cra",
-     "eu-ai-act",
-     "eu-soil",
-     "tr-aniz-yakma"
-    ],
-    "target": "",
-    "proposal_types": [
-     "machine",
-     "software",
-     "practice",
-     "bio",
-     "business"
-    ],
-    "neighbor": "c44",
-    "neighbor_w": 13,
-    "expected": 22
    },
    {
     "id": "neighbor:c17:weed:digi",
@@ -1458,6 +1454,35 @@
     "other_w": 45
    },
    {
+    "id": "layer:c45:residue:digi",
+    "type": "layer",
+    "crop": "c45",
+    "op": "residue",
+    "layer": "digi",
+    "w": 9,
+    "tr": 2,
+    "es": 2,
+    "eu": 5,
+    "score": 0.881,
+    "regulations": [
+     "eu-data-act",
+     "eu-cra",
+     "eu-ai-act",
+     "eu-wfd-food-waste",
+     "tr-aniz-yakma"
+    ],
+    "target": "",
+    "proposal_types": [
+     "machine",
+     "software",
+     "practice",
+     "bio",
+     "business"
+    ],
+    "other_layer": "mech",
+    "other_w": 75
+   },
+   {
     "id": "layer:c00:soil:digi",
     "type": "layer",
     "crop": "c00",
@@ -1543,35 +1568,6 @@
     "other_w": 50
    },
    {
-    "id": "layer:c45:residue:digi",
-    "type": "layer",
-    "crop": "c45",
-    "op": "residue",
-    "layer": "digi",
-    "w": 9,
-    "tr": 2,
-    "es": 2,
-    "eu": 5,
-    "score": 0.826,
-    "regulations": [
-     "eu-data-act",
-     "eu-cra",
-     "eu-ai-act",
-     "eu-wfd-food-waste",
-     "tr-aniz-yakma"
-    ],
-    "target": "",
-    "proposal_types": [
-     "machine",
-     "software",
-     "practice",
-     "bio",
-     "business"
-    ],
-    "other_layer": "mech",
-    "other_w": 66
-   },
-   {
     "id": "layer:c29:mulch:digi",
     "type": "layer",
     "crop": "c29",
@@ -1599,64 +1595,6 @@
     "other_w": 30
    },
    {
-    "id": "layer:c40:residue:digi",
-    "type": "layer",
-    "crop": "c40",
-    "op": "residue",
-    "layer": "digi",
-    "w": 4,
-    "tr": 0,
-    "es": 0,
-    "eu": 0,
-    "score": 0.792,
-    "regulations": [
-     "eu-data-act",
-     "eu-cra",
-     "eu-ai-act",
-     "eu-wfd-food-waste",
-     "tr-aniz-yakma"
-    ],
-    "target": "TRG-054",
-    "proposal_types": [
-     "machine",
-     "software",
-     "practice",
-     "bio",
-     "business"
-    ],
-    "other_layer": "mech",
-    "other_w": 30
-   },
-   {
-    "id": "layer:c42:soil:digi",
-    "type": "layer",
-    "crop": "c42",
-    "op": "soil",
-    "layer": "digi",
-    "w": 10,
-    "tr": 0,
-    "es": 5,
-    "eu": 11,
-    "score": 0.785,
-    "regulations": [
-     "eu-data-act",
-     "eu-cra",
-     "eu-ai-act",
-     "eu-soil",
-     "tr-aniz-yakma"
-    ],
-    "target": "",
-    "proposal_types": [
-     "machine",
-     "software",
-     "practice",
-     "bio",
-     "business"
-    ],
-    "other_layer": "mech",
-    "other_w": 66
-   },
-   {
     "id": "layer:c39:prune:digi",
     "type": "layer",
     "crop": "c39",
@@ -1682,35 +1620,6 @@
     ],
     "other_layer": "mech",
     "other_w": 40
-   },
-   {
-    "id": "layer:c40:resource:digi",
-    "type": "layer",
-    "crop": "c40",
-    "op": "resource",
-    "layer": "digi",
-    "w": 5,
-    "tr": 0,
-    "es": 0,
-    "eu": 1,
-    "score": 0.766,
-    "regulations": [
-     "eu-data-act",
-     "eu-cra",
-     "eu-ai-act",
-     "eu-cbam",
-     "tr-iklim-kanunu"
-    ],
-    "target": "",
-    "proposal_types": [
-     "machine",
-     "software",
-     "practice",
-     "bio",
-     "business"
-    ],
-    "other_layer": "mech",
-    "other_w": 34
    },
    {
     "id": "layer:c12:soil:digi",
@@ -1827,6 +1736,33 @@
     "other_w": 32
    },
    {
+    "id": "layer:c42:weed:digi",
+    "type": "layer",
+    "crop": "c42",
+    "op": "weed",
+    "layer": "digi",
+    "w": 7,
+    "tr": 0,
+    "es": 1,
+    "eu": 2,
+    "score": 0.73,
+    "regulations": [
+     "eu-data-act",
+     "eu-cra",
+     "eu-ai-act"
+    ],
+    "target": "",
+    "proposal_types": [
+     "machine",
+     "software",
+     "practice",
+     "bio",
+     "business"
+    ],
+    "other_layer": "mech",
+    "other_w": 42
+   },
+   {
     "id": "layer:c16:process:digi",
     "type": "layer",
     "crop": "c16",
@@ -1855,43 +1791,16 @@
     "other_w": 36
    },
    {
-    "id": "layer:c42:weed:digi",
+    "id": "layer:c40:residue:digi",
     "type": "layer",
-    "crop": "c42",
-    "op": "weed",
-    "layer": "digi",
-    "w": 7,
-    "tr": 0,
-    "es": 1,
-    "eu": 2,
-    "score": 0.72,
-    "regulations": [
-     "eu-data-act",
-     "eu-cra",
-     "eu-ai-act"
-    ],
-    "target": "",
-    "proposal_types": [
-     "machine",
-     "software",
-     "practice",
-     "bio",
-     "business"
-    ],
-    "other_layer": "mech",
-    "other_w": 41
-   },
-   {
-    "id": "layer:c44:residue:digi",
-    "type": "layer",
-    "crop": "c44",
+    "crop": "c40",
     "op": "residue",
     "layer": "digi",
-    "w": 7,
+    "w": 5,
     "tr": 1,
-    "es": 1,
-    "eu": 3,
-    "score": 0.699,
+    "es": 0,
+    "eu": 0,
+    "score": 0.713,
     "regulations": [
      "eu-data-act",
      "eu-cra",
@@ -1899,6 +1808,35 @@
      "eu-wfd-food-waste",
      "tr-aniz-yakma"
     ],
+    "target": "TRG-054",
+    "proposal_types": [
+     "machine",
+     "software",
+     "practice",
+     "bio",
+     "business"
+    ],
+    "other_layer": "mech",
+    "other_w": 30
+   },
+   {
+    "id": "layer:c40:resource:digi",
+    "type": "layer",
+    "crop": "c40",
+    "op": "resource",
+    "layer": "digi",
+    "w": 6,
+    "tr": 0,
+    "es": 0,
+    "eu": 1,
+    "score": 0.711,
+    "regulations": [
+     "eu-data-act",
+     "eu-cra",
+     "eu-ai-act",
+     "eu-cbam",
+     "tr-iklim-kanunu"
+    ],
     "target": "",
     "proposal_types": [
      "machine",
@@ -1908,7 +1846,7 @@
      "business"
     ],
     "other_layer": "mech",
-    "other_w": 39
+    "other_w": 35
    },
    {
     "id": "layer:c27:residue:digi",
@@ -1938,6 +1876,33 @@
     ],
     "other_layer": "mech",
     "other_w": 53
+   },
+   {
+    "id": "layer:c42:mulch:digi",
+    "type": "layer",
+    "crop": "c42",
+    "op": "mulch",
+    "layer": "digi",
+    "w": 6,
+    "tr": 0,
+    "es": 1,
+    "eu": 2,
+    "score": 0.646,
+    "regulations": [
+     "eu-data-act",
+     "eu-cra",
+     "eu-ai-act"
+    ],
+    "target": "",
+    "proposal_types": [
+     "machine",
+     "software",
+     "practice",
+     "bio",
+     "business"
+    ],
+    "other_layer": "mech",
+    "other_w": 30
    }
   ],
   "gap": [
@@ -1975,10 +1940,10 @@
     "crop": "c41",
     "op": "resource",
     "layer": "digi",
-    "w": 2,
+    "w": 4,
     "tr": 0,
     "es": 0,
-    "eu": 0,
+    "eu": 1,
     "score": 1.892,
     "regulations": [
      "eu-data-act",
@@ -1996,34 +1961,6 @@
      "business"
     ],
     "group_median": 77.0
-   },
-   {
-    "id": "gap:c40:residue:digi",
-    "type": "gap",
-    "crop": "c40",
-    "op": "residue",
-    "layer": "digi",
-    "w": 4,
-    "tr": 0,
-    "es": 0,
-    "eu": 0,
-    "score": 1.872,
-    "regulations": [
-     "eu-data-act",
-     "eu-cra",
-     "eu-ai-act",
-     "eu-wfd-food-waste",
-     "tr-aniz-yakma"
-    ],
-    "target": "TRG-054",
-    "proposal_types": [
-     "machine",
-     "software",
-     "practice",
-     "bio",
-     "business"
-    ],
-    "group_median": 73.5
    },
    {
     "id": "gap:c16:irrig:digi",
@@ -2098,7 +2035,7 @@
      "eu-cra",
      "eu-ai-act"
     ],
-    "target": "",
+    "target": "TRG-061",
     "proposal_types": [
      "machine",
      "software",
@@ -2250,6 +2187,32 @@
      "business"
     ],
     "group_median": 29
+   },
+   {
+    "id": "gap:c40:prune:digi",
+    "type": "gap",
+    "crop": "c40",
+    "op": "prune",
+    "layer": "digi",
+    "w": 3,
+    "tr": 1,
+    "es": 0,
+    "eu": 0,
+    "score": 1.439,
+    "regulations": [
+     "eu-data-act",
+     "eu-cra",
+     "eu-ai-act"
+    ],
+    "target": "",
+    "proposal_types": [
+     "machine",
+     "software",
+     "practice",
+     "bio",
+     "business"
+    ],
+    "group_median": 26.5
    },
    {
     "id": "gap:c27:weed:mech",

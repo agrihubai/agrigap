@@ -7,6 +7,9 @@ Durum kararı: **A** çözüm var ve yaygın · **B** çözüm başka yerde var 
 
 | Tarih | Rapor | Ürün | Bölge | Durum | Olgunluk | Tür |
 |---|---|---|---|---|---|---|
+| 2026-12-07 | [Enginar: Hasat işinde yazılım & yapay zekâ: dünyada yalnızca 3 yayın; aynı gruptaki ürünlerde bu iş için ortanca 43 yayın](2026-12-07-trg-061-enginar.md) | Enginar | TR+EU | D | insufficient_evidence | Otomatik tarama |
+| 2026-12-07 | [Zeytin: Budama artıklarının yakılmadan yerinde değerlendirilmesi — enerji tüketimi ve üretimiyle kesişimi](2026-12-07-trg-029-zeytin.md) | Zeytin | TR+EU | A | no_field_proven | Otomatik tarama |
+| 2026-12-07 | [Zeytin: Budama artıklarının yakılmadan yerinde değerlendirilmesi — gıda güvenliği ve insan sağlığıyla kesişimi](2026-12-07-trg-028-zeytin.md) | Zeytin | TR+EU | A | no_field_proven | Otomatik tarama |
 | 2026-12-04 | [Mercimek: Toprak işleme & analiz işinde yazılım & yapay zekâ: dünyada yalnızca 4 yayın; aynı gruptaki ürünlerde bu iş için ortanca 49 yayın](2026-12-04-trg-057-mercimek.md) | Mercimek | TR+EU | D | insufficient_evidence | Otomatik tarama |
 | 2026-12-04 | [Marul: Tasnif, paketleme & izlenebilirlik işinde makine & donanım: dünyada 151 yayın var, TR kaynaklı yayın yok](2026-12-04-trg-027-marul.md) | Marul | TR | B | field_reported | Otomatik tarama |
 | 2026-12-04 | [Fındık: Eğimli arazilerde mekanize hasat eksikliği ve kahverengi kokarca biyolojik mücadelesi — işçilik ihtiyacıyla kesişimi](2026-12-04-trg-026-findik.md) | Fındık | TR | C | field_reported | Otomatik tarama |

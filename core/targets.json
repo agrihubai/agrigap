@@ -456,10 +456,12 @@
     "focus": "Budama artıklarının yakılmadan yerinde değerlendirilmesi — gıda güvenliği ve insan sağlığıyla kesişimi",
     "query": "(olive AND (\"pruning residues\" OR \"pruning biomass\" OR \"pruning waste\")) AND (\"food safety\" OR residue OR mycotoxin OR aflatoxin OR \"heavy metal\")",
     "link_domain": "food",
-    "status": "pending",
+    "status": "published",
     "suggested_by": "TRG-006",
     "crop_label_en": "Olive",
-    "focus_en": "Using pruning residues on site instead of burning them — overlap with food safety and human health"
+    "focus_en": "Using pruning residues on site instead of burning them — overlap with food safety and human health",
+    "report": "discoveries/2026-12-07-trg-028-zeytin.md",
+    "processed_at": "2026-12-07T08:11:34.463881+00:00"
   },
   {
     "id": "TRG-029",
@@ -474,8 +476,10 @@
     "focus_en": "Using pruning residues on site instead of burning them — overlap with energy use and production",
     "query": "(olive AND (\"pruning residues\" OR \"pruning biomass\" OR \"pruning waste\")) AND (energy OR fuel OR electricity OR heating)",
     "link_domain": "energy",
-    "status": "pending",
-    "suggested_by": "TRG-006"
+    "status": "published",
+    "suggested_by": "TRG-006",
+    "report": "discoveries/2026-12-07-trg-029-zeytin.md",
+    "processed_at": "2026-12-07T08:11:38.761768+00:00"
   },
   {
     "id": "TRG-030",
@@ -966,5 +970,72 @@
     "link_domain": "labour",
     "status": "pending",
     "suggested_by": "TRG-027"
+  },
+  {
+    "id": "TRG-060",
+    "production_system": "Açık Tarla Tarımı",
+    "crop_group": "Tarla Bitkileri",
+    "crop": "Pamuk",
+    "crop_en": "cotton",
+    "stage": "Yetiştirme & Bitki Koruma",
+    "region": "TR",
+    "focus": "Yabancı ot & çapalama işinde yazılım & yapay zekâ: dünyada 109 yayın var, TR kaynaklı yayın yok",
+    "focus_en": "Weeding & hoeing — software & ai: 109 publications worldwide, none from TR",
+    "crop_label_en": "Cotton",
+    "query": "(cotton) AND (weed OR weeding OR hoeing OR \"inter-row\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+    "status": "pending",
+    "suggested_by": "Teknoloji Boşluk Haritası",
+    "matrix_cell": "c37|weed|digi"
+  },
+  {
+    "id": "TRG-061",
+    "production_system": "Sebze Yetiştiriciliği",
+    "crop_group": "Sebzeler",
+    "crop": "Enginar",
+    "crop_en": "artichoke",
+    "stage": "Hasat & Mekanizasyon",
+    "region": "TR+EU",
+    "focus": "Hasat işinde yazılım & yapay zekâ: dünyada yalnızca 3 yayın; aynı gruptaki ürünlerde bu iş için ortanca 43 yayın",
+    "focus_en": "Harvesting — Software & AI: only 3 publications worldwide; median of 43 for this task in the same crop group",
+    "crop_label_en": "Artichoke",
+    "query": "(artichoke) AND (harvesting OR harvester OR harvest OR picking) AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain) NOT (\"energy harvesting\" OR \"energy harvester\" OR \"energy harvesters\" OR \"pick and place\" OR \"pick-and-place\")",
+    "status": "published",
+    "suggested_by": "Teknoloji Boşluk Haritası (D adayı)",
+    "matrix_cell": "c16|harvest|digi",
+    "d_candidate": true,
+    "report": "discoveries/2026-12-07-trg-061-enginar.md",
+    "processed_at": "2026-12-07T08:11:28.757721+00:00"
+  },
+  {
+    "id": "TRG-062",
+    "production_system": "Çok Yıllık Bahçe & Bağcılık",
+    "crop_group": "Zeytin & Yağlı Tohumlar",
+    "crop": "Zeytin",
+    "crop_en": "olive",
+    "crop_label_en": "Olive",
+    "stage": "Hasat Sonrası & Biyo-Atık",
+    "region": "TR+EU",
+    "focus": "Budama artıklarının yakılmadan yerinde değerlendirilmesi — gıda güvenliği ve insan sağlığıyla kesişimi — toprak sağlığıyla kesişimi",
+    "focus_en": "Using pruning residues on site instead of burning them — overlap with food safety and human health — overlap with soil health",
+    "query": "((olive AND (\"pruning residues\" OR \"pruning biomass\" OR \"pruning waste\")) AND (\"food safety\" OR residue OR mycotoxin OR aflatoxin OR \"heavy metal\")) AND (\"soil organic\" OR \"soil health\" OR erosion OR microbiome)",
+    "link_domain": "soil",
+    "status": "pending",
+    "suggested_by": "TRG-028"
+  },
+  {
+    "id": "TRG-063",
+    "production_system": "Çok Yıllık Bahçe & Bağcılık",
+    "crop_group": "Zeytin & Yağlı Tohumlar",
+    "crop": "Zeytin",
+    "crop_en": "olive",
+    "crop_label_en": "Olive",
+    "stage": "Hasat Sonrası & Biyo-Atık",
+    "region": "TR+EU",
+    "focus": "Budama artıklarının yakılmadan yerinde değerlendirilmesi — enerji tüketimi ve üretimiyle kesişimi — iklim ve emisyonla kesişimi",
+    "focus_en": "Using pruning residues on site instead of burning them — overlap with energy use and production — overlap with climate and emissions",
+    "query": "((olive AND (\"pruning residues\" OR \"pruning biomass\" OR \"pruning waste\")) AND (energy OR fuel OR electricity OR heating)) AND (climate OR drought OR \"greenhouse gas\" OR emission OR methane)",
+    "link_domain": "climate",
+    "status": "pending",
+    "suggested_by": "TRG-029"
   }
 ]

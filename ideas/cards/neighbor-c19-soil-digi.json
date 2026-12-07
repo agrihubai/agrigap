@@ -1,0 +1,356 @@
+{
+ "id": "neighbor:c19:soil:digi",
+ "created": "2026-12-07T08:11:25.376223+00:00",
+ "candidate": {
+  "id": "neighbor:c19:soil:digi",
+  "type": "neighbor",
+  "crop": "c19",
+  "op": "soil",
+  "layer": "digi",
+  "w": 7,
+  "tr": 0,
+  "es": 0,
+  "eu": 2,
+  "score": 0.743,
+  "regulations": [
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act",
+   "eu-soil",
+   "tr-aniz-yakma"
+  ],
+  "target": "",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ],
+  "neighbor": "c32",
+  "neighbor_w": 2,
+  "expected": 43
+ },
+ "query": "(apple) AND (tillage OR \"soil preparation\" OR seedbed OR plough OR plow OR subsoiler OR \"soil sampling\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+ "published": false,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.6-flash",
+   "date": "2026-12-07",
+   "status": "rejected",
+   "reason": "unsourced_number: ['80%']",
+   "content": {
+    "relevant": true,
+    "relevance_reason": {
+     "tr": "Elma yetiştiriciliğinde toprak kalitesi, organik madde, besin ve ağır metal yönetimi verimlilik ve sürdürülebilirlik açısından doğrudan ilgilidir.",
+     "en": "Soil quality, organic matter, nutrient, and heavy metal management are directly relevant to productivity and sustainability in apple cultivation."
+    },
+    "tr": {
+     "title": "Elma Bahçelerinde Toprak Analizi ve İzleme için Yapay Zekâ Yazılımları",
+     "finding": "Bu analize göre, elma bahçelerinde toprak analizi ve izleme süreçlerinde yapay sinir ağları, akıllı telefon tabanlı renk analizi ve makine öğrenmesi tekniklerinin kullanımı üzerine odaklanan kısıtlı sayıda çalışma mevcuttur.",
+     "problem": "Elma bahçelerinde toprağın organik madde, mikro besin (Fe, Zn) ve ağır metal (Cu) içeriklerini belirlemek için geleneksel laboratuvar analizleri ve sık ızgara (20x10 m) numune alımı yüksek iş gücü, zaman ve maliyet gerektirmekte; saha şartlarındaki değişken ışık ve gölgelenme ise dijital görüntüleme çözümlerini zorlaştırmaktadır.",
+     "existing": [
+      {
+       "what": "Yapay Sinir Ağları (YSA/ANN) ile Toprak Besin Elemanı Tahmini",
+       "where": "Türkiye",
+       "how": "Elma bahçesinde 20x10 m ızgara sistemiyle 45 koordinattan alınan üst (0-25 cm) ve alt (25-50 cm) toprak numunelerinin Fe ve Zn değerleri, GPS koordinatları girdi verilerek ileri beslemeli YSA modeliyle eğitilmiştir.",
+       "pros": "Geleneksel analizlere kıyasla sahaya özgü konumsal Fe ve Zn seviyelerinin simüle edilmesini sağlar.",
+       "cons": "Eğitim verisi sağlamak için başlangıçta çok sayıda fiziksel numune toplanmasını gerektirir.",
+       "source_dois": [
+        "10.5897/sre11.2218"
+       ]
+      },
+      {
+       "what": "Akıllı Telefon Görüntüleri ve Makine Öğrenmesi ile Toprak Organik Madde Tahmini",
+       "where": "Güney Kore, Türkiye",
+       "how": "Akıllı telefon kameraları ile alınan toprak fotoğrafları CIE-L*a*b* renk uzayına dönüştürülmüş ve Random Forest (RF) gibi makine öğrenmesi algoritmalarıyla organik madde (OM) tahmini yapılmıştır.",
+       "pros": "Hızlı ve tahribatsız organik madde miktar belirlemesine imkan tanır (R2 = 0.759).",
+       "cons": "Aydınlatma ve ortam ışığı seviyelerindeki değişimler görsel tahmin doğruluğunu olumsuz etkiler.",
+       "source_dois": [
+        "10.7744/kjoas.530106",
+        "10.1016/j.compag.2022.107524"
+       ]
+      },
+      {
+       "what": "Tarihsel Arazi Kullanımı ve Makine Öğrenmesi ile Ağır Metal Birikim Tespiti",
+       "where": "İtalya (Güney Tyrol)",
+       "how": "1850-2010 arası tarihsel arazi kullanım haritaları, konumsal toprak analiz verileri ve Random Forest algoritması birleştirilerek elma bahçelerindeki uzun süreli bakır (Cu) ve çinko (Zn) birikimi haritalanmıştır.",
+       "pros": "Gelişmiş veri analitiği ile geçmiş yönetim pratiklerinin topraktaki birikim etkilerini doğruluğu 0.72 olan modellerle ortaya koyar.",
+       "cons": "Çok geniş ölçekli tarihsel harita verilerine ve kapsamlı laboratuvar veri setlerine ihtiyaç duyar.",
+       "source_dois": [
+        "10.1016/j.jhazmat.2021.126631",
+        "10.1016/j.apsoil.2023.105261"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Açık Saha Işık Değişimlerine Dayanıklı Akıllı Telefon Tabanlı Toprak Organik Madde Tahmin Yazılımı",
+       "how": "Elma bahçesinde akıllı telefon kamerasıyla çekilen toprak görüntülerinin CIE-L*a*b* renk parametrelerini ortamın aydınlatma seviyelerine göre otomatik olarak kalibre eden ve Random Forest algoritmasıyla toprağın organik madde miktarını sahada anlık tahmin eden mobil yazılım modülü.",
+       "difference": "Mevcut dijital görüntüleme yöntemlerinin ışık seviyelerinden etkilenme dezavantajını, otomatik renk kalibrasyon katmanı ile aşar.",
+       "overcomes": [
+        "İşçilik & ergonomi",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "Laboratuvar analiz maliyetlerinin ve süresinin düşmesi, yazılımın farklı ortam ışığı koşullarında renk parametrelerini doğru kalibre edebilmesine bağlıdır.",
+       "regulation_fit": "AB Veri Yasası (eu-data-act) çerçevesinde veri paylaşım süreçlerine uygun; AB Siber Dayanıklılık Yasası (eu-cra) uyarınca siber güvenlik gereksinimlerini karşılamalıdır.",
+       "premortem": "Ağaç altı yoğun gölgelenmelerin veya aşırı parlak ışığın renk kalibrasyonunu bozması ve modelin organik maddeyi hatalı kestirmesi riskidir.",
+       "min_experiment": "Farklı ışık koşullarında elma bahçesinden alınan toprak fotoğraflarıyla yapılan tahminin, laboratuvar organik madde analiz sonuçlarıyla karşılaştırılması ve R2 > 0.70 başarı eşiğine ulaşılması."
+      },
+      {
+       "title": "Konumsal GPS ve Geçmiş Arazi Verileri Tabanlı YSA ile Derinlik Bazlı Besin ve Ağır Metal Haritalama Yazılımı",
+       "how": "Elma bahçelerinden alınan sınırlı sayıda toprak numunesinin GPS koordinatları ile 0-25 cm ve 25-50 cm derinlik verilerini, geçmiş arazi kullanım bilgisiyle harmanlayan ve Yapay Sinir Ağları (YSA) kullanarak Fe, Zn ve Cu dağılım haritaları üreten karar destek yazılımı.",
+       "difference": "Çok sık (20x10 m) ızgara numune toplama zorunluluğunu ortadan kaldırarak sınırlı numuneyle konumsal derinlik haritalaması yapar.",
+       "overcomes": [
+        "İşçilik & ergonomi",
+        "Veri & bağlantı"
+       ],
+       "effect_assumptions": "Saha numune alma ve laboratuvar test maliyetlerinin azalması, geçmiş arazi verilerinin eksiksiz olmasına ve YSA modelinin konumsal genelleme başarısına bağlıdır.",
+       "regulation_fit": "AB Toprak İzleme ve Dayanıklılık Direktifi (eu-soil) hedefleriyle (toprak sağlığı ve kirlilik takibi) uyumludur.",
+       "premortem": "Geçmiş arazi kullanım kayıtlarının belirsiz olduğu durumlarda YSA modelinin derinlik bazlı Fe/Zn veya Cu birikimini hatalı tahmin etmesi riskidir.",
+       "min_experiment": "45 koordinatlı bir elma bahçesi veri seti üzerinde eğitilen YSA modelinin tahmin sonuçlarının, bağımsız kontrol noktalarındaki Fe ve Zn test sonuçlarıyla %80 üzerinde örtüşmesi."
+      }
+     ]
+    },
+    "en": {
+     "title": "AI Software for Soil Analysis and Monitoring in Apple Orchards",
+     "finding": "According to this analysis, there are limited studies focused on utilizing artificial neural networks, smartphone-based color analysis, and machine learning techniques for soil analysis and monitoring processes in apple orchards.",
+     "problem": "Determining soil organic matter, micronutrients (Fe, Zn), and heavy metals (Cu) in apple orchards through traditional laboratory tests and dense grid sampling (20x10 m) requires significant labor, time, and cost, while varying ambient light and shade in field conditions challenge digital imaging solutions.",
+     "existing": [
+      {
+       "what": "Soil Micronutrient Prediction Using Artificial Neural Networks (ANN)",
+       "where": "Turkey",
+       "how": "Soil samples collected from 45 coordinates on a 20x10 m grid at topsoil (0-25 cm) and subsoil (25-50 cm) layers in an apple orchard were fed with GPS coordinates into a feedforward ANN model to predict Fe and Zn levels.",
+       "pros": "Enables site-specific spatial simulation of Fe and Zn levels compared to traditional point measurements.",
+       "cons": "Requires a large initial set of physical soil samples to train the neural network.",
+       "source_dois": [
+        "10.5897/sre11.2218"
+       ]
+      },
+      {
+       "what": "Soil Organic Matter Prediction via Smartphone Images and Machine Learning",
+       "where": "South Korea, Turkey",
+       "how": "Soil images captured via smartphone cameras were converted to CIE-L*a*b* color space and evaluated using machine learning algorithms like Random Forest (RF) to predict organic matter (OM).",
+       "pros": "Allows rapid and non-destructive quantification of soil organic matter (R2 up to 0.759).",
+       "cons": "Variations in illumination levels adversely affect the accuracy of visual predictions.",
+       "source_dois": [
+        "10.7744/kjoas.530106",
+        "10.1016/j.compag.2022.107524"
+       ]
+      },
+      {
+       "what": "Heavy Metal Accumulation Assessment via Historical Land Use and Machine Learning",
+       "where": "Italy (South Tyrol)",
+       "how": "Historical land-use maps from 1850 to 2010 were integrated with georeferenced soil analysis data using Random Forest algorithms to map long-term copper (Cu) and zinc (Zn) accumulation in apple orchards.",
+       "pros": "Reveals long-term soil management impacts through advanced data analytics with an accuracy of 0.72.",
+       "cons": "Requires vast historical spatial datasets and extensive laboratory soil databases.",
+       "source_dois": [
+        "10.1016/j.jhazmat.2021.126631",
+        "10.1016/j.apsoil.2023.105261"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Field Illumination-Resilient Smartphone Software for Soil Organic Matter Estimation",
+       "how": "A mobile software module that automatically calibrates CIE-L*a*b* color space parameters of soil photographs captured in apple orchards against ambient light levels, using a Random Forest algorithm for instant on-field organic matter estimation.",
+       "difference": "Overcomes the illumination dependency of existing digital image approaches by incorporating an automated color calibration layer.",
+       "overcomes": [
+        "İşçilik & ergonomi",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "Reduction in laboratory analysis costs and turnaround time relies on the software's ability to consistently calibrate color parameters under fluctuating ambient light.",
+       "regulation_fit": "Complies with EU Data Act (eu-data-act) data sharing principles and must fulfill cybersecurity requirements under EU Cyber Resilience Act (eu-cra).",
+       "premortem": "Heavy orchard canopy shading or bright glare blinding the color calibration, leading to erroneous organic matter estimations.",
+       "min_experiment": "Comparing smartphone image predictions under varying field light conditions against lab organic matter test results to achieve an R2 > 0.70 threshold."
+      },
+      {
+       "title": "ANN-Based Depth-Specific Nutrient and Heavy Metal Mapping Software via Spatial GPS and Historical Data",
+       "how": "A decision support software that combines sparse GPS-indexed soil sample data at 0-25 cm and 25-50 cm depths with historical land-use records, using Artificial Neural Networks (ANN) to generate spatial distribution maps of Fe, Zn, and Cu in apple orchards.",
+       "difference": "Eliminates the requirement for dense (20x10 m) grid sampling by simulating spatial depth profiles from minimal physical samples.",
+       "overcomes": [
+        "İşçilik & ergonomi",
+        "Veri & bağlantı"
+       ],
+       "effect_assumptions": "Cost and labor savings depend on the completeness of historical land-use data and the generalization performance of the ANN model.",
+       "regulation_fit": "Aligned with the objectives of the EU Soil Monitoring Directive (eu-soil) regarding soil health and contamination monitoring.",
+       "premortem": "Inaccurate depth-specific Fe/Zn or Cu predictions resulting from missing or uncertain historical land-use records.",
+       "min_experiment": "Training an ANN model on a 45-coordinate orchard dataset and verifying that predicted Fe and Zn distributions match independent test sample results with over 80% accuracy."
+      }
+     ]
+    },
+    "proposals_meta": [
+     {
+      "type": "software",
+      "grades": {
+       "problem": "strong",
+       "evidence": "medium",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-data-act",
+       "eu-cra"
+      ],
+      "source_dois": [
+       "10.7744/kjoas.530106",
+       "10.1016/j.compag.2022.107524"
+      ],
+      "novelty_query": "smartphone AND soil organic matter AND color calibration AND random forest AND apple orchard"
+     },
+     {
+      "type": "software",
+      "grades": {
+       "problem": "strong",
+       "evidence": "medium",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-soil"
+      ],
+      "source_dois": [
+       "10.5897/sre11.2218",
+       "10.1016/j.jhazmat.2021.126631"
+      ],
+      "novelty_query": "artificial neural network AND soil nutrients AND heavy metal mapping AND apple orchard AND depth"
+     }
+    ]
+   },
+   "relevance": {
+    "tr": "Elma yetiştiriciliğinde toprak kalitesi, organik madde, besin ve ağır metal yönetimi verimlilik ve sürdürülebilirlik açısından doğrudan ilgilidir.",
+    "en": "Soil quality, organic matter, nutrient, and heavy metal management are directly relevant to productivity and sustainability in apple cultivation."
+   },
+   "sources": [
+    {
+     "doi": "10.1007/s00521-024-10871-2",
+     "title": "Estimation of leaf Mg values of apple trees in early period with machine learning methods",
+     "year": 2024,
+     "countries": [
+      "TR"
+     ]
+    },
+    {
+     "doi": "10.5121/csit.2023.130410",
+     "title": "A Smart Plantmoisture Level Determination System to Determine if the Plant Needs to be Watered or not by using Machine Learning",
+     "year": 2023,
+     "countries": [
+      "US"
+     ]
+    },
+    {
+     "doi": "10.7744/kjoas.530106",
+     "title": "Combination of soil color information and machine learning technique for rapid quantification of soil organic matter",
+     "year": 2026,
+     "countries": [
+      "KR"
+     ]
+    },
+    {
+     "doi": "10.1111/ejss.12095",
+     "title": "Effect of biochar addition on soil respiration partitioning and root dynamics in an apple orchard",
+     "year": 2013,
+     "countries": [
+      "CN",
+      "IT"
+     ]
+    },
+    {
+     "doi": "10.1016/j.apsoil.2023.105261",
+     "title": "Analyzing soil enzymes to assess soil quality parameters in long-term copper accumulation through a machine learning approach",
+     "year": 2024,
+     "countries": [
+      "IT",
+      "NL"
+     ]
+    },
+    {
+     "doi": "10.1016/j.compag.2022.107524",
+     "title": "Illumination levels affect the prediction of soil organic carbon using smartphone-based digital images",
+     "year": 2022,
+     "countries": [
+      "TR",
+      "US"
+     ]
+    },
+    {
+     "doi": "10.5958/0974-0112.2019.00067.7",
+     "title": "Soil fertility appraisal for apple orchards of Himachal Pradesh using GPS and GIS techniques",
+     "year": 2019,
+     "countries": [
+      "IN"
+     ]
+    },
+    {
+     "doi": "10.5897/sre11.2218",
+     "title": "Predicting iron and zinc content of soils in an apple orchard using artificial neural network",
+     "year": 2012,
+     "countries": [
+      "TR"
+     ]
+    },
+    {
+     "doi": "10.1007/978-3-319-19620-6_26",
+     "title": "Software Design of Distribution Map Generation for Soil Parameters Based on VC++",
+     "year": 2015,
+     "countries": []
+    },
+    {
+     "doi": "10.1016/j.jhazmat.2021.126631",
+     "title": "Copper and zinc as a window to past agricultural land-use",
+     "year": 2021,
+     "countries": [
+      "DE",
+      "IT"
+     ]
+    },
+    {
+     "doi": "10.11113/mjfas.v21n6.4715",
+     "title": "Unsupervised Learning for Crop Suitability Clustering Based on Soil Nutrients",
+     "year": 2025,
+     "countries": [
+      "PK"
+     ]
+    },
+    {
+     "doi": "10.22067/jpp.2023.79563.1114",
+     "title": "Evaluation of Plant Parasitic Nematodes in Organic and Conventional Gardening Systems",
+     "year": 2023,
+     "countries": []
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "İşçilik & ergonomi",
+     "en": "Labour & ergonomics",
+     "n": 2
+    },
+    {
+     "tr": "Doğruluk & hata payı",
+     "en": "Accuracy & error rate",
+     "n": 1
+    },
+    {
+     "tr": "Veri & bağlantı",
+     "en": "Data & connectivity",
+     "n": 1
+    }
+   ],
+   "novelty": [],
+   "checks": {
+    "issues": [
+     {
+      "kind": "unsourced_number",
+      "detail": [
+       "80%"
+      ]
+     }
+    ]
+   }
+  },
+  "audit": null
+ }
+}

@@ -1,0 +1,413 @@
+{
+ "id": "transfer:c15:scout:mech",
+ "created": "2026-12-09T00:14:35.401077+00:00",
+ "candidate": {
+  "id": "transfer:c15:scout:mech",
+  "type": "transfer",
+  "crop": "c15",
+  "op": "scout",
+  "layer": "mech",
+  "w": 212,
+  "tr": 1,
+  "es": 6,
+  "eu": 39,
+  "score": 2.328,
+  "regulations": [
+   "eu-machinery-2023-1230",
+   "tr-makine-emniyeti-2026",
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act",
+   "eu-soil"
+  ],
+  "target": "",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ]
+ },
+ "query": "(spinach) AND (monitoring OR \"disease detection\" OR \"yield estimation\" OR \"yield prediction\" OR phenotyping OR scouting) AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)",
+ "published": false,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "date": "2026-12-09",
+   "status": "rejected",
+   "reason": "unknown_doi: ['10.1016/rse.2025.115110']; unsourced_number: ['90%']",
+   "content": {
+    "relevant": true,
+    "relevance_reason": {
+     "tr": "Ispanak üretiminde hastalık tespiti ve verim izleme; yaprak kalitesi, hasat planlaması ve girdi yönetimi açısından kritik bir saha adımıdır.",
+     "en": "Disease detection and yield monitoring in spinach production is a critical field operation for leaf quality, harvest scheduling, and input management."
+    },
+    "tr": {
+     "title": "Ispanak Üretiminde Saha ve Verim İzleme Donanımları",
+     "finding": "Bu analize göre ıspanak saha izlemesinde İHA tabanlı çok bantlı görüntüleme ve derin öğrenme öne çıkarken, kök bölgesi nemi ve yakın yaprak analizini birleştiren entegre donanımlar taranan kaynaklarda sınırlı kalmıştır.",
+     "problem": "Ispanak tarlalarında geleneksel hastalık ve verim tespiti uzmanların el ile incelemesine dayanmakta, bu da yüksek iş gücü gerektirmekte ve insan hatasına açık olmaktadır. Havadan İHA ile yapılan bitki örtüsü indeksi (NDVI, ExG) ve doku analizleri yaprak altı veya erken dönem lezyonları (örneğin antraknoz) ayırt etmede ve toprak altı kök bölgesi dinamiklerini izlemede tek başına yetersiz kalabilmektedir.",
+     "existing": [
+      {
+       "what": "İHA tabanlı çok bantlı ve RGB görüntüleme ile verim haritalama",
+       "where": "Kanada ve Hollanda",
+       "how": "İHA'lar ile farklı gelişim dönemlerinde RGB ve çok bantlı görüntüler toplanarak ExG ve NDVI gibi bitki örtüsü indeksleri ile doku özellikleri çıkarılmakta ve regresyon modelleriyle verim tahmin edilmektedir.",
+       "pros": "Ticari alanlarda hızlı veri toplama imkânı sağlamakta, tohumluk ıspanakta Mask R-CNN ile bitki alanı ve örtü yüzdesi üzerinden verim tahminine olanak tanımaktadır.",
+       "cons": "Farklı üretim sezonları arasında genellenebilirliği kısıtlıdır; kalibrasyon için elle hasat edilen referans alanlara bağımlıdır.",
+       "source_dois": [
+        "10.1016/j.atech.2023.100389",
+        "10.68159/g061972922",
+        "10.1016/j.atech.2022.100129",
+        "10.1155/ioa/1411368"
+       ]
+      },
+      {
+       "what": "Drone taşımalı Yere Nüfuz Eden Radar (GPR) ile kök bölgesi toprak nemi haritalama",
+       "where": "Belçika ve Kanada",
+       "how": "gprSense sistemi ve 110–120 MHz frekans aralığında çalışan drone taşımalı GPR ile ıspanak tarlasında 35–40 cm derinliğe kadar kök bölgesi nem dinamikleri haritalanmaktadır.",
+       "pros": "Tahribatsız biçimde tüm büyüme sezonu boyunca kök bölgesi nem değişimlerini yüksek çözünürlükle izleyebilmektedir.",
+       "cons": "Özel radar donanımı ve gerçek zamanlı tam dalga ters çözüm işleme gerektirmekte, doğrudan yaprak hastalıklarını teşhis etmemektedir.",
+       "source_dois": [
+        "10.1016/j.rse.2025.115110"
+       ]
+      },
+      {
+       "what": "Görüntü işleme ve derin öğrenme (CNN) ile yaprak hastalıkları tespiti",
+       "where": "Hindistan ve Endonezya",
+       "how": "Yaprak görüntülerinden CNN (MobileNetV2, hibrit CNN) ve SVM algoritmaları kullanılarak antraknoz, yalancı mildiyö ve bakteriyel leke gibi hastalıklar sınıflandırılmaktadır.",
+       "pros": "Laboratuvar ve sera ortamlarında yüksek sınıflandırma doğruluğu sağlamakta, IoT ve tek kart bilgisayarlarla (Raspberry Pi) entegre edilebilmektedir.",
+       "cons": "Taranan çalışmaların çoğu tek yaprak fotoğraflarına veya sera/hidroponik sistemlere odaklanmış olup geniş açık tarla koşullarında hareketli donanım entegrasyonu sınırlıdır.",
+       "source_dois": [
+        "10.1109/gcat59970.2023.10353280",
+        "10.1186/s12870-026-08333-z",
+        "10.5281/zenodo.19855366",
+        "10.1109/bts-i2c63534.2024.10942262"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Kök Bölgesi GPR ve Çok Bantlı Sensör Entegreli Havadan İzleme Platformu",
+       "how": "110–120 MHz frekansta çalışan drone taşımalı GPR ünitesi ile çok bantlı RGB/NIR kameralar tek bir uçuş görevinde birleştirilir. GPR ile elde edilen 35–40 cm derinlikteki kök bölgesi nem verisi ile havadan alınan ExG/NDVI indeksleri ve doku özellikleri eşzamanlı işlenerek sulama ve verim tahmini birleşik haritalanır.",
+       "difference": "Mevcut çözümlerde GPR ve çok bantlı İHA sistemleri bağımsız yürütülürken, bu donanım toprak altı nemi ile yeşil aksam gelişimini aynı görevde ilişkilendirir.",
+       "overcomes": [
+        "Maliyet & yatırım",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "Uçuş planlamasının optimize edilmesi, sensör faydalı yükünün hava aracının pil ömrünü kritik düzeyde kısaltmaması ve veri birleştirme yazılımının kalibrasyon ihtiyacını azaltması varsayımına bağlıdır.",
+       "regulation_fit": "AB Veri Yasası (eu-data-act) kapsamında uçuş ve sensör telemetri verilerine çiftçi erişimi sağlanır; bağlantılı hava donanımı Siber Dayanıklılık Yasası (eu-cra) siber güvenlik kriterlerine tabidir. Toprak nemi izleme verileri AB Toprak İzleme Direktifi (eu-soil) hedefleriyle uyumludur.",
+       "premortem": "İHA taşıma kapasitesinin ve pil ağırlığının GPR anteni ile multispectral kamerayı aynı anda taşımaya yetmemesi veya tarladaki metalik/taşlık yapıların radar sinyalini bozması durumunda platform sahada uygulanamaz.",
+       "min_experiment": "1 hektarlık ıspanak parselinde GPR ve multispektral sensörlerin ardışık iki uçuşla test edilerek TDR toprak sensörleri ve manuel verim noktaları ile korelasyonunun R2 > 0.75 seviyesine ulaşması."
+      },
+      {
+       "title": "Traktör / Taşıyıcı Üstü Vis-NIR ve Kenar Yapay Zekâlı Yakın Teşhis Çubuğu",
+       "how": "Ispanak sıraları üzerinde hareket eden bir taşıyıcıya yere bakan yüksek çözünürlüklü kameralar ve Vis-NIR yansıma spektroskopisi sensörleri yerleştirilir. Donanım, yaprak seviyesinde antraknoz gibi lezyonları sınıflandırırken Vis-NIR spektrumu ile yaprak kimyasal ve stres değişimlerini sıra boyunca kaydeder.",
+       "difference": "Yüksekten uçan İHA'ların yaprak altı veya mikro lezyonları kaçırma kısıtını, doğrudan sıra üzerinden yakın tarama ve spektral analizle aşar.",
+       "overcomes": [
+        "İşçilik & ergonomi",
+        "Doğruluk & hata payı",
+        "Dar alan (sıra arası, sera koridoru)"
+       ],
+       "effect_assumptions": "Tarla yüzeyindeki engebenin titreşim sönümleyicilerle izole edilebilmesine ve kenar işlemcinin traktör çalışma hızında gerçek zamanlı çıkarım yapabilmesine bağlıdır.",
+       "regulation_fit": "AB Makine Tüzüğü (eu-machinery-2023-1230) ve Türkiye Makine Emniyeti Yönetmeliği (tr-makine-emniyeti-2026) temel sağlık ve güvenlik kurallarına uygun tasarlanmalıdır; gömülü yapay zekâ bileşenleri AB Yapay Zekâ Yasası (eu-ai-act) gerekliliklerine tabidir.",
+       "premortem": "Ispanak yapraklarının yoğun kanopi oluşturması nedeniyle optik ve spektral sensörlerin toz, çamur veya yaprak sürtünmesiyle hızla kirlenerek okuma hassasiyetini kaybetmesi.",
+       "min_experiment": "100 metrelik bir sıra üzerinde taşınabilir prototip çubukla 10 farklı antraknoz lezyonlu ve sağlıklı noktanın taranması ve sınıflandırma doğruluğunun %90 üzerine çıkması."
+      }
+     ]
+    },
+    "en": {
+     "title": "Field and Yield Monitoring Hardware in Spinach Production",
+     "finding": "According to this analysis, while UAV-based multispectral imaging and deep learning dominate spinach field monitoring, integrated hardware combining root-zone moisture and proximal leaf analysis remains limited in the screened literature.",
+     "problem": "Traditional disease and yield estimation in spinach fields relies on manual expert inspection, which is labor-intensive and prone to human error. Aerial UAV vegetation indices (NDVI, ExG) and texture features alone may fall short in resolving sub-canopy or early foliar lesions (such as anthracnose) and dynamic sub-surface root-zone characteristics.",
+     "existing": [
+      {
+       "what": "UAV-based multispectral and RGB imaging for yield mapping",
+       "where": "Canada and Netherlands",
+       "how": "RGB and multispectral images collected by UAVs across multiple growth stages are used to extract vegetation indices (ExG, NDVI) and texture metrics, which are correlated with yield via regression models.",
+       "pros": "Enables rapid data collection across commercial fields and allows seed yield estimation via Mask R-CNN derived canopy cover and plant area.",
+       "cons": "Cross-year generalizability is limited; heavily dependent on manually harvested calibration points.",
+       "source_dois": [
+        "10.1016/j.atech.2023.100389",
+        "10.68159/g061972922",
+        "10.1016/j.atech.2022.100129",
+        "10.1155/ioa/1411368"
+       ]
+      },
+      {
+       "what": "Drone-borne Ground-Penetrating Radar (GPR) for root-zone soil moisture mapping",
+       "where": "Belgium and Canada",
+       "how": "A drone-borne GPR system (gprSense) operating in the 110–120 MHz range maps spatio-temporal soil moisture dynamics down to 35–40 cm depth in spinach fields using full-wave inversion.",
+       "pros": "Non-destructively maps high-resolution root-zone moisture dynamics across an entire growing season.",
+       "cons": "Requires specialized radar hardware and full-wave inversion computation; does not directly diagnose foliar crop diseases.",
+       "source_dois": [
+        "10.1016/rse.2025.115110"
+       ]
+      },
+      {
+       "what": "Computer vision and deep learning (CNN) for leaf disease detection",
+       "where": "India and Indonesia",
+       "how": "Leaf images are classified using CNN architectures (MobileNetV2, hybrid CNNs) and SVMs to detect diseases like anthracnose, downy mildew, and bacterial spot.",
+       "pros": "High classification accuracy under laboratory and greenhouse conditions; integrable with single-board computers (Raspberry Pi) and IoT.",
+       "cons": "Screened studies mostly rely on isolated leaf imagery or protected hydroponic setups, with limited integration onto mobile field hardware.",
+       "source_dois": [
+        "10.1109/gcat59970.2023.10353280",
+        "10.1186/s12870-026-08333-z",
+        "10.5281/zenodo.19855366",
+        "10.1109/bts-i2c63534.2024.10942262"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Airborne Monitoring Platform Integrating Root-Zone GPR and Multispectral Sensors",
+       "how": "Combines a 110–120 MHz drone-borne GPR module with multispectral RGB/NIR cameras in synchronized survey routines. Root-zone soil moisture data down to 35–40 cm depth from GPR is integrated with aerial ExG/NDVI indices and textural features to generate unified irrigation and yield prediction maps.",
+       "difference": "Integrates sub-surface soil moisture sounding and above-ground canopy greenness into a single sensing mission, unlike disjointed UAV operations.",
+       "overcomes": [
+        "Maliyet & yatırım",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "Relies on optimized flight mission planning, payload weights that do not critically compromise UAV battery endurance, and data fusion software reducing ground calibration needs.",
+       "regulation_fit": "Complies with EU Data Act (eu-data-act) by ensuring farmer access to connected flight and sensor data; wireless payload falls under Cyber Resilience Act (eu-cra). Soil moisture tracking aligns with EU Soil Monitoring Directive (eu-soil) objectives.",
+       "premortem": "Excessive payload weight and power consumption draining drone batteries prematurely, or subsurface stone/salinity anomalies creating severe radar scattering that invalidates inversion models.",
+       "min_experiment": "Deploy GPR and multispectral sensors in sequential flights over a 1-ha spinach plot, benchmarking correlation against in-situ TDR moisture probes and yield sampling at R2 > 0.75."
+      },
+      {
+       "title": "Tractor/Rig-Mounted Vis-NIR and Edge-AI Proximal Crop Diagnostic Boom",
+       "how": "Downward-facing high-resolution cameras and Vis-NIR reflectance spectroscopy modules are mounted on an over-canopy rig moving through spinach beds. The system executes edge inference for foliar lesions like anthracnose while logging Vis-NIR reflectance profiles along crop rows.",
+       "difference": "Resolves the limitation of high-altitude UAVs in detecting early-stage micro-lesions and subtle foliar spectral shifts via close-proximity scanning.",
+       "overcomes": [
+        "İşçilik & ergonomi",
+        "Doğruluk & hata payı",
+        "Dar alan (sıra arası, sera koridoru)"
+       ],
+       "effect_assumptions": "Depends on mechanical dampeners isolating field vibration and edge AI hardware processing image and spectral streams at standard field operating speeds.",
+       "regulation_fit": "Must comply with safety standards under EU Machinery Regulation (eu-machinery-2023-1230) and Turkish Machinery Safety Regulation (tr-makine-emniyeti-2026); embedded AI models adhere to EU AI Act (eu-ai-act) timeline.",
+       "premortem": "Dense spinach canopy kicking up dust and moisture that rapidly soils optical lenses and Vis-NIR sensor windows, causing severe signal degradation during continuous field runs.",
+       "min_experiment": "Run a boom prototype over a 100-meter field row targeting 10 confirmed anthracnose spots and healthy controls, validating real-time classification accuracy above 90%."
+      }
+     ]
+    },
+    "proposals_meta": [
+     {
+      "type": "machine",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-data-act",
+       "eu-cra",
+       "eu-soil"
+      ],
+      "source_dois": [
+       "10.1016/j.rse.2025.115110",
+       "10.1016/j.atech.2023.100389",
+       "10.1155/ioa/1411368"
+      ],
+      "novelty_query": "drone GPR AND multispectral spinach yield soil moisture"
+     },
+     {
+      "type": "machine",
+      "grades": {
+       "problem": "strong",
+       "evidence": "medium",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-machinery-2023-1230",
+       "tr-makine-emniyeti-2026",
+       "eu-ai-act"
+      ],
+      "source_dois": [
+       "10.1016/j.jfca.2025.108682",
+       "10.5281/zenodo.19855366",
+       "10.1109/gcat59970.2023.10353280"
+      ],
+      "novelty_query": "spinach proximal sensing Vis-NIR disease boom"
+     }
+    ]
+   },
+   "relevance": {
+    "tr": "Ispanak üretiminde hastalık tespiti ve verim izleme; yaprak kalitesi, hasat planlaması ve girdi yönetimi açısından kritik bir saha adımıdır.",
+    "en": "Disease detection and yield monitoring in spinach production is a critical field operation for leaf quality, harvest scheduling, and input management."
+   },
+   "sources": [
+    {
+     "doi": "10.68159/g061972922",
+     "title": "UAV-Based Yield Estimation of Spinach Using Vegetation Indices and Multispectral Imagery",
+     "year": 2024,
+     "countries": []
+    },
+    {
+     "doi": "10.1016/j.compag.2023.108579",
+     "title": "Design, fabrication and evaluation of a robot for plant nutrient monitoring in greenhouse (case study: Iron nutrient in spinach)",
+     "year": 2024,
+     "countries": [
+      "IR",
+      "US"
+     ]
+    },
+    {
+     "doi": "10.1109/gcat59970.2023.10353280",
+     "title": "Optimizing Convolutional Neural Networks and Support Vector Machines for Spinach Disease Detection: A Hyperparameter Tuning Study",
+     "year": 2023,
+     "countries": [
+      "IN"
+     ]
+    },
+    {
+     "doi": "10.1016/j.atech.2023.100389",
+     "title": "Spinach Yield Mapping Using Multispectral UAV Imagery",
+     "year": 2023,
+     "countries": [
+      "CA"
+     ]
+    },
+    {
+     "doi": "10.1016/j.atech.2022.100129",
+     "title": "Estimation of spinach (Spinacia oleracea) seed yield with 2D UAV data and deep learning",
+     "year": 2022,
+     "countries": [
+      "NL"
+     ]
+    },
+    {
+     "doi": "10.1186/s12870-026-08333-z",
+     "title": "A hybrid CNN model for multi-class freshness and disease detection in local spinach varieties",
+     "year": 2026,
+     "countries": [
+      "IN"
+     ]
+    },
+    {
+     "doi": "10.3835/plantgenome2019.03.0027",
+     "title": "Developing Growth‐Associated Molecular Markers Via High‐Throughput Phenotyping in Spinach",
+     "year": 2019,
+     "countries": [
+      "KR",
+      "US"
+     ]
+    },
+    {
+     "doi": "10.1109/bts-i2c63534.2024.10942262",
+     "title": "An Automatic Nutrition Distribution and Disease Detection System for Hydroponic Spinach Plants Using IoT and Deep Learning",
+     "year": 2024,
+     "countries": [
+      "ID"
+     ]
+    },
+    {
+     "doi": "10.5281/zenodo.19855366",
+     "title": "Developing a CNN-Based Model for Automated Detection of Anthracnose Disease in Spinach Leaves",
+     "year": 2026,
+     "countries": []
+    },
+    {
+     "doi": "10.3389/fpls.2025.1654904",
+     "title": "Genome-wide association study and genome prediction of tallness trait in spinach phenotyping",
+     "year": 2025,
+     "countries": [
+      "SA",
+      "US"
+     ]
+    },
+    {
+     "doi": "10.1016/j.jfca.2025.108682",
+     "title": "Detection of imidacloprid in spinach using spectral technology and machine learning",
+     "year": 2025,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1016/j.rse.2025.115110",
+     "title": "Automated drone-borne GPR mapping of root-zone soil moisture for precision irrigation",
+     "year": 2025,
+     "countries": [
+      "BE",
+      "CA"
+     ]
+    },
+    {
+     "doi": "10.1155/ioa/1411368",
+     "title": "Integrating Vegetation Indices and Texture Features From UAS Imagery to Improve Yield Prediction and Growth Analysis of Spinach (Spinacia oleracea L.)",
+     "year": 2026,
+     "countries": [
+      "MX",
+      "TH",
+      "US"
+     ]
+    },
+    {
+     "doi": "10.1109/icitsi65188.2024.10929355",
+     "title": "Development of a Fuzzy Logic and IoT-Based Automated Irrigation System for Water Spinach Cultivation",
+     "year": 2024,
+     "countries": [
+      "ID"
+     ]
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "İşçilik & ergonomi",
+     "en": "Labour & ergonomics",
+     "n": 6
+    },
+    {
+     "tr": "Doğruluk & hata payı",
+     "en": "Accuracy & error rate",
+     "n": 3
+    },
+    {
+     "tr": "Maliyet & yatırım",
+     "en": "Cost & investment",
+     "n": 3
+    },
+    {
+     "tr": "Veri & bağlantı",
+     "en": "Data & connectivity",
+     "n": 3
+    },
+    {
+     "tr": "Hız & kapasite",
+     "en": "Speed & capacity",
+     "n": 1
+    },
+    {
+     "tr": "Dar alan (sıra arası, sera koridoru)",
+     "en": "Narrow space (rows, greenhouse aisles)",
+     "n": 1
+    },
+    {
+     "tr": "Güvenlik & mevzuat",
+     "en": "Safety & regulation",
+     "n": 1
+    }
+   ],
+   "novelty": [],
+   "checks": {
+    "issues": [
+     {
+      "kind": "unknown_doi",
+      "detail": [
+       "10.1016/rse.2025.115110"
+      ]
+     },
+     {
+      "kind": "unsourced_number",
+      "detail": [
+       "90%"
+      ]
+     }
+    ]
+   }
+  },
+  "audit": null
+ }
+}

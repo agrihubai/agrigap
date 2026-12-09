@@ -1,6 +1,32 @@
 {
- "generated": "2026-12-07T08:11:25.380762+00:00",
+ "generated": "2026-12-09T00:15:49.675161+00:00",
  "cards": [
+  {
+   "id": "neighbor:c47:process:digi",
+   "file": "neighbor-c47-process-digi.json",
+   "type": "neighbor",
+   "crop": "c47",
+   "op": "process",
+   "layer": "digi",
+   "status": "ok",
+   "published": true,
+   "created": "2026-12-09T00:15:49.670262+00:00",
+   "title_tr": "Çay İşleme ve Kurutmada Yapay Zekâ Destekli Gerçek Zamanlı Süreç ve Kalite Kontrolü",
+   "title_en": "AI-Supported Real-Time Process and Quality Control in Tea Processing and Drying"
+  },
+  {
+   "id": "transfer:c15:scout:mech",
+   "file": "transfer-c15-scout-mech.json",
+   "type": "transfer",
+   "crop": "c15",
+   "op": "scout",
+   "layer": "mech",
+   "status": "rejected",
+   "published": false,
+   "created": "2026-12-09T00:14:35.401077+00:00",
+   "title_tr": "Ispanak Üretiminde Saha ve Verim İzleme Donanımları",
+   "title_en": "Field and Yield Monitoring Hardware in Spinach Production"
+  },
   {
    "id": "neighbor:c19:soil:digi",
    "file": "neighbor-c19-soil-digi.json",

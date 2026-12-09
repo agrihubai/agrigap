@@ -7,6 +7,9 @@ Durum kararı: **A** çözüm var ve yaygın · **B** çözüm başka yerde var 
 
 | Tarih | Rapor | Ürün | Bölge | Durum | Olgunluk | Tür |
 |---|---|---|---|---|---|---|
+| 2026-12-09 | [Enginar: İlaçlama (bitki koruma) işinde makine & donanım: dünyada yalnızca 4 yayın; aynı gruptaki ürünlerde bu iş için ortanca 38 yayın](2026-12-09-trg-065-enginar.md) | Enginar | TR+EU | D | insufficient_evidence | Otomatik tarama |
+| 2026-12-09 | [Tarımsal atıklar: Kilometre sıfır: atık kaynağı ile işleyiciyi eşleştirme ve taşıma maliyeti](2026-12-09-trg-031-tarimsal-atiklar.md) | Tarımsal atıklar | TR+EU | D | insufficient_evidence | Otomatik tarama |
+| 2026-12-09 | [Bitki artıkları: Kompost ve böcek yemi olacak bitki artığında kalıcı pestisit kalıntısının ucuz ön taraması](2026-12-09-trg-030-bitki-artiklari.md) | Bitki artıkları | TR+EU | D | insufficient_evidence | Otomatik tarama |
 | 2026-12-07 | [Enginar: Hasat işinde yazılım & yapay zekâ: dünyada yalnızca 3 yayın; aynı gruptaki ürünlerde bu iş için ortanca 43 yayın](2026-12-07-trg-061-enginar.md) | Enginar | TR+EU | D | insufficient_evidence | Otomatik tarama |
 | 2026-12-07 | [Zeytin: Budama artıklarının yakılmadan yerinde değerlendirilmesi — enerji tüketimi ve üretimiyle kesişimi](2026-12-07-trg-029-zeytin.md) | Zeytin | TR+EU | A | no_field_proven | Otomatik tarama |
 | 2026-12-07 | [Zeytin: Budama artıklarının yakılmadan yerinde değerlendirilmesi — gıda güvenliği ve insan sağlığıyla kesişimi](2026-12-07-trg-028-zeytin.md) | Zeytin | TR+EU | A | no_field_proven | Otomatik tarama |

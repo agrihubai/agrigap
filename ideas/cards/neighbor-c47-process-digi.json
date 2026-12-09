@@ -1,0 +1,358 @@
+{
+ "id": "neighbor:c47:process:digi",
+ "created": "2026-12-09T00:15:49.670262+00:00",
+ "candidate": {
+  "id": "neighbor:c47:process:digi",
+  "type": "neighbor",
+  "crop": "c47",
+  "op": "process",
+  "layer": "digi",
+  "w": 20,
+  "tr": 1,
+  "es": 0,
+  "eu": 6,
+  "score": 0.707,
+  "regulations": [
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act",
+   "eu-wfd-food-waste"
+  ],
+  "target": "",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ],
+  "neighbor": "c46",
+  "neighbor_w": 105,
+  "expected": 106
+ },
+ "query": "(\"Camellia sinensis\" OR \"tea plantation\" OR \"tea plant\") AND (drying OR dryer OR dehydration OR peeling OR shelling OR pitting OR \"post-harvest processing\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+ "published": true,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "date": "2026-12-09",
+   "status": "ok",
+   "reason": "",
+   "content": {
+    "relevant": true,
+    "relevance_reason": {
+     "tr": "Çay işlemede fermantasyon ve kurutma sonrası derecelendirme aşamaları ürün kalitesini ve pazar değerini doğrudan belirlemekte olup görüntü işleme ve yapay zekâ yazılımlarıyla otomatikleştirilmeye uygundur.",
+     "en": "In tea processing, fermentation and post-drying grading directly determine product quality and market value, making them suitable for automation using computer vision and AI software."
+    },
+    "tr": {
+     "title": "Çay İşleme ve Kurutmada Yapay Zekâ Destekli Gerçek Zamanlı Süreç ve Kalite Kontrolü",
+     "finding": "Bu analize göre çay işlemede fermantasyon takibi ve kurutma sonrası granül derecelendirmesi için bilgisayarlı görü ve evrişimli sinir ağları denenmiş olsa da fabrikalarda uçtan uca entegre kurutma izleme yazılımlarına taranan kaynaklarda rastlanmadı.",
+     "problem": "Geleneksel siyah çay işleme sürecinde fermantasyonun optimum anı ve kurutma sonrası granül kalitesi uzmanların koku, renk ve tat takibine dayalı manuel yöntemlerle izlenmektedir. Bu durum yüksek iş gücü gerektirmekte, verimsizliğe yol açmakta, parti heterojenliğine ve işleme firelerine sebep olmaktadır.",
+     "existing": [
+      {
+       "what": "IoT ve Evrişimli Sinir Ağları (CNN) ile optimum çay fermantasyonu tespiti",
+       "where": "Kenya / Sisibo Çay Fabrikası",
+       "how": "Raspberry Pi 3 ve kamera donanımı ile fermantasyon sırasında gerçek zamanlı çay görüntüleri alınarak derin CNN ve çoğunluk oylaması tekniğiyle renk değişiminden fermantasyonun bittiği an tespit edilmiştir.",
+       "pros": "Geleneksel tadımcı ve duyusal takibe olan bağımlılığı azaltarak fermantasyon sürecini gerçek zamanlı izleyebilmiştir.",
+       "cons": "Sistem yalnızca fermantasyon evresiyle sınırlı kalmış, kurutma aşaması ve kurutma fırını parametreleriyle doğrudan bir yazılımsal geri besleme kurmamıştır.",
+       "source_dois": [
+        "10.5194/jsss-10-153-2021"
+       ]
+      },
+      {
+       "what": "Bilgisayarlı görü sistemiyle çay granüllerinin kalite derecelendirmesi",
+       "where": "Bangladeş",
+       "how": "Kurutma sonrası elde edilen çay granüllerinin uygun aydınlatma altında yüksek çözünürlüklü görüntüleri alınarak fiziksel parametrelerine göre dört standart kalite derecesine (BOP, GBOP, CD, PF) göre sınıflandırılmıştır.",
+       "pros": "Zahmetli, maliyetli ve heterojen sonuç veren geleneksel manuel çay derecelendirme sürecini otomatikleştirmiştir.",
+       "cons": "Kurutma hattı boyunca gerçek zamanlı hat üstü (in-line) dinamik kurutma kontrolü sunmamakta, işlem bittikten sonraki parti ayrımına odaklanmaktadır.",
+       "source_dois": [
+        "10.1016/j.jafr.2021.100210"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "IoT ve CNN Tabanlı Hat Üstü Fermantasyon ve Kurutma Geçiş İzleme Yazılımı",
+       "how": "Fermantasyon ve kurutma bantları üzerine yerleştirilen kamera ve Raspberry Pi tabanlı IoT modüllerinden toplanan görüntüler evrişimli sinir ağları (CNN) ile işlenir. Renk ve doku değişimleri analiz edilerek optimum fermantasyon seviyesine ulaşıldığında operatöre veya fırın besleme hattına gerçek zamanlı uyarı gönderilir.",
+       "difference": "mevcut çözümden farkı: Fermantasyon tespitini sadece bağımsız bir görüntü kaydı olmaktan çıkarıp kurutma öncesi bekleme sürelerini engelleyecek hat üzeri bir karar destek yazılımına dönüştürmesidir.",
+       "overcomes": [
+        "İşçilik & ergonomi",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "İş gücü ve ürün fire tasarrufu, kamera lenslerinin fabrika içi buhar ve tozdan etkilenmeden net görüntü alabilmesine ve çay tabakası kalınlığının homojen olmasına bağlıdır.",
+       "regulation_fit": "Direktif (AB) 2025/1892 (Atık Çerçeve Direktifi değişikliği) kapsamında işleme ve imalat sektöründeki gıda atıklarını azaltma hedefleriyle uyumludur; IoT yazılımı Tüzük (AB) 2024/2847 (Siber Dayanıklılık Yasası) gerekliliklerine tabi olacaktır.",
+       "premortem": "Fabrikadaki nem, yoğun buhar ve aydınlatma değişkenliği sebebiyle CNN modelinin renk değişimlerini hatalı sınıflandırması ve çayın aşırı fermente olarak kalitesini kaybetmesi.",
+       "min_experiment": "Sisibo fabrikasındaki prototipe benzer tek bir konveyör bandında 50 parti fermantasyon süresince IoT kamerası ile alınan görüntülerin CNN sınıflandırma doğruluğunun manuel uzman kararlarıyla karşılaştırılması."
+      },
+      {
+       "title": "Kurutma Sonrası Çok Sınıflı Granül Boyut ve Kalite Analiz Yazılımı",
+       "how": "Kurutulmuş çay granüllerinin (BOP, GBOP, CD, PF) döküldüğü konveyör üzerinde bilgisayarlı görü algoritmalarıyla sürekli görüntü analizi yapılır. Granül boyutu ve heterojenlik sapmaları anlık olarak tespit edilerek kurutma ve tasnif parametrelerine yazılımsal geri bildirim verilir.",
+       "difference": "mevcut çözümden farkı: Manuel laboratuvar veya parti sonu örnekleme yerine, kurutma çıkışında sürekli akan granülleri gerçek zamanlı değerlendirerek kurutma hatalarına anında müdahale imkânı sunmasıdır.",
+       "overcomes": [
+        "Bitki ve ürün değişkenliği",
+        "İşçilik & ergonomi",
+        "Maliyet & yatırım"
+       ],
+       "effect_assumptions": "Maliyet ve iş gücü avantajı, kurutma sonrası tasnif bantlarındaki akış hızının kameranın görüntü yakalama frekansını aşmamasına ve aydınlatma kabininin stabil kalmasına bağlıdır.",
+       "regulation_fit": "Tüzük (AB) 2023/2854 (AB Veri Yasası) uyarınca kurutma ve işleme makinelerinden toplanan parti verilerine kullanıcı erişimi sağlanabilir; Direktif (AB) 2025/1892 gıda atığı azaltma hedeflerini destekler.",
+       "premortem": "Aşırı tozlanma nedeniyle optik sensör yüzeylerinin kapanması ve yüksek bant hızlarında granüllerin örtüşmesi sonucu yapay zekânın yanlış fraksiyon hesabı yapması.",
+       "min_experiment": "Kurutulmuş dört farklı çay derecesinden (BOP, GBOP, CD, PF) hazırlanan 10'ar kg'lık numunelerin standart test kabininde bilgisayarlı görü yazılımıyla ayrıştırılıp manuel elek sonuçlarıyla tutarlılığının ölçülmesi."
+      }
+     ]
+    },
+    "en": {
+     "title": "AI-Supported Real-Time Process and Quality Control in Tea Processing and Drying",
+     "finding": "According to this analysis, although computer vision and convolutional neural networks have been tested for fermentation monitoring and post-drying granule grading in tea processing, integrated end-to-end drying monitoring software in factories was not found in the scanned sources.",
+     "problem": "In traditional black tea processing, the optimal fermentation stage and post-drying granule quality are monitored manually through taster evaluations based on smell, color, and taste. This process requires intensive labor, causes operational inefficiency, and results in batch heterogeneity and processing losses.",
+     "existing": [
+      {
+       "what": "Optimum tea fermentation detection using IoT and Convolutional Neural Networks (CNNs)",
+       "where": "Kenya / Sisibo Tea Factory",
+       "how": "A prototype comprising a Raspberry Pi 3 and a Pi camera captured real-time images during fermentation, using deep CNNs and majority voting techniques to identify optimum fermentation based on color changes.",
+       "pros": "Reduced dependence on manual sensory tracking by tea tasters and enabled real-time monitoring of the fermentation process.",
+       "cons": "Remained restricted to the fermentation stage without direct software feedback loops into the drying stage or dryer temperature settings.",
+       "source_dois": [
+        "10.5194/jsss-10-153-2021"
+       ]
+      },
+      {
+       "what": "Quality grading of tea granules using a computer vision system",
+       "where": "Bangladesh",
+       "how": "Captured high-resolution images of dried tea granules under controlled illumination to classify them into four standard quality grades (BOP, GBOP, CD, PF) based on physical parameters.",
+       "pros": "Automated the laborious, costly, and inconsistent traditional manual tea grading process.",
+       "cons": "Focused on post-process batch sorting rather than providing real-time in-line dynamic control across the drying line.",
+       "source_dois": [
+        "10.1016/j.jafr.2021.100210"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "In-Line Fermentation-to-Drying Transition Monitoring Software via IoT and CNN",
+       "how": "Captures images using IoT camera modules (Raspberry Pi setup) installed above fermentation and drying lines and processes them with CNNs. Real-time changes in color and texture trigger automated alerts to operators or feeding lines when the optimum fermentation threshold is reached.",
+       "difference": "Transforms standalone image logging into an integrated decision-support tool directly bridging fermentation timing with dryer feeding.",
+       "overcomes": [
+        "İşçilik & ergonomi",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "Labor and waste reduction depend on camera lenses remaining clean under factory steam/dust and tea layer thickness remaining uniform.",
+       "regulation_fit": "Aligns with Directive (EU) 2025/1892 waste reduction targets in processing/manufacturing; connected IoT software falls under Regulation (EU) 2024/2847 (Cyber Resilience Act).",
+       "premortem": "Factory humidity, heavy vapor, and changing ambient light causing CNN misclassification of color transitions, leading to over-fermentation and degraded quality.",
+       "min_experiment": "Deploy an IoT camera prototype over a single conveyor for 50 fermentation batches and benchmark CNN classification accuracy against experienced tea taster decisions."
+      },
+      {
+       "title": "Post-Drying Multi-Grade Tea Granule Size and Quality Analysis Software",
+       "how": "Executes continuous computer vision analysis on dried tea granules (BOP, GBOP, CD, PF) moving on sorting conveyors. Real-time deviations in granule dimensions and homogeneity generate instant software feedback for drying and sifting parameters.",
+       "difference": "Replaces manual post-batch sampling with continuous in-line inspection immediately after drying, allowing rapid correction of upstream drying defects.",
+       "overcomes": [
+        "Bitki ve ürün değişkenliği",
+        "İşçilik & ergonomi",
+        "Maliyet & yatırım"
+       ],
+       "effect_assumptions": "Cost and labor gains rely on conveyor feed rates not exceeding camera frame capture limits and maintaining illumination stability.",
+       "regulation_fit": "User access to processing data complies with Regulation (EU) 2023/2854 (EU Data Act); supports food waste reduction goals under Directive (EU) 2025/1892.",
+       "premortem": "Optical dust accumulation and granule overlapping at high conveyor velocities causing faulty granule area estimation and incorrect sorting.",
+       "min_experiment": "Run 10 kg samples of each of the four tea grades (BOP, GBOP, CD, PF) through a vision test rig to verify consistency against manual sieve analysis."
+      }
+     ]
+    },
+    "proposals_meta": [
+     {
+      "type": "software",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "medium",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-wfd-food-waste",
+       "eu-cra"
+      ],
+      "source_dois": [
+       "10.5194/jsss-10-153-2021",
+       "10.1007/978-3-031-23636-5_20"
+      ],
+      "novelty_query": "tea fermentation AND drying AND computer vision AND CNN"
+     },
+     {
+      "type": "software",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "medium",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-data-act",
+       "eu-wfd-food-waste"
+      ],
+      "source_dois": [
+       "10.1016/j.jafr.2021.100210"
+      ],
+      "novelty_query": "tea granules AND quality grading AND computer vision AND in-line"
+     }
+    ]
+   },
+   "relevance": {
+    "tr": "Çay işlemede fermantasyon ve kurutma sonrası derecelendirme aşamaları ürün kalitesini ve pazar değerini doğrudan belirlemekte olup görüntü işleme ve yapay zekâ yazılımlarıyla otomatikleştirilmeye uygundur.",
+    "en": "In tea processing, fermentation and post-drying grading directly determine product quality and market value, making them suitable for automation using computer vision and AI software."
+   },
+   "sources": [
+    {
+     "doi": "10.1016/j.jafr.2021.100210",
+     "title": "Characterization of tea (Camellia sinensis) granules for quality grading using computer vision system",
+     "year": 2021,
+     "countries": [
+      "BD"
+     ]
+    },
+    {
+     "doi": "10.5194/jsss-10-153-2021",
+     "title": "An internet of things (IoT)-based optimum tea fermentation detection model using convolutional neural networks (CNNs) and majority voting techniques",
+     "year": 2021,
+     "countries": [
+      "DE",
+      "KE",
+      "RW"
+     ]
+    },
+    {
+     "doi": "10.1016/j.compag.2024.109795",
+     "title": "Non-destructive monitoring of tea plant growth through UAV spectral imagery and meteorological data using machine learning and parameter optimization algorithms",
+     "year": 2024,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.3390/rs18172923",
+     "title": "Deep Learning-Based Monitoring of Tea Plant Growth and Nitrogen Status Using UAV Multisource Remote Sensing Features",
+     "year": 2026,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1094/pdis-12-21-2698-a",
+     "title": "Transcriptome Profiling of the Leaf Spot Pathogen, Pestalotiopsis trachicarpicola, and Its Host, Tea (Camellia sinensis), During Infection",
+     "year": 2022,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1063/1.5098408",
+     "title": "Morphological and molecular characterization of 5 accessions of tea (Camellia sinensis (L.) O. Kuntze) exploited to develop high quality and quantity yield",
+     "year": 2019,
+     "countries": [
+      "ID"
+     ]
+    },
+    {
+     "doi": "10.1007/978-3-031-23636-5_20",
+     "title": "Application of Computing Techniques in Monitoring Black Tea Processing for Improved Quality: Review and Future Directions",
+     "year": 2023,
+     "countries": [
+      "DE",
+      "KE",
+      "RW"
+     ]
+    },
+    {
+     "doi": "10.20884/1.api.2019.7.2.2455",
+     "title": "Molecular docking tangeretin and kaempferol compound against antiapoptotic Bcl-xL: in silico study",
+     "year": 2019,
+     "countries": [
+      "FR",
+      "ID"
+     ]
+    },
+    {
+     "doi": "10.1007/s10845-015-1189-3",
+     "title": "An integrated approach to machine selection problem using fuzzy SMART-fuzzy weighted axiomatic design",
+     "year": 2016,
+     "countries": [
+      "TR"
+     ]
+    },
+    {
+     "doi": "10.1016/j.foodchem.2024.139641",
+     "title": "Unlocking the elemental signature of European tea gardens: Implications for tea traceability",
+     "year": 2024,
+     "countries": [
+      "IT"
+     ]
+    },
+    {
+     "doi": "10.31357/fesympo.v27.7128",
+     "title": "Conversion of Marginalized Tea Lands into Timber Plantations and its Impact on Soil Organic Carbon Content: A Case Study in Central Highlands of Sri Lanka",
+     "year": 2024,
+     "countries": []
+    },
+    {
+     "doi": "10.25134/quagga.v17i2.378",
+     "title": "Test of Antioxidant and Vitamin C Levels in the Combination of Rose Tea (Rosa damascena Mill) and Lemon (Citrus limon L.) with Variations of Clay and Aluminum Frying Pans",
+     "year": 2025,
+     "countries": [
+      "ID"
+     ]
+    },
+    {
+     "doi": "10.56557/japsi/2026/v18i210908",
+     "title": "Surface Morphology of Q235 Mild Steel Using Selected Medicinal Plant Extracts: Phytochemical and SEM - ImageJ Surface Analysis",
+     "year": 2026,
+     "countries": [
+      "NG"
+     ]
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "İşçilik & ergonomi",
+     "en": "Labour & ergonomics",
+     "n": 4
+    },
+    {
+     "tr": "Bitki ve ürün değişkenliği",
+     "en": "Plant and produce variability",
+     "n": 2
+    },
+    {
+     "tr": "Doğruluk & hata payı",
+     "en": "Accuracy & error rate",
+     "n": 1
+    },
+    {
+     "tr": "Maliyet & yatırım",
+     "en": "Cost & investment",
+     "n": 1
+    },
+    {
+     "tr": "Veri & bağlantı",
+     "en": "Data & connectivity",
+     "n": 1
+    }
+   ],
+   "novelty": [
+    {
+     "query": "tea fermentation AND drying AND computer vision AND CNN",
+     "count": 0,
+     "seen": false
+    },
+    {
+     "query": "tea granules AND quality grading AND computer vision AND in-line",
+     "count": 0,
+     "seen": false
+    }
+   ],
+   "checks": {
+    "issues": []
+   }
+  },
+  "audit": null
+ }
+}

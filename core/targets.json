@@ -487,14 +487,16 @@
     "crop_group": "Döngüsel girdiler",
     "crop": "Bitki artıkları",
     "region": "TR+EU",
-    "status": "pending",
+    "status": "published",
     "suggested_by": "Cajamar/Plataforma Tierra eğitimi 2026-11-19",
     "crop_en": "crop residue",
     "crop_label_en": "Crop residues",
     "stage": "Hasat Sonrası & Biyo-Atık",
     "focus": "Kompost ve böcek yemi olacak bitki artığında kalıcı pestisit kalıntısının ucuz ön taraması",
     "focus_en": "Low-cost pre-screening of persistent pesticide residues in crop residues used for compost or insect feed",
-    "query": "(compost OR \"crop residue\" OR \"insect frass\") AND (\"pesticide residue\" OR \"persistent pesticide\") AND (screening OR detection)"
+    "query": "(compost OR \"crop residue\" OR \"insect frass\") AND (\"pesticide residue\" OR \"persistent pesticide\") AND (screening OR detection)",
+    "report": "discoveries/2026-12-09-trg-030-bitki-artiklari.md",
+    "processed_at": "2026-12-09T00:15:58.938020+00:00"
   },
   {
     "id": "TRG-031",
@@ -502,14 +504,16 @@
     "crop_group": "Döngüsel girdiler",
     "crop": "Tarımsal atıklar",
     "region": "TR+EU",
-    "status": "pending",
+    "status": "published",
     "suggested_by": "Cajamar/Plataforma Tierra eğitimi 2026-11-19",
     "crop_en": "agricultural waste",
     "crop_label_en": "Agricultural waste",
     "stage": "Hasat Sonrası & Biyo-Atık",
     "focus": "Kilometre sıfır: atık kaynağı ile işleyiciyi eşleştirme ve taşıma maliyeti",
     "focus_en": "Zero-kilometre matching of residue sources with processors, and transport cost",
-    "query": "(\"agricultural residue\" OR \"agro-industrial waste\") AND (logistics OR \"transport cost\" OR \"spatial matching\") AND (compost OR biochar)"
+    "query": "(\"agricultural residue\" OR \"agro-industrial waste\") AND (logistics OR \"transport cost\" OR \"spatial matching\") AND (compost OR biochar)",
+    "report": "discoveries/2026-12-09-trg-031-tarimsal-atiklar.md",
+    "processed_at": "2026-12-09T00:16:04.135937+00:00"
   },
   {
     "id": "TRG-032",
@@ -1037,5 +1041,40 @@
     "link_domain": "climate",
     "status": "pending",
     "suggested_by": "TRG-029"
+  },
+  {
+    "id": "TRG-064",
+    "production_system": "Sebze Yetiştiriciliği",
+    "crop_group": "Sebzeler",
+    "crop": "Patates",
+    "crop_en": "potato",
+    "stage": "Yetiştirme & Bitki Koruma",
+    "region": "TR",
+    "focus": "Budama, seyreltme & uç alma işinde makine & donanım: dünyada 104 yayın var, TR kaynaklı yayın yok",
+    "focus_en": "Pruning, thinning & topping — machinery & hardware: 104 publications worldwide, none from TR",
+    "crop_label_en": "Potato",
+    "query": "(potato) AND (pruning OR thinning OR deleafing OR \"de-leafing\" OR topping OR \"canopy management\") AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)",
+    "status": "pending",
+    "suggested_by": "Teknoloji Boşluk Haritası",
+    "matrix_cell": "c14|prune|mech"
+  },
+  {
+    "id": "TRG-065",
+    "production_system": "Sebze Yetiştiriciliği",
+    "crop_group": "Sebzeler",
+    "crop": "Enginar",
+    "crop_en": "artichoke",
+    "stage": "Yetiştirme & Bitki Koruma",
+    "region": "TR+EU",
+    "focus": "İlaçlama (bitki koruma) işinde makine & donanım: dünyada yalnızca 4 yayın; aynı gruptaki ürünlerde bu iş için ortanca 38 yayın",
+    "focus_en": "Spraying (crop protection) — Machinery & hardware: only 4 publications worldwide; median of 38 for this task in the same crop group",
+    "crop_label_en": "Artichoke",
+    "query": "(artichoke) AND (spraying OR sprayer OR \"pesticide application\" OR \"plant protection product\") AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)",
+    "status": "published",
+    "suggested_by": "Teknoloji Boşluk Haritası (D adayı)",
+    "matrix_cell": "c16|spray|mech",
+    "d_candidate": true,
+    "report": "discoveries/2026-12-09-trg-065-enginar.md",
+    "processed_at": "2026-12-09T00:15:54.396751+00:00"
   }
 ]

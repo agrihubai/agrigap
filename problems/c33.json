@@ -1,0 +1,1443 @@
+{
+ "crop": "c33",
+ "tr": "Buğday",
+ "en": "Wheat",
+ "date": "2026-12-09",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "FAO'dan Türkiye için buğday tahmini: İyi hasat ithalatı azaltacak",
+   "text": "",
+   "outlet": "Foreks.com",
+   "date": "2026-12-04",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONlg4cV9acGYzRkk3aDE3eHpKZmdQaW9UbHlaYi04aXpscFVLZVFING1aOTA2Wkp6M0U1U1gzdDduYUFfaFR0RTdEOENHUnFIS05pMUQ0SFVKaVdsa2RIVTZSWFNDdWZ6cXFlLXozOTVqUGJBVC1CZzU4Ry11dEVkVVFjaVBHY0tIQy1hNTVkbl92bVllWWx3b19ULWVPLVRtN3F6YnYtNHZpLVM2a3JfeUQwSjUyUjRPdFlhTENEMnZQemxGNjVmRFlRYVBkLUROQ21ScGtKNEFuSkUycXc?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Küresel kuraklık ve sevkiyat kısıtlamaları buğday fiyatlarını tetikliyor",
+   "text": "",
+   "outlet": "Ekonomim",
+   "date": "2026-08-12",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ3ZOcTF1c3JsZmNIVU15Q2thS2ZlUW5hZmNHREVmdGZtRnN2Z2Y0ZTFJRkhZMnZ0TkllaHV6Qkt0ZEotNTNVeHpXYWljVUtXT2FwZWs5SzhoYmhuaVhMa05rdWIyVV94UFZXX1NfNU5YeFdtMTVrSXdJN01PbzU0REIyQXFKc29xczFGaDRITzN0WGZtUE01bGNfMGVxOHMxWlpCdnlGN1dUZGdLM3pzUkZPdTN6T0Jm?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Buğday Fiyatı UA FOB, 7 Dec 2026: EUR 0.149/kg ve Afganistan Açığı",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHBxY1lNMTFOZnJtT1dYdjNrX2oyQkp1Wkl2Q1NFVGVSZk94eWhRU1R4SF9yck9wRkdWcEFTOUNlNVVfZ3RhZjNoc1F2bWR1R0JoeVBrTGdFbThiR1o4SzhqSzdFTk1mTmZYUEUwMDNIczBjdGJibG9SVVhoYmdDWW9RSHFHVER3WUZxS2k1QjNLZzhCTDlTY1VLYUhxcXJackpKbVU4QjkzbEhmaGYwX1Fn?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ağrı'da buğday hasat sezonu başladı",
+   "text": "",
+   "outlet": "Bitlis Haber",
+   "date": "2026-08-05",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHNEpETzltSGpMX3FNNVZSWmQ2QVFIS3F5ZHVOb1JabWxqTVpMNlBBRGtncEpOWkJQRnRkdFlsazRURENRU29FZVdZS1FnRWhXMlJsdUl6X2tlOFMzZnVjckpVNEw4MWRueXNrNlcyYnZjdw?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aşırı sıcaklar: Alman çiftçisi üretim modelini değiştiriyor",
+   "text": "",
+   "outlet": "Deutsche Welle",
+   "date": "2026-07-28",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQODZuSG56TGw0STM3aHZrbGo0NXRpZjVOUmRtSWhVdzJYQ2ptcUh1am1wSXhwaVhEMmNlb3Q0Wjd1Vy1fSDU4RVNmTWtPNGFXZ1Q2V0Y0NVBEb2hKTENuLUE2QmJHSkN0Ti00VkhROGhsZVVYeHJjbC0zSnZXdWZTemhMY25hdW9KTkpUZGdaS2dOLXJRUzI4OUY3UnFwc0lsSnNFT0FvMFRjcDMxSzdUbEFjYlh3dGM2ZDZzN2x5ZHo0bm9rQjBtTjN5aTU3MGtOVmfSAdIBQVVfeXFMTUJCYkFBajEzSkdHMFBYLTdsVXBEUGRBeVJvQ3plT2VLSExySEdISGtlTFdIV05UMUxJSzhKT09IaHgtTEdvZHRWTEVVdTVWc05Bb1ZvaE5hRlp3c2ZGZmUtUTRONzB0MnJPOGpJQXRZdTE0LXlZbDh5YXBmUXNVSFQ4R2gyS2M5UHBpQW1RODU5S082Tl9jQm1Hd04yZ1JWTGNoUktjTkg1T1VveVN5X09FbG1pdFZIMDNwRTRDakc1WkNjTWxQMzdhLUxDVGlSdktn?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Soğuk ve kuraklığa dayanıklı buğday ürettiler",
+   "text": "",
+   "outlet": "MİA Haber",
+   "date": "2026-11-24",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTjdyajh4WGZTZ0Zta0xHSzN1bFpPcEVrbVhNcS1YdFhoUy1EQUNMVzZCOWR2aWNtWkd4amdPTlhEMFBTV1pLem1DUFNQUGhEeTYzV2hpeFVHVDV4ODFYWi1jV1pFa3BCaXVzRTZ1SGR3OGlDTjZfLTZhSHY5V2t2Z2k2SVZpMWw3VEE?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Buğday ekimi başladı: 2026'da 1 dekar buğday ekmek kaça mal oluyor?",
+   "text": "",
+   "outlet": "TarımTR",
+   "date": "2026-10-05",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTE1wU1pPOGNZdnJyR1NzLTV1NTM2QlpuMFRISFNFQ1dBd0VvZVRoU2ZLaS1Ra3Z6UXRhQ1Zmd1BYODQxT1FwTGhuc0VLT0tvaV9KZkJpWlhYWVpRa1ozamRnclRHcWxfRE1GUzdzS3BGQTh1RWItM2o4alNuS3FkRFctYldhTDNFU0xLaUE4MUJJdw?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Buğday üreticisi maliyet kıskacında: “Çiftçi ne yapacak?”",
+   "text": "",
+   "outlet": "BirGün Gazetesi",
+   "date": "2026-08-23",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc1F3S2pwMk5qanlUX2dsczNRZFFuOUV0YUdCM0ZZWFZnTGE0VC01dGp6TF9Eb2NRbkxmQjhsZWJFdl95WjJfcUFjd0lnTlB2QTNxd1Q2NGNwVFV1TmZzaGJWcUZiNy1qMThtblozSm90RF9MUThyTFFyeEtPYkN6Q2UwSlo1Vl9EektYemlBZ0R6Vms?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Havza Buğday Pazarı'nda hasat hareketliliği",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-08-10",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYmF4cGFDNjItdjRETFpNT2c4ZzZWTGU3ak9KZjJzektwalRVb3BnUzhaMjFXQ2ROSENiNnZRVEFjY05hUHM1UHVwUm1DcGVub0xUS3FycW5mTVR2UlpKZ1BVRFh1TkV1aHYzY2tiTDdtZDZkcF9WRGxLT0FjVm43NmZva3BzSVBqejF0TlE4NFhPWHBZV3J2ZG1oN1l0N2N0VVlVbzB6Y3c?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarım emtia piyasasında geçen ay buğday rüzgarı esti",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2026-08-04",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcGNRTDlqeXFrajMyR2gwV2s5VXYxaERYZ0pFRTVmRlNCY2ZTdkZyM1dEdEwxZmxLOVpDUzRDUE1pY0hCRWkwS081WkxvRFFGejA2N3h6QVJZNE9tMUFNV1hoa3ZDXzRiUDJvRmZZOHZMYmkzVGdFSDBQSFVLTWF2TTBQOUs2RDN6TnlCOXFWWnBHWU1uTkhfQw?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Elazığ'da bereketli hasat! 366 bin ton arpa ve buğday bekleniyor",
+   "text": "",
+   "outlet": "CNN Türk",
+   "date": "2026-08-06",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcHkzaUNHMWlzQkJ3eG5HVjdfYzdaeHFPaEt6ckRxSjh5MlROSi1LdXhMLW5BVTlSMmFqb3RiNkhya2V1UDdUbW1vYnpiUk5aYVBXVkhPS2o3UXVZM2V3cG9pbHhYNm9SNlZNOTlhNzlEemRxYXdiOVVLOGI1eHlNNnFaTjdHVU9GUEdPcGE5dTJraFpKbFU5cDNkcTQzbFM4UW9NNA?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "3 bin ton buğday taşıyan gemi battı, 12 Türk mürettebat kayıp!",
+   "text": "",
+   "outlet": "https://www.manisahaber.com/",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXhZYVZWTXBRUGptaV9RNGtSeXk5enRUeDBlT0VGdDR6NFhUMUxBVFVRUzkzSHpxTjNtbnZDV1R1dnFKNFlzZXFlYW5jQktOVmJteVhuemY4YURQRWNzRlQ0aDZxOWJHQWpxdXV1NmtDWlJOQURiRER1cDBIX0ZhYzZzX1Vfd1otWVFRcGNsRnd6Zw?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya Ovası'nda rekor hasat! Buğday ve arpada rekolte beklentiyi aştı",
+   "text": "",
+   "outlet": "Gazete Vatan",
+   "date": "2026-07-30",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX1BSRTRmZlFPd20tel9Ub3pINmJodlhQM2RqNWZSTEM2NlVSTHV5ZWtCM2ZQNnRGUlYtV0ZaWmNnM0Z3Smdvd0ZxdUliSzVJVVcxU2Z2Vmota19reUZhZ3dDeHpGQ09WNzBEV3hkQlZIZXJKMmhIVkljNXdLWE5EdThHLVZWbEl3d3pIWHd5ZlEtdEQ5SGhPX0tiNTlaVUdKTkdLSlMteGgxcG4tX3ZZ?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "TMO hububat piyasalarında ürün arzı bakımından sorun olmadığını bildirdi",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2026-09-11",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQVZOZ3FLdUNIYkZtbUpKN2R5a2R3YTdWckY3bDZmUGQ0b2xxYkRkQmxVRDFtMGhhX01IYlFJRjlWdUxVSTYxdlJ5TkZGeUVmdTItTzgzdW9hbXduc2xPNkR4X0ZUdlNUdjE1NE9ROHNJZmZQS3BUbjBTZmpBYVB3U3ZOcUlRRnlLcGhVcThMM3NmdDNmbXFZQUt4SHp5LWV5Vk12NDkwM1lpd2pUT0VkVjhaOA?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Buğday ekimi öncesi 1 dekar maliyeti: Çiftçinin tarlaya girmeden yapması gereken hesap",
+   "text": "",
+   "outlet": "TarımTR",
+   "date": "2026-09-17",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMkRpdDVIR3cxdnRxWjZrQ0lBYVZ1dU5FRm5iY1JGQXROdnpUS1dDQll5WVh6Ykt0SFVvNHJzVm53VGlvUGtTUkVDV2NieVBCdjY3djZpTzg0NnJzT2xXWHJpeUJUS0V4Vnd5ZE1TU2JLY1VqMVNFVkQ2UjRtSDNSZm5TcDVEYjlGS1pxcXVOUk9uVUhoVDlveVhOcTNOeXAwTWY3cVdvQjdBSldRT1E?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Dünyanın en büyük tarım arazisinde 238 biçerdöver ile hasat TİGEM'de buğday hasadı devam ediyor",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-07-01",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSEVId2U1UjVKM0lzOTBYcjRsbkRCd3cwckhwU0VJN21VSlVPRVVxVXFicks2R2JVbXdYX242NkRjREk4Vl81OXpVX2pSOVNhZmEydVF6Y3pxZkhPNVlTTmRWZHVJaHBURDFMa0VIY012SXB6ell0Sl9JcjBtYlVlZWVOVjVUUXJteVNDeDd4NkFvcHZqRjlSdVh6M01QQVdHZlJaNlQ0djFDYXBGQzBfYXBRWERxc1JQclh5S0pnX0syWHY5S0pvblVhRXhqaHZEenpUQUVHUlVGTm5UQ1d2Q0ptcEk2SzVBbkE?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sivas'ta ilk kez toprakla buluşturulan 5 farklı çeşit buğday hasat edildi",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-08-11",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcDAxZXE4X1VIVmJPemE4SU5mUk9OTUhvdWUzNFlhRFh3V0ZEdzI5Ym5ybTJfcndFUXZkTjlXMEZzRnpia1VqZk9neTFBVGFnaFFGX0JMckFDRWg0ZWJocEt0bzlLMFN2OW1MNThGcmVvRWZJYzN4d3N1NkNzNEhYeE1LOGZ2WlJpZlVqQndZVnkzVUxUT0lma3BBMjU4SElRZnRYZHFTOC1JWklwRHNUV25rNndoZmo5dkNDZnNyTXZpRloxUGlJcExSVldJdXBi?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yağışlarla bereketli geçen arpa ve buğday hasadında biçerdöverler 7/24 sahada",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2026-08-05",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMkt5cllOMzRXamtFY3hPX3hqQUxvYTllbl9iLWdsWElOZ1hHa28yd1JucHhJa3k0SkttZTdmeklpRFpKbnVTU0VZRnlzWjFMZUhJd2k5RFVLcW5vQnkwTFVTQnp1YXU1N2hLMUwyWUxad1AwYThUalRBMThSN0w5cktvd3RRd3FxbTR4Q0ZIdElPUjZwbXlZbmpmNEZfa2s1cTd0Q2Y5QzBPbkpzeXc4b01YdnNBU3VJSkE?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sivas'ta buğday demonstrasyon çalışmalarında ilk hasat gerçekleştirildi",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-08-11",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVDAzRUd1Yk13ZnFXcVRQa0lydVc1SS1jRm9kRnB3dUNOcW5HNkdacUFZVVZxcDdBV3lfRFRvZ0RXMVBlcHAxSVU0SXVxcU0wSkNtRFhScTVwT1lOejd1a0loaGR5VlpyZkNyZUxUX3JaNDVlU25zSW5NMlh3aEMxSUpuSmU0SGVoODByV2tyLVZmejlTN3BUX1M4cW9rM1pMV2UzM2Q1a18xMTdoUTJnOHVEWUh2UDdXazBkSG1UeXBmcHVmTXRCOHpjUDQ?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tekirdağ’da yangın; 300 dönüm buğday ekili alan zarar gördü",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-06-23",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbkVsVmhyd0J4ZHJxdmZ4cnQteHJxN1hCX1NSMk54Vm0yUk5qVGJVamZfVVdmZzVMUXpkSTZoSXBIdkljeDVTU2dnUWdNbUJ4UmFCd0VPWUdnWG1iS3RNOTZYMVZBVF9qVEduUmxKX0FrN2xRQThQcXBydldnZlBGTW5NbmZkaXh5T3loX0xPdHRFYWtRbkF5UjBPbEllUUlnc1HSAaYBQVVfeXFMUEZvZnk1NkJvS3lIZ2F3VU9qUEVaQjNmS3BTYXByemRQelhJY2hza2ZWV0dfY25IQWNQVlc4S1g3X0JyUHFxTWVBMmlxLXJmNTJNd3VfZ2VYUTAtOXZ5cVpJZGk3NnZWMGZuT2l4dGV0NkYtZElSNmlfaUp2ZURJcUwyaE1BUUJpMzhCSkhTcFh4aFJGdTFnWnRIeDNoalp2aTlud3BxZw?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'nin \"dev işletmesi\"nde 238 biçerdöverle hasat, 45 mibzerle ekim yapılıyor",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2026-06-21",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUUVYV08tRDlOZGtzdDBiTlVMMFZxQUlDamNkV0V6OUMwUGJjOEFFdV9yNDN4dVFVbTJMVk5QeGRsbWJZV0RfQ29vQU0yXzRQNXJRQTlJb2RnUl9xWkI0TzF6czRmYnU0VFFFdFBNeV9TWnN1WFAyeFMzQS00dnlJc00xSy0tSVhGTWhpYVlaQjVvQXo2V0dieHRyNzIwdzNFem5xYXZYeW9SWG9MUDktc3V1VXRyXzYtajFn?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bakan Yumaklı: Hasat sezonunu 140 milyon tonluk rekor üretimle kapatacağız",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-08-15",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGJRdTBSUk1iSHFobndQQVR3eGkyR1U5U0JXWk1pTlRaa0pNMV9CdlJGcGhibEotYjNOZm05dkJReGxIY3k0M2NTank1VUZGV1hjcmlUZnpaS1RCOEJ4OVNGWFQ3SEJTZE0xMXQzbzJBRXdITENVaUVCMXdjOExQQXd6Qi1IcW5nbG1hTEhRQ3prbDFmTjV0ZGlGLS1UMF9yc0txcjFOQ1NZSWROUURjUA?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Üretici Hesapladı: Buğdayda Zarar Kapıda Toprak Mahsulleri Ofisi'nin (TMO) 2026 yılı için ekmeklik buğday alım fiyatını ton başına 16 bin 500 lira, kilogram başına ise 16,50 lira olarak açıklamasının ardından üreticiler maliyet hesaplarını masaya yatırdı. Lalapa",
+   "text": "",
+   "outlet": "Instagram",
+   "date": "2026-06-05",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55ODJFQU9uQ1JyUm9aVnJDM0dJNjRvOHdCQS11bnBWUXlLTHFIaERpdFBRdVozY2NfVldPTHBmWDRyT3ZlLW00RGY5a2xKOERVc3c?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mardin'de buğday tarlalarında yangın: 230 dönüm zarar gördü",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-06-14",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWjk3ZWVsRzFQVWticGU1M18waWtIRWJNenFtcFUzTFJVcGlWV2gtaE9ES2UtbTdHRDBwVkhQOU1uakxNSU5ibTl5RVI0bmZyd3hIeUFUcURId0dQd1Z6WDRlV1Foa1p0djBGSk9vZ05vUGcxSks4SUVxUTBoT08zaGpHNmFyZVFTeEdEU0sxZnd4U0JkeTVNXzVSd0lPVGFXOTgw?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Buğday fiyatları son 2 yılın zirvesinde",
+   "text": "",
+   "outlet": "İlke TV",
+   "date": "2026-07-23",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpYXg1cGxsT0UzQkplS05rSk9VS1VOTG8temJ1RVItMDQxOUZ0Ul9lcFhQTXhoUnJrNFdtaHhMWmJkUmN5ampFeWZ5VVJfNFNtc3d3MmVOT0EteHpEbzJxY3BBbFNfQkVRUTFGVDVoNA?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çiftçinin maliyet hesabı; Bir depo mazot için 1,6 ton limon, 380 kilo ekmeklik buğday!",
+   "text": "",
+   "outlet": "Gıda Bülteni",
+   "date": "2026-11-02",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLUlOeUFOcElBNDU5SVBKcVFRanBQWVpwbmdFVUhkV0w2ZlgzVzlDd0xDUGh6WVlGQWFiZzJ3VV9ZNTR1WFFLbUVDUmNVZVlHT0wzd215Sk5WV0laZkZoT3BJM1V1SGx2d1dUVXhmVXlQa1dFTVNvVnhMQ250TTBiRWhzVFZZdmdabmI2ZlVTVXhlTUpyVW5sSzYzd3FJaFBLYXJFelhsTXVxckJJRjRaWmRRemdUazNvckxSM0F3?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Elektrik tellerinden sıçrayan kıvılcımdan çıkan yangında 5 dekar buğday zarar gördü - Tekirdağ Çorlu Haberleri",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-07-08",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbklnQnJhakxPS1ZNdWhhenBHOUxNNmo4WXRNdlFwaTVnXzV4Z1BQdnZwZjVmLS03NEVqUTVweExnNUxDcWxzeGRuNXBZeXYtQi1iY2QtNmdOUGtXVktzQ0xuYjF5azZ5UmlSUDVNQ0xXbEVuUUZBQXVyOWt3S1kzcDhrQ3BfaGtBMmsyMU9CazNWNHlHMTNxaDlyczFvUl8tdldPTzlrSkJYbUtS?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Nusaybin’de buğday tarlasında yangın: 150 dönüm zarar gördü",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-06-08",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0tneFdIX0VncGdYUHFrSHVWU3FSSW1BQkE0NlhyVzBNdEYxZVZjT2kwVmNxNVBSSlhwN09xV2ZWVjI1SVVnRUxFOFZXRlUxQjRaUHN2T3VjNUVZTFJjVFppWmlxRjZkME40c2toNTNmNVY5SG1ob0ZrcG10VVpDZkZoRS1sdnF2THQ0SWgwVUVHX2E5eTV2eEozZ2o0MjQ?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hasat başladı, dünyanın en iyisi burada yetişiyor. Dekar başına tam 554 kilogram",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-06-18",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRUFtc0trNjlrYXBBdy11RjJVTmZfMVVEclhXbGoxMUZxMDZHNW1Vbk1YTl9fcnNTSXZQVFVJTzZIczlHbE45ZkVUWEs1TUc3U2IxcG1jOEhSM0pQcFdiTEhvcnJQeUpNUktVZVAzbnI4TURpc2hVc2tZcVZvdTBaZExLU2hnQnNMYkw4UFNuM0F3ZDJoUzFlT1JsalJwV25penJRd1M5YzRWaTBnRFdRR0tlWmNJZFZRcE1LX0drbDJhenZLVWZPdTVxRQ?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İklim değişikliği dünya genelinde buğday fiyatlarını üç katına çıkarabilir",
+   "text": "",
+   "outlet": "DonanımHaber",
+   "date": "2026-08-24",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjlyaS1OWWlIUmJZLWltR05EZTVCbEpHRndDV2RzNXlWYlZ4VVFMV1ZoUlhCMmNwTk12ZmZ3eGpaaGYyTWZSQmlrYUJReHhrUlYxejBQM0hybDJhdEhmM1c5eWRFVkxWZ1NYNUNsVjdaTE9oaDc4Q2M3bm9wOVpTbXpjWkJxZEdzaEJYdnkwMFlQR1FPYkxXU2xSNA?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Trigo: manchas y roya del tallo anticipan posibles pérdidas de rinde en la cosecha",
+   "text": "",
+   "outlet": "Infocampo",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNTg2Y0lmNmdKUTNleHlsTC15NG1BellZdjlDVGRHdjVaRFVFNjVTY2l6WThWVmNmazN3c05UQXR1UmxnY3piOVBxd2JuUlQ1T3ZxNHNKYzNLSTFnOFBjUUdyaS1KcGM3RDRaNkFmYzFqZzR6LU9uWGN4cHhpUElNYmI3aERfZUJKOTdwSkxSZTB3TkJKeS1IR01rQU5IXy1ucDNTOE50RHNjemQwa0RWdw?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Heladas tardías causan pérdidas de hasta 15% en áreas de trigo de Argentina",
+   "text": "",
+   "outlet": "Yahoo",
+   "date": "2026-10-22",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWlFWTmVPMXV3SGhRTHVlY2lVQlFicXJRQ1Q5TEFRRWt5c0YtU0YzWUhFQS1vQXE2QUJlTUZhVUVtYTdBM3FCQVpyWlAtZHplbHB1b0Q2TVoydHhIcU5jSy1FSHJfbjdjdVRiMmQ1M0dvVmxZVkl0WVNGaGNJXy1jNXVXUEVPZzQxbnlYVWxjLXFPeVpJOHBNRkY3Y0tkQQ?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El Niño golpea al trigo de Brasil: las lluvias hunden la cosecha y amenazan la rentabilidad",
+   "text": "",
+   "outlet": "AgroLatam",
+   "date": "2026-11-18",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVVJZdHZibGF5YkJENE41V2s5R1JOQzlZTGxBcnNWc1VqNlBfa3JHdUpEc0hqeHBCMm5rV0xMU3NXZEwzNE9WS2NOTW41MmhRYXQwTzZwS2Z2R1NUTVJJY01RVlZlTGh2VzBEQjNTNDJDRmxFcHRmQWZ1TS0tQWFTRUpiZkg2LWVZVlY4X3dmUFJ4YzVMbEVDVWMzbmRFU3FwTVYxTkFlYTZ6eFRCN3c5MjVXQUdvUGktT01uUzAyWG1nNVktM3JKajZLUERSOGRh?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Trigo: rindes excepcionales y graves pérdidas por granizo",
+   "text": "",
+   "outlet": "La Opinión | Pergamino",
+   "date": "2026-11-21",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS3UyNmxhSkVZSjFkcVFUWWZoR1N5UzdscVAtNzJ3akNYcjBzNnRBWjg3bzVaaXU2NlhueDBjWHhIbk5CUFNkcUZRSndlbGZUbGc1YU5oUmJ1U1phLWl4TnRPN3NiakkzUFZjLWpvU1N5Y3k1X05DLW1fNmNjYU5nNjdBaTR3czBOVmFPaldCVjA1ZTBO?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La sequía provoca bajos rendimientos y pérdidas en sembradíos de trigo, maíz, sorgo y girasol",
+   "text": "",
+   "outlet": "Economy Bolivia",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRVpTU2gzN1BUMkNTa0w0RHI4ZmVqcll6YjRrcWNaWHVCRDEtSHBpTTdhQURDaE5JWnVyYVNNQll0SjhFa3JYUkRzazlYVnRmdDVUTDdwdndvdDAzQmlBWEhqWVUxZ3ZmZmpJSWZ6dDlrNUtyQzV4dVQzang0dlhrdUJkRWJ1MDZBcjdoYnhrd1FmRVpKRjFWbThGN2ZOWFpZbVVad1o5R3NfbURjRlVaYlAySGlJdw?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Cuenta atrás para el final de una cosecha «mala y de pérdidas»: «Esto es una ruina»",
+   "text": "",
+   "outlet": "La Gaceta de Salamanca",
+   "date": "2026-07-18",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcWgzS1k0MzVwWjZjNWlpSHVXODVsaUo0VkM1R2FtZF9LbkVzLVA3MGpqMUp2Tm1OcEdrWk5qWUh2STRqeTkzS1FtaDdzaXFPQUZUSFFuV2RvNEwyUThiSE1YTHNGQXFLMDI3X2o1WW1wWVRmQ1N2Y3J5aXgxaFNDSVlYd0Q5MEhKUEhiTzlMaWIteVRJRWp6WGY2N3ozUdIBowFBVV95cUxPeEMycG1LNFFMZC00REhMMVliNUtqMlVRdzdYN0pLQ0M2N0dlaFd2TTU1MTQzRUtja2JSRDloUEVhUFFlMWhSX3JEMHVwbWZMYkRUVGd2VmVFQlVkZ050NjBkTEtDNlJyVjlwWC1iM0VLUTZsaVByb2hKTHpjY0wwZnhTamhiMnBkLXNZQ3VkelFLMDdGSFh1MlpsU2lyMUM4aFBF?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El trigo duro se hunde en Córdoba y los agricultores cierran la campaña con pérdidas",
+   "text": "",
+   "outlet": "Diario Córdoba",
+   "date": "2026-06-30",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYU1HZ0pSMkRrWENpc202YzNkYWFkQkJJUVJySEF5dW5DajJCdVFsSmFNT0xxMmZSb2wxbWZRRmNydWJYM2dCWXNtVmppeS1PU2F3NUp1TC1KZ1NGNjBjb3ZiM1R6aFpEZ2toSzFjT1NvZ29WLU9NcXJCV2NZMUp3cTZ4WW9IRUpwZkpKTWdQRXd2c1l3X1VQdnl4OC1yQVh2UTRuWWlnZlFmUzdJeHIxeEhnLXlPQUczYkVrQ3ZKNklFM0VqdlRCQ2YxMHZUYkpwOGZV0gHYAUFVX3lxTE9XU1U3MUUySGQxeG9SRTMwdnpDV29TbmV6eWR2c1RRVWdvMmpTcExaS0Y0VGxCUk1ORjlaSkxMQ2VQdy1mdzJYR2w0dTktRF9CWU43eUp0UjVnSHdWM0thbGMxM3ZXaWN2WHJWTTh1VjNjdGRNYzV4MVNJeENrN21GSEhNVXhJazZqSUlvSFZteGZqTVdkWGllV3hhLTVFSE5pWXVtR25JVjJlQjIwZXVlTW11UndZSnZibkh3dy1TUlRrWGF1Tm41TDg0OVo2bTB2Yll3RVlvOA?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El calor abrasa el campo extremeño: el cereal pierde hasta un 15% y el tomate afronta otra ola de altas temperaturas",
+   "text": "",
+   "outlet": "El Periódico Extremadura",
+   "date": "2026-07-03",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa21rYWpibXVuRVNWSHl2bXZ5Y3dITm43cHJVWFJiVlk3Q1dSekhlLU9WdUgxS2xqYzF4bzdYMDkwYWdNUEtueUhrOHFWbTdBNTJEeGE2czJLLXJ4LXUxRk5yd0x1V3JLUTc2RmJLWE4zc1p0amRqQmVjSGlPck1sRVVVUldXNXZIRmVJcVJ6ZWtpTWpCc0JZRW1xRFNaOUtUMTJfdGNtdGRlTTdtVnRMeERn?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El clima recorta la cosecha de trigo en Brasil y eleva la necesidad de importaciones",
+   "text": "",
+   "outlet": "AgroLatam",
+   "date": "2026-09-28",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWkNXRFZldUNSeTRSS3J3ZXMzTk9NRmRWY1A1ZDZYLVlER0RQSENKUVZVbmdaS2lTa3ltSlNWWS1jQmNvUmhrVHI0alU3T3RyczJfYUtrZjVqOXMwZW93NzV0V0pydjlwR0N6SGwzSDhCQm82bm9DWWxnajdKM0h1MG12RHFjTkV1bUdVeEN1c0pwQUppVEpNTmJSSURtYU9iOXhHT3JUMHpsZ0RuMjBHOEZmVXRfOWRIZHphMzVFVE5FWl9QT0JZSw?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Crisis de maíz, trigo y frijol amenaza la soberanía alimentaria y el empleo rural en México",
+   "text": "",
+   "outlet": "Infobae",
+   "date": "2026-07-24",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLU51SC1iTGdDdEJUMHY5MVhGc1hPSjJVYk1lNHdXMGcydm5EWUxUQ2NZZDh5YWxOamExRE9zZkhfeFlsVVRIeXprMWhpS1RQUFdjZzJnbUlSbHlodFd3Q0g0c3BaMUdISDlid3Q4NHA1M254Z19xdEJSNUctX1lrUEVSUGJwYzFHelcxNWtjNzBOa3V5VWl6RE1mODFmc01BX3NOUlp4UXQzcmV6czlhVUdxR0FUc0NmQUIxUmVYbDducEdYRnlUcUNPcExYZ9IB6AFBVV95cUxNZVVxMTVIeDNxMmFyRXlDT0ZFMFV0N0tUeDZjOVFzODBud0dtYm1WZWRmWkQ5emlhV1JKNl9vVUJMcnFLVG5QTlZoM21KdUNhbmtnVlZNNmNqVzdoQ0tOWkpLb2UzNllRaTNtYkFodzdfVW9ZNk9paVZoUmNRRXZPREY4bmloWmNOSENrYnU5ME9ldnBTeVlIRjJyVm5CVjFZc3NTQ09RVEk2MGsybWt3ZmxiVEYtR01pT0pYTDBLQzE3NmJidVFFUnprX21YUnZsOVlvemZqWkZ0c0VCOTZWR19OeUszbmtk?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Productores de trigo en La Araucanía proyectan pérdidas de cosecha por El Niño y estancamiento en precios",
+   "text": "",
+   "outlet": "Diario Financiero",
+   "date": "2026-11-06",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaUdWREowT05veEktei1ZbFh3d2RoT0tGdnRDREZxN3ZoRHY2Uld6a21kclRGeldpWU1rZ3l0N0Z0WTRXakFmVm1zaGdUY2lOZ3VaeHEzdjR0U0x6aVpoSGRkQkYzVU5vZ3pYd0VmRnVKWmRVdDVsaGRSNlhyWTlHZFB0TkdWZ0RKLUJKUWxINFNQWXJiaDB0dm53RDZ5dVBOWS10RDBlTjBjSDNfNXB5SFRRYXdhVjl0TzBveUNlcw?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El granizo provocó pérdidas en el trigo y las lluvias complicaron la siembra de maíz",
+   "text": "",
+   "outlet": "Elonce.com",
+   "date": "2026-11-05",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWR2WThuM0dkYjZfazFOZzBlZFlvUlFUU2RUY3JhYWlzSHZ5NmsxS0pJUEVtWnNhTlJ0cnRRYzV5TWpOanNrWjNSRmhqcldLSHUwTlhicG1wUG9xQko1X1Z0SVBLdlpiZHNTWWx1N3BibzRBbXZhWk5GZWM2c3pFQmJIM24xMGFneTlycHZBQmFvQUZVaC1hV0NobGhqazFSSjJPWVNuTEVGaUp5UTVZc3dHMy1vVXNaYzM2d9IBtgFBVV95cUxPbkU0YjVieFMyM2RDX0QwRU1VdzNsR0pyY2ZNenc3S0RldGtFVFN4aXAxVnJBa0JETlFKaDRISzJ5ZEMxc1ZJdjF3REtWZHFBNUdWQmRfMEhaODUwVW5TSENCYkpncjlnNE1ZWEkzaldPVGliTVJfVmc4NloxaWVfNG1ta0dVQ3IwUGZvd3R5S1VGUGRTYjl1OWh3UXpXT3BsRENNNGtKUG5ZMmtFdDFObjg5WDhTdw?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Granos en baja en Chicago: la presión de la cosecha golpea a la soja, maíz y trigo",
+   "text": "",
+   "outlet": "AgroLatam",
+   "date": "2026-11-03",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVUtUmVmQWk4ZUo3bG9IbGUzWDFPV0xfdTNqMi1nLTdRTnU2NnhGc0NFQVhDMURNeEpHYnFUb3NDS0xnTF8zOG5nNFRvYzVrRzRaVUtaTWplQjJ2OTV6MW1EVm9mVE1oeFRTbmVQT2pyWS1TRXE1VHdFT0ljYnY4T0plaUJMLUpYbkM5REpzOXI2dUtwNjd0cw?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "7 datos impactantes del trigo mundial en 2026: la FAO rebaja la cosecha y alerta por Ormuz",
+   "text": "",
+   "outlet": "agronewscastillayleon.com",
+   "date": "2026-05-09",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbVlvblBNMnRXQjVXTHBzTjREM1lpVWJ5Ukl5NXAzWmdiYWhDeWJ1WV82Z0dpV0d6NXk3eVdJOVlrU1p6NmpBeXBTMHp0RmpwQ1ltMDhMY2k1bnVHdWtuTzBkRkRlUXpZMGNwTXJSQno5cGVITzVKb2tGYlFmMkVWYTl3a2l5X0hzUEE?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "UPA reclama precios justos para los cereales ante una campaña marcada por costes disparados",
+   "text": "",
+   "outlet": "murciaeconomia.com",
+   "date": "2026-05-09",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRlR0VEJRay1Fd3BVTXYwZllfYVFqYi0xYmNFWnBuUDRRWWtVVzI1aTVIR2xlbVJqVXVDNGpLSjNVUHI3LWpjWnh6OHZhYjd6MHlaSEJZYUxoRWpNSUpDckV1cE5SQXpKSmN2Zk5mQnBtWlhaWUZXbTM2SHF6NzFtR1pNRWFmd2wyRmthenRrYXA0Y2UwdFR5R1dfaktTY3M1VnRvRUYwemdHSENEVFlwNHJiODZVckpDOFAwWEp6TGdoQVBLRjd1cg?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kamu buğday alım politikalarının üretici davranışlarına etkisinin araştırılması: Ankara ili Gölbaşı ilçesi örneği",
+   "text": "Bu çalışmanın amacı, tarımsal ürün satın alım faaliyetlerinde görevlendirilen bir kamu kurumu olan Toprak Mahsulleri Ofisi'nin (TMO) buğday alım politikalarındaki yeri ve üretici davranışlarına etkisinin belirlenmesidir. Bu amaçla, Ankara ili Gölbaşı ilçesinde faaliyet gösteren buğday üreticilerinin çeşit seçimi, çeşitlerin yaygınlığı, TMO buğday alım kriterlerine göre yetiştirme tekniğinde uygulama değişikliklerinin durumu, üretim ve pazarlama davranışlarının belirlenmesi hedeflenmiştir. Bu araştırmanın materyalini, Ankara İli Gölbaşı ilçesindeki 91 tarım işletmesinden yüz yüze anket çalışması ile elde edilmiş veriler oluşturmuştur. Çalışmada popülasyonu temsil etmesi açısından tabakalı tesadüfi örnekleme yöntemi kullanılmış olup, araştırma alanındaki işletmelerin genişlik grupları 3 tabakaya ayrılmıştır. Çalışmadaki verilerin analizlerinde tanımlayıcı istatistiklerden ve Likert tipi öl",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2020",
+   "url": "https://openalex.org/W7241332833",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Biçerdöverlerle Hasatta Buğday Dane Kayıp Sınır Değerinin Belirlenmesi İçin Bir Metod Önerisi",
+   "text": "",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2018",
+   "url": "https://openalex.org/W7241097217",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Van İli Buğday Tarımının Türkiye ve Bölgedeki Yeri, Sorunları ve Çözüm Önerileri",
+   "text": "Van İl’inde 787 314 da alanda buğday ekilişi yapılmakta, karşılığında 104 44 bin ton üretim ve 132 6 kg/da verim alınmaktadır. Bu verim Türkiye’de alınan verimin (280 kg/da) yarısına denk gelmektedir. İl’de verimin Türkiye ortalaması seviyesine çıkarılabilmesi halinde buğday tarımı için ayrılan alanın yarısı kadar bir alanda aynı miktarda üretim yapmak mümkün olacaktır. Verim düşüklüğünün başlıca sebebi İl’de buğday tarımında yüksek verimli ve kaliteli tescilli çeşitlerin yerine genel olarak yöresel çeşitlerin kullanılmasıdır. Yöresel çeşitler un sanayiinde de tercih edilmediği için sektör ihtiyaç duyduğu hammaddenin % 80’ini il dışından temin etmektedir. Bununla birlikte çok parçalı ve küçük ölçekli işletme yapısı, traktör ve ekipman mevcudunun Türkiye ortalamasından düşük olması, nadas alanlarının çokluğu, yetiştiricilikte teknik bilgi ve materyal eksikliği gibi bir takım sorunlar da İ",
+   "outlet": "Yüzüncü Yıl Üniversitesi Tarım Bilimleri Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.29133/yyutbd.495652",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kütahya İli Üretici Depolarından Alınan Buğday Örneklerinde Bulunan Zararlı Böcek Türleri ve Doğal Düşmanları",
+   "text": "Bu çalışma 2017 yılında Kütahya ili üretici depolarında bulunan buğdaylardaki zararlı ve yararlı böcek türleri ve bu türlerin yoğunluklarının tespiti ile depolarda sebep oldukları zarar oranlarının belirlenmesi amacı ile yapılmıştır. 24 farklı köyden alınan toplam 41 örneğin incelenmesi sonucunda, Sitophilus granarius (L.), Oryzaphilus surinamensis (L.), Tribolium castaneum (Herbst), Tenebroides mauritanicus (L.), Tenebrio molitor (L.), Anthrenus scrophulariae var. albidus (Reitter), Dienerella sp. (Reitter), Stegobium paniceum (L.), Plodia interpunctella (Hübner) ve Ephestia cautella (Walker) olmak üzere toplam 10 böcek türü zararlı olarak tespit edilmiştir. Ayrıca Lariophagus distinguendus (Förster), Anisopteromalus calandrae (Howard) ve Bracon hebetor (Say) türleri doğal düşman olarak bulunmuştur. Zararlı türlerden S. granarius ve O. surinamensis sırasıyla örneklerdeki yoğunluk (%52.6",
+   "outlet": "Süleyman Demirel Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.19113/sdufenbed.654722",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Edirne İlinde Buğday Üretiminde Girdi Kullanımı ve Karşılaştırmalı Maliyet Analizi",
+   "text": "Bu çalışma, Edirne ilinde toprak analizi yaptıran ve yaptırmayan buğday işletmelerinin sosyo ekonomik yönden karşılaştırılması, toprak analizi yaptırmanın buğday üretiminde girdi kullanımı, ürün maliyeti ve elde edilen gelir üzerindeki etkilerini belirlemek amacıyla yapılmıştır. Toprak analiz sayısı en fazla olan laboratuvarlardan üçer tanesi örnekleme dâhil edilmiş olup, 2015 yılında laboratuvarlara başvuran ve toprak analiz desteğinden yararlanan üreticilerden 20’şer kişi olmak üzere toplamda 60 kişi ile ve benzer özelliklere sahip toprak analizi desteğinden yararlanmamış olan 40 üretici olmak üzere, toplamda 100 üretici ile görüşülmüştür. Buğday üretim faaliyeti için girdi kullanım miktarları ve toplam üretim maliyetleri analiz yaptıran ve yaptırmayan üretici grupları için ayrı ayrı hesaplanmıştır. İşletme giderleri bütçe analiz yöntemi, üretim giderleri alternatif maliyet unsuru yönt",
+   "outlet": "Adnan Menderes Üniversitesi Ziraat Fakültesi Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.25308/aduziraat.1057144",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tarım İşletmelerinde Buğday Tohumu Kullanımı ve Sorunları: Burdur ve Isparta İlleri Örneği",
+   "text": "The main objective of the study is to determine the structure of seed usage of the wheat farms and development of its production in Isparta and Burdur provinces. The primary data used in this study were obtained by questionnaires in the region. Data obtained from the 150 of wheat cultivation farms belongs to the 2011 production period. The most important problems faced by farms were the low product prices and high input prices. Farmers pointed out that the development of wheat production can be provided by reducing the input costs such as; fertilizer, fuel, pesticide etc. The 97.3% of the wheat growing farms in the region make the seed dressing. About 52.7% of the interviewed enterprises are storing wheat and 74.7% of the farms are aware of the wheat varieties grown. About 52% of farms were found to be the use of certified seed. Certified seed usage rate is higher in the province of Ispa",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2015",
+   "url": "https://doi.org/10.24925/turjaf.v3i9.732-741.474",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Buğday Ekim Alanlarında Sorun Oluşturan Yabancı Ot Türleri: Siirt İli Örneği",
+   "text": "Bu çalışmada, buğday ekim alanlarında sorun oluşturan yabancı otların yaygınlık durumu ve yoğunluklarının belirlenmesi hedeflenmiştir. Bu amaç doğrultusunda; Türkiye’nin Güneydoğu Anadolu Bölgesi’nde yer alan Siirt ili buğday ekili alanlarında, 2017-2018 vejetasyon döneminde (Mart-Mayıs aylarında) survey çalışmaları gerçekleştirilmiştir. Araştırmada, çalışma alanını temsil edecek şeklide rastgele toplam 84 tarlada örnekleme yapılmıştır. Surveyler sonucunda Siirt ilinde buğday tarlalarında 1’i tohumsuz, 4 monokotiledon ve 25 dikotiledon olmak üzere toplam 30 familyaya ait 137 yabancı ot türü tespit edilmiştir. Buğday yetiştiriciliğinde önemli sorun oluşturan bu türlerin daha ziyade; Asteraceae (26 tür), Poaceae (22 tür), Fabaceae (13 tür), Brassicaceae (10 tür), Apiacecae (8 tür), Caryophyllaceae (6 tür), Eupharbiaceae (6 tür), Boraginaceae (5 tür) ve Lamiaceae (5 tür) familyalarına dâhil",
+   "outlet": "Türkiye Tarımsal Araştırmalar Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.19159/tutad.453465",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mardin'de buğday ekim alanlarında sorun olan yabancı otlar ve buğday ürününe karışan yabancı ot tohumlarının belirlenmesi",
+   "text": "Mardin ili buğday tarlalarında yapılan surveylerde; 1'i monokotiledon (Poaceae), diğerleri dikotiledon olan 24 familya'ya ait 79 cins ve 85 yabancı ot türü saptanmıştır. Rastlama sıklıklarına göre; Avena sterilis L., Galium tricornutum Dandy. ve Sinapis arvensis L. Çok Rastlanan (> % 50.0) yabancı otlar iken Cephalaria syriaca (L.) Schrad., Lolium perenne L., Vaccaria pyramidata Medik. ve Vicia narbonensis L. Yaygın Rastlanan (% 25.0 - % 49.9) yabancı otlardır. Yoğunluklarına bakıldığında; A. sterilis (>3.00/m²) en yoğun tür olup, bunu S. arvensis (2.00-2.99 adet/m²) ve G. tricornutum (1.00-1.99 adet/m²) izlemektedir. Buğday ürününe karışan; 16 familyadan 34 cinse ait 27 tür yabancı ot tohumu belirlenmiş olup, en fazla yabancı ot türü Poaceae familyası içerisindedir. 1 kg buğday içerisindeki ortalama yabancı ot tohum sayısı 973.052 adet, ağırlık ve karışım oranı ise 15.163 g ve % 1.516'd",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2015",
+   "url": "https://openalex.org/W7240406041",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yozgat İli Tarım İşletmelerinde Kışlık Buğday (Triticum aestivum L.) Üretiminin Maliyet Analizi",
+   "text": "Bu araştırmada, Yozgat ilinde kışlık buğday üretimine yer veren tarım işletmelerinde fiziki girdi kullanım miktarlarının ve buğday üretim maliyetinin belirlenmesi amaçlanmıştır. Bu amaçla gerekli bilgiler, örnekleme ile belirlenen 181 tarım işletmesine uygulanan anketler yoluyla elde edilmiştir. Anketler 2018 yılının Temmuz-Ağustos aylarında uygulanmış olup, 2017 yılı üretim döneminin verileri esas alınmıştır. Çalışmada işletmeler bir bütün olarak ele alınmış ve 1-50 dekar, 50.01-150 dekar ve 150.01-500 dekar olmak üzere üç tabakaya ayrılmıştır. İşletmeler ortalamasında buğday üretiminde masrafların %84.33’ünü değişken masraflar ve %15.67’sini sabit masraflar oluşturmuştur. Değişken masrafların %57.15’i toprak hazırlığı, %28.17’si gübreleme ve ilaçlama, %10.07’si hasat-harman masrafı ve %4.61’i döner sermaye faizinden oluşurken, sabit masrafların %83.84’ü tarla kirası ve %16.16’sı genel ",
+   "outlet": "Iğdır Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.21597/jist.607975",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tarım İşletmelerinde Buğday Çeşitlerinin Kullanım Düzeyi Etkileyen faktörler ve Sorunları Burdur ve Isparta İlleri Örneği",
+   "text": "",
+   "outlet": "Süleyman Demirel Üniversitesi - AVESIS",
+   "date": "2015",
+   "url": "https://openalex.org/W7240894455",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tekirdağ Marmara Ereğlisi İlçesinde Buğday Maliyet Analizi ve Diğer Bölgelerle Karşılaştırılması",
+   "text": "Tüm dünyada olduğu gibi Türkiye’de de insan ve hayvan beslenmesi açısından buğday üretimi büyük önem arz etmektedir. Buğday tarımının sürdürülebilir olmasının temel şartlarından bir tanesi üretimimin ekonomik açıdan devamlılığını sağlamak ve iktisadi politikalar oluşturmaktır. Buğday üretiminin devamlılığını sağlamak ise üreticilerin ekonomik olarak yeterli geliri elde etmesine bağlıdır. Bu amaçla, girdi fiyatları ile ürün satış fiyatlarının dengeli bir şekilde düzenlenmesi hükümetlerin temel görevlerinden bir tanesi olmuştur. Bu çalışma ile Türkiye’nin buğday üretiminde önemli bir yere sahip olan Tekirdağ İli ile Türkiye’nin diğer bölgelerinde yapılan buğday maliyet analizlerini karşılaştırılarak bölge tarımının önemini ortaya çıkarılmaya çalışılmıştır. Trakya bölgesinde buğday üretimi homojen bir yapıya sahip olduğundan çalışma Tekirdağ ili Marmara Ereğlisi İlçesindeki üreticilerle yap",
+   "outlet": "ÇOMÜ Ziraat Fakültesi Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.33202/comuagri.1639086",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Buğday Alanlarında Sorun Olan Alopecurus myosuroides Huds.’un Morfolojik ve Genetik Çeşitliliğinin Belirlenmesi",
+   "text": "Alopecurus myosuroides buğday ekim alanlarında sorun olan önemli bir monokotiledon yabancı ottur. Türün kimyasal mücadelesinde yaşanan etki kaybı nedeniyle gündeme gelen şikayetler baz alınarak varyasyon çalışmalarına yön verilmiştir. Güncel bilgiler ışığında yabancı otlar için taksonomik veri sağlama ve genetik çeşitlilik çalışmalarının sağlam temellere oturtulmasında sadece morfolojik verilerle güvenilir sonuçlara ulaşmak mümkün değildir. Morfolojik verilerin moleküler analizler neticesinde elde edilen veriler ile de desteklenmesi gerekmektedir. Bu bilgiden yola çıkarak seçilen 40 populasyon üzerinden morfolojik ve genetik çeşitlilik çalışmaları yürütülmüştür. Bu çalışmada buğday ekim alanlarından toplanan A. myosuroides populasyonlarından mesosulfuron-methyl+iodosulfuron-methyl-sodium’a karşı dayanıklı ve duyarlı populasyonları genetik varyasyon ve morfolojik farklılıklarına göre karş",
+   "outlet": "Turkish Journal of Weed Science",
+   "date": "2021",
+   "url": "https://openalex.org/W4225344206",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tarımsal Araştırmalar ve Politikalar Genel Müdürlüğü (TAGEM) Tarafından Geliştirilen Buğday Çeşitlerinin Üretici Memnuniyeti Açısından Değerlendirilmesi; Kahramanmaraş, Mersin, Adana ve Sivas İli Örneği",
+   "text": "Buğday tek yıllık otsu bir bitkidir ve karasal iklim koşullarında yetişmektedir. Buğday; ekmek, makarna, bulgur, erişte vb. ürünlerin üretilmesi için kullanılmaktadır. Buğdaydan elde edilen bu ürünler Türkiye’de beslenmenin önemli bir kısmını oluşturmaktadır. Gerek dünya çapında gerekse ülkemiz için önemli olan buğday çeşitleri ıslah yoluyla elde edilmektedir. TAGEM’e bağlı araştırma enstitüleri ıslah çalışmaları yapmaya ve ıslah edilen çeşidi tescil ettirmeye yetkilidir. Bu çalışmada üreticilerin TAGEM tarafından tescil edilen buğday çeşitlerinden memnuniyet durumları incelenmektedir. Çalışmada ilk olarak buğdayın dekara verimini etkileyen kriterler araştırılmış ve regresyon analiziyle test edilmiştir. Dekara verimini etkileyen kriterler; sulama sayısı, soğuğa dayanıklılık, taban gübresi kullanma durumu ve üst gübresi kullanma durumudur. Analiz sonucuna göre dekara verim ve bu verimi et",
+   "outlet": "Türk Tarım ve Doğa Bilimleri Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.30910/turkjans.1526277",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Buğday üretiminde farklı toprak işleme ve ekim yöntemlerinin verim, maliyet ve net kar yönünden karşılaştırılması",
+   "text": "Araştırmada; Çukurova koşulları buğday üretiminde uygulanan doğrudan ekim ile azaltılmış, geleneksel toprak işleme ve ekim yöntemleri dane verimi, sap verimi, maliyet ve net kar yönünden karşılaştırılmıştır. Çalışma 2019-2020 yılları buğday üretim dönemini kapsamaktadır. Bu amaçla ele alınan farklı toprak işleme ve ekim yöntemlerinin (T1: Geleneksel toprak işleme (Pulluk + goble diskaro + tapan + ekim makinası), T2: Azaltılmış toprak işleme (kombine çizel-rototiller-dişli tırmık + ekim makinası), T3: Azaltılmış toprak işleme (çizel + goble diskaro + ekim makinası), T4: Sırta Ekim ( Pulluk + goble diskaro + tapan + sırta ekim makinası), T5: Doğrudan Ekim (Doğrudan ekim makinası)) buğday üretimine etkileri agronomik ve ekonomik yönden farklı düzeylerde olmuştur. Çalışma sonucunda, birinci yıl en yüksek tane verimi elde edilen T2 uygulaması ile en düşük tane verimi elde edilen T4 uygulaması",
+   "outlet": "Toprak Bilimi ve Bitki Besleme Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.33409/tbbbd.960335",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "BUĞDAY EKİM ALANLARINDA SORUN OLAN Avena fatua (L) VE Lolium rigidum (GAUDIN)' UN GENETİK ÇEŞİTLİLİĞİNİN BELİRLENMESİ",
+   "text": "Türkiye'de buğday yetiştiriciliğindeki en büyük zorluklardan biri yabancı otların kontrolüdür. Benzer etki mekanizmasına sahip herbisitlerin sıkça kullanılması, yabancı otlarda dayanıklılık meydana gelmesine neden olmaktadır. Bu araştırma, ALS inhibitör grubu herbisitlere karşı dayanıklı Avena fatua ve Lolium rigidium popülasyonlarının genetik çeşitliliklerini ve dayanıklılık olgusuna etkisini belirlemeyi amaçlamıştır. Samsun, Amasya, Çorum, Balıkesir, Bursa, Sinop Çanakkale ve Tekirdağ illerindeki buğday ekim alanlarından 40 farklı lokasyondan toplanan A. fatua ve L. rigidum tohumları kullanılmıştır. Genetik varyasyonu belirlemek için SSR (Simple Sequence Repeat) marker tekniği uygulanmıştır. SSR analizlerinde, her iki tür için 15'er farklı primer kullanılarak, ALS inhibitörüne dayanıklı ve hassas popülasyonlar taranmıştır. Analizler sonucunda, 24 A. fatua popülasyonunda, 15 lokustan to",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7241682226",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Buğday, ayçiçeği ve üzüm üretiminde mekanizasyon düzeyinin belirlenmesi, enerji girdi çıktı ve karbon ayakizi analizleri: Tekirdağ ili örneği",
+   "text": "Bu çalışmada, Tekirdağ Bölgesinde Buğday, Ayçiçeği ve Üzüm üretiminde mekanizasyon düzeyleri belirlenmiş, enerji girdi-çıktı analizleri ve karbon ayak izi analizleri yapılmıştır. Araştırma verileri 50 Üzüm, 50 Ayçiçeği ve 50 Buğday üretimi yapan üreticiden yüz yüze anket yöntemiyle elde edilmiştir. Üretim işlemlerinde traktör-ekipman bilgileri, yakıt tüketimi, iş gücü giderleri vb. tüm üretim süreçleri detaylı bir şekilde incelenmiştir. Sonuç olarak; birim Buğday, Ayçiçeği ve Üzüm üretim alanı başına toplam enerji tüketimi değeri sırasıyla 24933,43 MJ/ha, 18366,19 MJ/ha, 24513,77 MJ/ha olarak hesaplanmıştır. Buğday'da Karbon Emisyon değerinin en yüksek 529,57 kgCO2/ha değer ile gübreleme işleminde, ayçiçeğinde 6657,02 kgCO2/ha değer ile İlaçlama işleminde ve üzüm' de 5286,62 kgCO2/ha değer ile ilaçlama işleminde gerçekleştiği belirlenmiştir. Araştırma yapılan yöreye ait buğday, ayçiçeği ",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7241759311",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Uşak İli Buğday (Triticum aestivum L.) Ekim Alanlarında Sorun Olan Yabancı Ot Türlerinin, Yaygınlık ve Yoğunluklarının Belirlenmesi",
+   "text": "Yabancı otlar % 48-52 oranlarında kayıpla diğer biyotik faktörlerden ön plana çıkmakta, rekabet ve salgıladığı allelopatik maddelerle buğdayda ürün kalitesinin düşmesine ve verim kaybına neden olmaktadır. Bu nedenle Uşak ili buğday alanlarında yürütülen bu çalışmada yabancı otların tür ve yoğunluklarının belirlenmesi, mücadele çalışmalarına kaynak oluşturması açısından önem arz etmektedir. Çalışma, Uşak ilini temsil edecek şekilde altı ilçede (Merkez, Banaz, Eşme, Karahallı, Ulubey ve Sivaslı) toplam 115 tarlada, mücadele yapılıp yapılmaması gözetilmeksizin buğday ekim alanları gezilerek yabancı otların tür, yaygınlık ve yoğunluklarının belirlenmesi amacıyla yürütülmüştür. Yapılan çalışma sonucunda Uşak ili buğday alanlarında 24 familyaya ait 11’i cins, 65’i tür ve tür altı takson düzeyinde toplam 76 takson tespit edilmiştir. İl bazında elde edilen sonuçlara göre yabancı otların genel ol",
+   "outlet": "Türk Tarım ve Doğa Bilimleri Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.30910/turkjans.725793",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Uşak ili buğday ekim alanlarında sorun olan yabancı otların belirlenmesi ve bazı yabancı otlara karşı herbisitlerin etkinliğinin değerlendirilmesi",
+   "text": "",
+   "outlet": "Usak University - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7238580190",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Üretici Bakış Açısıyla Çorum İlinde Makarnalık Buğdayın Dünü, Bugünü ve Geleceği",
+   "text": "Bu çalışmanın amacı; Çorum ilinde bitkisel üretim deseni içinde makarnalık buğdaya yer veren tarım işletmelerinin makarnalık buğday üretimi ve pazarlama yapısının incelenmesidir. Türkiye’nin makarnalık buğday üretiminde uzun yıllardır önemli illerinden birisi olan Çorum ilinde üreticilerin makarnalık buğday ekim alanlarının yıllar itibarıyla azaldığı görülürken, üreticiler tarafından en fazla tanınan ve en geniş alanlarda ekilişi gerçekleştirilen makarnalık buğday çeşidinin Çeşit- 1252 olduğu belirlenmiştir. Makarnalık buğdayları hammadde olarak kullanan makarna ve bulgur fabrikalarının Çorum ilinde faaliyet göstermesi; Çorum ilinde makarnalık buğday üretiminin sürdürülebilmesi açısından önemli bir faktör olarak görülmektedir. Üreticilerin makarnalık buğday çeşit tercihinde; verimi fazla olan, yörenin iklim ve toprak yapısına uygun ve kolay pazarlanabilen çeşitleri tercih ettiği gözlenir",
+   "outlet": "Ziraat Mühendisliği",
+   "date": "2021",
+   "url": "https://doi.org/10.33724/zm.785378",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’ de Fark Ödemesi Desteklemelerinin Bazı Hububat Ürünlerinin Üretici Kararlarına Etkilerinin Değerlendirilmesi",
+   "text": "Bu araştırmada, Türkiye’ de hububat grubu içerisinden seçilmiş buğday, arpa ve mısır ekiliş alanları üzerinde fark ödemesi desteklerinin etkileri araştırılmıştır. Araştırmanın değişkenleri ekiliş alanları, cari fiyatların bir gecikmeli değeri ve fark ödemesi destekleridir. Elde edilen sonuçlara göre, arpa ve mısır ekiliş alanları üzerinde fark ödemesi desteklerinin etkili olduğu belirlenmiştir. Buğday’ da ise istatistiksel olarak böyle bir etki görülmemiştir. Ancak, cari fiyatlar ile fark ödemesi desteklerinin etkileşimi ele alınan ürünlerde önemli görülmüştür. Buradan hareketle, fark ödemesi desteklerinin sürdürülmesi gerektiği söylenebilir. Bu süreklilik sağlanırken, 2000’ li yıllar öncesinde ortaya çıkan desteklerin bütçe yükü, hedef kitleye ulaşamama, etkinlik vb. hususlar açısında dikkatli olunması gerekmektedir. Politika yapıcıların ve uygulayıcıların bu yönlü politikaları oluşturu",
+   "outlet": "Anemon Muş Alparslan Üniversitesi Sosyal Bilimler Dergisi",
+   "date": "2018",
+   "url": "https://doi.org/10.18506/anemon.402461",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Trigos más eficientes para evitar las pérdidas de fertilizante que contaminan el agua y el aire",
+   "text": "",
+   "outlet": "The Conversation",
+   "date": "2022",
+   "url": "https://doi.org/10.64628/aao.mhfpe5x9f",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Obtención de hidrolizados proteicos del gluten de trigo con actividad inmunomoduladora",
+   "text": "Motivación: Tener una dieta rica en proteínas puede llegar a ser muy importante ya que éstas intervienen en diversos procesos metabólicos y funciones biológicas de gran importancia. Además de aportarnos los aminoácidos esenciales de diversas rutas moduladoras sistémicas, las proteínas y los péptidos procedentes de su hidrólisis pueden ejercer diversas actividades biológicas, habiéndose descrito péptidos con actividad anticancerígena, antimicrobiana, hipocolesterolémica, hipotensora, antioxidante, antiinflamatoria, etc.(2). El objetivo de este proyecto fue la obtención de hidrolizados proteicos con diferentes grados de hidrólisis a partir del gluten de trigo para la caracterización de péptidos bioactivos de trigo con capacidad inmunomoduladora. Métodos:1) Obtención de aislados e hidrolizados proteicos de trigo. Los aislados proteicos de trigo se obtuvieron a partir del gluten de la harina",
+   "outlet": "Biosaia: Revista de los másteres de Biotecnología Sanitaria y Biotecnología Ambiental, Industrial y Alimentaria",
+   "date": "2015",
+   "url": "https://openalex.org/W1489462066",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Diagnóstico nutricional nitrogenado en trigo mediante sensores y aporte de subproductos orgánicos",
+   "text": "El nitrógeno (N), debido a su baja disponibilidad en los ecosistemas terrestres, es el nutriente que más directamente influye en la producción vegetal y en el contenido de proteína de los cultivos de grano. Para satisfacer la creciente demanda de alimentos, las aplicaciones de fertilizantes nitrogenados son un factor crucial. La síntesis de fertilizantes minerales nitrogenados requiere grandes cantidades de energía, y en ocasiones sus aplicaciones no se hacen en dosis o momentos correctos provocando pérdidas de N en el medioambiente. Por otro lado, en las últimas décadas el sector ganadero ha experimentado un importante crecimiento, y con ello, ha aumentado la disponibilidad de subproductos orgánicos. Además de otros aspectos positivos para el suelo, la aplicación de subproductos de origen ganadero, devuelve parte de los nutrientes extraídos por los cultivos al suelo, lo que contribuye a",
+   "outlet": "Communities in ADDI (Universidad del Pais Vasco)",
+   "date": "2021",
+   "url": "https://openalex.org/W3172684620",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Trigo Clearfield y gramíneas (L. rigidum) resistentes a imidazolinonas. Aspectos fisiológicos, bioquímicos y moleculares",
+   "text": "El control de malas hierbas en trigo es uno de los principales objetivos de los agricultores para obtener mayores rendimientos, este manejo sin el uso de herbicidas es inconcebible en los sistemas convencionales de producción intensiva de trigo. Por ello, los cultivos resistentes a herbicidas ofrecen ventajas significativas para el control de malezas. En este trabajo se caracterizó el nivel de resistencia a imazamox de dos nuevas variedades de trigo llamadas Rafalín (T. aestivum) y Antoñín (T. durum), que se obtuvieron por mejoramiento convencional mediante tecnología Clearfield®. Además, se definieron los rasgos que confieren resistencia múltiple a imazamox + glufosinato de dos líneas de T. aestivum (Anza y Pantera). Los cultivares de T.aestivum se compararon con la variedad sensible Gazul, mientras que el cultivar de T.durum se realizó con su homólogo sensible Simeto. Los cultivares R ",
+   "outlet": "Universidad de Córdoba Insitutional Repository (Universidad de Córdoba)",
+   "date": "2018",
+   "url": "https://openalex.org/W2942194591",
+   "countries": [
+    "CO",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estimación de parámetros biofísicos de interés para la mejora de trigo usando inteligencia artificial",
+   "text": "Los mejoradores vegetales demandan gran cantidad de información de los cultivos que les ayude a tomar decisiones a la hora de seleccionar variedades. El fenotipado de alto rendimiento tanto en plataformas terrestres como áreas, que permite la evaluación precisa con sensores remotos de las respuestas a estreses abióticos y bióticos de los cultivos, han emergido como una herramienta prometedora. Entre la gran cantidad de parámetros fisiológicos y estructurales que se pueden monitorear o estimar a nivel de planta, el Índice de Área Foliar (IAF) es un parámetro biofísico del cultivo que tiene gran importancia agronómica y es un indicador de la capacidad fotosintética del cultivo, estando estrechamente relacionado con la producción final. Su valor, se puede obtener a partir de dividir el área de las hojas de un cultivo expresado en m2 y el área de suelo sobre el cual se encuentra establecido.",
+   "outlet": "Congreso Ibérico de Agroingeniería",
+   "date": "2019",
+   "url": "https://doi.org/10.26754/c_agroing.2019.com.3398",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Impacto de la variabilidad y cambio climático en la productividad de trigo de invierno mediante modelos agroclimáticos",
+   "text": "[ES] En las últimas décadas, el estudio del impacto de la variabilidad y el cambio climático en la agricultura es un tema de investigación relevante. Para abordar este problema, es necesario el uso de modelos agrícolas ya que no sólo son de gran utilidad para analizar el impacto del cambio climático, sino que permiten adoptar estrategias que mitiguen las pérdidas en las cosechas. Particularmente, en España los impactos del cambio climático en las producciones agrícolas son preocupantes debido a los resultados obtenidos en el proyecto PESETA II, que predice una reducción del 20% en las producciones agrícolas en el sur de Europa a finales del siglo XXI. Dentro de las producciones agrícolas de España, podemos destacar el trigo ya que es un alimento básico y su producción es tan abundante como la de las olivas, cítricos y viñedos. Sin embargo, los efectos de las variaciones climáticas en el ",
+   "outlet": "Gredos (University of Salamanca)",
+   "date": "2017",
+   "url": "https://doi.org/10.14201/gredos.136898",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Mejora de trigo y triticale para la producción de bioetanol lignocelulósico usando herramientas clásicas y moleculares",
+   "text": "La impronta del ser humano sobre el medio ambiente es hoy una realidad. El problema medioambiental que se cierne sobre la globalidad del planeta se ha visto acelerado por la masiva emisión de gases de efecto invernadero que produce la quema de combustibles fósiles para la obtención de energía. Por otro lado esta la demanda de energía, que se ve incrementada año a año por el constante aumento de la población mundial. Además, a estas tensiones sobre la demanda de energía hay que sumar la escasez de petróleo que se preveé en el corto-medio plazo, pues como sabemos, se trata de una fuente de energía no renovable. Es difícil encontrar alternativas energéticas viables que se adapten a las infraestructuras y necesidades energéticas actuales. Aun así, una de las alternativas más prometedoras para contribuir a paliar estos problemas, es el uso de la biomasa vegetal para la obtención de bioetanol.",
+   "outlet": "Universidad de Córdoba Insitutional Repository (Universidad de Córdoba)",
+   "date": "2019",
+   "url": "https://openalex.org/W2964801728",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Biofortificación agronómica y genética con zinc de genotipos de trigo harinero (Triticum aestivum L.) en clima mediterráneo",
+   "text": "La combinación de mejora genética y biofortificación agronómica es el aprovechamiento más razonable para minimizar los problemas de deficiencias de Zn, que afectan casi a un tercio de la población mundial. Se realizaron dos experimentos en el sudeste de Portugal en suelos deficientes en Zn. El primer experimento, realizado durante dos años, trece cultivares de trigo harinero (Triticum aestivum L.) fueron fertilizados con cuatro tratamientos con ZnSO₄ 7 H₂O: i) Control, ii) aplicación al suelo, iii) aplicación foliar, iv) aplicación combinada suelo y foliar. El segundo experimento fue realizado con seis cultivares en 2012/13 y otros dos tratamientos: una aplicación foliar de ZnSO₄ 7 H₂O con N, y una combinada suelo y foliar de ZnSO4 7 H2O con N. Las bajas precipitaciones produjeron un 46% más de Zn en grano pero un 67% menos de producción. La aplicación foliar y combinada suelo+foliar pro",
+   "outlet": "Institutional Repository University of Extremadura (University of Extremadura)",
+   "date": "2015",
+   "url": "https://openalex.org/W1883695170",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Prácticas de riego y retornos a escala de cuenca: comunidad de regantes, agricultores e investigadores cooperando en un Fab-Lab",
+   "text": "Entender la hidrología del riego y la relación entre precipitaciones y escorrentía a escala de cuenca es crítico para poder evaluar el impacto de prácticas de conservación de agua, que pueden ser implementadas a escala de organización o de parcela. Este trabajo se centra en una experiencia Fab‐Lab en la Zona Regable del Genil‐Cabra, que reúne a comunidad de regantes, agricultores, e investigadores para explorar y evaluar medidas de mejora de conservación del agua. Durante 11 años (2011‐2022), el Fab‐Lab monitorizó una cuenca de 303 ha en riego, distribuida en 7 fincas de tamaño pequeño o medio, que usan riego por goteo y aspersión, y con diversos cultivos: olivar, cultivos herbáceos (algodón, girasol, trigo), y cultivos hortícolas (ajo, cebolla, melón). Esta cuenca está equipada con contadores de agua en los hidrantes de riego, tres pluviómetros, y una estación de aforo de escorrentía en",
+   "outlet": "Congreso Nacional de Riegos",
+   "date": "2024",
+   "url": "https://doi.org/10.17561/xxxix_cnr.f-04-2023",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Impacto de diferentes sistemas de laboreo en la fisiología de la nutrición del trigo (Triticum durum L.)",
+   "text": "El trabajo se desarrolló en la finca experimental “La Hampa”, perteneciente al Instituto de Recursos Naturales y Agrobiología de Sevilla (CSIC), España, con el objetivo de evaluar las respuestas fisiológicas provocadas por el laboreo tradicional (LT) y el laboreo de conservación (LC) en el estado nutricional del cultivo del trigo (Triticum durum L.),en experimentos de larga duración, en un suelo Xerofluvent, franco arcillo arenoso. El área experimental cuenta con una estación agrometeorológica que registra valores mínimos, medios y máximos de diferentes variables, considerándose para este trabajo las temperaturas y las precipitaciones. Para el estudio se utilizó un diseño de Bloques al Azar con tres réplicas por tratamiento; cada bloque contó con una superficie de 240 m2. En la fase experimental se evaluó la extracción de nutrientes por el cultivo en la masa foliar y en los granos, para ",
+   "outlet": "Cultivos Tropicales",
+   "date": "2016",
+   "url": "https://openalex.org/W2415991358",
+   "countries": [
+    "CU",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "\"Efecto del refinado en las propiedades de pastas celulósicas de paja de trigo \"\"a la sosa\"\" blanqueadas mediante métodos tcf\"",
+   "text": "En el presente trabajo se plantea el estudio del efecto del refinado sobre las características físico-químicas de pastas celulósicas blanqueadas mediante métodos TCF (totalmente libres de cloro). Las pastas celulósicas se obtienen mediante el procedimiento \"a la sosa\" utilizando paja de trigo como materia prima. Las pastas celulósicas utilizadas para este estudio fueron suministradas por la empresa ECOPAPEL, S.L. de Écija (Sevilla), que fabrica dichas pastas con el objetivo de utilizarla en la fabricación de cajas para embalaje de alimentos, cartones de huevos, cajas para frutas, etc. La fabricación de papel implica dos procesos: obtención de la pasta y formación de hojas. El proceso de obtención de pasta consiste en la transformación de las materias primas en fibras celulósicas aisladas en una suspensión acuosa diluida, mediante la separación de la lignina, que es el agente que, a modo ",
+   "outlet": "RIO (Universidad Pablo de Olavide)",
+   "date": "2016",
+   "url": "https://openalex.org/W2758098052",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estimación de biomasa y rendimiento en trigo, cebada y maíz mediante modelos de crecimiento de cultivos asistidos por satélite",
+   "text": "En la actualidad, el poder predecir las cosechas en grandes áreas de manera operativa es importante para diversos actores como son los gobiernos, los productores, las aseguradoras, las compañías agrícolas o incluso para los investigadores. Además, reviste especial importancia en el manejo agrícola llevado a cabo por gestores y agricultores, quienes a través del conocimiento de las condiciones reales de los cultivos podrán administrar de manera más idónea la labores a realizar sobre ellos, así como los inputs a aplicar. Esta tesis tiene por objetivo el desarrollo de metodologías para la estimación de la producción de biomasa y el rendimiento en grano de cultivos herbáceos como son el trigo, la cebada y el maíz. Las aproximaciones propuestas hacen uso de series temporales de imágenes multiespectrales para describir el crecimiento de los cultivos y están basadas en los principios clásicos d",
+   "outlet": "RUIdeRA - Institutional University Repository (University of Castilla-La Mancha)",
+   "date": "2019",
+   "url": "https://openalex.org/W2990110244",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Şanlıurfa’da Yağışa Dayalı Buğday ve Arpa Tarımının Yapısının Çiftçi Sörveyleri Yoluyla İncelenmesi",
+   "text": "Bu çalışma ile Şanlıurfa’da gayeli örnekleme ile seçilen birbirine komşu köylerde belirli yıllarda tesadüfi seçilen 50 çiftçi üzerinde yapılan sörveylerle yağışa dayalı hububat tarımının yapısının incelenmesi amaçlanmıştır. Sörveyler 2002, 2015,2016, 2017, 2018, 2019 ve 2020 yıllarında il merkezine yaklaşık 25-30 km. uzaklıkta, kuzeydoğu yönünde yer alan Akçahisar, Çakmak, Gelibolu, Çömlekçi, Akpınar, Gölpınar, Akziyaret, Bahçeli, Gölgen, Kızlar, Külaflı, Sakça, Karataş ve Aşık köylerinde her çiftçiye 23 soru sorularak yürütülmüştür. Elde edilen bulgulardan ekim nöbetinde ilk yıl buğday+arpa ve 2. yıl mercimekten sadece 1. Yıl arpa+ 2. Yıl mercimek tarımına yöneliş olduğu, çiftçilerin yüksek verimli yeni çeşitleri takip ettikleri, ekim zamanının Kasımdan Aralık’a kaydığı, toprak işleme ve ekimde sıkıntı olmadığı, alet-ekipman varlığının yeterli olduğu, önerilen dozlara yakın dozlarda eki",
+   "outlet": "Kahramanmaraş Sütçü İmam Üniversitesi Tarım ve Doğa Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.18016/ksutarimdoga.vi.962723",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Cereal yield gaps across Europe",
+   "text": "Europe accounts for around 20% of the global cereal production and is a net exporter of ca. 15% of that production. Increasing global demand for cereals justifies questions as to where and by how much Europe’s production can be increased to meet future global market demands, and how much additional nitrogen (N) crops would require. The latter is important as environmental concern and legislation are equally important as production aims in Europe. Here, we used a country-by-country, bottom-up approach to establish statistical estimates of actual grain yield, and compare these to modelled estimates of potential yields for either irrigated or rainfed conditions. In this way, we identified the yield gaps and the opportunities for increased cereal production for wheat, barley and maize, which represent 90% of the cereals grown in Europe. The combined mean annual yield gap of wheat, barley, ma",
+   "outlet": "European Journal of Agronomy",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.eja.2018.09.003",
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "BY",
+    "CH",
+    "CZ",
+    "DE",
+    "DK",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "NL",
+    "NO",
+    "PL",
+    "RO",
+    "SE",
+    "SK",
+    "UA",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Wheat Yield Gap Assessment in Using the Comparative Performance Analysis (CPA)",
+   "text": "One of the crucial issues in developing nations is diminishing the yield gaps. Therefore, accurate yield gap estimation has many real-world uses for increasing crop production. Utilizing comparative performance analysis (CPA) techniques, the yield gap of wheat fields was evaluated in this study. In Varamin, Tehran Province, Iran, data on 104 wheat fields were collected between 2018 and 2020 and every aspect of wheat field management has been documented. The CPA model determines the yield gap’s contributing factors and potential yield. The results of data analysis revealed that the production ranged from 2600 to 7600 kg ha−1. The CPA method predicted a potential yield of 9316 kg ha−1 and found a yield gap of 3748 kg ha−1; this amount was 40.23% of the potential yield. Leaf chlorophyll (29%), irrigation at stem extension (9%), LAI (7.7%), soil salinity (8.2%), field area (16.3%), phosphoru",
+   "outlet": "Agronomy",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/agronomy13030705",
+   "countries": [
+    "ES",
+    "IR"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Challenges and Bottlenecks in VAV Phenotyping",
+   "text": "Plant phenotyping using unmanned aerial vehicles (UAVs) needs to be implemented with appropriate experimental design and corresponding software tools to prevent bottlenecks in the processing chain. In this study 24 durum wheat varieties were compared at two locations in NW and central Spain with irrigated and rain-fed treatments, but at one trial location it was necessary to protect the crops using a plastic mesh. Apart from agronomic components, a field spectrometer and multispectral UAV sensor were employed. The MosaicTool software plugin was developed in the FIJI image analysis platform for quick, semi-automatic plot level extraction from multispectral UAV orthomosaics, but field to UAV spectral data correlations reduced from r=0.95-0.97 to 0.64-0.91 when the mesh was present. Linear Spectral Unmixing (LSU) with renormalization is proposed to correct the UAV data to remove the effects",
+   "outlet": "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)",
+   "date": "2018",
+   "url": "https://doi.org/10.1109/igarss.2018.8517779",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Crop insurance demand in wheat production: focusing on yield gaps and asymmetric information",
+   "text": "Analysis of yield gaps were conducted in the context of crop insurance and used to build an indicator of asymmetric information. The possible influence of asymmetric information in the decision of Spanish wheat producers to contract insurance was additionally evaluated. The analysis includes simulated yield using a validated crop model, CERES-Wheat previously selected among others, whose suitability to estimate actual risk when no historical data are available was assessed. Results suggest that the accuracy in setting the insured yield is decisive in farmers’ willingness to contract crop insurance under the wider coverage. Historical insurance data, when available, provide a more robust technical basis to evaluate and calibrate insurance parameters than simulated data, using crop models. Nevertheless, the use of crop models might be useful in designing new insurance packages when no hist",
+   "outlet": "Spanish Journal of Agricultural Research",
+   "date": "2017",
+   "url": "https://doi.org/10.5424/sjar/2017154-10716",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Determination and Assessments the Yield Gap Between the Wheat Yield and Potential Yield in Turkey",
+   "text": "Knowing the current and the potential production amount of wheat is essential to meet the growing needs. Yield is determined by many factors. The main factors that limit the potential yield are genetic characteristics, and climatic factors such as rainfall and radiation, and management. Wheat is mostly grown in non-irrigated areas in Turkey. The most significant factors that limit dry agriculture wheat production yield in the Mediterranean climatic type are rainfall and its distribution in the growing season. A steady increase in yield is observed in Turkey in recent years. Average annual wheat production is 20.6 million tons. The potential production in this work is determined as 54 million tons. The gap is about 33 million ton. The actual production is 39% of the potential production. The average yield of the Growing Season Rainfall (GSRF) 500 mm areas is 2.2 t ha-1, and the potential ",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2018",
+   "url": "https://doi.org/10.24925/turjaf.v6i10.1339-1346.1825",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "How does inter-annual variability of attainable yield affect the magnitude of yield gaps for wheat and maize? An analysis at ten sites",
+   "text": "",
+   "outlet": "Agricultural Systems",
+   "date": "2017",
+   "url": "https://doi.org/10.1016/j.agsy.2017.03.012",
+   "countries": [
+    "CN",
+    "DE",
+    "ES",
+    "FI",
+    "GB",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Meeting the Challenges Facing Wheat Production: The Strategic Research Agenda of the Global Wheat Initiative",
+   "text": "Wheat occupies a special role in global food security since, in addition to providing 20% of our carbohydrates and protein, almost 25% of the global production is traded internationally. The importance of wheat for food security was recognised by the Chief Agricultural Scientists of the G20 group of countries when they endorsed the establishment of the Wheat Initiative in 2011. The Wheat Initiative was tasked with supporting the wheat research community by facilitating collaboration, information and resource sharing and helping to build the capacity to address challenges facing production in an increasingly variable environment. Many countries invest in wheat research. Innovations in wheat breeding and agronomy have delivered enormous gains over the past few decades, with the average global yield increasing from just over 1 tonne per hectare in the early 1960s to around 3.5 tonnes in the",
+   "outlet": "Agronomy",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/agronomy12112767",
+   "countries": [
+    "AU",
+    "CA",
+    "CN",
+    "DE",
+    "ES",
+    "FR",
+    "GB",
+    "IE",
+    "IN",
+    "IT",
+    "JP",
+    "LB",
+    "MA",
+    "MX",
+    "TR",
+    "US",
+    "UY"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "El cultivo de variedades autóctonas de trigo para panificación en Galicia. Potencialidades y desafíos",
+   "text": "Este trabajo evalúa el trigo autóctono gallego mediante un análisis DAFO basado en la metodología Delphi, a partir de entrevistas con expertos de la cadena de valor del pan. Destacan sus propiedades organolépticas y nutricionales y su potencial como producto de calidad diferenciada, mientras que los principales desafíos son el bajo rendimiento y el desconocimiento en el sector. La restauración colectiva, la imagen de calidad del producto gallego y el apoyo institucional emergen como oportunidades clave para orientar estrategias que incrementen su presencia en el mercado, mejoren la transferencia de conocimiento y promuevan modelos de cultivo sostenibles.",
+   "outlet": "Economía Agraria y Recursos Naturales",
+   "date": "2026",
+   "url": "https://doi.org/10.7201/earn.2026.02.02",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Bulk wheat transportation and storage problem of public distribution system",
+   "text": "",
+   "outlet": "Computers & Industrial Engineering",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.cie.2016.12.027",
+   "countries": [
+    "ES",
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A systems approach to closing yield gaps in wheat, maize, and rice in China: Meta-analysis, machine learning, and spatial optimization",
+   "text": "",
+   "outlet": "Agricultural Systems",
+   "date": "2026",
+   "url": "https://doi.org/10.1016/j.agsy.2026.104780",
+   "countries": [
+    "CN",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Global loss of climatically suitable areas for durum wheat growth in the future",
+   "text": "Durum wheat ( Triticum durum Desf.) is a minor cereal crop of key importance for making pasta, couscous, burghul, puddings, bread and many other traditional foods, due to its physical and chemical characteristics. The global demand for high-quality food made of durum wheat has been increasing, which poses a challenge in the face of climate change. Major share of durum wheat production is currently located in semi-arid climates, where the risk of climate extremes such as drought and heat stress will likely substantially increase in the future. To provide a first estimate of future global arable land climatically suitable for growing durum wheat, we develop a suitability model based on support vector machines. The current total share of global arable land climatically suitable to grow rainfed durum wheat is around 13%. Climate change may decrease the suitable area by 19% at mid-century and",
+   "outlet": "Environmental Research Letters",
+   "date": "2021",
+   "url": "https://doi.org/10.1088/1748-9326/ac2d68",
+   "countries": [
+    "BE",
+    "ES",
+    "IT",
+    "NL"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Loss of climatic suitability for durum wheat production",
+   "text": "Durum wheat (Triticum durum Desf.) is a minor cereal crop of key importance for making pasta, couscous, puddings, bread, and many other traditional foods, due to its physical and chemical characteristics. Durum wheat currently represents around 8% of the total wheat crop production, with the main cultivation region being concentrated in few suitable areas such as the Mediterranean Basin, the North American Great Plains, and the former USSR. The global demand for high-quality food made of durum wheat has been increasing, which poses a challenge in the face of climate change. The major share of durum wheat production is currently located in semi-arid climates, where the risk of climate extremes such as drought and heat stress will likely substantially increase in the future. We develop a global climate suitability model for durum wheat growth based on Support Vector Machines. We use CMIP6 ",
+   "outlet": "EGU General Assembly Conference Abstracts",
+   "date": "2021",
+   "url": "https://doi.org/10.5194/egusphere-egu21-13120",
+   "countries": [
+    "BE",
+    "ES",
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "input_cost",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "federation",
+    "media"
+   ],
+   "sources": [
+    "S8",
+    "S15",
+    "S23",
+    "S26",
+    "S36",
+    "S37",
+    "S45",
+    "S51",
+    "S54"
+   ],
+   "tr": {
+    "title": "Artan girdi maliyetleri ve düşük ürün fiyatları kıskacında buğday üretiminde kârlılık kaybı",
+    "statement": "Mazot, gübre ve toprak hazırlığı gibi temel girdi masraflarının katlanarak artması, açıklanan buğday alım fiyatları karşısında üreticileri zarar sınırına itmektedir. TMO'nun 2026 yılı ekmeklik buğday alım fiyatını 16,50 TL/kg (16.500 TL/ton) olarak açıklaması üreticilerin maliyetlerini karşılamakta zorlanmasına yol açmış; bir depo traktör mazotu için 380 kg ekmeklik buğday satılması gerektiği belirtilmiştir. Yozgat'ta kışlık buğday maliyetlerinin %84,33'ünü değişken masraflar (bunun %57,15'ini toprak hazırlığı, %28,17'sini gübre ve ilaç) oluşturmaktadır. Benzer şekilde İspanya'da (Salamanca ve Córdoba) buğday ve makarnalık buğday üreticileri yükselen girdi maliyetleri ve piyasa fiyatlarının gerilemesi nedeniyle sezonu zararla kapattıklarını bildirmektedir.",
+    "existing": "Kamu müdahale alımları (TMO taban fiyatı), tarımsal desteklemeler ve fark ödemeleri uygulanmaktadır.",
+    "shortcoming": "Açıklanan müdahale fiyatları ve primler, mazot ve gübre gibi enflasyonist girdi maliyetlerindeki artışı telafi etmeye yetmemektedir.",
+    "doubt": "",
+    "impact": "TMO alım fiyatı 16,50 TL/kg; bir depo mazot için 380 kg buğday gerekmektedir. Yozgat'ta kışlık buğday masraflarının %84,33'ü değişken giderlerdir."
+   },
+   "en": {
+    "title": "Profitability crisis in wheat production amid soaring input costs and depressed prices",
+    "statement": "Exponential increases in essential input costs such as diesel, fertilizer, and seedbed preparation, juxtaposed with declared intervention prices, have pushed wheat growers to financial losses. Following TMO's 2026 bread wheat intervention price announcement of 16.50 TL/kg (16,500 TL/ton), farmers report that revenues fail to cover operating costs, noting that 380 kg of wheat is required just to fill a single tractor fuel tank. In Yozgat, variable costs comprise 84.33% of winter wheat expenditures (with 57.15% spent on soil preparation and 28.17% on fertilizers/pesticides). Similarly, growers in Spain (Salamanca and Córdoba) report closing campaigns at net financial losses due to soaring costs and declining market grain prices.",
+    "existing": "Public procurement intervention programs (TMO base prices) and government deficiency subsidy payments.",
+    "shortcoming": "Intervention pricing and deficiency subsidies fail to keep pace with rapid inflation in input prices like fuel and fertilizer.",
+    "doubt": "",
+    "impact": "TMO procurement price is set at 16.50 TL/kg; a single tank of fuel equals 380 kg of bread wheat. Variable costs represent 84.33% of wheat expenses in Yozgat."
+   },
+   "strength": "strong",
+   "id": "c33-P1"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "ES",
+    "EU",
+    "global"
+   ],
+   "voices": [
+    "researcher",
+    "media"
+   ],
+   "sources": [
+    "S5",
+    "S38",
+    "S71",
+    "S89",
+    "S90"
+   ],
+   "tr": {
+    "title": "İklim değişikliği, kuraklık ve aşırı sıcak dalgalarının buğday ekim alanlarını ve verimini daraltması",
+    "statement": "Aşırı sıcaklar ve yetersiz yağışlar buğday vejetasyonunu olumsuz etkileyerek verim düşüşlerine yol açmaktadır. İspanya Extremadura'da aşırı sıcak hava dalgaları tahılda %15'e varan ürün kaybına neden olmuştur. PESETA II modelleme çalışmaları, iklim değişikliğinin yüzyıl sonuna kadar Güney Avrupa tarımsal üretiminde %20 azalmaya yol açacağını göstermektedir. Ayrıca küresel düzeyde makarna sanayisinin temel girdisi olan makarnalık buğdayın (durum wheat) yarı kurak Akdeniz havzasındaki uygun ekim alanlarının yüzyıl ortasına kadar %19 oranında azalacağı modellenmiştir. Almanya'da da üreticiler aşırı sıcaklar nedeniyle üretim modellerini değiştirmek zorunda kalmaktadır.",
+    "existing": "Kuraklığa ve sıcağa dayanıklı yeni çeşit ıslahı, ekim zamanlarının kaydırılması ve fenotipleme teknolojileri.",
+    "shortcoming": "Ekstrem hava olaylarının sıklığı ve şiddeti mevcut sulama ve çeşit uyum kapasitesini aşmaktadır.",
+    "doubt": "",
+    "impact": "İspanya Extremadura'da tahıl üretiminde sıcaklık kaynaklı %15 kayıp; Güney Avrupa genelinde tarımsal üretimde %20 düşüş projeksiyonu; makarnalık buğdaya uygun küresel alanlarda yüzyıl ortasına kadar %19 daralma öngörüsü."
+   },
+   "en": {
+    "title": "Shrinking suitable cultivation areas and yield losses from climate change, drought, and heatwaves",
+    "statement": "Heat extremes and erratic precipitation negatively impair wheat vegetative growth and terminal filling. In Extremadura (Spain), intense heatwaves triggered up to 15% cereal yield losses. Under PESETA II agroclimatic models, southern European agricultural output is projected to decline by 20% by the end of the century. Globally, climatically suitable land for rainfed durum wheat—predominantly concentrated in the semi-arid Mediterranean basin—is projected to contract by 19% by mid-century under climate change scenarios. In Germany, farmers are forced to overhaul cropping systems to adapt to extreme temperatures.",
+    "existing": "Breeding drought- and heat-resilient cultivars, adjusting sowing dates, and deploying remote phenotyping platforms.",
+    "shortcoming": "The speed and magnitude of climatic extremes outpace the adaptive capacity of existing conventional varieties and water supplies.",
+    "doubt": "",
+    "impact": "Up to 15% cereal harvest loss in Extremadura, Spain; projected 20% drop in southern European agricultural yields; 19% global reduction in climatically suitable land for rainfed durum wheat by mid-century."
+   },
+   "strength": "strong",
+   "id": "c33-P2"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S52",
+    "S53",
+    "S57",
+    "S60",
+    "S62",
+    "S69"
+   ],
+   "tr": {
+    "title": "Buğday alanlarında yoğun yabancı ot istilası ve herbisitlere karşı gelişen genetik direnç",
+    "statement": "Buğday tarlalarında görülen yabancı otlar %48-52 oranında verim kaybına neden olmakta ve dane kalitesini ciddi biçimde bozmaktadır. Yoğun herbisit kullanımı sonucu Tilki kuyruğu (Alopecurus myosuroides), Yabani yulaf (Avena fatua) ve Çim türlerinde (Lolium rigidum) ALS inhibitörlerine ve mesosulfuron-methyl+iodosulfuron-methyl-sodium gibi etken maddelere karşı dayanıklılık gelişmiştir. Mardin'de hasat edilen buğday ürününe karışan yabancı ot tohumu oranı ağırlıkça %1,516'ya (1 kg buğdayda ortalama 973 tohum) ulaşmakta; Uşak'ta 76, Mardin'de 85, Siirt'te 137 farklı yabancı ot taksonu buğday ekilişlerini baskılamaktadır. İspanya'da da Lolium rigidum türünün imidazolinon herbisitlerine direnç geliştirmesi kontrolü zorlaştırmaktadır.",
+    "existing": "Kimyasal herbisit uygulamaları, herbisite dayanıklı buğday çeşitleri (Clearfield teknolojisi) ve ürün rotasyonu.",
+    "shortcoming": "Benzer etki mekanizmasına sahip kimyasalların tekrarlı kullanımı yabancı otlarda çoklu direnç mekanizmalarını tetiklemekte ve kimyasal mücadelenin etkinliğini düşürmektedir.",
+    "doubt": "",
+    "impact": "Uşak'ta yabancı ot kaynaklı verim kayıpları %48-52 seviyesindedir. Mardin'de buğday ürününe karışan yabancı ot tohum oranı ağırlıkça %1,516 (1 kg buğdayda 973 adet tohum) olarak tespit edilmiştir."
+   },
+   "en": {
+    "title": "Severe weed infestation and evolved herbicide resistance in wheat fields",
+    "statement": "Weeds in wheat cropping systems inflict 48-52% yield losses alongside substantial grain quality deterioration. Repeated herbicide applications have triggered herbicide resistance among troublesome weeds including blackgrass (Alopecurus myosuroides), wild oat (Avena fatua), and rigid ryegrass (Lolium rigidum) against ALS inhibitors and mesosulfuron-methyl+iodosulfuron-methyl-sodium. In Mardin, weed seed contamination in harvested grain reaches 1.516% by weight (averaging 973 seeds per 1 kg of wheat), with local surveys recording 76 weed taxa in Uşak, 85 in Mardin, and 137 in Siirt. In Spain, resistance of Lolium rigidum to imidazolinone herbicides presents similar weed management bottlenecks.",
+    "existing": "Chemical herbicide applications, herbicide-tolerant wheat cultivars (Clearfield technology), and crop rotations.",
+    "shortcoming": "Persistent use of herbicides sharing identical modes of action accelerates metabolic and target-site resistance, eroding chemical efficacy.",
+    "doubt": "",
+    "impact": "Weed competition drives 48-52% yield losses in Uşak. In Mardin, grain contamination reaches 1.516% by weight, translating to 973 weed seeds per kg of harvested wheat."
+   },
+   "strength": "medium",
+   "id": "c33-P3"
+  },
+  {
+   "category": "other",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "media"
+   ],
+   "sources": [
+    "S20",
+    "S24",
+    "S27",
+    "S28"
+   ],
+   "tr": {
+    "title": "Hasat döneminde elektrik nakil hatları ve ihmallerden kaynaklanan buğday tarlası yangınları",
+    "statement": "Buğdayın hasat olgunluğuna eriştiği kuru yaz aylarında, bakımsız elektrik nakil tellerinden sıçrayan kıvılcımlar ve çevre faktörleri nedeniyle aniden başlayan yangınlar rüzgarın etkisiyle binlerce dekar ekili buğdayı tamamen kül etmektedir. Tekirdağ'da çıkan yangında 300 dönüm, Mardin'de 230 dönüm, Mardin Nusaybin'de 150 dönüm ve Tekirdağ Çorlu'da elektrik tellerinden kaynaklanan yangında 5 dekar buğday ekili alan hasat edilemeden yanarak yok olmuştur.",
+    "existing": "Yerel itfaiye müdahaleleri ve tarla sınırlarına traktörle güvenlik şeritleri (yangın emniyet pulluğu) açılması.",
+    "shortcoming": "Elektrik iletim hatlarının tarım arazileri üzerindeki yetersiz izolasyonu, kuru rüzgarlı havalarda yangınların hızla yayılması ve çiftçilerin yangına anında müdahale edecek donanıma sahip olmaması.",
+    "doubt": "",
+    "impact": "Tekirdağ'da 300 dönüm, Mardin'de 230 dönüm, Nusaybin'de 150 dönüm ve Çorlu'da 5 dekar ekili buğday tamamen yanmıştır."
+   },
+   "en": {
+    "title": "Pre-harvest wheat field fires triggered by overhead electrical wires and operational hazards",
+    "statement": "During hot, dry pre-harvest and harvest windows, sparks dropped from aging power distribution lines and open flames cause rapid wildfires in standing dry wheat fields. Driven by seasonal winds, fires consume entire crop stands within minutes before harvest can take place: documented incidents include 300 decares destroyed in Tekirdağ, 230 decares in Mardin, 150 decares in Nusaybin, and 5 decares in Çorlu ignited directly by electrical wire sparks.",
+    "existing": "Municipal firefighting response and tilling perimeter firebreak strips along field margins using tractors and moldboard plows.",
+    "shortcoming": "Poor maintenance and lack of spark isolation on electrical distribution infrastructure crossing farmland, combined with insufficient rapid-response suppression equipment for isolated fields.",
+    "doubt": "",
+    "impact": "Destruction of 300 decares in Tekirdağ, 230 decares in Mardin, 150 decares in Nusaybin, and 5 decares in Çorlu."
+   },
+   "strength": "medium",
+   "id": "c33-P4"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S49"
+   ],
+   "tr": {
+    "title": "Üretici depolarında depolanmış buğday zararlılarının yol açtığı ürün ve kalite kayıpları",
+    "statement": "Hasat sonrası üretici ambar ve depolarında depolanan buğday partilerinde zararlı böcek popülasyonları hızla çoğalarak ürünün dane ağırlığını ve ticari değerini doğrudan düşürmektedir. Kütahya ilinde 24 farklı köydeki 41 üretici deposundan alınan numunelerde, Buğday biti (Sitophilus granarius) ve Testereli böcek (Oryzaphilus surinamensis) başta olmak üzere 10 zararlı böcek türü tespit edilmiştir; bu iki tür örneklerde %52,6 yoğunluğa ulaşarak depolanan buğdayda doğrudan tahribata yol açmaktadır.",
+    "existing": "Geleneksel ambar depolaması ve kısıtlı doğal düşman varlığı (Lariophagus distinguendus, Anisopteromalus calandrae).",
+    "shortcoming": "Üretici depolarındaki yetersiz yalıtım, havalandırma ve profesyonel fümigasyon eksikliği zararlı popülasyonunun hızla yayılmasına zemin hazırlamaktadır.",
+    "doubt": "",
+    "impact": "Kütahya'da incelenen 41 üretici deposunda 10 farklı zararlı böcek türü ve %52,6 zararlı yoğunluğu belirlenmiştir."
+   },
+   "en": {
+    "title": "Severe grain and quality degradation caused by insect pests in farm-level wheat storage",
+    "statement": "Postharvest storage in on-farm facilities faces rapid proliferation of stored-grain insect pests, causing physical destruction and commercial downgrading. In Kütahya province, grain sampling across 41 producer stores in 24 villages identified 10 pest insect species, dominated by the granary weevil (Sitophilus granarius) and sawtoothed grain beetle (Oryzaphilus surinamensis), exhibiting a sample frequency and density of 52.6% and inflicting heavy direct storage damage.",
+    "existing": "Traditional farm bin storage and presence of native parasitic parasitoids (e.g., Lariophagus distinguendus, Anisopteromalus calandrae).",
+    "shortcoming": "Primitive storage conditions, poor seal integrity, insufficient aeration, and lack of professional fumigation allow insect populations to exceed economic injury levels.",
+    "doubt": "",
+    "impact": "Identification of 10 insect pest species across 41 producer storages in Kütahya, with primary pest densities reaching 52.6%."
+   },
+   "strength": "weak",
+   "id": "c33-P5"
+  },
+  {
+   "category": "harvest_mech",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S47"
+   ],
+   "tr": {
+    "title": "Biçerdöverle buğday hasadında sınır değerleri aşan dane kayıpları",
+    "statement": "Buğday hasadı büyük oranda biçerdöverlerle yürütülmekte, ancak operatör hataları, uygun olmayan makine ayarları (batör hızı, elek açıklığı, rüzgarlık ayarı) ve değişken arazi koşulları nedeniyle hasat sırasında kabul edilebilir dane kayıp sınır değerlerinin üzerinde dane kaybı yaşanmaktadır. Hasat dane kayıp sınırlarının sahada doğru belirlenmesi ve makine optimizasyonunun sağlanması ciddi bir teknik ihtiyaçtır.",
+    "existing": "Biçerdöver kontrol ekipleri ve dane döküm tespit tavsiyeleri.",
+    "shortcoming": "Sahadaki biçerdöverlerde dane kayıplarını gerçek zamanlı izleyen ve kalibre eden standartlaşmış dinamik ölçüm ve ayar mekanizmalarının yetersizliği dane israfına yol açmaktadır.",
+    "doubt": "",
+    "impact": "Hasat sırasında kabul edilebilir kayıp sınırlarının aşılması doğrudan ürün zayiatına yol açmaktadır."
+   },
+   "en": {
+    "title": "Grain losses exceeding permissible thresholds during combine harvester wheat operations",
+    "statement": "Combine harvesters carry out the bulk of wheat harvesting, but improper machine calibration (drum speed, sieve clearance, airflow adjustments), operator error, and terrain heterogeneity lead to grain losses exceeding established permissible harvest loss thresholds. Establishing accurate loss thresholds and machine adjustments under varying field conditions represents a persistent operational problem.",
+    "existing": "Combine harvester field inspections and manual loss count guidelines.",
+    "shortcoming": "Lack of standardized real-time loss-monitoring and adaptive calibration mechanisms on active harvesters leads to preventable in-field harvest losses.",
+    "doubt": "",
+    "impact": "Harvest loss ratios exceeding tolerable limits cause direct physical loss of marketable grain."
+   },
+   "strength": "weak",
+   "id": "c33-P6"
+  }
+ ],
+ "rejected": [
+  {
+   "category": "quality_safety",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S48",
+    "S51",
+    "S83",
+    "S86"
+   ],
+   "tr": {
+    "title": "Düşük tescilli tohumluk kullanımı ve verim açığı nedeniyle oluşan buğday üretim açığı",
+    "statement": "Tescilli, kaliteli ve yüksek verimli tohumluk kullanımının yaygınlaşmaması ve teknik yetersizlikler, fiili buğday verimini potansiyel verimin çok gerisinde bırakmaktadır. Van'da dekara verim 132,6 kg olup Türkiye ortalaması olan 280 kg/da değerinin yarısında kalmaktadır; yöresel tescilsiz çeşitler un sanayisi tarafından tercih edilmediği için un sektörü hammaddesinin %80'ini il dışından getirmektedir. Türkiye genelinde yıllık ortalama buğday üretimi 20,6 milyon ton iken potansiyel buğday üretimi 54 milyon ton olarak hesaplanmış, aradaki verim açığı 33 milyon ton (%39 gerçekleşme) olarak saptanmıştır. Benzer şekilde İspanya Galiçya'da yerel ekmeklik buğday çeşitlerinde en büyük sorun düşük verim ve sektördeki bilgi eksikliğidir; Isparta ve Burdur'da da sertifikalı tohum kullanım oranı yaklaşık %52 seviyesindedir.",
+    "existing": "Sertifikalı tohum desteklemeleri ve demonstrasyon ekimleri.",
+    "shortcoming": "Küçük ve parçalı işletme yapıları, yerel tohum alışkanlığı ve bilgi aktarımı yetersizlikleri nedeniyle sertifikalı tohum ve tescilli çeşit benimseme oranları düşük kalmaktadır.",
+    "doubt": "",
+    "impact": "Van'da buğday verimi 132,6 kg/da ile Türkiye ortalamasının yarısıdır ve un sanayisi %80 dışa bağımlıdır. Türkiye'de 33 milyon tonluk verim açığı bulunmakta ve fiili üretim potansiyelin yalnızca %39'unu oluşturmaktadır."
+   },
+   "en": {
+    "title": "Broad wheat yield gap and quality deficits driven by sub-optimal certified seed adoption",
+    "statement": "Low adoption of certified, high-yielding registered seed varieties, alongside technical input deficiencies, keeps actual wheat yields well beneath potential targets. In Van province, wheat yield is only 132.6 kg/da, less than half the national average of 280 kg/da; because local non-registered varieties do not meet milling specifications, the local flour industry imports 80% of its wheat raw material from other provinces. Across Turkey, actual annual production (20.6 million tons) achieves only 39% of its 54-million-ton potential, leaving an aggregate yield gap of 33 million tons. In Galicia (Spain), indigenous bread wheat varieties similarly suffer from low yield and weak industry knowledge transfer, while certified seed usage in Isparta and Burdur stands at roughly 52%.",
+    "existing": "Subsidies for certified seeds and regional agricultural extension demonstration trials.",
+    "shortcoming": "Small parcel fragmentation, persistence of farm-saved non-certified seed habits, and insufficient technical guidance constrain varietal adoption.",
+    "doubt": "",
+    "impact": "Van yields stand at 132.6 kg/da (half the Turkish average), forcing local flour mills to source 80% of wheat externally. Turkey's overall yield gap reaches 33 million tons, with actual harvest reaching only 39% of potential."
+   },
+   "issues": [
+    {
+     "kind": "unsourced_number",
+     "detail": [
+      "132.6"
+     ]
+    }
+   ]
+  }
+ ],
+ "not_found": {
+  "tr": "Paketteki kaynaklarda Türkiye ve AB genelinde güncel buğday hastalıkları (pas, külleme, fusarium) ile buğday hasadında iş gücü bulma sorunlarına dair ayrıntılı saha verisi bulunamamıştır.",
+  "en": "Detailed field-level data regarding current wheat disease outbreaks (rusts, powdery mildew, Fusarium) and harvest labor shortages across Turkey and the EU were not found in the source packet."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

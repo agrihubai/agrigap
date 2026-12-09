@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T22:16:39+00:00",
+ "generated": "2026-12-09T23:47:51+00:00",
  "order": [
   "c40",
   "c43",
@@ -91,6 +91,19 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "crop": "c26",
+   "tr": "Narenciye",
+   "en": "Citrus",
+   "date": "2026-12-09",
+   "status": "ok",
+   "problems": 7,
+   "rejected": 0,
+   "machine": 2,
+   "news": 45,
+   "papers": 45,
+   "model": "gemini-3.8-flash"
+  },
+  {
    "crop": "c28",
    "tr": "İncir",
    "en": "Fig",
@@ -99,6 +112,19 @@
    "problems": 6,
    "rejected": 1,
    "machine": 3,
+   "news": 45,
+   "papers": 45,
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "crop": "c33",
+   "tr": "Buğday",
+   "en": "Wheat",
+   "date": "2026-12-09",
+   "status": "ok",
+   "problems": 6,
+   "rejected": 1,
+   "machine": 1,
    "news": 45,
    "papers": 45,
    "model": "gemini-3.8-flash"
@@ -115,6 +141,19 @@
    "news": 45,
    "papers": 45,
    "model": "gemini-3.7-flash"
+  },
+  {
+   "crop": "c41",
+   "tr": "Mercimek",
+   "en": "Lentil",
+   "date": "2026-12-09",
+   "status": "ok",
+   "problems": 4,
+   "rejected": 1,
+   "machine": 1,
+   "news": 45,
+   "papers": 45,
+   "model": "gemini-3.8-flash"
   },
   {
    "crop": "c43",

@@ -1,0 +1,1375 @@
+{
+ "crop": "c26",
+ "tr": "Narenciye",
+ "en": "Citrus",
+ "date": "2026-12-09",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hatay’da Narenciye Atıkları İçin Toplama Alanı Kurulacak",
+   "text": "",
+   "outlet": "Sondakika Hatay Haberleri",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSzZOQ3lGSVNOZnM5Q2pnMVN3b3hDVVRxTHk0a2FSbXFoZTM1ckVmOFNoekFpaVhKX2o1V25UZndPUlljaFhZLXlDNUVaVHNIT0NfcllHWmZxNm9RT0ltM0NOVDdkemVpZXFCVkJVaFVCSnBScFNrTC1pdVBDZEtBZFIycVZZd0R4MlF6SjZzb0RTT21EblBFY9IBngFBVV95cUxQZ3QxQkNWbzBIYURWTEVjeUhGSGQwX0xTb1M4N0ZWclZncS1MMTRJdFBMWEVhdXlndjVEaU5BYTVKd3A4NUNuWVIwV2ttSzJMYkFPOHk1WFBlNkZuMVBjdUhxRVlkZXU3WXhKNV8xM2NrSHMwZFpvNWE5czZZdkRpVkZ3akNHN2kxdWp2U2MtN1JGQjFzSnJjWTlQeWhHUQ?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarsus’ta narenciye deposundaki yangında 50 ton ürün zarar gördü",
+   "text": "",
+   "outlet": "dikGAZETE.com",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVJfM0JWTDdEUHJHMG9ETEFvQWE2QjBOOW5IbUpfM25jdzJjLVp3ZkxEaUQ5dHF6YWdFTFZuc2tEbk1UcGwxYXRydnRhUXNDQkZoa0N1b2QtdlFGLWVNR3Iyc09jTk9mU0ZtVHpQQ2RDYlFaZDBOd2I0RUVLenQ3RHVQZXRUeXNJNjJUTFl3aThmX2hhOFNKdlpHUXpudXg5QjlWblN4bnoyMTliRkpTZVRVTlRmUE9CMmNMbFJYZw?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hatay’da narenciye atıkları için toplanma alanı oluşturulacak",
+   "text": "",
+   "outlet": "Antalya Haberal",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTWhkZUdNUFZvdGhWcnhNa1ctVlRBYTc2Q3pKN0hoTUxvd0xLOFRmOUg3UXNkMnlGcEhlUWlVZEtCWmlHenB6eDVKRDlzUzRwZmJ6Q01seVlHSmRyN0xwNC03dW1GbmZmbEpwVFNFUzE4bW5ySGIxa19nVTNMTTVhcEZRYVVZeFM1SnFzVHktNUoxOWFXZDJFSVRmV2g0bTVBT3F4OGpB?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarsus’taki tesiste çıkan yangında 50 ton nar ve narenciye zarar gördü",
+   "text": "",
+   "outlet": "etvturkiye.com",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaW5sa2lFanZQNVVWc01Qc2N4TmJCWkZlb2FJS2txNnVDek5vdVBMZGRITnczUEc3d3Y5b1ZBb0lyQl9hbGdIRkp1R1hOWEtUQ3B1TzhtaXE0SGpUaW5DU1QyZDM5ekdsM2RkMzdFMEN5UXVLVldqMDNfRWVONjBMdVk0anF0azVqSGF6dER1allMODhTdzhJcDVsQl8tRFk?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'nin narenciye ihtiyacının yüzde 40'ını karşılıyor! 218 bin dönüm alanda hasat mesaisi için geri sayım başladı: Tarlada 6-12 liradan alıcı buluyor",
+   "text": "",
+   "outlet": "Gazete Vatan",
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWm0wSjFNVkt1MWN4UURVQjFLcFdqQml0U2VLVFdiQWlyaGtINVFJTlg1dWx4TWtTUE10QmtUUjh6UkFtQklGZERtTG9wOUVmV19EcEljSUNKY0ZPU2dhbGhfM0lHRDkwWVdXVU9naXgwSWFuMkotdWo4bm4zNGd2WGl4cDM0S3F0eVBFbHF3SjE0ZDIxWkMycWZ4dXJOSXd2SWx5LURybHl5RnJNdGFnYmZOU3BtREw3ZUFmcmtwOVJBS0FPbGp6aW9jT3p3VEFHSHAxWm1mN25jcHh3TFpEU0VxY0R5S0liNndxUmcyQi1fVmRKMzRwRw?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "HBB, narenciye atıklarını bertaraf edecek",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcGhJSmExczh2ckowWGNNODJxaDNlLXd1dTNlOWY5VFlOd0t2c1Z5TFZpTkVwVzBJWDhwbHF4WDVPdzdQRGpiMDNxRVJlNDB2MmNJQTRnR25PQXRKNUNSQWNUSk9RRDZiUkNndy1rUjQxdEhrVms0ZldLUmppQUhIeVhwSjRXc0VaZ0QwZVNjY09yRnk0T1Fn?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Dörtyol Ve Erzin'de Narenciye Atıkları Toplanacak",
+   "text": "",
+   "outlet": "Hatay Asi Gazetesi",
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdHpPQ1l6UEd5TnhOUEY3NjVMdk94UzM3Ymxia2VMdFJRQzA3T2RlRHdCMEVwdTFkZ2JWZWRYSU5CbFJVcnotMDhFaGI4RWtULWZxenFXLXVidjA2TVUzSVE1bm4tUzBoNV9EVlUwRGMySWlZNjdRSU1lNDVyZ3lNX1JR?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mersin’de Paketleme Tesisinde Korkutan Yangın: Büyük Zarar",
+   "text": "",
+   "outlet": "Akdeniz Gerçek",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGY5XzU5Nk9GeFJGYkl3YWtuNGh4elpwdVQ5Q3ZsYXZVcUZkcTBjNmZ0Y3VqSjRKNUxsWHpzMktWR21fSGlHc05Pa3NSN3R4d2M5YVhTV2FFci1lY1Y3SFlzTGxhbUNqdm9Gb2VrNnNlZTJRSUtTQVNmRHpUZ2l1T2l6anliT0pFd1B0bHVrUUY2NjNjTjJzVFBtYWZGdmVaZWRVeVBR?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hatay’da Narenciye Atıkları İçin Kurumlar Bir Araya Geldi",
+   "text": "",
+   "outlet": "Medya Gazete",
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1hDOTRrY0tGUU9zS0w2eE5HQnR2T2RNOHpKQ0hzQTAxRVlLTklGaUtDRjFJOFlqSC03NktiRjZ1dEREWXJqak1YVDZTeDFpd0Q1Y2ZuclBEYXgxWEhmT09vSWNFZHRHN1ZnVmNDOElhVGJsc01FNFRpSlhUbnM3bVNzQ2RNYXd1RGNOd1ZZaHo1V2JO?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarsus’ta paketleme tesisi yangını: 50 ton nar ve narenciye yandı",
+   "text": "",
+   "outlet": "MERSİN OBJEKTİF",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNelp2S2wtUkVuQVZCVWR3RTQ1YWJmS1F3b0doY2wxZ1dZbjMxUEx3d081UTNISlcxc3RpNnNVVExyY1pxcF92MEcwZDc1Y3pBeHhrTThEQTBaUXhFRzdtQmdRa25YbU00Q0cwaFNMYVp2ZFlFLURyVDhRWXNjWDJUOTZ0TVpnOUJic0Y3bjhwaXAzcDFYMmY0eFM2NlNMQQ?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kaymakamdan, narenciye işçilerine ziyaret",
+   "text": "",
+   "outlet": "Haber7",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0FSdGVTdzV6SjlHMm9HOXpvaWFaeGFuSTNaLTQ2Z0JSUzV1QWRjZXk0TWlYcnlfRE0wLTU0UW5jd3ZHczdKd1VKTWFIbzJTalhFNzBndVY4WkVuMEM4NjQ1S0xqeHhoX092M3V2bFBXZG83WHNSSGF5ZUttUHQ2ZUUzUkNkUy1CdEE?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "NARENCİYE DALINDA KALDI! YOL YAKINKEN ÇİFTÇİYİ DUYUN!",
+   "text": "",
+   "outlet": "Mersin Haberci Gazetesi",
+   "date": "2026-11-24",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeFRXNWkzZzVaR2pPS3BOSmZrZ3JLX3JIbHFRc014bmxvbnk1S3V3WlI5R2dnOGh5dG1OTnk5TFJlR2t3bDFuUmk4cWw0aUtJSkxwRVlTRWljMEk3WHYwdFRSSVZIc2stRUhBVkF2alF0bWtVNmQxZUdRQTZ0SzcyaVlRYmQtNjdnNTd5RjNteFgxbUlZS0pxNUdMcnVycUE?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ordu'da narenciye hasadı başladı",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-11-28",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSEIzbno1dTZnTGNXb1ZpZ3Jmdm45bVg3ZHRqYmtGb084eGF5SElyejZkLVhrb3JkaWdTM3NONVl0S1FTaW9jUjJXcS1GcXJxdkZodS14NWpNTmtzenJfRkp3c0hxNkVJTW5PMDFiSUxjRlliQjI5NkR1dV9sNWdnRw?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarsus'taki Paketleme Tesisinde Yangın Çıktı 50 Ton Nar ve Narenciye Yandı",
+   "text": "",
+   "outlet": "kayseri gürhaber",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVHFJTGEtX0hvR3JFZ2c1dWtyaS1JODc2OHphZjhiWWNENjBVMC0tQy1DaGluOHFISkx6TXBhUHVPMXBad3JCcnZPc1RhN1B5ckY0MXpxdU9PY3REYmtWN2xKeEJEMnFmUW8xT3UxUmRKQ3VSZi1KdWtBcGt3ektWb0xWdi1kdzVOWWRON3NDZDRuOXVZWnQwNVJhc3ZvWVBVdmFtRllib1h3TkZnZm42NW1TbGzSAboBQVVfeXFMT2dnWWhkVmdOZTI5dTNzVFgtTm1jaHdrZFUxQWR5U0tmVUlsODdkRjdqUjJ5MWIzMUlEWDZuYWd5T09wUFNQR0V4X3N1b2pRYV9SZnpCams1SGIzWmpwdkhtbEZHVy1iTnppSG9ERFl3TTkzNDNWcGQwaUZyMzlieUtuSFFiczVKdFB3NnE4TDVMY0trQ3F1NlZGcldHSHFxWktWZmFwVGxhazcxdkZENy1FZ1RaWUFqMWFR?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ortaca'da narenciye bahçelerinde hasat öncesi pestisit denetimi",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-11-14",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdS1mWXBmSnBZdTQ2bDBQWVJBTzVQSlNKZ3p1T3MydkN4cEt5QlhJNHBuWVFjY1l2OWl2TVF0VVdiWU5IZmNXSUg1RGJ2c2Noc0VOUEYwbmNweGtZQXVzdFNoUXVfRHZNUWtrWmdhTEdxRVJ2elNDVzFZelctdjIxWWZsRURYSGpPQWtmRXVOV2xBOEFIMEtHbnRuaEFKOV9OWGpxRm9Id0FUZHR5X09PbzY3TUFRaU81YmJSYi1qMlNralk?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hatay'da Narenciye Üreticileri Hasat Mesaisinde",
+   "text": "",
+   "outlet": "Hatay Asi Gazetesi",
+   "date": "2026-11-20",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51ZFp2SU9VU0tOZEUwSjdSYXFlWHlzVDh2NGxmTmxiYm95RWd2OVVXVzAxNjBOYm05OEJVbGlLZFpMSFB4RmxzRGdpZ3NUTXNsZVl1TzZnNlN1dzlhWm5WLU93dy1QY1ZyMkJEekpNTGYtNkh1eWZzUXk2dXkzZnM?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mersin'de narenciye bahçelerinde hasat mesaisi! Gün doğmadan başlayan emek",
+   "text": "",
+   "outlet": "A Haber",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQVRqNDN4ZnRmcm9QWVRFU1A2N1dlOHNNNDNHQmJSUnY1bGNnMjY3a3BZWjFfT25KSUp0a0c3THVMWVVYNFJUdHc0OWVILWJabGYtNVZLMXJFQUVhei13OEYtckIzX1BrcHZ2MGhKR1VVNm0yWFNGUFBNSkw2NGh6N2ZpSWxycVdoZUQwWURYQm9PZ0JCcUgxX0VYODVYYXVGczVlVXZYejZnZE5jelRzX0U0V051YjE4SFZabg?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Güneşköy’de yangın: 34 narenciye ve 2 armut ağacı zarar gördü",
+   "text": "",
+   "outlet": "Kıbrıs Postası",
+   "date": "2026-09-01",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMEhSRHRyZzZDbVZySW5VZlR2LS1jN1BjaFRqdV9lWGQtSTZuQ2lncGVzdFhaUU1RVERBeFo1RUpCRmcyTDhBWWZINk05V3FYSDVHc2RXaE9adHYxQkl1WndOSGRnSjVMMXpxU1B5a3lBV2ttWlNGbUhaVXVFMW02QjVhNjZWTzFGcHRGOWdnRk1pNjd2V3RoazNCM3pZWW9NVlFIUjVlS3ZyNXQzZnh4b2g2YjdiWV9WSEE?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ortaca’da narenciye bahçelerinde pestisit denetimi",
+   "text": "",
+   "outlet": "Hamle Gazetesi",
+   "date": "2026-11-14",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSks4TEFFRUx5WlZ2MWpKd2R2SGtrTi1SRFlSalp1ZWFDQ1lwOWlQTk5iemhSdElYd1EtLXFlUDh4LThNcGJuQ21wVENuR2RtUGp3dEprSEcxT2Y3Ym5Rb1M5MFVCRFB0bmxhM3VKbXZ2b0dLSXRpcG5teWtvUC15NTNEbk1DdnJvc2c?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ortaca'da narenciye bahçelerinden pestisit numunesi alındı",
+   "text": "",
+   "outlet": "Ege Alternatif",
+   "date": "2026-11-14",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWRIczFmcWR5c3ZxSU5IZ0Mwc3dQT1lfbC0zWFJGWG9DWGpscVpfREtqNlJGM3dORXV5clVVNzRJTHJMbnkxZERxTmQxTzUzVllFRHdNMjJZeUJza01IOG5KR3RSWXFsT2FCZXc3OXhpN2tkRkV5OW5OcWl3RHkxNVpKQm96elpXM21uYXlTMExMaWoxSk9EbTBfWUw2UlQ2YmtLRg?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kız yurdu öğrencilerinden narenciye hasadına destek",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-11-13",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYUROaDdJcUFXMllGdHVoSXFiYlBJNE4xYUZVQnRPZ3RSVXdSYVJBTzRIOG9NcjExTWRLTUZDOHNRcEhYdFpMWkdzTzhOUUhDaWdFYkFGWmFDMm8zZVRIYlI5LXhhTVZnaUdnLTMxeWNFZWFLc1JyY2g3eHhFNWxvMnQydThxN19SczNkTjQyMEVaWkdOMXlwbURwVVBUeExKYnZLRXVDVXVvR3pNOHc?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hataylı narenciye üreticileri maliyet zincirini anlattı: Dalında 5 lira, markette 45 lira",
+   "text": "",
+   "outlet": "BirGün Gazetesi",
+   "date": "2026-09-26",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONHhMbXVBT2lIa2Jfd3dhVXFKLVNMZGlET3NOV1ZXa3pRSFJEb2JJeHZ0M2NHa1pLZUZmMHNxdGV5c1lwOVRxanFGU2RkR2s0TlZDdkFhWEpIaVhqX25vSjNRNlhrU2pWVW1jMjFRNzljWEpxblpiRm5VcFQwNUNUTzdmcjZIeTQxZnZUUTJmemVCZnBvNDZWS3hWMlpvdXRiRlBkLS1GaWJueHowSzJCY0NpM2UwSEU0TjRCZFloTDE?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Narenciye üreticisi savaş ve maliyet kıskacında: 'Kamu alım yapsın, iktidar ihracat yollarını açmak için girişimde bulunsun'",
+   "text": "",
+   "outlet": "Evrensel",
+   "date": "2026-10-05",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSkRWZ2dZZ01udlZwZlk1RTg1M0haUnhsTFJoWHY3NmNDQjVTVDVkZG0yQWp5SVdxWGhLUTFUN1pLZmZEZGJqT3BJSlU5YjlYX1BjdGVyM0JqVUJvc3BuV3k2NldWVks0UkxDSlFBNzBVd1ZFbzJnQUdUNWdLd3YwU0ZRZVFjUFlXSjZsZ3dON195OFIzQnRWVlVYX1ZQWU5QT29BY2VNUTdmeno1MmtlM0x6T09rQmRYSXA5ZWQ2NmZFYXF2bkNOdF9tLXotWDRpTjJPYmxFVGpySi1hNDZWX3VEOFJfVHlMMGlfUGFES1g?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Lazkiye’de Narenciye Üreticilerinden “İhracat Pazarları Açılsın” Çağrısı",
+   "text": "",
+   "outlet": "سانا",
+   "date": "2026-11-03",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PU3JjSmtFS1FDXzBZVVN2dVcxUkJCbjJEVE9pbGdrdHJwc01SM0ExM2ktWHNPTmpRVk96Wjh0TVB4ckhZNWFQcU5ndw?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "CHP'li Kış: \"Mersin'in bereketinin üreticisinin borcuna dönüşmesine izin vermeyeceğiz\"",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-11-02",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR2Jub3Jja1lWMzJPeWp2bUZfckt1dHBIeEZoNlBnVDVSbEdHbEpKNm1zMms1eWZRejBfckRhZFdMdXJhX2lRTjg0bWRqeTF2T01GR3MxMVZzQ2ZnQ1o3cFE5bkZBYVoyYlhtX3pqdnRCbmUwSDh2TmowOGswc3RSMEQ4eksxWHU1N20xRlNNOVFSYnd0cUE4QU9FMHpjU2xoUzZTZTVPTUZxeWxBQUM2WVJoR3huTHdQd1NEQQ?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İYİ Partili Ulusoy'dan Akdeniz meyve sineği uyarısı: \"Tedbir alınmazsa zarar çok büyük olur\"",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-10-28",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbkFvMEtnR0Q2cHl4UU9DTXJqQUE2THJnQlJYVzlzVEZsalh0bWhjVnphQ1FFOXY3REZBTEFwRmwxSmptcjhhS1dDbFN2dV9qWFNzM0VqdjhnNmFfZ0lPaG1Xd0czRW9zRjY1Z0JvRWUzVnJOVlZNd2tLd0YzYjZWRXRzS285YnY1TXFjbnlnalpweGRMZ0gyc1VnQ3Z6a2Z4cHU4Y0NhcmkxUnpUdTVWUmRSLXp4Yy15dEtRX2ttTjdnUFRl?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bodrum'da üretici hasat maliyeti nedeniyle ürünü dalında bırakmayı düşünüyor",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-09-09",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2lKeUdSY3RwR3RaMDg3dVBvV1JZVlhteU5jSkRhRzQzZUItVXRrcE9Bb29CMG5ySXJINi0zbDRsMWplWU1jdE1XUHhSS2hINWtDU3FhdVdSajdUYThGSjgwMXRKUGVWOGtXZTl0STRrWmNQb2dTdUJ5cThKUnVIM1E1cVpUMlYyRDdOeHM2d1prQjllZVh5RTQxeklmYWxTZ2ZJX2pJQjgtV1B1RXY2dFoyOA?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La plaga de conejos golpea a los cítricos en Castellón: La Unió estima sobrecostes de hasta 1.380 euros por hectárea",
+   "text": "",
+   "outlet": "Castellón Plaza",
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUWp2bk9ZY1A1aVhXMXF5RUd5NHBsOHhpZnpkN25NRlI3OXZ2WWN6b0lORVdPUFZuUHZUMVVROV90eGU2QklRdjNCMklpSmF5emV4eUNZLVJuMTFxQzlxT3BEWFpmWVJ3ZkZERUpWQjE3OWdmUU1zWEswTzVqVDBaV2ZIT0ZZOWJla0k1eTVsd0hKVlhWQndIc3gxVzU3VVdITGVjY0V6VkI3Sko3ZWNXaHR0SVJJUWFfM05NdmtKRWJUbTFkdmRCSkdsZWxybEVISzYyRnVMUWNEcmRodEFYcmZsQWhVUEVheFFyLVMzbEl1OWc?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Normalidad en la producción y en la mano de obra en el sector de los cítricos con la vista puesta en la fábrica de zumos",
+   "text": "",
+   "outlet": "Cadena SER",
+   "date": "2026-11-12",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNSnF4MW1KXzQzVXBzWFJuT0VEMmkyRzlFUTVyYWFJdUJsV0FmZWdNTVhMTi1GdEVGMkI1SzgwaXJNY1dHUUcyeEl6cXpld2VPQ3N2enh0XzdIcGFqTlFPUFU4alBGaXROeElVSmRrakJoc002R1JDVXd0TXh4VHVlajJKQXRWNVh2emExUks0ODJkLTRfODhLeWxoT0dkWVB5aFFCZkZQbVdYTzhhdDVNcURsSEtvdFQtUDZNQ2Z6RFhVYTlwUEc5ZEQxaWpJcFFQMnZhZXlFOU95V3AtcmNqTVc4NVlxanBreGdmMS00NldFNFlUTXZEUk1QTVFxVi14TUNyTWFTUdIBmwJBVV95cUxNUE9TMmt5clhtZUVaS0xzdWlXYjNmZktOUmF0MWdwdEZwcERXUVFGODZIVklaV3paNGxpenNQZms2TEZqZWJrdzFiVDBuM2hKMy03YU1ERjdyNnFianB1ckdhd3JZbTFUeEpXeERLRU9rNEFXUEV5T0laNzY2VG81UFNEMEZOdFVmTHIzOGJuUEJveDB1cXA3bWRkWUViREUzVHhQZ2lFTUpELUF0VVN0dGVUdDdYLWdIRXJleWZQVGk3cml1N3ZXaXVfcDRTZEVDWmxnbWZEWXJ4WktQRF83cVEzRWZnejJNU0RhblI5ZGZLMVd2c0x6NEhxbTAzR0hjbDFQOTF1V2lrQlNaNjNSeUdpU0l4azl6ZnFV?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Alerta roja en el campo de Alicante por la plaga que amenaza con arruinar la cosecha de cítricos este otoño",
+   "text": "",
+   "outlet": "todoalicante.es",
+   "date": "2026-10-11",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdFN4V05nTHpwQy1sU0czNjNaQ1EwSTVVQ3NEU2c1N21rcDBzYWNMNVhKdEFCOURMY2VQOTRmYWVLVUFITWhXWGxTS2xhYXNWa0Q0RU1fTldiY2k2TXJZT1FWd1VtbEJCdmZKcVBCRFExOGtiWEhLWXVLRy1HcWZNbDA4S1M2b0RZYVd5UjZ5V1B4NnloaGNrVE42OHJmN0xCQlhIStIBqgFBVV95cUxQNV9hMkhRNWRLZzlWYzZNcnZKY0luaUpaRGQ1bFJGWXZQUlRzdDdwUXVmWDdVbVItcV9NVkc2SXVNT3k5Q29GVll5NXJwVWhaWTVSYkxkWHNySXVEakI5X3hSVjRJRnhCNDNDRHFmNDhzakI4NWpZaXVjNGRuUzZ3a3BJbTBhMGl5OVRUcDZ2MlZmMDlBWWxKdWpxdi1RU2xpcHVtdHlDaHNWZw?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El avance de la clorosis nervial amarilla en cítricos enciende las alarmas en el Levante y preocupa la campaña 2026/2027",
+   "text": "",
+   "outlet": "Interempresas Media",
+   "date": "2026-06-11",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRGg4NXJ3ZTJyRnFxajJpMnhtVjk0dE51OVNVdzI3cTc5Q3ZLMDNqOUxGYTR4U2hta1NIUnM5bXFoMHU4bU1RRjl2aW1CeGRJRUV3cloyY29xWWR6bkF0RzVacjlxNE05NFQtME9yVm5tQXpzTnpqbTVnNHB5cHYtLWFDZHJHd1dxanNlbm9SREVUekJLVUprWlhRdFhndS1SUm1GRUdjTXpyLWFPdUVsT1VGZWVZY1ZtamtoM1BXOXlmUEZaNWFkaTA4YXZyeURDXzB1Y0RB?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "LA UNIÓ denuncia que la plaga de conejos puede encarecer hasta 1.380 euros por hectárea los costes de producción en los campos de cítricos",
+   "text": "",
+   "outlet": "LA UNIO",
+   "date": "2026-06-12",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmM5b2pZU25DdWhmMFc4aElNZ1FuMVlqTDdkUU5JYlM1RHBDYTc3ckVVb1pILTg4Vnc5MXZUY2czV3ZkS1ZqdGNVM0Zwc1pKVzViTHNadHBzUmNKVzRLaWQ2LTVCMzVGUTN1MTllR0p0dTdTTmVPQVozaFJCUEZtaFd6d182blE3RWtlbERKeUlzVXVUZzR2YTFpYndUVGFiN2NjZUpTRkN3MFJsWS1SaQ?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Vox reclama mayores controles a las importaciones de cítricos para proteger a los agricultores de Huelva",
+   "text": "",
+   "outlet": "Huelva Información",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZmx3TnVZWXoySDlGUTVSRl9hUTRCdXpUTkRUdjcyTVhhT19scG15bmN3VEhDUWVlUHZXeVc1SFlYclBEN3RQZ3k3czdVaW1kVWplZldWZGdCZlc4Z3hES3poc1pqOGJjYzF3SXo1VDBsUWtGTDljWko4NTJuc2UzcF9INFM3YVJCOTREbWRRVEpDY2Y0ZDRXTHJfNi1uZ2hGVFlj0gGoAUFVX3lxTE1UZ3NqRHYyMU5rR1NDVmo2TU5iWi1pUHZrY1hHU0xUN2gwd2FRazlENElZa21nZDRpODVBRWdkM0xlYklzalZuYzFGSXRReDlJU1pDU19KUjBOUDVacTdkNnh4XzNxbXRwNkRfS2lBbUNoUkpsX2g3RUNvRFZhMnFvUnU4bmdSUTV5ZTNWRFNOZEhDZzU1NG5ScTVoUkpRc3ZVTEtPUmRfMw?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cosecha de cítricos valencianos crecerá un 3,4% en 2026-2027",
+   "text": "",
+   "outlet": "Economía 3",
+   "date": "2026-08-10",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM1Y1NnpjcnUxSU16RURCSUlZNEtSdFdZS09qQkwxS0l4WVNBbEw4aFVPLWZlTkFfbFBPZGRLUWo2V1UzQW9iMURYaEpFUDY0aUdXa3NEVEJiY3M4RjFmLW9xX29GeHhxeG1YMVBqSTRRMndxQldCMklDUUVsTFVucEVkNG9yMVVGMWN0ZkluMms4Q05yamZRZ0s4TjRtQTBTdmxHTg?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Primera Lonja de Cítricos de Valencia 2026/2027: precios estables, pero Navelina y Okitsu rozan los costes",
+   "text": "",
+   "outlet": "Agronews Castilla y León",
+   "date": "2026-09-09",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNTV4alZaSnBtZTRmX1lyZDhld2RsOFVCV040cXVRZXJzUjRLQW9NSTVzb1R5RHBoN2hxZVNGQm1EMW01SEx0V3B3NHVEY1BFbEVLcTVXT3dodFBiTGI1MktfVlhCUUlvRWswNmhqYnQ0ZVNOdXZlSmd6MU1QbjdyUklncXNGN2Nhc3BMeFpSV3BYNDJlQ19acWdPcU1sMWc?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los agricultores valencianos no disimulan su frustración: piden medidas urgentes tras la destrucción de cít...",
+   "text": "",
+   "outlet": "OkDiario",
+   "date": "2026-05-20",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWTd0aDdLc1I5VlZ1UEpaaGh2WEhlc1ZqdVJPTzhHTFgwZlVkQktXYU5ET3dZdUI2Vlh2MXlNRnduc1hKY081QWRUeWVrS283aTM3MXJGVTd6aDBDb04taFJHNC1LSnBIdFU5OXBmWmxzSnc3b3pWeXdLTWRRVUR4ajFZbTRHNzhicjhnWEpjWjAxUnFPRmhrNEdlcVVvdGc0bWFaNXQzMVNmeEJTMEZKOGVLeXRDNWhVSDJ2UUpIaG9JeTlHdVhwU2M2aHZLXzF2R3l2ZTJwa9IB3AFBVV95cUxPSk10WThibnhTa0JUVWZ5UV9PVWljWGNRNEpITlFJaEdveDVTeDdqSTRQN2dMYkp1SXRpZTk5OVZFWEdZdGRTRll6eWh1S28yYkQ4ZzFOdDJmaS0yV19iWTFYTHdjLUZPa2R5WHl0ZW0zWlZ4bERrN1BwenQ2WkxTMDZ6b3dzcXpON0MwZXROMk9fbEltdC1HaTNqa3B1d0lyWUhFV2RtS1BPZU1HckJ6bDl6V2d4TGR3cUVnSHcxc1Nxb05STGVrdjRWanNmSVZhUEVGWllRaVBxWXVa?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Una plaga de conejos está arruinando los cítricos y obliga a los agricultores a gastar hasta 1.380 euros por hectárea en protegerse",
+   "text": "",
+   "outlet": "El HuffPost",
+   "date": "2026-07-05",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeGJIN01KVHYwb09OMzA3MFhLUTdfbGUyM3cxYWJkRW85RFdvREJsbWxwdXBoUjRPdV8zT0hDaE1rUjItTHphaGYyeHJmNmVIdzM2UHpoYlJGMHBhcExESjI2RS1jOHRVd3VrVFdqRlhQQ19UMWc2a2o0VGxraXQ2c0IzNF82WjZUYm5SMVk2cnNqdG4tNEpNcF9EV1dhN0JuZG5BdEVrQXdkTzN6TDBSXzBpLXk2TThpUVpteHpLc2tBOE90cGVkcGlFWGFEX0VBMW5oTGdsdjh2c3d2UXVCdldvM0VEcnPSAfsBQVVfeXFMT3lpQ19QVXNIN2JCVVNZaE1DMFJHbEZhZEVKWjBVNU4yZWZMczEyU3ZSQjI1NUdWcFFmWXB6RTNXZkR2MW5jWGg1b2JsTF81b1dQUUZMQ3FfUElSUkY0bVBTWjR5NlRhSEc2OHBuaWZ5aTZEY2FQaUJUeUltWGU5ZjRDSDZpaTRVTFpRMlNLT0pKTWxjTmJqR3BEekJZUzZKekRiSERIYlhBY0QxaGM3dnJSMEk3QmY0MHprRC1UX3ktM2Nwb0RrTVVnd1NfYjR5dXhQMDhleVloYV9Mb0VmZWV4MFRaWTI3Z2hOSWgtS2thcTRNY094SHR2TTg?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los citricultores sudafricanos enfrentan escasez de mano de obra ante la partida de migrantes",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-08-17",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN3dWcjR4X2VMYnFubzZCSi1fNEZYNEdldDhNSDRZM3didlpRYzRBVnRHTnlxaVl3Z3M0UmZyRDZad0hhT0xCMEIxRnc3WjNRaHpjX0FWRmxtbUZTUWFOU2FrWk5La0NSalF2dUNzNHpPTDNxb3ZPd0RycjhYRDh0VWQxYTdHNDY3MURTUlZqRDJocjNtNjZiOHg4OTUySHVKN19ncHNCZ2NUVmFrTXZPTmxqZEZ3cVlKWkVpTmo4MUxXb3pQanozalMwUXVKVGJfTUNSVEUtT1lnZw?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los agricultores valencianos estiman en 10 millones de euros las pérdidas por las últimas tormentas de verano",
+   "text": "",
+   "outlet": "La Razón",
+   "date": "2026-08-19",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNjFxTXA3M1lZZS0wc3ZDX25hRVJvUUFkTUhiaXh3c1Bfd09OV1dyTFZIcmp4SzhENnJqXzdQb1JieFVaelE4T0VUT0pfUFgwT3NnRjhSYTNBNnlHdzNMM3VEWU4wOFJua1dyV0YwUGQwWDBvT3BobFB4YldJc1lvbzNMak1lZ2xWY1pZODlmYVRiQzBQNVlJSjB1cUV3TjVLOS1PWGZ0MlFDT3lmaEp0eWF2aWJpeS03cjlHWUJXSmxJdVdCQzNEUkNCV0Q1clhIaHhBVmpNVEUwUXIweEhyQlBJeUFtRnU3NGcwbFd6V0NBYld1VjN6Q3RR0gGOAkFVX3lxTE9tUjZPNVN0clhiUHZqZGpaa0g1cGVCelBCZnJqZVo3d2J6WlZoQzQ2dVA2bVY3czllQkdhcndzZVA0anRDN0dVeHM5ZlY3UTV4QTZvSWFFalBOQmVzak5FNTFyYTM0VldMeEJlWk9tVVlkajVlUUxzTjRVeDFULXhncjFCR1J4UklncnpuZ0ItdXQzRTZNeDc1azhzaTE3aVBkTU5LZU1KejdXR0FGeGp0d1VzLVRwcmtvdHFicFg3OWZZel9rTHlsNUdLdWJ6QU9KRHRKTjdGRF8wdWdNZHpYTndxWE9ja1I3T3czTVVCdXVEZzFLc2pUeFBabzhCd3RoeVhJX2gzYW1sZFpvZw?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Agricultores piden abrir mercados de exportación ante el aumento de cosecha de cítricos",
+   "text": "",
+   "outlet": "سانا",
+   "date": "2026-11-03",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zUzRVcS1wUndFOGRhYTVuWkJWZG9LaERyQnotNjRmN2ktMDJRMldZNXdnWHk4SGRBUXk5OVhRcHl4QzlHRWk1XzJDdw?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Agricultores de Castellón piden recuperar activos fitosanitarios para frenar la expansión de la araña roja en los cítricos",
+   "text": "",
+   "outlet": "Castellón Plaza",
+   "date": "2026-08-20",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQXpEalFrVlNIaTFRV2FscjA1WjN2ZXQ4alZFQ184NXE5VVdJNC1ORjIwb3drWDZzdndRQmtBbXA4aEFrM0JJTXVYOW03T2ZoWDAzdl9ib2ZzT3ZxT0lVWjh2VEtYV01vbU42VnpUbGI5LV9DbUJOY1ZuTXY4Y2FJVGJIdFpzcHZveHlqdHk2WWU5V0dKcHV1SVZQRTRrUlREY3pJR01xT0dubWRQbEN5YVpkeG9Fa3hLOGIzaWJoWnljZlptT2h6Y3U4eUVURmJEenBlUFBWXzNSdWZlV1NUSHhCVV9NbTNSaHBPbXd5cnlSNjNFLWlpTkxUYWkwQQ?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los agricultores del Valle del Guadiaro afrontan pérdidas millonarias en los cultivos de aguacate y cítricos por las borrascas",
+   "text": "",
+   "outlet": "Europa Sur",
+   "date": "2026-02-09",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNazd6UkVBSC15ZlVOV25sbTJKWWxia3RvOEtobnBkQ3BtTnNSU19JNVlVTWh3NTRpclpUWlVzUm42cmZxaGNwUUJDbWZYOUxYTjNLdTJ0TWY4cmotNUVYOW1jbWwyZEFoMzBUUkR2WEpyRnhERWc3WnY5NExMd1cxUThXQkJOSjBKS1MyRW1nbUxxLWVUNHRIZHlKRFdLQ2Y5WjNWU1dXVWpXaEQ4NUMwbWQxM1FsY2NSMzhyc20xRDF6dFdLSzBONFVmMmh4cjctVXhIN3FTeFU4UnVGNXE2QVpxa1NlWkF5aDg0d9IB8gFBVV95cUxOSlhSTE1aQzJFX2tpeDNLcHpzWUNwZ3Y0MWhTbHp2SF83NmxIQkhZRlZxYWUzNVRwRWJjX3ByNEFQZTZPZFJvZmwzU3RXSVVfaXVDQ0hTQkxtM1RTb0wwcGFFYzZtT0ZEaktic3M4dVVqLVRMSVpMcW9NdXNxaGg2Q2VkLUF0TV92NHEtQ3laWWRKcDNkYThkQUJQY0FTV0Y4WUx2OGtqRFRfMFpka0JjWk81ZFJaYklyN25QeDZSS3FodElPbWZpMEY1QkRTaEZFd1UwNVdxdW9oWGNkdUpZNUNVWWNGZEJlbVZKRHhmWVNwUQ?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El desafío de reducir las pérdidas de alimentos: el aporte de la ciencia a la conservación de los cítricos",
+   "text": "",
+   "outlet": "El Observador",
+   "date": "2026-11-11",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUm1ZdnVJcHVYRUVkLWktYWVUQ3dBZVFmNk03Mm1VT2xxNHF0ZFppRGctWlZIX003VjBnbEdKdlJlUWpiQXdLWDRGQzlTTGFwcDF2TzVSNEZKdVI0cGJnY18xOV9DX25hYi1yQ2FPOWZLQU9oblZibEg3QUZjaFVSLWgyU0twTVljd0JORUVJVGpUNFkwNEd6REFzRG0yMjhyNGdNbno3dXlXcWhsd3FCYkptRlBnakcxTTJqcXVWaGcwMGNYQjB5YzJMenV2SFhvRDVV0gHYAUFVX3lxTFAtQ2JkRm9ENXNCOTYyVWhBQV9PNDBHeEltQk1Da01mZGtDU2lyZDlYNWRCY3prSU1QT1lMNWp4RUk0YXNZSldxQkpsMjkwM2hCaGozYzNjaUw0dDRvT203ZkpTVGVjNG1CRXUyYUlndkV0SmJ6Z0xKVTNMMGp5cS03TmM0ck5wWXhXdW9CZjFkdThXM29WWFpQSHNWa0trVWhEbnZpN0JSQ1BXRDlnUUdRUVJ1ZDMzellTY2FnaEdmRmVQUGN1S2liQUVDU283UGhJb1N4OWgtcQ?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La falta de mano de obra amenaza las campañas agrícolas de la aceituna y los cítricos",
+   "text": "",
+   "outlet": "EL PAÍS",
+   "date": "2025-11-27",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTZrVFNVRTZXbTJQalY1WlUtYUluUDJPRkY3bHk3NHJxcVJlNWJxanJmNlJmRWlKemFQLS1wc3NCaHJvX0liNlM3SkJ2UDRIYVF6VUdmVXV0RXY4S2UxVG1pcnBBT2diVUx4MkdwRUJCNDNTVzNpYUJQTDFoYm8wQ2dXV3BsbFlMY1ZZcHJMbzdlY1JoTEx0Wk9hYWVPaXl2S1BGR01KZVE5OGpSUEhqREV2bE5OUGxsSENUWXZZZk5iZEFtUjhUbtIB3AFBVV95cUxOODRDeEwtaENSUUh4X2F1ZUNleVZPaW5KWE5OanpRV1FnZUJseGVfdmEwM1A0amhOeG9sMzJuZWt3aDlDTmVmM0lPQ3VqODk0d3RIVUQtVmhXWjRHeDJhcklqWl9pOENqNTd3dXo0TDFvd0k3cm5ZbkpqV3Q3dUFXOHE3by1EclI2UXVyS0JQQVQ2cGJOTFFwS0xnUGpoRDFfWl9YVFNCTHpPUXJ0VEJWWnBZeElPYk5yWWd5ektlY3pwVnhzaDgyOF9Kc1hXcS1tWnRKOU5rTEN6cng1?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Alerta máxima entre los agricultores valencianos: una plaga agrícola importada está destrozando los cítrico...",
+   "text": "",
+   "outlet": "OkDiario",
+   "date": "2026-02-17",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQXlEZHBTV0lzVlNrV2sweS1xVl9vQmhEZWFFbHEwMWRRaHV4OVQ5VWYxZ2ZsZVMxQWVxVE4zb1dSU3J5VEFRaHl5RFYtUFB5SjNoOWlweENnemVKRGZUR3B0Ty1PdHdNeVZMcFZabGVESHBTZ2VRNVpjbXRVaGh3aG1sUG5QZzBZd0RmT2N4djYzYWJpaGwwQ3pVOWhLWm5NTGQzQ2M2OWl4V2lkUEp0TXZmMk1EUHJ5Tmd0Q2FuazUyQmFLNTF2YjdB0gHPAUFVX3lxTFBuT090eUV0aEFrajIxcUxRMVdNU0JVU0lpWlljSElCRTE2OFg0X1JRX3lHcmNZZlBMZkgtUEl2aXVnRTdjTVdtQmhWZkpzWloxeXNFM0xubzF3SG5YSGRUdEFMM0QyWkE0OGdtOHNTMi00aXdqWE1KQjd3b1F1ZlE1d0gyazdGcG4tM0FxZm5PQlk4WVRPamZoWGxMY2hfazdzdHhzVjllV01QVkZlSFNzOWE4a1pJTjExSk9qdy05MVkzeDhSM0tHUklWRGRKVQ?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Akdeniz bölgesinde turunçgil fidan üreticilerinin sorunları ve çözüm önerileri",
+   "text": "Bu çalışmada, anket yolu ile Akdeniz Bölgesi turunçgil fidancılığının genel özellikleri belirlenerek, mevcut durum ortaya çıkartılmış ve sorunlara çözüm önerileri getirilmiştir. Elde edilen verilere göre işletmelerin %68.35'i 15 da ve altındadır. Üreticilerin; %30.86'sı üniversite mezunu, %43.21'i 41-50 yaş aralığında ve %52.50'sinin aylık ortalama geliri 3001-5000 TL arasındadır. İşletmelerin %88.61'inde standart üretim yapılmakta olup, en fazla üretilen türler; mandarin, limon, portakal ve greyfurttur. Turunç (%72.84) ve carrizo (%34.57) en fazla kullanılan anaçlardır. Anaç seçiminde üreticilerin %29.63'ü çok çekirdekliliğe; %37.04'ü dona, kuraklığa, kirece dayanıklılığa ve %28.40'ı virüs-viroidler ile kök ve gövde çürüklüğüne toleransa dikkat etmektedir. İşletmelerin; %97.47'sinde fidanlar tüplü olarak satışa sunulmakta, %82.28'inde toprak izolasyonu, %79.75'inde nematod analizi ve %5",
+   "outlet": "Süleyman Demirel Üniversitesi - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7240699244",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Turunçgil Üretiminde Tarımsal Mekanizasyon Maliyetlerinin Payı Ve Önemi: Tarsus Yöresi Portakal Üretimi Örneği",
+   "text": "",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7241030683",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kumluca ve Finike yöreleri turunçgil bahçelerinin beslenme durumlarının belirlenmesi",
+   "text": "Bu çalışma, Kumluca ve Finike yörelerindeki turunçgil bahçelerinin makro ve mikro besin elementleri bakımından beslenme durumunu incelemek ve ortaya çıkan beslenme sorunlarını belirlemek amacıyla yapılmıştır. Bu amaçla, Kumluca ve Finike yörelerinde turunçgil yetiştirilen toplam 123 bahçeden 62’si Kumluca ve 61’i Finike ilçelerinden olmak üzere 0-30 ve 30-60 cm derinliklerden toprak ve yine aynı bahçelerden yaprak örnekleri alınmıştır. Toprak örneklerinde pH, EC, CaCO3, organik madde, bünye, toplam N, alınabilir P, değişebilir K, Ca, Mg ve Na ile ekstrakte edilebilir SO4-S, alınabilir Fe, Mn, Zn, Cu ve B; yaprak örneklerinde N, P, K, Ca, Mg, S, Fe, Mn, Zn, Cu ve B analizleri yapılmıştır. Yaprak ve toprak örneklerine ait analiz sonuçları; sınır değerleri ile karşılaştırılarak incelenen bahçelerin besin maddeleri durumları ve beslenme sorunları saptanmaya çalışılmıştır. Elde edilen bulgula",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W2290278586",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Turunçgil Fidan Yetiştiriciliğinde Hatay",
+   "text": "Bu çalışmada, Hatay ilindeki turunçgil fidan işletmeleriyle fidan üretiminin türlere ve çeşitlere göre dağılımı incelenmiştir. İşletmelerin bazı teknik özellikleri incelenerek sorunları ve çözüm önerilerine değinilmiştir. Tarımsal işletmelerden elde edilen veriler yüz-yüze görüşerek tam sayım yöntemi ile elde edilmiştir. Buna göre 1-50.000 adet fidan üreten işletmeler I., 50.001-100.000 adet fidan üreten işletmeler II., 100.000’den fazla fidan üreten işletmeler III. grup fidan işletmesi olarak tanımlanmıştır. İşletmeler toplam 2.242.510 adet turunçgil fidanı üretmekte olup, üretilen bu fidanların %60,37'si limon, %29,21'i mandarin, %10,41'i ise portakal fidanıdır. İşletme sahiplerinin %47,62'si anaçlık tohumlarını kendi ağaçlarından elde etmekte ve %96,20'si elde ettikleri bu tohumları örtü altına ekmektedir. İşletmelerin %96,15’i gübreleme yapmaktadır. Tohum ekiminden aşılamaya kadar or",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2020",
+   "url": "https://openalex.org/W3013560364",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Akdeniz ve Ege Bölgesi Turunçgil ve Bağ Alanlarında Sorun Olan Şifa Otu Türlerinin (Conyza spp.) Glyphosate’e Dayanıklılığının Tespiti",
+   "text": "",
+   "outlet": "Bilecik Şeyh Edebali Üniversitesi - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7238678158",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "TÜRKİYE’DE TURUNÇGİL ÜRETİMİNDE İÇ TİCARET HADLERİ",
+   "text": "Tarım sektörü, sadece hızla artan şehir nüfusunun besin ihtiyaçlarını karşılayan bir sektör olarak değil aynı zamanda ekonomik kalkınmanın finansmanını sağlayacak önemli bir kaynak olarak ele alınmaktadır. Sektörler arası kaynak aktarımının yönü, sektörlerin enflasyon bakısı altında kalması yönünden önem taşımaktadır. Ekonomide dengeli gelişme, sektörlerin girdi ve çıktı ilişkilerinin yani sektörel bölüşüm ilişkilerinin yönlendirmesi ile mümkün olmaktadır. İç ticaret hadleri sektörler arası kaynak aktarımının yönünü belirlemek amacıyla kullanılan göstergelerden biridir. İç ticaret hadlerinin tarım sektörünün ekonomik refah değişmelerini göstermesi bakımından önemi büyüktür. Bu nedenle tarım politikalarının iç ticaret hadleri göz önüne alınarak yapılması büyük önem arz etmektedir. Bu çalışmada, turunçgil ürünlerinin iç ticaret hadleri 2003-2017 dönemi içinde ne yönde değiştiğini belirleme",
+   "outlet": "3 SEKTÖR SOSYAL EKONOMİ DERGİSİ",
+   "date": "2018",
+   "url": "https://doi.org/10.15659/3.sektor-sosyal-ekonomi.18.09.985",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Turunçgil pas akarı Phyllocoptruta oleivora Ashmead (Acarı: Eriophyidae)'nın Adana'da farklı turunçgil türlerinde popülasyon gelişmesi ve yaygınlığının belirlenmesi",
+   "text": "Bu çalışmada 2019-2021 yılları arasında Adana ilinde turunçgil yetiştiriciliği yapılan alanlarda Turunçgil Pas Akarı Phyllocoptruta oleivora Ashmead (Acari: Eriophyidae) zarar durumları, yaygınlıkları ile farklı turunçgil türlerinde popülasyon gelişmelerinin belirlenmesi hedeflenmiştir. Çalışmalar periyodik ve periyodik olmayan arazi sörveyleri şeklinde yürütülmüştür. Periyodik olmayan sörveyler Adana'da yoğun olarak turunçgil üretimi yapılan ilçelerde gerçekleştirilmiştir. Popülasyon gelişmesine yönelik çalışmalar ise 2019-2020 yılları arasında Yüreğir'de üretici koşullarında limon, portakal, mandarin ve greyfurt ile 2020-2021 yılları arasında sınırlı ilaçlama yapılan yine limon, portakal ve mandarin türlerinde yürütülmüştür. Adana'da turunçgil tür ayrımı yapılmaksızın 133 ayrı noktadan alınan tüm örneklerin %27'sinin farklı yoğunluklarda P. oleivora ile bulaşık olduğu belirlenmiştir. Z",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7241055771",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Turunçgil İhracatı Yapan Firmaların Yapısal Analizi: Antalya İli Örneği",
+   "text": "Bu çalışmanın amacı, Antalya ilindeki turunçgiller ihracatı yapan firmaların genel yapısını, pazarlama sürecini, pazarlama biçimlerini, ihracatını etkileyen faktörleri ve yaşadıkları problemleri ortaya koymaktır. Bu amaç doğrultusunda Antalya ilinde turunçgiller ihracatı yapmakta olan 15 firma ile anket çalışması yapılmıştır. Çalışma sonuçlarına göre, firmaların büyük bir kısmı ihracatlarını karayolu taşımacılığı ile gerçekleştirmektedir ve en çok Belarus Cumhuriyeti, AB ülkeleri, Ukrayna ve Rusya’ya yapmaktadır. Turunçgiller ihracatının belirlenmesinde etkili olan unsurlar ise müşteri istekleri, rakip ülke fiyatları ve firma maliyetleridir. Ayrıca, firmaların ürün kaybı, kalite ve yüksek maliyet konusunda ciddi sorunlar yaşadıkları ve verilen devlet desteklerini yetersiz buldukları tespit edilmiştir.",
+   "outlet": "Çukurova Üniversitesi Ziraat Fakültesi dergisi/Çukurova tarım ve gıda bilimleri dergisi :/Çukurova tarım ve gıda bilimleri dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.36846/cjafs.2021.39",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Antalya ilinde turunçgil üretiminde kredi kullanımı ve finansman riski yönetiminin araştırılması",
+   "text": "Tarım sektöründe önemi giderek artan turunçgiller sahip oldukları tür ve çeşit zenginliği, çok uzun bir hasat dönemi, oldukça uzun muhafaza süresi, taşımaya uygunluk ve sanayi hammaddesi olma gibi birçok özelliğiyle dünyada ve Türkiye'de; üretim, tüketim, endüstri ve ticarete konu olan ender meyvelerin oluşturduğu bir ürün grubudur. Dünyada 2021 yılı itibariyle toplam meyve üretiminin %17,79'unu karşılayan turunçgil üretimi 138 ülkede yapılmakta ve bu üretimde Çin, Brezilya ve Hindistan lider ülkeler konumunda bulunmaktadır. Türkiye ise %3,31'lik pay ile 7. sıradadır. Türkiye'de ise 2022 yılında gerçekleşen toplam meyve üretimi içerisinde turunçgiller %18,70'lik pay ile en çok yetiştirilen ürün grubunu oluşturmaktadır. Turunçgil üretiminin yapıldığı 20 il içerisinde Antalya %10,88'lik pay ile 4. sırada yer almaktadır. Tarımsal üretimin kendine has özelliklerinden dolayı turunçgil üretici",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7241091297",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Turunçgil Yetiştiricilerinin Yabancı Otlarla Mücadelede Karşılaştıkları Sorunlar ve Çözüm Yolları Üzerine Bir Araştırma",
+   "text": "Araştırmada, Muğla ilinde turunçgil üreticilerinin yabancı otlar hakkındaki bilgi düzeyleri, yabancı ot idaresinde uyguladıkları yöntemler ve karşılaştıkları sorunlar, kimyasal mücadelede rol oynayan faktörler, herbisitlerin seçimi ve uygulanması aşamasında etkili olan unsurlar ve çevre/insan sağlığı açısından çiftçilerin duyarlılık seviyelerinin tespit edilmesi amaçlanmıştır. Bu çerçeveden, 2011 yılında 80 çiftçi ile yüz yüze anketler yapılmıştır. Bölgede ürün fiyatlarının yeterli seviyede olmaması ve ürün bedellerinin zamanında ödenmemesi en önemli problemler olarak ortaya çıkmıştır. Ayrıca, turunçgil üretimi sürecinde hastalık ve zararlılar yanında yabancı otların da önemli düzeyde sorun oluşturduğu belirlenmiştir. Üreticilerin sadece %14’ü sorun olan yabancı ot türleri, genel biyolojik özelikleri, oluşturdukları sorunlar ile mücadeleleri konularında detaylı bilgileri olduğunu belirtm",
+   "outlet": "Wheat Studies",
+   "date": "2016",
+   "url": "https://openalex.org/W2747518243",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Turunçgil ağaçlarına yüksek uygulama hacimlerinde ilaç uygulamak için döner başlıklı bir hidrolik sistem tasarımı ve prototip imalatı",
+   "text": "Bu çalışmada, turunçgil ağaçlarına yüksek uygulama hacimlerinde püskürtme yapmak için \"Hidrolik Döner Başlıklı bir Pülverizatör Prototip\" imalatı yapılmış ve turunçgil üreticileri tarafından yaygın kullanılan düşey çubuklu salınım hareketli bir pülverizatörle bahçe koşullarında karşılaştırılmıştır. İmal edilen prototip püskürtme sistemi mevcut asılır tip bir pülverizatörün tek tarafına (sağ yan) düşey yerleştirilmiş her biri 3 adet memeden oluşan 2 adet dönü hızı ayarlanabilir döner başlıktan oluşmaktadır. Çalışmada üretilen prototipin püskürtme başlığı dönü hızının ağaç üzerindeki kaplama ve birikinti miktarlarına etkisini araştırmak için 81 ve 68 d/min dönü hızlarında işletilmiştir. Üretilen prototip pülverizatör üç farklı uygulama hacminde (839, 998 ve 1520 L/ha) ve karşılaştırma pülverizatörü olarak seçilen düşey çubuklu salınım hareketli pülverizatör sadece 1520 L/ha uygulama hacmin",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7241287927",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bazı turunçgil tür ve çeşitlerinde mutasyon ıslahıyla elde edilen genotiplerin soğuğa toleranslarının biyokimyasal analizlerle değerlendirilmesi",
+   "text": "ÖZET BAZI TURUNÇGİL TÜR VE ÇEŞİTLERİNDE MUTASYON ISLAHIYLA ELDE EDİLEN GENOTİPLERİN SOĞUĞA TOLERANSLARININ BİYOKİMYASAL ANALİZLERLE DEĞERLENDİRİLMESİ Birçok turunçgil çeşidi doğal mutasyonlarla oluşmuş ve yeni çeşitler bu mutantların vejetatif çoğaltımıyla elde edilmiştir. Zira turunçgil türlerinde poliembryoni, yabancı tozlanma, yüksek heterozigoti ve kısırlık gibi nedenlerden dolayı klasik ıslah yöntemlerinden melezleme ıslahı ile yeni çeşitler geliştirilmesi, yoğun emek ve masraf gerektirmekte bazen de mümkün olamamaktadır. Bu nedenle son yıllarda dünyada ve ülkemizde turunçgil çeşitlerinin geliştirilmesinde pazar, üretici ya da tüketici tarafından kabul görmüş bir çeşidin olumlu özelliklerini koruyarak, bir ya da birkaç olumsuz özelliklerini değiştirebilen yapay mutasyon ıslahı yöntemi yoğun olarak kullanılmaktadır. Bu hipotezden yola çıkılarak yürütülen bu çalışmada, Moro portakalı,",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7241174802",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Adana ili Seyhan ilçesinde covid-19 pandemisi'nin narenciye üreticileri üzerine etkileri",
+   "text": "2019 yılının aralık ayında Çin'in Wuhan kentinde kendini gösteren yeni koronavirüs tüm dünyada birçok kişinin yaşamını yitirmesine sebep olmuştur. Covid-19 pandemi süreci ile birlikte hayatın her alanında eğitim, sağlık, tarım vb. etkisini göstermiştir. Tarımın önemi, Covid-19 pandemi döneminde de ortaya çıkmıştır. Tarım, ekonomik kalkınmanın ilk aşamasında ekonomi ve sermaye birikimi sürecine katkı sağlamıştır. Türkiye'de tarım ve sanayi entegrasyonuna en güzel örneklerden biri narenciye sektörüdür. Bu araştırma, Doğu Akdeniz Bölgesinin en büyük ili olan Adana ili Seyhan ilçesinde Covid-19 pandemisinin narenciye üreticilerine etkilerini üretici açısından değerlendirmeyi amaçlamaktadır. Veri toplama aracı olarak anket uygulaması yapılmıştır. Yüz yüze görüşme olarak anket yöntemi uygulanmıştır. Anketlerden elde edilen verilerle çalışmanın amacına yönelik olarak üreticinin Covid-19 pandemi",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7241810795",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Endofit ve Epifit Bakteri İzolatlarının Bazı Turunçgil Fungal Hastalık Etmenlerine Karşı in vitro Biyokontrol Etkinlik ve Etki Mekanizmalarının Belirlenmesi",
+   "text": "Bu çalışmada, sağlıklı turunçgil çeşitlerinden izole edilen 48 farklı antagonist biyolojik mücadele etmeni (BCA) ve bitki gelişimini teşvik eden (PGP) endofit ve epifit bakteri izolatının turunçgillerde sorun bazı fungal hastalık etmenlerine (Colletotrichum gloeosporioides, Fusarium solani, Geotrichum citri-aurantii) karşı in vitro antagonistik etkinlikleri ve etkinlik mekanizmalarının belirlenmesi amaçlanmıştır. MALDI-TOF tanılama çalışmaları sonucunda 33 izolat Gram-pozitif (Bacillus, Lysinibacillus, Cronobacter, Staphylococcus) 15 izolat ise Gram-negatif (Acinetobacter, Pseudomonas, Kosakonia, Enterobacter, Herbaspirillum, Klebsiella, Pantoea, Rahnella, Raoultella, Rhizobium, Siccibacter) bakteri cinslerine ait türler olarak belirlenmiştir. İkili kültür testlerinde Bacillus vallismortis YGL73ep, B. thuringiensis YGT22en, B. subtilis YGS5en, B. cereus YGK25en ve Pseudomonas chlororapsi",
+   "outlet": "Kahramanmaraş Sütçü İmam Üniversitesi Tarım ve Doğa Dergisi",
+   "date": "2024",
+   "url": "https://doi.org/10.18016/ksutarimdoga.vi.1459337",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Damla sulama projelerinde maliyet unsurlarının irdelenmesi",
+   "text": "Bu çalışma; narenciye bahçeleri için hazırlanan ve uygulanan damla sulama sistemlerini değerlendirmek amacıyla yapılmıştır. 2017, 2018 ve 2019 yıllarında toplam 276 proje verileri kullanılarak sistemin ilçelere, mahallelere ve köylere göre dağılımı, sistem parçaları ve bu parçalara dair performans çalışması yapılmıştır. 2017 yılında 84 adet, 2018 yılında 97 adet, 2019 yılında 95 adet olmak üzere toplam 276 proje incelenmiştir. Bu projelere bağlı olarak; 276 projeden 27 adet proje tam teşekküllü ( hafriyat işleri, işçiliği, motor ve filtre montajı vb.) olarak uygulanmıştır. Araştırma sonuçlarına göre; alan büyüklük sonuçlarında 0-50 dekar arasında ortalama dekara maliyet 336,40$, 101-200 dekar için 294,00$, 301-500 dekar için 199,40$ olarak hesaplanmıştır. Bitki sıra mesafesine göre 2018 yılında uygulaması yapılan projelerde bitki sırası 6 m olan 10 projenin ortalama maliyeti $249,19 olar",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7241471030",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Deprem’in, Göç ve Narenciye İhracatı Yapan Firmalara Etkileri: Mersin Örneği",
+   "text": "Bu çalışma, 6 Şubat 2023 Kahramanmaraş depremlerinin ardından Mersin’e yönelen iç göçün narenciye ihracatı yapan firmalara etkilerini incelemeyi amaçlamaktadır. Mersin’de faaliyet gösteren üç ihracatçı firmayla yarı yapılandırılmış görüşmeler yapılmış; veriler MAXQDA nitel içerik analiziyle çözümlenmiş, iki araştırmacı birlikte kodlama yaparak uzlaşı sağlamıştır. Bulgular, göçün bahçe işçiliği, ayıklama–sınıflandırma, paketleme, sarartma ve sevkiyat gibi emek-yoğun süreçlerde işgücü açığını kapatarak tedarik ve teslim sürekliliğini güçlendirdiğini göstermektedir. Firmaların ise iş olanağı, işbaşı eğitim, ulaşım ve kısmi maddi–manevi destek sunduğu tespit edilmiştir. Bununla birlikte psikososyal etkiler açısından uyum ve iletişim güçlükleri, barınma–ulaşım ve deneyim eksikliği, kayıt dışılık riski ve düşük uzun dönem bağlılık sorunları gözlenmiştir. Sonuçlar, afet kaynaklı iç göçün kısa v",
+   "outlet": "Meyve Bilimi",
+   "date": "2026",
+   "url": "https://doi.org/10.51532/meyve.1765077",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Endofit ve epifit bakterilerin turunçgillerde sorun olan bazı fungal patojenlere karşı in vitro biyokontrol etkinliklerinin belirlenmesi",
+   "text": "Ülkemiz için stratejik bir ürün olan turunçgil (Citrus spp.) türleri, ekonomik ihracat değerleri ve yaygın yerel tüketimleri nedeniyle Türkiye' de önemli bir meyve olarak kabul edilmektedir. Antraknoz (Colletotrichum spp.), Fusarium solgunluğu ve kuru kök çürüklüğü (Fusarium spp.) ve ekşi çürüklük (Geotrichum citri-aurantii) gibi fungal hastalıklar turunçgillerde ciddi verim ve kalite kayıplarına neden olur. Bu tür hastalıklarla mücadelede güvenilir ve çevre dostu yöntem olarak büyük potansiyel kontrol stratejilerinden biri de antagonist ve bitki gelişimini teşvik eden bakteriyel izolatların kullanıldığı biyolojik mücadeledir. Bu çalışmada, sağlıklı turunçgil ağaçlarından elde edilen endofit ve epifit bakteri izolatların izolasyonu, tanılanması ve G. citri-aurantii, C. gloeosporioides ve F. solani'ye karşı in vitro antagonistik potansiyellerinin belirlenmesinin yanı sıra bitki gelişimini",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7240438561",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Üreticilerin Biyolojik ve Biyoteknik Mücadele Uygulamalarına Bakışı ve Çevre Duyarlılıklarının Belirlenmesi",
+   "text": "Bu araştırma ile biyolojik ve biyoteknik (B/BT) mücadele yöntemlerini uygulayan ve uygulamayan işletmelerden oluşan iki üretici grubu hakkında tanımlayıcı istatistikler elde etmek, sahada biyolojik/biyoteknik mücadele uygulamaları ve üreticilerin konu hakkındaki düşüncelerini öğrenmek ve çevre duyarlılığı açısından gruplar arasında anlamlı farklılıklar olup olmadığını tespit etmek amaçlanmıştır. Araştırma alanı olarak seçilen illerde tabakalı örnekleme yoluyla seçilen 108 üretici ve yine aynı yörede benzer ürün deseni ve tarımsal işletme karakteristiklerine sahip, ancak biyolojik ve biyoteknik mücadele materyallerini kullanmayan 108 üretici olmak üzere toplam 216 üretici ile anket yapılmıştır. Turunçgil ve örtü altı sebze yetiştiriciliğinde iki grup arasında kimyasal ilaçlama sayısı ortalamaları arasında anlamlı düzeyde bir farklılık bulunmuştur. Üreticilerin biyolojik/biyoteknik mücadel",
+   "outlet": "Kahramanmaraş Sütçü İmam Üniversitesi Tarım ve Doğa Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.18016/ksutarimdoga.vi.599085",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Rize Mandalinası",
+   "text": "Bu kitap, Rize mandalinasının yaygın doğası, ekolojik açıdan, morfolojik ve biyolojik özellikler, üretim çeşitleri, hastalıklar ve zararlıları ile mücadele yöntemleri, beslenme değerleri ve sağlık üzerindeki etkiler gibi çok yönlü açıklamalar ayrıntılı bir şekilde ele alınmaktadır. Rize mandalinası, Karadeniz'in nemli subtropik iklim koşullarında yetişen, çekirdeksiz ve kolay soyulabilir yapısıyla hem üretici hem de dayanıklı açıdan tercih edilen bir turunçgil çeşididir. Kitap, mandalinanın reel serüvenini, Türkiye'ye girişi ve Rize'deki yayılma süreciyle ilgili sistematik bir bakış açısıyla değerlendirilirken, aynı zamanda sosyo-ekonomik, ekonomik ve sürdürülebilirlik boyutlarıyla da incelenmektedir. Dokuz bölümden oluşan eser, Rize mandalinasının korunması ve gelecek nesillere aktarılması için derleme önerileri sunmakta ve tarım sektöründe çalışan akademisyenler, kayıtlar ve teknik ele",
+   "outlet": "Recep Tayyip Erdoğan University - AVESIS",
+   "date": "2025",
+   "url": "https://doi.org/10.5281/zenodo.18110255",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "STORAGE OF LEMON: MERSIN EXAMPLE",
+   "text": "Dünya’da en çok üretilen meyve grubu turunçgillerdir. Turunçgiller; turunç, limon, portakal,mandalina, greyfurt, bergamot gibi meyve ağacı türlerini içine alan bitki topluluğunun adıdır. Turunçgilller dünyada 40 derece kuzey ve güney enlemleri arasında yetiştirilebilmektedir. Ülkemiz, dünyada turunçgil yetiştiriciliğinin en kuzey sınırında bulunmaktadır. Ülkemizde yetiştiriciliği yapılan turunçgilin büyük bir çoğunluğu Akdeniz bölgesinde olup ardından Ege Bölgesi ve bir miktarda Doğu Karadeniz Bölgesi’ndedir. Ülkemizde, yaş meyve ve sebze üretiminde üzümden sonra ikinci sırada turunçgiller bulunmakta olup aynı zamanda ülkemiz için ihracatta önemli bir paya sahiptir. Ülkemizin turunçgil ihracatında en yüksek pay ise limonundur. TÜİK verilerine göre ülkemizde 2021 yılında üretilen limon miktarı 1550000 ton olup üretim alanı ise 522333 dekar alandır. Ülkemizde ağaç başına meyve verimi 114 k",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7241728712",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Pérdidas por propagación y dispersión temporal para el canal de radiocomunicaciones omnidireccional y direccional a frecuencias de milimétricas en entorno microcelular de plantación de cítricos",
+   "text": "El desarrollo de la Agricultura 4.0 está llevando a la sensorización masiva de cultivos, la aparición de maquinaria y vehículos sin conductor, la transmisión de imágenes para su análisis remoto, etc. y, por tanto, a la necesidad de desplegar sistemas de radicomunicaciones que operan en diversas bandas de frecuencia en este tipo de entornos. Algunas de estas aplicaciones van a requerir la necesidad de transmitir datos a gran velocidad ya en la interfaz radio lo que está llevando a la caracterización del canal en bandas de frecuencia más elevadas, como la de milimétricas, de las que se han venido utilizando habitualmente como la de UHF. Además, esta caracterización se está llevando a cabo en diversos entornos: industriales, aeroportuarios, hospitalarios, agrícolas, etc. Los modelos de propagación caracterizan el canal desde el punto de vista de sus pérdidas por propagación al atenuarse la ",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2020",
+   "url": "https://openalex.org/W3106602544",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estimación de producción en cítricos usando técnicas de aprendizaje automático",
+   "text": "Estimar con exactitud la cosecha de un cultivo representa una información muy relevante para agricultores y cooperativas/agentes encargados de gestionar y vender el producto. De esta estimación depende la organización y logística necesarias para la recolección, planificación del almacenaje, stock y abastecimiento de los mercados. Actualmente la estimación de la cosecha se realiza en campo con personal experimentado realizando una inspección visual y en base a datos históricos, proceso que tiene riesgo de presentar errores humanos. Las redes neuronales convolucionales (CNN) basadas en el Deep Learning (DL), constituyen una herramienta prometedora para hacer estimaciones de rendimiento basadas en el reconocimiento y conteo de frutos. El objetivo del este trabajo ha sido crear un modelo basado en CNNs a partir de una arquitectura de red existente y entrenada para contar el número de frutos ",
+   "outlet": "Congreso Ibérico de Agroingeniería",
+   "date": "2019",
+   "url": "https://doi.org/10.26754/c_agroing.2019.com.3461",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación de la eficiencia del pulverizador H3O® para cítricos",
+   "text": "La nueva generación de pulverizadores hidráulicos asistidos por aire (turboatomizadores) para cultivos arbóreos, desarrollada por Pulverizadores Fede S.L. ajusta el caudal de aire y el volumen de aplicación a las características de la vegetación y del tratamiento a realizar. El objetivo de este trabajo fue evaluar la eficiencia de estos nuevos turboatomizadores en cítricos en cuanto a consumo de potencia, contaminación acústica, distribución de la pulverización en la copa y pérdidas potenciales de deriva. Para ello, se llevaron a cabo una serie de ensayos para comparar el nuevo pulverizador H3O® S3.0 con un Fede Futur de 1000L de 2005, empleado como referencia. Cada ensayo consistió en aplicar sulfoflavina brillante, un trazador fluorescente, en dos calles centrales de una parcela de cítricos. Los resultados mostraron que el pulverizador H3O® es un turboatomizador altamente eficiente, ya",
+   "outlet": "Redivia (Instituto Valenciano de Investigaciones Agrarias (IVIA))",
+   "date": "2018",
+   "url": "https://doi.org/10.5281/zenodo.2650212",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación de la programación del riego de parcelas de cítricos mediante predicciones meteorológicas",
+   "text": "Para realizar una programación del riego más ajustada a la demanda hídrica, se puede estimar la evapotranspiración potencial (ETo), tal como describe el método FAO 56, con anterioridad al riego mediante predicciones meteorológicas (PM). En este trabajo se han utilizado PM del Global Forecast System (GFS) y Météo-France. Del Sistema de Información Agroclimática para el Regadío (SIAR) se ha obtenido los datos meteorológicos de la zona de estudio. El objetivo ha sido conocer si el uso de distintas PM mejora la programación del riego que se realiza de manera habitual, además de determinar la mejor ventana temporal (VT) para realizar la programación de riego. El caso de estudio corresponde a 307 ha de cítricos de una Comunidad de Regantes en Picassent (Valencia). Se propone un modelo basado en la simulación de estimación de la ETo mediante PM y se compara frente a los riegos realizado por los",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2021",
+   "url": "https://doi.org/10.31428/10317/10097",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Caracterización fisiológica y molecular de la respuesta de patrones de cítricos a estrés por baja temperatura",
+   "text": "[ES] A escala mundial, la Citricultura es uno de los sectores dentro de la Fruticultura con mayor producción, superando los 158 millones de toneladas en el año, pero es sensible de un gran número de estreses abióticos al ser un cultivo subtropical. La baja temperatura es uno de los estreses abióticos que más afecta a los cítricos produciendo grandes pérdidas anuales. El cambio climático está muy presente dando lugar cambios en los patrones de El tiempo originando un gran número de olas de frío y calor. Pero gracias a la técnica del injerto y al uso de patrones de cítricos los problemas causados por los estreses abióticos pueden mejorarse. El IVIA cuenta con un programa de mejora de patrones cuyo objetivo es la búsqueda de nuevo material vegetal con el fin de satisfacer los problemas de la citricultura. Tradicionalmente, el patrón más tolerante a la baja temperatura es Poncirus trifoliata",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2023",
+   "url": "https://doi.org/10.4995/thesis/10251/192892",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Efecto de distintos recubrimientos comerciales en la calidad poscosecha de frutos cítricos para exportación",
+   "text": "El uso de recubrimientos tiene como objetivo evitar la deshidratación, minimizar la aparición de manchas en la piel y la pérdida de peso, además de prolongar la vida poscosecha y mantener la apariencia de los frutos. El objetivo del presente trabajo fue evaluar el efecto de diferentes recubrimientos en la calidad, la pérdida de peso y la producción de acetaldehído y etanol en distintas variedades de mandarina y naranja, durante el almacenamiento poscosecha. Para ello, frutos de distintas variedades, con o sin desverdizado, y con tratamiento fungicida poscosecha, fueron tratados con los recubrimientos comerciales Brillaqua UE-Mercosur y UEJ-Mercosur, Citrosol AUE y Sunseal, y Concentrol AC36, en condiciones experimentales, repitiéndose la evaluación de los más promisorios en condiciones comerciales junto con Brillaqua UEF6-Mercosur, Citrosol AKUE y Tecnidex Teycer-GLK. En ambos ensayos la",
+   "outlet": "Agrociencia Uruguay",
+   "date": "2021",
+   "url": "https://doi.org/10.31285/agro.25.337",
+   "countries": [
+    "ES",
+    "UY"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación agro-fisiológica de la combinación de aguas de diferente calidad en cítricos",
+   "text": "En la presente tesis doctoral se evalúa la respuesta agrofisiológica de los cítricos al riego deficitario controlado (RDC), donde se reducen las aportaciones de agua en diferentes períodos del cultivo, comparando el uso combinado de recursos hídricos no convencionales (agua regenerada, AR) y convencionales de buena calidad agronómica (agua procedente del trasvase Tajo-Segura, AT). También se evalúa la idoneidad de indicadores térmicos por termometría infrarroja (IRT) para determinar el estado hídrico de la planta utilizando diferentes estrategias de riego. A su vez, se evaluó la isohidricidad de los cítricos para tratar de entender su fisiología y así poder gestionar de manera óptima y eficiente el agua aportada. La tesis doctoral se dividió en 5 apartados: En el primer apartado se evaluó la idoneidad de los indicadores térmicos por termometría infrarroja (IRT) para determinar el estado ",
+   "outlet": "Hispana",
+   "date": "2024",
+   "url": "https://openalex.org/W7207378510",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Respuestas fisiológicas de los cítricos al exceso de boro. Estudio de portainjertos y micorrización",
+   "text": "Las concentraciones de boro (B) en las aguas de riego procedentes de plantas de desalinizadoras, depuradoras, etc. podrían suponer un problema importante a corto plazo en la zona del Levante Español, ya que este elemento podría alcanzar niveles tóxicos para un gran número de nuestros cultivos, entre ellos los cítricos. La tolerancia de los cítricos a los estreses medioambientales como sequía, salinidad, inundación, deficiencias nutricionales dependen de una un gran número de factores, pero uno de los principales es el portainjerto en el que se injerta la variedad. Por ello, es de gran importancia conocer la tolerancia relativa al exceso de boro de los portainjertos de cítricos utilizados en el levante español, para identificar cuáles son tolerantes o sensibles, así como abordar una serie de estrategias que nos permitan mejorar esta tolerancia en aquellos portainjertos más sensibles. Por ",
+   "outlet": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+   "date": "2015",
+   "url": "https://openalex.org/W2340479846",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Análisis CFD del comportamiento de las gotas pulverizadas con un turboatomizador durante los tratamientos fitosanitarios en cítricos",
+   "text": "Durante la aplicación de fitosanitarios en cultivos arbóreos sólo una fracción del caldo pulverizado alcanza la vegetación objetivo. El resto se pierde por deriva, escorrentía, etc. Estas pérdidas suponen un riesgo para el medio ambiente y las personas. Conocer a dónde se dirigen y dónde se depositan las gotas puede ayudar a mejorar la eficiencia de la maquinaria, mejorar las aplicaciones y reducir éstas pérdidas. El objetivo de este trabajo fue simular mediante CFD el movimiento y deposición de las gotas pulverizadas con un turboatomizador durante los tratamientos fitosanitarios en cítricos. Para ello se realizó una simulación basada en un modelo euleriano-lagrangiano, que incluía tanto un modelo de las corrientes de aire generadas por el equipo, como el viento atmosférico, además del comportamiento individual de las gotas. Se representó la evolución de las partículas a lo largo de la s",
+   "outlet": "HAL",
+   "date": "2015",
+   "url": "https://openalex.org/W3120092117",
+   "countries": [
+    "ES",
+    "FR"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Patrones de desprendimiento de cítricos y respuesta del árbol bajo recolección mecanizada con sistemas sacudidores de copa",
+   "text": "La recolección mecanizada es una importante alternativa para afrontar los problemas de disponibilidad de mano de obra, los costes de producción y mejorar la rentabilidad de la explotación. La viabilidad de la recolección mecanizada está marcada por la calidad de la fruta y la eficiencia su derribo y para ello es necesaria una adaptación entre máquina y árbol. El objetivo del trabajo es la determinación del patrón de abscisión de naranja dulce con sistema sacudidor de copa en comparación con otros sistemas de desprendimiento y, al mismo tiempo, establecer recomendaciones para alcanzar un elevado porcentaje de derribo. Se ensayaron 4 parcelas de naranja variedad ‘Valencia’ durante las campañas 2017/2018, empleando un sacudidor de copa Oxbo-3210. El patrón de desprendimiento según el tipo de recolección fue determinado junto el análisis de la vibración en la copa del árbol. La frecuencia de",
+   "outlet": "Congreso Ibérico de Agroingeniería",
+   "date": "2019",
+   "url": "https://doi.org/10.26754/c_agroing.2019.com.3417",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Caracterización del canal de radiocomunicaciones de banda ancha a frecuencias de milimétricas en entorno de plantación de cítricos",
+   "text": "En la planificación de un sistema de radiocomunicaciones juega un papel fundamental el cálculo de cobertura radioeléctrica. Dicha estimación se realiza mediante herramientas de planificación que incorporan modelos de propagación electromagnéticos para estimar las pérdidas de señal, la dispersión temporal y espacial de la señal, etc. Estos modelos (experimentales y/o teóricos) están basados en teorías electromagnéticas y se diseñan para caracterizar el canal en una banda de frecuencias y en un entorno concreto (rural, suburbano, urbano, interiores). La mayoría de estos modelos se han venido utilizando para planificar sistemas de radiocomunicaciones (GSM, UMTS, LTE, …) desplegados en entornos rurales o ciudades. En entornos rurales, las montañas se han modelado como aristas o como cuñas con ciertas propiedades dieléctricas y conductoras, utilizando teorías de óptica geométrica u óptica fís",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2020",
+   "url": "https://openalex.org/W3107849423",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación agronómica del riego con agua marina desalinizada en cítricos. Resultados del primer año de ensayo",
+   "text": "La escasez de agua y la creciente presión sobre los recursos hídricos en regiones semiáridas ha fomentado la utilización de recursos hídricos no convencionales, como es el agua marina desalinizada (AMD). El AMD es un recurso hídrico inagotable y no sujeto a variaciones climáticas, por lo que estratégicamente resulta idóneo para aumentar la disponibilidad de agua para riego en zonas costeras deficitarias. Sin embargo, el AMD presenta una elevada concentración de Na, Cl- y B y una baja concentración de Mg, Ca y SO42-. Los escasos estudios realizados hasta la fecha en Israel y España sobre pimiento, banana y tomate, ponen de manifiesto que el riego con AMD, si no se realiza de forma adecuada, puede producir problemas agronómicos y afectar a la productividad de los cultivos. Por el contrario, manejada de forma adecuada puede incrementar el rendimiento y la eficiencia del uso del agua. Actual",
+   "outlet": "Congreso Ibérico de Agroingeniería",
+   "date": "2019",
+   "url": "https://doi.org/10.26754/c_agroing.2019.com.3305",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Challenges and Advances in Citrus Breeding",
+   "text": "Polyploid organisms contain three or more sets of chromosomes in the same nucleus. It is an evolutionary driving force in plants. The goal of the generation of such synthetic citrus polyploid was to respond to the expectation of the market regarding quality traits and favoring adaptation to diseases and environmental constraints. Both auto- and allo-polyploidization in citrus can be beneficial in improving crop for specific attributes like quality, yield, or environmental adaption. Polyploidy may lead to large changes at the phenotypical, biochemical, and genomic levels. However, the molecular mechanisms at the origin of such changes remain poorly understood. The new advances, mainly driven by the fast progression of biotechnology, genomics, and bioinformatics predict an imminent boost for the development of the knowledge that is still required today for polyploidy to establish itself as",
+   "outlet": "CRC Press eBooks",
+   "date": "2022",
+   "url": "https://doi.org/10.1201/9781003119852-4",
+   "countries": [
+    "ES",
+    "FR",
+    "PK"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "CITRUS AND THEIR TAXONOMIC PROBLEMS",
+   "text": "In this study, recent advances on the Citrus taxonomy subject toprolonged discussions were summarized. Pummelo (C. maxima), citron (C. medica) and mandarin (C. reticulata) were suggested to be basic species in Genus Citrus. Molecular data support that there are very few basic species in Genus Citrus and all other Citrus groups including commercially important Citrus fruits originated by hybridization involving these three basic species and possibly related genera. Understanding their relationships with members of the related genera is essential in the Citrus breeding.",
+   "outlet": "Derim",
+   "date": "2016",
+   "url": "https://openalex.org/W1914838089",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Spray pesticide applications in Mediterranean citrus orchards: Canopy deposition and off-target losses",
+   "text": "",
+   "outlet": "The Science of The Total Environment",
+   "date": "2017",
+   "url": "https://doi.org/10.1016/j.scitotenv.2017.05.029",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Citrus in Benin Republic: past, present, and future challenges",
+   "text": "Citrus is a magnificent crop fruit globally known for its nutritional, industrial and medical properties. The crop is characterized by an abundant yield and is then a consistent cash provider around the world. Unfortunately, the crop fruit has been facing increasing biotic, abiotic and technical constraints in Benin Republic. Citrus production is in jeopardy in the country. This situation may turn into a nightmare if no actions are undertaken to mitigate those constraints. This paper provides an overview of the past and current research and knowledge linked to citrus production in the Benin Republic in order to point out gaps that should be filling-up for its sustainable production. It also intends to stimulate future research activities for better citrus production.",
+   "outlet": "Citrus Research & Technology",
+   "date": "2020",
+   "url": "https://doi.org/10.4322/crt.20820",
+   "countries": [
+    "BJ",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Soil nutrients losses by wind erosion in a citrus crop at southeast Spain",
+   "text": "The purpose of this study was to analyze the influence of wind erosion on the productivity of citric crops over gypsiric Fluvisols in Gador area (Almeria, SE Spain) by blowing air through a wind tunnel. Wind erosion varies considerably depending on time since the last tillage. This is because a physical crust forms after tilling which protects the soil from wind. Crust formation in the study area is strongly favored by dew, which causes them to form in around a week. The repeated measurements ANOVA, as a nonparametric alternative to the ANOVA, using the Geiiser method and the Friedman test shows significant differences ( P ≤ 0.05) in the fractions of very fine sand and coarse silt, which confirmed that very fine sand and coarse silt are the fractions most susceptible to loss from wind. The same statistical analysis for fertility showed smaller differences in organic carbon and K 2 O cont",
+   "outlet": "Eurasian Soil Science",
+   "date": "2017",
+   "url": "https://doi.org/10.1134/s1064229317060114",
+   "countries": [
+    "ES",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Distinctive acidity in citrus fruit is linked to loss of proanthocyanidin biosynthesis",
+   "text": "The distinctive acidity of citrus fruit is determined by a regulatory complex of MYB and bHLH transcription factors together with a WDR protein (MBW complex) which operates in the unique juice vesicles of the fruit. We describe a mutation affecting the MYB protein, named Nicole, in sweet orange and identify its target genes that determine hyperacidification, specifically. We propose that the acidity, typical of citrus fruits, was the result of a loss of the ability of Nicole to activate the gene encoding anthocyanidin reductase, an enzyme essential for the synthesis of proanthocyanidins, which are absent in citrus fruit.",
+   "outlet": "iScience",
+   "date": "2024",
+   "url": "https://doi.org/10.1016/j.isci.2024.110923",
+   "countries": [
+    "ES",
+    "GB"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Crop loss and control of Pseudocercospora fruit and leaf spot of citrus in Ghana",
+   "text": "",
+   "outlet": "European Journal of Plant Pathology",
+   "date": "2016",
+   "url": "https://doi.org/10.1007/s10658-016-0990-y",
+   "countries": [
+    "ES",
+    "GH"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Problems in Citrus Production Activities in Turkey: The Case of Antalya",
+   "text": "",
+   "outlet": "Applied Fruit Science",
+   "date": "2026",
+   "url": "https://doi.org/10.1007/s10341-025-01740-w",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The origin of citrus",
+   "text": "",
+   "outlet": "Elsevier eBooks",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/b978-0-12-812163-4.00002-4",
+   "countries": [
+    "ES",
+    "JP",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A Simplified Model for Path Loss Estimation in Citrus Plantations at 3.5 GHz",
+   "text": "Agriculture 4.0 represents a considerable increase in the number of sensors, as well as the appearance of new wireless technologies, which will meet the need to efficiently plan radio communication systems in agricultural environments. In this letter, a simplified model for path loss estimation in citrus plantations is proposed. The model assumes that, for long distances, the physical mechanism is a parallel transmission path over the treetops that can be modeled by multiple-knife-edge diffraction. In our scenario, where the height of the transmitter is above the height of the trees, we proposed to estimate the multiple-knife-edge diffraction contribution by the settled field defined by Walfisch and Bertoni. In this way, the propagation losses estimated by the model have been compared with measurements carried out at 3.5 GHz in a lemon plantation before and after the fruit were collected",
+   "outlet": "IEEE Antennas and Wireless Propagation Letters",
+   "date": "2022",
+   "url": "https://doi.org/10.1109/lawp.2022.3161098",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Postharvest technology of citrus fruits",
+   "text": "",
+   "outlet": "Elsevier eBooks",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/b978-0-12-812163-4.00021-8",
+   "countries": [
+    "ES",
+    "ZA"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Citrus in changing environments",
+   "text": "",
+   "outlet": "Elsevier eBooks",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/b978-0-12-812163-4.00013-9",
+   "countries": [
+    "ES",
+    "FR",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Kinetic modelling of vitamin C losses in fresh citrus juices under different storage conditions",
+   "text": "The degradation kinetics of vitamin C in different citrus juice types (tangerine, grapefruit, orange and lime) were investigated during four hours storage at temperatures of 4 and 25°C under different storage conditions in terms of light and oxygen presence. The loss of vitamin C at each sample followed the first-order kinetic model. During storage, predicted half-life of vitamin C ranged from 137.586 to 467.486 min for tangerine; 105.444 to 203.100 min for grapefruit; 365.702 to 1044.668 min for orange and 540.076 to 722.016 min for lime juices. These results indicated that the highest and lowest retentions of vitamin C were observed in orange and grapefruit juices respectively during storage. Additionally, storage time, light penetration and oxygen presence were the most effective factors on vitamin C degradation while the storage temperature revealed no significant effect on the vitam",
+   "outlet": "Anais da Academia Brasileira de Ciências",
+   "date": "2020",
+   "url": "https://doi.org/10.1590/0001-3765202020190328",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "postharvest_storage",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "government",
+    "media"
+   ],
+   "sources": [
+    "S1",
+    "S3",
+    "S6",
+    "S7",
+    "S9"
+   ],
+   "tr": {
+    "title": "Dörtyol ve Erzin'de narenciye atıklarının bertarafı ve toplama alanı yetersizliği",
+    "statement": "Hatay'ın narenciye üretim merkezleri olan Dörtyol ve Erzin'de hasat ve paketleme sonrası ortaya çıkan tonlarca çürük ve ıskarta meyve atığı çevre kirliliğine yol açmakta ve düzenli bertaraf edilememektedir.",
+    "existing": "Hatay Büyükşehir Belediyesi ve yerel kurumların koordinasyonuyla özel atık toplama ve bertaraf sahaları kurma girişimi.",
+    "shortcoming": "Hasat yoğunluğunda anlık oluşan devasa atık hacminin lojistik ve işleme kapasitesini aşması.",
+    "doubt": "",
+    "impact": "Dörtyol ve Erzin ilçelerindeki tüm paketleme ve bahçe atıklarının plansız dökümü bölgesel çevre sorunu yaratmaktadır."
+   },
+   "en": {
+    "title": "Citrus post-harvest waste accumulation and lack of disposal infrastructure in Dörtyol and Erzin",
+    "statement": "Massive volumes of citrus rejects and spoiled fruit generated after picking and packing in Dörtyol and Erzin (Hatay) trigger environmental pollution due to insufficient structured disposal systems.",
+    "existing": "Municipal and agency coordination to establish designated citrus waste collection and processing yards.",
+    "shortcoming": "Peak harvest volume surges rapidly outstrip available logistics, storage, and processing throughput.",
+    "doubt": "",
+    "impact": "Creates concentrated localized ecological and sanitary burdens across the Dörtyol and Erzin growing belts."
+   },
+   "strength": "medium",
+   "id": "c26-P1"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "federation",
+    "farmer"
+   ],
+   "sources": [
+    "S28",
+    "S32",
+    "S37"
+   ],
+   "tr": {
+    "title": "Castellón ve Valensiya'da tavşan istilası kaynaklı maliyet artışı ve narenciye hasarı",
+    "statement": "Castellón ve Valensiya genelindeki narenciye bahçelerinde kontrolsüz çoğalan yaban tavşanı popülasyonu ağaç gövdelerine ve fidanlara zarar vererek üreticilere ağır koruma masrafları yüklemektedir.",
+    "existing": "Ağaç etrafına koruyucu tel örgü ve çit çekme gibi fiziksel engeller.",
+    "shortcoming": "Geniş alanlarda uygulama işçiliği ve malzeme maliyetinin çok yüksek olması.",
+    "doubt": "",
+    "impact": "La Unió verilerine göre üreticilere hektar başına 1.380 avroya varan (hasta 1.380 euros por hectárea) ek maliyet getirmektedir."
+   },
+   "en": {
+    "title": "Cost burden and citrus crop damage from rabbit overpopulation in Castellón and Valencia",
+    "statement": "An unchecked rabbit surge in citrus groves across Castellón and Valencia is stripping bark and destroying young trees, imposing severe protective expenditure on growers.",
+    "existing": "Installation of physical tree guards and protective perimeter fencing.",
+    "shortcoming": "Prohibitive labor and material costs when deploying across extensive grove areas.",
+    "doubt": "",
+    "impact": "Generates additional production costs of up to 1,380 euros per hectare (hasta 1.380 euros por hectárea) according to La Unió."
+   },
+   "strength": "medium",
+   "id": "c26-P2"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S12",
+    "S22",
+    "S27"
+   ],
+   "tr": {
+    "title": "Dalında kalan narenciye ve tarladan tezgaha fahiş fiyat makası",
+    "statement": "Türkiye'de narenciye üreticileri artan hasat ve girdi maliyetlerine karşın tarlada çok düşük alım fiyatlarıyla karşılaşmakta, ürün maliyetini karşılamadığı için dalında kalırken perakende fiyatları yüksek kalmaktadır.",
+    "existing": "İhracat yollarının açılması talebi ve kamu alımı beklentisi.",
+    "shortcoming": "Pazar planlamasının ve üretici örgütlenmesinin yetersizliği nedeniyle aracı zincirinin kırılamaması.",
+    "doubt": "",
+    "impact": "Hatay'da ürün dalında 5 liraya alıcı bulurken market raflarında 45 liraya satılmaktadır; Bodrum ve Mersin'de ürünler hasat edilmeyip dalında bırakılmaktadır."
+   },
+   "en": {
+    "title": "Unpicked citrus left on branches and extreme farmgate-to-retail price disparities",
+    "statement": "Citrus growers in Turkey face severe farmgate price depressions combined with surging harvest and input expenses, forcing fruit to remain unharvested on trees while retail prices surge.",
+    "existing": "Appeals for state intervention purchases and export corridor facilitation.",
+    "shortcoming": "Ineffective market supply coordination and lack of grower bargaining power leave middleman markups untouched.",
+    "doubt": "",
+    "impact": "Citrus sells at 5 Turkish liras per kg on the branch in Hatay while reaching 45 liras on supermarket shelves; harvests are abandoned on the tree in Bodrum and Mersin."
+   },
+   "strength": "medium",
+   "id": "c26-P3"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S73",
+    "S77"
+   ],
+   "tr": {
+    "title": "Arıtılmış ve desalinize deniz sularında yüksek bor ve tuz konsantrasyonu riski",
+    "statement": "İspanya'nın kurak güneydoğu (Levante) narenciye havzalarında su kıtlığı nedeniyle kullanılan arıtılmış atık sular ve desalinize deniz suları (AMD); yüksek bor (B), sodyum (Na) ve klorür (Cl-) içerikleriyle narenciye ağaçlarında fitotoksisite ve verim kaybı riski oluşturmaktadır.",
+    "existing": "Tatlı su kaynaklarıyla harmanlama (Tajo-Segura transferi) ve bor/tuz toleransı yüksek anaçların seçimi.",
+    "shortcoming": "Konvansiyonel su kısıtları nedeniyle harmanlama imkanlarının azalması ve hassas portainjertlerde fitotoksik birikimin önlenememesi.",
+    "doubt": "",
+    "impact": "Bölgedeki desalinize ve arıtılmış su ile sulanan narenciye parsellerinde besin dengesizlikleri ve agronomi bozulmaları."
+   },
+   "en": {
+    "title": "Phytotoxicity risks from elevated boron and salinity in desalinated and regenerated irrigation waters",
+    "statement": "In the arid southeastern Spanish Levante, non-conventional water reuse (desalinated seawater and regenerated wastewater) carries high levels of boron (B), sodium (Na), and chlorides (Cl-) alongside deficient Ca/Mg/SO4, posing toxicity and agronomic decline in citrus orchards.",
+    "existing": "Blending desalinated water with transfer waters (Tajo-Segura) and selecting resilient rootstocks.",
+    "shortcoming": "Severe structural transfer droughts limit dilution capacity, leading to toxic ion accumulation in vulnerable rootstocks.",
+    "doubt": "",
+    "impact": "Degrades soil chemistry and stunts productivity across coastal deficit citrus areas relying on desalinated supplies."
+   },
+   "strength": "medium",
+   "id": "c26-P4"
+  },
+  {
+   "category": "labour",
+   "machine": true,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "media",
+    "farmer"
+   ],
+   "sources": [
+    "S44",
+    "S75"
+   ],
+   "tr": {
+    "title": "Narenciye hasadında mevsimlik işgücü açığı ve mekanizasyon adaptasyon güçlüğü",
+    "statement": "İspanya'da narenciye hasat dönemlerinde çalışacak yeterli mevsimlik tarım işçisi bulunamaması hasat kampanyalarını aksatmakta; taç sarsıcı makineli hasat alternatifleri ise meyve kabuk kalitesi ve ağaç yapısı uyumu gibi teknik zorluklarla karşılaşmaktadır.",
+    "existing": "Yabancı işçi temini ve Oxbo gövde/taç sarsıcı mekanik hasat denemeleri.",
+    "shortcoming": "Mekanik hasadın taze pazar sofralık narenciyede kabuk hasarı ve meyve döküm verimsizliği yaratabilmesi.",
+    "doubt": "",
+    "impact": "İşgücü eksikliği hasat periyotlarını uzatarak meyvenin dalda bozulma riskini artırmaktadır."
+   },
+   "en": {
+    "title": "Seasonal labor shortages during harvest and mechanical canopy-shaker adoption hurdles",
+    "statement": "Acute shortages of manual farm labor in Spain threaten citrus picking campaigns, while mechanical canopy-shaker harvest adaptations struggle with fruit detachment efficiency and rind damage requirements for fresh markets.",
+    "existing": "Contracting migratory labor and trialing mechanized trunk/canopy shakers (e.g. Oxbo-3210).",
+    "shortcoming": "Canopy shaking can degrade fresh-market peel quality and requires specific tree canopy training architectures.",
+    "doubt": "",
+    "impact": "Labor scarcity delays the harvest window, magnifying fruit overripening and financial vulnerability."
+   },
+   "strength": "medium",
+   "id": "c26-P5"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "federation"
+   ],
+   "sources": [
+    "S41"
+   ],
+   "tr": {
+    "title": "Castellón narenciyesinde kırmızı örümcek yayılımı ve ruhsatlı aktif madde kısıtlamaları",
+    "statement": "Castellón'daki narenciye bahçelerinde kırmızı örümcek (araña roja) zararlısı hızla yayılmakta, ancak Avrupa Birliği düzenlemeleri ve kısıtlamaları nedeniyle üreticilerin elindeki etkili bitki koruma ürünleri tükenmektedir.",
+    "existing": "Kalan kısıtlı kimyasallar ve biyolojik mücadele ajanları.",
+    "shortcoming": "Mevcut aktif maddelerin zararlı baskısını kırmada yetersiz kalması, üreticilerin eski fitosaniter etken maddelerin geri verilmesini talep etmesi.",
+    "doubt": "",
+    "impact": "Zararlı popülasyonundaki artış Castellón genelinde narenciye meyve kalitesini ve ağaç sağlığını tehdit etmektedir."
+   },
+   "en": {
+    "title": "Red spider mite proliferation and lack of effective chemical active substances in Castellón",
+    "statement": "Red spider mite (araña roja) infestations are spreading across citrus orchards in Castellón, while farmers face a regulatory void due to European restrictions eliminating potent agrochemical active substances.",
+    "existing": "Application of restricted allowed compounds and biocontrol organisms.",
+    "shortcoming": "Available authorized chemistries fail to curb severe infestations; growers are actively demanding the reinstatement of effective phytosanitary actives.",
+    "doubt": "",
+    "impact": "Widespread outbreaks undermine tree vigor and commercial fruit grade across Castellón groves."
+   },
+   "strength": "weak",
+   "id": "c26-P6"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "federation"
+   ],
+   "sources": [
+    "S39"
+   ],
+   "tr": {
+    "title": "Valensiya'da yaz fırtınalarının narenciye rekoltesinde yarattığı doğrudan zarar",
+    "statement": "Valensiya bölgesinde meydana gelen şiddetli yaz fırtınaları ve dolu yağışları gelişmekte olan narenciye meyvelerinde dökülmeye ve ağaç hasarına yol açmaktadır.",
+    "existing": "Dolu ağları ve tarım sigortası poliçeleri.",
+    "shortcoming": "Geniş parsel alanlarında dolu koruma sistemlerinin kurulum maliyetinin yüksekliği ve sigorta tazminatlarının yetersizliği.",
+    "doubt": "",
+    "impact": "Valensiyalı üretici birliklerinin tespitine göre son yaz fırtınaları bölgede 10 milyon avro (10 millones de euros) zarara yol açmıştır."
+   },
+   "en": {
+    "title": "Severe summer storm and hail destruction impacting citrus orchards in Valencia",
+    "statement": "Intense summer storms accompanied by hail in the Valencian Community cause extensive fruit drop and canopy defoliation during fruit development.",
+    "existing": "Hail netting and agricultural crop insurance coverage.",
+    "shortcoming": "Capital costs for grove-wide netting systems remain uneconomic, while insurance deductibles leave gaps.",
+    "doubt": "",
+    "impact": "Valencian agricultural associations calculated total losses of 10 million euros (10 millones de euros) from recent summer storms."
+   },
+   "strength": "weak",
+   "id": "c26-P7"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "Narenciyede mekanik hasat makinelerinin taze sofralık pazar için fire oranları ve 2026 yılı Türkiye gübre/mazot maliyet artış yüzdeleri kaynaklarda detaylandırılmamıştır.",
+  "en": "Mechanical harvest cull rates for fresh-market citrus and specific percentage inflation of fuel/fertilizer costs in Turkey for 2026 are not detailed in the sources."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

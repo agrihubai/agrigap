@@ -1,0 +1,1322 @@
+{
+ "crop": "c41",
+ "tr": "Mercimek",
+ "en": "Lentil",
+ "date": "2026-12-09",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Gercüş’te mercimek hasadı çiftçinin yüzünü güldürdü",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdmVaZlIyb0Zfb0pYekI1azZLRi1UVlhIWl80bHowREZnSFVYTHYteVpOWU1LdVFTT0ZnZGY3Nmtzei1qbWF1SEtOY2tRd0ZKNFlxVGJGRE1qQnRFQkNLSDhDS19PX3lITTZWY1ZMekxyQXowRlRuSDNLWDVCeFV2RmdteHpzbXNVbEJTaTJqY3JUUlg5U2NoZlE3M2tXUFlVa3RWNzFaVGdjZw?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "2026 Hasadı Tamamlanırken Kanada Mercimek Fiyatları Gevşiyor",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-10-18",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMWdWU09hUGhYeTBjWU13NmZURHFYSEZKTUVvMV9tY0loZmxjcDJ2ZGR1aWpRUk9XTXVGOGJjSjQ1QW9RR0diakJZall4QjFwSl8zNTZEd3A0NGhMdW9tOXl5SnEzVXRhMTdRUUY0SFlScklNX3ZmdXJpZGtOaHVMejRPak04WlJsNURJQUs2aU1mblpVMVNKeQ?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yozgat'ta mercimekte verim rekor kırdı ama çiftçinin yüzü gülmedi: Maliyet yüksek, alım fiyatı düşük",
+   "text": "",
+   "outlet": "Evrensel",
+   "date": "2026-07-17",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNURoaGpUR3h2V3I0TmRhV3o5RmVseGlyb2h5Y3Z1d1RhTXdlUHJBOG1kUFZxYzl4VHRSZDdSWWN5SGJMaWZ6NTBKYkhlUUFwQ3YzLWk3VjFEbTV6VVlIdVFjek80SHNxLTFTMkFRSzdQT3RkWDNRMmZ0ZGMzQUZGaW1VOFpNOWl5SUY2alFFQzhaeDBQeFRYVkN6bFU3Tmw1QjhOZERXQWJadU55QXZDVXNMY2ZialZRaDdtSV9pVzA2T1JiTFBsa1RWME1acUw3eVE?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "MERCİMEK TARLALARINDA HASAT MESAİSİ BAŞLADI",
+   "text": "",
+   "outlet": "Batman Gazetesi",
+   "date": "2026-06-07",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWFZjTUtWZ2ZpeHlheWZ3LWh3RWRZZno2eDFDUlMxRE9PM2E5eGJ1ZmFuVS1zbUM1cmlEY1dWT0ktRVRURWtXMlNaNThrV1ZFNjdva2M3MVhVY3BteUp0ZVcwMl9aY2ZrWTY2VmZ1akFOT05tY1hNVHJBSDEwTTVlVUdnVmh5Yk95V1NSS1l2RHZQN0FzNTJjMkZR?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ağın’da Mercimek Tohumluklarında Hasat Kontrolleri",
+   "text": "",
+   "outlet": "Kanal23",
+   "date": "2026-07-16",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT1hzSXlqMDU0b1ktR1pueVJRRDl5amFZVUh5b3Bxdk90WFY5ajRvbi1sbXhTV0tSTzFtcERjRERnVTA2MHAxU19RTGVlajdoNVZOQkM5ZTZWR1lKRVpuX01tam1jdDFyVUJiemQ2UWRkbTJFWklKNTZqTG1BMmxVYWh5ZnVvWEVJMEF0UFRTR3ZUSUdWSGFGenBwUQ?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Batman'da hasat başladı. Kilosunu 35 TL'ye satacaklar",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-06-09",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMGcydUZMRjFMTjBMc2VaN3NYcWpPVTktUnNDMW83MXhlRFhhTFFnc24yWGE1X3oyTl96OWpRbGZ5dGpWTm5vRTh0dGlkTXNsbmVRTjZWRWRBTFRidFVka3R1dmZpRnpqWGtFd2F4YTlvN25fa0F4M2JSbm9aRTdySnlQaHY3WkRnbGoxbzgyNlBoYjFZZWtkQzRLRGZXYV9wRUJwV3V3?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yozgat’ta yeşil mercimek alım fiyatlarının gerilemesi çiftçiyi zora soktu",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-08-06",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWGR6Rnp2c1dGZTlRdkVsckJhVlFEeU1mczI2ZjA2aF9zWVRuMHFRc240V2pMSndLQzNXRFRtYy13QWhXZkhfLTlxdDZIUlp3UWNwbW5VbEFtZWZVWHdZdzYxYW9PLW5hM1EtQmV1SHM0SkxXTGxveUlqMTVkekpJdjdfanZZY2lDNFNxLVl3YVBUVVNoYk9zN09kdU9uQWlMUzlGVEI0VDdoNVJrRkY0?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'de yüzde 13'ü Çorum'da üretiliyor! Hasat başladı",
+   "text": "",
+   "outlet": "Çorum Hakimiyet",
+   "date": "2026-07-23",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcGNaSE1SeVFTeVd5VlVodVRFQTFubjRSbGhiTU8zLUxLc3JCZGFGZHhFOVJWWGQzaFpDZlFLT3RBWTNmX1ZfaEI5YlFkajZNdHJVODBfa0VFY1ItbkJGR2NTSkNaWnZnMXY5SUlYbWM0blFHV19PSURDdUxyS3J3bDJ4ck9ZUlY4dkhj?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şanlıurfa'da 'kırmızı altın' hasadı başladı: Tarihi rekolte bekleniyor....",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-06-06",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEc3VEJkTTBJMF85YXZxR2lBTFAtT3RPb0RIR0RoQUpOZzdFN3YwVUNqUGF6ZjdfRVhhcHQ5RkpyNWdqMnVCeDF3eFVFNWFibktqVm9HblFMV0hIRF9BTUVDY2txVXN3ZEE2aFF6U0VpTEhLdUZpbEpzME9jNXhPWkxEWkwwaUc5OWpoVE45MnBvNkY4dGx1cGFNWHVzMEtycVluSUd5ZTA3OVdNU1dNWA?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kuraklığın ardından mercimekte büyük geri dönüş",
+   "text": "",
+   "outlet": "Memurlar.Net",
+   "date": "2026-07-24",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMjZOZzJ3MWp1c2RmbEdBMUdmbXJWQWpSS1FqTDNva3RmQzJDNWZxbTk0WnRjNzZOZ0dua1d4T3RPS0g5UzRYMkI5WXhHOWItSW1vSmZENk1keGdfRzU0Wm53dExKbUNxc2djZHppbW16OE0tVVNqZWkxX0RjbUVnaHptbEtaMTJGUEdJZG9DRWQwei1zVUHSAZ4BQVVfeXFMT3VkYTFmSnVZeWxxZnFsdEZ5Ul8wZlVZQ1QtZFhpUklNYi1wTGpycFZTZU1wM0xuZmxFUF92SHJMSkVFc2d1dWZkVlVKYlZMeElkVTRBeW1yV2xHbnlQZ2xaT3l4dEFXRDJkNmF6dERQX1V6Ukx3aklNVi1ZVGxSeGZOak9UNFZLTzVrOERxX1U5SW1pYV9QX2hnZXlsQlE?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "20.000 dekarda hasat başladı! Konya’nın ‘Kırmızı altını’ olarak görülüyor",
+   "text": "",
+   "outlet": "KARAR",
+   "date": "2026-07-04",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZWE0eUVCOEJlSnkyUGItWDR3V2NtX00zOXY2Z1U5czJNSFh1N0pSX2dZdE40WDVhY3AxWkJsRzFPV2MwbVZQQjJGTVlhalZIZDNBUmcteTVIbmZZRXRsS2c2TEZtVF9LbllmR0dwd3pkVFRKeTBUYTlfTU54Z1otMWswWjdmMkJyRnhFLVBGT1drRDd5MVYwODltTzdvMUFUQm1YWlBRaHpPek5fczg2LXZOcFJJdw?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Diyarbakır'da mercimek hasadı tamamlandı",
+   "text": "",
+   "outlet": "Amida Haber",
+   "date": "2026-07-15",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcWdzTVh6TFFtNExiMWd5NTc0N0pYLTFZTV9rbUdHeU9rX0x0LWJZZW15dUFfN1lZT09ETXlfM1Z4Z1dHWUhtZkxhTnNuc2FMdzVpTE0zMEwxYkF3ZGdmbGpYc1FEcE9Tb2JBVXk2d0p6UFFZLWJWaGQ3bG1xZ3RrNnlPa1JmZERW?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Diyarbakır'da mercimek hasadı",
+   "text": "",
+   "outlet": "Tigris Haber",
+   "date": "2026-07-15",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52T0RUUVJxY2xQbHk0UjNKNElyZ1huZDV2OTl1RWpWaHI1N1NpVWUxUUplTWZUVnZINWRyOWJOdHkzcURJSU9POENDY1BkdjdIVzh1WmdOcXd5OVdYM1lIS3JKc0hnWGVPYW1kR2g0VmZtZTIzQi1R0gGHAUFVX3lxTE50VnNUeVY2aENNQ2YydVB3Ujd5ZVg1QVZqRzJFVGdkRWtiNGxtTXZlaTVueWNfa2I5NnpmWlJPX3VQME55MmpfbmI5VkNadXhNOEFlczR0a0dsemwzX1RReUZQai1STm9nN3JTUjZodGpOLTFvZ3N5WkphaDh1S1VJSDJaWi0xNA?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kanada Mercimek Fiyat Görünümü – Hasat Gecikirken Kırmızılar Güçlü, Yeşiller Baskı Altında — CMB News",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-09-13",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFJXV2pWN2FTQXJlQTJwUm1lQzVkXzBoaW9tNmFBcFI3S2p3OHJLRURxaDVkeDc0dGpDWl9iazQ1N3dpeWIybXNMa2R4c3FFX2sxRTE1bnk3VHBnWDZ3eDVGVDFLTUhBNGtzN0QtNHNoV2pKYzJKenVLSTJ0S3dqamdfX3pfZFo5dVZhZmFTQmVrR0VrQk9hblV2Q1dOWG95TnVEVGRPblRPZ2o3VzYyczFR?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yozgat’ta mercimek hasadı başladı… “Verim güzel ama masrafların altından kalkamıyoruz”",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-07-12",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVmpjb19paVBYaUZCc3ktdXFnTTh2MHZqVnJ2X2tqQ3V0eWdjMjFlQzVKM01xR3lvejdwbi1qVmZFUEpYZFBDR2dqa3FjbzRmY2NSMFRRR3dpRHMxeEtmcTVLNm03MUtLWEdWRFEzQ0cwS0tyd0MxbXRfQU5icjI0blljS1l5a0xlY29McHlOQ05QaGFGTERYTzFDc2dyQnR1LTUxX0pIUFdkOFhhYjc2R2ZqaG1BckFuTktnVw?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bire 13 veren toprak, hasat başladı. Kuraklıktan sonra mucize yaşandı, gökten bereket yağdı",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-07-12",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUkh3bXNvY0h6RzNrMHBKZFFZdU1fZzJFa2k5NVFjbkxnVjFaVGxPRnJLLUtEN0luUnJBeDNMVWlnbzZ5ak95VGFWdmRrZDdhSkFOVktEZ1J5SHRxRFd2OGZaZE1sZ0p0a0s2SWVMQ203QnVoQkVqbzhlWEpCOFZRM3MzU3MwTEZlRThqSTh0aFhERFJwZFFlMUsyVWVlMHhjVXJyTGJneHdHWlZZLXRPQlpCX2RPRWxKRVFJRVpBM0trSWVCSXlsU1RKSy1rNmZvQ3ZDS2dfbDQ?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Garzan Ovası'nda hasat başladı: Toprak suya doydu, rekolte patladı",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-06-14",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaURESlRiWDl2RmVDbzlGSUllNU4yYXFnX09fZTg1LUdaZnVBVGZWNFRhd01NMnYtdlVoZTV3cGlmRll3WVJkT1JaME5JYXpUWXJtd2JfNE14LTdmamQ1SEluR3h5ZlllM3ljbmtqSmFUQWs3ai1lSzhTQjg5RVR4cEtMM1ZuWEFGRGJSVGx0b19mcEJwMFFhVzV2OV9XRzdjeGloRUdITUJuZFFv?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kanada Mercimek Fiyat Güncellemesi – Yeşil Mercimekler Gerilerken Kırmızılar Primini Koruyor",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-09-20",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNkFhSnQ4cGNxdWo3QzhLTTVuSVo4UU93SWh4VzRHZ0FLdFVMRnZZVF9MQ2xaTWRKZXZDSWRoczZlcDFfU21wRlQ0QXJmOWFJdHFxczlXbEE4ZjZPYjRQQzJhcHYzNWxqTXBaczBqR1ExNmM5R215MWxqeWJ4cERyZGdlT1ppeUxHUXU2UTRmQTMtMmg3Y240UnBGQUQzLUNHeldwMzZ3ZUdoQ2h3a1dn?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kanada Mercimek Fiyat Güncellemesi – Kırmızılar Güçlü, Yeşiller Zayıf, CA FOB — CMB News",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-09-27",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOUc2V0VBMC1MSVFaaHl6QnBDWV9lNW16cWxSQUVLUVZzVjRCVTdCLU9BdWdUOGZjSjF0dzlZdTRkTTUzLUhlTktYMDBLWjJqWi15ZGpuYlFXUXdoVldJNWl1dzhGUUU4NkJnOTlrWjRCeHVhNXhJS0JzYzRBdG4wUUZHVFRLd2paWVJDZlJrbUtwTnc0c1lBdVJYWUc?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şanlıurfa 2026 hasat fiyatları açıklandı: Biçerdöver ve saman toplama ücretleri belli oldu!",
+   "text": "",
+   "outlet": "Tarımdan Haber",
+   "date": "2026-06-08",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNXVKMW5PSFdhOWZYR25GRTkyQndOcGtMQjRYWDhkampXRk9aM01oUFBtd1Rqckc1U3FlZk85aHQ5NUpETTI5WFBDMnR4SDFhZTljLWFYTUM4RDZTbVB3RFZRNHhFNktJTW9rZnVvR2dUNExmZ2xoVDVnbjlwZWtKWW94QUhRdWlGcUZkbjg2U3lMN3RmaUo2LU5BVWo0U09WQVEzb1FjSTRIN21vNDJFeFNZUG1rNm1jRTBn?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "CHP'li isimden, Bakan Yumaklı'ya 'kırmızı mercimek' sorusu: 'Üretimi neden düşüyor?'",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-01-03",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYVdubFhJaEN1aDUwa3otQ0trVGthaDFXUjNFOHktVm5reUdjMDJNMFk2MGhqanhwdm5IaW9fX0pkbHJueGRTdmxvcHl2REdldi1TSzRQSHhWT3hqQ0lxQktEVmJ0NTVEN0FUSlJlSlp2VFZEcHBvdnhKSHE0bmZRVEtXSTJCSl9zeFR4aUFWUmE4MWZobmxxUG1TUVJCMmN1Z1BiZDlYYXJJcmhESkVlbUhfdktEWHQ0NnVfcTR1bWQ?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "MERCİMEK TARLALARINA HASTALIK UYARISI",
+   "text": "",
+   "outlet": "Batman Gazetesi",
+   "date": "2026-03-24",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTy1ndFlYX0pzUkg3azJjRDU5bndQYmgtcnFlQVVzbUt4SnpWYzU4ZTJoUEIxOUVWWU1mZ0R0WmZpQTg1QkpfLV9PaW9NUndPY1ZuMW9KUTE0Uy1XcU81Ry1vaTRjTVdtQ2QzSUZsT2dSam9VWmE5SGdTRHdnckpUX2tHT0ZKc2FMa29EVFREQ3hzdw?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yozgat'ta yerli tohum yeşil mercimek hasat edildi",
+   "text": "",
+   "outlet": "TRT Haber",
+   "date": "2024-07-22",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLWUyZFlQcV9NcUdtVzdpLTNxYkZtS1d6QkRRTllwd1VPSFJVMWVveXcyRjBmWHpDYTYxQ0V4TGxjNmNjeDNBTTJyZjVYSGdsZlh4SU01cHdUWk4tZ2l0RzZlaEhzSFdVckVIcDdjRUM3NUhfZ3pBVE9fcUFxdjJSOVktUTBOWWpXWjZRMU1WQ3Zoay03VXY3c0U1bUF5MWs?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Burdur'un Gölhisar ilçesinde akşam saatlerinde görüldü! Mercimek büyüklüğünde: 'Çok hızlılar, zarar vermez'",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2025-12-13",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTlF1Zl96TW5HUjdOX25wcVcwbjdhN2szZDlGZHBhN1BWbXAtRFp6WUozUFZqWXg3b2VZcmZTY0Y0U1UxTnVtdzRySUs3NEctVXBKWHZNcDB5b3FfUjB1R01nMk03QmhKR2lRdnRoQUxrMkFRRFVVT3d1OXBJLTloUHpKd2xVemV1VEEtSGdDZlhWQlV2UWRSTE5sQUd1NTF3SmpYZ21OOTNtbGVoY0MtT3JWbGZ5MThFak9lSkNSVnZCNDlKemlTX2xVdUx6RzJBVFJnV2dQLU11OFNMUVE?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "2026’da kırmızı mercimek eken çiftçiye 744 TL/da destek",
+   "text": "",
+   "outlet": "Tarımdan Haber",
+   "date": "2025-12-22",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcktyOTlpN21Nd1dGZTFpVHF4QzZQZ1hhdE5nVHo1VGl3bkZJZVpyNGtCNTF1RlBmRTNqd1Q1Qlk4d0JObEVDRFRQMmFLREVVVTlEYnFoUW1mUHM2WGdsN1Z5N0N0ZjFNdUxPcmFSQ25tV2RxTDVEY0xOTzB4YWUzd0RISk1lREx0ZGxj?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İşten çıkarıldıktan sonra kendini ateşe veren işçi Nuh Mercimek yaşamını yitirdi",
+   "text": "",
+   "outlet": "BirGün Gazetesi",
+   "date": "2025-12-06",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU2xPdDIwTmtWYk1lVm9CU2I2RDlLVmFMTmI1YVFwY0xldzlsTjlsZTdnVGNMc212TVRKXzc3X09tMjJ5TGRsZ1FwYzBOMWxqWEJXU0ktbEtSamV4aXpoV2FXd1F2VERqVlNQUDEzMV9nZV92Q2s5a2xneWo1UlVNeXZHS1pvcV9QTGRraVFqMy04ODB5MlFFQXlEcTc3dTNWSmhONFM0WTM5cUlwYlRrVEczVGpYVUU?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İşten çıkarılan işçi kendini ateşe verdi: Beş çocuk babası Nuh Mercimek yaşamını yitirdi",
+   "text": "",
+   "outlet": "Evrensel",
+   "date": "2025-12-06",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc295dl9qUXlnMnlaYl93NDJLd0FzZE5IYlBEdHdrajBzRVV1Qk5CS3hhazZMazhDRzRVOFZJMGNWSEx2M2J6RmhYQjIzS19XOWxfYkVfUGg4M3AtVlJ0ZXVaei1pQzk2a0VXR0RKUkVZb1FtSjZYc3pkNjRfYW5CLVJkRmp6SUJYdnlGY1lWS0ZXbm5ab3llVE9KVllxSnlCS2RXcGc1STU0alppZXgxRGR4WllLXzc3RTByaTdTRjNTbGM?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "\"Kara şimşek\"in Yozgat'taki ekim alanı genişliyor",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2024-07-04",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRkJRV1RXRUdXYmJjdDcwNUttUDRUbTRCX1FrLXIyYzI2TU53RDB4aGpnZHNSbFpKVGVONE9CcEtYWDhMVXdmQXRmdTVTVklrUkwyQ3Zhb2hzZE1mZGZBRXFfU1ZxeHI4RXRMd0E1bXEzRnVHaUJHaDJKaWdIcTlBQ1daQmhSZ2dmU1NqQXd5Ulg?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "“Mercimek Teyze” Ayşe Baysal’ı hatırlayan var mı?",
+   "text": "",
+   "outlet": "Tarım Dünyası",
+   "date": "2024-02-14",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjVqTThzSHZtM3ZYRjNENFAzSzZpMzY3bDZQZVM5Smt4MWhzcE1teU94ckZ0THFuWW9aYkxJeWZNZk10RGFTZDlnOHJocU1ndWpYLVFhbkxZa1RqN3hQeUhaZGEtQ1laRGlHVkdOVWt3MnVpemYySTR5SHJBd242Uw?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yozgat'ta yeşil mercimek hasadı başladı, çiftçi umduğunu bulamadı",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2024-07-01",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV2VvMDhpWnozUmtkZE04LUJ1dUlXazBfZ3h4a2E3SWFnYnB0dTZnWkZrWExOTUJkOVZuUllqcG82WVladUN2aUktYUhuZU9hX3UzMW1pUm45SlNBZmdWTW1kRHZKWVBQVXNoTTNTbFhSSkwzeTNlUUdwYS01MkdqaEU1bi00RWZOcjE4b3g4NUhZdVM2SDBzTnVTOWY1RGhhTi1BM2JOVQ?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La lenteja de la Armuña, en peligro: la mala cosecha y los bajos precios hunden su rentabilidad",
+   "text": "",
+   "outlet": "SALAMANCArtv AL DÍA",
+   "date": "2026-06-25",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWFpBdkxSM09KOTVxR0w1VGZJRktTM0N5OWNVXzJwT3RYb1pKWU9JQl9XQ2w1U0RZLXE3dENvYVNlcmlMNTMwX29FSzF3TmpqV09TV083UGNEVnFBSGVWb3VONHBtSFpVVGp6MjFRLWMxaW9xdUxYMDREWUx3QkhyQVBqZEM2TndDbmViUFRlQ1VNX2Z3bnc4NlFOTjlaZmsyOGlzNEtPajNMeEFCMEkyWnh5Z0ExVXlUTnoxWEo0SVZjcVpmSXZ2azZTcjN4bElwanJPSnoteldOaTVkR2ktbmFR?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La lenteja busca vencer al Fusarium en tiempo récord",
+   "text": "",
+   "outlet": "Agritotal",
+   "date": "2026-12-04",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMXh4OTFRVjdSRTZHeF9PQWR5eWtGQl9FeFFwMWo0c2pKWGV2cHFIb01FbTROSzBZaURNRVgwTUZnN2R5M2JSVjgxTzQ3eVBHbkNjSTBmVEVuTWdBNU1VOFltSFk5TFRxUjJmR0dXZmwtX1NXWjdZZFUyRks5QUtxYlluU0w2UHFLZGN6WUpSbVJ5bzdK0gGLAUFVX3lxTE5xTFF5dE1BankwOVdyNzlka25XYmkxZ01zellNck5FLTY3NzQ2LXh6TF9VT1RqWmVDQ2cxNy1PZFI3Yi1ickpRTV8tR2o1eXU5WUllX0MybHYzZWhWRGE3OGZ3bnhiZXZlYmlyN1M4Rm1POTItWk1vVVZMZGUtcXdvcGFXUjdxTGhmNkk?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Santa Fe impulsa un proyecto para mejorar la genética de la lenteja y reducir las pérdidas por Fusarium",
+   "text": "",
+   "outlet": "La Capital",
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWXd5REhrWi1VQW14UlFFUzdKSl9rUjU1RldsOWxHUHliSzJBczUtMUJtbV9VSVByX05VSl94UHh6NTFqcVItRHZMUW43ZEM5RVNRUUl0S3BiWU5mOTBxQnJWNXB6LU5HQk1GejlTVmFUVWt4bV9wdVRnemt1elVXYlpScmpmYnhkYk5EQ0VybEFkamhwaXVHT0Yya3RpMmFPYzNBS2dDSThRcXZWWHE4bEhoYksyMDZkME5lRlFNcjlpUmpoLVNvQjR0QzM4dWRMYVF1eTVwS1ZGTWE50gHcAUFVX3lxTFBZd3lESGtaLVVBbXhSUUVTN0pKX2tSNTVGV2w5bEdQeWJLMkFzNS0xQm1tX1VJUHJfTlVKX3hQeHo1MWpxUi1EdkxRbjdkQzlFU1FRSXRLcGJZTmY5MHFCclY1cHotTkdCTUZ6OVNWYVRVa3htX3B1VGd6a3V6VVdiWlJyamZieGRiTkRDRXJsQWRqaHBpdUdPRjJrdGkyYU9jM0FLZ0NJOFFxdlZYcThsSGhiSzIwNmQwTmVGUU1yOWlSamgtU29CNHRDMzh1ZExhUXV5NXBLVkZNYTk?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un argentino come apenas 800 gramos por año y un brasileño 15 kilos: la lenteja va rumbo a una cosecha de hasta 60.000 toneladas",
+   "text": "",
+   "outlet": "Agrofy News",
+   "date": "2026-11-20",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYjNwSWZacDNfTWItb2FwMGF6TUNUVlU2WV91R3pmN0d3UXB2aFdOdXZiUzRSZzNBLWk5MUhHai1XdG10UUhPSzl3S1dOWXFlV0tiQjBqakZMWi0zUWZyeld3WEh4UTRaNEhFSEdRS3VzeEhEY1lGajlGRFo1NUdUWTBwakdaWS0xdTV2SE9fVlZES3RmR3pIOHd0NmpTNHk4bEFubHN4bHVJM0tmal8tSWIzLU5RbmtPMWlSZld3ZzU1ZmhaVFh6T3QxSTNVWWE5aW5JcQ?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Detección de Sitona en Leguminosas y Gusano Verde y Apión en Alfalfas: Recomendaciones para Agricultores",
+   "text": "",
+   "outlet": "agronewscastillayleon.com",
+   "date": "2026-04-10",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0a29jYlZVQXdiV0E3UENGWndqVmxUbkVuVlAxMkgxbFI0N3poZEwtNXNUY2JiMlptY3lzSGN4a3RwbVVpMHJ4VnVIRDlmYlJkREJBU1FkRFd3Q0hOaGJmVkVNUGdlYlBzYlRQMC1BRm9VNkk?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Salamanca registra la peor cosecha de garbanzos de la última década en la provincia",
+   "text": "",
+   "outlet": "SALAMANCArtv AL DÍA",
+   "date": "2026-08-13",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMXFrS05lN2FSekNOU3I2QUNvY1pRYmJtYW1PTW5mby1KLWhoM2J1MGR2VjBLWDZaOFhzaDNRTWs2dkZuWVJiV1BnR0NRUEV6MUtDQ3oyUUY1MHFMZ0ZaOUlfOHdGWjlPa1JvTjFlcV91NkxtZHJ6MjA5eE5Ec25zeVVYSXJValdBTHNWazQyUlB2dERCRkMyNWNfaUxZWlhzZUltZ2pwYUo2Z0otVFRLTkotaU9leFNJb0RqZWg0QmVBTW9iYnFUc1phOEl2X2l2NmVndg?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los agricultores apuestan por aumentar cerca de un 10 % el cultivo de lenteja de la Armuña",
+   "text": "",
+   "outlet": "La Gaceta de Salamanca",
+   "date": "2025-01-10",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdm9MaER5SmlhX2FsYVB5czdaSHRQU2lETkRsOEV1NTFyam1kSldQeWhLTVk4NWtxZkI5clFzV2JqRUYwRkR6dkdDNndPeUlSekZfSDRSVExsaThJQVJXbG5RLUotSGRXWDhEMnlVaGJOQXFKRFh4bldWZVZZWUJZakxrdGlEWmJwa2ROTW1ndTU1QlRCSG5yOXlzQS1fNGl4cG1Vd2t6QVhCMnplZjZCUXAybUduYmpfRnMtOU4zSGPSAcYBQVVfeXFMT2o0cEtxQnJEd1hpbkN1VkFxeVBHaFEyYlFVVGlzaTFDbVhqS2pGOU1tX0JnQTVzb0NlOWk3TEltS1N2MWUzYnM3OTRFRWc0ZnJrQ3ZhczhXNjBfQ2lkS2k4Ym95S0VfNmtNYlpmczh1ZTdfWENyc3M0cjRDRXRIU3A1TENkWDRFNEJUTlkwbElkSEdGVldCVHB2WEg2WnBIQ0RGWFJ6aGpVbEdGZWlDaWwyYXFWb280NWZGZERGSEMzWGNJZVRn?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Nueva herramienta para el control de gorgojos en leguminosas",
+   "text": "",
+   "outlet": "eComercio Agrario",
+   "date": "2025-04-30",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTUVSVkhUbWV6MzYtellXZ2pmOGh5c2FlS0JQelpMdzF4Q2lWUWZySGQwVGdHb0FKeFNVVnA3aEZpMjFCd0FobEtKQi1YTjU3UnhiUzFnNUo0RVNnUkJlNXJYdk5EM2JRWFdNdUQ4cnpEWERZcnhnTnhSYmZ4RmhxU2dOWFNKbU5BbVBKM21FeF9XSXVY?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Una científica de Puerto Real que estudia la lenteja, entre los 24 seleccionados de toda España en un concurso",
+   "text": "",
+   "outlet": "lavozdelsur.es",
+   "date": "2025-05-16",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNblVXSUlnRG94Tm5ZS3hhRV9WRXJFbjJ3U0lOWTlZZm5rb0hQeWlVVWIxaUJ5MEtPWVhmeTRVckg3VU4tTVFlM2UzbnNuemxqMEM2MU90LWhmSjg5dFAyNE9qV1pRbUVhWFZpaG9hdDJBMmE5VWRWWUstbzJPdzF5cExJbFZic2twRFc5eU13RC1FNzNSTVRFRGNDYWRrYmtOMjRlWnh6ZXZRdU5yYThJem5fNjkyZWNqdmZKY1pPMkVacm1DZFhRd3ZlOUtmUVhRZ3lpWEJtTlpBb2N1?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "¡Sequía le pega duro a la soya en Campeche!",
+   "text": "",
+   "outlet": "La Chispa",
+   "date": "2026-11-15",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PXzNqZ1I4U3MyTU1YOGpHSW1qZ0J6aGlibkdLdVN6dDVBWmVpNGdJYkE1c0VtaVMzNERLZkRkekhtUklWbWZhNGVWc2VzWXlOQjBDLWkwRTNneDltWDFrQ3JMaldnRWZWZ2FtQWYyMA?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Australia’s red lentil competition to be fierce",
+   "text": "",
+   "outlet": "The Western Producer",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUGQxOUFYNS1HeHdaQ2pISWpNcnhSWGhFemlXOUZTTUo1Z2F4TkJSWkR3a2haaThtNkducXVzVC1sdWZIeEc2aHJra3Bnbk1TdHZxVmZMaEJ5WUFHZ0lTNWtRZXBDWldFVVBzVHdmMEJUSzlWTUtqMlJ2MUFIcS1TdXYySFlxSTQ?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Domestic flour mills drive wheat to $433",
+   "text": "",
+   "outlet": "The Weekly Times",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSEZvemtrZV9CN3ZmREhaTnpmN3JYQzdCcm5MZ2huemZSaWVwanNZTUFPMWFCNkl3VnBzQ1hUSkNtVzBPSEVtQjY4WWRtSEtuMGZzQ3FaVWNNNDJPbVJmT1ZkVGM2Zm9ETjhBLVF1NzR1TEtFazdUYzBIU0NuQk9HTFRCamVYNm1mRXJTMGFwcnpfZzZ2NktSZkFqbGc2ZS1hX0taTHE4Nm51amRBUGdpaHduX053cXRDVjdNQVJWaGRDOHZXVXczX21LaFgxa3NsSDBIUVBGbUhCUlE?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Canadian Lentil Price Outlook – Red Firm, Greens Subdued as Harvest Lags",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-09-13",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbEhhcUVNLWVldFJ5eEkxdXdBY2sxcXVHQmNjUHFydUJCOUdKNEZ1R3FFb2Exdmpqdk5tMzdiUTlYOG8tM1J4S3UxMXVDUERlbmJVTlhubVFwU3pVaGF0ekE0ZzdBZEtXS2dMNFFkSnZNbGF0dWlRb0p5Z18wVVhhTXVsTDF6OEM3WnVmd3ZvNGZsaUdPOWNqNA?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Why Canada needs a trade agreement with India",
+   "text": "",
+   "outlet": "Policy Options",
+   "date": "2026-12-04",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QTzlzUVF1QTExbG9hQWIzckxzX0dqTTJ6T1BpYjZtX1Y4UlZCX1ZRZlJXVDRCVDM4b2Q1bTVBeXlJb2NCQVNTdGhiNDBpR2pnMzE1ZlJTakRuTDhNVGZ6b2lTck9GOWtuSmhkZ1hLUQ?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Pea and lentil harvest in Canada could fall by nearly 30%",
+   "text": "",
+   "outlet": "УкрАгроКонсалт",
+   "date": "2026-06-08",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMldWcEkwekFVQnJIRlphRHpyYk5TMThuMWRZclVJU2djbjJpNG84XzIwU25HNEt6aFNkeGhDNzdLakZwRjljN3BDV3l5alpuMzYwUjRqd3dwVnVDd04yMTY4YnN3bFkyUXF5V3lnTjNNRFpRenJHT2htOWg4ME1hbXpWVXA3eHk3YW8tNDhGOVJPMDhITVBZ?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mercimek Hasadında Kullanılan Hasat-Harman Yöntemlerinin Yakıt Tüketimi, Ürün Kayıpları ve Kapasitelerine Olan Etkileri",
+   "text": "Bu çalışma, Diyarbakır ili Dicle İlçesinde 3 farklı geometrik şekillere sahip ve 3 farklı üreticiye ait Fırat 87 kırmızı mercimek çeşidinin ekili olduğu tarlalarda mercimek hasat sezonunda 24-31 Mayıs 2022 tarihlerinde gerçekleştirilmiştir. Çalışmada, üreticiler tarafından yaygın olarak tercih edilen farklı makine tipiyle hasat ve traktörle çekilen harman yöntemleri kullanılmıştır. Çalışmada da arazi şekilleri ve kullanılan makinalara göre dökülme kayıpları, birim alan başına tüketilen yakıt tüketimi miktarı ve makina tarla kapasiteleri incelenmiştir. Sonuçlara göre, dane kayıp oranı % 7.9-8.69 arasında değişmiştir. Ortalama yakıt tüketimleri tarla şekli ve kullanılan makina yöntemlerinde farklılıklar olmuştur. Yakıt tüketimi değerleri 0.975 l da-1 ile 1.175 l da-1 arasında değişmiştir. Üretim alanı büyük olan tarlada ortalama yakıt tüketimi diğer tarlalara göre daha düşük bulunmuştur. H",
+   "outlet": "DOAJ (DOAJ: Directory of Open Access Journals)",
+   "date": "2023",
+   "url": "https://doi.org/10.5281/zenodo.8361916",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Diyarbakır ili mercimek üretim alanlarında sorun olan yabancı ot türlerinin araştırılması",
+   "text": "Dicle Universitesi Bilimsel Arastirma Projeleri Koordinatorlugu (DUBAP) tarafindan ekonomik olarak desteklenmistir.",
+   "outlet": "",
+   "date": "2018",
+   "url": "https://openalex.org/W3210154451",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Siirt İli Mercimek (Lens culinaris medic.) Ekim Alanlarında Sorun Oluşturan Yabancı Ot Türlerinin Yoğunluk ve Rastlanma Sıklıklarının Belirlenmesi",
+   "text": "Mercimek (Lens culinaris Medic.) insanlar için bitkisel protein, hayvanlar için yem, toprak için ise önemli bir azot kaynağıdır. Yabancı otlar mercimek tarımını sınırlandıran unsurların başında gelmektedir. Bu çalışmada, Siirt ili mercimek ekili alanlarda, 2018 yılı vejetasyon döneminde sürvey çalışmaları gerçekleştirilmiştir. Araştırma alanını temsil edecek şekilde rastgele toplam 40 mercimek tarlasında örnekleme yapılmıştır. Her örnekleme noktasında yabancı otların tür, rastlanma sıklığı ve yoğunlukları belirlenmiştir. Sürvey sonucunda 2’si parazit, 3’ü monocotyledoneae (tek çenekli), 24’ü de dicotyledoneae (çift çenekli) olmak üzere toplam 29 familyaya ait 101 yabancı ot türü tespit edilmiştir. İncelenen tarlalarda rastlanma sıklığına göre en yaygın türlerin; Sinapis arvensis L. (%97.5), Vicia sativa L. (%75), Papaver rhoeas L. (%75), Avena sterilis subsp. ludoviciana (%72.5), Vaccari",
+   "outlet": "Kahramanmaraş Sütçü İmam Üniversitesi Tarım ve Doğa Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.18016/ksutarimdoga.vi.550728",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mercimek Piyasası ve Türkiye’nin Karşılaştırmalı Üstünlüğü",
+   "text": "Bu çalışmada 2000-2021 yılları arasında dünyada ve Türkiye’de mercimek piyasası ve karşılaştırılmalı üstünlüğüincelenip, Türkiye’nin rekabet durumu ortaya konmak istenmiştir. Bu amaçla karşılaştırmalı üstünlükhesaplanması için Balassa ve Vollrath indeksleri kullanılmıştır. Dünya mercimek piyasasında Kanada, Hindistanve Avustralya önemli üretici ülkelerdir. Kanada ve Avustralya ürettiği mercimeğin çoğunu ihraç etmekte, Hindistanise önemli bir üretici olmasına rağmen ithalatçı ülke konumundadır. Türkiye ise 1990’lı yıllarda dünya mercimekpiyasasında neredeyse hâkim konumda iken 2000’li yıllarda bu rolünü kaybetmiştir. Türkiye, dünyada mercimeküretiminde 4. Sırada yer almasına karşın en çok ithalat yapan 2. ülke konumundadır. Türkiye’deki ve dünyadakiüretici fiyatları arasındaki makas Türkiye aleyhinde açılmaktadır. Bu durumun devam etmesi üreticileri mercimeküretiminden uzaklaştıracaktır. ",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W4400162952",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’de mercimek piyasasının ekonomik analizi ve pazarlama marjları",
+   "text": "ÖZET Bu çalışmada Türkiye'de yeşil ve kırmızı mercimeğin üretici-tüketici fiyatları ve pazarlama yapısı incelenmiştir.2003-2017 yılları arasında üretim-tüketim, dış ticaret, fiyat dalgalanmaları ve pazarlaması üzerinde durulmuştur. Türkiye'de ekim alanları ve üretim miktarında düşüş olmasına karşılık verimde artış olduğu tespit edilmiştir. İthalatta yıllara göre artış, ihracatta ise azılış olmuştur. Yeşil ve kırmızı mercimeğin cari ve reel fiyatlara göre pazarlama marjları hesaplanmış, aracılar eline geçen oranın yükseldiği gözlemlenmiştir. Cari fiyatlara göre üretici ve tüketici zincirleme indeksleri hesaplanarak yıllık enflasyon oranları ile karşılaştırılmıştır. Mercimek üretici fiyatlarının çoğu yılda enflasyon oranının altında kaldığı tespit edilmiştir. Kırmızı mercimek ile ilgili arz ve talep modelleri tahmin edilmiş ve istatistiki olarak yorumlanmıştır. Sonuçta kırmızı mercimek üre",
+   "outlet": "ANADOLU JOURNAL OF AGRICULTURAL SCIENCES",
+   "date": "2019",
+   "url": "https://doi.org/10.7161/omuanajas.522390",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mardin İlinde Çiftçilerin Mercimek Üretim Kararına Etki Eden Faktörler",
+   "text": "Mardin ilinde kırmızı mercimek üreticilerinin üretim kararına etki eden faktörleri ve üretim memnuniyetini belirlemek amacıyla yapılan bu çalışma, çiftçilerin mercimek üretim kararını etkileyen faktörlerin incelenmesi neticesinde hem işletmeler hem de gelecekte yapılacak akademik çalışmalar için öneriler sunmayı amaçlamaktadır. Bu amaçlarla, oransal örnek hacmi kullanılarak hesaplanan 186 üreticiyle yüz yüze anket çalışması yapılmıştır. Veriler tanımlayıcı analizler ve yapısal eşitlik modeli (YEM) kullanılarak analiz edilmiştir. Elde edilen sonuçlar neticesinde üreticilerin yaş ortalaması 43.2, ortalama hane halkı sayısının 5.7 olduğu ve %46.8’inin lise mezunu olduğu belirlenmiştir. Mercimek üretilen arazilerin ortalama büyüklüğü 51.4 dekar olarak tespit edilmiştir. YEM analizi neticesinde mercimek üretim kararına sadece finansal faktörler gizil değişkeni etki etmiş olup söz konusu değiş",
+   "outlet": "Çukurova Üniversitesi Ziraat Fakültesi dergisi/Çukurova tarım ve gıda bilimleri dergisi :/Çukurova tarım ve gıda bilimleri dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.36846/cjafs.2025.183",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çeşitli Islatma ve Haşlama İşlemlerinin Kuru Baklagillerin Çinko, Demir ve Kalsiyum Değerlerine Etkisi-I: Islatma İşlemleri Sırasında Oluşan Mineral Kayıpları",
+   "text": "Bu araştırma, çeşitli kurubaklagillerde ıslatma suyuna geçen çinko, demir ve kalsiyum miktarlarını saptamak amacı ile planlanmış ve yürütülmüştür. Araştırma sonuçları, incelenen kurubaklagiller arasında en yüksek çinko içereni yeşil mercimek, en yüksek demir içerenin barbunya, en yüksek kalsiyum içerenin ise dermason fasulye olduğunu göstermektedir. Islatma işlemleri sırasında kurubaklagillerin çinko, demir ve kalsiyum içeriklerinde çeşitli düzeylerde kayıplar oluşmaktadır. Bu kayıplar, minerallerin ıslatma suyuna geçişi ile meydana gelmektedir. Ancak ıslatma işlemleri sonucunda oluşan kayıplar önemsenecek düzeyde bulunmamıştır.",
+   "outlet": "GIDA / THE JOURNAL OF FOOD",
+   "date": "2015",
+   "url": "https://openalex.org/W4300448715",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yozgat İlinde Yetiştirilen Bazı Tarla Ürünlerinin Maliyet Analizi",
+   "text": "Bu çalışmada Yozgat ilinde bazı tarla ürünlerinin (buğday, şeker pancarı, arpa, yeşil mercimek ve nohut) üretim maliyetleri hesaplanmış ve karlılık durumları analiz edilmiştir. Tabakalı Tesadüfi Örnekleme Yöntemi kullanılarak belirlenen 137 bitkisel üretim yapan işletmeden yüz yüze görüşme yoluyla veri toplanarak analiz edilmiştir. Elde edilen bulgulara göre, incelenen ürünlerde en yüksek üretim masrafına sahip üretim dalının şeker pancarı (2 941.40 TL da-1) olduğu görülmektedir. Bununla birlikte en fazla gayri safi üretim değerine sahip üretim dalı yine şeker pancarıdır (3 176.37 TL da-1). Bu beş üretim dalının dekara kârlılıkları karşılaştırıldığında dekara en fazla getirisi olan üretim dalının şeker pancarı (237.44 TL da-1) ve bunu sırasıyla yeşil mercimek (146.83 TL da-1), buğday (80.21 TL da-1) nohut (74.42 TL da-1) ve arpa (47.89 TL da-1) üretim dallarının takip ettiği görülmektedi",
+   "outlet": "Gaziosmanpaşa Bilimsel Araştırma Dergisi",
+   "date": "2022",
+   "url": "https://openalex.org/W4385621085",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çiftçilerin destekleme düzeyine bağlı mercimek yetiştirme istekliliği: çankırı ili kurşunlu ilçesi örneği",
+   "text": "Mercimek, içerdiği protein oranının yüksek olması sebebiyle insan beslenmesinde oldukça önemlidir. Nadas alanlarının geniş olduğu, kuraklığın belirgin olarak yaşandığı bölgelerde münavebeye girerek, nadas alanlarının daraltılmasına, üretici refahının artmasına ve ülke ekonomisine katkı sağlamaktadır. Bu çalışmanın amacı, üreticilerin mercimek yetiştirme istekliliğini ortaya koymaktır. Ayrıca çalışmada mercimek yetiştirmek istemeyen üreticilerin ne kadarlık bir destek tutarıyla mercimek yetiştirmeyi tercih edebilecekleri belirlenmiştir. Araştırmanın birincil verileri, Çankırı ili Kurşunlu ilçesindeki tarım işletmeleri arasından tabakalı tesadüfi örnekleme yöntemine göre belirlenen 105 örnek işletme ile yapılan yüz yüze anketlerden elde edilmiştir. Mercimek yetiştirmek istekliliği probit model, yetiştirmek için talep edilen destek tutarı ise tobit model yardımıyla belirlenmiştir. Araştırma",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7241866448",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Koruyucu toprak işleme yöntemlerinin uygulandığı buğday-mercimek münavebesinde farklı ilaçlama tekniklerinin etkinliğinin belirlenmesi",
+   "text": "Bu çalışma, erken ve geç ekim zamanlarında (sonbahar yağışları öncesi ve sonrası), buğday sonrası ekilen kırmızı mercimek bitkisinin ekiminde uygulanan azaltılmış toprak işleme, doğrudan ekim ve geleneksel toprak işlemede kullanılan farklı ilaçlama yöntemlerinin yabancı ot gelişimi ve ilaç kullanım etkinliğinin belirlenmesi amacıyla yapılmıştır. Diyarbakır ilinde, 2010-2013 yılları arasında, 3 yetiştirme sezonu süresince, tesadüf bloklarında şerit parseller deneme desenine göre yürütülmüştür. Erken ve geç ekim zamanları için ayrı ayrı iki deneme kurulmuştur. Deneme, toprak işleme yöntemlerinin ilk uygulama yılındaki etkisini görmek amacıyla çakılı olmayıp, her yıl farklı bir buğday anızı üzerinde kurulmuştur. Araştırmada verim, yabancı ot yaş ağırlığı, yabancı ot kuru ağırlığı ve ilaç kullanım etkinliği parametreleri incelenmiştir. Çalışma sonucunda, buğday hasadı sonrası yetiştirilen kı",
+   "outlet": "Harran Tarım ve Gıda Bilimleri Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.29050/harranziraat.696078",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yozgat ilinde yetiştirilen önemli tarla bitkilerinin üretimi ve karşılaştırmalı maliyet, gelir ve kâr analizi",
+   "text": "Amaç: Bu çalışmanın amacı, Yozgat ilinde yetiştirilen önemli tarla bitkilerinin üretim ve verim durumları ile, masraf, maliyet, gelir ve kâr analizinin yapılarak, Türkiye ortalaması ve diğer araştırma sonuçları ile karşılaştırmaktır. Tasarım/Metodoloji /Yaklaşım: Çalışmada, incelenen tarla bitkilerinin yetiştirildiği Yozgat ili Merkez ilçesi incelenmiştir. Çalışmanın ana materyalini, hem birincil veriler ve hem de ikincil veriler oluşturmuştur. Birincil veriler, Yozgat ili Merkez ilçesinde üreticilerle yüz yüze görüşmeler sonucu doldurulan “Ürün Maliyet Çizelgesi”nden oluşmaktadır. Ürün Maliyet Çizelgesi İl Tarım ve Orman Müdürlüğünden temin edilmiş olup, 2023 yılına ait verileri kapsamaktadır. İkincil veriler ise, Türkiye İstatistik Kurumundan elde edilen “Bitkisel Üretim İstatistikleri”, “Tarım Ürünleri Fiyat İstatistikleri” ve “Tarımsal Girdi Fiyat Endeksi”nden oluşmaktadır. Çalışmada",
+   "outlet": "Tarım Ekonomisi Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.24181/tarekoder.1640889",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Arbusküler Mikorhizal Funguslar (AMF), Trichoderma harzianum ve Rizobakteriler (PGPR)'in Domates (Solanum lycopersicum L.)'in Gelişimi ve Domateste Sorun Olan Mavi Çiçekli Canavar Otu [Phelipanche ramosa (L.) Pomel] Mücadelesi Üzerine Etkileri",
+   "text": "Solanaceae familyası içerisinde bulunan domates (Solanum lycopersicum L.) dünyada en çok üretilen sebzelerden biridir. Domatesin de konukçusu olduğu mavi çiçekli canavar otu [Phelipanche ramosa (L.) Pomel; Syn: Orobanche ramosa L.] patates, patlıcan, mercimek, tütün ve ayçiçeği gibi birçok önemli kültür bitkisini parazitlemekte ve ciddi verim kayıplarına neden olmaktadır. Şu ana kadar etkili bir mücadele yöntemi bulunmayan canavar otları sadece konukçusu olduğu bitkilerin köklerinden salınan kimyasalların etkisiyle çimlenmekte ve yaşamını devam ettirmek için gerekli su ve besin maddelerini konukçusu olduğu bitkilerden temin etmektedir. Çalışmada bitkisel materyal olarak Rio Grande standart domates çeşidi kullanılmıştır. Domateste iki farklı mikorhiza (AMF) türü [Funneliformis mosseae ve Endo Roots Soluble (ERS)], Trichoderma harzianum T22, iki farklı bitki gelişimini teşvik eden rizobakt",
+   "outlet": "Van Yüzüncü Yıl University Academic Data Management System",
+   "date": "2023",
+   "url": "https://openalex.org/W7132775667",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’de Yemeklik Baklagillerin Gelecek Eğilimlerinin Belirlenmesi",
+   "text": "Bu çalışmanın amacı Türkiye’de yemeklik baklagillerin mevcut durumunu ortaya koymak, Türkiye’de en çok yetiştirilen yemeklik baklagillerden nohut, mercimek ve kuru fasulye piyasaları için gelecek öngörülerinde bulunmaktır. Gelecek öngörüleri zaman serisi analizlerinden Çiftli Üssel Düzeltme Yöntemi ile yapılmıştır. Kullanılan zaman serileri FAO ve TÜİK istatistiklerinden elde edilmiştir. Bu bağlamda nohut, kırmızı mercimek ve kuru fasulye piyasalarına ait ekim alanı, üretim miktarı, verim değerleri, tüketim miktarı, ithalat ve ihracat miktarları, üretici fiyatları değişkenleri ile arz-talep dengesi için beş yıllık gelecek öngörüleri oluşturulmuştur. Araştırma bulgularına göre gelecek beş yıllık süreçte (2017-2021) Türkiye’de nohut, kırmızı mercimek ve kuru fasulye ürünlerine ait ekim alanlarının, üretim miktarının ve buna bağlı olarak ihracatın azalacağı, tüketim miktarının, ithalatın ve",
+   "outlet": "Tarım Ekonomisi Araştırmaları Dergisi",
+   "date": "2017",
+   "url": "https://openalex.org/W2795158405",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Determination of weed seeds in lentil crop in Diyarbakir province",
+   "text": "Çalışma Diyarbakır ilinde mercimeğe karışan yabancı ot tohumlarını ve üreticilerin mercimek tarımında yabancı ot yönetimine yaklaşımını belirlemek amacıyla 2019 yılında yürütülmüştür. Bu amaçla Diyarbakır iline bağlı Merkez (Kayapınar, Sur, Yenişehir, Bağlar) ve Ergani, Bismil, Silvan, Kocaköy, Hazro, Eğil, Çermik, Hani, Dicle, Çınar olmak üzere toplam 14 ilçede 150 tarım işletmesinden hasat sonrası depolanmış mercimek ürününden 1 kg'lık numuneler alınmıştır. Örnekleme yapılan işletme sahiplerinin 69'u ile yüz yüze 38 sorudan oluşan anket çalışması gerçekleştirilmiştir. Çalışma sonucunda, Diyarbakır ilinde mercimek ürününe 12 familyaya dahil 27 cinsine ait 29 yabancı ot türüne ait tohumların karıştığı belirlenmiştir. Rastlama sıklıklarına göre çok yaygın (ÇY) olan türler sırasıyla Boynuzlu yoğurt otu (Galium tricornotum Dandy) (%98.00), Tarla düğün çiçeği (Ranunculus arvensis L.) (%92.66",
+   "outlet": "Malatya Turgut Özal University Institutional Repository",
+   "date": "2022",
+   "url": "https://openalex.org/W7216843704",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Buğday, Maş Fasulyesi ve Yeşil Mercimeğin Çimlendirme Öncesi Bitki Hidrosolleri ile Dekontaminasyonu",
+   "text": "Bu çalışmada Salmonella enterica subsp. enterica serovar Typhimurium ve Staphylococcus aureus ile 105 – 106 kob/g düzeyinde kontamine edilmiş buğday, maş fasulyesi ve yeşil mercimek farklı zamanlarda (0.dk., 20.dk., 40.dk., 60.dk.) kekik, defneyaprağı ve zahter bitkilerinin hidrosolleri çimlendirme öncesinde yıkanmıştır. Kontrol örneği steril musluk suyu ile yıkanmıştır. S. Typhimurium, kekik hidrosolü ile yıkanmış maş fasulyesinden 20. dakikadan itibaren, yine kekik ile yıkanmış buğday ve yeşil mercimekten ise 60. dakikadan itibaren tamamen elimine edilmiştir (P ˂ 0,05). Diğer yandan Staphylococcus aureus popülasyonu ise kekik hidrosolü ile yıkanmış maş fasulyesi dışındaki tohumların hiçbirinde tamamen elimine edilememiş, fakat önemli düzeyde azalmalar (P˂0,05) tespit edilmiştir. Buğday ve maş fasulyesi tohumlarının hidrosolde 60 dk. süreyle bekletildikten sonra çimlenebilirliği yaklaşı",
+   "outlet": "Yildiz Technical University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7239466759",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tarımsal Destekleme Politikalarının Verimlilik ve Rekabet Gücü Üzerindeki Etkisinin İncelenmesi",
+   "text": "Sanayinin gelişmesiyle geri planda kalan tarım sektöründe, 1929 yılında yaşanan ekonomik krizin talebini düşürmesi sonucu üretici gelirlerinde yaşanan azalmaların gıda arzını sıkıntıya sokması, gıda arzını güvence altına alma sorununu ortaya çıkarmıştır. Yaşanılan bu durum, tarımda koruyucu politikaların ortaya çıkmasına neden olmuş ve ülkeler tarıma destek vermeye başlamıştır. Tarım sektörünün korunması ve yüksek desteklerin verilmesi, akabinde gelişen tarım teknolojilerinin verimlilik artırıcı etkisiyle, desteklenen ürünlerde arz fazlası sorunu yaşanmaya başlanmıştır. 1980'li yıllarda, ülkelerin arz fazlası yaşanan ürünlerin üretimini kontrol altına alma ve ihraç etme politikaları döneme hâkim olmuş ve gelişmiş ülkeler arasında sübvansiyon savaşları başlatmıştır. Tarımsal desteklerin kamu bütçesi üzerinde yarattığı baskının azaltılması ve arz fazlasının önüne geçmesi amacıyla 1986 yılı",
+   "outlet": "Dspace Repository (Marmara Üniversitesi)",
+   "date": "2024",
+   "url": "https://openalex.org/W7132416131",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "DETERMINATION OF POST-HARVEST FUNGAL FLORA IN THE CULTIVATION AREAS OF LENTIL (Lens culinaris Medik.) IN ADIYAMAN PROVINCE",
+   "text": "Artan dünya nüfusu ile gıdaya erişilebilirlik ile birlikte gıda güvenliğini sağlayabilmek başlı başına sorun haline gelmiştir. % 75 karbonhidrat, % 21 protein ve % 4 yağ içeriği ile yüksek enerjili thiamin, demir, fosfor, bakır ve Vitamin C bakımından zengin yemeklik baklagillerden biri olan mercimek yetiştiriciliğinde üretim ve verimi sınırlayan bazı fungal hastalık etmenleri bulunmaktadır. Hasat sonrası depolama koşullarında görülen bu fungal floranın tespit edilebilmesi amacıyla Adıyaman ili Merkez, Besni ve Kâhta ilçelerinde açık yığın şeklinde depolanan mercimeklerden 2022 yılı 5 ve 2024 yılı 6 adet olmak üzere toplamda 11 farklı mercimek tohum örnekleri incelenmiştir. Bu tohumlardan Blotter ve PDA yöntemi kullanılarak fungal izolasyonlar ile birlikte morfolojik ve mikroskobik tekniklerle tanımlamalar yapılmıştır. Çalışma sonunda Blotter ile yapılan fungal flora içeriğinde %14’ü bul",
+   "outlet": "DergiPark",
+   "date": "2025",
+   "url": "https://openalex.org/W7167176862",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Eskişehir İlinde Yetiştirilen Yağlı Tohum Bitkilerinin Üretim Girdi ve Maliyetlerinin Belirlenmesi",
+   "text": "Bu proje Eskişehir Toprak ve Su Kaynakları Araştırma Enstitüsü Müdürlüğü ve Eskişehir Ziraat Odası İşbirliği ile 2008-2010 yılları arasında uygulanmıştır. Bu projenin amacı, Eskişehir ilinde yetiştirilen arpa, buğday, şeker pancarı, mısır, yeşil mercimek, nohut, domates, kuru fasulye, haşhaş, kozla, kuru soğan, ayçiçeği ve aspir olmak üzere 13 ürün ait üretim girdi maliyetlerinin belirlenmesidir. Bu bildiride sadece “Yağlı Tohum Bitkilerine” ait sonuçlar verilecektir. Çalışma sonucunda Eskişehir koşullarında yağlı tohum bitkileri için üç yılın ortalaması olarak maliyet; en yüksek haşhaşta en düşük ise kozla da gerçekleşmiştir.",
+   "outlet": "International Journal of Agricultural and Natural Sciences",
+   "date": "2019",
+   "url": "https://openalex.org/W7215430723",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bazı Alternatif Yem Kaynaklarının Hayvan Beslemede Kullanım Olanakları",
+   "text": "Hayvancılık endüstrisinde işletme maliyetinin %60-80'ini oluşturan yem giderleri maliyet ve sürdürülebilir üretim bakımından önemlidir. Son yıllarda özellikle hayvan beslemede yaygın olarak kullanılan mısır, soya ve diğer yem hammaddelerinin fiyat artış̧eğilimi göstermesi nedeniyle alternatif yem kaynaklarına olan ilgi giderek artmaktadır. Gelecekte yem hammadde stoklarının yetersizliği ve fiyatlarının yükselmesi beklenen bir durumdur. Bu nedenle hayvan beslemede alternatif yem kaynakları olarak kullanılabilecek hammaddelerin incelenmesi gerekmektedir. Alternatif yem kaynakları arasında ülkemizde faaliyet gösteren çeşitli gıda ve tarım firmalarından yan ürünler olarak elde edilen fındık küspesi, fıstık küspesi, bisküvi-gofret kırığı, yüksek proteinli kurutulmuş çözünürlü damıtık tahıl (DDGS), kuru maya, pirinç kepeği, zeytin küspesi, mısır özü küspesi, keten tohumu küspesi, mercimek kırı",
+   "outlet": "International Students Science Congress (ISSC)",
+   "date": "2023",
+   "url": "https://doi.org/10.52460/issc.2023.010",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’de Bakliyat Üretimi Üzerine Tarımsal Planlama İçin Bir Matematiksel Model Önerisi",
+   "text": "Üretim planlaması, üretim kaynaklarının ekonomik kullanımı ile verimliliği artırır. Tarımsal ürünlerin üretim miktarları ekim alanlarına göre belirlenmekte ve tarımsal planlama ile üretim verimliliği öngörülebilmektedir. Buradaki problem ekonomik olarak karlı ve ülke ihtiyacını en yüksek düzeyde karşılayan yıllık tarımsal üretim planını rasyonel olarak yapmaktır. Bu çalışmada, Türkiye’de bakliyat üretimi üzerine bir tarımsal planlama yapmak amacıyla doğrusal programlama modeli geliştirilmiştir. Model ile Kuru fasulye, Nohut, Mercimek ürünlerinin 2019 yılına ait üretim ve maliyet verileri kullanılarak ulusal ölçekte verimlilik ve iktisadilik analizleri gerçekleştirilmiştir. Analizler neticesinde, bakliyat üretimi için ayrılan tarım alanlarının %6.14 artırılarak ile 1.24 oranında bir iktisadilik ile ülke ihtiyaçlarının %100 yeterlilik düzeyinde karşılanacağı sonucuna varılmıştır. Önümüzdek",
+   "outlet": "Iğdır Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+   "date": "2023",
+   "url": "https://doi.org/10.21597/jist.1148981",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Modelatge matemàtic del creixement de la llentilla d'aigua en aiguamolls artificials destinats a la renaturalització d'aigües residuals urbanes depurades",
+   "text": "[ES]Los humedales construidos de flujo superficial (FWS CW) son una alternativa natural y de bajo coste para la mejora de la calidad del agua. Sin embargo, en unidades destinadas a desinfección por radiación solar, la colonización por lenteja de agua (Lemna spp.) puede comprometer el proceso al sombrear la lámina de agua y reducir la fotoinactivación de patógenos (por ejemplo, E. coli). Este trabajo desarrolla y evalúa un modelo mecanicista del crecimiento de Lemna acoplado a condiciones ambientales reales, con el fin de (i) comprender su dinámica en un humedal mediterráneo de desinfección y (ii) aportar criterios de operación para mantener la capacidad desinfectante. El caso de estudio es un FWS CW alimentado por el efluente de un humedal de flujo subsuperficial (VSSF CW) ubicado en clima mediterráneo. Se recopilaron datos experimentales entre octubre de 2022 y febrero de 2024: temperat",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2025",
+   "url": "https://openalex.org/W7149217487",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Utilization of urea by lactating ewes and growing lambs",
+   "text": "Ha sido estudiado el contenido en energía digestible y metabolizable de las principales semillas de leguminosas que, en España, se destinan a la alimentación de los rumiantes: Algarrobas (Vicia monanthos, L); Veza (Vicia sativa, L.); Almortas (Lathyrus sativus, L.) Haba caballar (Viciafaba, L. var equina); Yeros (Vicia ervilia, L.); Lentejas (Lens esculenta, Moench); Guisantes forrajeros (Pisum arvense, L): Alholvas (Trigonellafoenum graecum, L.). El contenido en energía digestible y metabolizable fue determinado por el método de diferencia, utilizándose pulpa de remolacha desecada como alimento base y estando las raciones experimentales integradas por un 50 % de pulpa de remolacha y un 50% de una de las semillas de leguminosas. Como animales experimentales se utilizaron corderos machos castrados, de raza Churra, de 12-18 meses y de unos 40 kilos de peso vivo. El nivel de ingestión oscil",
+   "outlet": "Anales de la Facultad de Veterinaria de León",
+   "date": "2025",
+   "url": "https://doi.org/10.18002/analesdeveterinaria.v18.8985",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Análisis de secuencias NBS-LRR en el género lens = Analysis of NBS-LRR sequences en the genus Lens",
+   "text": "La lenteja (Lens culinaris Medik.) forma parte de las leguminosas grano y su principal uso es el consumo humano de la semilla debido a su gran aporte calórico. También es una fuente de hierro, proteínas, fibra y antioxidantes. Muchos factores pueden afectar al crecimiento y desarrollo de este cultivo, produciendo grandes pérdidas económicas. Dichos factores pueden ser abióticos, como la temperatura y otras condiciones climáticas, o las condiciones del suelo, pero también pueden ser bióticos, como los patógenos y las plagas. La mayor parte de los genes R conocidos pertenecen a la familia NBS-LRR, que tienen un subdominio central de unión a nucleótidos o NBS, que a su vez forma parte de un dominio mayor llamado NB-ARC y que tiene una serie de motivos conservados característicos, un dominio C-terminal rico en repeticiones de leucina o LRR y un dominio N-terminal que determina la subfamilia ",
+   "outlet": "Buleria (Universidad de León)",
+   "date": "2015",
+   "url": "https://doi.org/10.18002/10612/5948",
+   "countries": [
+    "ES",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Análisis funcional de chaperonas moleculares implicadas en la simbiosis Rhizobium-leguminosa",
+   "text": "La fijación biológica de nitrógeno mediada por la simbiosis Rhizobium-leguminosa constituye una alternativa sostenible al uso de fertilizantes nitrogenados. Esta simbiosis es el resultado de un complejo diálogo molecular que se establece entre la bacteria y la planta, y que culmina con la diferenciación de los rizobios en bacteroides, las formas especializadas capaces de fijar nitrógeno en el interior de los nódulos radiculares. Durante el establecimiento de la simbiosis, la bacteria se enfrenta a un entorno adverso dentro del nódulo, destacando, entre otros factores de estrés, el estrés oxidativo y la presencia de péptidos antimicrobianos ricos en cisteína específicos del nódulo (NCR), éstos últimos producidos por leguminosas del grupo IRLC (del inglés, Inverted Repeat-Lacking Clade) entre las que se encuentra el guisante (Pisum sativum), empleado en este trabajo como planta hospedadora",
+   "outlet": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+   "date": "2026",
+   "url": "https://openalex.org/W7223598824",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Heat Waves and Broomrape Are the Major Constraints for Lentil Cultivation in Southern Spain",
+   "text": "There is potential for expanding lentil cultivation to dry and warm Mediterranean rain-fed environments at low altitudes, where early sowings are recommended to profit from winter rains and escape drought and excessive heat at the grain filling stage. In cooler areas, frost might be a problem in the early sowings, however, in warmer areas such as our low altitude warm southern Spanish environments the most detrimental factor on lentil seed yield appeared to be high temperatures at grain-filling stage, particularly heat waves of more than 5 days with Tmax > 30 °C. This was followed by broomrape infection, the combination of both being dramatic. We detected variation for stress tolerance, with S17 and R7 accessions outstanding for all stress indexes used, followed by S23, Nsir, S6, and S12. Broomrape infection ranked second risk in the area. No complete resistance to broomrape was identifi",
+   "outlet": "Agronomy",
+   "date": "2021",
+   "url": "https://doi.org/10.3390/agronomy11091871",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Orobanche (Orobanche spp.) in lentil (Lens culinaris Medic.): How huge are the losses of yield, quality, marketing prices and profitability?",
+   "text": "This research aimed to inspect the impacts of severe parasitic plants (Orobache spp.) on grain yield, some quality characteristics, marketing price and profitability loss of red lentil in the major lentil growing area of south-east Anatolia. Farmer field trials were carried out in two neighbouring fields planted with Yerli K?rm?z? (landrace) and Firat-87 varieties of lentil employing a split-plot experimental design in the Yollar basi location of Viransehir in the 2018-2019 crop growing season. Lentil varieties were placed into main plots and the broomrape infestations (i.e. 0, 5, 10, and 15 plants m-2) in the subplots respectively. Grain yield, hectolitre weights and 1000-kernel weights and protein contents (%) were scored. All grain samples were presented to randomly chosen grain purchasers in the local commodity market and marketing price offers were scored respectively. Results showe",
+   "outlet": "Journal of Agricultural Sciences Belgrade",
+   "date": "2020",
+   "url": "https://doi.org/10.2298/jas2002151y",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Identification QTLs Controlling Genes for Se Uptake in Lentil Seeds",
+   "text": "Lentil (Lens culinaris Medik.) is an excellent source of protein and carbohydrates and is also rich in essential trace elements for the human diet. Selenium (Se) is an essential micronutrient for human health and nutrition, providing protection against several diseases and regulating important biological systems. Dietary intake of 55 μg of Se per day is recommended for adults, with inadequate Se intake causing significant health problems. The objective of this study was to identify and map quantitative trait loci (QTL) of genes controlling Se accumulation in lentil seeds using a population of 96 recombinant inbred lines (RILs) developed from the cross \"PI 320937\" × \"Eston\" grown in three different environments for two years (2012 and 2013). Se concentration in seed varied between 119 and 883 μg/kg. A linkage map consisting of 1,784 markers (4 SSRs, and 1,780 SNPs) was developed. The map ",
+   "outlet": "PLoS ONE",
+   "date": "2016",
+   "url": "https://doi.org/10.1371/journal.pone.0149210",
+   "countries": [
+    "CA",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A SURVEY ON WEED MANAGEMENT IN DRY LENTIL FIELDS",
+   "text": "A questionnaire consisting of 20 questions about weed, herbicide, tillage and crop rotation was applied to 100 lentil farmers to determine the current state of a weed problem in lentil fields in 2016. Common weeds were determined charlock mustard (Sinapis arvensis L., 36%), devil-on-all-sides (Ranunculus arvensis L., 16%), cleavers (Galium aparine L., 11%), makhobeli (Cephalaria syriaca L., 8%), and knapweed (Centaurea depressa L., 8%), respectively. The majority of participants used aclonifen (89%) as a post-emergence to control broadleaf, besides, clethodim (26%), haloxyfop-methylester (17%), tepraloxydim (16%), quizalofop p-ethyl (15%), and fluazifop p-butyl (6%) for grass, respectively, and as a total herbicide glyphosate (4%) as well. But, respondents (66%) stated that lentils had crop injury from aclonifen. Growers took into account the price (43%), herbicides (38%), weeds (10%) an",
+   "outlet": "Applied Ecology and Environmental Research",
+   "date": "2019",
+   "url": "https://doi.org/10.15666/aeer/1706_1351313521",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A genome-wide identification and comparative analysis of the lentil MLO genes",
+   "text": "Powdery mildew is a widespread fungal plant disease that can cause significant losses in many crops. Some MLO genes (Mildew resistance locus O) have proved to confer a durable resistance to powdery mildew in several species. Resistance granted by the MLO gene family members has prompted an increasing interest in characterizing these genes and implementing their use in plant breeding. Lentil (Lens culinaris Medik.) is a widely grown food legume almost exclusively consumed as dry seed with an average world production of 4.5 million tons. Powdery mildew causes severe losses on certain lentil cultivars under particular environmental conditions. Data mining of the lentil CDC Redberry draft genome allowed to identify up to 15 gene sequences with homology to known MLO genes, designated as LcMLOs. Further characterization of these gene sequences and their deduced protein sequences demonstrated c",
+   "outlet": "PLoS ONE",
+   "date": "2018",
+   "url": "https://doi.org/10.1371/journal.pone.0194945",
+   "countries": [
+    "CA",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "WEED FLORA OF LENTIL IN DIYARBAKIR PROVINCE, TURKEY",
+   "text": "Lentil is usually cultivated under rainfed conditions in various geographic regions of the globe. Thus, lentil productivity is constrained by various biotic and abiotic factors. Weeds are one of the biotic factors negatively influencing the productivity and profitability of the crop. Lentil is intensively cultivated in southeastern Anatolia region of Turkey under rainfed conditions. Weeds have been identified as one of the major challenges to lentil productivity in the region. Therefore, development of suitable management strategies is inevitable in the region. The development of effective weed management strategies relies on the basic knowledge of weed species/weed inventories. The current study was conducted to determine the weed flora in lentil production areas of Diyarbakır province situated in southeastern Anatolia region of Turkey. A total 55 fields were surveyed and data relating ",
+   "outlet": "The Journal Agriculture and Forestry",
+   "date": "2020",
+   "url": "https://doi.org/10.17707/agricultforest.66.2.17",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Fibers of the seagrass Posidonia oceanica as substrate for germination of lentil seeds",
+   "text": "",
+   "outlet": "SN Applied Sciences",
+   "date": "2019",
+   "url": "https://doi.org/10.1007/s42452-019-1420-5",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Bioavailability of Melatonin from Lentil Sprouts and Its Role in the Plasmatic Antioxidant Status in Rats",
+   "text": "Melatonin is a multifunctional antioxidant neurohormone found in plant foods such as lentil sprouts. We aim to evaluate the effect of lentil sprout intake on the plasmatic levels of melatonin and metabolically related compounds (plasmatic serotonin and urinary 6-sulfatoxymelatonin), total phenolic compounds, and plasmatic antioxidant status, and compare it with synthetic melatonin. The germination of lentils increases the content of melatonin. However, the phenolic content diminished due to the loss of phenolic acids and flavan-3-ols. The flavonol content remained unaltered, being the main phenolic family in lentil sprouts, primarily composed of kaempferol glycosides. Sprague Dawley rats were used to investigate the pharmacokinetic profile of melatonin after oral administration of a lentil sprout extract and to evaluate plasma and urine melatonin and related biomarkers and antioxidant ca",
+   "outlet": "Foods",
+   "date": "2020",
+   "url": "https://doi.org/10.3390/foods9030330",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Prospects of gene introgression from crop wild relatives into cultivated lentil for climate change mitigation",
+   "text": "Crop wild relatives (CWRs), landraces and exotic germplasm are important sources of genetic variability, alien alleles, and useful crop traits that can help mitigate a plethora of abiotic and biotic stresses and crop yield reduction arising due to global climatic changes. In the pulse crop genus Lens, the cultivated varieties have a narrow genetic base due to recurrent selections, genetic bottleneck and linkage drag. The collection and characterization of wild Lens germplasm resources have offered new avenues for the genetic improvement and development of stress-tolerant, climate-resilient lentil varieties with sustainable yield gains to meet future food and nutritional requirements. Most of the lentil breeding traits such as high-yield, adaptation to abiotic stresses and resistance to diseases are quantitative and require the identification of quantitative trait loci (QTLs) for marker a",
+   "outlet": "Frontiers in Plant Science",
+   "date": "2023",
+   "url": "https://doi.org/10.3389/fpls.2023.1127239",
+   "countries": [
+    "IN",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Accurate screening for drought tolerance in lentils (Lens culinaris Medik)",
+   "text": "Lentils ( Lens sp.) are among the most important legumes worldwide, but drought periods cause serious yield losses. Although lentils are considered moderately drought tolerant, differences among accessions have been found. Various protocols have been tested, with no evidence on which one provides the most accurate evaluation of stress, or if they are genotype dependent. We adopted a slow-progressing water withholding protocol in a greenhouse to mimic long drought periods in field conditions and used it to evaluate nine accessions (cultivated and wild). A number of morphological and physiological parameters were quantified: relative water content (RWC), xylem water potential (Ψx), photosynthesis assimilation rate (A), stomatal conductance (gs), transpiration rate (Tr), root biomass and several yield traits. The objectives were to: (i) gauge the response of diverse lentil accessions to dro",
+   "outlet": "Plant Stress",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/j.stress.2025.100994",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Deep Super-SAGE transcriptomic analysis of cold acclimation in lentil (Lens culinaris Medik.)",
+   "text": "BACKGROUND: Frost is one of the main abiotic stresses limiting plant distribution and crop production. To cope with the stress, plants evolved adaptations known as cold acclimation or chilling tolerance to maximize frost tolerance. Cold acclimation is a progressive acquisition of freezing tolerance by plants subjected to low non-freezing temperatures which subsequently allows them to survive exposure to frost. Lentil is a cool season grain legume that is challenged by winter frost in some areas of its cultivation. RESULTS: To better understand the genetic base of frost tolerance differential gene expression in response to cold acclimation was investigated. Recombinant inbred lines (RILs) from the cross Precoz x WA8649041 were first classified as cold tolerant or cold susceptible according to their response to temperatures between -3 to -15 °C. Then, RILs from both extremes of the respons",
+   "outlet": "BMC Plant Biology",
+   "date": "2017",
+   "url": "https://doi.org/10.1186/s12870-017-1057-8",
+   "countries": [
+    "DE",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Optimization of inoculum production of Stemphylium botryosum for large-scale resistance screening of lentils",
+   "text": "BACKGROUND: Stemphylium blight incited by Stemphylium botryosum poses a significant threat to lentil crops worldwide, inducing severe defoliation and causing substantial yield losses in susceptible varieties under favorable conditions. While some moderate levels of resistance have been identified within lentil germplasm, a low number of resistant cultivars are available to farmers. Adding to the common constraints of resistance breeding, a notable challenge is generating a sufficient number of spores for large-scale screenings, which are essential for pinpointing additional sources of resistance for integration into breeding programs. Therefore, there is a pressing need to improve existing screening methods and tailor them for large-scale material selection. In pursuit of this objective, a protocol for the efficient production of fungal material has been adapted. RESULTS: Optimization of",
+   "outlet": "Plant Methods",
+   "date": "2024",
+   "url": "https://doi.org/10.1186/s13007-024-01177-4",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Genomic Regions Associated with Drought Tolerance and Other Traits in Lentils (Lens sp.)",
+   "text": "Drought is one of the major constraints to lentil production worldwide, making the development of drought-tolerant varieties essential for stable yields. Identifying genes and markers linked to drought tolerance is a crucial first step. We analyzed 90 recombinant inbred lines (RILs) derived from an interspecific cross between the drought-susceptible Lens culinaris cv. Alpo and the tolerant L. odemensis ILWL235 to investigate genomic regions associated with drought tolerance. Using 4163 high-quality SNP markers obtained through Genotyping-by-Sequencing (GBS), we constructed a linkage map showing seven groups corresponding to the lentil chromosomes. The map spans 786.82 cM and covers 3.46 G bp, representing approximately 88% of the lentil genome. To assess drought tolerance, RILs were subjected to water stress under greenhouse conditions by maintaining the soil moisture at a 40% field capa",
+   "outlet": "Plants",
+   "date": "2026",
+   "url": "https://doi.org/10.3390/plants15050674",
+   "countries": [
+    "ES",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Scanning electron micrographs of lentil stomata under PEG-induced osmotic stress",
+   "text": "Stomatal closure is one of the first responses of plants to osmotic stress, reducing water loss through transpiration and thus maintaining proper turgor pressure. Stomatal closure also limits CO₂ fixation, negatively affecting photosynthesis and plant growth. Consequently, stomatal status is essential for balancing water conservation and photoassimilation. Despite its importance, direct stomatal exploration is rarely addressed. Scanning electron microscopy (SEM) allows for the reliable characterization of stomatal morphology and density. This dataset comprises 354 SEM images of stomata on the abaxial leaf surface of six cultivated lentil genotypes (Lens culinaris Medik.) and one wild relative (L. odemensis), subjected to PEG-induced osmotic stress. One-week-old seedlings were transferred to a hydroponic system and maintained for one week in a modified Hoagland basal salt solution. Subseq",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2026",
+   "url": "https://doi.org/10.5281/zenodo.20394998",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of polymer cyclohexane application on lentil pod shatter in semi-arid region of Turkey",
+   "text": "Pod shattering in lentil which is vital plant of dry lands is a crucial feature for high yield. Selection of lentil variety is very important in order to reduce pod shatter. Some of lentil varieties are very productive; however, shattering loss decreases profitable yields. In this study, reduction of pod shatter in lentil varieties was investigated with application of polymer cyclohexane compounds. An experiment was conducted with split-split-plot experiment design with two lentil varieties ('Firat-87' and 'Cagil'), two application time (podset and 15 days before harvest (DBH)) and three application doses (0, 0.5, 2 l.ha-1) as triplicate during two years. Effects of application time on podset were found statistically insignificant and application of 0.5 l.ha-1 dose was found effective for 15 DBH application time. As a result, 0.5 pod shatter polymer cyclohexane and 15 DBH was found as op",
+   "outlet": "Research in Agricultural Engineering",
+   "date": "2018",
+   "url": "https://doi.org/10.17221/78/2017-rae",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of High-Protein Red Lentils in the Development of Gluten-Free Functional Bread",
+   "text": "The increasing demand for nutritionally enhanced and gluten-free functional foods has catalyzed innovation in bread formulations targeting individuals with coeliac disease and health-conscious consumers. This study aimed to develop a gluten-free bread utilizing high-protein red lentil flour, optimized through a Box–Behnken experimental design. Lentil flour, buckwheat flour, and olive oil were selected as independent variables, while almonds, hazelnuts, pumpkin seeds, and spices were included at fixed levels to enhance nutritional and sensory properties. Fifteen formulations were evaluated through sensory analysis, and statistical optimization identified the ideal composition as 50 g lentil flour, 45 g buckwheat flour, and 6.5 g olive oil. The optimized bread exhibited superior sensory acceptability and a favorable nutritional profile, delivering 12.82 g protein, 8.07 g dietary fibre, 58.",
+   "outlet": "Harran Tarım ve Gıda Bilimleri Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.21203/rs.3.rs-7271202/v1",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Unveiling lentil responses to salt stress and gibberellic acid: phenotypic, bioactive and enzymatic dynamics",
+   "text": "",
+   "outlet": "Biologia Futura",
+   "date": "2026",
+   "url": "https://doi.org/10.1007/s42977-026-00314-5",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Waterlogging Response of Lentil Cultivars Grown in Greenhouse Throughout The Early Vegetative and Recovery Period",
+   "text": "Under conditions of global climate change, the frequency of climate anomalies is predicted to increase. One of these issues is the problem of waterlogging in agricultural areas as a direct result of the unexpected and severe rainfall that has occurred over the last decades. In this study, the morphological responses to waterlogging stress and the recovery capacity of the lentil cultivars were investigated. A waterlogging stress study was conducted in small water pools with four different lentil varieties (Çağıl, Fırat 87, Kafkas and Kayı). Lentil cultivars were exposed to waterlogging stress for 7 and 14 days in the same greenhouse conditions. Measurements were taken at the end of 7 and 14 days of waterlogging (W-7 and W-14) and during the recovery period after flowering (R-7 and R-14). Lentil cultivars and plant traits were negatively affected by waterlogging stress applications (W-7 an",
+   "outlet": "Yüzüncü Yıl Üniversitesi Tarım Bilimleri Dergisi",
+   "date": "2023",
+   "url": "https://doi.org/10.29133/yyutbd.1279574",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Utilizing Lentil Proteins and Flours for Sustainable Encapsulation and Techno‐Functional Applications in Food Technology",
+   "text": "Encapsulation involves forming a thin layer around the core material to separate it from the surrounding environment physically. It is widely used in various industries to provide protection core materials, manipulate release properties, mask undesired sensory properties, immobilize compounds, and to construct a structure to hold the material. The type of wall materials and encapsulation techniques are the main parameters that dictate the success of the operation. Different physical, chemical, or physiochemical methods can be employed depending on the compound to be encapsulated. With their desirable techno‐functional properties, legumes are great alternatives to the materials currently used in research and industry. Their high nutritional value, biocompatibility, low cost, and potential health benefits also support their use in encapsulation. Lentils are one of the popular sources of pr",
+   "outlet": "Legume Science",
+   "date": "2025",
+   "url": "https://doi.org/10.1002/leg3.70040",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Thermomechanical and functional performance of fully bio-based formulations from lentil flour and aquafaba",
+   "text": "Developing sustainable bioplastics from whole pulse flours presents a complex macromolecular challenge due to the interpenetrating networks of starch and proteins, which differ significantly from isolated protein matrices. This study investigates whole lentil flour and its spray-dried cooking water (aquafaba) as renewable feedstocks, for injection-moulded bioplastics, addressing the valorisation of food industry by-products. Thus, prexisting structural alterations in aquafaba (induced by its hydrothermal extraction) could synergistically modulate starch gelatinization and protein cross-linking during subsequent thermomechanical processing. Formulations with varying lentil flour:glycerol ratios (85:15 to 70:30) and aquafaba replacements (0–20 g/100g, at constant 20% glycerol) were processed via thermomechanical mixing and injection moulding. DSC confirmed thermal stability above 150 °C, g",
+   "outlet": "Food Hydrocolloids",
+   "date": "2026",
+   "url": "https://doi.org/10.1016/j.foodhyd.2026.113427",
+   "countries": [
+    "AR",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Identification of novel genes associated with herbicide tolerance in Lentil (Lens culinaris ssp. culinaris Medik.)",
+   "text": "Weeds pose a major constraint in lentil cultivation, leading to decrease farmers' revenues by reducing the yield and increasing the management costs. The development of herbicide tolerant cultivars is essential to increase lentil yield. Even though herbicide tolerant lines have been identified in lentils, breeding efforts are still limited and lack proper validation. Marker assisted selection (MAS) can increase selection accuracy at early generations. Total 292 lentil accessions were evaluated under different dosages of two herbicides, metribuzin and imazethapyr, during two seasons at Marchouch, Morocco and Terbol, Lebanon. Highly significant differences among accessions were observed for days to flowering (DF) and maturity (DM), plant height (PH), biological yield (BY), seed yield (SY), number of pods per plant (NP), as well as the reduction indices (RI) for PH, BY, SY and NP. A total o",
+   "outlet": "Scientific Reports",
+   "date": "2024",
+   "url": "https://doi.org/10.1038/s41598-024-59695-z",
+   "countries": [
+    "AU",
+    "ES",
+    "LB"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "researcher"
+   ],
+   "sources": [
+    "S48",
+    "S59",
+    "S73",
+    "S75"
+   ],
+   "tr": {
+    "title": "Yabancı ot yoğunluğu ve uygulanan herbisitlerin (Aclonifen) bitkide fitotoksite yaratması",
+    "statement": "Güneydoğu Anadolu'da mercimek tarlalarında yabani hardal, boynuzlu yoğurt otu ve tarla düğün çiçeği gibi yabancı otlar yaygındır. Diyarbakır'da 150 işletmeden alınan depolanmış mercimek numunelerinde 29 yabancı ot tohumu tespit edilmiş olup boynuzlu yoğurt otuna rastlanma oranı %98'e ulaşmıştır. Geniş yapraklı otlara karşı ankete katılan üreticilerin %89'u çıkış sonrası aclonifen kullanmakta, ancak çiftçilerin %66'sı aclonifenin mercimeğe zarar verdiğini (fitotoksisite) bildirmektedir.",
+    "existing": "Geniş yapraklılar için çıkış sonrası aclonifen, dar yapraklılar için clethodim (%26) ve haloxyfop (%17) kullanımı.",
+    "shortcoming": "Kullanılan temel herbisit (aclonifen) kültür bitkisinde %66 oranında fitotoksik hasara yol açmakta; hasat edilen ürüne yabancı ot tohumu karışması önlenememektedir.",
+    "doubt": "",
+    "impact": "Üreticilerin %66'sında herbisit kaynaklı ürün zararı; depolanan mercimek partilerinin %98'inde Galium tricornotum, %92,66'sında Ranunculus arvensis tohumu bulaşıklığı."
+   },
+   "en": {
+    "title": "Severe weed pressure and crop phytotoxicity caused by post-emergence aclonifen",
+    "statement": "In Southeastern Anatolia, weed infestation (e.g., Sinapis arvensis, Galium tricornotum, Ranunculus arvensis) is rampant in lentil fields. Stored samples from 150 farms across 14 districts in Diyarbakir contained 29 weed species seeds, with Galium tricornotum occurring in 98% of samples. To control broadleaf weeds, 89% of surveyed farmers apply post-emergence aclonifen, but 66% report crop injury on lentil plants.",
+    "existing": "Post-emergence aclonifen for broadleaves, along with graminicides like clethodim (26%) and haloxyfop-methyl (17%).",
+    "shortcoming": "The dominant broadleaf herbicide causes phytotoxic damage to lentils according to 66% of growers, and fails to stop heavy seed contamination in harvested grain.",
+    "doubt": "",
+    "impact": "66% of survey respondents experience crop herbicide injury; 98% and 92.66% contamination frequencies for Galium tricornotum and Ranunculus arvensis in stored grain samples."
+   },
+   "strength": "medium",
+   "id": "c41-P1"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S57",
+    "S70",
+    "S71"
+   ],
+   "tr": {
+    "title": "Parazit canavar otu (Orobanche / Phelipanche spp.) istilası",
+    "statement": "Güneydoğu Anadolu (Şanlıurfa Viranşehir) ve Güney İspanya'da mercimek ekim alanlarında görülen canavar otu (Orobanche spp. / Phelipanche ramosa), bitkiden su ve besin maddelerini tüketerek dane verimini, hektolitre ağırlığını, bin dane ağırlığını, ham protein oranını ve piyasa satış fiyatını ciddi oranda düşürmektedir.",
+    "existing": "Güney İspanya'da erken ekim ve toleranslı hatların (S17, R7 vb.) taranması; biyolojik ajanlar (mikorhiza, Trichoderma).",
+    "shortcoming": "Canavar otuna karşı tam dayanıklı ticari mercimek çeşidi bulunmamakta ve tarla düzeyinde tam etkili mücadele yöntemi yetersiz kalmaktadır.",
+    "doubt": "",
+    "impact": "Viranşehir'de 5, 10 ve 15 bitki/m² yoğunluklarında verim, hektolitre ve tüccar alım fiyatlarında doğrudan düşüş; İspanya'da yüksek sıcaklıkla birleştiğinde dramatik ürün kaybı."
+   },
+   "en": {
+    "title": "Parasitic broomrape (Orobanche / Phelipanche spp.) infestation",
+    "statement": "In Southeastern Anatolia (Viransehir, Sanliurfa) and Southern Spain, parasitic broomrape (Orobanche spp. / Phelipanche ramosa) parasitizes lentil roots for water and nutrients, severely degrading grain yield, hectolitre weight, thousand-kernel weight, crude protein, and market selling price.",
+    "existing": "Early sowing and screening tolerant accessions (e.g., S17, R7) in Southern Spain; biological agents (mycorrhiza, Trichoderma).",
+    "shortcoming": "No commercially cultivated lentil variety possesses complete resistance to broomrape, and effective chemical or agronomic eradication methods remain insufficient.",
+    "doubt": "",
+    "impact": "Direct reduction in yield, hectolitre weight, and market merchant price offers at 5 to 15 plants m-2 infestation levels in Viransehir; drastic crop failure when compounded with heat in Spain."
+   },
+   "strength": "medium",
+   "id": "c41-P2"
+  },
+  {
+   "category": "harvest_mech",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S46",
+    "S84"
+   ],
+   "tr": {
+    "title": "Hasat-harman mekanizasyonunda yüksek dane dökülme ve kayıp oranları",
+    "statement": "Diyarbakır Dicle'de Fırat 87 çeşidi kırmızı mercimek tarlalarında yapılan mekanik hasat ve traktörle çekilen harman uygulamalarında dane kayıp oranı %7,9 ile %8,69 arasında gerçekleşmektedir. Yarı kurak alanlarda bakla çatlaması (dökülme) verimi ve karlılığı düşürmektedir.",
+    "existing": "Hasattan 15 gün önce dekara 0,5 l dozunda polimer sikloheksan bileşikleri uygulanması ve farklı makine kombinasyonları denenmektedir.",
+    "shortcoming": "Kimyasal uygulamalar ek maliyet ve operasyonel iş yükü getirmekte, makine kaynaklı dane kayıplarını tek başına tamamen ortadan kaldıramamaktadır.",
+    "doubt": "",
+    "impact": "Tarlalarda %7,9 - %8,69 dane kaybı ve da başına 0,975 - 1,175 litre yakıt tüketimi."
+   },
+   "en": {
+    "title": "High grain shattering and loss rates during mechanical harvesting and threshing",
+    "statement": "In red lentil (cv. Firat 87) fields in Dicle, Diyarbakir, mechanical harvesting and tractor-pulled threshing methods result in grain loss rates between 7.9% and 8.69%. In semi-arid zones, pod shattering severely diminishes yield and profitability.",
+    "existing": "Spraying polymer cyclohexane compounds at 0.5 l ha-1 15 days before harvest and testing different machine configurations.",
+    "shortcoming": "Chemical spray applications introduce additional input costs and operational burden without fully eliminating mechanically induced harvest losses.",
+    "doubt": "",
+    "impact": "Field grain losses ranging from 7.9% to 8.69% and fuel consumption of 0.975 to 1.175 l da-1."
+   },
+   "strength": "medium",
+   "id": "c41-P3"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "researcher"
+   ],
+   "sources": [
+    "S31",
+    "S70"
+   ],
+   "tr": {
+    "title": "Tane doldurma evresinde aşırı sıcak hava dalgaları ve kuraklık baskısı",
+    "statement": "Güney İspanya'nın düşük rakımlı kuru tarım Akdeniz alanlarında, tane doldurma evresinde 5 günden uzun süren ve 30 °C'yi aşan sıcak hava dalgaları tohum verimini en çok düşüren faktördür. Salamanca'da (Lenteja de la Armuña) kötü hasat ve kurak koşullar ürün karlılığını tehlikeye sokmaktadır.",
+    "existing": "Kış yağışlarından faydalanmak ve aşırı sıcaklardan kaçmak için erken ekim stratejisi uygulanması; kurağa toleranslı genotiplerin araştırılması.",
+    "shortcoming": "Erken ekim serin dönemlerde don riski taşırken, geç dönemdeki uzun süreli sıcak hava dalgalarında erken ekim de tek başına verim çöküşünü engelleyememektedir.",
+    "doubt": "",
+    "impact": "5 günden uzun süren >30 °C sıcak hava dalgalarında verimin çökmesi; Salamanca Armuña'da tescilli mercimek üretiminin karlılık kaybı nedeniyle tehlikeye girmesi."
+   },
+   "en": {
+    "title": "Terminal heat waves and drought stress during the grain filling stage",
+    "statement": "In low-altitude rainfed Mediterranean environments of Southern Spain, heat waves lasting more than 5 days with maximum temperatures exceeding 30 °C during the grain-filling stage represent the most detrimental constraint to seed yield. In Salamanca, poor yields threaten the profitability of the Armuna lentil (Lenteja de la Armuna).",
+    "existing": "Adopting early winter sowings to capture seasonal rainfall and escape terminal heat; screening drought/heat-tolerant germplasm.",
+    "shortcoming": "Early sowing increases frost exposure in cooler periods, and fails to fully avoid devastating yield declines when prolonged heat waves strike.",
+    "doubt": "",
+    "impact": "Severe grain yield drops triggered by >5 days of Tmax > 30 °C; viability crisis for protected Armuna lentil production in Salamanca."
+   },
+   "strength": "medium",
+   "id": "c41-P4"
+  }
+ ],
+ "rejected": [
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "researcher",
+    "media"
+   ],
+   "sources": [
+    "S3",
+    "S7",
+    "S15",
+    "S49",
+    "S50"
+   ],
+   "tr": {
+    "title": "Girdi maliyetleri karşısında üretici alım fiyatlarının baskılanması ve ithalat rekabeti",
+    "statement": "Yozgat ve İç Anadolu'da rekor verim elde edilmesine rağmen yüksek mazot, gübre ve hasat masrafları ile gerileyen alım fiyatları nedeniyle çiftçiler masrafların altından kalkamamaktadır. Türkiye'de üretici fiyatları çoğu yıl enflasyonun altında kalmakta, pazarlama marjlarında aracı payı yükselmektedir. 1990'larda ihracatçı olan Türkiye, dünyanın en çok mercimek ithal eden 2. ülkesi haline gelmiş ve yerli-yabancı üretici fiyat makası yerli üretici aleyhine açılmıştır.",
+    "existing": "Dekar başına tarımsal desteklemeler (2026'da kırmızı mercimek için 744 TL/da).",
+    "shortcoming": "Destekler ve alım fiyatları enflasyonist girdi artışlarını karşılamakta yetersiz kalmakta, aracı marjlarının büyümesi ve ithalat baskısı yerli çiftçiyi ekimden uzaklaştırmaktadır.",
+    "doubt": "",
+    "impact": "Yozgat'ta verim yüksek olmasına rağmen çiftçi zararı; Türkiye'nin dünya üretiminde 4. sıradayken en çok ithalat yapan 2. ülke konumuna gerilemesi."
+   },
+   "en": {
+    "title": "Suppressed producer prices against soaring input costs and import dependency",
+    "statement": "Despite record lentil yields in Yozgat and Central Anatolia, farmers struggle to cover mounting fuel, fertilizer, and harvesting expenses due to stagnant or falling farm-gate purchase prices. Producer prices systematically lag behind inflation while marketing margins capture by intermediaries expands. Turkey has transformed from a major exporter in the 1990s into the world's 2nd largest lentil importer, with domestic producer prices deteriorating relative to global competition.",
+    "existing": "Direct per-decare agricultural subsidies (744 TL/da for red lentil in 2026).",
+    "shortcoming": "Subsidies and purchase prices fail to keep pace with rapid input inflation, while widened middleman margins and cheap import flows disincentivize farmers from continuing lentil cultivation.",
+    "doubt": "",
+    "impact": "Negative operational margins in Yozgat despite high yields; erosion of national self-sufficiency placing Turkey as the 2nd largest global importer."
+   },
+   "issues": [
+    {
+     "kind": "unsourced_number",
+     "detail": [
+      "744"
+     ]
+    }
+   ]
+  }
+ ],
+ "not_found": {
+  "tr": "İspanya ve AB'deki mercimek üreticilerinin doğrudan hasat makinesi mekanik dane kayıp oranları veya biçerdöver aparatlarıyla ilgili somut tarla verileri kaynak paketinde yer almamaktadır.",
+  "en": "Empirical field data regarding mechanical grain shatter rates or combine harvester header performance specifically for lentil growers in Spain and the EU were not found in the source packet."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

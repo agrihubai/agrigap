@@ -1,0 +1,366 @@
+{
+ "id": "transfer:c02:harvest:mech",
+ "created": "2026-12-11T15:17:44.765465+00:00",
+ "candidate": {
+  "id": "transfer:c02:harvest:mech",
+  "type": "transfer",
+  "crop": "c02",
+  "op": "harvest",
+  "layer": "mech",
+  "w": 202,
+  "tr": 1,
+  "es": 7,
+  "eu": 29,
+  "score": 2.307,
+  "regulations": [
+   "eu-machinery-2023-1230",
+   "tr-makine-emniyeti-2026",
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act"
+  ],
+  "target": "",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ]
+ },
+ "query": "(cucumber) AND (harvesting OR harvester OR harvest OR picking) AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)",
+ "published": true,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "date": "2026-12-11",
+   "status": "ok",
+   "reason": "",
+   "content": {
+    "relevant": true,
+    "relevance_reason": {
+     "tr": "Hıyar yetiştiriciliğinde hasat iş adımı, yüksek iş gücü gereksinimi ve canopideki görsel-fiziksel engeller nedeniyle makineleşme ve robotik otomasyon açısından kritik bir araştırma ve uygulama alanıdır.",
+     "en": "Harvesting in cucumber cultivation is a critical area for mechanisation and robotic automation due to high labour demands and physical-visual occlusions within plant canopies."
+    },
+    "tr": {
+     "title": "Hıyar Hasadında Fiziksel Manipülasyon ve Yaprak Engellerini Aşan Robotik Sistemler",
+     "finding": "Bu analize göre hıyar hasadı robotlarındaki başarısızlıkların yaklaşık %90'ı görsel algılamadan değil, canopideki yaprak örtüşmesi ve salkım mimarisinden kaynaklanan fiziksel yaklaşma ve kavrama hatalarından ileri gelmektedir.",
+     "problem": "Sera ve tarla koşullarında hıyar meyvelerinin yapraklar, saplar ve karmaşık gövde yapıları tarafından perdelenmesi, robotik hasat sistemlerinin kesim noktalarına hizalanmasını ve meyveyi zedelemeden kavramasını zorlaştırmaktadır. Mevcut manipülatörler yüksek işlem süreleri (bitki başına 55-73 saniye) ve bitki mimarisine bağlı olarak %22'ye kadar düşebilen düşük hasat başarı oranlarıyla sınırlandırılmaktadır.",
+     "existing": [
+      {
+       "what": "6 serbestlik dereceli (6-DOF) manipülatör ve canopi mimarisi analizi",
+       "where": "Japonya",
+       "how": "Farklı morfolojik özelliklere sahip hıyar çeşitlerinde 6-DOF manipülatör kullanılarak hasat denemeleri yapılmış ve hata türleri PLS regresyonu ile incelenmiştir.",
+       "pros": "Tek meyveli fenotiplerde ('Proloog RZ') %57 başarı oranına ulaşılabilmiş; başarısızlıkların %90'ının fiziksel yaklaşımdan, yalnızca %10'unun görsel algılamadan kaynaklandığı tespit edilmiştir.",
+       "cons": "Çok meyveli çeşitlerde ('Marin') başarı oranı %22'ye düşmektedir; yaklaşma ve kavrama hataları manipülatör verimini ciddi biçimde sınırlandırmaktadır.",
+       "source_dois": [
+        "10.1016/j.atech.2026.102638"
+       ]
+      },
+      {
+       "what": "F2SA-YOLOv8 ve Hibrit Görsel Servo Kontrollü (HVSC) hasat robotu",
+       "where": "Japonya, Tayvan",
+       "how": "Kola entegre derinlik kamerasıyla yapraklarla fiziksel etkileşime girilerek örtülü kesim noktaları açığa çıkarılmış, eşzamanlı kesme ve tutma yapan çok işlevli uç eleman kullanılmıştır.",
+       "pros": "Laboratuvarda %90 üzeri, serada %81 başarı oranı elde edilmiş; F1 skoru 0,92635 ve çıkarım süresi 256 ms olarak ölçülmüştür.",
+       "cons": "Bitki başına ortalama hasat süresi laboratuvarda 55 saniye, serada 73,16 saniye sürmektedir; bu durum operasyonel hızı sınırlamaktadır.",
+       "source_dois": [
+        "10.1016/j.compag.2026.111616"
+       ]
+      },
+      {
+       "what": "Mecanum tekerlekli ve NI roboRIO tabanlı mobil hasat robotu prototipi",
+       "where": "Tayvan",
+       "how": "Küçük ve orta ölçekli üreticiler için asılı/alçakta duran hıyarların hasadına destek olmak amacıyla mecanum tekerlekli mobil platform geliştirilmiştir.",
+       "pros": "Küçük ölçekli üreticilere yönelik kompakt bir mobilite altyapısı sunmaktadır.",
+       "cons": "Gerçek sera koşullarında tam otomatik manipülasyon ve kesim verimliliği gösterilmemiştir.",
+       "source_dois": [
+        "10.1109/is3c50286.2020.00122"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Aktif yaprak aralama ve eşzamanlı kesme-tutma mekanizmalı robotik uç eleman",
+       "how": "Kola monte derinlik kamerasının yaprak itme manevralarını mekanik kılavuzlarla destekleyerek örtülü pedünkülleri açığa çıkaran ve kesme ile tutmayı tek hamlede birleştiren uç eleman mimarisi kurulur.",
+       "difference": "Mevcut sistemlerdeki saf görsel servo gecikmelerini ve %90'lık yaklaşma hatalarını, yaprakları fiziksel olarak aralayan esnek iticiler ve birleşik kesme-tutma ile azaltır.",
+       "overcomes": [
+        "Görüş engeli (yaprak, örtüşme)",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "İtici mekanizmanın bitki gövdesine ve meyve kabuğuna mekanik zarar vermemesi ve sera sıra aralıklarının robot hareketine izin vermesi varsayımına bağlıdır.",
+       "regulation_fit": "Tüzük (AB) 2023/1230 ve 33402 sayılı Makine Emniyeti Yönetmeliği kapsamındaki hareketli parçaların güvenliği ve acil durdurma gerekliliklerine uyum zorunludur.",
+       "premortem": "Yaprak itici mekanik uzantının sera iplerine veya yan sürgünlere takılarak bitkiyi devirmesi veya koparması.",
+       "min_experiment": "Yoğun yapraklı hıyar sıralarında 50 meyve üzerinde aktif aralayıcı uç eleman ile geleneksel uç elemanın yaklaşma süresi ve başarı yüzdesinin kıyaslanması."
+      },
+      {
+       "title": "Robotik manipülasyon için tek meyveli fenotip ve askı mimarisi protokolü",
+       "how": "Hata payını düşürmek için salkım başına meyve sayısı düşük, sap uzunluğu belirgin tek meyveli hıyar çeşitleri ('Proloog RZ' tipi) ile robot kolun çalışma zarfını optimize eden budama ve askılama yöntemi entegre edilir.",
+       "difference": "Mühendislik yükünü sadece sensör ve robota bırakmak yerine, canopi mimarisini manipülatör erişimine göre agronomik olarak düzenler.",
+       "overcomes": [
+        "Doğruluk & hata payı",
+        "Görüş engeli (yaprak, örtüşme)"
+       ],
+       "effect_assumptions": "Seçilen fenotipin toplam ticari veriminin çok meyveli çeşitlere göre işletme kârlılığını düşürmeyeceği varsayımına bağlıdır.",
+       "regulation_fit": "Doğrudan bir makine mevzuatına tabi değildir; ancak Tüzük (AB) 2023/1230 uyarınca otonom hasat makinelerinin güvenli operasyon alanını standartlaştırır.",
+       "premortem": "Tek meyveli fenotipin birim sera alanındaki rekolte kaybının, robotik hasattan sağlanan iş gücü tasarrufunu dengeleyememesi.",
+       "min_experiment": "Aynı sera bloğunda 'Proloog' tipi ve çok meyveli kontrol çeşidi sıralarında robotik kolun kesim başarı oranlarının (%22 vs %57 eşiği) doğrulanması."
+      }
+     ]
+    },
+    "en": {
+     "title": "Robotic Systems Overcoming Physical Manipulation and Foliage Occlusion in Cucumber Harvesting",
+     "finding": "According to this analysis, approximately 90% of robotic cucumber harvesting failures stem from physical approach and grasping manipulation errors caused by canopy occlusion and plant architecture, rather than visual detection errors.",
+     "problem": "In greenhouse and field environments, cucumbers are frequently occluded by leaves, stems, and dense canopies, hindering robotic harvesting systems from aligning with cut-points and grasping fruits without damage. Existing manipulators suffer from prolonged cycle times (55-73 seconds per plant) and low success rates that can drop to 22% depending on plant morphology.",
+     "existing": [
+      {
+       "what": "6-DOF manipulator harvesting trials and canopy architecture analysis",
+       "where": "Japan",
+       "how": "A 6-DOF robotic manipulator was tested across diverse cucumber cultivars, and failure causes were analyzed using PLS regression.",
+       "pros": "Achieved up to 57% success on single-fruiting ideotypes ('Proloog RZ'); proved that ~90% of failures were physical manipulation errors while visual errors accounted for only ~10%.",
+       "cons": "Success rate dropped to 22% in multi-fruiting cultivars ('Marin'); approach and grasping errors severely limited performance.",
+       "source_dois": [
+        "10.1016/j.atech.2026.102638"
+       ]
+      },
+      {
+       "what": "Integrated harvesting robot with F2SA-YOLOv8 and Hybrid Visual Servo Control (HVSC)",
+       "where": "Japan, Taiwan",
+       "how": "An eye-in-hand depth camera was used to physically interact with foliage to expose cut-points, paired with a multifunctional simultaneous cutting-and-grasping end-effector.",
+       "pros": "Attained over 90% success in lab trials and 81% in greenhouse tests, with an F1-score of 0.92635 and inference time of 256 ms.",
+       "cons": "Harvesting cycle time remains relatively high (55 s in lab, 73.16 s in greenhouse per plant), limiting operational speed.",
+       "source_dois": [
+        "10.1016/j.compag.2026.111616"
+       ]
+      },
+      {
+       "what": "RoboRIO-based Mecanum-wheel mobile platform for crop harvesting",
+       "where": "Taiwan",
+       "how": "A mobile robot prototype using an NI roboRIO controller and Mecanum wheels was built to assist small/medium farmers in harvesting hanging crops.",
+       "pros": "Offers a specialized compact mobility solution targeting smaller cultivation setups.",
+       "cons": "Lacks integrated end-to-end automated cutting and manipulation validation in commercial greenhouse rows.",
+       "source_dois": [
+        "10.1109/is3c50286.2020.00122"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Robotic end-effector with active foliage deflection and simultaneous cut-and-grasp",
+       "how": "A multifunctional end-effector design that combines mechanical leaf deflector guides with an eye-in-hand sensor to reveal occluded peduncles and perform simultaneous cutting and grasping.",
+       "difference": "Directly tackles the 90% physical manipulation failure rate by physically pushing foliage aside rather than relying solely on pure visual servoing adjustments.",
+       "overcomes": [
+        "Görüş engeli (yaprak, örtüşme)",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "Assumes deflector mechanisms do not cause skin abrasions on fruits or mechanical damage to main cucumber vines, and greenhouse aisle clearance is adequate.",
+       "regulation_fit": "Must comply with safety of moving parts and emergency stop provisions under Regulation (EU) 2023/1230 and Turkish Machinery Safety Regulation (OG 33402).",
+       "premortem": "The mechanical deflector entanglement with greenhouse trellising strings or side shoots, leading to vine breakage.",
+       "min_experiment": "Comparative greenhouse trial across 50 occluded cucumbers testing harvest cycle time and success rate (>81% threshold) against standard grippers."
+      },
+      {
+       "title": "Canopy architecture and single-fruiting phenotype standardisation for robotic manipulation",
+       "how": "Agronomic integration of single-fruiting cultivars ('Proloog RZ' ideotype) characterized by longer peduncles and reduced node clustering, combined with standardized pruning protocols aligned with the robot's reach envelope.",
+       "difference": "Shifts the burden away from complex perception-only systems by restructuring the biological canopy architecture to match robotic physical manipulation capabilities.",
+       "overcomes": [
+        "Doğruluk & hata payı",
+        "Görüş engeli (yaprak, örtüşme)"
+       ],
+       "effect_assumptions": "Assumes that total yield per unit area of single-fruiting ideotypes remains economically viable compared to standard multi-fruiting cultivars.",
+       "regulation_fit": "Not directly a machine regulation subject, but supports compliance with safe operating zones and human-machine interaction spaces under Regulation (EU) 2023/1230.",
+       "premortem": "Yield penalty from single-fruiting cultivars failing to compensate for robotic labor savings in commercial greenhouse economics.",
+       "min_experiment": "Side-by-side trial measuring robotic approach and harvesting success rates on 'Proloog' single-fruiting rows versus multi-fruiting control rows."
+      }
+     ]
+    },
+    "proposals_meta": [
+     {
+      "type": "machine",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-machinery-2023-1230",
+       "tr-makine-emniyeti-2026"
+      ],
+      "source_dois": [
+       "10.1016/j.compag.2026.111616",
+       "10.1016/j.atech.2026.102638",
+       "10.1016/j.biosystemseng.2024.01.008"
+      ],
+      "novelty_query": "cucumber harvesting robot end-effector foliage occlusion"
+     },
+     {
+      "type": "practice",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "medium",
+       "field": "strong",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-machinery-2023-1230"
+      ],
+      "source_dois": [
+       "10.1016/j.atech.2026.102638"
+      ],
+      "novelty_query": "cucumber plant architecture robotic harvesting ideotype"
+     }
+    ]
+   },
+   "relevance": {
+    "tr": "Hıyar yetiştiriciliğinde hasat iş adımı, yüksek iş gücü gereksinimi ve canopideki görsel-fiziksel engeller nedeniyle makineleşme ve robotik otomasyon açısından kritik bir araştırma ve uygulama alanıdır.",
+    "en": "Harvesting in cucumber cultivation is a critical area for mechanisation and robotic automation due to high labour demands and physical-visual occlusions within plant canopies."
+   },
+   "sources": [
+    {
+     "doi": "10.21515/1990-4665-121-135",
+     "title": "MECHANIZATION OF CUCUMBERS HARVESTING",
+     "year": 2016,
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "doi": "10.1109/access.2018.2851376",
+     "title": "Automatic Detection of Field-Grown Cucumbers for Robotic Harvesting",
+     "year": 2018,
+     "countries": [
+      "DE",
+      "ES"
+     ]
+    },
+    {
+     "doi": "10.1016/j.compag.2023.108116",
+     "title": "Human-centered approach for an efficient cucumber harvesting robot system: Harvest ordering, visual servoing, and end-effector",
+     "year": 2023,
+     "countries": [
+      "KR"
+     ]
+    },
+    {
+     "doi": "10.1117/12.3082065",
+     "title": "Overall design of the sea cucumber harvesting robot",
+     "year": 2025,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1016/j.biosystemseng.2024.01.008",
+     "title": "A suction cup-based soft robotic gripper for cucumber harvesting: Design and validation",
+     "year": 2024,
+     "countries": [
+      "KR"
+     ]
+    },
+    {
+     "doi": "10.13140/rg.2.2.12178.82881",
+     "title": "Vision and motion systems for greenhouse cucumber harvesting robots",
+     "year": 2026,
+     "countries": []
+    },
+    {
+     "doi": "10.1117/12.2679568",
+     "title": "Structural design and analysis of the robotic arm of sea cucumber harvesting",
+     "year": 2023,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1016/j.compag.2020.105254",
+     "title": "Automatic cucumber recognition algorithm for harvesting robots in the natural environment using deep learning and multi-feature fusion",
+     "year": 2020,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1007/978-3-032-30156-7_18",
+     "title": "A Modular Robotic System for Single and Dual-Arm Cucumber Harvesting",
+     "year": 2026,
+     "countries": [
+      "ES"
+     ]
+    },
+    {
+     "doi": "10.1016/j.atech.2026.102638",
+     "title": "Key morphological determinants of robotic harvesting efficiency in greenhouse cucumbers",
+     "year": 2026,
+     "countries": [
+      "JP"
+     ]
+    },
+    {
+     "doi": "10.1016/j.compag.2026.111616",
+     "title": "A robotic harvesting system for occluded cucumbers using F2SA-YOLOv8 and HVSC",
+     "year": 2026,
+     "countries": [
+      "JP",
+      "TW"
+     ]
+    },
+    {
+     "doi": "10.1109/is3c50286.2020.00122",
+     "title": "RoboRIO-based Crop Harvesting Robot",
+     "year": 2020,
+     "countries": [
+      "TW"
+     ]
+    },
+    {
+     "doi": "10.1109/icrae.2018.8586743",
+     "title": "Motion Planning of Robot Manipulator for Cucumber Picking",
+     "year": 2018,
+     "countries": [
+      "CN"
+     ]
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "Doğruluk & hata payı",
+     "en": "Accuracy & error rate",
+     "n": 3
+    },
+    {
+     "tr": "Görüş engeli (yaprak, örtüşme)",
+     "en": "Occlusion (leaves, overlap)",
+     "n": 2
+    },
+    {
+     "tr": "İşçilik & ergonomi",
+     "en": "Labour & ergonomics",
+     "n": 2
+    },
+    {
+     "tr": "Küçük işletme ölçeği",
+     "en": "Small farm scale",
+     "n": 1
+    }
+   ],
+   "novelty": [
+    {
+     "query": "cucumber harvesting robot end-effector foliage occlusion",
+     "count": 1,
+     "seen": false
+    },
+    {
+     "query": "cucumber plant architecture robotic harvesting ideotype",
+     "count": 1,
+     "seen": false
+    }
+   ],
+   "checks": {
+    "issues": []
+   }
+  },
+  "audit": null
+ }
+}

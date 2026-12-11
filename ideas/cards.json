@@ -1,6 +1,32 @@
 {
- "generated": "2026-12-09T00:15:49.675161+00:00",
+ "generated": "2026-12-11T15:19:18.778043+00:00",
  "cards": [
+  {
+   "id": "neighbor:c29:climate:mech",
+   "file": "neighbor-c29-climate-mech.json",
+   "type": "neighbor",
+   "crop": "c29",
+   "op": "climate",
+   "layer": "mech",
+   "status": "ok",
+   "published": true,
+   "created": "2026-12-11T15:19:18.769991+00:00",
+   "title_tr": "Muz Üretiminde Sera İklimi ve Termal Koruma için Akıllı Donanım ve Otomasyon Sistemleri",
+   "title_en": "Smart Hardware and Automation Systems for Greenhouse Climate and Thermal Protection in Banana"
+  },
+  {
+   "id": "transfer:c02:harvest:mech",
+   "file": "transfer-c02-harvest-mech.json",
+   "type": "transfer",
+   "crop": "c02",
+   "op": "harvest",
+   "layer": "mech",
+   "status": "ok",
+   "published": true,
+   "created": "2026-12-11T15:17:44.765465+00:00",
+   "title_tr": "Hıyar Hasadında Fiziksel Manipülasyon ve Yaprak Engellerini Aşan Robotik Sistemler",
+   "title_en": "Robotic Systems Overcoming Physical Manipulation and Foliage Occlusion in Cucumber Harvesting"
+  },
   {
    "id": "neighbor:c47:process:digi",
    "file": "neighbor-c47-process-digi.json",

@@ -1,0 +1,357 @@
+{
+ "id": "neighbor:c29:climate:mech",
+ "created": "2026-12-11T15:19:18.769991+00:00",
+ "candidate": {
+  "id": "neighbor:c29:climate:mech",
+  "type": "neighbor",
+  "crop": "c29",
+  "op": "climate",
+  "layer": "mech",
+  "w": 12,
+  "tr": 0,
+  "es": 0,
+  "eu": 2,
+  "score": 0.693,
+  "regulations": [
+   "eu-machinery-2023-1230",
+   "tr-makine-emniyeti-2026",
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act",
+   "tr-iklim-kanunu"
+  ],
+  "target": "",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ],
+  "neighbor": "c20",
+  "neighbor_w": 28,
+  "expected": 63
+ },
+ "query": "(banana) AND (frost OR hail OR \"shade net\" OR shading OR \"greenhouse climate\" OR windbreak) AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)",
+ "published": true,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.7-flash",
+   "date": "2026-12-11",
+   "status": "ok",
+   "reason": "",
+   "content": {
+    "relevant": true,
+    "relevance_reason": {
+     "tr": "Muz üretimi ve fide gelişimi kontrollü sera ortamlarında sıcaklık, nem, ışık ve CO2 gibi mikroiklim değişkenlerinin hassas yönetimine ve aşırı sıcak/soğuk fizyolojik streslerinden korunmaya ihtiyaç duyar.",
+     "en": "Banana production and seedling development require precise management of microclimate variables such as temperature, humidity, light, and CO2 in controlled greenhouse environments to mitigate extreme thermal stresses."
+    },
+    "tr": {
+     "title": "Muz Üretiminde Sera İklimi ve Termal Koruma için Akıllı Donanım ve Otomasyon Sistemleri",
+     "finding": "Bu analize göre muz ve muz fideleri için akıllı sera iklimlendirme sistemleri literatürde ele alınmış olsa da muzun termal stres fizyolojisini ve enerji verimliliğini birleştiren donanım çözümleri sınırlıdır.",
+     "problem": "Muz bitkisi ve fideleri aşırı sıcaklık, soğuk ve nem dalgalanmalarına karşı hassastır; fotosistem II duyarlılığı ve gece solunumundaki değişimler gibi termal fizyolojik kırılmalar verim ve kaliteyi düşürmektedir. Kontrollü seralarda ışık, bağıl nem, CO2 ve sıcaklığın eş zamanlı yönetimi yüksek enerji gerektirmekte ve sensör doğruluğu ile donanım güvenilirliğinde zorluklar barındırmaktadır.",
+     "existing": [
+      {
+       "what": "Akıllı ve enerji verimli seralarda muz fidesi yetiştiriciliği için ortam değişkenlerinin izlenmesi ve kontrolü",
+       "where": "Brezilya (literatür derlemesi)",
+       "how": "Muz fideleri ve orkideler odaklı kontrollü ortamlarda ışık yoğunluğu/kalitesi, besin, CO2, sıcaklık ve bağıl nem değişkenlerinin akıllı hesaplamalı tekniklerle izlenmesi ve enerji verimliliği kapsamında kontrol edilmesi.",
+       "pros": "Ortam koşullarının bütüncül izlenmesi ve fide gelişimine yönelik enerji verimliliği odağı.",
+       "cons": "Spesifik donanım mekaniklerinin sahadaki aşırı sıcaklık ve nem dinamiklerine uyarlanmasında ve sistem entegrasyonunda maliyet/yatırım engelleri.",
+       "source_dois": [
+        "10.37885/220910200"
+       ]
+      },
+      {
+       "what": "Muz ve kahve için iklim değişikliği ve sıcaklık stresine karşı tarımsal ormancılık gölgeleme ağaçları tamponlaması",
+       "where": "Uganda",
+       "how": "Cordia africana ve Ficus natalensis gölgeleme ağaçlarının sıcaklık ve yağış kaynaklı iklim risklerini hafifletme potansiyeli makine öğrenimi modelleriyle (MaxEnt, Random Forest, Boosted Regression Trees) analiz edilmiştir.",
+       "pros": "Doğal gölgeleme ile aşırı sıcaklık ve güneş radyasyonu stresini makine yatırımı gerektirmeden azaltma.",
+       "cons": "Açık alan tarımsal ormancılık yapısına dayanması nedeniyle kontrollü örtüaltı/sera koşullarına ve ani don/dolu olaylarına doğrudan donanımsal müdahale sağlayamaması.",
+       "source_dois": [
+        "10.1007/s10457-024-01025-3"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Fizyolojik Termal Eşik Esaslı Akıllı Sera İklimlendirme ve Aktüatör Donanımı",
+       "how": "Muz seraları için ortam sıcaklığı, bağıl nem, ışık kalitesi ve CO2 seviyelerini eş zamanlı ölçen sensör dizisi ile havalandırma, perdeleme ve ısıtma aktüatörlerini muzun fotosistem II termal dayanımı ve gece solunum parametrelerine göre dinamik olarak yöneten entegre donanım ünitesi geliştirilmesi.",
+       "difference": "Mevcut çözümden farkı: Yalnızca genel sera parametrelerini izlemek yerine, muzun sıcak ve soğuk fizyolojik kırılma sınırlarına doğrudan tepki veren kural ve aktüatör kontrol mimarisi içermesi.",
+       "overcomes": [
+        "Doğruluk & hata payı",
+        "Bitki ve ürün değişkenliği",
+        "Maliyet & yatırım"
+       ],
+       "effect_assumptions": "İş gücü ve enerji maliyeti etkisi seranın yapısal yalıtımına, sensör kalibrasyon kararlılığına ve yerel iklimsel uç noktaların sıklığına bağlıdır.",
+       "regulation_fit": "AB Makine Tüzüğü (2023/1230) ve TR Makine Emniyeti Yönetmeliği uyarınca aktüatör ve hareketli parçaların sağlık ve güvenlik gereklerine; AB Veri Yasası (2023/2854) uyarınca üretilen telemetri verilerine çiftçi erişimine uygundur.",
+       "premortem": "En kritik varsayım, seradaki yüksek nem ve toz ortamında sensörlerin ve perdeleme/havalandırma motorlarının arızalanmadan çalışabilmesidir; donanım kilitlenmesi aşırı sıcaklık şokuna ve fotosentez aksamasına yol açabilir.",
+       "min_experiment": "Tek açıklıklı bir muz deneme serasında sensör-aktüatör kitinin kurularak 30 günlük sıcak/soğuk geçiş döneminde hedef sıcaklık aralığının sapmasız korunması ve sistem arıza oranının izlenmesi."
+      },
+      {
+       "title": "Muz Seraları için Çok Değişkenli Uç Kontrol (Edge) ve Enerji Optimizasyon Yazılımı",
+       "how": "Işık, CO2, sıcaklık ve bağıl nem verilerini yerel olarak işleyen, muzun solunum ve fotosentez fizyolojisini gözeterek iklimlendirme sistemlerini en düşük enerji tüketimiyle tetikleyen gömülü kontrol yazılımı.",
+       "difference": "Mevcut çözümden farkı: Hesaplamalı teknikleri buluta bağımlı olmadan sera içi yerel uç donanımda çalıştırarak veri bağlantı kesintilerinde bile mikroiklim kontrolünü sürdürmesi.",
+       "overcomes": [
+        "Veri & bağlantı",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "Tasarruf ve verim koruma etkisi, yerel kontrol ünitesinin tepki süresine ve sera iklimlendirme altyapısının oransal kontrol kabiliyetine bağlıdır.",
+       "regulation_fit": "Siber Dayanıklılık Yasası (2024/2847) kapsamındaki siber güvenlik gerekliliklerine ve AB Yapay Zekâ Yasası (2024/1689) makineye gömülü sistem kısıtlarına uyumluluk gerektirir.",
+       "premortem": "En kritik risk, aşırı iklim dalgalanmalarında algoritmanın hatalı optimizasyon yaparak havalandırmayı geciktirmesi ve sera içi aşırı ısı birikimine neden olmasıdır.",
+       "min_experiment": "Simüle edilmiş sera sıcaklık ve bağıl nem verileriyle uç yazılımın tepki doğruluğunun test edilmesi ve enerji tüketimi tahminlerinin doğrulanması."
+      }
+     ]
+    },
+    "en": {
+     "title": "Smart Hardware and Automation Systems for Greenhouse Climate and Thermal Protection in Banana",
+     "finding": "According to this analysis, while smart greenhouse climate systems for banana seedlings have been addressed in the literature, hardware solutions combining banana thermal stress physiology with energy efficiency remain limited.",
+     "problem": "Banana plants and seedlings are vulnerable to extreme temperature, cold, and humidity fluctuations; thermal physiological breaks such as photosystem II sensitivity and elevated nighttime respiration reduce yield and vitality. Simultaneously managing light, relative humidity, CO2, and temperature in controlled greenhouses requires significant energy and poses sensor accuracy and hardware durability challenges.",
+     "existing": [
+      {
+       "what": "Monitoring and control of environmental variables in smart and efficient greenhouses for banana seedling cultivation",
+       "where": "Brazil (literature review)",
+       "how": "Reviewing intelligent computational techniques to monitor and control light intensity/quality, nutrients, CO2, ambient temperature, and relative humidity for banana seedlings and orchids under an energy efficiency focus.",
+       "pros": "Holistic monitoring of environmental variables and a clear focus on energy efficiency in seedling development.",
+       "cons": "Investment and cost barriers when translating specific hardware actuation mechanics to dynamic ambient conditions.",
+       "source_dois": [
+        "10.37885/220910200"
+       ]
+      },
+      {
+       "what": "Agroforestry shade tree buffering against climate change and thermal stress in coffee and banana",
+       "where": "Uganda",
+       "how": "Machine learning ensembles (MaxEnt, Random Forest, Boosted Regression Trees) evaluated the buffering capacity of shade trees (Cordia africana and Ficus natalensis) against temperature and precipitation shifts.",
+       "pros": "Reduces thermal and solar radiation stress via natural canopy shading without machinery investment.",
+       "cons": "Relies on open-field agroforestry setups and cannot provide active hardware intervention against frost, hail, or enclosed greenhouse extremes.",
+       "source_dois": [
+        "10.1007/s10457-024-01025-3"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Physiological Thermal Threshold-Based Smart Greenhouse Conditioning and Actuator Hardware",
+       "how": "Developing an integrated hardware unit for banana greenhouses equipped with a multivariable sensor array (ambient temperature, relative humidity, light quality, CO2) that dynamically governs ventilation, screening, and heating actuators aligned with photosystem II thermal limits and nighttime respiration dynamics.",
+       "difference": "Difference from existing: Incorporates an actuation and rule architecture responding directly to banana thermal physiological break thresholds rather than relying solely on generic ambient monitoring.",
+       "overcomes": [
+        "Doğruluk & hata payı",
+        "Bitki ve ürün değişkenliği",
+        "Maliyet & yatırım"
+       ],
+       "effect_assumptions": "Impact on labor and energy costs depends on greenhouse insulation quality, sensor calibration stability, and local climate extremes frequency.",
+       "regulation_fit": "Complies with health and safety requirements for moving actuators under EU Machinery Regulation (2023/1230) and TR Machinery Safety Regulation, and farmer data access rights under EU Data Act (2023/2854).",
+       "premortem": "The most critical failure risk is sensor drift or mechanical actuator seizure caused by high greenhouse humidity and dust, which could trigger heat entrapment and photosynthetic disruption.",
+       "min_experiment": "Deploying the sensor-actuator prototype kit in a single-span banana trial greenhouse over a 30-day thermal transition period to verify target temperature stability and zero actuation failure."
+      },
+      {
+       "title": "Multivariable Edge Control and Energy Optimization Software for Banana Greenhouses",
+       "how": "Embedded edge control software that locally processes light, CO2, temperature, and relative humidity telemetry to trigger climate conditioning equipment at minimal energy draw while respecting banana photosynthetic and respiratory physiology.",
+       "difference": "Difference from existing: Operates computational intelligence locally on edge hardware without cloud dependency, preserving microclimate control during rural connectivity dropouts.",
+       "overcomes": [
+        "Veri & bağlantı",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "Energy reduction and crop protection depend on local hardware latency and the modulation capability of installed greenhouse actuators.",
+       "regulation_fit": "Requires compliance with the Cyber Resilience Act (2024/2847) for connected software elements and alignment with EU AI Act (2024/1689) provisions for machinery-embedded systems.",
+       "premortem": "The critical flaw is the edge model miscalculating thermal accumulation under rapid external weather shifts, delaying ventilation and resulting in excessive canopy heat stress.",
+       "min_experiment": "Bench-testing the edge software using simulated banana greenhouse temperature and humidity traces to evaluate response accuracy and energy estimation thresholds."
+      }
+     ]
+    },
+    "proposals_meta": [
+     {
+      "type": "machine",
+      "grades": {
+       "problem": "strong",
+       "evidence": "medium",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-machinery-2023-1230",
+       "tr-makine-emniyeti-2026",
+       "eu-data-act"
+      ],
+      "source_dois": [
+       "10.37885/220910200",
+       "10.5281/zenodo.24820342"
+      ],
+      "novelty_query": "banana greenhouse climate control actuator hardware"
+     },
+     {
+      "type": "software",
+      "grades": {
+       "problem": "strong",
+       "evidence": "medium",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-cra",
+       "eu-ai-act",
+       "eu-data-act"
+      ],
+      "source_dois": [
+       "10.37885/220910200",
+       "10.5281/zenodo.24820342"
+      ],
+      "novelty_query": "banana greenhouse microclimate edge control software"
+     }
+    ]
+   },
+   "relevance": {
+    "tr": "Muz üretimi ve fide gelişimi kontrollü sera ortamlarında sıcaklık, nem, ışık ve CO2 gibi mikroiklim değişkenlerinin hassas yönetimine ve aşırı sıcak/soğuk fizyolojik streslerinden korunmaya ihtiyaç duyar.",
+    "en": "Banana production and seedling development require precise management of microclimate variables such as temperature, humidity, light, and CO2 in controlled greenhouse environments to mitigate extreme thermal stresses."
+   },
+   "sources": [
+    {
+     "doi": "10.3389/fpls.2021.705021",
+     "title": "Multi-Target Recognition of Bananas and Automatic Positioning for the Inflorescence Axis Cutting Point",
+     "year": 2021,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1007/s10457-024-01025-3",
+     "title": "The potential of agroforestry to buffer climate change impacts on suitability of coffee and banana in Uganda",
+     "year": 2024,
+     "countries": [
+      "DE",
+      "NL"
+     ]
+    },
+    {
+     "doi": "10.1155/2022/6050284",
+     "title": "Deep Learning Based Dual Channel Banana Grading System Using Convolution Neural Network",
+     "year": 2022,
+     "countries": [
+      "GH",
+      "IN",
+      "PH"
+     ]
+    },
+    {
+     "doi": "10.1109/jiot.2026.3720243",
+     "title": "Research on Deep Learning Algorithms for Drones-Based Collaborative Detection of Pests and Diseases in the Canopy Blind Spots of Durian Orchards",
+     "year": 2026,
+     "countries": [
+      "CN",
+      "LA",
+      "MY",
+      "SG"
+     ]
+    },
+    {
+     "doi": "10.35940/ijitee.g5118.059720",
+     "title": "Fruit Maturity Detection Using Matlab Image Processing",
+     "year": 2020,
+     "countries": []
+    },
+    {
+     "doi": "10.37885/220910200",
+     "title": "SMART AND EFFICIENT GREENHOUSES: A SYSTEMATIC LITERATURE REVIEW IN THE AGRONOMIC, COMPUTATIONAL, AND ENERGY SCOPE",
+     "year": 2022,
+     "countries": [
+      "BR"
+     ]
+    },
+    {
+     "doi": "10.5281/zenodo.24820342",
+     "title": "Heat and cold break differently: the thermal physiology of tropical and highland crops",
+     "year": 2026,
+     "countries": []
+    },
+    {
+     "doi": "10.2979/nashim.37.1.05",
+     "title": "Two Poems",
+     "year": 2020,
+     "countries": []
+    },
+    {
+     "doi": "10.1162/pajj_a_00612",
+     "title": "Dead Children, Resilience, and Diversity",
+     "year": 2022,
+     "countries": []
+    },
+    {
+     "doi": "10.14321/fourthgenre.24.1.0215",
+     "title": "Revolution and Power in Puerto Rican Nonfiction",
+     "year": 2022,
+     "countries": []
+    },
+    {
+     "doi": "10.1093/dh/dhaa076",
+     "title": "Inposts of Empire",
+     "year": 2020,
+     "countries": []
+    },
+    {
+     "doi": "10.1093/dh/dhag051",
+     "title": "Killing Mr. Renton; or, How to Turn a Murder into an International Incident",
+     "year": 2026,
+     "countries": [
+      "US"
+     ]
+    },
+    {
+     "doi": "10.1215/07990537-3626656",
+     "title": "Semicolonized Mind",
+     "year": 2016,
+     "countries": []
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "Doğruluk & hata payı",
+     "en": "Accuracy & error rate",
+     "n": 2
+    },
+    {
+     "tr": "İşçilik & ergonomi",
+     "en": "Labour & ergonomics",
+     "n": 2
+    },
+    {
+     "tr": "Görüş engeli (yaprak, örtüşme)",
+     "en": "Occlusion (leaves, overlap)",
+     "n": 1
+    },
+    {
+     "tr": "Bitki ve ürün değişkenliği",
+     "en": "Plant and produce variability",
+     "n": 1
+    },
+    {
+     "tr": "Maliyet & yatırım",
+     "en": "Cost & investment",
+     "n": 1
+    },
+    {
+     "tr": "Veri & bağlantı",
+     "en": "Data & connectivity",
+     "n": 1
+    }
+   ],
+   "novelty": [
+    {
+     "query": "banana greenhouse climate control actuator hardware",
+     "count": 0,
+     "seen": false
+    },
+    {
+     "query": "banana greenhouse microclimate edge control software",
+     "count": 0,
+     "seen": false
+    }
+   ],
+   "checks": {
+    "issues": []
+   }
+  },
+  "audit": null
+ }
+}

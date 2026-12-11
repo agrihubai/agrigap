@@ -7,6 +7,9 @@ Durum kararı: **A** çözüm var ve yaygın · **B** çözüm başka yerde var 
 
 | Tarih | Rapor | Ürün | Bölge | Durum | Olgunluk | Tür |
 |---|---|---|---|---|---|---|
+| 2026-12-11 | [İncir: Stok & lojistik işinde makine & donanım: dünyada yalnızca 3 yayın; aynı gruptaki ürünlerde bu iş için ortanca 30 yayın](2026-12-11-trg-067-incir.md) | İncir | TR+EU | D | insufficient_evidence | Otomatik tarama |
+| 2026-12-11 | [Biochar: Kireçli ve tuzlu topraklarda biochar: su tutma, gözeneklilik ve inokulant taşıyıcı](2026-12-11-trg-033-biochar.md) | Biochar | TR+EU | C | field_reported | Otomatik tarama |
+| 2026-12-11 | [Gübreleme ürünleri: AB 2019/1009 uygunluk değerlendirmesi ve biyostimülan etkinlik denemesi yükü (küçük üretici)](2026-12-11-trg-032-gubreleme-urunleri.md) | Gübreleme ürünleri | TR+EU | C | no_validated | Otomatik tarama |
 | 2026-12-09 | [Enginar: İlaçlama (bitki koruma) işinde makine & donanım: dünyada yalnızca 4 yayın; aynı gruptaki ürünlerde bu iş için ortanca 38 yayın](2026-12-09-trg-065-enginar.md) | Enginar | TR+EU | D | insufficient_evidence | Otomatik tarama |
 | 2026-12-09 | [Tarımsal atıklar: Kilometre sıfır: atık kaynağı ile işleyiciyi eşleştirme ve taşıma maliyeti](2026-12-09-trg-031-tarimsal-atiklar.md) | Tarımsal atıklar | TR+EU | D | insufficient_evidence | Otomatik tarama |
 | 2026-12-09 | [Bitki artıkları: Kompost ve böcek yemi olacak bitki artığında kalıcı pestisit kalıntısının ucuz ön taraması](2026-12-09-trg-030-bitki-artiklari.md) | Bitki artıkları | TR+EU | D | insufficient_evidence | Otomatik tarama |

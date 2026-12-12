@@ -1,0 +1,1351 @@
+{
+ "crop": "c37",
+ "tr": "Pamuk",
+ "en": "Cotton",
+ "date": "2026-12-12",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aydın’ın Efeler ilçesindeki pamuk fabrikasında meydana gelen iş kazasında bir işçi ağır yaralandı. Olay, ASTİM Organize Sanayi Bölgesi’ndeki TARİŞ pamuk fabrikasında meydana geldi. Edinilen bilgiye göre, fabrikada çalışan bir işçi, çalışma sırasında bacağı",
+   "text": "",
+   "outlet": "Instagram",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9McC0zbFBSelVJbmpSS1pUQUNOS2puXzdkdnlsYlJPbmZQS1hOZ0w0X0dlY2JISGtBbWtaanNIUjE2MGpSUTZLVHU1M0ZSTzJjbHc?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Diyarbakır'da sağanak çiftçiyi vurdu! Mısır ve pamuk tarlaları su altında kaldı",
+   "text": "",
+   "outlet": "CNN Türk",
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkszMlUweGVKN2ctTlNITEFoejM5ZUszYXNVUEJsb2tUa1J2aWlrbXdnMU5XbmwxLUJqNVQxaDktN0cwS0dGWFJ4LUNmSmhIWU5GbFE2M3Nmc2hzX2d0Tkh2cFE5OEtVVEdkOE1odGE1WXZvdjN5Zm1oWWd6NnJXT2U1ZkZ6dE50SjhKSnVFS0dfMm9TclVRN1MxOG95Y3J3?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Özbekistan'da rekor pamuk hasadı: 2027 için hedef daha yüksek",
+   "text": "",
+   "outlet": "Euronews",
+   "date": "2026-11-06",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMmJELWNUcUpYRm9mRV9TaUFqTFFfeFpFemtEcjlpQXpoUi1HTEdpdDY5RUlxYXR1MnhzWFkyQk8xUTNzU1RscElSUW8ydDAzc2pUek1HeGxYeVJudWdrN3ZnTlZwMXNXa2EzQ0lwWjQ0MHdGcTRBd0FUOFpRdGlnZC10Ui1HUU5zYVZtSzNFSU5WRVk1dE83RjN3X2c4RlVNYzh0bDhKTXJqTDNEVjF3Sm0zNkVFazgtaFpSQkhxYnNLdXc?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye’de pamuk alarmı! Kuraklık tekstil sanayisinin ham madde tedarikini de tehdit ediyor",
+   "text": "",
+   "outlet": "Gıda Bülteni",
+   "date": "2026-11-09",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVHEzaFgxQlpTOHBjcUxPOVlRLUhua2NDd19rZjRIRENPRXF5N2RLNVd5aW50RGFLMS14VnhHTFh5RHpRbkw0OC1PZ05qNVA3SC1TVi15LTlLaUNQRjNXRkdPeEpPWXl0cEtCcWhHQ2hVVXJGV0V4LWR3MWNHTmFKdFZKQW5Gb1NlRnpqQmc1QkY5cHhjcnhicmF1dzZCNnpnbm1HWnpocE5ERWFaUlU5UjBNVFp4bk51d2lxbmZHcHFQeVVyTzhF?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "PAMUKKALE’DE PAMUK HASADINA SAHADA KONTROL",
+   "text": "",
+   "outlet": "Denizli Yeni Olay Haber",
+   "date": "2026-11-19",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaVpNQWZ3MjhIbWw2TU8yVzF1Qk1Bb2Z6RGZBZUh6eGwyY2hIcnN1TGxhd1Vwb3RacmZtNHFWUmdGLUdyTTVMQjZ0WGdzcU1lMUJ4ZVpmVEtQdVVxX3VVOEZ0c1VZN0xDOXVwWG9sM0ZVLUdVM245S3RlbUNoekxsZmx3Z1pJenJTbmdn?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Pamuk hasadında fiyatlar belli oldu",
+   "text": "",
+   "outlet": "Ekonomim",
+   "date": "2026-09-24",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbnNjeG5NaVp6c2J0WXNxeEFhd0JnaDRMTWhhRDhUYndMdlluX1hudklDM1Y5REJPcFdXZnNhd01DQUw4MnRDVF9FS2Qzb29nWWJNN1V5bVhUN1VOLUNwQjRPekFfT1BYNGRXR3NWcGhZVFhVT0pCbVF4NXkxZHhTZU85dU5sVmY3dmcycV8wVjhQaHdh?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şanlıurfa’da pamuk üreticisinin hasat sevinci yarım kaldı! Çiftçiler destek bekliyor",
+   "text": "",
+   "outlet": "Gazete İpekyol",
+   "date": "2026-10-30",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUWtZMk1uUi1BdnNnU1lxQXROcVdpV2ZFbzNnZlhzejdaS0IzTjR3MGtUd3plM3lJWWJyYy0tcnBVeHQ2bWpIQjhUeHVFSUdXOGoycmw2emlDTS1vYWtCZ2NsamZWVU1RdWRGR2gtYXJuX1JzRnpJYWFKMHZkWnAtN3JVVUMxSEtmX3lHUkQ0cnBvUms?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "110 bin dönüm pamuk tarlasında hasat yapılamadı: Nedeni belli oldu",
+   "text": "",
+   "outlet": "Bitlis Haber",
+   "date": "2026-11-02",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQWpOUmc3NWlreVBuemNQOVBaWlFURUtqN1NfeEt3Y2MtUUNxZnNhZkN0c3lnMUNBbTN5UTIwQ0MwYTNpdWVtSXFVbFJvLUtEN2d3Q0s2ejhwSkZ6N3o5b3FmWVh2MjFDYUJVRjdOSUJTY3ktN1lOam1pRDliT2tnM0xPODRYeVBTbGZzaXhXVm5XLXBoYlp2UnltUQ?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Özbekistan, Pamuk Üretiminde Modernizasyon ve Tekstil Odaklı Dönüşümünü Sürdürüyor - Türkistan'dan - Haber",
+   "text": "",
+   "outlet": "TRT Avaz",
+   "date": "2026-11-06",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMThCR1hpQU1MSWxlcXdIWWlteDJQZllwSXliZEhpUG1lbW9vai1ISFhMT0h5TGJfeENqSjJyRExjbmZmMG1HLS1FZkwzMGZ5eEhfTFVpOFZESzZjZUlsdERNXzNnUE1iTFZnaXYtcUhBSmMxMmpZYW1DZmJkRHhWeUlsZFNRTldsM3lzdHVMRk5fSWJvM2pvV1I4eXRCSDFDQjFWRVBIMUdSOFNldVlkVzlhaXJXeGs3cm1rUVFvX3V3SHFvbkJ1TjdxUzQwSXAxQXQxNnVoOXRVOGp1eFZ6ZW9KYndENXpQZnc?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkmenistan’da pamuk hasat sezonu başladı",
+   "text": "",
+   "outlet": "Arzuw.news",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HNEVadnRuMVgwamh4Tm5fUHVwRGhIZjV0WEFkcG9fSG5RSlFRaVBmVnNqRTRiUFFnZmJUdEV0OGg3WmhlSkI3Z1VwNHl5V1E3eVZaRDZJVjBaMkJyLU1tYXJPRmRMMlZ0RS1lS0xoSQ?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Saruhanlı’da pamuk tarlalarında hasat telaşı",
+   "text": "",
+   "outlet": "Manisa Haberleri",
+   "date": "2026-10-06",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWlWX1RRT1BfV1R6Y3VsWlVKMlhtRDJGN0lfS0FXNldpVGR0RTYwNDQ3SXUzMkRCb0RQYkxhcGVvWjJuWWVWandZci1WQmdVWHp3OGlYSzFHS3RRVUNDMHJSU09jaVBvMXZQVkY0QTVueDBOeGsxSHNUalZHei0tS9IBhgFBVV95cUxPRFpMQ2VNTDJxdnZjeEppQndHLW1sZndNaHloMzRUcnQ1SDBpOTQ0Znd4cE5RWk9hRUVYTG8yMksyamo1OUphVHRwYmcwLWQ5dERDMXNXUEdSQjBhTlNDcXlxaThtOFIyUGhrVGRsQ3p3Y2hteTNhT1MxZ3pyRlpVSUxod0JaUQ?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Manisa Ovası bembeyaz oldu! Bölge ekonomisini sırtlayan 'stratejik' üründe hasat başladı",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-10-07",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjVkWXB1MGhCQy1KMFdnUDB2cnNWb2lvU0xjZmRBVVl5d1diSUNDbkJlbTAxdkNaOVhWcUFTYzYzRGFKZ2NxSXNMeWp1dkNXYVZRQ0xKOUhadzE0QUVNVm4tOFdjVWhIZWlkRkVYMTZDZTE0SDY5ZHEwbTNxY1FNTHFXalFfNWIySFNnOUJEeFJCM0p0OG80VDdadmVOWDVBUjNSc1dmV1R3V3ZQUVdHbjA5bXlzMC0zbnA1NnZUQ2RaQWt4cG5iag?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Diyarbakır Ziraat Odası Başkanı: TARSİM pamuk çiftçisini mağdur ediyor",
+   "text": "",
+   "outlet": "Amida Haber",
+   "date": "2026-11-04",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ0dHQ3pzSDlHenkzdVBMS0VseEc0VjFNUERfWWszZWY3UGJaNWZyZE05dUU0Qi14a3p4YmdraDBiT1lLTGY1d0xNVHhmeXE0SEJ2TVdVRnFFY09BM3Eta0N3NTFyRElkSHlwTFdVc0d0VkxfUDZtV0ZyWXJmRWNNc1VSVkJfMmkzdkxHRVhfRjlaU3dJUjgxQmMtVEZSV3hsUUl1ODBGZFh0TWRETUVmQg?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Arıkan: Pamuk üreticisi kilogram başına 5 lira zarar ediyor",
+   "text": "",
+   "outlet": "Afyon Star Haber",
+   "date": "2026-11-18",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTVc1d2tuUXB5azRCX2FPVjRvRTNoakZKUzVsdXdGbnd2X3g1MlozMEp0TElvWFh6Z0RXVU81ZFdOMVd0Yk8zdzg2NzR5NGpRVUJYT1c5N0g3a1lyTmc5Z05ldGtvREhrbDU5dDFJbnNwa0ZfR1phQ3B3UlZMcll1MTNtc1hTOGV5UkRwSl9vNVVsSHJGS2JKVjVOdEhRQQ?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Pamukta dekara başa baş verim kaç kilo? 2026 maliyet hesabı",
+   "text": "",
+   "outlet": "TarımTR",
+   "date": "2026-09-23",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcnRINUszY2U1Vzc4QUI3YlBFdDFyYUJqQWZwUWxqNVpGWUMxZy1vVVdiclJ6YW1sR1hlTWY5SDVBM21pTEF6UXdFZTdJQm5uaDQ1aUNIb3pZOVo5djVpc3NoeTRxbFhZN2Y0QUN2ZUxOYzhWMEVSU2FuZnd1dTZxZmtrck1TNmJHTmc?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hasat Bitti, Çukobirlik Pamuk Alım Fiyatını Daha Yeni Açıkladı",
+   "text": "",
+   "outlet": "Urfadasın",
+   "date": "2026-10-30",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSGl0bk1KaERLS05UX1JMcDNIUE9RYWhuemJpV05LeFI0VUtxejRqQzBnS3ZiV0J2UzZqVXppaXc5dWl0VnJadWxsTXpXdlA2aXpxUWZFM3dOd0t2QnVSekpSWnpTMlVPNjVyT1JDZzJub3I5UnhqWV9IbHFnNnZROWNkMHYta3hEdTRmemhuQzY?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Özbekistan pamuk hasadında elle toplamayı bitiriyor: Hedef yüzde 100 makineleşme",
+   "text": "",
+   "outlet": "Kırım Haber Ajansı",
+   "date": "2026-11-09",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRXZtZ1dsU1kwSUtjNU9sckd6YWwtUk1oZG04NW5PWHM3UXFOb3Fqcnh3YzlBVW42U1lXcFQxcHZtcW1VaU12V1hkUWdFMEFJWm1DeFM3YUs4UDFJQnZPOFdLLTZYTjBYMFZiWm5hc19QRnhDdVBSWGpKM2FxZE5IYzB5MkRlakk0dnc0amkyVGtIenI1WnZVcXR0UWJGZU5RZXJpYWpGdVFUWlRqNXZWTm56dDZRLVRaUnMySmxEdw?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Beyaz altın için hasat başladı: En önemli üretim merkezlerinden Saruhanlı'da son kontroller yapıldı",
+   "text": "",
+   "outlet": "Yeni Şafak",
+   "date": "2026-10-06",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ1FFdjktdlZJQndZUzA0bzdHZUJVX0IxSldxb2xiaExVSS1Xd3pNeU12cFB2RUkyYndBSUR4NGd0NDljSFhyeVBsUW81cFUzUUlqLUNSZ3BOZXFyUVVhaWx6eDZUd1pEQXBnOVhzZ0I2NlViWjM0bkY5Rk10RlJMYnJORGttUGVIN1RsMnc3ZFgxOE05T1NneWJZSWktR3gySnQ3MGF3NFRhSmxFVm12cTVVVTFsREI5Ui0xVkNlZkp6TWZSZzJqaVZfZFVtWWdiME0zX2hvRDVCakJnd0pr?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Pamuk üreticisi kilogramına 50 TL bekliyor: Söke'de hasat başladı",
+   "text": "",
+   "outlet": "Ekonomim",
+   "date": "2026-09-13",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMUN3WGhlbHdBWGlXMUxXczRGdFlxazdCN3Q0U1lnQWhMR1A2VjJfMTFuX1h1b2pRMzE0WTNLSkZMcndwU1oxU1ZUV3ZKWldsa1lLVkx4OXhYakVjNF9Cc3FLdm1lbGR5QnNTRUlGN0hyNy1xZFdXUndpVC1tenRmdTdMbGFxam1tM3JoV1ZsQnc3WWZJeC1ZT0I5YUZId0UwQTJhWlFaNWFOb212Vm9WeDJTWFhfNmM3MWc?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Pamuk fiyatları küresel ekonomideki yavaşlama beklentilerine rağmen yükselişini sürdürüyor",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2026-04-15",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcWlwZVBnV3c2am05S2M5dEppYWhvVDBuam1NaW5RWHVtd1N6SUh2ck1haHFwTXRjLXJ4R1hTenBvdmd5U3VHVGNSS0FHWGhPUUVoTy1rZF9YWUs5VXVzMWkxYlpmTGZxdnVxdlNXNmozSkNSemVpYm1zVWJWZXZqMUVlcmF2T0hSX09JbVJSeXFIVjFyS3V2SVVocktpZy1mZ1dhVW5EUUxaU1k0YTZzMi1wUjE2RmI4a1ZVWWFwVE05eUNwdXMxdjZObw?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kuraklık ve sıcaklar pamuğu vurdu, fiyatlar yükseldi",
+   "text": "",
+   "outlet": "agronews.com.tr",
+   "date": "2026-08-24",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN1I3RFQzeWdKeWJoMVZ4RXQ0Ym5PZWwxYkpSRlVJa2V5TklSXzdKWDdVRVNwUmlvdzhvbDh1Y3VwT3Jxbzd6UDdwS3BvMWVhS2h5dXZKVU9YX2c0UHNKMzFuLWptZlNNUElrNGoySUVaMGp1YUN0ZGZ6N2pTTjQ2ZEN3cG5RdmkwcFc5cHh3NGVyYURheXVaTA?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Saruhanlı'da 'beyaz altın' için büyük gün geldi! Tarlalarda dev hasat mesaisi başladı",
+   "text": "",
+   "outlet": "Posta",
+   "date": "2026-10-06",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMFRCSWNCb3JqVUVsUll5VnFNYWhxcHBUWUNzdGh5U3ZvcHVLN0JLSXJQOEQyenJBWlRObTg1RjQ5V0lGZE1McTZfZTdpTV9FcXpHZ2JLcW1DSzkzbG9yNnZtZnV0RWhKci1ONkl2NkhBRUhWUm5rc28yYWg2OGdPOXg0cDhKNWltYW5aak55aFdRLVBGUFMwaUtWSHd0WGxkSzNsaWdrVlZ4enZrS2VKeHJyR3hRMWJJM056eHRn?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aydın’da pamuk hasadı mercek altında",
+   "text": "",
+   "outlet": "Aydın Denge Haber",
+   "date": "2026-10-26",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ2NXX3pSZ3QzbVJaWmVBSWRZQXJpWkdrUmpxRlRJZXJLM3FfLXV1Q2o1emxiczBvYmJ5RWNHU2JXc3RNYWxzZHVuX0tFR0lKS0lxN1FwdWJXUkhxN1dBV3VoMHZHRHBWMXM2QXJXdG9Ga2diMHdNRHFLeHAzbV9nN2pvdmJSN1R1ZnZscg?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Pamuk fiyatı 100 liraya dayandı: Üreticinin gözü hasatta açıklanacak fiyatta",
+   "text": "",
+   "outlet": "Gıda Bülteni",
+   "date": "2026-09-01",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUnhLaUJCc3NPN3otNnpaakxOd19YdHJoOUtiNlRFNENZX3NPbFVsQVVaOTVVbEctb2Jtelh1THRtUDhhTmllN0p3cHdjb2NyN3dWV2JZRURvY3dwMDBJNW4wWWZteE5Wbk1mVG43ZGh5SkZHb1czTVd2bmxFRFo2M0NkSU9jVVBRblhhTWJ1V0YwdG1SWXhpVHlWazc1QmFKdGJTMkhRTUlRY0xzZ1NRM2RCd3I?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şanlıurfa'da Pamuk Hasadı Toplama Fiyatı Belli Oldu",
+   "text": "",
+   "outlet": "Urfadasın",
+   "date": "2026-09-29",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT3liT0J0Wko5Y201YjdSWTdtcDBta2lsdFhmSlRfbjdxdWJseUVUR1F6V2pGRTl0Wld5UWJWU2FpUlcydm1uQUF2OExGSG9qYVhMa0Y4a05ySkE5Y21raFZhUHpxd1Vya2RsVXZmRVFBUDZYeG5HWmNiU2xTRXN5QmVB?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Koca bir ovayı beyaza boyadı! İzmir'in 'beyaz altın'ında dev hasat",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-10-24",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbGE2QllLYVE2bFpCazFXQWVsYTQ0cDB2WkViX1dFRGloWEFNcFN4dzRFUmc5SlV6cm1fLWhDaEhybDJBM3ltNDNHM1k4VmltUnBvM3lIbXhtY250MERDd3lVV0paZTd5VVNPN01kVmZsMGdvWGkybHJPQ2JEVFVZOTlMWXVBS0Q4TkJaWGtSdDFFWWg5YzN4U1RrZ1FKU2JKbTkxYzlhb0xkVGVU?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "1 dekar sulama kaç TL? 2026’da mısır, pamuk ve şeker pancarında maliyet hesabı",
+   "text": "",
+   "outlet": "TarımTR",
+   "date": "2026-09-25",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHhRNG8wZjZ6QU1zMy1nNWNEVFhBSFhRT3lGaVhrM3RTVmtFNjlPdG5mcG9WY3hLWVVsYmEtdnZkN3U1T2tvX2JnSGxRWDhxTUI1WlpkYnlVWkljYjBqTnp0SGFPMmZUN2xYc2RHWFRKbnhWLUxqSXdyQXIycHBXWU5jWm5nbDZEQ0NWZVd0eU9ya0EwZmRmQVpVZ1liQXZI?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aydınlı pamuk üreticilerine zararlı uyarısı",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-07-05",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWjQyQ0N3UmR6QVJfWGt5UlBpMkx6SDg4TVRJSUxtbDRDZ3pXYWRFNVpCMTgtN045aDFSemFoUzNzamhyMDIyY0lSNVEwQ0RVbmV1QVJtYlBZTUdMSk9mRTVJVDhiS2lrRmlydWcyRzI1WTRHYzRrWndiLU8zUEdqN0FOaDBBWmJQcGdKMEN0bFNxWE9zRWpRZ0RobHJVTnBvLTRVdjZjLWQ0QQ?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Avrupa'nın bile tescillediği 'beyaz hazinede' beklenen hasat başladı",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-10-08",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVERKeEwzZXRMMDluTjRiNEM2YVhVOXI4VGx5TnJZTVN3azJJVW0tb3ZWc2k5S2JIelhKNzBRYXZ3NklRUXdSeUNJSG9tQkpFVEZOcTdFVHhTNlJ2S0NIS2tVTFpFSGVJZEVsQjlBbjZ6RERZQU42ZjU4c2dMbVlJT0d1UzdibW5SWTN3V1AwZkpMZEo3NE9BcUVvZWRjYll5LWhJN19ocExDZ1RlcWhR?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aydın’da pamuk üreticisi için endişeli bekleyiş",
+   "text": "",
+   "outlet": "Aydın Kulis",
+   "date": "2026-11-02",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYSnpOekZZTTVHZmgzWjA4WkplNi1iMElrU2Jjcm9Nb0hlSnNnWUVNd2xYVVVhdjBxSkZabTN4TVA3aTdPT1NJdWVrUkwxbXEtdFhEaFRxWGlPbHRrR1B4amd4Unk5MjlacHNnVEYtTjJodFJyWWhKU1c5bFdFUQ?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Nueva ley de algodón de China intensifica control sobre tierras y mano de obra de agricultores uigures",
+   "text": "",
+   "outlet": "Global Voices en Español",
+   "date": "2026-09-29",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeHViQzBsekllSGpOQlNqSHJBaUZsZ2hVN0xqOXo1aXF4T3B1dWhNa1dlUmhEY3dmM0FzZTAxTGlpWnVOR2dOUmhoZmJlaEtLZU5qb1VsTGt1bDRabmhnczBLVzRtTHFDV2VWcXpwTjZsU2tlUmxXWWxObUZtVkNUdVNrOFpJaDdnUHJfVWZGaE9EQl90X1ZucXJOemJKU2VNU0l0ZFg3aEhOOWpZbTFVdXM0NU1WT1d4STNlVmF1WEJVcTFVVC1kSmtiRkQ1SldiSTh1OVlnMWFldw?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Algodón andaluz: buena cosecha, rentabilidad en caída",
+   "text": "",
+   "outlet": "Agrodigital",
+   "date": "2026-09-24",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jd2NsblpfRjJhQ2FCd3dVZ0Y5YWdvRFZSNFJBbEtsNkZKcXhqM3ZvVWdYNlBpQkdLZzk2dGxITFRzSnBKUm82QWZRWFlEUXZYS2hMWF9fbmtRbHZuZkk1alcwbi1HZjdJZFB3bXNicE1ZX2Z6cE9R?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El algodón andaluz que viste al mundo busca su futuro: \"Una buena cosecha no garantiza la rentabilidad\"",
+   "text": "",
+   "outlet": "lavozdelsur.es",
+   "date": "2026-10-25",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObUNhald5RDdSTmJkaThvRjVSN2lTZU1Tck5oYXc5T0hvekgxSzhrVDNDM0l2aF9RV0lWZkdKRGhySXhXU19yYWlkVTVKRTJodTFmSDF5eFlmZlJrN2U0VXp0T3dSN0NzWU16MlI5ZFE4OXdxMnI4RVFVWTZBZ2VnWjFmTmFRNkVEanRRNTRDaWdna25mQ1M0a0RxX0M1Xy1GUk9kcndUckpwVGdZTFU2clpNMUR6TFhBaUlhY1M5cFY2Z09jWGZUTndOTFhIZmNDMVhIa1hQRTNoemNOclZmTUlYZS1XMHZldG9RYmI4RUN2QQ?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Algodón: la humedad sigue golpeando la cosecha y agrava las pérdidas de calidad en Santa Fe",
+   "text": "",
+   "outlet": "Aire Agro",
+   "date": "2026-07-29",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbWt0NHFIMjhHR1FITUhSZlpKbDVHTmx3d2pHbVAwVFNHcFViS1BKLUh5T2F0VHR0SXhwc2twTlJhb3F2VXFudDFRaEFmaVRaVktfaVJ4M2Nfd1lLYWF5VHJvUzc2ZzYyanhKYTZDSkMtNFFTR0t1OVVRVUtleURzamNjZkhhbU1WN18tUzFrUENfUmhvRkNlQ21ma3UwWHF3TE9JX2tJdzQ4b2RpdDNuM1oyLTlHc0xNdjhQV3FSY0JwZUp3dnc?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Cosecha de algodón: El clima demoró los trabajos y generó pérdidas de hasta 30%",
+   "text": "",
+   "outlet": "RTS Medios",
+   "date": "2026-10-05",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVJNc2dWdVpBRlpUbHZuX2xPNlB2aklJTUt4cmJqOGpvZk9LVGdKY3p5Q0YyM3Q2X09jcFZ5emF3U2txLVN6NzkwS2V4MUk4VDZ2YWNGVmhlWGQ0ckVwVnhVcEpJRVh6ZkdWQVY2UWgwRDNUYVhxa21HNWtpT0sxUDNrdmZ4QWJ1SVRHWlhyRkxzMEt6WXhaY0NHeTVHVE5IVmRrWlhR?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cosecha de algodón en la parte final en Santiago del Estero",
+   "text": "",
+   "outlet": "AgroPerfiles",
+   "date": "2026-07-25",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmdUa09SRlZLZEVoQ0FCb2pHNG9qYVVZUVh4WThoOXFOMC1VTXBhb1JpcHgtMHoxU1VnZVVGQlhYOUt6eFktWVo5MURaQlZyS2Z5dkdTeFgxdThlcll1YnZnczdfTEw0cE9uNmZBTlhoZzNyRUd6NGFLMzA3NU4xQTlxNjhBd0lPVDhSU0puSG03YnpTeHc?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El algodón andaluz pierde un 30% de su superficie en siete años y se juega su futuro",
+   "text": "",
+   "outlet": "El Conciso",
+   "date": "2026-10-19",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNVdnR190ZlZSNy1QajVGbXQ4TXNuQnFHQXNKNUtkdndsZXlTQUpTNmZZdklMTWdDaWtkZjZHZGU0UXBtcWIydTVYYV9nTWUyandJZXk3SXg5dTBMdEhELWJaeFk0M1c4ZnlHdTNZQzFJX2dJZllNay1ObmNfQVd2bUowWUFCTmNOVWZjdmlRUEpwQ0FpM3NPTHFpVUFJX1NsZmNr0gGoAUFVX3lxTE9kSGNOTk8wMVRMVzRMTUVZZkI5SEtRRmFlSFJqU3VsV1pHblIyU1NWZU5fM21jVmVFNzZ2N2ZpUHdFcDdEMDltVkV5bG8wWjV1TlhSdDdDZG5HTGR1V0hYbWJCV05VTUF4WlNTN25hLXZKYnVVZ19TVWw1SGxlTG5DNHlicVhYWkRYSEh1bC13S0k0TFpFZ1lZdDRLMVJVcENRcnVnVGdiSQ?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El algodón santafesino termina una cosecha demorada por las lluvias y con pérdidas de rendimiento",
+   "text": "",
+   "outlet": "Radio Amanecer",
+   "date": "2026-09-30",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWlVoMlptTkxCd2dNeUNWZE9rMkFrQmUxWDNrWXlRQUxxcDZsc1l2UFdmX1dpTWFkd0FfUHJLUDdiQWM0N3c3Rm9XeHFjc3NOanRJNE5QX3hzTFJOSllXcmFEUmtka0N1V2ktODVHUkJram5SVjZFUHUtVHp4UGZYcUxEZXNCRFREci04YnlDN2tBWUpFanZPcmthNFcyYl8ta0RCVHVCN3ZzVEY3Y1BwVVdMY3lrZTYyY2lKWVR4eHdDOFlEU1E?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La tecnología impulsa el desarrollo de la industria algodonera de Xinjiang",
+   "text": "",
+   "outlet": "La Vanguardia",
+   "date": "2026-02-27",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRE5vNXU3OUZxeFdoSndoUHBEZXo0LXRIVUZWcWVrM2pCSTFydkRXalpIUzltUFdyRHZZVHZrUzBqTVpmdVN3a3VQZGJNdzRweWQya1pOb3MxcVlNbW5tcS14UWpaQXZGRjVxQWUxTTBLa3FrNTFuS1VJZ3FTOUc4UXVIbVdTR01LLUdDdTFRbkdrTTlJckdpYlRsZk04QmhrVWZvdHd2N3dTODJMT0x1MDRlMExTS1R1aEliY3hBSXotdw?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El algodón cordobés prevé una mejor cosecha pese a perder superficie",
+   "text": "",
+   "outlet": "ABC",
+   "date": "2026-09-14",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUS1CVHhTVDBtRUx1LWJicDhVQlRHWk1tX0hFZ1lubjNyWkgwRVBvTk5haEpyNlpaS3E4dlNvSTI1SldMSzQzT2NZMVM1eDZrZTFtWjRPaGZHd1V2WVdYNURKSTVfb1B3U2hSUVFXbUhLUDJtZ2dLV1o1YzhZUkRrLW85QTBYM3d3QWdKeFR4RE5DUm92QTFtSDFQZTZYRmNPM0FYUGZKNU0zM1ZiTnFNUmVBY0JGdk3SAbwBQVVfeXFMT2dKaWVkYjB5WjFOTldKZVVTRUdrTXBKT2Z0UnFGc0k2Ui1tWTR5RDFTLUtJMm1obFdWUzREM0xvejNtMlJmcGdjLXFCeFl2OWRPekpEdkNjcm5OQmI4ckY3OHV4elVual9GbkpsbVRCZWRMSExqZHduZ3A2bjZrRTV5NGloNDRyangzTlJ5VGs4T3UxU1lOWGczYm9VOXNhY1hfazNnRU04S29qUUdZY05OOXBSMnloQlFFRWE?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La debacle de remolacha y algodón da paso a nuevos cultivos en el Bajo Guadalquivir: quinoa, alcachofa y olivar ganan terreno",
+   "text": "",
+   "outlet": "El Correo de Andalucía",
+   "date": "2026-09-28",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ2Z5MWJPeE1YYmJpQ3hCWHlReERXT2ZzdlVlUDB6YU92dUhTSU9XX3VwLXg4M3FUdnlDX0hMWWZjZUcxSnhqZnNzbkNkdnQtb29NazIzSjlJSDBnMHQyNVNTSzYwNWNqZ1V4SzdZNzBmaHJwU0xfYXdUYjBjY2E0Rm5nNkxONzB4dTFhSWp0NFhUX25OVmVHUnBrTUNRWUtqOEhBb3I5cGFmTnZ3UUHSAbMBQVVfeXFMT0Rpemw3Wk8tYUF5X2c3cUdpN3FvTXdKNkh3Z3RUMVR0NUg4VHVVbWp0cmZWeVRGMlN2VjdNZ0VWYnd0VXZWRE84SUxpb2VBTVNwVVVZMmo3M0RqSE9yM0o5NFVxSENhakI1UEp4ZWRvaXFiWDlQTWVqQm5DdjJPcjB2TUVXNk12SXhnUzJoQ09FZVJXZmtQNUxJb2tpYkhiTDRjWG1VbGJVY19DSERaaVlZRFk?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Asaja Andalucía rechaza aumentar la superficie de algodón y pide blindar la ayuda al productor",
+   "text": "",
+   "outlet": "El Conciso",
+   "date": "2026-09-23",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSTV0S1FMYnhHX01hbXlydUJKU0RNQ3lXazlfM1ktdFdlMTBsdlZrZ0Zfdk1nWklsU3ZrRlRKVW84cEEyMmZTVzU0M3ltOFcyaTNGRmdMTmJzdjhRNlZjdEY4WXNjXzN4R1BKUjhMRlkwOXZBT004bG81WEhuTnowbXl0LVVmRW4xZEtqdUstb3FoU0RUbzByNXdDVHJKTlFQdkdza0VGWnXSAa4BQVVfeXFMT0xiVk9lY25hczU5M2FWUFlURXJhQlFOaHZnSG5UWWRReUhOWkF4dWJEbHNPaURrMWo4Tklzd25tbmNrS2ZJdEsya1k5WGJCeF9pb3pIbWdpZ0VmTndZQUh3U3ZJd250ek9kRS1GanBZVWVNX0c4cHpnWFVuTVViM3NxV1IxUDVac2M3OUpBd2JKOGw4WENqaEd5VXVhY0J2MjgtdTZBdExrbThjSlJB?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Boicot al algodón de Sinkiang: ¿Qué representa para la justicia ambiental y laboral en Asia Central?",
+   "text": "",
+   "outlet": "Global Voices en Español",
+   "date": "2024-07-19",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORFE5NEI2QlNWR3VXSU93cXhMUmhTVUtHOWJJaFZXZ1dWS1pFQ3p6cFZpNVBfV283UVl6WDBwdmNGR2Q3QmpDcGVhb1g5R2E3bXNzUFlzS2lPMTI0NEk3TzFOM3FzTDRNbUs4Ul9UTzI2enBsMm1DTHFVVlVnQnZTZGJWaTZDbXdhbXE0REhQSDdqNGppUzdVUEMyTF94dTVsLWFrNDVNVzc1NklrbTFKVEFyeDVZSVEtTlRVNnNlbGFkR2drbTFxNjFOVW1BendUYUdV?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los (nuevos) esclavos del algodón: trabajan en 18 países para grandes empresas textiles y muchos de ellos son niños",
+   "text": "",
+   "outlet": "EL PAÍS",
+   "date": "2025-01-24",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSWNLdFd0cnZ3cG9oMzhrQm0wanVYNTNib1lYUXoxMDFhZENMSkx0cEtZdjdnMURIVXFvMEZvZGptNll6bjZjTmJTODJxMXMweWVOYms0N19sQ1FwazJpRlU0endQVEpHU25JcVQwUGJ6dDJULXNtYWtNbGNFcmhsOF9LbGRoczZRU25mYWh2NG05VGp1Z0ZjeFFRMWkxTExEUlZTd081ZkU4MXFROVRUUjFVR0laOWQ1U2pWd3FXMGFjbkIxTG01VDA3a0lNSm85eW1icEhrWldjZ2pwb1p2ck81c2ZQRmhGaVBaSUFXa9IBgwJBVV95cUxQYXpVcW05eXFCeDZjS0d2aFRTTG1vSlRXeDlUNGtwaGpabi1kNndoODZMRk83eUp6MDU4UXlwVTFNZDBJS3JqX2NEcXk5WmhLUU8zRUN4S2pZUzM1eVc5M2lFUzRPTnRvOVFVdHN4em5BX0xhVjJWYnJTT0tIOElvVkxTbVVpb3ZHdWlkcTNZdDlHakZGVXR6UGNEdjAyQy1qT1RhTjVNVy1NRkw0NUdsaDZiUmg2dy0yNGZ2VG9yWEtDVXYzaE1LSDBtSU1VX0p6V3Zhd0kyckJaRVVGcFZBRGhQb1d2VFhVUmZTWEtTRXdnR2tjZ19tdXBvZUJucVFDd2dR?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Mario, español viviendo en Australia: “La única dificultad es aguantar psicológicamente, pero en 4 horas cubro el alquiler de todo un mes”",
+   "text": "",
+   "outlet": "La Vanguardia",
+   "date": "2026-01-02",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSnZ4WXBOQ2VkcTd2U2xDS25xLUNDaHZ6OTZUMXp3T2h0X3Y1X0dqc3E5LWFxQU5XbWdJbGR6dEg5cXpwOHFma3kta3BhcGpWb1VEdnF4a3pSM2ZmaW1SSWYwcnM4NWdWRzlGWTl2MUhxTXNuN3pVNW05WmVyeVFpSkozeXQxV0VSWldvTnhNMEhIT2d2eXpFMDFHa0JTaExQNVI3bVFsMlI2T0dxWWliTGJseFkwLWxfdjNENjF3WlF3R3hFNHg4Y0NLazg2N294TUM5SzZBOVUzalp5dE8tQlJLOWVRM2c2emR6eklDQktxRlFWbVJfOGR5eWh0TUpV0gGGAkFVX3lxTE1oQlAtWGc3SVhTQzBYekFucGczdlBOMlQxYzFmaFQyVnk5WmVaa28xNUpHZG5YVVE1ZDR2MU82YnZLdGtZanFBYldsWTIyRF8xUXRmYlNERlUxVUVWbmRCNFZ2S2ZNVHU1ZDNJQi1EdTBZLU44TERXWC1RRGZBZFh3Z1VXbHBPUXpselRyN1JxVVlfaTlCTnBzRVA4cTY2MGJQT0FUV3EwMmIyUm80STlWQ0dCVUM3NVU0MUlpY28yRGRyQ1ZnMGd2eXpIUm90aXZfS2RybnNuOEJzMnVtZ01hSVdTVV9vdXBwdkR6OE9BWkZfV0d1cTliZUx5QjBvQXhENXZLR0E?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çukurova Bölgesinde Üretici Düzeyinde Kütlü Pamuk Kontaminasyonun Önlenmesi",
+   "text": "",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7240993073",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "TÜRKİYE’xxDE PAMUK ÜRETİMİNDE MEKANİZASYON GİDERLERİ",
+   "text": "",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7241410355",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’de Pamuk Üretiminde Mekanizasyon Giderleri",
+   "text": "",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7241122507",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Aydın İli Pamuk Üretiminde Bitki Koruma Sorunları",
+   "text": "Pamuk üreticileri ile yapılan anket çalışması Aydın’ın Koçarlı ilçesinde 2023 yılında 50 çiftçi ile birebir görüşülerek yürütülmüştür. Anket toplam 34 sorudan oluşmakta olup 17’si yabancı otlar ve bitki koruma sorunları ile ilgilidir. Çalışmada elde edilen bulgulara göre; üreticilerin tamamı erkektir ve %32’si ilk okul mezunudur. Çalışmada pamukta bitki koruma sorunları ile ilgili verilere bakıldığında; yabancı ot olarak en çok Kanyaş (Sorgum halepense) (%41) ve Köpek üzümü- Solanum nigrum en az ise Yapışkan otu- Setaria verticillata (%4) ile süpürge otu-Descurainia sophia (%2)’nun sorun olduğu görülmüştür. Çiftçiler zararlı olarak iki noktalı kırmızıörümcek (Tetranchus urticae) (%38) ve afit (%28)’in en yoğun olarak görüldüğünü ve problem olduklarını belirtmişlerdir. Çalışma sonunda çiftçilerin bitki koruma sorunları hakkında yeterince bilgi sahibi olmadıkları, bu konularla ilgili gerek",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2024",
+   "url": "https://doi.org/10.24925/turjaf.v12i5.795-802.6486",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Şanlıurfa ilinde pamuk üretim desteklemelerine yönelik üretici beklentilerinin değerlendirilmesi",
+   "text": "Tarımsal üretim ülke ekonomimizdeki yeri ve önemi hem ekonomik ve hem sosyal açıdan önemi oldukça büyüktür. Bunun yanında tarımda yaşanan risk faktörleri ve doğa koşullarının belirsizliğinin yüksek olması, teknolojideki gelişmelere rağmen doğa koşullarına bağlı olması sektörün desteklenmesini, korunmasını ve bu yönde tarımsal politikalar belirlenmesi gerektirmektedir.",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7241154540",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye'de pamuk üretimi politikalarının üretici ve ihracatçı firmalar üzerine etkilerine yönelik bir araştırma",
+   "text": "Bir endüstri bitkisi olan pamuk, Dünyada yaklaşık olarak 75 ülkede yetiştirilmektedir. Tekstil ve gıda endüstrilerinde temel girdi olarak kullanılan stratejik bir üründür. Pamuk işlenmesi aşamalarında çırçır, dokuma ve tekstil gibi üretim zincirlerinde önemli istihdam imkanları ve katma değer sağlayan, ekonomik değeri yüksek bir bitkidir. Sektörlere uygulanan politikalara bağlı olarak, Türkiye'deki pamuk üretimi miktarı yıllar itibariyle düşüş göstermektedir. Araştırmada İzmir ilinde üretim yapan pamuk üreticilerinin, üretime yönelik verilen teşvik ve üretim politikalarını nasıl algıladıkları ve politikalara karşı tutumları tespit edilmeye çalışılmıştır. Ayrıca, pamuk sektörünün önemli faktörlerinden, çırçır, dokuma ve tekstil işletmelerinin, ihracat sürecindeki sorunlarının ve üreticilere verilen bu desteklerin sektöre etkilerinin tespiti yapılmaya çalışılmıştır. Tezin ilk bölümünde, pa",
+   "outlet": "Manisa Celal Bayar University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7240318867",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Diyarbakır İli Pamuk Ekim Alanlarında Sorun Olan Yabancı Otlar ve Uygulanan Kontrol Yöntemlerinin Araştırılması",
+   "text": "Diyarbakır’daki pamuk alanlarında yabancı otların mücadelesinde karşılaşılan sorunları değerlendirmek amacıyla 2016’da 80 üreticiye anket uygulanarak yürütülmüştür. Ankette yabancı ot ve herbisitlerle ilgili 16 soru sorulmuştur. Araştırma sonucunda pamuk üreticileri açısından problemli yabancı otlar %51 domuz pıtrağı ( Xanthium strumarium L.), %22 it üzümü ( Solanum nigrum L.), %8 fener otu ( Physalis spp.), %5 horozibiği ( Amaranthus retroflexus L.) ve %5 kanyaş [ Sorghum halepense (L.) Pers.] olarak saptanmıştır. Ankete katılanların %41’i çıkış öncesi total herbisit (%100’ü glyphosate) kullandığını bildirmiştir. Geniş yapraklılar için %94’ünün ekim öncesi (%55’i pendimethalin, %33’ü fluometuron, , %5’i benfluralin, % 2’si trifluralin, %1’i metholachlor-S+benoxacor) ve %6’sının çıkış öncesi fluometuron kullandığı belirlenmiştir. Dar yapraklılar için %88’inin çıkış sonrası herbisit kulla",
+   "outlet": "Ege Üniversitesi Ziraat Fakültesi Dergisi",
+   "date": "2018",
+   "url": "https://doi.org/10.20289/zfdergi.391286",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kuzey benin'de pamuk ve soya üretim faaliyetinde çocuk işçi çalıştırma düzeyi, aile ve çocuklarda çalışma istekliliği, üretici tercih eğilimi ve etkileyen faktörlerin analizi",
+   "text": "Bu araştırma, Kuzey Benin'de pamuk ve soya üretiminde çocuk işçiliği eğilimini belirleyen faktörlerin incelenmesi amacıyla gerçekleştirilmiştir. Bu kapsamda çocuk işçiliği aktörleri olan pamuk ve soya üreticilerinin çocuk işçi çalıştırma kararı, düzeyi, yoğunluğu ve çocuk işçi tercihini etkileyen faktörleri bütüncül bir çerçevede analiz edilmiştir. Ayrıca pamuk ve soya üretiminde çalışan çocuk işçilerin çalışma istekliliği yani gönüllü ya da zorunlu çalışma durumlarını etkileyen faktörler ve çocuk işçi ailelerinin çocuk işçiliğine yönelik tutum ve istekliliklerini belirleyen etmenler ortaya konulmuştur. Araştırma alanı olarak, Benin'de çocuk işçiliği oranının yüksek olduğu ve tarımsal faaliyetlerin yoğun olduğu kuzey bölgede; pamuk üretimi için Banikoara ve Sinendé, soya üretimi için ise Ségbana ve Nikki toplam 4 il belirlenmiştir. Çalışmanın ana materyalini, 2025 yılı Mart ve Nisan ayla",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2026",
+   "url": "https://openalex.org/W7241535400",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "ORHAN PAMUK ROMANLARINDA “ÖTEKİ”",
+   "text": "Birey, toplum hayatı içinde bir kimlik oluşturabilmek için öncelikle kendisini tanımladığı bir “ben” kavramı geliştirir. Sonra kendini “diğerleri”nden ayıran noktalar üzerinde durur ve kendisini diğerlerinden ayırırken onların kendisinden farklı yönlerinin de açığa çıkmasına sebep olur. Böylece “ben” kimliği oluşurken iki taraflı bir ayrılık süreci yaşanır. Bu durum, özne diğerlerini kendinden daha aşağıda konumlandırdığında “ötekileştirme”ye dönüşür. Benzer durum toplumlar için de geçerlidir. Gerek bireysel gerek toplumsal düzeyde olsun ötekileştirme olgusuna, edebiyat eserlerinde sıklıkla rastlanır. Orhan Pamuk da romanlarında yoğun bir şekilde “öteki” kavramı üzerinde durur. Hatta çoğu romanının çatışma ve entrik unsurunu sağlayan dinamiğin “öteki” olduğunu söylemek gerekir. Yazar özellikle son romanlarında 1980 sonrasında Batı kültür dairesine Amerikan tipi tüketim alışkanlıklarıyla ",
+   "outlet": "Avrasya Uluslararası Araştırmalar Dergisi",
+   "date": "2017",
+   "url": "https://doi.org/10.33692/avrasyad.509683",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Üretici Koşullarında Pamukta (Gossypium hirsutum L.) Yaprak Döktürücü Uygulamasının Bazı Morfolojik Özellikler Üzerine Etkisi",
+   "text": "Bu çalışma, üretici koşullarında yaprak döktürücü (defoliant) uygulamalarının pamuğun bazı morfolojik özelliklerine etkisini belirlemek amacıyla, Aydın ili Efeler, Koçarlı, Söke, Didim ve Germencik ilçelerinin köylerinde on üretici tarlasında, 2019 üretim yılında yapılmıştır. Çalışmada Gloria pamuk çeşidi materyal olarak kullanılmıştır. Deneme tesadüf parselleri deneme desenine göre yürütülmüştür. Çalışmada, defoliant uygulama öncesi toplam koza sayısı, açmış koza oranı ve toplam yaprak sayısı ile defoliant uygulama sonrası açmış koza sayısı ve açmış koza oranı, yeşil yaprak sayısı, bitki üzerinde kalan kuru yaprak sayısı, yaprak döküm oranı, pamuk nem içeriği ve çırçır randımanı özellikleri incelenmiştir. Denemede defoliant uygulama sonrası açmış koza oranı, pamuk nem içeriği özellikleri yönünden üretici uygulamaları arasında istatiksel olarak önemli farklılık olmadığı tespit edilmiştir",
+   "outlet": "Adnan Menderes Üniversitesi Ziraat Fakültesi Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.25308/aduziraat.879323",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Dünya Pamuk Tarımı ve Ekonomiye Katkısı",
+   "text": "Pamuk, bitkisi, geniş kullanım alanları, oluşturduğu katma değer ve istihdam olanakları ile yetiştirildiği yörelerin ve ülkelerin ekonomisine olumlu katkılar sağlamaktadır. Dünya pamuk ticaretine bakıldığında, 2020/21 itibarı ile Hindistan, ABD, Çin, Pakistan ve Brezilya gibi birkaç büyük üretici toplam dünya ihracatının yaklaşık yüzde 70’ini gerçekleştirmektedir. Bununla birlikte uluslararası pamuk ticaretini belirli hükümlerle disiplin altına almaya çalışan Dünya Ticaret Örgütü (DTÖ) üyesi ABD ve AB ülkeleri gibi ülkeler ve Çin, kendi çiftçilerini korumak üzere ekonomik ve siyasi güce dayalı politika araçları geliştirebilmektedirler. Bu durumda, gelişmiş ülkeler tarafından uygulanan yüksek zirai sübvansiyonlar, dünya pamuk fiyatlarını baskı altına almakta ve dünya pamuk pazarında yeni yeni yer almaya çalışan, ancak ağır ekonomik koşullar altında bulunan Afrika ülkeleri gibi az gelişmiş",
+   "outlet": "MANAS Sosyal Araştırmalar Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.33206/mjss.858702",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Muz Kabuğu Ekstraktının Pamuk ve Pamuk-Poliester Karışımlı Kumaşlarda Güç Tutuşurluğa Etkisinin İncelenmesi",
+   "text": "Pamuk ve poliester günümüzde en çok kullanılan konvansiyonel lifler olarak tekstil endüstrisinde önemli bir paya sahiptir. Bu elyafların güç tutuşurluk terbiye işlemlerinde kullanılan kimyasallara alternatif olarak çevre atık yükü düşük ve sürdürülebilir doğal malzemelerinin elde edilmesi çalışmanın çıkış noktasını oluşturmaktadır. Bu noktada doğal materyallerden birisi olan muz kabuklarının, yapılarındaki potasyum, magnezyum ve kalsiyum mineralleri dolayısıyla tekstil materyali üzerinde bir alev almaya karşı kalkan görevi görebileceği düşünülmektedir. Çalışmada, ilk olarak muz kabuğunun yapısından ekstraksiyon yöntemiyle büyük boyutlu ve yabancı maddeler uzaklaştırılmıştır. Bitkisel atık ekstratları ilk olarak yakma, haşıl sökme, merserize ve kasar ön terbiye işlemleri ile aynı gramaj ve konstrüksiyona sahip %100 pamuklu kumaşlara emdirme ve kaplama yöntemlerine göre uygulanmıştır. İkin",
+   "outlet": "Kahramanmaraş Sütçü İmam Üniversitesi Mühendislik Bilimleri Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.17780/ksujes.828681",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Taci̇ki̇stan’da pamuk üretemi̇ni̇n ekonomi̇k anali̇zi̇",
+   "text": "Tacikistan bir tarım ülkesidir. Tacikistan’da yaklaşık olarak nüfusun ¾’ü kırsal alanlarda yaşamaktadır ve bu nüfus tarımla ilgilenmektedir. Ülke ekonomisinde en yüksek payı tarım sektörü oluşturmaktadır. Ana ürün olarak pamuk sektörde ilk sırada yer almaktadır. Pamuk ekonomik açıdan çok pahalı, yaygın ve zorunlu kullanım alanlarına sahip olması nedeniyle oluşturduğu katma değer ve istihdam olanaklarıyla da üretici ülkeler açısından büyük ekonomik öneme sahip ürünlerin başında gelmektedir ve “Beyaz Altın” olarak adlandırılmaktadır. Pamuk üretimi ve ticaretinde Çin, Hindistan, ABD, Brezilya, Pakistan, Türkiye ve Özbekistan dünya piyasasında önemli yere sahip ülkelerdir. Dünyada toplam 77 ülkede pamuk üretimi yapılmaktadır. Taciskan bu ülkeler arasında önemli bir yere sahip konumdadır. Her sene yaklaşık olarak dünyada 27315 milyon ton pamuk üretilmektedir. Günümüzde Tacikistan’ın hemen hem",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2020",
+   "url": "https://openalex.org/W3156705122",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Dünya Ve Türkiye’de Pamuk Üretim Ekonomisi",
+   "text": "Öz: Bu çalışmada dünya ve Türkiye'deki pamuk arzı, kullanımı, maliyetleri ve pamuğa yönelik destekleri incelenmiş, pamuk üretim ekonomisinin ülkeler açısından durumu tartışılmıştır. Böylece dünyadaki pamuk üreticisi ülkeler ile Türkiye'yi karşılaştırma imkânı elde edilmiştir. Pamuk öncelikli olarak lifi ile tekstil ve hazır giyim sanayinin hammaddesi olmasına karşılık yağ, yem, enerji alanlarında da kullanılan önemli bir endüstri bitkisidir. Küresel olarak seksene yakın ülkede üretilen pamuğun %80'inden fazlası Türkiye'nin de aralarında bulunduğu yedi ülkede üretilmektedir. Türkiye'de üretim istihdam ve ihracatta çok önemli bir yer işgal eden, sanayileşmenin ve küresel pazarlarda varlığın önemli bir parçası olan tekstil ve hazır giyim sektöründeki gelişmelere paralel olarak pamuk ihtiyacı da giderek artmakta üretimin artırılması kritik önem arz etmektedir. Pamuk üreten ülkeler açısından ",
+   "outlet": "Tekstil ve Mühendis",
+   "date": "2021",
+   "url": "https://doi.org/10.7216/1300759920212812208",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Hidrofil pamuk üretiminde alternatif yöntemlerin araştırılması",
+   "text": "Dünya nüfusundaki yaşlanma ve yaşam kalitesine paralel olarak, sağlık ve hijyen sektörlerinde kullanılan, tıbbi ve kozmetik tekstillere olan talep hızla artmaktadır. Bugün tıbbi ve kozmetik tekstiller tekstil endüstrisi için önemli bir pazar oluşturmaktadır. Bu açıdan alternatif uygulamalar geliştirmek, talebi karşılamak konusunda hem üretici hem de tüketici için önemli olacaktır. Bu çalışmanın amacı hem tıbbi hem de kozmetik amaçla kullanılan hidrofil pamuk üretimi için alternatif yöntemler araştırmaktır. Bu amaçla, başta ozon gazı olmak üzere enzimler, ultrasonik enerji ve doğal boyalar kullanılmıştır. Bu çalışma sayesinde renkli, beyaz, kokulu, antibakteriyel gibi farklı özelliklere sahip hidrofil pamuk üretimi hedeflenmiştir. Çalışmada; penye hattına ait pamuklu cerler konvansiyonel ve enzimatik yöntemlerle ultrasonik yıkama banyosunda ultrasonik enerji kullanılarak ve kullanılmadan ",
+   "outlet": "Erciyes University - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7239669945",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Manisa İli Pamuk Üreticilerinin Bitki Koruma Uygulamaları",
+   "text": "Bitkisel üretimde ürün kayıplarına neden olan bitki koruma sorunları doğası gereği dinamiktir. Uygun mücadele programı agro ekosistemde sorunların iyi analiz edilmesine bağlıdır. Üreticilerin konu hakkında yeterli bilgi düzeyine sahip olması uygulamanın başarısını arttırmaktadır. Bu çalışmanın amacı Manisa ovası (Şehzadeler ve Saruhanlı) pamuk üreticilerinin bitki koruma uygulamalarında karşılaştıkları sorunları belirlemektir. Hazırlanan 20 soruluk bir anket basit rastgele örnekleme yöntemine göre seçilen 35 yerleşim yerinin %65’inde ve 471 üreticinin %21,23’i ile yüz yüze görüşülerek yapılmıştır. Üreticilerin %30’u tarla ve %70’i ise bağ bahçe tarımı yaptıkları ve tarla tarımı yapanların %21’inin pamuk ektikleri görülmüştür. Pamuk üretiminde, pazarlama en önemli sorun olup, bitki koruma problemi ikinci olarak bildirilmiştir. Çiftçiler pamuktaki önemli yabancıot türleri olarak Sorghum ha",
+   "outlet": "Journal of Advanced Research in Natural and Applied Sciences",
+   "date": "2021",
+   "url": "https://doi.org/10.28979/jarnas.890313",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mısır Ülkesi Pamuk Üretiminin Gelişme Faktörleri",
+   "text": "ÖzAmaç: Mısır ülkesi pamuk üretimindeki düşüşlerin nedenlerini araştırmak, Mısır pamuğunun yerel ve küresel pazarakatkısını ortaya koymak, Mısır’ın kaliteli pamuğunun nasıl tekrar tarımsal kalkınmanın önemli itici gücü olabileceği ile ilgiligelişme faktörlerini tartışmaktır.Tasarım/Metodoloji/Yaklaşım: Araştırma materyalini Mısır ülkesi Fayyum şehrine bağlı köylerde yaşayan ve pamuktarımı ile uğraşan çiftçilerle yapılan yüz yüze anket görüşmeleri oluşturmaktadır. Parametrelerin hem kendi aralarında hem debağımlı değişken ile aralarındaki ilişkiyi anlayabilmeye fırsat tanıyan multinomial model kullanılan çalışmada farklı modellerkurulmuştur. Pamuk üretimi ile ilgili sorunların araştırıldığı modellerde üretim sorunları bağımlı değişken olarak kabuledilmiştir. Girdi tedariği, doğal faktörler, üretim tekniği ve genel tarım politikaları başarısızlığının bu konuda etkili olupolmadığı araştırıl",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7239519591",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "RUSLARIN TÜRKİSTAN’DA PAMUK ÜRETİMİ VE TİCARETİ",
+   "text": "Bu çalışmanın amacı Rusların, Bolşevik devrimine kadar Türkistan’da uygulamış olduğu pamuk ekimi ve ticaretini ayrıntılarıyla ortaya koymaktır. Hive Hanlığı ve Buhara Emirliği’nin varlığını vasal da olsa devam ettirmelerinden sebep çalışmanın kapsamı dışında bırakılmış, Türkistan Genel Valiliği’ne bağlı Seyhun (Sır Derya) havzasında yapılan pamuk ekimi ve ticareti ayrıntılarıyla ele alınmıştır. Zira Ruslar tarafından tutulan istatiksel raporların çerçevesi de bu doğrultudadır. Türkistan’da pamuk ekimi tarihin eski dönemlerine kadar uzanmaktadır. Rus işgalinden evvel bölgede pamuk tarımı aile işletmelerinin ihtiyacını karşılayacak ölçüde gerçekleştirilmiş, büyük alanlarda yoğun bir tarım söz konusu değildir. Bunun başlıca sebebiyse pamuk tarımının fazlaca iş gücü gerektirmesi ve dolayısıyla maliyetli bir kültür bitkisi olmasıdır. Türkistan’da hanlık idarecileri tarafından vergiler genelde",
+   "outlet": "Genel Türk Tarihi Araştırmaları Dergisi",
+   "date": "2024",
+   "url": "https://doi.org/10.53718/gttad.1428904",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Establecimiento de las bases genéticas para la mejora del algodón en el Valle del Guadalquivir",
+   "text": "El algodón (Gossypium spp.) sigue siendo en la actualidad la principal fuente de fibra de origen natural a nivel mundial, y es uno de los cultivos que más enriquece a la población rural por la alta mano de obra demandada en todo el proceso industrial de la fibra (producción, desmotación, hilatura, tejidos, confección y distribución). Dentro de la Unión Europea, el algodón tiene un papel fundamental en el gran mercado de la moda, pero especialmente a nivel social para los dos únicos Estados productores, Grecia y España, con el 79% y el 21% de la superficie cultivada respectivamente. En estas regiones el algodón y su industria asociada generan más empleo y beneficios que ningún otro cultivo alternativo. Sin embargo, numerosos motivos políticos, bursátiles y de competencia con otras fibras han provocado en los últimos años una gran incertidumbre en el sector algodonero europeo. En España, c",
+   "outlet": "Universidad de Córdoba Insitutional Repository (Universidad de Córdoba)",
+   "date": "2018",
+   "url": "https://openalex.org/W2804364605",
+   "countries": [
+    "CO",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Diseño e integración de un chatbot para una aplicación de gestión de cultivos de algodón",
+   "text": "El propósito de este proyecto es el diseñar, desarrollar e integrar un chatbot orientado a la gestión de cultivos de algodón en Angola, llevado a cabo durante unas prácticas de empresa, dentro de una aplicación de gestión agrícola real. Todo esto con la intención de mejorar la experiencia de usuario y optimizar la toma de decisiones agrícolas a través de sistemas que interactúen con el usuario utilizando el lenguaje natural. En un principio se contempló el uso de técnicas avanzadas de ajuste fino o finetuning sobre modelos de lenguaje ya existentes. Sin embargo, tras una serie de pruebas preliminares y ante las limitaciones que presentaba este enfoqué se desechó la idea. Tras investigar las alternativas se optó por el uso de n8n de tal forma que el enfoque final que se adoptó consistió en el desarrollo de cinco funcionalidades independientes desarrolladas con n8n, que podrían integrarse ",
+   "outlet": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+   "date": "2025",
+   "url": "https://openalex.org/W7213217693",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Determinación de Periodos de Mayor Sensibilidad al Estrés Térmico por Altas Temperaturas en la Etapa Reproductiva de Cultivares de Algodón",
+   "text": "El cambio climático se presenta en todos los ecosistemas y especies en todas las regiones del mundo en respuesta al aumento de la temperatura. Este aumento de la temperatura causa efectos negativos asociados a las pérdidas de rendimiento. Final yield has been shown to be strongly influenced by temperature in cotton (Wanjura et al. ,El periodo reproductivo en el cultivo del algodón es el más crítico ante altas temperaturas. El objetivo fue determinar en la etapa reproductiva los subperiodos susceptibles al estrés térmico por altas temperaturas en el cultivares de Algodón. Los tratamientos consistieron en dos subperiodos de estrés térmico i) pimpollado ii) en 50% de floración en ambos momentos fenológicos se instalaron las carpas para lograr el aumento de temperatura, dichas carpas de material de polietileno transparente durante 14 días en cada subperiodo. El desarrollo y crecimiento de la",
+   "outlet": "Ciencia Latina Revista Científica Multidisciplinar",
+   "date": "2025",
+   "url": "https://doi.org/10.37811/cl_rcm.v8i6.15659",
+   "countries": [
+    "AR",
+    "ES",
+    "PE"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Sistema de riego del Río Dulce, Santiago del Estero, Argentina. Brecha de rendimientos y productividad del agua en los cultivos de maíz y algodón",
+   "text": "La Tierra recibe, entre otros, el apelativo de \"Planeta Azul\" debido a que el 70% de su superficie está cubierta por agua. Sin embargo, sólo el 2.5% es agua dulce, el 97.5% restante son mares y océanos de agua salada. Del 2.5% de agua dulce, sólo el 0.3% está disponible en ríos, lagos y embalses, el 30% se encuentra en acuíferos subterráneos y el resto está congelada en los casquetes polares y glaciares. Resulta claro que sólo una muy pequeña porción del agua de la Tierra está actualmente disponible para cubrir las necesidades de la humanidad: agua potable, agricultura e industria. Se estima que en el mundo hay alrededor de 1,500 millones de hectáreas de tierras de cultivo, de las cuales 277 millones disponen de riego. Del total del agua dulce derivada para los distintos usos, el riego es el principal usuario del planeta, con aproximadamente el 70% del total se usa para el riego de los c",
+   "outlet": "Americanae (AECID Library)",
+   "date": "2016",
+   "url": "https://openalex.org/W2253578490",
+   "countries": [
+    "CO",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación de la Eficiencia en el Uso del Agua (EUA) en el riego por superficie y por goteo en el cultivo de algodón en una granja piloto en la provincia de Bujará (Uzbekistán)",
+   "text": "El marco actual del cultivo de algodón en Uzbekistán (Asia Central) está definido por factores globales como el cambio climático y factores locales como el nuevo contexto de liberalización en la producción agraria. El desarrollo de la actividad agraria en Uzbekistán se caracteriza por cambios importantes en la estructura productiva y en la tenencia de la tierra, por la intensificación de los problemas medioambientales, que se materializan principalmente en la desertificación del Mar de Aral y en la salinización de parte de las tierras de regadío, por el significativo aumento de la demanda de productos agrarios a causa de la alta tasa de crecimiento de la población y por el desarrollo de nuevos sectores económicos que requieren recursos hídricos adicionales. La agricultura practicada en esta región es exclusivamente de regadío, dada la escasez de las precipitaciones y el cultivo del algod",
+   "outlet": "Congreso Nacional de Riegos",
+   "date": "2024",
+   "url": "https://doi.org/10.17561/xxxix_cnr.pb03",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Contaminación de aflatoxinas en frutos secos: un problema emergente",
+   "text": "Las aflatoxinas son micotoxinas producidas por hongos de suelo del género Aspergillus, principalmente A. flavus y A. parasiticus. Por su alta toxicidad, están reguladas en numerosos alimentos para consumo humano y animal. Ambas especies crecen sobre restos de material vegetal produciendo un gran número de conidios aerovagantes que pueden colonizar y contaminar diferentes cultivos como maíz, cacahuete, algodón y frutos secos, entre otros. La contaminación por aflatoxinas en almendro y pistachero, sus causas y control, han sido intensamente estudiados en California en los últimos 25 años. En España, la situación es menos conocida y está siendo abordada en el marco de dos proyectos de investigación entre la Universidad de Córdoba y la Universidad de California, Davis. Aquí, revisamos la importancia actual, la etiología, biología, y control de esta problemática en los frutos secos españoles.",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2019",
+   "url": "https://doi.org/10.5281/zenodo.3463332",
+   "countries": [
+    "AR",
+    "ES",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Prácticas de riego y retornos a escala de cuenca: comunidad de regantes, agricultores e investigadores cooperando en un Fab-Lab",
+   "text": "Entender la hidrología del riego y la relación entre precipitaciones y escorrentía a escala de cuenca es crítico para poder evaluar el impacto de prácticas de conservación de agua, que pueden ser implementadas a escala de organización o de parcela. Este trabajo se centra en una experiencia Fab‐Lab en la Zona Regable del Genil‐Cabra, que reúne a comunidad de regantes, agricultores, e investigadores para explorar y evaluar medidas de mejora de conservación del agua. Durante 11 años (2011‐2022), el Fab‐Lab monitorizó una cuenca de 303 ha en riego, distribuida en 7 fincas de tamaño pequeño o medio, que usan riego por goteo y aspersión, y con diversos cultivos: olivar, cultivos herbáceos (algodón, girasol, trigo), y cultivos hortícolas (ajo, cebolla, melón). Esta cuenca está equipada con contadores de agua en los hidrantes de riego, tres pluviómetros, y una estación de aforo de escorrentía en",
+   "outlet": "Congreso Nacional de Riegos",
+   "date": "2024",
+   "url": "https://doi.org/10.17561/xxxix_cnr.f-04-2023",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Importance of natural fiber recovery for environmental sustainability",
+   "text": "[ES] Las fibras naturales, a diferencia de las sintéticas derivadas de combustibles fósiles, son renovables, biodegradables y presentan ventajas como baja densidad, propiedades térmicas y compatibilidad cutánea. Sin embargo, su uso ha disminuido frente al auge de fibras sintéticas más baratas y versátiles, aunque estas generan impactos ambientales severos, como la liberación de microplásticos y elevadas emisiones de CO2. La investigación de carácter bibliográfico revisa las propiedades de las fibras vegetales como el algodón, lino y el yute, y animales como la seda y la lana, destacando la lana merina por su capacidad aislante, elasticidad, hipoalergénica y biodegradabilidad. También se analizan las limitaciones asociadas a su comercialización en España y la pérdida de su valor económico. Por último, se abordan iniciativas emergentes orientadas a la revalorización de la lana, como su uso",
+   "outlet": "Buleria (Universidad de León)",
+   "date": "2025",
+   "url": "https://openalex.org/W7113308575",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Determinants of cotton lint exports: Is organic cotton having an impact in the market?",
+   "text": "Este estudio analiza los factores que influyen en las exportaciones de la fibra de algodón de los Estados Unidos de América y Burkina Faso, con especial atención al impacto positivo del algodón orgánico. El estudio se centra en el algodón por su importancia en el mercado global de fibras textiles y a su influencia en las economías de los países menos desarrollados, ya que genera empleo y contribuye significativamente a sus exportaciones totales. Mientras que los Estados Unidos de América desempeña un papel importante en el mercado del algodón, al ser el mayor exportador mundial. La creciente preocupación por la sostenibilidad ha aumentado el interés en el algodón orgánico, lo que ha llevado a la Unión Europea a implementar normas para reducir el impacto ambiental de la industria textil. El estudio utiliza un análisis econométrico basado en un Modelo de Correlación de Errores para compara",
+   "outlet": "Academica-e (Universidad Pública de Navarra)",
+   "date": "2025",
+   "url": "https://openalex.org/W7135590376",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Procés de preservació i restauració d'una màquina de planxar cotó de principis del segle XX",
+   "text": "[ES] Este Trabajo Final de Grado (TFG) tiene como objetivo principal la conservación curativa y restauración de la máquina ¿Aparato de pruebas para indicar el número de hilados de algodón que elaboran las máquinas¿, un artefacto de gran relevancia histórica y tecnológica perteneciente al Museo de Patrimonio Industrial e Historia del Campus de Alcoy (MUIHP) perteneciente a la Universitat Politécnica de Valencia (UPV). El proyecto aborda el estudio integral de esta pieza representativa de la industria textil de los siglos XIX y XX, destacando su importancia dentro del contexto histórico de la mecanización y producción de algodón, un sector clave para la industrialización de la época. El estudio incluye un análisis detallado de su estado de conservación, acompañado de un registro técnico a través de fotografías y fichas descriptivas. Estos procesos se complementan con una contextualización ",
+   "outlet": "Hispana",
+   "date": "2025",
+   "url": "https://openalex.org/W7207153416",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estudio de métodos de limpieza sobre yeserías medievales",
+   "text": "El empleo de yeso en revestimientos arquitectónicos decorativos ha sido frecuente en la historia, debido tanto a la presencia de abundantes yacimientos, como a las características de éste. En la península ibérica se ha empleado en elementos decorativos (cornisas romanas, yeserías medievales, pinturas murales…), destacando los revestimientos elaborados en periodo medieval, denominados yeserías, presentes en importantes monumentos como la Alhambra de Granada o el Real Alcázar de Sevilla. En la actualidad estos revestimientos presentan graves problemas de conservación como los repolicromados o encalados, que son muy perjudiciales porque ocultan la policromía original, e incluso pueden producir su pérdida definitiva. A esto se une la escasez de estudios específicos de tratamientos de limpieza adecuados para estas obras. Por ello, este trabajo aborda una primera investigación sobre métodos de",
+   "outlet": "Simposio de Patrimonio Cultural ICOMOS España",
+   "date": "2020",
+   "url": "https://doi.org/10.4995/icomos2019.2020.11750",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Avaluació del tractament amb glicerina com a alternativa per a la millora de les propietats físic-químiques del cotó.",
+   "text": "[ES] El ser humano, desde sus inicios y hasta la actualidad, se encuentra ligado con el uso del textil ya sea por uso cotidiano, como elemento funcional o como la creación de una obra de arte. El patrimonio textil es un ámbito pendiente de investigación, por ello algunos de los investigadores de la conservación y restauración tienen la misión de hallar los medios y materiales idóneos para el empleo de los mismos y, así, garantizar la salvaguarda de este patrimonio. El Trabajo Fin de Máster, titulado como Evaluación del tratamiento con glicerina como alternativa para la mejora de las propiedades fisicoquímicas del algodón, versa sobre la investigación teórico-práctica de los efectos que pudiera causar la glicerina, empleándola como tratamiento en probetas de algodón. Éste es un tejido que encontramos muy a menudo en nuestras colecciones de tejidos de valor cultural, con graves problemas d",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2022",
+   "url": "https://openalex.org/W7139562456",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of cotton picker ages on cotton losses and quality.",
+   "text": "In this study, the effects of the cotton picker model and drivers ability on cotton harvest losses and cotton quality were investigated. In experiments, five cotton pickers were used. Four cotton pickers have four rowed and one picker has six rowed with baler. John Deere cotton pickers were used in 2013 cotton harvest season. All of the experiments were conducted on BA119 cotton variety with and without defoliant treatment in Diyarbakir city. Defoliant and boll opening chemicals (DROP Ultra + FINISH Pro) that were applied 15-25 days prior to harvest. In conclusion, no difference was found between in cotton lint quality by hand harvest and cotton pickers. On the other hand, cotton picker model and drivers ability were statistically differed on harvest losses. The highest harvest loss (60 kg da) was found on 1998 model picker. The harvest losses were low than 25 kg da on 2007 and the young",
+   "outlet": "Scientific Papers - Series A, Agronomy",
+   "date": "2015",
+   "url": "https://openalex.org/W2406082780",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Weed flora, yield losses and weed control in cotton crop",
+   "text": "Cotton (Gossypium spp.) is the most important fiber crop of world and provides fiber, oil, and animals meals. Weeds interfere with the growth activities of cotton plants and compete with it for resources. All kinds of weeds (grasses, sedges, and broadleaves) have been noted to infest cotton crop. Weeds can cause more than 30% decrease in cotton productivity. Several methods are available for weed control in cotton. Cultural control carries significance for weed control up to a certain extent. However, mechanical control and chemical control are the backbone of weed management plans in cotton crop. Use of allelopathy has also been found effective for suppressing weeds in cotton. Allelopathy used in several forms (such as intercropping, mulches, and crop rotation) contributes to weed control in cotton crop. All of these weed management practices may be integrated to achieve economical and ",
+   "outlet": "Federal Research Centre for Cultivated Plants (Julius Kühn-Institut)",
+   "date": "2016",
+   "url": "https://doi.org/10.5073/jka.2016.452.023",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mesophyll conductance in cotton bracts: anatomically determined internal CO2 diffusion constraints on photosynthesis",
+   "text": "Mesophyll conductance (gm) has been shown to affect photosynthetic capacity and thus the estimates of terrestrial carbon balance. While there have been some attempts to model gm at the leaf and larger scales, the potential contribution of gm to the photosynthesis of non-leaf green organs has not been studied. Here, we investigated the influence of gm on photosynthesis of cotton bracts and how it in turn is influenced by anatomical structures, by comparing leaf palisade and spongy mesophyll with bract tissue. Our results showed that photosynthetic capacity in bracts is much lower than in leaves, and that gm is a limiting factor for bract photosynthesis to a similar extent to stomatal conductance. Bract and the spongy tissue of leaves have lower mesophyll conductance than leaf palisade tissue due to the greater volume fraction of intercellular air spaces, smaller chloroplasts, lower surfac",
+   "outlet": "Journal of Experimental Botany",
+   "date": "2018",
+   "url": "https://doi.org/10.1093/jxb/ery296",
+   "countries": [
+    "CN",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Constraints on the γ-parameter for the vacuum solution of Cotton gravity with geodesics and shadows",
+   "text": "We consider a recently introduced extension of General Relativity based on the use of the Cotton tensor and dubbed as Cotton gravity, to estimate the size of a new constant γ appearing within a spherically symmetric, vacuum solution of such theory. Taking into account its non-asymptotically flat character, we use the inferred size of the central brightness depression of the supermassive object at the heart of the Milky Way galaxy (Sgr A*) by the Event Horizon Telescope to constrain at 2σ) the CG parameter as γ M ≈ 3.5 × 10 − 12. We study the potential observational consequences from the smallness of such a value using exact and numerical expressions for the deflection angle, optical images from optically and geometrically thin accretion disks, isoradials, and instability scales (Lyapunov index) of nearly bound geodesics associated to photon rings. Our results point towards the impossibil",
+   "outlet": "Classical and Quantum Gravity",
+   "date": "2025",
+   "url": "https://doi.org/10.1088/1361-6382/adf0ba",
+   "countries": [
+    "BR",
+    "ES",
+    "PT"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Advancements in Cotton Textile Design: Addressing Temperature and Moisture Challenges",
+   "text": "The primary objective of this study is to alleviate discomfort arising from fluctuations in heat and humidity due to environmental and personal factors, aiming to develop functional textiles capable of effectively responding to these changes. To achieve this, systematic pattern designs were implemented on 100% cotton woven fabrics, incorporating hydrophobic characteristics through the application of a water-repellent agent to specific areas. The resulting compatibility of these hydrophobic features with hydrophilic elements endowed the fabrics with moisture management properties. Furthermore, the introduction of a phase-changing material agent to these fabrics imparted heat management capabilities. The rotation printing technique was employed to seamlessly transfer these agents onto the fabric. In assessing the durability of woven fabrics featuring distinct functionalities, a comprehensi",
+   "outlet": "Fibers and Polymers",
+   "date": "2024",
+   "url": "https://doi.org/10.1007/s12221-024-00496-6",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Cotton Production in Pakistan",
+   "text": "Cotton is the most important cash crop of Pakistan. It is often referred as “white gold” in the farming community of the country due to its ability to generate revenue for the farmers. Cotton has a pivotal role in the economy of Pakistan as it is the main source of foreign exchange earnings, which directly contribute towards the gross domestic product (GDP) of the country. Seed cotton yield has been significantly enhanced in the recent times due to the development and introduction of new germplasm and Bt cotton cultivars in the country. Moreover, cotton breeding techniques and improved production methods have brought about betterment in the overall scenario of cotton. However, besides the historical rise in its production, the yield of cotton is reading a plateau due to several reasons. There are several factors affecting the cotton productivity in Pakistan. Due to insect susceptible nat",
+   "outlet": "Wiley eBooks",
+   "date": "2019",
+   "url": "https://doi.org/10.1002/9781119385523.ch12",
+   "countries": [
+    "PK",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Recoverable antibacterial property loss of green synthesized AgNPs loaded cotton fabrics with time",
+   "text": "Silver nanoparticles (AgNPs) are an effective antibacterial agent. But, we found an exceptional behavious of green synthesized AgNPs-loaded fabrics related to recoverable antibacterial property loss with time. To the best of our knowledge, previously, no one reported this type of phenomenon. For this study, the AgNps were synthesized by C.arvensis plants and incorporated into fabrics by padding, immersion, and in-situ methods. Then, UV-vis, XRD, SEM, and EDS were used to characterize silver nanoparticles. The initial antibacterial tests showed almost 100% bacterial reduction, but the samples lost their antibacterial property after about four months. However, washing with detergent returned back their full antibacterial property. The antibacterial property loss and recovery depend on the size of AgNPs, AgNO3 volume, incorporation methods, fabric types, etc. We hypothesized that the conver",
+   "outlet": "Results in Chemistry",
+   "date": "2022",
+   "url": "https://doi.org/10.1016/j.rechem.2022.100462",
+   "countries": [
+    "BD",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Sustainability Challenges of Fast Fashion: Environmental and Social Impacts of Cotton Growing and the Ready-Made Garment Industry in Turkey",
+   "text": "Turkey is one of the main actors of the global ready-made garment manufacturing industry both as a crucial country for organic and conventional cotton cultivation and as an exporter of yarn, fabric, textile, and RMG. Being a developing country, Turkey benefits from agricultural and industrial activities as they create employment opportunities and boost the national economy and development. On the other hand, Turkey also struggles to cope with the costs of this economic growth, such as the adverse impacts on the environment and human rights. In fact, except for certain legal loopholes, Turkish labour law and relevant legislation on environmental protection are mostly harmonised with the EU standards. Therefore, the main problems, such as unregistered foremanship, unregistered employment, informal workshops, and undeclared subcontracting seem to stem from the loose enforcement of these law",
+   "outlet": "Yuridika",
+   "date": "2019",
+   "url": "https://doi.org/10.20473/ydk.v34i3.14937",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Naturally Colored Organic Cotton and Naturally Colored Cotton Fiber Production",
+   "text": "",
+   "outlet": "Textile science and clothing technology",
+   "date": "2018",
+   "url": "https://doi.org/10.1007/978-981-10-8782-0_4",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Salinity Tolerance in Cotton",
+   "text": "",
+   "outlet": "Springer eBooks",
+   "date": "2020",
+   "url": "https://doi.org/10.1007/978-981-15-1472-2_19",
+   "countries": [
+    "PK",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Cotton Relay Intercropping Under Continuous Cotton-Wheat Cropping System",
+   "text": "",
+   "outlet": "Springer eBooks",
+   "date": "2020",
+   "url": "https://doi.org/10.1007/978-981-15-1472-2_16",
+   "countries": [
+    "AU",
+    "PK",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Cotton Production in Turkey and Europe",
+   "text": "Cotton (Gossypium herbaceum L.) was first introduced to Anatolia from Indian subcontinent during the first century bce. Since then, cotton farming has been taking place in Anatolia. However, in the real sense, the cotton breeding studies started after establishment of Republic of Turkey. Cotton breeding studies in Turkey started with introduction and adaptation experiments, and followed by reselection and hybridization. Recently, there is a use of molecular methods together with classical breeding methods to develop cotton varieties. The common objectives in Turkey are to improve the yield and fiber quality, gain early maturity, and resistance to insect pests. The other objectives are to develop drought, salt, and heat stress tolerance in cotton. Expanding the genetic diversity and genetic base of cotton is of immense importance for the continuity of the increase in cotton fiber yield in",
+   "outlet": "Wiley eBooks",
+   "date": "2019",
+   "url": "https://doi.org/10.1002/9781119385523.ch14",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Economic Impacts of Bt (Bacillus thuringiensis) Cotton",
+   "text": "In recent years, high-yield production has gained importance due to the decrease in agricultural fields in the world and the rapid increase in the population. Cotton is an important source of income for farmers worldwide and is an important crop, especially for the textile industry. Bt-cotton technology, which entered our lives in 1996, has been quickly adopted in many developed and developing countries. It has been shown to provide advantages in many areas. In particular, the economic growth is gaining importance every year. Additionally, it has also brought an environmentally friendly solution to the crop losses caused by insects and pests over the years, by decreasing chemical spraying. Thus, the cost of farmers was reduced and their health was preserved. It enables farmers to be more profitable by shortening the working hours in the fields and reducing labor force. Moreover, this tec",
+   "outlet": "Journal of Natural Fibers",
+   "date": "2021",
+   "url": "https://doi.org/10.1080/15440478.2020.1870613",
+   "countries": [
+    "KG",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Strip Tillage Reduces Soil Moisture Loss and Enhances Energy Efficiency in Mediterranean Cotton Production Compared to Conventional Tillage",
+   "text": "Rising temperatures and increasing evaporative demand accelerate soil moisture loss (SML) during the sowing-to-emergence phase of cotton (Gossypium hirsutum L.), constraining crop establishment under water-limited Mediterranean conditions. Conventional tillage (CT) involves intensive tillage operations with higher fuel and energy requirements, whereas strip tillage (ST) limits tillage to the crop row while preserving inter-row residues. This study evaluated ST and CT across two consecutive growing seasons (2024 and 2025) under a wheat–cotton rotation system. A field experiment was conducted using a replicated design (n = 8), in which emergence parameters, SML (0–10 cm), yield, and fuel-derived energy use and CO2 emissions were quantified. SML was significantly lower under ST than CT (43% in 2024 and 52% in 2025; p < 0.001), leading to earlier emergence (0.98–1.17 days) and higher emergen",
+   "outlet": "Sustainability",
+   "date": "2026",
+   "url": "https://doi.org/10.3390/su18083940",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Photocatalytic hydrogen peroxide bleaching of cotton",
+   "text": "",
+   "outlet": "Cellulose",
+   "date": "2018",
+   "url": "https://doi.org/10.1007/s10570-018-1814-3",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "ES",
+    "EU"
+   ],
+   "voices": [
+    "farmer",
+    "federation",
+    "media"
+   ],
+   "sources": [
+    "S32",
+    "S33",
+    "S37",
+    "S40",
+    "S41",
+    "S42",
+    "S64"
+   ],
+   "tr": {
+    "title": "Endülüs pamuk üretim alanlarının daralması ve kârlılığın çöküşü",
+    "statement": "İspanya Endülüs'te pamuk tarımı, iyi hasat dönemlerinde dahi kârlılığın dip yapması nedeniyle hızla gerilemektedir. Bölgedeki pamuk ekim alanı son 7 yılda %30 daralmış, Bajo Guadalquivir gibi geleneksel alanlarda üreticiler kinoa, enginar ve zeytin gibi alternatif ürünlere yönelmektedir. Üretici birlikleri (ASAJA) alan artışına karşı çıkıp mevcut primlerin korunmasını talep etmektedir.",
+    "existing": "AB ortak tarım politikası (CAP) kapsamındaki pamuğa özel desteklemeler.",
+    "shortcoming": "Mevcut desteklerin yüksek girdi ve işleme maliyetleri karşısında üretimi sürdürülebilir kılmaya yetmemesi ve üreticinin alternatif ürünlere kaymasını engelleyememesi.",
+    "doubt": "Verimin ve hasadın iyi olması üreticinin kâr etmesini sağlamamaktadır.",
+    "impact": "Endülüs pamuk ekim alanlarında 7 yılda %30 kayıp yaşanmıştır."
+   },
+   "en": {
+    "title": "Shrinking cotton acreage and collapsed profitability in Andalusia",
+    "statement": "In Andalusia (Spain), cotton farming is suffering severe viability issues where even high-yielding harvests do not guarantee economic profitability. The cotton cultivation surface has decreased by 30% over the last seven years, prompting farmers in areas like Bajo Guadalquivir to switch to quinoa, artichoke, and olive groves, while farmer associations (ASAJA) demand shielding direct aid rather than expanding acreage.",
+    "existing": "EU Common Agricultural Policy (CAP) coupled cotton payments.",
+    "shortcoming": "Existing coupled subsidies do not offset high input and processing costs, failing to prevent grower abandonment towards alternative crops.",
+    "doubt": "A high-yielding harvest no longer guarantees farm profitability.",
+    "impact": "A 30% reduction in Andalusia's cotton acreage over seven years."
+   },
+   "strength": "strong",
+   "id": "c37-P1"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "media",
+    "federation"
+   ],
+   "sources": [
+    "S7",
+    "S14",
+    "S16",
+    "S19"
+   ],
+   "tr": {
+    "title": "Üretim maliyetlerinin alım fiyatlarını aşması ve geç açıklanan taban fiyatlar",
+    "statement": "Türkiye'de pamuk üreticileri artan girdi maliyetlerine karşın alım fiyatlarının yetersiz kalması nedeniyle zarar etmektedir. Üreticinin kilogram başına 50 TL beklentisine karşın kilogram başına 5 TL zarar ettiği belirtilmekte, ayrıca Çukobirlik gibi alım birliklerinin hasat bittikten sonra fiyat açıklaması üreticiyi tüccara ve piyasa belirsizliğine mahkûm etmektedir.",
+    "existing": "Tarımsal destekleme primleri ve birlik alımları.",
+    "shortcoming": "Birliklerin alım fiyatlarını hasat tamamlandıktan sonra çok geç duyurması ve destekleme primlerinin artan maliyet farkını kapatamaması.",
+    "doubt": "",
+    "impact": "Kilogram başına 5 TL üretici zararı kaydedilmiştir."
+   },
+   "en": {
+    "title": "Production costs exceeding purchasing prices and delayed price announcements",
+    "statement": "Cotton producers in Turkey are suffering economic losses due to purchase prices failing to cover escalating input costs. While growers expected 50 TL/kg, reports indicate a loss of 5 TL per kilogram, worsened by purchasing unions like Çukobirlik announcing base prices only after the harvest is finished.",
+    "existing": "Agricultural premium subsidies and cooperative purchasing schemes.",
+    "shortcoming": "Cooperatives announce base intervention prices long after harvest completion, and support subsidies fail to cover rising operational expenses.",
+    "doubt": "",
+    "impact": "A producer loss of 5 TL per kilogram is reported."
+   },
+   "strength": "medium",
+   "id": "c37-P2"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S49",
+    "S52",
+    "S61"
+   ],
+   "tr": {
+    "title": "İnatçı yabancı ot türleri, kırmızıörümcek baskısı ve bilinçsiz herbisit kullanımı",
+    "statement": "Diyarbakır, Aydın ve Manisa pamuk alanlarında yabancı otlar ve zararlılar ciddi verim ve kalite kaybına neden olmaktadır. Diyarbakır'da üreticilerin %51'i domuz pıtrağı (Xanthium strumarium), %22'si it üzümü (Solanum nigrum); Aydın'da %41'i kanyaş (Sorghum halepense) ve %38'i iki noktalı kırmızıörümcek (Tetranychus urticae) baskısı bildirmektedir. Üreticilerin büyük kısmı geniş yapraklılar için ekim öncesi kimyasal herbisitlere (%55 pendimethalin) ve çıkış öncesi glyphosate'a bağımlı olup, bitki koruma ve mücadele konusunda bilgi eksikliği yaşamaktadır.",
+    "existing": "Ekim öncesi ve çıkış öncesi yoğun kimyasal herbisit (pendimethalin, fluometuron, glyphosate) ve akarisit uygulamaları.",
+    "shortcoming": "Herbisit kullanımına rağmen domuz pıtrağı ve kanyaş gibi yabancı otların bastırılamaması ve üreticilerin teşhis/dozaj konularında yeterli teknik bilgiye sahip olmaması.",
+    "doubt": "",
+    "impact": "Diyarbakır'da üreticilerin %51'inde domuz pıtrağı, Aydın'da %41'inde kanyaş ve %38'inde kırmızıörümcek sorunu bildirilmiştir."
+   },
+   "en": {
+    "title": "Persistent weed species, spider mite pressure, and chemical dependency with knowledge gaps",
+    "statement": "Weed infestations and pests threaten cotton production in Diyarbakır, Aydın, and Manisa. Surveys show that 51% of growers in Diyarbakır suffer from Xanthium strumarium and 22% from Solanum nigrum, while 41% in Aydın report Sorghum halepense and 38% face two-spotted spider mites (Tetranychus urticae). Farmers rely heavily on chemical controls (e.g. 55% pre-sowing pendimethalin, 100% pre-emergence glyphosate) but lack sufficient agronomic training in crop protection.",
+    "existing": "Pre-sowing and pre-emergence applications of herbicides (pendimethalin, fluometuron, glyphosate) and acaricides.",
+    "shortcoming": "Persistent weeds continue to escape chemical control, exacerbated by farmers' inadequate knowledge regarding proper active substance selection and application.",
+    "doubt": "",
+    "impact": "Reported as a major problem by 51% of surveyed growers for cocklebur in Diyarbakır, and 41% for Johnson grass and 38% for spider mites in Aydın."
+   },
+   "strength": "medium",
+   "id": "c37-P3"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "federation",
+    "media"
+   ],
+   "sources": [
+    "S2",
+    "S8",
+    "S13"
+   ],
+   "tr": {
+    "title": "Aşırı yağış ve taşkın kaynaklı hasat aksamaları ve tarım sigortası mağduriyetleri",
+    "statement": "Hasat döneminde meydana gelen şiddetli sağanak yağışlar pamuk tarlalarını su altında bırakarak hasadın yapılamamasına ve kütlü pamukta çürüme/verim kaybına yol açmaktadır. Güneydoğu Anadolu'da 110 bin dönüm pamuk tarlasında hasat yapılamamış, taşkın zararı yaşayan çiftçiler TARSİM'in ekspertiz ve tazminat süreçlerinde kendilerini mağdur ettiğini dile getirmiştir.",
+    "existing": "TARSİM devlet destekli tarım sigortası poliçeleri.",
+    "shortcoming": "Sel ve aşırı yağış sonrası oluşan ürün ve rekolte kayıplarının sigorta eksperleri ve mevzuat tarafından üretici beklentisini karşılayacak şekilde tazmin edilmemesi.",
+    "doubt": "",
+    "impact": "110 bin dönüm pamuk tarlasında hasat yapılamamıştır."
+   },
+   "en": {
+    "title": "Severe flood-induced harvest interruptions and agricultural insurance disputes",
+    "statement": "Intense torrential rainfall during the harvesting season floods cotton fields, making fields inaccessible and leading to severe yield and quality degradation. In southeastern Turkey, harvest was blocked on 110,000 decares of cotton land, with affected farmers and agricultural chamber presidents reporting that TARSİM insurance assessment processes left farmers uncompensated and aggrieved.",
+    "existing": "TARSİM state-subsidized agricultural insurance coverage.",
+    "shortcoming": "Damage compensation evaluations fail to fully cover the actual losses resulting from flood and excess soil moisture during harvesting windows.",
+    "doubt": "",
+    "impact": "110,000 decares of cotton fields were left unharvested."
+   },
+   "strength": "medium",
+   "id": "c37-P4"
+  },
+  {
+   "category": "harvest_mech",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S76"
+   ],
+   "tr": {
+    "title": "Eski model pamuk toplama makineleri ve operatör yetersizliğinden kaynaklanan yüksek hasat kayıpları",
+    "statement": "Diyarbakır'da pamuk hasadında kullanılan toplama makinelerinin model yaşı ve operatör becerisi doğrudan ürün kaybına yol açmaktadır. Yapılan denemelerde, 1998 model toplama makinesinde dekara hasat kaybı 60 kg'a kadar çıkarken, 2007 ve daha yeni model makinelerde bu kayıp 25 kg/da'nın altında kalmaktadır.",
+    "existing": "Hasat öncesi kimyasal yaprak döktürücü (defoliant) ve koza açıcı kullanımı, pamuk toplama makineleriyle mekanize hasat.",
+    "shortcoming": "Makine filosunun yaşlanması ve operatör eğitim eksikliği nedeniyle hasat sırasında tarlada yüksek miktarda kütlü pamuk kaybı oluşması.",
+    "doubt": "",
+    "impact": "Eski model makinelerde dekara 60 kg'a ulaşan hasat kayıpları (yeni makinelerdeki <25 kg/da seviyesine kıyasla)."
+   },
+   "en": {
+    "title": "High harvest losses caused by aged cotton pickers and operator inefficiency",
+    "statement": "In Diyarbakır, machine age and operator skill significantly affect cotton harvest losses during mechanical picking. Field evaluations showed that a 1998-model cotton picker caused harvest losses of up to 60 kg/da, whereas 2007 and newer pickers kept losses below 25 kg/da.",
+    "existing": "Application of defoliants/boll openers and mechanized harvesting using spindle pickers.",
+    "shortcoming": "Aging machinery fleets and variable operator proficiency cause substantial field loss of seed cotton.",
+    "doubt": "",
+    "impact": "Harvest losses reached up to 60 kg/da on older machines compared to under 25 kg/da on newer models."
+   },
+   "strength": "weak",
+   "id": "c37-P5"
+  },
+  {
+   "category": "soil",
+   "machine": true,
+   "region": [
+    "TR",
+    "EU"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S89"
+   ],
+   "tr": {
+    "title": "Geleneksel toprak işlemede yüksek toprak nemi kaybı ve aşırı yakıt/enerji tüketimi",
+    "statement": "Akdeniz iklimi pamuk üretiminde (buğday-pamuk rotasyonu) ekimden çıkışa kadar olan evrede yükselen sıcaklıklar ve buharlaşma talebi toprak nem kaybını hızlandırmaktadır. Geleneksel toprak işleme (CT), yüksek yakıt ve enerji sarfiyatına yol açarken, şeritvari toprak işlemeye (ST) kıyasla toprak nem kaybının 2024'te %43, 2025'te ise %52 daha yüksek gerçekleşmesine neden olmaktadır.",
+    "existing": "Geleneksel yoğun toprak işleme (pulluk ve freze/diskaro işlemleri).",
+    "shortcoming": "Toprağın tamamen devrilip işlenmesi buharlaşmayı tetiklemekte, tohum yatağındaki nemi hızla tüketmekte ve traktör yakıt/enerji maliyetlerini ve emisyonlarını artırmaktadır.",
+    "doubt": "",
+    "impact": "Geleneksel toprak işlemede şeritvari işlemeye kıyasla 2024'te %43, 2025'te %52 daha fazla toprak nem kaybı ölçülmüştür."
+   },
+   "en": {
+    "title": "Accelerated soil moisture loss and excessive energy consumption under conventional tillage",
+    "statement": "In Mediterranean cotton production under wheat-cotton rotations, rising temperatures and evaporative demand accelerate soil moisture loss during the critical sowing-to-emergence window. Intensive conventional tillage demands high fuel and energy consumption while resulting in significantly higher soil moisture loss—43% higher in 2024 and 52% higher in 2025 compared to strip tillage.",
+    "existing": "Conventional full-surface intensive tillage operations.",
+    "shortcoming": "Intensive soil disturbance triggers rapid evaporative moisture loss from the topsoil (0–10 cm), delaying seedling emergence and inflating tractor fuel costs and emissions.",
+    "doubt": "",
+    "impact": "Soil moisture loss was 43% (2024) and 52% (2025) higher under conventional tillage relative to strip tillage."
+   },
+   "strength": "weak",
+   "id": "c37-P6"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "İspanya ve AB genelinde pamuk hasat makinelerinin yarattığı kayıplara ya da hasat mekanizasyonundaki teknik darboğazlara ilişkin güncel saha verisi kaynaklarda bulunamamıştır.",
+  "en": "Current field data regarding cotton harvest machinery losses or technical harvesting mechanization bottlenecks across Spain and the EU could not be found in the sources."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

@@ -1,0 +1,1407 @@
+{
+ "crop": "c36",
+ "tr": "Çeltik",
+ "en": "Rice",
+ "date": "2026-12-12",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Pirinç hasat mevsimi ve üniversite hayatı hayali.",
+   "text": "",
+   "outlet": "Vietnam.vn",
+   "date": "2026-12-11",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOZnZBQUVwMVlFS052amJLa1piTFhob0g5OEVrSlRnellGWnlvTTdQWEpSWnB3OUxXdUs5X2U2UWVPVFE1RXh3aC1MWnpBQjMweHk3N1VRcjlLdU9zblgzOV81bkhldmM?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Pirinç fiyatları küresel arz sıkıntısıyla yükseliyor",
+   "text": "",
+   "outlet": "https://www.agronews.com.tr/",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORlBxNzhaOGxNdlU2b1JIOU91VVctZVFmclRLdFdqODlwZWk4VFRPR0RxbnVJLUJTNGpjc0duVl9ucV81eDMzZnZtZkFtaUp5TGpfZEdYblRsZk1HdGxwdVRKbGlxc2doSEYxZkpHVTJHOHRQU3JfZklFV1FVaWJWS0w2Tk9QZFRJNjdILUljNTJlWWhQNm5zYVlB?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Küresel piyasalarda pirinç fiyatları yükseliyor: Asya'daki arz daralması Chicago'da vadeli kontratları uçurdu",
+   "text": "",
+   "outlet": "İstanbul Ticaret Gazetesi",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa3hXM1F0VWNlckt4REkyOXg1NDVWekdzQndnVmRvTVZvREgwdlBiVnZsYThYbW5YSWFLTjJYT0ZyY19vd2d3bGZMbFVEMGFwSFpSN2hmU19hdVJoRzJZeWVtUTMzMGV3U2tmTXM2RGRIM2E0NElNSm9JRk5CN2dFZnd4b3AxN3lnakx5Mkh0bzFEUTl4dUVVS3E3Y2dzOU9JeTY4Q1ZxOXJMWG9BV0NDeU01bmdWdGJPY1VJcXBVUmtpMnlHWU9sV2V0d2pmeWlzOE1tT1Vtek82dw?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çeltik’te Pancar Üreticileri Mağdur",
+   "text": "",
+   "outlet": "Pervasız Gazetesi",
+   "date": "2026-11-25",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WbDFKc19CVDhvajh5aDhmdWJNVm9xRTVnU05xZ2htb2VLcFZZa2xjNHBnNEI2SlpkeHRVc0k1QUV0UTkwZFdOY0hGbmRrRzU5S3EzdERRQWZodXREU2ZpaFkwbGFLc3JQSW9LVnZHYw?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Pirinç Fiyatları Yükselişte: El Niño ve Maliyet Baskısı Etkili",
+   "text": "",
+   "outlet": "Finans Hattı",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUzdaWTRLMGRDTTVYeVNPSldMRDFVWFlrQkthV0g5bEtMeWljZ3V3MTFTdnREQ1o0SzB5T0NLczNFcnVaZTRmT0xoaU84RlZzSHdFR0Q2dFc2SklFMHlEcXVQbTMwRkVfNS1HTGZhM01aWUNOa2RBN01NN09HdVZXZXBBVTFPb3NFMFJTVXMxcw?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "\"Göğe komşu topraklar\" olarak bilinen Artvin'de çeltik hasadı",
+   "text": "",
+   "outlet": "TRT Haber",
+   "date": "2026-10-02",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1lCdGQ5cTNFTzY3VXdNRGhjWVVJUkdCel9VeEVQeTllVHRyY3lEakJuQnJFdlRfNGFPdGc3UHExMFlTOC1qdE5JZWQtUHc2eXZzX2dHa2d1VHNySjFjVUZCa2lJbXcwdmQzUnU3Wkl1SzVTU0NyTEY2bmJXS3pvZjJxcjdhVjMtbkRDQ01SZHgya1h1R05pYjU4Q1IzNFR6NVNuSmZsbms0dw?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ziraat Mühendisleri Odası Samsun Şube Başkanı Bayzat: \"TMO, üreticiyi zarar ettirmeyecek çeltik taban fiyatını açıklamalı\"",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-10-06",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOczFiVHduVF9jWUs5V0FIVURTbHgyMUp0YzZNTGtKSkdEMDhCU3U4MEdqaXlNVzlNTWZpRTFCeTRUTWx6SHVGVjVMSW42U0dFUXVYVVQ5TnR0RGdrZzhndnRmd1ZFRHhBQnhPOUpaUmc1R0lNSl9TUU55SElaZGhkZ0hfa2JwY2trMUQ2M2oxOTMyTEwyWXJiRTJpaWJ6Q2E0c1RNdXpqY1hYc19CTzFPVW1wRTlnOG5BRjA1a3g1QnozMlQ5Q0dWUjNSa0YyY3FkM0JLNnRZLXBPcUwtSUtnU0g5cnRSWDFUWmMw?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'nin önemli çeltik üretim merkezlerinden Edirne'de üreticiler, hasat ettikleri çeltiği satışa hazır hale getirmek için kurutuyor. Yüksek verimi ve getirisi nedeniyle sulama imkanının bulunduğu bölgelerde üreticilerin tercih ettiği çeltiğin hasadı sürüyor. Biçerd",
+   "text": "",
+   "outlet": "Instagram",
+   "date": "2026-09-29",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YOVZmdVo5a2FtMXE2SU1acTd4V3E0Q1NMSHZWTlcwSklTWkpyVEptUzdleWV0WVg4TGYtNVQ3NW8tMFN4OFdDeHRHcFhLc0VIZWc?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Samsun'da çeltik hasat festivali yapıldı",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-09-17",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGNXUEZMNTJ4SkxqMFAtLWRSUC1ZUTlSWjBZQThnV2h1R01YbXZLOXBnWjJiQ0ZyMFlMYkJYdnRNZjdOZGU0WXUtWDlLb3hzZ3BVR2dwal85M1k4N0xKUEpFUXd2T1hZWnNiSUFFNUVqN1lFS1kwUFFXamVQd2doRWYwdURva3JULTBZVy1XcGNRYmFkLVREcEN2UzQ5ZkdRY0djMw?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İpsala’da 2026 yılı çeltik maliyet raporu açıklandı",
+   "text": "",
+   "outlet": "Medya Keşan",
+   "date": "2026-08-05",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUVBEdzBoSHFZMVNqTVk5NUZqWHRyWnVvd2lOZGpCVHdsMjRnUTNjcTA5S3pCbUJSS01yaFU2WVJHenY1azdDR0d6Y0I3VGtsOVRjTjFpazJfbVVFOWxCOHBxMzdlR3dfeTUtU0lxZlF3U0FOM0F2b2FnYjIxX3piRWVGTElJSG5tS2xsZ2JBMA?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "“Çeltikte hasat döneminde ithalat durdurulmalı, üretici mağdur edilmemelidir”",
+   "text": "",
+   "outlet": "Türkiye Ziraat Odaları Birliği",
+   "date": "2026-10-01",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUjk2WUpHRVNVMUljYmFNbjFqeTNKci1PeW80elhJb0dWWkI3WHdyNHNsbXR2QzFxTUZ5T1FkQnhReU9jbjlKY2V6YUY0VnVPVXFGMDFZUFlIV1dheGJsaE11eE44S0M2NTYzMk9UdG9STDJNcTZBWEpoYzhzQ2dOYndpenBEMmhiT3RORmtWbkl6UzY2QzlnTDlrSFpGVURM?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Balıkesir Haberleri - Balıkesir'de taşkınlar çeltik tarlalarına zarar verdi - Yerel Haberler",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-10-29",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPemdEMVdkRzBNYWpPX0JCRDNhVWh0NGhsNTNYc2NNY2x5ZWlzZWpDMEI0c2lYSEtnTTRhNlgzRmdpSVVnM0NOSE1lQ0hzdlYxRUkwa25YZndHSHhfbmkyNldFRl91am1xY0paWjd2MWFUWUxoYTlqTEhjbmdkb3lqTXVyYWRSLWtNelVsZlRxanNsR2ZfVHpHMEEtODNQZ2tqRkQxWE4xTzZOTDc5?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "QC UU 12 - Hibrit pirinç çeşidi: Yüksek verim ve iyi pirinç kalitesine doğru yeni bir yönelim.",
+   "text": "",
+   "outlet": "Vietnam.vn",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNekQ4MkQ5Z0xQOUVrcDVEeW5yaHRiWTdqOGtVZFF0V0FkNWRaOHBwX0FQeVNSd3ZIQ1lETFBGSzI2b3hLNTFkSWNXZE5waExMclJMRUVCTXpqakdGdEFwZ1JyZU1DS0ppbUZaZEdYNXRod29oUlZRWEh4NVpoZUozVzFBalNuZERnaTkwYVhDaUFoVTdUOVhFbEhPZDFZQ2VaLTRr?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "HASAT BİTİYOR, ÇELTİKTE FİYAT HALA YOK Keşan TSO Meclis Başkanı Ahmet Koru, çeltik hasadının son günlerine girilmesine rağmen TMO’nun alım fiyatını açıklamamasına tepki gösterdi. Koru, maliyetlerin altında kalan piyasa fiyatlarının üreticiyi zarara u",
+   "text": "",
+   "outlet": "Instagram",
+   "date": "2026-10-06",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5weUgtQmlOdkFqM2tvWC0waU55N3RzdndnSnBhUnUzTUdVQWI0WGVNSThSMlRuU04xUkhMRDM2UHZWN0lBbjRFM01SZHpWMGtnTUE?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Dong Thap: Sonbahar-kış pirinç hasadını acilen gerçekleştirin ve kuraklık ile tuzluluğa karşı proaktif önlemler alın.",
+   "text": "",
+   "outlet": "Vietnam.vn",
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX0t4VnJvenZQNjJTaEZ1UXRfcXY1bWxBVHhfaVNKenpMNGJCX19sNktzanpwRkx6N1FFc04ydDlVM0RiQ3JxR0ZxUWtLWXNOX1M2SWFkUFRwRS1CMUJQcUdNS2ZFa1dyVTRJb0tzWEdDbFlweENQSnlJVG5YX1VRaGxJUDNxTTlvaW1vakM4Sy1MemEyRGREMGFfWQ?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İpsala'da çeltik hasat dönemine ilişkin değerlendirme toplantısı düzenlendi. Keşan Ticaret ve Sanayi Odasından yapılan açıklamaya göre, İpsala Belediyesi ev sahipliğinde gerçekleştirilen toplantıya, İpsala Kaymakamı Hayrettin Buğra Güzel, Belediye Başkanı",
+   "text": "",
+   "outlet": "Instagram",
+   "date": "2026-09-14",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rXzN4cUdtREFGM25RSll5d2tYSWFCclJvbEt5c2lBWFMtYnFYdHE3UExCc0JWWDVyZ1E1S1l6WHBxclJJRnZkaHFmb0JsSl85V3c?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yüksek pirinç fiyatları sayesinde, sonbahar-kış pirinç hasadını yapan çiftçiler kar elde ediyor.",
+   "text": "",
+   "outlet": "Vietnam.vn",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa3hlemlWcHZ0amdKWlpjZTFoV3Z3S21reVAyOEs5NzBhVWt6anV4MWZvTXJEak9qbldPQkF2NHVnQ3Q3R3lBekFYSzg1YmJTTm5qSDRreEpMNmcwS1hMSzlDTTEzSGZoOWRuXzBTTkpFSGFLN2l5R2hOcjhjZFp0QXZUSFVMZnhRbFVhZ3BPSjlfUQ?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İpsala’da çeltik hasadı programı kapsamında tarlada hasat gerçekleştirildi. İpsala Kaymakamı Hayrettin Buğra Güzel, ilçe protokolüyle birlikte çeltik üreticisi Hasan Yavaş’a ait tarlada düzenlenen hasat programına katıldı. Hasat çalışmalarını yerinde inceleyen",
+   "text": "",
+   "outlet": "Instagram",
+   "date": "2026-09-15",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WTFhreWRXNVVVcXJUQjNXTUhsTnZ2MGM0YnUtbER3LWF1M1ZpcXJmOVo1TWdQU2oyQlVBT1hpV2UtX1dBdS0yYU9GeWxMNFBLNlE?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "K'ho çiftçileri köylerine mekanizasyonu getiriyor.",
+   "text": "",
+   "outlet": "Vietnam.vn",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zVmFsQlA5TjFmN3BFXzVGT1N0UWhoWWhSYW5fX2FHRkpMYWcyaWR5Mm4tWEJtSXd1V2p3Z2NDckVUREVNN1UzU1dJVXRjZllhTDVJSHVGcHlkYmI3aGpNVVNmVnAwbXFMOHQ1X1h1TmNGZjNoeGVB?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "ŞERBETTAR KÖYÜ’NDE ÇELTİK HASADI DENETLENİYOR Edirne’nin Şerbettar köyünde çeltik hasadı sırasında dane kaybını önlemek ve üreticilerin emeğini korumak amacıyla biçerdöver denetimleri gerçekleştiriliyor. Edirne’de çeltik hasadının devam ettiği",
+   "text": "",
+   "outlet": "Instagram",
+   "date": "2026-10-21",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qVHR3bVpYa1d4UjdTMDNnejRpLWsxYzhsOEVLUldPcDhSa0Z1OG11QldXN0hFNlpfX2luY2FLd090X0R6WEc1WkRzdTA4OUpaMHc?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'nin ilk çeltik fabrikasının kurulduğu Tosya'da hasat başladı",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-10-06",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaldIS2NSakRYVTR5YWVUWjdTOUJjWThkZTg0WTVEQTB1b3ptLWVITVhnOXlnVUJxWFFTcVRzWjB0bGdMWW51YWJvWDhtN2FCeHFxZFBqMHhNYmFrckZ0NV84UGExTk54X2FQSVhTUDRCSzlVVzVYd1RMZTVHbExhWjRqLVg1T01PMmM2X3FfeTF6c1dQV2RlSy1udk5CYW5JcjNweVItNUVnU01EWTg4Nm8waDBDZHBZOVFndzMwNV9nUEw5U1EtWDNzLTQ?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Edirne Ziraat Odası Başkanlığı’nda gerçekleştirilen toplantıda, 2026 yılı çeltik hasadında uygulanacak biçim ücretleri belirlendi. Buna göre çeltik hasadı dekar başına 1.300 lira, taşımalı çeltik hasadı ise dekar başına 1.400 lira olarak açıklandı. Edirne Ziraat Od",
+   "text": "",
+   "outlet": "Instagram",
+   "date": "2026-09-17",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQVnNRNlF6VlFIUU1yWmFyZ3g0ak1PekVpN2FoNmIwbWVmeTFLeS1VLVI3Rmd2QWZ3WVJ1bVJGUF9aVU5HelRzZ0thdXE0aC1oaVE?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Edirne’de hasat edilen çeltik kurutularak satışa hazırlanıyor",
+   "text": "",
+   "outlet": "Haber 1",
+   "date": "2026-09-29",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQVozcnYyMjVRWGlqX0RjaUxEQ19fWGJFLVk4NDlVWWx4NFZXSkxfZFFiRFV0T2JmRUlPR2dLazN1Y2U3bHA4d09HWWxheUdDQkRSLTRuWHZLdEd0dHFsQjdsQXVGYVVuUE96bHlUd1VCeWwta0ZyUHBINF84aWswOWJXbTN6UHNxd3EwaFdIanJKM1ljMVE?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "SAMSUN'DA ÇELTİK HASAT GÜNÜ ETKİNLİĞİ YAPILDI",
+   "text": "",
+   "outlet": "Analiz Gazetesi",
+   "date": "2026-09-22",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUnFtT0ZUcDk3U2w1TzVNdTBlc25qS2llOXpCdFhFNXRkdU0zSDZoWmhiZllsU2xxYWd5RnNzRUdWeldTSm84bHAycFo5WTFTTHZ3eUdWdVJTeUNxYzhuTHVSTENPN3VMb0E1WjB5aUwyRUFQTW9scjdrYWlsLUZZOUp6Um1WandPeG1PVzg4SQ?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Silifke’de dolu afeti: Yaklaşık 2 bin dönüm çeltik arazisi zarar gördü",
+   "text": "",
+   "outlet": "Mersin Haber Merkezi",
+   "date": "2026-10-30",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMDlzdll1MGhSUmFldVY5QXU1S0NkMk1fM2xxUzJOSkhnRTZWSzA1NjFNQml3RnF0UVY5X201Qy1qLXB5LTF3LXIxekJyS0pFb1p0RGxsMEp3LTBEUFdpNHRDQ2p2OXBxSk9MSlF1RDlYMlh0WjdqaFlrQVB2cmg5cGdOMEpFRzBaRGI3WHZsclZGTFR3RlotcFkteG4wREFQeXQxZEln?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çeltik üreticisinin hasat telaşı başladı",
+   "text": "",
+   "outlet": "Edirne Haber Gazetesi",
+   "date": "2026-09-18",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTVh2Zm9PMy1MS1NnZTRRWS1hM0FQaEhNZklnY01STllWdVVoNmhoamVHOXFRWkZjVzRUVm5TQTZ6V2wxdXNOTm03eUQ5UDFtSVNYRkxhWEpIZ1ZCNUlhSmc1Z1ZLemNoa0dkUUV6S1oyZXU0dFNkOVdJaE1ZcFRPSNIBhgFBVV95cUxPN2RhUE5zZ3dlUWxSZ25HalVVSmxKVFBKTGtaM25DV2xxSVVKWkJrb1dqN04ycU9USUx1RGo5TmlLejh6WHhKSFJ4M05iWnJlUnpBZkltQ2dkczVCUjRwLVo2ZTdlRjBuYV9qTTY2ODVrbVpZZnhhaURRcUFpajFBb01vb0JXZw?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Edirneli Çeltik Üreticileri Üzgün: Yeni Sezon İçin Umutlar Azalıyor",
+   "text": "",
+   "outlet": "siyasalbirikim.com.tr",
+   "date": "2026-11-20",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS1duUW95S0FscmJ4SjExTC1XS3ByRW9BeGFLbXZwbGFid1RuZmxzYWJncl9yTHBBeWlvYXlPczB6cHJJWXNlVUZmN0ptT0tCU040SkRfb2N0ams2Z3JfR21mZUp6UDZxRDIydjBDV1M1NTNfcXU0ZVUxd3ZwNFZGYXl0bWxqMmNHbDhXdzJJQzhaSFFyRlBwQ1Y5OEhPQm9iUGJyMVFBYTJadmZ30gGyAUFVX3lxTE9fVXUwUmh5VXJPVXdQd3BCbUJFWFFYQzJtay1VSmNJMkNmbkJNZEFqV2xNOU5hQm1BSUpMRXNseU40WVQ4X3V4ZmF0ektPNmRTbzZQZHVZVmtCajhQLWxFd2p1RTZrSlpmNmZPTUxRVGN5SnFKbXZORmc5UlhhZUxqa2FSUVlVMFBLMk5MOGt5NWlnNVhteHpvYW9LSWhQbFVXenhGUlhQbVMyUnl1NS1oX3c?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Üretici bayram ediyor! Balıkesir'de hasat başladı: Dekar başına 900 kilo verim",
+   "text": "",
+   "outlet": "Gazete Vatan",
+   "date": "2026-10-09",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNWZPeVBXMkRXNFFaVkI4T3l0eDZFd2ZCWDV2SXRpZE9jX0ZpRlFhWEJzY3llRXRaMngtVjNGN1prMXR5MTdoMk51SVVtMXJwLXZXUTJxMnVRYWpoNzJqVmhkbGdXb1dJZVNoaFllNEJqOG05bWxyUGRVU1J5b1UzaHMtcEZ6TTVkb0tQVDFINnM3U3NDS0w4eHBWTDhYRlZvektsXzkzX2tzWDFseTVyRGFIUXN6ZHRVZFE?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çeltik üretiminin kalbi İpsala’da hasat başladı haberi. Son Dakika Güncel haber başlıkları ve gelişmeler",
+   "text": "",
+   "outlet": "edirnesonhaber.com",
+   "date": "2026-08-27",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdnZvRmdlUlhvdkxQVEluWGhFUDB3c1R5SU5aeVB4cldDR2E5S1JjME5IVXNaQmdZN3owRmxMb3dsbWpEYTBNajU1TXF3N1FiSF9NV202RG4xeEU0Y1lxaXNhRkRjTUNDa3F1aWVmX0tjZFplNzl6eDB0aUxWMGFYdVpXS2dnY28?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Biga’da Çeltik İçin Hesap Yapıldı: Maliyet 46,70 TL",
+   "text": "",
+   "outlet": "Çanakkale Biganın Sesi",
+   "date": "2026-09-17",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdGlGSHhCT1ROQ2FhNjJBMXpTZWxnbHNkYXBTdmxBdmtMYXNpZGtWa1pkQnVNU1pQcVpMNHVHdUFfNTRQVW9SVGowazBtMW9qODVPdVZkbHFEVFZROTlOeDZnUG1MWWxzbHNJNUJkOFZxYVVRMEpfNmNTajhDWmVVTmxR?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El precio del arroz se hunde un 27,2% en seis meses: pérdidas de más de 2.100 €/ha para los agricultores",
+   "text": "",
+   "outlet": "Agronews Castilla y León",
+   "date": "2026-12-04",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQXUxN0NrOEpaR2t2OUNRdDZpSXBGdlFINEg3WnNQandJWWd4QnFaR25fNVFMeWlSckdIcWRUaFY5SUxvekhBM2tRSlJDcXFrdDJOODFlVmZfcHFrRjJaaXV5b21yZkJpOFZvMF9ucmVpY3UtVzBBQWIxaU1JN0NPV1FWTE82NWVqeGpZQUc2WW4?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La ‘pinza’ entre altas temperaturas y costes disparados hunde la producción de arroz en España",
+   "text": "",
+   "outlet": "Revista Campo",
+   "date": "2026-11-19",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd2dvUl9jOVVObnV4aHlYQjh2TDNfVVdzR2JQempOTGpmS0diT2d5TXN3eGVIM3RWc1RrbzA4dFphTE5yTm5yX3pVdFhRNmE5eVRvTkVNQnE0Q01RY3Z4X2dYaUJ5bndFLVR2NVFSWXo1b04wSlIxbGYzcnJQcEpZdTh4b1Y3QkE5SmxFM2dPaEpRSGtncC0xVWlqUTM1WmRfbWZab2d6cU94eHpFMnV1WFJqQTJ2TjR4S3k4ZXVta0tVMzJOUkZz?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Reduzca la mano de obra y aumente las ganancias mediante el modelo de vinculación de la producción de arroz.",
+   "text": "",
+   "outlet": "شبكة تواصل الإخبارية",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MR1lReUhJWDlTMlQzeGtpTDdKWDFSUTAzSEM3UHVYMHU3WnJPcWp4U0hZbTZTOWkyaTIzX0lnbHVEVFlRWlN4MmFyUXF1S3phUG5B?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los agricultores valencianos alertan de pérdidas del 60% en la producción del arroz por una plaga",
+   "text": "",
+   "outlet": "ABC",
+   "date": "2026-08-12",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV0JSekZMMHRFOFIwTkZkRTFEWGpjanhTQVp3TmYwUGp2eDZRNkdQVnowdm5qNndYZVRPcGMxQ2pDSzhqYTJMcUdJTnp4NXNyQ2k0MUFaWUZxMTJ1bEdqbVZpdDhiRTY2T3ZSXzVheWN6SnB3MndYeHNXOUFBU3kxRzlIdXdYdDZFOHJTTS1ybHZFSUhWSTBVNk55aDNSbFpVNTNycVJsQWk3cjhTZ3k3N0lYWXZST0RFSFR3aU5nZHpMcURFdEdpSElUaWQxQ2s?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un tercio de la cosecha de arroz valenciano, inservible por la plaga del \"cucat\"",
+   "text": "",
+   "outlet": "La Razón",
+   "date": "2026-08-21",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWDlaOUZmWjIwYmRBQU10Zmp3RkZwSV9WaVI3UTNVeEIxNGlpTFU3aERtRUpSWkt6TmM3M2haNGZfd0NzYlEtM1ZjRUE3R1hxZGdfYlE3X3ZfUXo3cEJ0NERodWEySDNZS2NyaDJqLWlYQTBpanc0alBFNGNNUzBYLXAxNUdqbElMeTZleFBXTjRFRW85UkV2Tm1EalFuYkJIRDlFa05aaVVaTmhERXhvTU9NYmpKa08tbGZyUmRobkNKNE5TTm1YWUxZWVlGcGpUNEHSAeYBQVVfeXFMTThPMTJ1Y0tQaENvaEN0NFZ5NmV2aFFUck5MV0pDRXBXY1FFSVlVbEoyNFp5bThnZ2JWVEQyWVNaOFc2ZlI3WjRFZ0JHZzR4eEp5TzRiWFFrZm91N1RNQlN4cEdibFo3VEhFcjVNNnZadWI0VU9uUXdfMGRXdDhGaEhreVZYZmMxMHFyb0dsX0JJbG1qWW1vV1RnZVpibWVab1BscHJyVm9ZdVE3SDFiMEhsX2FLQk1IaVRwSHljeVZWWFhzMlZIanpJalpXZlIwZmV3SDZHY0pmcHhnb0lONEFkeElaOFE?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "AVA-Asaja alerta de que los primeros precios del arroz supondrían pérdidas de 0,20 euros por kilo",
+   "text": "",
+   "outlet": "Valencia Fruits",
+   "date": "2026-09-03",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGJSNmstS0hSS1VCYkxZNzhiS1NoaGExRWNxOVFUSWhhMWVTRFR1S2xVUVcwSXZpbTVRRjZ2NUptcDNaMU91R1JrVDJxdF9yNUNZUWNYTUtQa3BpSjM0MnZPNUV5cVJ1T01oei10RERXVUw5dEN5NWozWGUtN0R4eHRLMW1xeWN4VnVnZHE3YUdnbEg1bmRYT2Fib2tSWmFTS1YtaWhpZ0ZVTmVvUnkyckVfaU5VVGNxVE9JVllpeTRJdw?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cosecha de arroz 2026 afronta pérdidas de hasta el 40%”.",
+   "text": "",
+   "outlet": "Revista Campo",
+   "date": "2026-09-29",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3ViazBBM3ZZc1NnRTlsWnI3YzBPT055M1Q2WDFsNFFfTzhXNTRGdzZzVk9WN2JNMmhnMHozd1FvRHVpck9RNk04N0hCSnY1VnlyZkhYVVdXNXhoUVNQR0tRcnZ4dHNLOVI3ZUxNV29FUWhiam52bjQ2VThpQ3p3dkF2ZDFtb0FKdW15bHpkZlZ1ampvbVlVaA?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "AVA-ASAJA alerta de que los bajos precios del arroz podrían dejar pérdidas de 0,20 euros por kilo",
+   "text": "",
+   "outlet": "agropopular.com",
+   "date": "2026-09-03",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GREFkdmhtRWZGemtBdWszOEVfNkFvY1JscVg3TkFNeFpZa0MwMVNXd000c0pJTXBkd0ZTRWJLMUI4ZG5jbkZ2VDVDaUlDbndIOWxBa2lOcFBFYTY2Z3Fr?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El arroz sevillano lamenta que la \"buena campaña\" de este año se tope con un \"mercado hundido\" por la competencia de Camboya y Myanmar",
+   "text": "",
+   "outlet": "El Correo de Andalucía",
+   "date": "2026-09-21",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOWV3MEZZUk1lN01PMFlubmVnZFh1b2lJSU1iR19kMEZlNXRybVpxN0lMdHZyQ2QzcHFodmJYaTFYTE5nY3FzOEgwUWlhc3pnaTlzeEtmUnZMTHBSdHpZZ0FrWGt2RVo2R05kaUpUeFA1LXU2a1h2UGc0amU2UnN2TldTREd5aDgyRHVsemtzc21IRzBuQXdoN3NmTUVTdzhfUkJKU9IBqgFBVV95cUxNOWNKSUVjeXVnQUtHOUYyR3FPbTJ4QXJXY0xCcnQ0MXRZVUdVMHlYU0MyRzdGOGI1ZFotQm9yc2lHX3dvWVdSWjRQYUowN29INGVScnpQMVJPX2UzN0tBVnZWUDlPaXFJeWk2STQ2U3dFeDh4RWhRQ3h0MFgwbml1NUZFX192ZlU2ejZaLVhneXFxXzFlVGpjWUVlZld5MFF5c2h3S25OSmRNdw?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "AVA-ASAJA denunciará el precio del arroz por debajo de coste",
+   "text": "",
+   "outlet": "Agrodigital",
+   "date": "2026-09-04",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xSWROYkNQMTZKWTh2aDlrVl9hamxLU2dSUzZyTmg1T2RfSHRrLUpYUUVjNU1yTEczT0YxQVk1am0wSkF5clN4ZHZhandhd3RYMG9TbmtpZllXSkd4cmFDWXNUU2Q2VWdrZGQtSFFINDdBY2NXdHVyb3kzRzU?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La plaga del ‘cucat’ amenaza la recta final del arroz en la Ribera Baixa con mermas de hasta el 60%",
+   "text": "",
+   "outlet": "Levante-EMV",
+   "date": "2026-08-27",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdFcybTVuRkxySk1fWTZGQ0ZFMTVlWGtQS2JSQWYzUHd4Z1VNZVZZT1NRTmhxQThLMng1YnQ1b3g0bTZMd0gzZUtMa2VObTEyVnQ1cklpNFFSdzZLZGN4aE5ScjJfdDFMWTJhQkpzNjBBcU1ST3M3VlplZXI0TnFSWHRKSHZZMDhjMURzZHRFdXYwTUZGSW5Z0gGcAUFVX3lxTFB1RHhwazIxaF9tV0FlUkR2V3BBZjRWTUI3dWJEQ1BXY1N4RjFwemRWUUhjWnB3RFZhUFhPZWlOcTJHT3lVSjV2WmhJRU84XzRNNmxNNExQUGJpNDVHVWZlbDZrbm92dmY3WGNkREUxS256RTJycUZSdW1ObTUyaFNjZUdPbm8ta0tUeGstQmdXQ1JzSkNabHgwRFh2dQ?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El cucat se ceba con la Albufera y reduce un tercio de la cosecha de arroz",
+   "text": "",
+   "outlet": "Las Provincias",
+   "date": "2026-08-31",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3JiWDBmODRZVHU5c09QWkY2RGh0ZC1nbE53bWZGM1BGaUVmaklBWW9Da0ZqSmFkSDE5cDBJY0VVZF92dG1XZjhQUVQ4Z2w3QXNmR29sUzdhS2RBWTVZZHRMd21aMjlhUWxKZ2pLMjR2QTlma2o5Z2JCMUFKVU0tTHZPLTY2aXV6eEpnTzhfTGFYUTBXRDFuWXlKYUx0Y1YycjdpSTM0N2NXTmh5c0HSAbMBQVVfeXFMUHlQbkUzVUNoZFhqdXg0bFFWU2JVczRtc2NMQW1XRC1HaDNJeHFRMWF5VUtIaUhMT0dzbU5sQWdIYUkxczFob2hNR09CcHA0MDkyMVJRMkF4aGtDekFMRjJuTll3ZTQxdDNwNUk5dFh4WEpITlpWM0xrUVZlak5MOWM5NzBCUElkcnRCVTQ2YmVnbnp5dzlkOG9TYUZtYWxrMzZUUEtKbUlLWDhwcm5xbFlud00?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Alarma en el campo valenciano: la plaga del ‘cucat’ amenaza con destruir hasta el 60% de la cosecha de arroz",
+   "text": "",
+   "outlet": "Noticias Ciudadanas",
+   "date": "2026-08-12",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uUVFhMGNuWmtzRTNNeEQ1dVdHMTZxZEhVTHVpSTg0M2RNd0pGaG53RWgzY0JSTE80dUpJclExRm9VczFHSnVYX3I3UEV4clhWVGxpamtBTkRfU05qVktWVVItc0xxRy1Gb2wwc2N4X2pCRE1uN2h2SjAwQjRpZw?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los arroceros alertan del riesgo de pérdidas en la nueva campaña ante los altos costes y la entrada de arroz exterior",
+   "text": "",
+   "outlet": "COPE",
+   "date": "2026-08-26",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOQldnblVsb0FKTmZFdEoxWUNfUS1WMjRrWk9JRGU4UHBSdEk2S1A4c21tT3h3NFNYWFBvNWx1MXM4Qk90OGE5WGZLeXJ2ZEtXb2lFUXlrZkxDaFFWYWpPYjRrQXdsNkxmYzczY0tFZWd5Zm5rSTRQMGlfTFVLVWZKcjZFQV9xeE0zTEE4UEZhekloemF6Y0tic0R4UGRRbjBfNVlUd0RsNUtIT25rcGtxQVFqSVA2UTRLYkliY1VUd2xsWXQ1aFl3dXVVU2NoajMtYUxHcWN4UHZsa01hdzB3bXNsNjh2UWFTZVlCV205cWxGTGNuTDdVY1I1d3BMd25TSHhCWGZ5b3pnS0NTaEpUUtIBlgJBVV95cUxQYkN1R290cEp0d09MdkZuTHVtOHY5SU9MdWtPU1JBbkNtbEdJNEtaRVRpMXFhdVAzU2x5UXYzRXpjazhXMmJ1VTY5M0EzZ1lhczNMREhLanZRTVRGNWdoUC1NX2tzVjdkTFI4Z0NkY0NBQ1NyYXlfTVJyOVU3RU5jWXh1WmJxRkwtbHdhVU9vVmMzMDVOT3VFUnhNYnQ1YnlfOHhVeERpWHRiNmJNWjRGZ3Q4STFjVVFsZEttRnJGMWpMNkdsemVUdjEyV1gwVFBIY2o2QXZuTDdIQkNzUm1VYjJaQ21xZDVKR0JEY2Jrei1lelZZWTVKMU12M0taSy10YlZjTWwzNGZOR29ndmhJcWVMZFdsZw?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los agricultores de la Albufera de Valencia perderán este año 0,15 euros por cada kilo de arroz cultivado",
+   "text": "",
+   "outlet": "Vozpopuli",
+   "date": "2026-09-07",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcDBqLTJGVXU1d2wwZHBSbEp4OEQ1STg4VUZmTU9ZM1lhemhNdGJpOXc2di12bFctSzNuS3ZLMHQ3LUJyZl9hTDc0WHdZNk1vd2JoQ29sMGFmdlBNNWRWa0piend2RURDdnljbGFvb2xoczI4RFR0azAzNWZHeEg4cE5Gc19QdEZTclhiWHBlYUJlR0RXOEM1bndWVGpxUmlWTFhVZF9GdkZybTV3cjlZQUZvRkNueDVMc2xFcHZPRVlPeVhJU1l0RGxxb3pDVGRWcTBMaVZjN0JsY3NycGg1dW5NYlBPb1RWZ1hhclBKLVpGTjNxTEHSAfsBQVVfeXFMT0J6aDNTdGVIWWtIVmhOQldRQnEyTjJ2U0o3Zmp6UGtja3Q1QXdaNGVWNmpabTRUNWFZSXFGa0NLaHA0QWVmamdDVlprbFJKWHlqZEt0VmJKdGlEVTRPUmNwVThUZ2M1bjRUSVRRYlFWS3pSRDIxQllxNUNGMG9lOHI5dnlfclpDYWFkZ2tiNUN6dEZ6YTF3Yi1JZTN4UndzaEZDNjJfQWxtcUpicmRtRlpjVUNqRXNnZ2hWSVJkdmJ3MkxfX0VVWW1SUEtJbTBFb1ZwR1NWODMxenNLbGw0Y3lCdld0MXpSNHJEM0hESXUyamZVWm1jbzFMZjg?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çorum ilinde çeltik üretimi yapan işletmelerin tarımsal mekanizasyon durumu",
+   "text": "Araştırmanın amacı, Çorum ilindeki çeltik üretimi yapan tarım işletmelerinin mekanizasyon düzeyini belirlemektir. Buna yönelik olarak çeltik üretiminin yoğun olarak yapıldığı Osmancık ve Kargı ilçelerindeki 10 köyden toplam 110 işletmede anket çalışması yapılmıştır. Anket, çeltik üreticilerinin tarımsal arazi varlığını, traktör ve tarım makineleri varlığı ile çeltik üretiminde mekanizasyon aşamalarındaki bilgilerini içermektedir. Çalışmada, Çorum ili çeltik üretici işletmelerin tarımsal mekanizasyon düzeyleri, Türkiye ile karşılaştırılmıştır. Ayrıca çeltik tarımında toprak işleme uygulamasından hasat işlemlerine kadar geçen tarım uygulamalarındaki mekanizasyon kullanımları incelenerek değerlendirilmiştir. Araştırma sonucunda, çeltik üreticisi işletmelerde ortalama arazi büyüklüğü 7.7 ha, işlenen alan başına traktör gücü 5.40 kW, 1000 hektar alan başına traktör sayısı 125.6 traktör; bir t",
+   "outlet": "Akademik Ziraat Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.29278/azd.593804",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Afganistan’ın Tahar İlinde Çeltik Üretimi Yapan Çiftçilerin Sorunları ve Çözüm Önerileri",
+   "text": "Celtik uretiminde uygun teknoloji ve uretim faktorlerinin kullanimi, verim ve kalite uzerinde etkili olmaktadir. Ancak son yillarda Afganistan ve ozellikle arastirma bolgesi olan Tahar Ilinde celtik uretiminde onemli sorunlar yasanmaktadir. Bu sorunlarin en onemlileri, ulkede uretim faktorlerine erisimin zayif olmasi, ekim yontemlerinin etkili bir sekilde uygulanamamasi, kalitesiz tohumluk ve kalitesiz gubrelerin kullanilmasi ile pirinc tuketiminde daha fazla ithalata bagimliligin gun gectikce artmasidir. Bu calismanin temel amaci, Afganistan’in Tahar Ilinde celtik ureten ciftcilerin uretiminde karsilastiklari sorunlari ortaya koymak ve bunlarla ilgili cozum onerileri getirmektir. Bu amac dogrultusunda ilde celtik uretimi yapan 90 ciftci ile anket yoluyla gorusulerek veriler elde edilmistir. Arastirma sonuclarina gore ciftcilerin celtik uretiminde karsilastiklari en onemli sorunlar; tari",
+   "outlet": "Tarım Ekonomisi Araştırmaları Dergisi",
+   "date": "2019",
+   "url": "https://openalex.org/W2970690930",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çeltik İşletmelerinde Maliyet Muhasebesi Ve Özellikleri",
+   "text": "",
+   "outlet": "Trakya University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7240825364",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çeltik Üretiminde Maliyet Faktörlerinin Farklılık Analizleri: Çanakkale İli Örneği (*)",
+   "text": "İnsan beslenmesinde önemli yer tutan ürünlerden biri de pirinçtir. Dünya pirinç üretimi 2016/17 döneminde 483 milyon ton düzeyine ulaşmıştır. Üretimin yaklaşık %74’ünü başta Çin olmak üzere, Hindistan, Endonezya, Bangladeş ve Vietnam karşılamaktadır. 2017 yılı FAO verilerine göre dünya çeltik üretim alanları 167,2 milyon ha, üretim miktarı ise 770 milyon ton olarak gerçekleşmiştir. Türkiye’nin ekim alanlarındaki payı %0,07, üretim miktarındaki payı ise %0,12 olup pirinçte kendine yeterlilik oranı %70’tir. 2018 yılı TÜİK verilerine göre Türkiye’de çeltik üretim alanı 120.142 ha, üretim miktarı ise 940 bin ton olarak gerçekleşmiştir. Çanakkale ili ülke genelinde çeltik ekim alanlarından aldığı %6,95 ve üretim miktarındaki %6,71 pay ile 4.sırada yer almaktadır. İlde ortalama çeltik verimi 755,37 kg/da olup, ülke verim değerinin (782,40 kg/da) altındadır. Araştırmanın yürütüldüğü ilde Tabaka",
+   "outlet": "Türk Tarım ve Doğa Bilimleri Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.30910/turkjans.711440",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Pirinç üretimi yapan çiftçilerin üretim ve pazarlama sorunları ve çözüm önerileri: Afganistan'ın Tahar ili örneği",
+   "text": "Pirinç üretiminde uygun teknoloji ve üretim faktörlerinin kullanımı, verim ve kalite üzerinde etkili olmaktadır. Ancak son yıllarda Afganistan ve özellikle araştırma bölgesi olan Tahar İlinde pirinç üretiminde önemli sorunlar yaşanmaktadır. Bu sorunların en önemlileri, ülkede üretim fakörlerine erişimin zayıf olması, ekim yöntemlerinin etkili bir şekilde uygulanamaması, kalitesiz tohumluk ve kalitesiz gübrelerin kullanılması ile pirinç tüketiminde daha fazla ithalata bağımlılığın gün geçtikçe artmasıdır. Tüketiciler gittikçe ithal pirinçleri tüketmeye başlamıştır. Afgan çiftçiler ürettiği pirinci piyasaya sunduğunda ithal pirinçler ile rekabet edememektedir. Bu çalışmanın temel amacı, Afganistan'ın Tahar İlinde pirinç üreten çiftçilerin üretim ve pazarlamada karşılaştıkları sorunları ortaya koymak ve bunlarla ilgili çözüm önerileri getirmektir. Bu amaç doğrultusunda ilde pirinç üretim ya",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2018",
+   "url": "https://openalex.org/W7241410902",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Samsun Bafra Ovasında çeltik tarımında enerji kullanım etkinliği ve maliyet analizi",
+   "text": "Bu çalışma, çeltik üretim sürecinin enerji verimliliğini değerlendirmek ve maliyet analizini elde etmek için Samsun İli Bafra İlçesinde çeltik üretimi ile ilişkili enerji girdilerini ve çıktılarını analiz etmeyi amaçlamaktadır. 2023-2024 üretim sezonunda, Bafra'da 10 mahallede 166 işletme ile anket yöntemi kullanılarak yüz yüze görüşmeler yapılmıştır. Kaç kişi ile anket yapılacağının hesaplanması için rastgele örnekleme yöntemi kullanılmıştır. İşletmeler çeltik üretim alanlarına göre dört gruba ayrılmıştır: 0.5-3.00, 3.01-6.00, 6.01-12.00 ve 12.01-25.00 ha. Bu çalışmadan elde edilen bulgulara ve verimlilik ölçütlerine dayanarak, mevcut üretim uygulamalarının iyileştirilmesi için öneriler sunulmuştur. Çeltik tarımında enerji tüketiminin hesaplanmasında kullanılan girdiler arasında işgücü, tarım makineleri, elektrik, dizel yakıt, kimyasal gübreler, pestisitler, sulama ve tohum girdileri ye",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7241852971",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kalite ve maliyet perspektiflerinden pirinç alaşımı harmanlama problemi: çok amaçlı bir optimizasyon yaklaşımı",
+   "text": "Pirinç alaşımı ana olarak bakir (Cu) ve çinko (Zn)`dan oluşan ve gerekli hallerde kursun (Pb), demir (Fe), alüminyum (Al), kalay (Sn), nikel (Ni), antimon (Sb) elementlerini de içeren bir malzemedir. Pirinç alaşımı dökümü sürecinde en temel problemlerden biri, istenilen element oranlarını sağlayacak şekilde hangi saf ve hangi hurda malzemelerin ne miktarlarda karıştırılacağını araştıran harmanlama problemidir. Saf malzemelerin içeriği kesin bir şekilde bilinmektedir, ancak pahalıdır: hurda malzemeler ise ucuzdur, fakat içeriklerindeki element oranları değişkendir. Literatürde yoğun olarak maliyet minimizasyonunu amaçlayan stokastik matematiksel modeller geliştirilmiştir. Ancak bu modellerin çözümünde bazı elementlerin oranları spesifikasyon sınırlarına eşit çıkar. Dolayısıyla, model çözümlerine göre dökülen pirinç alaşımları spesifikasyon sınırı dışına taşabilmekte ve kalite problemlerin",
+   "outlet": "Gazi Üniversitesi Mühendislik-Mimarlık Fakültesi Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.17341/gazimmfd.732960",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çeltik Ekim Alanlarında Sorun Olan Cyperus difformis L. (Kız Otu)’ in Genetik ve Morfolojik Çeşitliliğinin Belirlenmesi",
+   "text": "Cyperus difformis L. (Kız otu) dünya genelinde olduğu çeltik üretim alanlarında sorun olan önemli yabancı ot türlerinden biridir. Türün morfolojik ve genetik çeşitliliğin saptanmasıyla ülkemizdeki mevcut dayanıklılık olgusuna etkisinin belirlenmesi hedeflenen çalışma kapsamında, çeltik ekim alanlarını temsil edecek şekilde 50 populasyon ile çalışılmıştır. Morfolojik farklılığı saptamak için 13 farklı parametre incelenmiştir. Analiz sonuçları populasyonlar arasında morfolojik olarak belirgin farklılığı göstermiştir. Populasyonlar arasındaki genetik varyasyon 17 oligonükleotid primeri kullanılarak Rasgele Çoğaltılmış Polimorfik DNA analiziyle belirlenmiştir. Average Linkage kullanılarak oluşturulan dendogram bilgilerine göre 0.25’ lik genetik uzaklıkta çalışılan populasyonların iki ana gruba ayrıldığı görülmüştür. Yapılan morfolojik ve moleküler analizlerde incelenen populasyonlar arasında",
+   "outlet": "Bitki Koruma Bülteni",
+   "date": "2018",
+   "url": "https://doi.org/10.16955/bitkorb.410419",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Cost Efficiency Status of Rice Farmers Participating in IFAD/VCD Programme in Niger State of Nigeria",
+   "text": "This research empirically determined the cost efficiency of the farmers that participated in the IFAD/VCD programme in Niger State of Nigeria. The study elicited cross-sectional data of the 2018 cropping season viz. well-structured questionnaire complemented with interview schedule from a sample size of 110 respondents selected through a multi-stage sampling technique. The sampled data were analysed using the stochastic cost frontier model. The empirical evidence showed that none of the farmers was on the cost frontier surface i.e. inability to attain optimal minimum cost in the cultivation of rice in the studied area. The identified significant idiosyncratic variables militating against cost efficiency were the poor health status of the farm family which led to the extra cost incurred in labour substitution and diseconomies of scale due to their small-scale mode of operation. Therefore,",
+   "outlet": "Yüzüncü Yıl Üniversitesi Tarım Bilimleri Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.29133/yyutbd.748367",
+   "countries": [
+    "IN",
+    "NG"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye'de pirinç üretimi, tüketimi ve pazarlaması",
+   "text": "Bu çalışmada Türkiye çeltik ve pirinç piyasası, üretimi, dış ticareti, talebi, fiyatları, pazarlama yapısı ve uygulanan politikalar değerlendirilmiştir. Türkiye'de çeltik ve pirinç üretimi son yıllarda artmaktadır. 1990 yılında 230 bin ton çeltikten 138 bin ton pirinç üretilirken 2017 yılına gelindiğinde 900 bin ton çeltikten 540 bin ton pirinç elde edilmiştir. Bununla birlikte, aynı yıllar arasında ekim alanı ve verim artmıştır. Çeltik tarımına yönelik yapılan devlet destekleriyle birlikte üretim artarken buna paralel olarak tüketimde artmıştır. 2008 yılında 557 bin ton olan yurtiçi tüketim 2017 yılında 750 bin ton'a yükselmiştir. Türkiye'de çeltik ve pirinç üretimi artan yurtiçi tüketimi karşılayamamakta ve ihtiyaç duyulan miktar yurtdışından alınmaktadır. Yani Türkiye çeltik ve pirinçte dışa bağımlı ülke konumunda bulunmaktadır. Bu durumun en önemli nedenleri ise, yüksek girdi fiyatla",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7241138056",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’de Çeltik Üretiminde Yabancı Ot Durumunun Değerlendirilmesi",
+   "text": "Bu çalışmada, Türkiye'de pirinç üretiminde doğrudan ve/veya dolaylı etkileri olan yabancı otların genel bir değerlendirmesi yapılmıştır. Bunun için Türkiye'de çeltik üretiminde yabancı otlara yönelik yapılan çalışmalar, basılı kitap ve raporlar dahil olmak üzere toplam 37 kaynak ele alınmış ve bu kapsamda değerlendirilmiştir. Çeltik üretiminde yabancı otlara karşı uygulanabilecek ortak önlemler ve yönetim çalışmalarına bir kaynak hazırlamak amacıyla ilgili alanlarda sorun teşkil eden yabancı otların genel özellikleri ve bölgelere göre dağılımını kapsayan bir liste oluşturulmuştur. Oluşturulan listenin değerlendirilmesi sonucunda; 26 familyadan 95 yabancı ot taksonunun çeltik üretim alanlarında mevcut olduğu tespit edilmiştir. Taksonlara ait familyalar incelendiğinde; 23 takson ile Poaceae ilk sırada yer alırken, bunu sırayla Cyperaceae (14 takson) ve Asteraceae (11) familyaları takip etm",
+   "outlet": "Black Sea Journal of Agriculture",
+   "date": "2020",
+   "url": "https://openalex.org/W3092246943",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye Çeltik Ekim Alanlarında Sorun Olan Echinochloa oryzicola Vasing Populasyonlarının Genetik Çeşitliliğinin SSR Single Sequence Repeat Yöntemiyle Belirlenmesi",
+   "text": "",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2015",
+   "url": "https://openalex.org/W7241041444",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye ve İran Çeltik Ekim Alanlarında Sorun olan Echinochloa oryzoides ve Echinochloa crus galli nin Dağılım ve Yoğunluğu",
+   "text": "",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7241296933",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çanakkale batak ovası çeltik ekim alanlarındaki değişimin uzaktan algılama ile belirlenmesi ve farklı sulama sistemlerinin maliyet analizi",
+   "text": "Bu tez çalışması, Türkiye'nin önemli çeltik üretim alanlarından biri olan Çanakkale Batak Ovası'nda çeltik (Oryza sativa L.) ekim alanlarındaki zamansal değişimi uzaktan algılama ve makine öğrenmesi yöntemleriyle belirlemek ve bu alanlar temelinde farklı sulama sistemlerinin üretim maliyetleri üzerindeki etkisini değerlendirmektir. Yaklaşık 1130 hektarlık çalışma alanı, Karamenderes Çayı'nın oluşturduğu verimli alüvyal yapısı ve yüksek yeraltı suyu potansiyeli nedeniyle çeltik tarımı açısından bölgesel ölçekte stratejik öneme sahiptir. Araştırmada Sentinel-2 L1C uydu verileri Google Earth Engine (GEE) platformunda işlenmiştir. NDVI, NDWI ve EVI bitki indeksleri ile Ana Bileşenler Analizi (PCA) kullanılarak spektral özellikler güçlendirilmiştir. Gözetimsiz sınıflandırmada K-Means algoritması farklı k değerleri (5, 6 ve 7) için uygulanmış ve her durumda üçüncü sınıfın çeltik alanlarını tem",
+   "outlet": "Çanakkale Onsekiz Mart University AVESIS",
+   "date": "2026",
+   "url": "https://openalex.org/W7239582676",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Edirne ilinde çeltik destekleme politikalarının incelenmesi",
+   "text": "Çeltik yeryüzünün her kıtasında yetiştirilebilen önemli bir temel gıda maddesidir. Dünyada Çin, Hindistan, Endonezya ve Bangladeş çeltik üretiminde önde gelen ülkelerdir. Türkiye'de ise çeltik bütün bölgelerde yetişmekle birlikte Marmara Bölgesi en fazla çeltik üretiminin yapıldığı bölgedir. Türkiye'nin toplam çeltik üretiminin yaklaşık %69.7'si Marmara Bölgesinden karşılamaktadır. Marmara bölgesindeki toplam çeltik üretiminin ise %58,0'i Edirne'de üretilmektedir. Edirne ili İpsala ilçesi Türkiye'nin önemli çeltik üretim merkezlerindendir. Ancak Türkiye'de yaygın bir şekilde çeltik üretimi yapılsa da mevcut arz, talebi karşılayamamaktadır. Dolayısıyla piyasada arz ve talep dengesinin kurulması, yurt dışına döviz akışının azaltılması için çeltik destekleme politikalarının teşviki önemlidir. Bu araştırmada Edirne İli İpsala ilçesine bağlı ve çeltik üretimi yapan 17 köyden 100 üretici seçil",
+   "outlet": "Çanakkale Onsekiz Mart University AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7239514900",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bazı çeltik çeşitlerinde fideleme ve serpme ekim yöntemlerinin karşılaştırılması",
+   "text": "Dünya'da fideleme yöntem ile çeltik üretimi, birçok avantajından dolayı serpme ekime tercih edilmektedir. Ülkemizde ise son yıllarda ithal edilen fideleme dikim makineleri sayesinde sınırlı da olsa uygulama alanı bulmuştur. Bu araştırmada, makineli fideleme ve elle serpme ekim yöntemlerinin, ülkemizde yetiştiriciliği yapılan çeltik çeşitlerin, fenolojik, morfolojik, agronomik ve kalitelerine ait 20 parametreye etkisi incelenmiştir. Araştırma, 2015–2016 yılları yetiştirme sezonunda \"Bölünmüş Parseller Deneme\" deseninde 4 tekerrürlü olarak, OMÜTUAM-Bafra istasyonunda yürütülmüştür. Yapılan istatistiki analizlerin iki yıllık sonuçlarına göre; ekim yöntelerinin etkisi, sterilite ve pirinç tane uzunluk/genişlik oranı hariç diğer parametreler, çeşitlerde ise tüm parametrelerde farklılıklar istatistiki olarak önemli bulunmuştur. Yıllar ve çeşitler ortalaması olarak serpme ekim yöntemi dekara 79",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7240623465",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Alaiye'den Alanya'ya Kayıp Köyler",
+   "text": "Osmanlı XE \"Osmanlı\" Devlet yapısı içerisinde şehir halkı XE \"Şehirhalkı\" ndan ayrı olarak diğer bir üretici sınıf da köylü XE \"köylü\" ler yani çiftçi XE \"çiftçi\" lerdir. İmparatorluğun ekonomik yapısı zirâatedayandığından, bu işle meşgul köylülerin devlet açısından ne kadar önemliolduğu aşikârdır. Osmanl XE\"Osmanlı\" ı Devleti XE \"OsmanlıDevleti\" 'nin kuruluş dönemindeki genel yapısı, Osmanlı toplumu XE \"Osmanlıtoplumu\" nun diğer bir unsuru olan konar-göçer XE \"konar-göçer\" leri zirâat sahalarında (mezra’) küçük çapta tarımlauğraşmaya zorlarken, bir yandan da onların köyler kurarak yerleşik vaziyetegeçmelerine zemin hazırlamıştır. Bu durumun doğal bir sonucu Anadolu XE \"Anadolu\" ve Rumeli’de şehir iskânından farklı olaraksadece tarım ile uğraşanların ve geçimlerini buradan temin edenlerinoluşturdukları küçük iskân birimleri olarak köyler kurulmuştur. Bazı köylerdedeğirmen ve tahînhâne gi",
+   "outlet": "Yildiz Technical University - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7219448800",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Karacadağ yöresinde biçerdöverle çeltik hasadında dane kayıplarının belirlenmesi",
+   "text": "Diyarbakır ili, Karacadağ yöresi ülkemizin için önemli çeltik üretim bölgelerinden birisidir. Bölgede çeltik tarımında mekanizasyon uygulamaları oldukça yenidir. Bu yüzden biçerdöverle yapılan hasatta ürün kayıpları yüksektir. Çalışmanın temel amacı Karacadağ yöresinde biçerdöverle yapılan çeltik hasat-harmanında kullanılan tahıl biçerdöverinin neden olduğu dane kayıpları, nedenleri ve azaltma yollarını ortaya koymaktır. Denemeler bir üreticiye ait Karacadağ beyaz çeltik çeşidinin ekili olduğu tarlada üç farklı dönemde; üç farklı tane nem içeriğinde ( % 22.10, 24.81 ve 28.81 ürün nem içeriğinde), üç farklı biçerdöver ilerleme hızında (1.6 km h-1, 3.2 km h-1 ve 4.8 km h-1) ve dört farklı batör devrinde (600, 700, 800 ve 900 min-1) yürütülmüştür. Denemelerde NEW HOLLAND TC 56 marka biçerdöver kullanılmıştır. Yapılan varyans analizi sonuçlarına göre seçilen bağımsız parametrelerin tane kayı",
+   "outlet": "ANADOLU JOURNAL OF AGRICULTURAL SCIENCES",
+   "date": "2019",
+   "url": "https://doi.org/10.7161/omuanajas.541490",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "TOSYA’DA PİRİNÇ ÜRETİMİNİN DÜNÜ, BUGÜNÜ VE GELECEĞİ",
+   "text": "Tosya ilcesi; ulkemizin Karadeniz Bolgesinde, Bati Karadeniz Bolumu’nun guneyinde yer alir. Bir belde, 52 koy ve 96 mahalleden olusan Tosya kirsal kesiminde yerlesme dokusu daginiktir. Nufusun yarisina yakini Tosya kent merkezinde yasar. Ilcede, en onemli ekonomik ugrasilar; tarim, tarima dayali sanayi ve ticarettir. Yetistirilen temel bitkisel urunler; pirinc, bugday, seker pancari, meyve (elma, erik, uzum, armut) ve az da olsa sebzedir. Bu bitkisel urunler arasinda hic suphesiz pirincin hem ulkemiz hem de Tosya icin ayri bir onemi vardir. Gecmisten gunumuze Tosya, pirincin ulkemizdeki en onemli uretim merkezlerinden biri olmustur. Ancak gecen surede uygulanan yanlis tarim politikalari, onemli bir ithal urun kalemi olan pirincin uretiminde hem Tosya’da hem de ulkemizin pirinc uretilen diger merkezlerinde olumsuzluklara yol acmistir. Konu, nicel, tarihsel ve fenomonolojik yontemlerle ele",
+   "outlet": "Akademik Bakış Uluslararası Hakemli Sosyal Bilimler Dergisi",
+   "date": "2019",
+   "url": "https://openalex.org/W2947977907",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Pirinç kabuğu ve pirinç kabuğu silikası adsorbanları ile parlak yeşil boyarmaddesinin adsorpsiyonu: karakterizasyon ve kinetik çalışmalar",
+   "text": "Endüstri çalışmaları sonucu sulara bırakılan atık boyalar hem suları kirletmekte hem de sucul yaşam ve insanlar için toksik ve kanserojen etki yaratmaktadır. Su kirliliği her geçen gün artarak, küresel bir sorun haline gelmektedir. Bu sorunu gidermek için kullanılan ve araştırılan pek çok yöntem mevcuttur. Kolay ve etkili bir yöntem olarak adsorpsiyon işlemleri, onlarca yıldır sulu çözeltilerden boyaları uzaklaştırmak için yaygın olarak kullanılmaktadır. Adsorpsiyon işlemlerinde en önemli noktalardan biri kullanılacak adsorbanın seçimidir. Çünkü her adsorban her adsorbsat molekülü için uygun değildir. Üstelik kullanılan adsorbanın ucuz ve kolay bulunur olması tercih nedenlerinin başında gelmektedir. Aktif karbon, adsorpsiyon işlemlerinde sıkıkla kullanılan adsorbanlardan biridir ancak pahalı olması bilim dünyasının yeni adsorbanlar aramaya itmiştir. Boyar maddelerin su ortamından uzaklaş",
+   "outlet": "Yildiz Technical University - AVESIS",
+   "date": "2020",
+   "url": "https://openalex.org/W7239967582",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Diseño y optimización de una línea de transformación de arroz",
+   "text": "La industria del arroz es vital para satisfacer las necesidades alimentarias globales, especialmente en regiones en desarrollo, pero enfrenta desafíos significativos como la alta humedad durante la recolección y la eficiencia en la transformación del grano. Este estudio se enfoca en optimizar cada etapa del procesamiento del arroz mediante metodologías de diseño eficientes. El proceso de transformación del arroz se divide en tres etapas principales: recolección, secado y molienda, detalladas en una imagen adjunta. En la etapa de molienda se incluyen subetapas críticas como el descascarillado, blanqueamiento y pulido, clasificación, almacenamiento y envasado, permitiendo una gestión más precisa y optimización específica de cada fase. Se presta especial atención al secado y la molienda, por su impacto significativo en el diseño y la mejora del proceso. Para alcanzar los objetivos, se emple",
+   "outlet": "Comillas Repository (Comillas Pontifical University)",
+   "date": "2024",
+   "url": "https://openalex.org/W7169996145",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Aprovechamiento de paja de arroz para producción de biogás",
+   "text": "La paja de arroz es el principal residuo agrícola de las marismas del Guadalquivir. Al carecer de una salida comercial, se elimina con frecuencia mediante su quema en el campo, pese a que la normativa la prohíbe con carácter general, con la consiguiente emisión de gases de efecto invernadero y de partículas cerca de núcleos habitados. Al mismo tiempo, el biometano, químicamente equivalente al gas natural e inyectable en la red existente, tiene un mercado en rápido crecimiento: la Unión Europea se ha fijado un objetivo de 35.000 millones de m³ en 2030 y en España se ha propuesto una cuota mínima en las ventas de gas natural que pasaría del 0,5 % en 2028 al 6 % en 2035, cuando en 2025 apenas se inyectaron 0,43 TWh. Este Trabajo Fin de Grado evalúa, a nivel de prefactibilidad, la viabilidad técnica, económica y ambiental de una planta que transforma 3.000 kg/h de paja de arroz en biometano ",
+   "outlet": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+   "date": "2026",
+   "url": "https://openalex.org/W7242692472",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "EQUILIBRIO DEL MERCADO DE ARROZ EN COLOMBIA EN EL PERIODO 1970-2013",
+   "text": "RESUMEN El propósito de este trabajo es establecer las funciones de oferta y demanda de arroz blanco en Colombia, bajo condiciones de equilibrio del mercado, a través de la estimación de los modelos econométricos correspondientes al periodo 1970-2013 con base en la información secundaria de corte longitudinal. Para lograr lo anterior, se estimará un modelo de ecuaciones simultaneas con variables en logaritmos, mediante los métodos de Mínimos Cuadrados Indirectos (MCI) y los Mínimos Cuadrados en Dos Etapas (MC2E), previa la identificación de las ecuaciones del modelo y solucionando los posibles problemas de autocorrelación y heteroscedasticidad que se detecten. Además, dado el hecho de que en el proceso de estimación del modelo de equilibrio se utilizarán los precios de arroz blanco, se realizará un análisis de cointegración para los precios del arroz blanco y paddy con la correspondiente",
+   "outlet": "Repositorio Institucional Universidad de Sucre",
+   "date": "2021",
+   "url": "https://openalex.org/W3160443497",
+   "countries": [
+    "CO",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estructura de costes en una explotación agrícola utilizando un enfoque de costes completos",
+   "text": "Este trabajo de fin de grado se enfoca en conseguir una estructura de costes aplicada a una empresa del sector agrícola, en concreto el cultivo del arroz. Esta empresa se encuentra en la zona de las marismas lugar donde posee tres parcelas de arroz que suman 128,5 Has. Para ello, se aplica un enfoque Full Cost a la estructura de costes que se va a realizar, utilizando datos y costes reales que ha aportado la empresa. Dichos costes se repartirán sobre la maquinaria propia, considerando solo un tercio de estos costes debido a que la empresa también requiere de esta maquinaria en otra época del año para cultivar otros productos. Las faenas se realizarán tanto por medios propios como por empresas de servicios, imputando los costes correspondientes en la parcelas que a su vez se asignan al producto final. Esta estructura, facilitará a la empresa conocer cuánto le cuesta realizar cada una de l",
+   "outlet": "Deposito de Investigacion Universidad de Sevilla (University of Seville)",
+   "date": "2017",
+   "url": "https://openalex.org/W7198122937",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación del impacto de diversas estrategias de gestión del agua en el rendimiento del arroz",
+   "text": "La gestión sostenible del agua en arrozales mediterráneos requiere identificar prácticas que reduzcan el consumo hídrico sin comprometer el rendimiento. En este estudio se evaluó el impacto de tres estrategias de riego —inundación convencional (CONV), alternancia de inundación y secado (AWD) y drenaje a mitad de estación (MSD)— en dos campañas consecutivas (2022 y 2023), integrando mediciones de rendimiento con teledetección multiespectral y térmica obtenida mediante UAV. El rendimiento mostró un marcado efecto interanual, con valores superiores en 2022. Ese año, CONV y MSD alcanzaron rendimientos similares (9478 y 9303 kg·ha⁻¹), ambos significativamente mayores que AWD (8121 kg·ha⁻¹). En 2023 no se observaron diferencias significativas entre tratamientos. Las relaciones entre rendimiento e índices espectrales revelaron que NDRE, GNDVI y, en menor medida, NDVI explican de manera consiste",
+   "outlet": "Congresos UEX actas de congresos",
+   "date": "2026",
+   "url": "https://doi.org/10.17398/3101-7177.2.142",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Aprovechamiento energético de la biomasa residual procedente de la paja de arroz en Egipto",
+   "text": "The utilization of biomass as a renewable source of energy is important from the energetic as well as from the environmental point of view. Egypt produces a considerable amount of biomass from agricultural residues, municipal solid wastes, animal wastes, and sewage sludge, with a total theoretical energy content of 416.9×1015 J. The amount of dry biomass produced from agricultural crop residues is about 12.33 million tons/year, and 63.75% of this amount is produced from rice straw. In consequence, rice straw could be used as a renewable fuel for heat and power generation, contributing to: (i) the replacement of fossil fuels; (ii) the reduction of CO2 emissions according to the renewable energy framework in Egypt; and (iii) the prevention of the pollution caused by open burning of straw. In relation to the thermal conversion process of rice straw, thermogravimetric analysis (TGA) and diff",
+   "outlet": "Institutional Repository of the University of Granada (University of Granada)",
+   "date": "2016",
+   "url": "https://openalex.org/W2545709345",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "ACTIVADORES ALCALINOS ALTERNATIVOS A PARTIR DE LA CENIZA DE CÁSCARA DE ARROZ PARA LA PREPARACIÓN DE GEOPOLÍMEROS",
+   "text": "[EN] Unquestionably, the industry of Portland cement is in the midst of a major identity crisis because its manufacture is incompatible with the improvement of sustainable development, due to the large volumes of CO2 emitted, energy consumption, use of fossil fuels as well as factors related to the durability of Portland cement concrete. That is why today, there are numerous studies on possible alternatives to the use of Portland cement, among which are the alkali activated or geopolymer binders. These materials can incorporate in its development waste from various sources such as the petrochemical, agricultural, steel and even allows the reuse of various waste from the construction industry, while minimizing CO2 emissions and energy consumption in its preparation. In the manufacture of these alkali activated binders is also commonly used as activator solution mixtures of sodium hydroxid",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2015",
+   "url": "https://doi.org/10.4995/thesis/10251/54126",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Vermicompostaje de paja y paja peletizada con cascarilla de arroz: Proceso y caracterización de productos",
+   "text": "El vermicompostaje es un proceso de transformación de residuos orgánicos en un producto con la utilización de lombrices de tierra y el objetivo de la bioestabilización del residuo utilizado. Es una estrategia para la descomposición de la gran cantidad de residuos orgánicos que son generados en todo el mundo. La lombriz mejora las propiedades físico-químicas de los materiales de partida en un periodo corto de tiempo. Los residuos orgánicos que pueden ser ingeridos por las lombrices son muy variados, siendo los más frecuentes los basados en estiércoles y residuos verdes. Para la producción de vermicompost interesa trabajar con especies de lombrices altamente productivas, con alta tasa de descomposición y de reproducción. Las más utilizadas pertenecen al género Eisenia, destacando las especies E. foetida y E. andrei. La especie utilizada en esta experiencia es Eisenia foetida. El material o",
+   "outlet": "idUS (Universidad de Sevilla)",
+   "date": "2017",
+   "url": "https://openalex.org/W2612057117",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Uso de cascarilla de arroz durante el periodo de pre-montanera para dietas de bienestar. Resultados preliminares",
+   "text": "En los sistemas de producción extensivos del cerdo Ibérico, la alimentación de los animales está restringida durante la premontanera. Con el propósito de incrementar el bienestar durante este periodo, tres dietas diferentes con niveles crecientes de fibra (5,0 %; 8,5 %; 12,0 %) procedentes de cascarilla de arroz, que es un subproducto infrautilizado, fueron evaluados en cerdo Ibérico durante la premontanera (desde los 9 a los 13 meses de edad). El bienestar animal fue evaluado mediante el test Welfare Quality©. Ninguno de los grupos de tratamientos tuvo problemas de diarrea, a pesar del contenido relativamente elevado en fibra de las dietas enriquecidas. El peso corporal al final de la premontanera no varió significativamente entre tratamientos. Sin embargo, la ganancia de peso desde el segundo mes del experimento hasta su conclusión fue significativamente superior en el grupo con el niv",
+   "outlet": "Archivos de Zootecnia",
+   "date": "2018",
+   "url": "https://doi.org/10.21071/az.v67isupplement.3568",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "El abastecimiento de arroz en la mallorca del siglo XVII y sus relaciones con el reino de Valencia",
+   "text": "Durante el siglo XVII la monarquía hispánica participa de una crisis que golpea Europa. Uno de los problemas más importantes es el acceso al trigo, el principal alimento de los europeos. Este trabajo analiza las relaciones comerciales entre los reinos de Mallorca y valencia a través de la creciente presencia del arroz en los intercambios y el impacto del mismo en el conjunto del comercio y en el consumo de la sociedad insular.",
+   "outlet": "Estudis: Revista de historia moderna",
+   "date": "2024",
+   "url": "https://doi.org/10.7203/erhm.50.30732",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Resistencia de malas hierbas a herbicidas en el cultivo del arroz y en cultivos leñosos: estudios de mecanismos de resistencia",
+   "text": "El uso de los herbicidas para controlar las malas hierbas está actualmente amenazado por la aparición a un ritmo exponencial de biotipos de malas hierbas resistentes. Estas malas hierbas resistentes representan un importante problema para el agricultor que observa cómo en sus campos crecen incontroladamente y producen una reducción en el rendimiento de sus cosechas, aun cuando éstas habían sido controladas anteriormente de forma satisfactoria. Una aplicación incorrecta de los herbicidas, y la tendencia a usar monocultivos, está agravando este problema, porque está emergiendo tanto en España como en otras regiones del mundo plantas que muestran resistencia múltiple a varios herbicidas al mismo tiempo. Esto deja al agricultor sin alternativa para ejercer un control químico de las malas hierbas. Un manejo adecuado de las resistencias conlleva la prospección en zonas donde se sospecha fallos",
+   "outlet": "Institutional Repository University of Extremadura (University of Extremadura)",
+   "date": "2019",
+   "url": "https://openalex.org/W2995683674",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación de los parámetros agronómicos y económicos del cultivo del arroz (Oryza sativa L.) bajo los sistemas de manejos sostenibles",
+   "text": "En este trabajo se evaluó el impacto de la aplicación de compost de alperujo como enmienda orgánica en la reducción del consumo de agua en el cultivo del arroz, analizando sus efectos sobre la retención hídrica del suelo, el desarrollo del cultivo y la sostenibilidad del sistema productivo. La metodología consistió en el establecimiento de parcelas experimentales, sometidas a diferentes estrategias de riego y aplicaciones de fertilización inorgánica, en las que se midieron parámetros relacionados con la cantidad de agua aplicada, el comportamiento del agua, parámetros agronómicos del cultivo y eficacia del herbicida. Asimismo, se evaluaron cambios en las propiedades del suelo y en su fertilidad como consecuencia de la incorporación del residuo agroindustrial. Los resultados obtenidos mostraron que la aplicación de compost de alperujo mejoró la capacidad de retención de humedad del suelo,",
+   "outlet": "Institutional Repository University of Extremadura (University of Extremadura)",
+   "date": "2026",
+   "url": "https://openalex.org/W7198418407",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Bottlenecks in carotenoid biosynthesis and accumulation in rice endosperm are influenced by the precursor–product balance",
+   "text": "The profile of secondary metabolites in plants reflects the balance of biosynthesis, degradation and storage, including the availability of precursors and products that affect the metabolic equilibrium. We investigated the impact of the precursor-product balance on the carotenoid pathway in the endosperm of intact rice plants because this tissue does not normally accumulate carotenoids, allowing us to control each component of the pathway. We generated transgenic plants expressing the maize phytoene synthase gene (ZmPSY1) and the bacterial phytoene desaturase gene (PaCRTI), which are sufficient to produce β-carotene in the presence of endogenous lycopene β-cyclase. We combined this mini-pathway with the Arabidopsis thaliana genes AtDXS (encoding 1-deoxy-D-xylulose 5-phosphate synthase, which supplies metabolic precursors) or AtOR (the ORANGE gene, which promotes the formation of a metabo",
+   "outlet": "Plant Biotechnology Journal",
+   "date": "2015",
+   "url": "https://doi.org/10.1111/pbi.12373",
+   "countries": [
+    "DE",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Plausible rice yield losses under future climate warming",
+   "text": "",
+   "outlet": "Nature Plants",
+   "date": "2016",
+   "url": "https://doi.org/10.1038/nplants.2016.202",
+   "countries": [
+    "BE",
+    "CN",
+    "DE",
+    "ES",
+    "FR",
+    "PH",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The rice yield gap estimation using integrated system approaches: a case study—Guilan province, Iran",
+   "text": "",
+   "outlet": "International Journal of Environmental Science and Technology",
+   "date": "2022",
+   "url": "https://doi.org/10.1007/s13762-022-04093-z",
+   "countries": [
+    "ES",
+    "IR"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A systems approach to closing yield gaps in wheat, maize, and rice in China: Meta-analysis, machine learning, and spatial optimization",
+   "text": "",
+   "outlet": "Agricultural Systems",
+   "date": "2026",
+   "url": "https://doi.org/10.1016/j.agsy.2026.104780",
+   "countries": [
+    "CN",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Manure amendment can reduce rice yield loss under extreme temperatures",
+   "text": "Extreme temperatures are predicted to become increasingly common due to climate change, threatening the sustainability and profitability of global rice production. Manure amendment is a common agricultural practice to improve soil fertility and increase crop yields, but whether this practice modulates the effect of extreme temperatures on crop yield is unclear. Here we show through a series of experiments and meta-analysis that long-term manure amendment reduces losses of rice yield due to extreme temperatures. We propose that by increasing soil fertility, manure amendment increased net photosynthetic rate and plant physiological resistance to extreme temperatures. Without considering the impact of other global change factors, we estimate that manure amendment could potentially reduce global losses of rice yield due to extreme temperatures from 33.6 to 25.1%. Thus, our findings indicate ",
+   "outlet": "Communications Earth & Environment",
+   "date": "2022",
+   "url": "https://doi.org/10.1038/s43247-022-00481-y",
+   "countries": [
+    "CN",
+    "DK",
+    "ES",
+    "GB"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Reconstruction of the astaxanthin biosynthesis pathway in rice endosperm reveals a metabolic bottleneck at the level of endogenous β-carotene hydroxylase activity",
+   "text": "",
+   "outlet": "Transgenic Research",
+   "date": "2016",
+   "url": "https://doi.org/10.1007/s11248-016-9977-x",
+   "countries": [
+    "DE",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Alkaline and acidic soil constraints on iron accumulation by Rice cultivars in relation to several physio-biochemical parameters",
+   "text": "Agricultural production is severely limited by an iron deficiency. Alkaline soils increase iron deficiency in rice crops, consequently leading to nutrient deficiencies in humans. Adding iron to rice enhances both its elemental composition and the nutritional value it offers humans through the food chain. The purpose of the current pot experiment was to investigate the impact of Fe treatment in alkaline (pH 7.5) and acidic (pH 5.5) soils to introduce iron-rich rice. Iron was applied to the plants in the soil in the form of an aqueous solution of FeSO4 with five different concentrations (100, 200, 300, 400, and 500 mM). The results obtained from the current study demonstrated a significant increase in Fe content in Oryza sativa with the application of iron in both alkaline and acidic pH soils. Specifically, Basmati-515, one of the rice cultivars tested, exhibited a notable 13% increase in ",
+   "outlet": "BMC Plant Biology",
+   "date": "2023",
+   "url": "https://doi.org/10.1186/s12870-023-04400-x",
+   "countries": [
+    "CN",
+    "EG",
+    "IR",
+    "PK",
+    "TR",
+    "TW"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Loss of LOFSEP Transcription Factor Function Converts Spikelet to Leaf-Like Structures in Rice",
+   "text": "SEPALLATA (SEP)-like genes, which encode a subfamily of MADS-box transcription factors, are essential for specifying floral organ and meristem identity in angiosperms. Rice (Oryza sativa) has five SEP-like genes with partial redundancy and overlapping expression domains, yet their functions and evolutionary conservation are only partially known. Here, we describe the biological role of one of the SEP genes of rice, OsMADS5, in redundantly controlling spikelet morphogenesis. OsMADS5 belongs to the conserved LOFSEP subgroup along with OsMADS1 and OsMADS34OsMADS5 was expressed strongly across a broad range of reproductive stages and tissues. No obvious phenotype was observed in the osmads5 single mutants when compared with the wild type, which was largely due to the functional redundancy among the three LOFSEP genes. Genetic and molecular analyses demonstrated that OsMADS1, OsMADS5, and OsM",
+   "outlet": "PLANT PHYSIOLOGY",
+   "date": "2017",
+   "url": "https://doi.org/10.1104/pp.17.00704",
+   "countries": [
+    "AU",
+    "CN",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Technical efficiency and constraints related to rice production in West Africa: The case of Benin Republic",
+   "text": "Rice plays a major role in the fight against food insecurity in developing countries such as Benin. The objective of this research is to evaluate the determinants of technical efficiency, the factors influencing this efficiency, as well as the constraints related to rice production in Benin. The technical efficiency levels were obtained from the Data Envelopment Analysis (DEA) method and were regressed in a Tobit regression model to assess the determinants of the efficiency of rice producers. Production constraints were identified using Kendall’s W concordance test and descriptive statistics. The technical efficiency rate obtained was 51%. Inferential analysis showed that parameters such as the age of the rice producer, household size, the amount of agricultural credit obtained, and the use of inputs impact the technical efficiency of rice production. In addition, most rice producers suf",
+   "outlet": "Cogent Food & Agriculture",
+   "date": "2023",
+   "url": "https://doi.org/10.1080/23311932.2023.2191881",
+   "countries": [
+    "NG",
+    "TR",
+    "ZA"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Modern Approaches for the Genetic Improvement of Rice, Wheat and Maize for Abiotic Constraints-Related Traits: A Comparative Overview",
+   "text": "After a basic description of the different sets of genetic tools and genomic approaches most relevant for modern crop breeding (e. g., QTL mapping, GWAS and genomic selection; transcriptomics, qPCR and RNA-seq; transgenesis and gene editing), this review paper describes their history and the main achievements in rice, wheat and maize research, with a further focus on crop traits related to the improvement of plant responses to face major abiotic constrains, including nutritional limitations, drought and heat tolerance, and nitrogen-use efficiency (NUE). Remarkable differences have been evidenced regarding the timing and degree of development of some genetic approaches among these major crops. The underlying reasons related to their distinct genome complexity, are also considered. Based on bibliographic records, drought tolerance and related topics (i.e., water-use efficiency) are by far ",
+   "outlet": "Agronomy",
+   "date": "2021",
+   "url": "https://doi.org/10.3390/agronomy11020376",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Addressing challenges for rice production and utilization in the 21st century",
+   "text": "",
+   "outlet": "Journal of Cereal Science",
+   "date": "2022",
+   "url": "https://doi.org/10.1016/j.jcs.2022.103496",
+   "countries": [
+    "CA",
+    "CN",
+    "ES",
+    "JP"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Weed problems in rice fields of Ross-Béthio (Senegal)",
+   "text": "Comunicación presentada al XVI Congreso de la Sociedad Española de Malherbología, celebrado en la Universidad Pública de Navarra entre los días 25 y 27 de octubre de 2017.",
+   "outlet": "Academica-e (Universidad Pública de Navarra)",
+   "date": "2017",
+   "url": "https://openalex.org/W7135520406",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Problems and Solutions in Rice Production and Marketing in Takhar Province of Afghanistan",
+   "text": "Agriculture is a critical sector for Afghanistan. About 70 percent of the population lives in rural areas and works on farms. Naturally, the Afghan economy is focused on the agricultural sector. But the agrarian infrastructure encountered significant damage during the 30-year war. Before the war in the 1970s, Afghanistan was an international supplier of agricultural products and 48% of the export revenue was obtained from these products. Rice consumption is mainly dependent on rice imports to meet the growing demand of Afghanistan's growing population due to the livelihood and semi-subsistence rice farming and the continuity of low-quality of local rice varieties. On average, the country imported about 218 million tonnes of rice each year in the 2014-2017 period, accounting for about $70 million (approximately 1.4% of the agricultural GDP). For Afghanistan to meet rice demand with domest",
+   "outlet": "International Journal of Scientific Research and Management (IJSRM)",
+   "date": "2018",
+   "url": "https://doi.org/10.18535/ijsrm/v6i12.em02",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "federation",
+    "media"
+   ],
+   "sources": [
+    "S31",
+    "S32",
+    "S36",
+    "S38",
+    "S39",
+    "S40",
+    "S44",
+    "S45"
+   ],
+   "tr": {
+    "title": "İspanya'da Yüksek Girdi Maliyetleri, Fiyat Çöküşü ve Üçüncü Ülke İthalatı Baskısı",
+    "statement": "İspanyol çeltik üreticileri (Sevilla ve Valensiya), aşırı yükselen maliyetler ile Kamboçya ve Myanmar gibi ülkelerden yapılan ithalat baskısı altında fiyatların maliyetin altına düşmesiyle ciddi zarara uğramaktadır.",
+    "existing": "Çiftçi birlikleri (AVA-ASAJA) maliyet altı fiyatları şikayet ve dava konusu yapmaktadır.",
+    "shortcoming": "Yasal şikayetler serbest pazar fiyatlarındaki sert düşüşü ve pazara giren ucuz ithal pirinci engelleyememektedir.",
+    "doubt": "",
+    "impact": "Pirinç fiyatları 6 ayda %27,2 gerilemiş; üreticilerin hektar başına 2.100 Euro'dan fazla veya kilogram başına 0,15 ile 0,20 Euro arası zarar ettiği belirtilmiştir."
+   },
+   "en": {
+    "title": "Rice Price Collapse, High Costs, and Import Competition in Spain",
+    "statement": "Spanish rice growers (in Seville and Valencia) are facing financial ruin due to skyrocketing input costs coupled with falling market prices driven by imports from countries such as Cambodia and Myanmar.",
+    "existing": "Agricultural unions (AVA-ASAJA) denounce and take legal action against sales below production cost.",
+    "shortcoming": "Legal actions cannot halt open-market price collapses or the influx of cheap third-country imports.",
+    "doubt": "",
+    "impact": "Rice prices dropped by 27.2% in six months, inflicting farmer losses exceeding €2,100/ha or €0.15 to €0.20 per kilogram."
+   },
+   "strength": "medium",
+   "id": "c36-P1"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "federation",
+    "media"
+   ],
+   "sources": [
+    "S7",
+    "S10",
+    "S11",
+    "S14",
+    "S22",
+    "S30"
+   ],
+   "tr": {
+    "title": "Türkiye'de TMO Alım Fiyatının Gecikmesi, Yüksek Maliyetler ve İthalat Baskısı",
+    "statement": "Türkiye'nin önemli çeltik merkezlerinde (Edirne/İpsala, Çanakkale/Biga, Samsun) hasat tamamlanma aşamasına gelmesine rağmen TMO taban fiyatının açıklanmaması, dekar başına 1.300-1.400 TL biçim ücreti ve kg başına 46,70 TL'ye ulaşan maliyetler karşısında üreticiyi tüccara ve serbest piyasa zararına mahkûm etmektedir.",
+    "existing": "TMO'nun müdahale alım fiyatı açıklaması ve hasat döneminde ithalatın durdurulması talep edilmektedir.",
+    "shortcoming": "Fiyat açıklamasının gecikmesi, borcu olan üreticinin hasat edilen ürünü hızla maliyetin altındaki piyasa fiyatlarına satmasına yol açmaktadır.",
+    "doubt": "",
+    "impact": "Biga'da hesaplanan üretim maliyeti 46,70 TL/kg'dir; biçim ücretleri dekara 1.300 TL (taşımalı 1.400 TL) seviyesindedir."
+   },
+   "en": {
+    "title": "Delayed TMO Intervention Prices, High Input Costs, and Import Pressure in Turkey",
+    "statement": "In major Turkish paddy hubs (Edirne/İpsala, Çanakkale/Biga, Samsun), TMO's failure to announce floor prices even as harvest wraps up leaves farmers vulnerable to traders and below-cost market prices, burdened by harvesting fees of 1,300–1,400 TL/da and costs reaching 46.70 TL/kg.",
+    "existing": "Demands for TMO intervention purchase price declarations and suspension of rice imports during harvest.",
+    "shortcoming": "Delayed intervention forces indebted farmers to sell their freshly harvested crop immediately at below-cost private market rates.",
+    "doubt": "",
+    "impact": "Production cost in Biga was calculated at 46.70 TL/kg; harvesting fees stand at 1,300 TL/da (1,400 TL/da with transport)."
+   },
+   "strength": "medium",
+   "id": "c36-P2"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "federation",
+    "media"
+   ],
+   "sources": [
+    "S34",
+    "S35",
+    "S41",
+    "S42",
+    "S43"
+   ],
+   "tr": {
+    "title": "Valensiya'da 'Cucat' Zararlısının Çeltik Üretiminde Ağır Kayıplara Yol Açması",
+    "statement": "İspanya'nın Valensiya (özellikle Albufera ve Ribera Baixa) bölgesinde çeltik tarlalarını istila eden 'cucat' zararlısı, hasat öncesinde ürünün verim ve kalitesini doğrudan yok etmektedir.",
+    "existing": "Zararlıya karşı kimyasal ve kültürel mücadele yöntemleri uygulanmaktadır.",
+    "shortcoming": "Mevcut mücadele yöntemleri zararlının popülasyon patlamasını durdurmakta yetersiz kalmaktadır.",
+    "doubt": "",
+    "impact": "Valensiya genelinde hasadın üçte birinin kullanılamaz hale geldiği, Ribera Baixa gibi alanlarda ürün kayıplarının %60'a ulaştığı bildirilmektedir."
+   },
+   "en": {
+    "title": "'Cucat' Pest Causing Severe Rice Production Losses in Valencia",
+    "statement": "The 'cucat' pest infesting paddy fields in the Valencia region of Spain (specifically Albufera and Ribera Baixa) severely damages grain yield and quality right before harvest.",
+    "existing": "Chemical and agronomic control measures are applied against the pest.",
+    "shortcoming": "Existing control practices are insufficient to curb the rapid population outbreak.",
+    "doubt": "",
+    "impact": "Reported to render one-third of the Valencian rice harvest unusable, with yield losses reaching up to 60% in areas like Ribera Baixa."
+   },
+   "strength": "medium",
+   "id": "c36-P3"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S53",
+    "S56",
+    "S57",
+    "S58",
+    "S76"
+   ],
+   "tr": {
+    "title": "Çeltik Tarlalarında Çoklu Herbisit Direnci ve Yabancı Ot Yoğunluğu",
+    "statement": "Çeltik monokültürü ve yoğun herbisit kullanımı nedeniyle Echinochloa türleri (darocan) ve Cyperus difformis (kız otu) gibi yabancı otlarda çoklu herbisit direnci gelişmekte, üreticilerin kimyasal kontrol seçenekleri tükenmektedir.",
+    "existing": "Farklı kimyasal herbisitler ve tekrarlanan ilaçlama programları uygulanmaktadır.",
+    "shortcoming": "Gelişen genetik direnç mekanizmaları nedeniyle herbisitler etkinliğini kaybetmekte ve tarlalarda kontrolsüz ot istilası yaşanmaktadır.",
+    "doubt": "",
+    "impact": "Türkiye çeltik alanlarında 26 familyadan 95 takson yabancı ot belirlenmiştir; İspanya ve Türkiye'de dirençli yabancı otlar ciddi verim kayıplarına yol açmaktadır."
+   },
+   "en": {
+    "title": "Multiple Herbicide Resistance and Weed Infestation in Paddy Fields",
+    "statement": "Monoculture and continuous chemical treatments in paddy production have triggered multiple herbicide resistance in problematic weeds such as Echinochloa species and Cyperus difformis, depleting viable chemical control options.",
+    "existing": "Application of various chemical herbicides and repeated spraying regimes.",
+    "shortcoming": "Multiple physiological resistance mechanisms render available herbicides ineffective, leading to uncontrollable weed propagation.",
+    "doubt": "",
+    "impact": "95 weed taxa across 26 families have been identified in Turkish rice fields; herbicide resistance causes severe yield reductions in both Spain and Turkey."
+   },
+   "strength": "medium",
+   "id": "c36-P4"
+  },
+  {
+   "category": "harvest_mech",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher",
+    "government"
+   ],
+   "sources": [
+    "S20",
+    "S63"
+   ],
+   "tr": {
+    "title": "Biçerdöverle Hasatta Ayar ve Donanım Yetersizliğine Bağlı Dane Kayıpları",
+    "statement": "Çeltik hasadında kullanılan biçerdöverlerin uygun olmayan batör devri, ilerleme hızı ve tane nem içeriğinde çalıştırılması tarlada yüksek oranda ürün ve dane kaybına yol açmaktadır.",
+    "existing": "İl ve ilçe tarım müdürlükleri tarlalarda biçerdöver dane kaybı denetimleri gerçekleştirmektedir.",
+    "shortcoming": "Denetimler tek başına operatör kaynaklı ayarsızlıkları ve standart tahıl biçerdöverlerinin çeltiğe uygun olmayan donanım yapısını tamamen çözememektedir.",
+    "doubt": "",
+    "impact": "Diyarbakır Karacadağ yöresinde mekanizasyonun yeni olması ve tahıl biçerdöveri kullanım parametreleri nedeniyle hasatta yüksek ürün kayıpları tespit edilmiştir."
+   },
+   "en": {
+    "title": "Grain Losses During Combine Harvesting Due to Improper Settings and Machinery",
+    "statement": "Using grain combine harvesters with unsuitable cylinder speeds, forward travel speeds, and unoptimized crop moisture levels during paddy harvest leads to substantial grain losses in the field.",
+    "existing": "Agricultural directorates conduct field inspections to monitor combine grain loss.",
+    "shortcoming": "Inspections alone cannot resolve operator errors or the incompatibility of standard grain combines with paddy rice specifics.",
+    "doubt": "",
+    "impact": "High harvest losses were documented in the Karacadağ region due to recent mechanization adoption and uncalibrated combine operations."
+   },
+   "strength": "medium",
+   "id": "c36-P5"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "media"
+   ],
+   "sources": [
+    "S12",
+    "S25"
+   ],
+   "tr": {
+    "title": "Aşırı Hava Olaylarının (Taşkın ve Dolu) Çeltik Arazilerine Hasar Vermesi",
+    "statement": "Hasat dönemine yakın tarihlerde gerçekleşen taşkın ve dolu afetleri çeltik tarlalarında doğrudan ürün zayiatına yol açmaktadır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Mersin Silifke'de yaşanan dolu afeti yaklaşık 2 bin dönüm çeltik arazisinde hasara yol açmış; Balıkesir'de taşkınlar tarlalara zarar vermiştir."
+   },
+   "en": {
+    "title": "Damage to Paddy Fields from Extreme Weather Events (Floods and Hail)",
+    "statement": "Extreme weather events such as sudden floods and hailstorms occurring near harvest time cause direct lodging and destruction of mature paddy crops.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "A hailstorm damaged approximately 2,000 decares (dönüm) of rice paddies in Mersin Silifke, while river overflows caused crop flooding in Balıkesir."
+   },
+   "strength": "medium",
+   "id": "c36-P6"
+  },
+  {
+   "category": "other",
+   "machine": true,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S67"
+   ],
+   "tr": {
+    "title": "Çeltik Samanının Bertaraf Edilememesi ve Yasadışı Tarla Yakımları",
+    "statement": "İspanya'da Guadalquivir bataklıklarında (Marismas del Guadalquivir) hasat sonrası ortaya çıkan çeltik samanının ticari bir değerlendirme alanı bulunmadığından, genel yasal yasaklara rağmen tarlada yakılmakta; bu durum sera gazı ve partikül kirliliğine neden olmaktadır.",
+    "existing": "Samanın 3.000 kg/saat kapasiteli tesislerde biyogaz ve biyometana dönüştürülmesi gibi enerji geri kazanım projeleri çalışılmaktadır.",
+    "shortcoming": "Bu tür endüstriyel tesisler henüz yaygınlaşmadığı için tarladaki saman atığı kısa sürede bertaraf edilememektedir.",
+    "doubt": "",
+    "impact": "Bölgenin ana tarımsal atığı olan çeltik samanı yerleşim yerleri yakınında hava kirliliği ve emisyon riski oluşturmaktadır."
+   },
+   "en": {
+    "title": "Lack of Rice Straw Disposal Outlets and Open-Field Burning",
+    "statement": "In the Guadalquivir marshes of Spain, rice straw has no viable commercial market and is frequently burned in open fields despite legal prohibitions, causing greenhouse gas emissions and particulate pollution near inhabited areas.",
+    "existing": "Research and prefeasibility studies into converting rice straw into biogas/biomethane (e.g., 3,000 kg/h processing plant).",
+    "shortcoming": "Such industrial processing plants are not widely deployed yet, leaving farmers without immediate options to clear residues.",
+    "doubt": "",
+    "impact": "Rice straw constitutes the primary agricultural waste in the Guadalquivir marshes, generating recurring environmental hazards."
+   },
+   "strength": "weak",
+   "id": "c36-P7"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "İtalya gibi diğer büyük AB üreticilerindeki güncel saha sorunlarına ve çeltik sapı kıyıcı/toplayıcı mekanizasyonunun sahadaki teknik darboğazlarına dair kaynak paketinde doğrudan veri bulunamamıştır.",
+  "en": "Direct data regarding current field issues in other major EU producers like Italy, as well as specific technical bottlenecks in rice straw chopping/baling machinery, were not found in the source packet."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

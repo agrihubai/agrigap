@@ -1,0 +1,1404 @@
+{
+ "crop": "c35",
+ "tr": "Mısır",
+ "en": "Maize",
+ "date": "2026-12-12",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "MARDİN - Kayıp 13 yaşındaki çocuk mısır tarlasında ölü bulundu",
+   "text": "",
+   "outlet": "Rudaw",
+   "date": "2026-12-11",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNR0hfcnJyZGFPbGpiTzdydU1XNW02eFoxYUsxZ0xidGVNelVCMXlGaEFMeGxpQlE5RkdqX25XbVNjeG42Mm9CZktuNHBVQjYycDhGUHNCY2F0a3lVUG8wOVI5QllRWGNyM3RBUnIzaGpYWWlMRlljc25NUzVGREVSTXlXckRUUkw5ZVNfR1Atbno1ejZpSU1jUVN1ZDNvYlB1WFVlMUU2MldlUnlic05BSmhfNTN1YWpfeTZtT3hDS2tsOV9kTVp1SUxoMmgwM0s3Wkt1ODN0RUxOQk93bjRPNTBqZTU4Zm9yNVRXdW9ubTZ6aW5pWjlNRXRYR3E?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mısır'ın Kayıp Hazinelerinin Peşinde (Lost Treasures of Egypt) 11 Aralık 2026 - Saat Kaçta Başlıyor? - TV Rehberi",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-12-11",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVUtuWUc4WU1QdXhTRE5hcXdBVk5PZDJaUmZMSHV2MFhQS1lhYzU1eDlUTS1DS0NKV0pSa1M0VTI2WDlkbjFzcVNIOWRsdmZBMFdSZ3RuYnh4OV9tSUNSZmVlTl81amFzRnRlR3c1dC1LVGl0QkY1ZlZDTXU0SHFMUGJnNmFVMGtfWkFkcE5YbE4wSTg5SFhtN0lfckMwUXM?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mısır fiyatları geriledi, AB ithalatı arttı, 9 Aralık 2026",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMDNmVXRFbXNNd0Z3Y09EdXp1cmJJNUdTNGtTbkNBS2JRS1NiNVdESGJYYzNNVGFYY2o5aVcxQkJfWFMwMEc2RWYxSDk4NTNMeERTaTQ1a2lNWWpkdkdQYmVkWjAza2RIeVlLZnF0V2l2TnYzX29vSTVqQWVYVk5yNi1ZZ2NfLVpfNXBnN2V1Mzh0bXMwQW0xSjlNaF9JTl9H?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mısır’da Verrak Çevre Yolu faciasındaki kayıp yakınları hastanelerin önünde umut arıyor",
+   "text": "",
+   "outlet": "Şarkul Avsat Türkçe",
+   "date": "2026-11-28",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQTThhcU9xSVdLQ3FxZ2RhUEdfZWdjX1ZsNTNOYnd6WnJvTl9VLUtiWUE0Q05nMWE5VE82TlkyQVlUdWttZ3dmSUNOQ1lneWphM19Bb0VDQThlZkN5Vm5zeG9RanFHVHNCVHh1ZkVfaW9mSzVTWGNabVV5UHBJdHRTMVBidzdnM3Vwd0ZxdG9NUFpDdm9MNVpTZnMzc09pUG9hTktSTFYxeWdpd3BEYXdhMm9ibEZJVksxNVJzMmx4Ry0wZnJ4OG81NThVeUJDTUQ1WGp2clB3QmhmaUVLWng5cEk2U2lvRjRoVm8weHJ4OFF6TVp1SkgxcmhkUkc2aWFOdFlqcEpWSFZib0d6S2c?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hazar Denizi'nde mısır yüklü İran gemisi battı: 11 mürettebat kayıp",
+   "text": "",
+   "outlet": "CNN Türk",
+   "date": "2026-12-02",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT2xvTHpNRzlpRnpCazJjWEV4MTlsTnNKaWNMb2tTTm8zY3YtZm41NThReHFHeV85a0NwYWlFa3BsQVRRbTRPeFdoaF93bHUwbjlVYktqUGZUVVVWZ2dac0M4Um1vSEt3UjV4TmJ0aUdvb3lHblZUVWMwWllNVVV4YkdTQWg2dFM0anc1REZDZ1R0ZmowM3NRbVAweDJSV1ZUTGlGeld3?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İran açıklarında mısır yüklü gemi battı: Çok sayıda mürettebat kayıp",
+   "text": "",
+   "outlet": "Haberton",
+   "date": "2026-12-02",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbUZkbW1jNjlaRDJYVXI5Uk9iZ1BCQ2wzdzZrZ0hjTWNDalN0aER3THNONWtqNndxWUxMQmdZMmtoRWpsaE5GSjhuaDIwRXZDcC1iZW9MN2RYb3FGSDFCcEI3eG9Qc2h1YXZvaGNjRko1ZmhQRUs2RXJXTWpLazJMeWo4THBWTkk5XzBDT3Z6U3pSNVE?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hazar Denizi'nde mısır yüklü kuru yük gemisi battı, 15 mürettebat kayıp",
+   "text": "",
+   "outlet": "Ekonomim",
+   "date": "2026-12-02",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMWZkWDFaYkdXY1A4cFh3UERxQjlvSzBadFNiSnQ0VXF3UThQdmh2c2hlcGRLNnNHMWZxWll4OTRJM3BkcEpiVklIY0FaNjFyR056Vk0tT251T0sxaURGNkozN1dnSFZjSnRuemszeUlzVmdrUVQxR2RlYXFkLTRiNnNZZnhtc2lPU3NoRjB4aHoyQUFQeGxyUWs1TTZZa21Kbjh1YWg4Y2d0OHpSal91X0M2M3Q?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mısır’dan Malatya’ya Çalışmaya Gelen İşçi Evde Ölü Bulundu",
+   "text": "",
+   "outlet": "Malatya Flaş Haber",
+   "date": "2026-11-28",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWTIzQk52LWstS3lmREJhMFp6b055RTc2SjNsVFZIQzYwazFCbUNoTTV2RWN5M1kzb2d0R3RJeUNVYU1XZGpxR1Q4RFZCMFg3Y0NoeC1uRGJTeTV1QlI4TXp0S0JiMDZETkJJdHJ3UTVoa05fdDVBckdZakR4Z1c3RmsyNlRBcW1SUnlBNExqdw?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İran'da mısır yüklü yük gemisi battı: 12 kişi kayıp | Ortadoğu Haberleri",
+   "text": "",
+   "outlet": "Yeni Şafak",
+   "date": "2026-12-02",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTmdHcnNLTnZXb1Zmbk5SZ2dKVGRGbjZtaUdwRVU1OFVBTjNKRDZiSUlIN1B2MHRROUpYel9VekxwUmctbmxBV3Z6bDVHc05RSXFBTm5lNjJIa2ptQnpqMHZsXzBpRG52NU1QYjY1WVRxNHl6UzBGaUh5eHpYbUF6WG5Ga0U0VDJyUHdVRXdHVVU2dG8?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "3.200 Yıllık Yazıt Kayıp Bir Mısır Kentine İşaret Ediyor",
+   "text": "",
+   "outlet": "Arkeofili",
+   "date": "2026-09-05",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV013V2dPUU1ZRTdFYXNnZUZWRG1fYVh6MW5VWW1MN2ZtUzZ5aEZWa1pLU3pvcmJPSTk1YWstenh4Z1hJZ3J5WWloQTVGc3lpYTRmVnBMa0JoNURpLUs1Q3FFUXdpT3M3Rkh4VVhTU1lEaTNfREFlYXhucFcwVU9rb3MyQXhfZw?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Güney Kıbrıs ile Mısır arasında işçi anlaşması sonuçsuz kaldı: İki yılda tek bir işçi gelmedi",
+   "text": "",
+   "outlet": "Kıbrıs Postası",
+   "date": "2026-10-30",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZXdzaW1YbEdBN3pmUXZtLWRnckg3em5XV2Z4MU1kT2cwRXlVTU5OWWpVQUxvS2JMWER1Y3JjaGJkSmxXRWtYWnM5OGNNS3M4X20zZEQ3S3RyOGhTeC1HTHJ2MTRXeUVpeFM4YkNHUlIwdXB5TlJick9KTndRREZLazhMbHVaUE1SS3JkSjRrN01BNTVkMzRZMGpDS3JtS2l3OW9IS1hJOXo5X2JwdExHZDU5Vl9kZXZ0VFA2NE9wNjNfSWhZOWhNR2VmMzZONGNNdVg4QTVvZldMVldyTWRzMA?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Diyarbakır'da sağanak çiftçiyi vurdu! Mısır ve pamuk tarlaları su altında kaldı",
+   "text": "",
+   "outlet": "CNN Türk",
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkszMlUweGVKN2ctTlNITEFoejM5ZUszYXNVUEJsb2tUa1J2aWlrbXdnMU5XbmwxLUJqNVQxaDktN0cwS0dGWFJ4LUNmSmhIWU5GbFE2M3Nmc2hzX2d0Tkh2cFE5OEtVVEdkOE1odGE1WXZvdjN5Zm1oWWd6NnJXT2U1ZkZ6dE50SjhKSnVFS0dfMm9TclVRN1MxOG95Y3J3?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mısır’la işgücü anlaşması işlemedi: Kıbrıs’a tek bir işçi bile gelmedi",
+   "text": "",
+   "outlet": "Bugün Kıbrıs",
+   "date": "2026-10-30",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeHZYZUQ5b1VxSi0yV3hlQnZWU0VKM3lRNzRNdjQ0QTJyaTA3S2NnLVBGeHhEeEhMZTF4N1paWG9SUTFBZHhFLWhMQ1ZQc1NsTnM5SW5qX0lBNUlpUHBmYmUxOFV2V0JVUWU3UENLVFRmczVDOEZqNU9HcW1FTXRBZTdadHF4VWJwQ3llV2JwRk5tN3FaZHpN?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mısır fiyatları hasat sezonunun gecikmesiyle yükseldi",
+   "text": "",
+   "outlet": "Investing.com Türkiye",
+   "date": "2026-10-06",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS2dnS0F6Q2RTZE5ZYUZxQ3c4dzZBRDI4bWpCYnd1RkdTamFybG84YUFZaXY3U2doamFHZTVzTTlHOTJYd3hqSW5DVnJRVU1fc2hvcnY4VHJuRWhlZVptYk9SOFpUYTFvODd3TVBMQ0pRc1FudEVXZUcxem1CdkNhenU1bVVoelNBUDA4djRYOVRIc3VLajE3ckE5b1p4d252ZDZRSVhnYmJtWU5NY2Vv?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mısır'da bağımsız medya kuruluşu Mada Masr'a kapatma kararı: \"Sorun biz değiliz, asıl sorun bizim yokluğumuz\"",
+   "text": "",
+   "outlet": "Medyascope",
+   "date": "2026-11-11",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSkpXRW5ZdlpOVDVsUFYzTDdwRHVrcTN6bmlsRTM0S01RbVZyUVN3VHlRR3dSM0NtS0p5b0pUSUZEVF9XTnotMjMxWmRSMTRjTjV3cEdmVjk3WDFUbDVJdHpCNk5QY1g3REd3X0x2VFhzSlRDU1RTQ01kRDJ1WXgzYkNkMEFKb1FNRmJEbTUtWHpkbnRIVDRIR2ZFSFM5VG5yT1VKUFZ0RnlhaV8wWk1HMjlsYUVja0FHa21VSU1vQ3NIZ0dEWV9yMHhoRDRjQ3Qxd3lr?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ayçiçek ve mısır üreticilerine kuraklık tazminatı ödenecek",
+   "text": "",
+   "outlet": "БНР Новини",
+   "date": "2026-09-30",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNk8xZlg5ZWxtZnJFYkV4RHQyZUZBMUp5QTFNYi1RemZ3eEE3OTl5SzEyclNqRTc3NlJYbkgzVlJwSVhhaVNtOE1xRTJheUpmRk1zbk9fS3hTdHMtRDVsNjNNZHZybmdoUTdlTi1VUFAzcFFycGk2TGVzSjNvWjN6b0tsX1EyZUFNOEw0RURGZS1pYWRhNkg0?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ukrayna Mısır Hasadı Gecikmeleri ve Fiyat Görünümü – Kasım 2026",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-11-17",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUzNjeW02LVVaQ1VTb1dxS1dSZG5ZTDduMEVYdjZfMXgwbFFxZmUzS2Y2TGhMY1ZheDBUMWIweXJZV2JFamE3ZFZsVVllYkdBeW14WFFkU2N5R3pHM3hBQjR3Rl9lVmpHb1Y1SWd6VEF0cHpJaTNyY1VYclEwNlU2ekhidUVIc1JhYjB0Y3IyekpyV1U?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mısır Piyasası: Hasat Baskısı, Zayıf İhracat ve Fon Tasfiyesi",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-11-02",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOEd5MXE3emlycklsTGFocEJtcjFuVzhDYjE0TXY0eFRUQUV1eFZudFBJZmZLb0RBNWVIVm5fcGVQeER3VmliN3B6WEgyeXp4cTlERTFqT1UyMjczcTI2cEVGdWJXaklSVWRfLWxkcG54NXFLTVE1VkNLbzR2M3J4NURpa3hrdkl1TS1mRy1NVXBwMkNjNFAybGk2dG45NzVnMU4zZHJGTjJnQ2JFSi0wdU9mR1pjUXZRQkZqWGZsVWM2UQ?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Osmaniye’de hasat edilen mısır tarlasında anız yangını",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-08-31",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZTBzSExna3lBcmN3NFdPNkwxcjR1VUlWTzRtVWFFS0h4bWhJM09jWnpyeDRNYjBmLUFNVWFJa0F5dDI4OHFtUHphQ0Z4bTZpU2diRUduWEhUa3Q3VjhGTlZ6S3hZdGtjRno3OHpCMGNTY1lLb2RGSXo5cVBmdHl1WU1UbVgxZGZ2andDWWliZU1YRk0tcFpidmNaV1RTdw?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "TMO hububat piyasalarında ürün arzı bakımından sorun olmadığını bildirdi",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2026-09-11",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQVZOZ3FLdUNIYkZtbUpKN2R5a2R3YTdWckY3bDZmUGQ0b2xxYkRkQmxVRDFtMGhhX01IYlFJRjlWdUxVSTYxdlJ5TkZGeUVmdTItTzgzdW9hbXduc2xPNkR4X0ZUdlNUdjE1NE9ROHNJZmZQS3BUbjBTZmpBYVB3U3ZOcUlRRnlLcGhVcThMM3NmdDNmbXFZQUt4SHp5LWV5Vk12NDkwM1lpd2pUT0VkVjhaOA?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Havsa'da ikinci ürün olarak ekilen yerli mısır çeşitlerinin hasat öncesi kontrolleri gerçekleştirildi. Havsa İlçe Tarım ve Orman Müdürlüğünden yapılan açıklamaya göre, İlçe Müdürü Ali Doğan ve teknik personelin katılımıyla Musulça köyünde üretici Ergün Koç'a a",
+   "text": "",
+   "outlet": "Instagram",
+   "date": "2026-09-15",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMNldYb095VFloenppekE5RFd3YWk3QmNzUUlBNVR5V0hsVjlyWE00RnRhZzNjRndOeThPblV2RTc3RW9qNkJSZlJaVEQwLWZ6X3c?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Nepal, Hindistan, Mısır, Nijerya ve Pakistan’dan işçi getiriliyor",
+   "text": "",
+   "outlet": "Gaziantep Sabah Gazetesi",
+   "date": "2026-10-28",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQU02bUZiOTROSVlaanl0SE1ybWRSZnFqbG03S21UcUZWanhrUG8tRDNGRjNzcEJXUjFBc2FyZTV4N0hIYzdoWXVibjl4SFVvc0xtUml0d0RScnBoVzVuWkN4MEZLQUVGZ3M0T3lrMWlvS1ZMUEhIejh1RFVtSGtJUWw5bjdDSjJxenRNeEVJeHBUMEtHSWZ6Sl9BU19jVGY1WC1fRg?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Osmaniye'de mısır tarlalarında hasat heyecanı",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-09-01",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS3dqYmxLcUxydjc2YnlkOWtrYm5DNHRWRWpiNlI1OUFBb0VpZC1ZMVFNY2t4RXR1bzdWX0wwNDJoSGpwalhUTXVsbE5HYVlFb1V3NEJpOFR5bXpneUhQeHN2MGZuSS1rSERRUlp4aVVtR0ZpN3prZ0ZUeEt4Zzd2OFBqcW5oUzRJb21xOHBFWGxvYTZXT2tmZXg1WVUwSERDRkJORm5QektxaHE1bjVR?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mısır Piyasası Güncellemesi: AB İthalat Talebi ve ABD Hasat Baskısı",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-10-14",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVjIxUVdJc25IcnNJLUY3Tk45anN1OVNqUnZqMzFXd3IxNTNlVkt4SGlMWXNiYm9SaTF1VnhPVHFic3A3V3ZTQkxxcmQxaG9weFA1WnNMNnlVUC1oMjFjU1k0U2hGQnA0N25iMkNMQkw0UWhvQlo5NEtyeDdPb0xBUlc0OWpCMkhQbVNlRlZ4V2JZdXg2R2xRWlpXbw?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Afşin'de 2026 Yılı Mısır Biçim Ücretleri Açıklandı",
+   "text": "",
+   "outlet": "Yeşil Afşin Gazetesi",
+   "date": "2026-11-11",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYUwtdG1BcmFOTGpZWXE2amNUSFN4bjE4Qk1XZWZiNXVHWXg2dDVDc1pYbUpzV1Y2M3VYellXaUVmUjdQQjVNTHdXNjd3eTA3NTktODN0WTdfUzdEaGhGaENOQXl2QmtVSUtzODBhMkkxSHlveDdtY3FaYTlUei1EUGhR?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Emek Partisi'nden Orta Anadolu sorusu: 1500 işçi işsiz bırakıldı, Mısır'a ucuz iş gücü için tesis mi açıldı?",
+   "text": "",
+   "outlet": "Evrensel",
+   "date": "2026-09-12",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcnFnaTNJN0cwaG9Obm5Gd0dIbTlsVGs4ekZZU0pPSUlMMm9OZnEycjVlZElEbmdHSHdjeUhLazNtMlRkLU5JanpLMnhxeUYxcVQ0Y1ZnWjFsckZNWkpoUFE3NncxZThTR2RDS1RIM1h3N1Q5ZTFOd2VFZE1mOEZTSzhSR2FQSE1TWnV5akNHQllXSkNXNEdidGdpOXdDeXZNeExjRll6UXdyUm9RWXdyazJZWlpQN1lacS1RUC05ejBzTDFLUmozVGFVb2FrR05SYkdtQTAyUjZmQQ?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mersin'de fırtınada 3 bin dönüm mısır zarar gördü",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-07-27",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVDNKd1FQSlIybEFQcjVrTERCRTE1R0EzSHM1aTlHTFJQM0JVTUhoODBTUkoyV0hvWFdyTU90Tmc3V3hwb1BJdUQ3cE0zbWgyMTcwcUxiSU9XRE5WLTV5UjdQZkRIMzJ6UWN0QlQweGpUY0tKd2l0N3lGSE8wQmdXT1Jmb1ZYTnY2ZUU1ZGNqSml1bEhzM1HSAZoBQVVfeXFMTU9tLTI5NkhXVlIxU1ZlRGlPS1kwOGZuMFNGaDAxMVNVWFNpdzA3M01DVE96dGxZREt2Uk5TTEc2WncyTWRMWnM4Q3FXZDlJOFgyREFWem1sOGZXdWJZRGs2TG1ScGdReXhLWllid01MZjFIX1dVTnBiSFdkcmR1YUpBaHdQUldEaktMX0YyV1hsOXhUdWNLZ0ZVQQ?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mısır Piyasası Analizi: Ukrayna’da Hasat Gecikmeleri, Lojistik Sıkışıklığı ve Fiyat Görünümü",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-10-28",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUzhxaktNdE5YYjJOQ2l5bVo4SDJfV2o1d1hVelZIRVhqZ1ItQV9GSzBOMWo2RHBhc1M1em9aSlhDdzQ0NTEwMUdmWVZGSjJXZ2E4cHBiS2VwOTY0S1hmS3R5bzNyenN1U2tsd3d5WU8ySEd1dEQzRWlLQk9hRU1IOWZ4LVVPMEgyazdrdzZZcjNBMjJVQ1F2ZjdCazRyUQ?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mısırda hasat dönemi başladı: Nem kaç olmalı, biçerdöver ne zaman tarlaya girmeli?",
+   "text": "",
+   "outlet": "TarımTR",
+   "date": "2026-09-11",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM0k3bnZZWENPN1FjUm14cDduaTlyUDludTBoQ0NjLVZWekFLREFERngyd3lJTEZTV0xVSkdEb0FJd2JUNFMwVmNHeHpMVFAyWjlIZlJSN25OWXBLa2tPT1Q1OW9UbzhXa3dlUV93cDZqX2VsZzNPUmw5NGZNZ1ZJTGdQcWEtTzBqWk1QN1E4bk01QUZOd0U2eVhudHZDd2lqRERtN0FR?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Adana'da mısır hasadı sürüyor, çiftçinin gözü alım fiyatında",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-08-29",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRkk1bkJaTGN5VjFwN1hac1VXQVJmYkxDb1hwd2dYbzE3SDY0MmhOdkxsbXgtOXNnd3RxM0M3YmRPMFJrS004QVRnQi1YOVpPTU5WZmNUc2JwZ3htTXR6bFMxQzBMRVkzUVdOZEFFMjdfRHdhaHNPajFZZkNwaDBrM3QyRWJJRWlCR2dKbVR2cll6NktUR1NXRHViMjRmdk45dE14SE4zQy1EVnRHUXIxdFRBS01CTHljUnI4RGRn?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Precios del maíz suben en la UE por más importaciones, 10 Dec 2026",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSHhCa3Z1b3V2VC1YdGs0VldiLXVuQVE0ZDM4T2ZNMEVzQ2kxaURzSi1QMVNUUFFzRjBpcjduSFMxbzdaV2sxRm01RkljU01DVFFqaDhUTFNUb19SYnpGaWk3R1cySTF4NXEyTzVUMVExbndGTW9fMmJIck1qQ0RacG1zS1JYSXFFdHk2ckVXUmItM1hjRDlDMUlWb2ZjcmdXeUdIamZJajZJTTVpVGJkX0k5Z3M1QXFVYmV1LXk3YkdYVkY3Z3NRMnhNT0k0V2w5dDk4ckFtZGdhdkpx?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La hierba bruja causa pérdidas de 1.040 millones al año en el maíz del África subsahariana",
+   "text": "",
+   "outlet": "EcoAvant.com",
+   "date": "2026-11-25",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcGtfVDNubFc5aXNHZWpGS1pTQnJiUWNDazdoT1hmeEJxcWFUMmIzRHFDQmYyaEdMQU8tUndlMng2NHNtSXp1dGhpQmtLTU8zRDF6VENVSFdCX3lFTi1GaW5CVFNaenk3TnhvMzI1M2NQMkhnOU5aYWRwdjJtMFVwWVFoQTA4OHlUZDFaYWwtd1JNM0pHWlFteFJvbnBILUJIT2M0cEl3X25WZzJ5WTUwWjBVbllUX1I2cTg3Z9IBwgFBVV95cUxOX1JCUzJCTjRZbnRIQ3AzcERQLUxNZWdkamtfQXlyTnBZazZHSGhmb2wyT2hkeUg5b0hnbVBQQmViM0pBY2N6RWg5UHFPMlF5NXZPVmZ1elRfZGw1Z1RtdzJfNWs3SDZDQmpwNGRqbG12WTdtMDhycXZfWERBN2txVWFvLWFrUWVLbmtCRm5lMkcxeENzeGFydGNLWUxLb0tSdFBlOUk2SzNNVy1POU5qcXlqVDVnWnAwZmZSUEZyTzBydw?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Las altas temperaturas adelantan la cosecha del maíz",
+   "text": "",
+   "outlet": "Diario de Valladolid",
+   "date": "2026-11-23",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOajR0eDd1NzdjM1lER05PeTR5YTVSVWdDR2sxZmtreUVDT1ZMNHo4cGtUZGJid2JJdDdncERFWFc3dzVNOWlYbkVIY0RLRExpTGZyYmdINnBOOTBMNUtIWWdQSEhTeGVvQThEX182eHhMTi1rT3ZlQ0hBQ1BIQWZfUkFicUxvRHIxMWVlYnNSZE5hOTY4aTU0a3l1MGFHNzkxQVJaeDZucjBiWEZw0gGyAUFVX3lxTFBRUDFKbGp4aHBiR21hc1h5YTc4ODdrNHByNzBMWm5OVEIyc3NvMktWeU44dFhkd0RQMENvSEMwYV9NYzhMTm52T3B6V2Z2MklSNi1hS3IxLVZ0Y2lsMnpQd0U4U19Bc25GWS1DN3pPYUNkRlNMeEQ5S3hOSW5yTUwyNmdMQklHV3JUdms4YUpPTUI0X2ZxSXF3U3lGRjVBM0Q5U290T1QtZ25yUndTRmJyOXc?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cosecha de maíz en Aragón podría caer hasta un 40 % por la sequía, el calor y la araña roja",
+   "text": "",
+   "outlet": "Aragón Play",
+   "date": "2026-10-24",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWHAxak9JUXZFRW1ZQ1Z1UWpRX25WWkhjblBpdm1XWTRoZFJZdHlxUzNSUEFHTzdybXgzYW9tbWdqSjJHUkhVQlZRMDRYbi1fd29rbjRYcTB3eXNqeGUtUVU4b2hmT0VfTUthY2VTTmFORTB1WE50d3pPbC1TUzllWnhjaVR3UlFyendHX0ZNQ1c1Z0NxejNCai1UdEI2NnVLWmViSVdzWQ?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Ucale-Coag acusa a la Junta de maquillar los costes del maíz leonés en casi 800 euros por hectárea",
+   "text": "",
+   "outlet": "La Nueva Crónica",
+   "date": "2026-11-27",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcDV0X3JHZGZ5SEdPZk9UUldSRjF2a19QVm9XTjJDdTBYb1ZWMnFEZ1VLbVVvT0Q0WjhvcHRCNW9PUXNyalRRSWRtNDBqak9BRjBVQ1dmd1Z5S0NFMnVhMGcwemU4NHdJMVh4UlpGOXhHSE9hYTVfUGF2OWtFUGRNdUJ0SlJ6Sm9abHhfNllfQ0l2WDBRZXJYSGlMeDZsQzFVZ0ZOaW1XNUZ3eTk1cE42dGFxaWlidE10UnJjNGhhVENDMmgyYS1hdk44S1U2T1AzRnpuY1lPRQ?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Crisis del maíz en Aragón: 200.000 toneladas menos y pérdidas de 40 millones en 2026",
+   "text": "",
+   "outlet": "Agronews Castilla y León",
+   "date": "2026-10-27",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZEc0R09RQjZrMGh2TVVsc1BWdksxdGl2QVkzSXZzNjNEUjlHU1NMbi1xQ1E2OGFQdEVBclZMVWIwanFrSFhWQ0xIamo0c2NDMmNFZFc4Z0hOZnVxVlVqUUt4OEtOclRJYkMyQ3p0MGFsQ2ZadEZrTk5oX1RxYmhVMmV5WjdnRElKYUZHcTExUWJMUQ?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Francia teme caída del 30% en la cosecha de maíz debido a la ola de calor",
+   "text": "",
+   "outlet": "Yahoo",
+   "date": "2026-06-25",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQnF2ZUVvTWE5X3MxQTBUbFdkbkRadTdXdGl3OTEzdFFJU1VXYmplbk4tb3dVTjRmWF9Tdlo5T0Vlc3lTcWVLaldXMC1acHdfbXB3ekUyWTZaejdHV1Q2SFBWU3NmTEVlTnJQTXk4Y2dBQWVVVjRYdnBBal9IMTB6MDVuVWJ5UHRWY2RjQjJveGw?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El precio del maíz se hunde y deja a los agricultores vendiendo a pérdidas en una campaña marcada por la sequía: “No vamos a cubrir los gastos”",
+   "text": "",
+   "outlet": "Infobae",
+   "date": "2026-09-18",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNT21MUGxvN2NSRVkxM25fam9lckNUWW1MZHU0eUZYZkNKdE5oNXlvQU5TYUFzWjQ0cy1CUlBHbjdfME1SamE5Q0hWYndNT19xUFJhUGo5NFp4U1R4LUdkUHd3T3l1UV9BUmtwU25vMEU2ZXE1SzF6WmVIak03N0Vxb2NCbjVQMzlzaVIzNVBzSUZyempkNGNHY0piUzVSSHp3bHE4Ym80ekZ2aDBLbjA1LXdpdWU4LU5ZV3ZldHhuU2M0LUc2WDBCcTVfeVQ4QWRtNklSSjYwSnhEeVpOUFc4NEw3VTJLYjlwM25ybzZzU1JHTTN3UzBQV2wzWGVSdjVEU0Y3VW9ZU2o0eFRqTGxnWNIBqwJBVV95cUxPNFRhdEdvWHl0eG4ySHpDYjRXQW1VaFpxSjMwaW52SVk0dEgxWVYxNzI2X0t1ajJLOUNGMjhjVjd4R0I3U0FrcGRLMjBaU3ZPeVRNZHF3N0hTc3Y2RkRjd3dJZ24xdWY3QnVVV2VJRnhYdWt4UkthdndjLWpSbnZub2t4QXFJZ1dORVJWZzVNY0lHQzhLaVVzTGVlY3FCUUdobmVGcFRyaFVpUFdZS3Q4SEN0amY5aklOaUlCUm53YkhXMy1ib3BWUDh0d2JzVm43dk1MNldNWDcxY0l3aEh2anlXWWt3NG9zemJOTjduQzl1cWc4UWJtV0RudUxKOTdMYUdmZ1QyRm84Z0g5b1pWaFhnTnhsUkFJRE9FUEUzMWExd0s1emU4RU1kMA?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Sequía en Francia podría reducir mitad cosecha de maíz y agravar pérdidas de cosecha en la UE",
+   "text": "",
+   "outlet": "TradingView",
+   "date": "2026-08-14",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jeVpYdXZWNFB0YWNmZ2NZRXcyWkpvSER2bmR6akFFM25mNjN5LS1SNXcxNlk4dTVBSUdGY3p1bWl4SEgza0hOemhqUGozeFhITG4wT1VQamFLVjhCLXpmdGdJYklqNENUbmEwRDVzREM0bjg2NUZR?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "De 20 días a solo dos: la tecnología transforma la cosecha de maíz en El Salvador",
+   "text": "",
+   "outlet": "AgroLatam",
+   "date": "2026-12-02",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMmpjSWI3aXNSSGRvSGJlRGoyN3ZMWHQtanl6LXhtTEJYdV80RnVrUnY2QmFSbGQydUo5R0diRTVvREQxNnlQRVA4M3pIT19JWkFLSlMyQWRVbEllSEppeHdBamZrVXpXRlZCSnlnVTVDV1NGWi1wTGMyV0M2YjdRdlREN0d5T081MkMwSk5SY2pQeG1lbVBkQVdab2dJVWx1WFdVUTJkRFJaLTNOZXNpQjBnZS1mci1ZaVR6ajV6WVpQUQ?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los productores de maíz de Aragón temen una merma del 30 % de la cosecha por los daños provocados por la araña roja",
+   "text": "",
+   "outlet": "Heraldo de Aragón",
+   "date": "2026-09-02",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUU9XNng1TXhocTF3VXpSNzd4a0tOanFraEN0dmZwV2dSdjNRaGtqQmp6T1R6VGxHYXdHMG1zU3k0WF9DUDJ3RUZpQXNjTnB3QmFTZEltQzJVTTBPc3BVRmZ5RGFlT2RScy1UTTczMzBzSXZPU3FGVzVybUxud2RMNE1PWjdoUVlkdUc5NGs2NmJzRE15YkFLYUMyUGxrQnZiQ2pVUXJUc0VyRmVzYVpmRnpLNGRaRl9LRzB3bXFva2ZXQ3ZJajBQdEZzMFkzd2l6dWVBeHIzRElNb1g5YTVRaEh2dkNpWlJoc1UxcHhPdW4?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los agricultores piden tratar la plaga de la araña roja para proteger su cereal",
+   "text": "",
+   "outlet": "RTVE.es",
+   "date": "2026-08-18",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObjVlWVYtNTl2RS1hTlVfUElOamZYejJhTWtUZFZfdUdMUk94V092Uml0Vy15QWJjZDl3cDlvWFVIRUJmNlo3dU12enJ1bkRlVFJub1NIUWl1Y0k2QUdGYnpXZFZjZEV6NldIZmF0X1dtcHVGNWVhZTlXR0FiZ3MyR1lxTmRuQ1VIQXpyZUhNVmRMUnNGTkJ0Y1pRTlg2YjdVVTk1SVlOcVBBMXZ6enB2LThoV0lqd0dVTEIzRkM1QmpTdw?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El calor y la araña roja hunden la cosecha de maíz en Huesca: \"Las explotaciones están en el umbral de la rentabilidad\"",
+   "text": "",
+   "outlet": "diariodelaltoaragon.es",
+   "date": "2026-11-03",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcUNMSWxBT3dYVGpWdnpYTVM4UzNJSTU1WHJBWFdCMGpBU0haQzQxckZSNllKVm8zZVRWaE84cXFOaDhEbkI3VkpaM2s3YzFtNlMxUnNvdUdIQlgwbzd2bWVEQU9hU0hsQVh0bmdFMjZmM0ZEUDNPRnVJNWxBRG9JRU41MHNoRk9DZmtuLTlybEpPczUyWERaM1RhX2FGU1cwczI3aU5NaG1OU3FUMzZiYXZFUEFjRkJPYmM2V3NwTWh3Q1g4NWFWTWh2WTNoLXNiRkQyVF9uZWlmSjNBX3lrT2JnbEM1cEZZN1VfUWRoZ3JCUG9kMVN3?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cosecha de maíz en Lleida se adelanta 15 días por el calor y la plaga de la araña roja con unos rendimientos \"desastrosos\"",
+   "text": "",
+   "outlet": "Segre.com",
+   "date": "2026-09-20",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMXh4VWFPZWtudUlJU09wLXp2WVM0bVktOUxOMDdQT3Vna1FZVXJtRWR4Uy1rM3gtanhyWGdXbHAzSzRkclFubV9kaEZaV2tfQjQzWkxxS2NfVkZiSE1KbEF4NWExdjBUUDZ3Vm9GZ1ctazFXMUhFcnRyNlEwdDRtdldEODRCdGZsU3hRNk56a1prZjhXQUcwRnV5MGNnZWdwVFdGUlZmX0ZKOEg0ak9pLTUxZm5jOWh4b2R0R3c1aVFuRXJQSnUxTERIWWdQVEpYN19BWGVXel9NZU1LejRpS1RrbUQ5dw?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La sequía golpea el campo gallego con pérdidas: \"O ano é un desastre\"",
+   "text": "",
+   "outlet": "Galiciae",
+   "date": "2026-08-15",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZHN3QkstRHFoek9oSG42UkFBLVVGNjBrSmx3M0RZTm9obk1Uem4xb2tPV0lEWkx6UjVOZkpYV0ZIYTVKRnZOdGZSWE41eFhoS2M1blFQTm45ZnBzeW1xRjN1azI4N0VSNEZOSEtmZ3BaakZ6b1ZLV2dkYzNGb294V1hzY1NieWw1MUh2NFdsaVo0LUxTTllrbGtkUE9JSldYWHfSAacBQVVfeXFMT09wVzJyN2duWlUyRDY4cmk4eUtIanJkQXdISUJWRkhYZ3ZBMklXNmdOV3A0Q1VXdHVDdDlzLTVXYTV3cnMwSXJ0TWhtUkRJSUI4VzNVd2lMeEpha0VpM2pENUh6RFA2cEJpNXNUUHFzVUZBc3pyRUI0YnV1a21OWjM4MnJVSlhOU0J4SnVJWUt2Y2JrX3J1SnRPTDN3TF9GNV94M1lwVDA?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Modern İsrail’de Karâî Olmak: Mısır Kökenli Karaîlerin İsrail’deki Sorunları",
+   "text": "",
+   "outlet": "",
+   "date": "2017",
+   "url": "https://openalex.org/W3175596579",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "TÜRKİYE’DE TANE MISIR ÜRETİMİNDE MEKANİZASYON GİDERLERİ",
+   "text": "",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7241483580",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Karaman İlinde Dane Mısır Üreten İşletmelerin Tarımsal Mekanizasyon Düzeyinin Belirlenmesi",
+   "text": "Bu araştırmada, Karaman ilinde danemısır üretimi yapan tarım işletmelerinin tarımsal yapı ve mekanizasyondüzeyinin belirlenerek bir veri tabanının oluşturulması amaçlanmıştır. Karaman ilinin Merkez, Kazım Karabekir veAyrancı ilçelerinde örnek köy ve işletme sayısını belirlemek için tabakalıörnekleme yöntemi kullanılarak 12 köyde ve 91 işletmede yüz yüze anketçalışması yapılmıştır. Araştırma sonuçlarına göre; işletme başına düşen traktöradedi 1.49, tarım makinesi adedi 11.7 ve traktör başına düşen tarım makinesi7.85, ortalama traktör gücü 56.35 kW, ekilen alana düşen traktör gücü 3.54kW/ha, 1000 ha alana düşen traktör sayısı 63 adet, bir traktöre düşen ekilenalan 15.87 ha, traktör başına düşen makine kütlesi 8.91 ton olaraksaptanmıştır. Traktörlerin yaklaşık %35.29’luk bölümü 50.01-60 kW güç grubundayer almaktadır. İşletmelere göre değişmekle birlikte, ortalama işletmebüyüklüğünün 237.23 ",
+   "outlet": "Tarım Makinaları Bilimi Dergisi",
+   "date": "2018",
+   "url": "https://openalex.org/W2953360454",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Diyarbakır İlinde Mısır Üreticilerinin Bilgi Kaynakları ve Pazarlama Sorunları (TEZLİ YÜKSEK LİSANS)",
+   "text": "",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7241425112",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Ortadoğu’da otoriter rejimler ve demokrasiye geçiş süreci sorunları: Arap baharı içinde Mısır örneği",
+   "text": "",
+   "outlet": "",
+   "date": "2016",
+   "url": "https://openalex.org/W2553469649",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Lpg Yakıtlı Endüstriyel Yatay Tip Mısır Kurutma Tesisinin Enerji ve Maliyet Analizi",
+   "text": "Bu çalışmada kurutma havasının ısıtılmasında LPG kullanılan yatay tip mısır kurutma tesisinin kurutma odasına farklı kurutma havası giriş sıcaklıkları ile elde edilen sonuçlara bağlı olarak enerji ve maliyet analizleri yapılmıştır. Kurutma sürecinde, sisteme sabit hava debisinde farklı sıcaklıklarda (85°C, 90°C ve 95°C) kurutma havası gönderilerek belirlenen düğüm noktalarında sıcaklık(°C), bağıl nem(%) ve hava hızı(m/s) ölçülmüştür. Sistemde belirlenen 6 adet düğüm noktasından elde edilen verilere bağlı olarak yapılan enerji ve maliyet analizinde kurutma havası giriş sıcaklığı, ısıtıcı giriş havasının sıcaklığı ve bağıl nem değişimlerinin yakıt sarfiyatı, enerji verimliliği ve birim kurutma maliyet üzerindeki etkileri değerlendirilmiştir. Sonuç olarak, kurutma giriş havası sıcaklığının artmasının enerji verimliliğini düşürdüğü, birim kurutma maliyetini ve yakıt sarfiyatını artırdığı tes",
+   "outlet": "DÜMF Mühendislik Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.24012/dumf.452540",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tokat İli Mısır Ekim Alanlarında Sorun Olan Domuz Pıtrağı (Xanthium strumarium L.)’nın Ekonomik Zarar Eşiğinin Belirlenmesi",
+   "text": "Mısır (Zea mays L.)'ın verim ve kalitesini olumsuz etkileyen faktörlerden bir tanesi de yabancı otlardır. Yabancı otlarla mücadelede entegre mücadele yöntemleri belirlenmiş olup, ekonomik zarar eşiği bunun en önemli halkasıdır. Bu çalışma ile 2014-2015-2016 yıllarında Tokat İli mısır ekim alanlarında sorun olan Xanthium strumarium (domuz pıtrağı)'un mısırda meydana getirdiği verim kayıpları ve ekonomik zarar eşiği belirlenmiştir. Ayrıca Tokat ilinde mısır ekim alanlarında domuz pıtrağına yönelik kullanılan herbisit miktarını minimum seviyeye indirmek ve gerektiğinde kullanmak amaçlanmıştır. Deneme tesadüf blokları deneme desenine göre 5 tekerrürlü olarak kurulmuştur. Yabancı otsuz kontrol parsellerinin yanında 1, 2, 3, 4, 5, 7 ve 9 adet/m 2 X. strumarium'un bulunduğu parseller oluşturulmuştur. Parseller her gün kontrol edilerek oluşturulan yoğunluklar korunmuştur. Mısır hasadından sonra ",
+   "outlet": "Turkish Journal of Weed Science",
+   "date": "2020",
+   "url": "https://openalex.org/W7127760312",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çukurova Bölgesi Mısır Ekim Alanlarında Sorun Olan Yeni Yabancı Ot Türleri Bunların Önemi ve Geçmiş Yıllarla Karşılaştırılması",
+   "text": "",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7241033774",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "EGYPTOLOGY: THE MISSING MİLLENNIUM: ANCIENT EGYPT IN MEDIEVAL ARABIC WRITINGS",
+   "text": "The Arab study of Ancient Egypt was the result of a universal understanding of history rather than the narrow purpose of verifying scriptures. They were critical of pre-Islamic written sources and did not accept even texts based on eyewitnesses uncritically. The Arabs' work, which included accurate descriptions of ancient monuments, was aimed at understanding their symbolic value and function. They noticed the relationship of the ancient Egyptian language to Coptic, the phonetic value of hieroglyphs, and that some were grouped like alphabets. Arab writers interested in deciphering Egyptian script were primarily alchemists and often Sufis. Access to Ancient Egyptian texts written in Demotic and Coptic – often in Greek translations – has helped Arab scholars better understand the complex nature of Egyptian religion. Studies of the origin of Sufism tend to concentrate on India and Persia, w",
+   "outlet": "e-Şarkiyat İlmi Araştırmaları Dergisi/Journal of Oriental Scientific Research (JOSR)",
+   "date": "2022",
+   "url": "https://doi.org/10.26791/sarkiat.1178264",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mısır Bitkisinde (Zea Mays L.) Farklı Fenolojik Dönemlerdeki Su Stresi Uygulamalarının Tane Verimi, Sulama Suyu Kullanım Etkinliği ve Maliyet Üzerine Etkileri",
+   "text": "Öz Bu çalışma, mısır bitkisinin değişik gelişme dönemlerindeki su stresinde gösterdiği tepkileri belirlemek amacı ile 2012 ve 2013 yıllarında Konya-Karapınar ilçesinde yürütülmüştür. Tesadüf Blokları Bölünmüş Parseller Deneme Deseni'ne göre 4 tekrarlamalı olarak yürütülen çalışmada 3 sulama konusu (kontrol, tam su; S70, tam suyun %70'i; S40, tam suyun %40'ı) ve 4 fenolojik dönem (vejetatif, tepe püskülü, tozlaşma ve süt olum dönemi) kullanılmıştır. Çalışma sonucunda her iki yılda da tane veriminde su uygulamaları ve gelişme dönemi etkileri istatistiki açıdan önemli bulunmuştur.2012 yılında en yüksek verim değeri 993 kg da -1 ile kontrol konusundan elde edilirken en düşük verim ise 817 kg da -1 ile SO40 konusundan elde edilmiştir.2013 yılında ise en yüksek tane verimi 1214 kg da -1 ile kontrol konusundan elde edilmiş, istatistiki olarak VD70 konusundan benzer sonuçlar elde edilmiştir. En ",
+   "outlet": "Wheat Studies",
+   "date": "2020",
+   "url": "https://openalex.org/W3045391450",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Diyarbakır ilinde mısır yetiştiriciliğinde yabancı ot sorunu",
+   "text": "Diyarbakır'da son yıllarda sulama imkanlarının artmasıyla tarımsal üretimde büyük artış olmuştur. Bununla birlikte mısır yetiştiriciliği artmış ve sonuç olarak yabancı otlar daha fazla sorun olmaya başlamıştır. Yapılan anket çalışması ile Diyarbakır ili ve ilçelerinde mısır çiftçisinin yetiştiricilikle ilgili bilgi seviyeleri, yabancı ot sorununun hangi boyutta olduğu ve yabancı otlarla mücadelede üreticinin bilgi, deneyim ve sorunları çözmedeki yaklaşımları araştırılmıştır. Bu amaçla 2021 yılında Diyarbakır'da mısır yetiştiriciliği yapan 170 çiftçi ile yüz yüze görüşülerek anket yapılmış ve çiftçilere toplam 30 soru yöneltilmiştir. Elde edilen sonuçlara göre mısır çiftçilerinin eğitim durumlarının orta seviyede olduğu, en önemli sorunlarından birinin zirai mücadele sorunları olduğu, bunların içinde de böcekler ve yabancı otlar ilgili problemlerinin fazla olduğu anlaşılmıştır. Çiftçiler ",
+   "outlet": "Van Yüzüncü Yıl University Academic Data Management System",
+   "date": "2021",
+   "url": "https://openalex.org/W7131989281",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’ de Fark Ödemesi Desteklemelerinin Bazı Hububat Ürünlerinin Üretici Kararlarına Etkilerinin Değerlendirilmesi",
+   "text": "Bu araştırmada, Türkiye’ de hububat grubu içerisinden seçilmiş buğday, arpa ve mısır ekiliş alanları üzerinde fark ödemesi desteklerinin etkileri araştırılmıştır. Araştırmanın değişkenleri ekiliş alanları, cari fiyatların bir gecikmeli değeri ve fark ödemesi destekleridir. Elde edilen sonuçlara göre, arpa ve mısır ekiliş alanları üzerinde fark ödemesi desteklerinin etkili olduğu belirlenmiştir. Buğday’ da ise istatistiksel olarak böyle bir etki görülmemiştir. Ancak, cari fiyatlar ile fark ödemesi desteklerinin etkileşimi ele alınan ürünlerde önemli görülmüştür. Buradan hareketle, fark ödemesi desteklerinin sürdürülmesi gerektiği söylenebilir. Bu süreklilik sağlanırken, 2000’ li yıllar öncesinde ortaya çıkan desteklerin bütçe yükü, hedef kitleye ulaşamama, etkinlik vb. hususlar açısında dikkatli olunması gerekmektedir. Politika yapıcıların ve uygulayıcıların bu yönlü politikaları oluşturu",
+   "outlet": "Anemon Muş Alparslan Üniversitesi Sosyal Bilimler Dergisi",
+   "date": "2018",
+   "url": "https://doi.org/10.18506/anemon.402461",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Diyarbakır ilinde mısır üreticilerinin bilgi kaynakları ve pazarlama sorunlarının incelenmesi",
+   "text": "Türkiye’de mısır tarımı Akdeniz, Güneydoğu Anadolu ve Batı Anadolu Bölgeleri’nde yaygın olarak yapılmaktadır. Türkiye’de mısır üretiminin %15.8’ini Adana, %11.3’ünü Mardin, %10.7’sini Şanlıurfa ve %8.7’sini Konya illeri karşılamaktadır. Diyarbakır ili ise Türkiye mısır üretiminin %5.3’ünü karşılayarak 7. sırada yer almaktadır. Araştırma alanı olarak Diyarbakır ilinde en fazla mısır üretiminin yapıldığı Bismil ve Silvan ilçeleri seçilmiştir. Bu ilçelerde toplam 10 köyde 106 üretici ile yüz yüze anket yapılmıştır. Bu çalışma mısır üreticilerinin sosyo-ekonomik durumlarını, mısır tarımı ile ilgili üretim tekniği ve ekonomik konulardaki bilgi kaynaklarını belirlemek amacıyla yapılmıştır. Ayrıca ilde mısırın pazarlama yapısı ve sorunları ortaya konulmuştur. İşletme genişlik gruplarına göre üreticilerin anket sorularına verdikleri cevaplar ki-kare testi ile analiz edilmiştir. Buna göre üretici",
+   "outlet": "Mediterranean Agricultural Sciences",
+   "date": "2019",
+   "url": "https://doi.org/10.29136/mediterranean.564396",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye'de tarımsal desteklerin üretime etkisi: Mısır örneği",
+   "text": "Bu çalışmanın amacı Türkiye'de uygulanan tarımsal destek politikalarının üretim üzerindeki etkisini incelemektir. Araştırma bölgesi olarak Adana İlinin Ceyhan ve Yüreğir İlçeleri ve araştırma grubu olarak mısır üreticileri seçilmiştir. Tez çalışması birbiriyle ilişkili üç ayrı kısımdan oluşmaktadır. Birinci kısım tarihsel açıdan Türkiye tarımsal yapısını politika özelinde değerlendirmektedir. Başlıca bulgular olarak Türkiye'nin günümüz tarihsel yapısının uzun bir geçmişe sahip olduğu, fiyat/üretim ilişkisinde fiyat dışı öğelerin önemli olabileceği, piyasaların serbestleştirilmesi durumunda desteklerin bir sosyal araç olarak kullanılmış olabileceği ve destek araçlarının üretim değerini artırmada etkinsizliği belirtilmiştir. İkinci kısım fark ödemesi ile mazot, gübre ve toprak analizi desteğinin işletme düzeyinde üretime etkisini incelemektedir. Çiftçi Kayıt Sistemi verileri ve çeşitli eko",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2018",
+   "url": "https://openalex.org/W3190618794",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mısır Ülkesi Pamuk Üretiminin Gelişme Faktörleri",
+   "text": "ÖzAmaç: Mısır ülkesi pamuk üretimindeki düşüşlerin nedenlerini araştırmak, Mısır pamuğunun yerel ve küresel pazarakatkısını ortaya koymak, Mısır’ın kaliteli pamuğunun nasıl tekrar tarımsal kalkınmanın önemli itici gücü olabileceği ile ilgiligelişme faktörlerini tartışmaktır.Tasarım/Metodoloji/Yaklaşım: Araştırma materyalini Mısır ülkesi Fayyum şehrine bağlı köylerde yaşayan ve pamuktarımı ile uğraşan çiftçilerle yapılan yüz yüze anket görüşmeleri oluşturmaktadır. Parametrelerin hem kendi aralarında hem debağımlı değişken ile aralarındaki ilişkiyi anlayabilmeye fırsat tanıyan multinomial model kullanılan çalışmada farklı modellerkurulmuştur. Pamuk üretimi ile ilgili sorunların araştırıldığı modellerde üretim sorunları bağımlı değişken olarak kabuledilmiştir. Girdi tedariği, doğal faktörler, üretim tekniği ve genel tarım politikaları başarısızlığının bu konuda etkili olupolmadığı araştırıl",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7239519591",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Osmanlı Devleti’nde Denge Siyaseti ve Bu Bağlamda Mısır Meselesi",
+   "text": "Osmanlı Devleti’nin son yüzyılı bir bakıma Şark Meselesi’nin de son aşaması olarak kabul edilebilir. Bu dönemde, Osmanlı Devleti’nin iç meselesi olarak ortaya çıkan birçok sorun kısa süre içerisinde uluslararası bir problem haline dönüşmüştür. Dolayısıyla bu dönemde Osmanlı diplomatları yoğun dış müdahaleleri mümkün olduğunca engellemek uğraşısı içerisinde olmuşlar ve bu amaçla denge politikasına yönelmişlerdir. Denge politikası kısaca; XIX. yüzyılda Osmanlı Devleti’nin Avrupa Devletleri arasındaki çıkar çatışmalarından yararlanarak varlığını devam ettirmeye çalışması olarak açıklanabilir. Devlet uğradığı büyük toprak kayıpları nedeniyle Avrupa devletleriyle zaman zaman ittifaklar kurma yoluna gitmiş bu şekilde ömrünü uzatmaya çalışmıştır. Çalışmada; Osmanlı Devleti’nin uluslararası ilişkilerde uyguladığı denge siyaseti ve bu bağlamda bir iç sorun iken uluslararası bir nitelik kazanan Mı",
+   "outlet": "Iğdır üniversitesi sosyal bilimler dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.54600/igdirsosbilder.1617308",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mısır ve Sudan'ın çözülemeyen problemi Hala'ib Üçgeni",
+   "text": "Azerbaycan'ın Karabağ müdahalesi ve yaklaşık otuz yıldır Ermenistan işgali altındaki topraklarını geri alması benzer bir senaryonun Orta Doğu'da benzer nitelikteki Halayeb bölgesinde de aynı şekilde bir askeri müdahalenin gerçekleşip gerçekleşmeyeceği soru-larını gündeme getirmiştir. Mısır ve Sudan arasında bir asırdan fazla süredir sorun teşkil eden bu bölge hem tarihi arka planı hem de geçmişte yaşanan gelişmeler açısından kendine has özelliklere sahiptir. İngiltere'nin bölgeye gelmesi ardından imzalanan 1899 Condominium Andlaşması ile kıvılcım almış bu sorun 1992 yılında Mısırın bölgeye asker göndermesi ile alevlenmiş ve bu tarihten günümüze kadar da uluslararası huku-kun da dahil olduğu ve hala daha çözülemeyen bir problem haline gelmiştir. Bu sorun her ne kadar dünyadaki diğer devletlerarası sınır sorunlara yapı itibarı ile benzese de kendine has ayırt edici yanları mevcuttur. Bu ça",
+   "outlet": "Ankara Hacı Bayram Veli University - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7240350117",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tâhâ Hüseyin'in \"Kayıp Aşk (el-Hubbu'd-Dâi'u)\" adlı hikâyesinin teknik yönden incelenmesi",
+   "text": "Mısır edebiyatı, Arap dünyasında önemli bir yer tutar ve tarih boyunca birçok ünlü hikayeci yetiştirmiştir. Bu alanda en bilinen isimlerden biri Taha Hüseyin'dir. Taha Hüseyin, özellikle edebiyat ve kültür alanında derin izler bırakmıştır. Modern Mısır edebiyatının öncülerindendir. Taha Hüseyin'in eserleri, sosyal ve kültürel eleştirilerle bezeli, toplumsal meseleleri ele alan anlatımlarla tanınır. Onun edebiyatı, Arap dünyasında toplumsal yapıları sorgulayan ve bireysel özgürlükleri savunan bir duruş sergiler. Eserlerinde insan hakları ve özgürlük gibi temalar sıkça işlenir. Roman ve hikaye gibi alanlarda birçok eser kaleme almıştır. Bu eserlerden biri de \"Kayıp Aşk (el-Hubbu'd- Dai'u)\" adlı hikayedir. Bu çalışmada Mısır hikayeciliğinin modernleşme sürecinde önemli bir mihenk taşı olarak kabul edilen Taha Hüseyin'in \"Kayıp Aşk (el-Hubbu'd- Dai'u)\" adlı hikayesi incelenmiştir. Çalışmamız",
+   "outlet": "Ataturk University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7239491434",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Importancia de los objetivos sociales, ambientales y económicos de los agricultores en la adopción de maíz mejorado en Chiapas, México",
+   "text": "Mientras que las semillas mejoradas pueden aumentar el rendimiento y la productividad de maíz en México, su adopción sigue siendo baja. Si se pretende entender el comportamiento de adopción de innovaciones tecnológicas, es necesario, entender la heterogeneidad de los agricultores teniendo en cuenta no solo sus características socioeconómicas y las de sus explotaciones, sino también sus opiniones, actitudes, preferencias y objetivos. Por ello, en esta investigación se buscó en primer lugar, analizar los objetivos que los agricultores tienen en cuenta a la hora de cultivar maíz en Chiapas a través del proceso analítico jerárquico. En segundo lugar, segmentar a base de sus opiniones, actitudes y aversión al riesgo, utilizando el análisis de conglomerado y observar la heterogeneidad mediante el análisis Tobit. Los datos se recopilaron a través de una muestra de 200 agricultores de maíz en Ch",
+   "outlet": "Revista de la Facultad de Ciencias Agrarias UNCuyo",
+   "date": "2017",
+   "url": "https://openalex.org/W3008742161",
+   "countries": [
+    "ES",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Análisis de la producción de maíz en España",
+   "text": "El presente estudio pretende resumir la situación actual de la producción de maíz en España en relación a la situación Mundial. A día de hoy, los dos principales factores limitantes para el aumento de la superficie cultivada de maíz y el aumento de su rendimiento en España son la disponibilidad de agua y la rentabilidad económica. Por eso este trabajo resume los avances alcanzados hasta la fecha, pero también las mejoras potenciales que permitirían mejorar su rendimiento económico sin aumentar (o incluso disminuyendo) su impacto ambiental. Y estas técnicas se basan en la mejora de la eficiencia de uso de los insumos agrícolas empleados (fertilizantes, gasoil, fitosanitarios,…) así como por la eficiencia en el uso del agua. Por eso, los agricultores que deseen seguir cultivando maíz en España, además de ser capaces de mejorar su rendimiento y reducir el impacto ambiental, deberán, sobre t",
+   "outlet": "ACI Avances en Ciencias e Ingenierías",
+   "date": "2022",
+   "url": "https://doi.org/10.18272/aci.v14i1.2468",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación de crecimiento fúngico y capacidad de producir micotoxinas de mohos aislados de maíz",
+   "text": "Como es sabido, el cultivo del maíz está muy difundido por todo el mundo especialmente en EEUU y Europa donde ocupa una posición muy elevada. Por consiguiente, debido a su alta producción podemos encontrar una gran variedad del mismo encontrándonos el maíz duro, el dulce, el reventador, el dentado, el harinoso, el ceroso, el opaco con proteínas de calidad y el maíz Baby. Por otra parte, de su procesado (molienda seca y/o húmeda) se obtienen diferentes productos como forraje para alimentación animal y sémola, pan de maíz (arepa), bebidas fermentadas, salsas, mazorca verde (asadas, tostadas, granos enteros y conservas), etc. Como se ha dicho anteriormente, en la producción de este cereal, EEUU es el principal productor, siendo la Unión Europea el cuarto productor con 59,5 Mt en la que España ocuparía la cuarta posición delante de Reino Unido y Rumania. De esta forma, las explotaciones en E",
+   "outlet": "Institutional Repository University of Extremadura (University of Extremadura)",
+   "date": "2018",
+   "url": "https://openalex.org/W2905749097",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estudio y caracterización funcional de efectores implicados en la interacción Colletotrichum graminicola-maíz",
+   "text": "[ES] Colletotrichum graminicola es el agente causal de la antracnosis del maíz, una de las enfermedades más devastadoras a nivel mundial que sufre este cultivo de enorme interés agroalimentario. Este hongo ascomiceto es un patógeno que desarrolla un estilo de vida hemibiotrofo. Su ciclo de infección comienza colonizando tejidos vivos de la planta y estableciendo una asociación en la cual forma hifas biotróficas. Posteriormente, estas hifas cambian a un estilo de vida necrotrófico, caracterizado por el colapso de la célula huésped y la aparición de los síntomas de la antracnosis. Durante todo este proceso de infección, el hongo secreta cientos de proteínas efectoras que se encargan de modular o suprimir las respuestas defensivas del huésped. La producción y liberación de estos efectores (que pueden localizarse en el espacio intercelular o en el interior de la célula vegetal) se encuentra ",
+   "outlet": "Gredos (University of Salamanca)",
+   "date": "2016",
+   "url": "https://doi.org/10.14201/gredos.133023",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estudio del régimen hídrico del suelo bajo distintos sistemas de laboreo en maíz. Finca Zamadueñas, Valladolid",
+   "text": "Se han estudiado los efectos del sistema de laboreo en la dinámica del agua en el perfil del suelo, mostrando así las ventajas de los sistemas conservacionistas sobre la capacidad de almacenamiento de agua en el suelo evitando el estrés hídrico y la pérdida de agua de riego y nutrientes por lixiviación",
+   "outlet": "University of Valladolid Documentary Repository (University of Valladolid)",
+   "date": "2015",
+   "url": "https://openalex.org/W1415149520",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Caracterización fisiológica de tres razas de maíz peruano cultivadas con altos contenidos de boro",
+   "text": "El boro (B) es un nutriente esencial para un adecuado desarrollo de las plantas. En regiones áridas o semiáridas es frecuente encontrar suelos con elevado contenido de B. Este exceso de B desencadena problemas importantes de toxicidad en las plantas, que conducen a una reducción de su crecimiento y a una disminución de la fotosíntesis, entre otros efectos. El maíz es uno de los cultivos de mayor importancia en Perú. Muchas de las tierras de cultivo del sur del Perú presentan contenidos elevados de B. La selección de razas que sean tolerantes a estas condiciones es fundamental para obtener mejores rendimientos en las cosechas. El objetivo de este trabajo fue caracterizar la tolerancia al exceso de B de las razas de maíz Pachía, Lipe-Coruca y Sama, originarias de la región de Tacna (Perú). Para ello, se cultivaron estas razas de maíz en macetas con tierras con alto contenido de B (214 ppm)",
+   "outlet": "CIENCIA & DESARROLLO",
+   "date": "2020",
+   "url": "https://doi.org/10.33326/26176033.2020.26.930",
+   "countries": [
+    "ES",
+    "PE"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación agronómica, morfológica y aptitud harinera de variedades tradicionales de maíz (Zea mays L.)",
+   "text": "El maíz (Zea mays L.), conocido como millo en Canarias, ha sido uno de los cereales más importantes en la historia, tanto por sus usos como por su cultura. La pérdida de biodiversidad que ha experimentado con el paso del tiempo, se ha producido por el desplazamiento de las variedades locales en favor de variedades comerciales que presentan comportamientos agronómicos y morfológicos más uniformes, que junto con la facilidad que presenta para su cruzamiento genético al ser de polinización alógama, conducen a una erosión genética del material vegetal que debe ser evitada. En el presente trabajo se evalúan las características agronómicas y morfológicas de 16 variedades tradicionales de millo (4 canarias, 4 vascas, 4 gallegas y 4 aragonesas) al mismo tiempo que se realiza en otras dos localidades (País Vasco y Galicia) aplicando el mismo protocolo de actuación, los cuales engloban un proyecto",
+   "outlet": "RIULL (Universidad de La Laguna)",
+   "date": "2018",
+   "url": "https://openalex.org/W2915717109",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Análisis económico de alternativas al monocultivo de maíz (Zea mays) en regadíos del Valle del Ebro.",
+   "text": "La Política Agraria Común promueve la diversificación de cultivos por sus beneficios ambientales como el incremento de la biodiversidad, mejora del reciclado de nutrientes y reducción de emisiones, aunque hay poca información sobre el balance económico de estas propuestas. Este trabajo pretende cuantificar la rentabilidad económica de alternativas al monocultivo de maíz: el uso de cubierta vegetal de veza y dos sistemas de doble cultivo: cebada o guisante con maíz de ciclo corto. Para ello, se realiza un análisis de costes e ingresos en cada situación durante 3 años. Los costes de laboreo y energía para el riego suponen entre el 40 y el 50% de los totales, pero no se ven afectados por las alternativas analizadas. Sin embargo, conforme se aumenta la intensificación se incrementan significativamente los costes de fertilizantes, semillas y fitosanitarios. Los ingresos aumentan significativa",
+   "outlet": "Zaguan (Universidad de Zaragoza)",
+   "date": "2026",
+   "url": "https://openalex.org/W7134020848",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Efecto de las micorrizas en fertilización de forma complementaria en el cultivo de maíz (Zea mays)",
+   "text": "This article presents the findings of a research project carried out in the Yaguachi canton, Guayas province, on the reduction of the use of fertilizers and the use of the benefits of microorganisms, as well as their relationship with the absorption of water and essential nutrients in plants and increasing its production. The general objective is to measure the effect of the different levels of mycorrhizae for the improvement of the management of the maize crop (Zea mays), of the hybrid variety Trueno NB7443, in which a completely randomized block design with 4 treatments was used. and 6 repetitions resulting in 24 experimental units where different doses are applied. The Tukey test was used at 5% probability of error to determine different significances in the agronomic behavior of the variety. Four treatments were used: T1 with the 50g dose of Quinta Aura mycorrhizae and 50g of NITROK ",
+   "outlet": "SATHIRI",
+   "date": "2023",
+   "url": "https://doi.org/10.32645/13906925.1219",
+   "countries": [
+    "EC",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Análisis De La Problemática Y Enfoque Entorno A La Elaboración De Envases Biodegradables A Partir De Subproductos Del Maíz",
+   "text": "El plástico se ha convertido en un material muy demandado en la actualidad por sus características físico-químicas, lo cual permite ser muy aplicable en diferentes productos para diversos usos. Sin embargo, su producción masiva y mala gestión de residuos provocan un grave problema medioambiental de difícil solución, National Geographic, registró una producción mundial de 407 millones de toneladas de plástico hasta el 2015, los cuales tardan más de 1000 años en degradarse, debido a que se producen a partir del procesamiento de combustibles fósiles. Por tal razón, se busca la no dependencia de dicho plástico empleando nuevas alternativas como los plásticos biodegradables, los cuales presentan alta degradabilidad ante los compuestos orgánicos presentes en el medio ambiente. El almidón es una de las principales materias primas consideradas para tal ﬁn, debido a sus características beneficiar",
+   "outlet": "Ingeniería e innovación",
+   "date": "2021",
+   "url": "https://doi.org/10.21897/23460466.2329",
+   "countries": [
+    "AR",
+    "CO",
+    "EC",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Maíz, territorialidad y autonomía campesino-indígena desde una perspectiva de derechos humanos en el contexto mexicano",
+   "text": "La presente investigación trata sobre el complejo compuesto por maíz-territorio-autonomía-derechos humanos dentro del contexto mexicano. Se analizará la vinculación compleja que existe entre las demandas de territorio/autonomía indígena con el maíz, y su importancia esencial para la creación de condiciones de vida digna, no solo por su importancia en el ámbito alimentario mexicano, sino también dada su profunda significación cultural. Se realizará la investigación desde una perspectiva crítica del modelo de desarrollo dominante, y desde un enfoque de efectivización de los llamados derechos Sociales, Económicos y Culturales de los pueblos indios y campesinos. Además trata sobre la vinculación entre el deterioro socio/cultural y ambiental como consecuencia de la implantación políticas económicas neoliberales en México, particularmente aquellas que tienen que ver con la tenencia de la tierr",
+   "outlet": "RIO (Universidad Pablo de Olavide)",
+   "date": "2016",
+   "url": "https://openalex.org/W2558362313",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Detección de especies potencialmente toxígenas de Aspergillus y Fusarium en maíz y avena. Diseño de nuevas estrategias sostenibles para su control",
+   "text": "Los cultivos de cereal están frecuentemente contaminados por diversas especies de hongos filamentosos, siendo los géneros Fusarium y Aspergillus los más importantes por albergar las principales especies productoras de micotoxinas. La presencia de dichas especies en los granos supone un grave problema debido a que los cereales son una fuente básica de la alimentación tanto humana como animal. Si las condiciones de almacenamiento no son las adecuadas, los hongos presentes en los cereales pueden producir micotoxinas, generando una amenaza para la seguridad alimentaria, ocasionando efectos adversos en la salud de los seres humanos y animales y graves pérdidas económicas para el sector agrícola. Dado el riesgo que presentan las micotoxinas, la Unión Europea ha establecido unos contenidos máximos permitidos de las mismas en los cereales y sus productos derivados. A su vez el Codex alimentarius",
+   "outlet": "Docta Complutense (Universidad Complutense de Madrid)",
+   "date": "2021",
+   "url": "https://openalex.org/W3160740569",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Cereal yield gaps across Europe",
+   "text": "Europe accounts for around 20% of the global cereal production and is a net exporter of ca. 15% of that production. Increasing global demand for cereals justifies questions as to where and by how much Europe’s production can be increased to meet future global market demands, and how much additional nitrogen (N) crops would require. The latter is important as environmental concern and legislation are equally important as production aims in Europe. Here, we used a country-by-country, bottom-up approach to establish statistical estimates of actual grain yield, and compare these to modelled estimates of potential yields for either irrigated or rainfed conditions. In this way, we identified the yield gaps and the opportunities for increased cereal production for wheat, barley and maize, which represent 90% of the cereals grown in Europe. The combined mean annual yield gap of wheat, barley, ma",
+   "outlet": "European Journal of Agronomy",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.eja.2018.09.003",
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "BY",
+    "CH",
+    "CZ",
+    "DE",
+    "DK",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "NL",
+    "NO",
+    "PL",
+    "RO",
+    "SE",
+    "SK",
+    "UA",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "How does inter-annual variability of attainable yield affect the magnitude of yield gaps for wheat and maize? An analysis at ten sites",
+   "text": "",
+   "outlet": "Agricultural Systems",
+   "date": "2017",
+   "url": "https://doi.org/10.1016/j.agsy.2017.03.012",
+   "countries": [
+    "CN",
+    "DE",
+    "ES",
+    "FI",
+    "GB",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A systems approach to closing yield gaps in wheat, maize, and rice in China: Meta-analysis, machine learning, and spatial optimization",
+   "text": "",
+   "outlet": "Agricultural Systems",
+   "date": "2026",
+   "url": "https://doi.org/10.1016/j.agsy.2026.104780",
+   "countries": [
+    "CN",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Combating Dual Challenges in Maize Under High Planting Density: Stem Lodging and Kernel Abortion",
+   "text": "High plant density is considered a proficient approach to increase maize production in countries with limited agricultural land; however, this creates a high risk of stem lodging and kernel abortion by reducing the ratio of biomass to the development of the stem and ear. Stem lodging and kernel abortion are major constraints in maize yield production for high plant density cropping; therefore, it is very important to overcome stem lodging and kernel abortion in maize. In this review, we discuss various morphophysiological and genetic characteristics of maize that may reduce the risk of stem lodging and kernel abortion, with a focus on carbohydrate metabolism and partitioning in maize. These characteristics illustrate a strong relationship between stem lodging resistance and kernel abortion. Previous studies have focused on targeting lignin and cellulose accumulation to improve lodging re",
+   "outlet": "Frontiers in Plant Science",
+   "date": "2021",
+   "url": "https://doi.org/10.3389/fpls.2021.699085",
+   "countries": [
+    "AU",
+    "CN",
+    "PK",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Can N management affect the magnitude of yield loss due to heat waves in wheat and maize?",
+   "text": "",
+   "outlet": "Current Opinion in Plant Biology",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.pbi.2018.07.009",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Modern Approaches for the Genetic Improvement of Rice, Wheat and Maize for Abiotic Constraints-Related Traits: A Comparative Overview",
+   "text": "After a basic description of the different sets of genetic tools and genomic approaches most relevant for modern crop breeding (e. g., QTL mapping, GWAS and genomic selection; transcriptomics, qPCR and RNA-seq; transgenesis and gene editing), this review paper describes their history and the main achievements in rice, wheat and maize research, with a further focus on crop traits related to the improvement of plant responses to face major abiotic constrains, including nutritional limitations, drought and heat tolerance, and nitrogen-use efficiency (NUE). Remarkable differences have been evidenced regarding the timing and degree of development of some genetic approaches among these major crops. The underlying reasons related to their distinct genome complexity, are also considered. Based on bibliographic records, drought tolerance and related topics (i.e., water-use efficiency) are by far ",
+   "outlet": "Agronomy",
+   "date": "2021",
+   "url": "https://doi.org/10.3390/agronomy11020376",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Yield and economic losses in maize caused by ambient ozone in the North China Plain (2014–2017)",
+   "text": "",
+   "outlet": "The Science of The Total Environment",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.scitotenv.2020.137958",
+   "countries": [
+    "CN",
+    "ES",
+    "HK"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Monitoring Insect Resistance to Bt Maize in the European Union: Update, Challenges, and Future Prospects",
+   "text": "Transgenic maize producing the Cry1Ab toxin of Bacillus thuringiensis (Bt maize) was approved for cultivation in the European Union (EU) in 1998 to control the corn borers Sesamia nonagrioides (Lefèbvre) and Ostrinia nubilalis (Hübner). In the EU since then, Cry1Ab is the only Bt toxin produced by Bt maize and Spain is the only country where Bt maize has been planted every year. In 2021, about 100,000 hectares of Bt maize producing Cry1Ab were cultivated in the EU, with Spain accounting for 96% and Portugal 4% of this area. In both countries, Bt maize represented less than 25% of all maize planted in 2021, with a maximum regional adoption of 64% Bt maize in northeastern Spain. Insect resistance management based on the high-dose/refuge strategy has been implemented in the EU since 1998. This has been accompanied by monitoring to enable early detection of resistance. The monitoring data fr",
+   "outlet": "Journal of Economic Entomology",
+   "date": "2023",
+   "url": "https://doi.org/10.1093/jee/toac154",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Influence of Maturation Time on Organic Matter Loss and Quality of Maize Stubble Compost",
+   "text": "Stubble management is one of the major challenges in maize cultivation, which has seen a surge in recent years. Using maize straw exclusively for composting is problematic due to its elevated C/N ratio and significant lignin content, both of which decelerate the composting process. Ripe farm manure, molasses, and urea fertilizer were added to finely ground maize straw to accelerate composting. Compost samples were collected on the 15th, 30th, 45th, and 60th days for analyses of parameters such as organic carbon, total nitrogen (TN), C/N ratio, ammonium and nitrate nitrogen, pH, EC, organic matter (OM), OM loss (OML), and macro and microelements. The C/N ratio of the compost mixture, which began at a 30:1 ratio, reduced to 27.99, 22.88, 16.85, and 12.89 on the 15th, 30th, 45th, and 60th days of composting, respectively. Concurrently, the TN content in the compost mixture rose from 1.29% o",
+   "outlet": "Compost Science & Utilization",
+   "date": "2022",
+   "url": "https://doi.org/10.1080/1065657x.2023.2287639",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Yield Losses of Maize (Zea Mays Subspp.) Due to Teosinte in Northeastern Spain",
+   "text": "A new grass weed was reported in 2014 in Spain invading irrigated maize fields, some decades after its appearance in France. In both cases genetic analysis confirmed the relationship with the annual teosinte Zea mays ssp. mexicana but revealed also admixture from maize. No herbicide control of this weed is possible in maize fields due to the crop-weed similarity. Visual observations suggest a high competitive ability of teosinte, although no other experimental data is available. In this research, the effect of teosinte on maize yield at five different densities was studied for three years (2016–18) in on-farm field trials growing maize on an infested plot in northeastern Spain (Huesca, Spain). The most notable results are that a) maximum teosinte density at maize harvest was 15 to 20 plants m −2 ; higher initial density diminished naturally and b) a decreasing linear relationship of yiel",
+   "outlet": "Journal of Plant Diseases and Protection",
+   "date": "2026",
+   "url": "https://doi.org/10.1007/s10343-026-01423-w",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Challenges in Maize Root Phenotyping: Preprocessing Limits and Class Imbalance in Deep Learning",
+   "text": "Doubled Haploid (DH) technology significantly accelerates the development of homozygous lines in maize breeding; however, its scalability is constrained by the reliable discrimination of haploid and diploid individuals. The widely used R1-nj anthocyanin marker at the seed stage is susceptible to genetic suppression and environmental variability, leading to high misclassification rates. This limitation has driven a shift toward seedling root morphology as a more robust phenotypic marker, yet it introduces major challenges, including complex image noise and severe class imbalance. In this study, we systematically evaluate the limitations of standard computer vision pipelines and baseline deep learning models for root-based classification. Automated background removal methods (HSV, Rembg) are shown to misinterpret fine root hairs as noise, resulting in significant morphological data loss. A",
+   "outlet": "The European Journal of Research and Development",
+   "date": "2026",
+   "url": "https://doi.org/10.56038/ejrnd2026890477",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Bottlenecks in carotenoid biosynthesis and accumulation in rice endosperm are influenced by the precursor–product balance",
+   "text": "The profile of secondary metabolites in plants reflects the balance of biosynthesis, degradation and storage, including the availability of precursors and products that affect the metabolic equilibrium. We investigated the impact of the precursor-product balance on the carotenoid pathway in the endosperm of intact rice plants because this tissue does not normally accumulate carotenoids, allowing us to control each component of the pathway. We generated transgenic plants expressing the maize phytoene synthase gene (ZmPSY1) and the bacterial phytoene desaturase gene (PaCRTI), which are sufficient to produce β-carotene in the presence of endogenous lycopene β-cyclase. We combined this mini-pathway with the Arabidopsis thaliana genes AtDXS (encoding 1-deoxy-D-xylulose 5-phosphate synthase, which supplies metabolic precursors) or AtOR (the ORANGE gene, which promotes the formation of a metabo",
+   "outlet": "Plant Biotechnology Journal",
+   "date": "2015",
+   "url": "https://doi.org/10.1111/pbi.12373",
+   "countries": [
+    "DE",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Maize yields have stagnated in sub‐Sahara Africa: a possible transgenic solution to weed, pathogen and insect constraints",
+   "text": "Despite major breeding efforts by various national and international agencies, yields for the ~40 million hectares of maize, the major food crop in sub-Saharan Africa, have stagnated at <2 tons/ha/year for the past decade, one-third the global average. Breeders have succeeded in breeding increased yield with a modicum of tolerance to some single-weed or pathogen stresses. There has been minimal adoption of these varieties because introgressing polygenic yield and tolerance traits into locally adapted material is very challenging. Multiple traits to deal with pests (weeds, pathogens, and insects) are needed for farmer acceptance, because African fields typically encounter multiple pest constraints. Also, maize has no inherent resistance to some of these pest constraints, rendering them intractable to traditional breeding. The proposed solution is to simultaneously engineer multiple traits",
+   "outlet": "Pest Management Science",
+   "date": "2024",
+   "url": "https://doi.org/10.1002/ps.8224",
+   "countries": [
+    "ES",
+    "IL",
+    "KE"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Assessing the impact of crop diversification on nitrate leaching losses in irrigated maize under Mediterranean conditions",
+   "text": "Including leguminous cover crops or double cropping in intensive maize-based systems under irrigated Mediterranean conditions are strategies with potential to increase yields and reduce nitrate leaching, but their interaction with specific crop management and soil conditions needs to be ascertained. Four maize-based systems were assessed in 24 lysimeters filled with two soils common in the region differing mostly in depth: deep (0–1.20 m depth, 243 mm maximum available water) and shallow (0–0.50 m depth, 78 mm maximum available water). The systems tested were: a long-season maize with winter fallow (F-LSM), the reference system, or after a legume cover crop (CC-LSM), and a short-season maize after barley (B-SSM) or after pea (P-SSM). Irrigation was scheduled according to crops water needs resulting in annual average of 701 mm (F-LSM), 717 mm (CC-LSM), 821 mm (B-SSM) and 826 mm (P-SSM). D",
+   "outlet": "Agricultural Water Management",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/j.agwat.2025.110026",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Examining Crop Yield Losses in Iğdır Plain Irrigation Systems in Türkiye Amidst Water Constraints",
+   "text": "Water stands as a crucial component of agricultural production. This study aims to propose water efficiency measures in agriculture as an essential element for climate change adaptation. In this study, yield losses in staple crops in agricultural regions are analyzed by using the most suitable methodologies, particularly in agriculture-reliant developing nations. Furthermore, this study seeks to determine the financial consequences of such losses. The methodology applied for this purpose was implemented in Türkiye’s Iğdır Plain, selected as the study site. As the first step, the yields of the first three most cultivated products in each product group were assessed under normal climatic conditions in terms of their crop water requirements and irrigation water requirements. Subsequently, the irrigation water supply was reduced by 10%, and the resulting yield losses were calculated per hect",
+   "outlet": "Sustainability",
+   "date": "2024",
+   "url": "https://doi.org/10.3390/su16145859",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S34",
+    "S36",
+    "S41",
+    "S42",
+    "S43",
+    "S44"
+   ],
+   "tr": {
+    "title": "İspanya'da aşırı sıcak, kuraklık ve kırmızı örümcek (araña roja) salgını",
+    "statement": "Aragón, Huesca ve Lleida bölgelerinde aşırı sıcak dalgaları ve kuraklıkla birleşen kırmızı örümcek (araña roja) istilası mısır tarlalarında ciddi verim kaybına yol açmaktadır. Lleida'da hasat 15 gün öne çekilmek zorunda kalınmış, üreticiler karlılık eşiğinin altına düşmüştür.",
+    "existing": "Çiftçiler kırmızı örümcek zararlısına karşı ilaçlama izinleri ve kimyasal mücadele talep etmektedir.",
+    "shortcoming": "Aşırı sıcaklar zararlının popülasyonunu ve yayılım hızını aşırı artırmakta, mevcut mücadele olanakları yetersiz kalmaktadır.",
+    "doubt": "",
+    "impact": "Aragón genelinde rekoltede %30 ila %40 düşüş, 200.000 tonluk kayıp ve 2026 yılında 40 milyon avro ekonomik zarar bildirilmiştir."
+   },
+   "en": {
+    "title": "Extreme heat, drought, and red spider mite outbreaks in Spain",
+    "statement": "In Aragón, Huesca, and Lleida, red spider mite (araña roja) infestations combined with severe heatwaves and drought have devastated maize yields. In Lleida, harvest was forced forward by 15 days with disastrous yields, pushing farm operations below profitability thresholds.",
+    "existing": "Farmers have requested urgent authorization and treatments against red spider mite pests.",
+    "shortcoming": "Extreme temperatures accelerate pest reproduction beyond the efficacy of standard control options.",
+    "doubt": "",
+    "impact": "Reported harvest losses of 30% to 40% in Aragón, representing a 200,000-tonne reduction and a 40 million euro economic loss in 2026."
+   },
+   "strength": "medium",
+   "id": "c35-P1"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "federation"
+   ],
+   "sources": [
+    "S35",
+    "S38"
+   ],
+   "tr": {
+    "title": "İspanya'da mısır fiyatlarının çökmesi ve üretim maliyetlerinin karşılanamaması",
+    "statement": "Kuraklıkla geçen sezonda mısır alım fiyatlarının sert düşüş göstermesi nedeniyle üreticiler maliyetlerini karşılayamayarak zararına satış yapmaktadır. León bölgesinde çiftçi sendikası (Ucale-COAG), bölgesel yönetimin hektar başına üretim maliyetlerini yaklaşık 800 avro daha düşük göstererek gerçek tabloyu gizlediğini belirtmektedir.",
+    "existing": "Resmi maliyet hesaplama ve izleme modelleri.",
+    "shortcoming": "Maliyet hesaplamaları sahadaki gerçek harcamaların yaklaşık 800 avro/ha altında kalarak üreticinin zararını maskelemektedir.",
+    "doubt": "",
+    "impact": "Çiftçiler üretim masraflarını karşılayamamakta, León'da resmi hesaplamalar maliyeti hektar başına yaklaşık 800 avro eksik hesaplamaktadır."
+   },
+   "en": {
+    "title": "Maize price collapse and unrecovered production costs in Spain",
+    "statement": "Plunging grain prices during a drought-impacted season have forced maize farmers to sell at a loss without covering production expenses. In León, farmer union Ucale-COAG accuses regional authorities of underestimating production costs by nearly 800 euros per hectare.",
+    "existing": "Official institutional cost calculation and monitoring frameworks.",
+    "shortcoming": "Official cost estimates fail to reflect real expenses by nearly 800 euros/ha, masking producer financial deficits.",
+    "doubt": "",
+    "impact": "Growers are unable to cover field expenses, while official indices underestimate production costs by around 800 euros/ha."
+   },
+   "strength": "medium",
+   "id": "c35-P2"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "researcher"
+   ],
+   "sources": [
+    "S52",
+    "S56"
+   ],
+   "tr": {
+    "title": "Mısır üretiminde yabancı ot rekabeti ve aşırı herbisit kullanımı",
+    "statement": "Türkiye mısır alanlarında yabancı otlar verim ve kaliteyi ciddi şekilde düşürmektedir. Tokat'ta domuz pıtrağı (Xanthium strumarium L.) önemli verim kayıplarına yol açmakta ve aşırı herbisit kullanımına neden olmaktadır; Diyarbakır'da ise sulama olanaklarının artmasıyla genişleyen mısır ekiminde çiftçilerin en önemli sorunlarının başında yabancı otlar ve böceklerle zirai mücadele yetersizliği gelmektedir.",
+    "existing": "Yoğun kimyasal herbisit uygulamaları ve entegre yabancı ot mücadelesi eşik belirleme çalışmaları.",
+    "shortcoming": "Üreticilerin eğitim düzeyinin orta seviyede olması ve ekonomik zarar eşiğini gözetmeden herbisit uygulaması yapılması.",
+    "doubt": "",
+    "impact": "Tokat ve Diyarbakır'da tane mısır parsellerinde verim ve kalite kaybı ile gereksiz herbisit maliyeti."
+   },
+   "en": {
+    "title": "Weed competition and excessive herbicide reliance in Turkish maize fields",
+    "statement": "Weeds cause severe yield and quality losses across Turkish maize production. In Tokat, common cocklebur (Xanthium strumarium L.) inflicts heavy yield damage leading to excessive chemical herbicide use; in Diyarbakır, expanding irrigation has multiplied weed and pest infestations among farmers facing knowledge barriers.",
+    "existing": "Routine chemical herbicide spraying and research into integrated pest management economic thresholds.",
+    "shortcoming": "Moderate farmer training levels lead to herbicide overuse without adhering to precise economic damage thresholds.",
+    "doubt": "",
+    "impact": "Measurable yield and grain quality reductions in Tokat and Diyarbakır alongside elevated chemical input costs."
+   },
+   "strength": "medium",
+   "id": "c35-P3"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "media"
+   ],
+   "sources": [
+    "S12",
+    "S27"
+   ],
+   "tr": {
+    "title": "Hasat döneminde fırtına ve şiddetli yağış kaynaklı tarla su baskınları ve yatma",
+    "statement": "Türkiye'de hasat döneminde meydana gelen fırtına ve ani sağanak yağışlar mısır tarlalarında ürün yatmasına ve su baskınlarına neden olarak ürünü biçerdövere girilemez hale getirmektedir. Mersin'de meydana gelen fırtına mısır tarlalarına zarar verirken, Diyarbakır'da sağanak sonrası mısır tarlaları su altında kalmıştır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Mersin'de tek bir fırtına olayında 3 bin dönüm mısır alanı doğrudan zarar görmüştür."
+   },
+   "en": {
+    "title": "Storm lodging and field flooding during harvest period in Turkey",
+    "statement": "Severe windstorms and torrential rains during the maturity and harvesting windows trigger crop lodging and extensive waterlogging in Turkish maize fields, hindering combine harvester operations. Severe storms in Mersin damaged fields, while heavy downpours submerged unharvested maize in Diyarbakır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "3,000 decares (dönüm) of maize were damaged in a single storm event in Mersin."
+   },
+   "strength": "medium",
+   "id": "c35-P4"
+  },
+  {
+   "category": "pest_disease",
+   "machine": true,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S85"
+   ],
+   "tr": {
+    "title": "Kuzeydoğu İspanya'da teosinte yabancı otunun kimyasal yolla kontrol edilememesi",
+    "statement": "Kuzeydoğu İspanya'daki (Huesca) sulu mısır tarlalarında yabani akraba teosinte (Zea mays ssp. mexicana) istilası görülmektedir. Teosinte ile kültür mısırı arasındaki genetik benzerlik ve melezlenme nedeniyle mısır parsellerinde seçici herbisit ile kimyasal mücadele yapılamamaktadır.",
+    "existing": "Görsel gözlem ve saha çalışmaları yürütülmektedir.",
+    "shortcoming": "Mısır ile teosinte bitkisinin biyolojik benzerliği selektif herbisit kullanımını imkansız kılmaktadır.",
+    "doubt": "",
+    "impact": "Hasat döneminde teosinte yoğunluğu metrekarede 15 ila 20 bitkiye ulaşmakta ve mısır veriminde doğrusal kayba yol açmaktadır."
+   },
+   "en": {
+    "title": "Inability to chemically control invasive teosinte weed in northeastern Spain",
+    "statement": "In irrigated maize fields in northeastern Spain (Huesca), the invasive grass weed teosinte (Zea mays ssp. mexicana) competes strongly with crops. Because of botanical similarity and admixture between maize and teosinte, no selective herbicide control is possible in maize stands.",
+    "existing": "Visual monitoring and on-farm density trials.",
+    "shortcoming": "Close biological kinship between crop and weed prevents the application of selective chemical weed controls.",
+    "doubt": "",
+    "impact": "Maximum teosinte density reaches 15 to 20 plants/m² at harvest, causing a direct linear decline in grain yield."
+   },
+   "strength": "weak",
+   "id": "c35-P5"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "ES",
+    "EU"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S83"
+   ],
+   "tr": {
+    "title": "AB ve İspanya'da Bt mısırda tek toksine (Cry1Ab) dayalı direnç riski",
+    "statement": "Avrupa Birliği'nde mısır koçankurtları (Sesamia nonagrioides ve Ostrinia nubilalis) ile mücadelede 1998'den bu yana yalnızca tek bir toksin üreten (Cry1Ab) Bt mısır onaylanmıştır. AB'deki yaklaşık 100.000 hektarlık Bt mısır alanının %96'sı İspanya'da bulunmaktadır ve kuzeydoğu İspanya'da benimsenme oranı %64'e ulaşmaktadır; bu durum zararlıların tek toksine karşı direnç geliştirmesi riskini ve izleme baskısını artırmaktadır.",
+    "existing": "Yüksek doz/sığınak (refuge) stratejisi ve erken tespit için direnç izleme programları uygulanmaktadır.",
+    "shortcoming": "AB'de 1998'den beri onaylı tek transgenik toksinin Cry1Ab olması çeşitlilik eksikliği yaratmaktadır.",
+    "doubt": "",
+    "impact": "AB'deki Bt mısır alanının %96'sı (yaklaşık 100.000 ha'lık alanın çoğunluğu) İspanya'da yer almakta, bölgesel benimsenme %64'e çıkmaktadır."
+   },
+   "en": {
+    "title": "Insect resistance risk due to reliance on single Cry1Ab toxin in EU/Spain Bt maize",
+    "statement": "In the European Union, Cry1Ab has remained the sole approved Bt toxin since 1998 to manage Sesamia nonagrioides and Ostrinia nubilalis borers. Spain accounts for 96% of the roughly 100,000 hectares of Bt maize in the EU, with local adoption reaching 64% in northeastern Spain, heightening resistance selection pressure.",
+    "existing": "High-dose/refuge management strategy and systematic resistance monitoring programmes.",
+    "shortcoming": "Absence of alternative Bt toxins in the EU regulatory pipeline restricts diversification away from Cry1Ab.",
+    "doubt": "",
+    "impact": "Spain encompasses 96% of the EU's 100,000 ha Bt maize area, with regional adoption exceeding 64%."
+   },
+   "strength": "weak",
+   "id": "c35-P6"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S51"
+   ],
+   "tr": {
+    "title": "LPG yakıtlı yatay mısır kurutma tesislerinde enerji verimsizliği ve maliyet artışı",
+    "statement": "Tane mısır kurutmada kullanılan LPG yakıtlı yatay kurutma tesislerinde kurutma havası giriş sıcaklığının yükseltilmesi (85°C, 90°C ve 95°C denemelerinde) sistemin enerji verimliliğini düşürmekte, yakıt sarfiyatını ve birim kurutma maliyetini önemli ölçüde artırmaktadır.",
+    "existing": "Sabit hava debisiyle yüksek sıcaklıklı (85°C-95°C) kurutma havası beslemesi.",
+    "shortcoming": "Giriş sıcaklığı arttıkça enerji verimliliği düşmekte, birim mısır kurutma başına yakıt tüketimi ve işletme giderleri tırmanmaktadır.",
+    "doubt": "",
+    "impact": "Yüksek giriş havası sıcaklığı doğrudan LPG sarfiyatını ve kurutma birim maliyetlerini artırmaktadır."
+   },
+   "en": {
+    "title": "Energy inefficiency and escalating unit costs in LPG-fueled horizontal maize drying plants",
+    "statement": "In industrial horizontal maize grain drying facilities using LPG, increasing the drying inlet air temperature (tested at 85°C, 90°C, and 95°C) degrades thermal efficiency while significantly raising fuel consumption and per-unit drying costs.",
+    "existing": "Operating horizontal dryers with high-temperature air streams (85°C-95°C) at constant airflow.",
+    "shortcoming": "Higher inlet air temperatures lead to lower thermal efficiency and escalate LPG fuel consumption and drying expenses.",
+    "doubt": "",
+    "impact": "Direct increases in fuel consumption and unit operational drying expenses for harvested maize grain."
+   },
+   "strength": "weak",
+   "id": "c35-P7"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "Paketteki pek çok haber metni tarımsal mısır bitkisi yerine Mısır Arap Cumhuriyeti (ülke) ile ilgili siyasi/sosyal haberlerden oluşmaktadır; Türkiye mısır mekanizasyon parkının aşınması veya tane nemi kayıplarına ilişkin ayrıntılı saha verisi kısıtlıdır.",
+  "en": "Many package items refer to the country of Egypt rather than the maize crop; granular field data regarding harvest machinery wear and grain moisture drying logistics in Turkey remains limited."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

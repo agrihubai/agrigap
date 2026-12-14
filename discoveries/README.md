@@ -7,6 +7,9 @@ Durum kararı: **A** çözüm var ve yaygın · **B** çözüm başka yerde var 
 
 | Tarih | Rapor | Ürün | Bölge | Durum | Olgunluk | Tür |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | [Trabzon hurması: Stok & lojistik işinde makine & donanım: dünyada yalnızca 3 yayın; aynı gruptaki ürünlerde bu iş için ortanca 30 yayın](2026-12-14-trg-070-trabzon-hurmasi.md) | Trabzon hurması | TR+EU | D | insufficient_evidence | Otomatik tarama |
+| 2026-12-14 | [Elma: Maliyet, kayıt & sertifikasyon işinde yazılım & yapay zekâ: dünyada 181 yayın var, TR kaynaklı yayın yok](2026-12-14-trg-035-elma.md) | Elma | TR | B | field_reported | Otomatik tarama |
+| 2026-12-14 | [Böcek frass'ı: Böcek çiftliği: yem/substrat kontaminasyonu, frass gübresi ve mevzuat boşluğu](2026-12-14-trg-034-bocek-frass-i.md) | Böcek frass'ı | TR+EU | A | no_field_proven | Otomatik tarama |
 | 2026-12-11 | [İncir: Stok & lojistik işinde makine & donanım: dünyada yalnızca 3 yayın; aynı gruptaki ürünlerde bu iş için ortanca 30 yayın](2026-12-11-trg-067-incir.md) | İncir | TR+EU | D | insufficient_evidence | Otomatik tarama |
 | 2026-12-11 | [Biochar: Kireçli ve tuzlu topraklarda biochar: su tutma, gözeneklilik ve inokulant taşıyıcı](2026-12-11-trg-033-biochar.md) | Biochar | TR+EU | C | field_reported | Otomatik tarama |
 | 2026-12-11 | [Gübreleme ürünleri: AB 2019/1009 uygunluk değerlendirmesi ve biyostimülan etkinlik denemesi yükü (küçük üretici)](2026-12-11-trg-032-gubreleme-urunleri.md) | Gübreleme ürünleri | TR+EU | C | no_validated | Otomatik tarama |

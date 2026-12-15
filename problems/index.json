@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T01:59:49+00:00",
+ "generated": "2026-12-15T05:55:21+00:00",
  "order": [
   "c40",
   "c43",
@@ -52,6 +52,19 @@
  ],
  "crops": [
   {
+   "crop": "c02",
+   "tr": "Hıyar",
+   "en": "Cucumber",
+   "date": "2026-12-15",
+   "status": "ok",
+   "problems": 7,
+   "rejected": 1,
+   "machine": 0,
+   "news": 45,
+   "papers": 45,
+   "model": "gemini-3.8-flash"
+  },
+  {
    "crop": "c14",
    "tr": "Patates",
    "en": "Potato",
@@ -89,6 +102,19 @@
    "news": 45,
    "papers": 45,
    "model": "gemini-3.8-flash"
+  },
+  {
+   "crop": "c19",
+   "tr": "Elma",
+   "en": "Apple",
+   "date": "2026-12-15",
+   "status": "ok",
+   "problems": 7,
+   "rejected": 1,
+   "machine": 1,
+   "news": 45,
+   "papers": 45,
+   "model": "gemini-3.6-flash"
   },
   {
    "crop": "c26",
@@ -203,6 +229,19 @@
    "problems": 5,
    "rejected": 2,
    "machine": 1,
+   "news": 45,
+   "papers": 45,
+   "model": "gemini-3.6-flash"
+  },
+  {
+   "crop": "c44",
+   "tr": "Antep fıstığı",
+   "en": "Pistachio",
+   "date": "2026-12-15",
+   "status": "ok",
+   "problems": 7,
+   "rejected": 1,
+   "machine": 2,
    "news": 45,
    "papers": 45,
    "model": "gemini-3.6-flash"

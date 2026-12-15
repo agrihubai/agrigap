@@ -1,0 +1,1418 @@
+{
+ "crop": "c44",
+ "tr": "Antep fıstığı",
+ "en": "Pistachio",
+ "date": "2026-12-15",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Urfa fıstığı resmi olarak ne zaman \"Antep fıstığı\" oldu?",
+   "text": "",
+   "outlet": "Gazete İpekyol",
+   "date": "2026-12-14",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZSkRLOS1yZVNXS2taTDk5cjhqZDdGeFhNZnd0MUU0MnZPeTlCQTFFMlhyWm5LMFdDSFVQVkpDNi1Pa0FMd19Bb1ZFTGNNeDZUczhJOWEyWEgzN01NMFFaZGNMNHJHOFBNVUN4ZVlOVmxUS1NGVWU2eVItUThDQQ?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fıstık Müzesi'nde Antep fıstığının serüveni anlatılıyor",
+   "text": "",
+   "outlet": "Saray Medya",
+   "date": "2026-12-14",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQnRIdV9fLUVOZ3RrZEZ5anMyT3lZWWRCM05KYnpxRTlNX0tzX3Fkdk5xTUxrdTBRV0l0bzlyY1BxQXRYZHpoaTJGc1NuQkNscmgzSHVyTnFJN2UyMmh1TDE4eWVpendGcmxmNndmUDVNRXFnSFIwNjkyR1M4TmV0bXJoWFNEdXlaVmRCTTJaSThLdHMxV0xUUFVLbmo?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Dünyanın ilk ve tek Fıstık Müzesi’nde Antep fıstığının yolculuğu anlatılıyor",
+   "text": "",
+   "outlet": "Adıyaman Güne Bakış Gazetesi",
+   "date": "2026-12-14",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcncxUWEzODg1ZjRwWGZJa05hZVgzWUVfMUJ0TlI3VVBBVEpTYU9aMHA4eFdzdi1PM3VJQVVjZm5ldWFwb1dXbXVOX2FtYzBNRmZGcTdoUDROWEg5SnkzNFJSOF9nbUttTGhDakliSDRmeVJqSkh4WDhNUEhSZFczWjM0cHgxU01nRnB1aVZ5UXRGWG02ckIxNEIxV1NmbXpnNThPbTFhV2N4NUdQcW1fTjJvR2JzLTFOY1BFUtIBwgFBVV95cUxOXzExVmMzazZ2YUhPNnhUNEdfTFNQenJua3d1TWxCWDhGMm54NnlUWEtCQnFSLVZWajhfR1Y1bHcweDR3ampxQlhpSmJyUENOZ0tnQ19qT1BiaTkxUXlxaHVoeWVKZnlSdHNUUHp3cElHSnBvRDctT2hSOHktYmtrcVNSVThpbmlIQmZQVHpxc1pqQm84Ym1UN2ZwdTh2b2NKR1NfWHFrM1Z2TDRhYzRpRWcwLThWaDk3NnNPX1BBX2IzZw?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'nin fıstık ihracatında sert düşüş! 9 ayda 71 milyon dolarlık kayıp",
+   "text": "",
+   "outlet": "Dünya Gazetesi",
+   "date": "2026-10-10",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd1pUaDRYUGpxdFV3MUpHLWJnUEpMeE9CRkpUbms3dWl6TEdQdC1rd3ZBN3dPVzdCNHhBQUQyb1VTc2dabkRXcGdWTlY3MjBpT182Y3BZWnZhVmp1T3lJQ1k2a2lpc3dxZDBJNm5wUnp2ZVhpYkhEV05uN01HajcyRU1CeC1PT3ZUcDBUS251VGJyeXlHOXpCekRsRTFiZ3FvZFZIdXNpb3kzOFpsTWtwbDNPcGlCdEk?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şanlıurfa'da \"boz Antep fıstığı\"nda hasat başladı",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-08-22",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa0xmNUlqQ3FGSTFtMU43VW8xTXp4N25vZFQwNUEtQ0tpdTN6a1NuWGRyTEhkSEJPNGhabU1qZ0wwbkxIanhHd1BfQXRXVm9TOUk2U1k4N3hWNE1iRWVqcG9qWjB2ZEJtVk1uYlRzdi1kZmQxbXlLWmpMdGFsQlB0cnVGVWZfdGpXaDg4RWZfYUhsUzdTZnFSaExqVjhRT19DdUFMcldfNGU0UEFvd3JDc0ZB?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "30 bin fidanla başladı 1 milyonu geçti. Şimdi çalışacak işçi bulamıyor",
+   "text": "",
+   "outlet": "Nefes Gazetesi",
+   "date": "2026-11-21",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS3YyYjhkVjlnMFR1cVRtMnBBSlFLMS1hU1NreTU2R3ZxOXY4UWVobUMwZ0Q1dDZTYmFVV3IxR0lRaEdtR0g5TUItN0dYY0tzcDFFYW9xSzdDbDRUS1J1azVaYmE0aVpDbmtkcTJxanR5SDNnQnR2T1B1bnVxVVRFczMxeG1ZLWFnNkg4SFM5VmQzS3lJRExSc1g5VlRiWTY5TGJR?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "30 bin fıstık fidanıyla başladılar, üretimi 1 milyon 250 bin adete çıkardılar",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-11-21",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV1JkUlpqcUY3amZTXzJXdUtBMEVlQmc2a01pUzN4ZEFmSnBjTHV3anVLaXJhU01JcVB5dE5LcTFNRVlkclBEVWtBRFhValRMSlBvQS1wLVlmUlR6NWdwLWkwaXZERHdqMW9XdHR1SVRRSXhMTlUxRlNuQW9yUWkxYUM4d3dBQzhsMTNXcWYzTm1EdEVGUW1MWk1vSk5uR2lqZFE4ME1JaVZmNlBGWjNZOTBGa1h3Vm5PWFNr0gG_AUFVX3lxTE90bjRLZ3V1UGRBSW83dVpjVG1COV9QcVU4Z2p5ZUF5cTlxdUpBby1JMG4zZHF1blgwVTBTTzFVem96Tl85Z0FNX3pBWU1PcFZMbFFvOGhpYUptUDB3UlVScW1LUnVXbGpPUklOSHJEcjR5M2Y4T1JyZkhQN1BBLUdCMTY1VVZHUC1OZUtIV1NFRXNNMTN0NXp6RHZSTy1VQUI3Umw0Wlgyd0swNERScEdCS0doUEFaZDhtR1o5S2dB?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yuntdağı'nın Antep fıstığı hasat şenliğiyle tanıtılacak",
+   "text": "",
+   "outlet": "Milliyet",
+   "date": "2026-08-24",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb0RmTVNabWJLWkJ4aVZicjlEMnRGbTZ5dlY0cHdHQzNnVkpyYXFXS01BSGJ6dWNYRXJ6UlM3emR6aEJ4QUgzeXM5MzJFN1lhb2JiYkNYdC1peXNoRHVkOGo3TnQwUUpuX1hUR25BY1JQbWppSGhDNkpndC16MUJkR3pXMVZhOUszUXN1WmVNUExiTER6Y0phYllWUjRJWWpyQnY1MGxqenJRazZGSHhrS3BQY3Q?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Siirt'te fıstık üreticileri yüksek verim beklentisiyle hasada hazırlanıyor",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2026-08-31",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbHlNX3U5elNfTFB6TERnaWREeDl3LUJ6WEI2QWs5M253RURVTkZqZXlpT2NKSWJIVGNjRkx6eE9HSFZsQ2pNS3pTSVhNem1xVl9iZjczNDFxUE9LRE5LYWVpMnhqalp3ekVGZ2FRTm1Id1pIMnFxWXkwM0R0OXR2eDNUbVpiNFBSZFRMLVlUNW5GODRSNm1aaHdqOWxLaTRtMnEwWktoRmNzMjRBaVZncDYzMjJ0UQ?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Gaziantep'te kolu fıstık çekme makinesine sıkışan işçi yaralandı",
+   "text": "",
+   "outlet": "Sabah",
+   "date": "2026-11-21",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPay00QWtfZVVrR3RNYXpuRG9mX2pDQ3JxdTE4UFR0R2xVRDctN09CbHIwSGlIeUlDRWtsRkdhT241bFV3NnItMFVzT0lfRWhTaThsdGRSa3RLSktGQzNCT3BjT2NrZzEwdzJuWGlPQWFqYTlNTlZwSHNyTF9hYk80OG4xQlpmMUk1ek1qUElXbGZ2NElPWjE1cHluN1IzaDh1cUVZNzB3ZEZUUlJqNVHSAbABQVVfeXFMT00xRFF4YUJrWEhNd1M5U0hsdE9zWXlYYTEzRWVJNnRFTENVeUNiR2RzY29RenRZMm10TmpXYk5nV09XT0NLUGxJMFhnSnZ3NVJZaGZqZzhnbVV1MkI2Z2tBYmtNc2hmMGpmTjFoem1qWXdHOENpcXJBVnBNQjI4T3lLM0dvdlBSZWxUS3d6X01lQzJmMXp6bHlnNzdBV2hCVzI0bnZXZGZ6TmFRb2syRXo?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fıstık ihracatında sert düşüş: 9 ayda 71 milyon dolarlık kayıp",
+   "text": "",
+   "outlet": "KARAR",
+   "date": "2026-10-10",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV240cVhiS2U2YTRmblRqOE9mVjZMbGZUekhIdkdBWTQ4akQ0MWRuUzNBSEZKdEo1azJvWkREMG41cmQzbEZMNmx6QjZ0RHYyQng0LVhseW5vLTkwU1p4b0pjck9vX2NRei15RFlyYUxSQVVjT08yLXo2SmVjdkhBazg1ckJTS1FRYlBnemVvZjlJMGFDdW56NVc1bTJTWmJVQzRlS3JTUUt1ZTN6Zmc?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şanlıurfa’da fıstık hasadında dikkat çeken fark: Aynı iş, farklı para",
+   "text": "",
+   "outlet": "Ajans Urfa",
+   "date": "2026-08-15",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZHBDMjMwUXZNdGRWYlE4OTNobHc1aDhQeGRNTE9Nd2o5eVFoTzU1S2x0SHEwUV9POXUtMlJPWkNUcG1DRGwwcG9TQmcxWWk3R29QSDFFdDh3TWJBVTZ4ZG54b2d0enFHNy1ZeURjcEgwdG14MFpwTVlGZ1NSZUQ5N3NlMGU3eEhyRG5QMDFGeTRyb2pFb0hMbTFYRndpSzByWjhEOXhpUURCX3PSAbABQVVfeXFMTTdSYmxZckJjOFpOVFNQZU1ZNzRGRzZCanZfRk5YeEh3MjRhYXVlcXBGOXJFbTVlRDFYV0hRS0ZLdG9LSGRZMGFRanQwUWRLUkFoa2w4dkhQV2hyUXlXbkRrNU9OUkI2YXpReEZKTXhKM3BJLVRJZkFiRC1qbUhZRzNFem90bktIdTJ0azlUVHEza0ttd0hfMk1ZN1VEelREVlNkblFHY3dTY3MtTG5wWHE?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Antep Fıstığı Lisanslı Depo Yeni Hasat Sezonuna Hazır",
+   "text": "",
+   "outlet": "Gaziantep Haber",
+   "date": "2026-07-30",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYlJHcFpFVU5vV0pmanFxcjlSajY5SGNNUlNET0YydkhOYTJiVHFiYUw0V2stMkdkTXpIME5yYnFsbW95WDl2S29lT3NyVG1uMVhNRXVsdGJyTDJrVGRRc3hUenZXZXp5Qk5kSWdKZFo5WEpxZ0NMTEVqZXljTkVCdklaQWJVMDQ0Uk1pdTVMdzFBQThTcGfSAZMBQVVfeXFMUDhPQU1pVGhvdDZLQXFKaW9yRTF3blYtVGxKYW1sbURIX2wtQ3R0Q1JTSkx2QkxyWUZ5cURuNmZCQUVIUmFvMWF3Z2I1aXlPWkFFb2hZamQ2ME5ISWV5TDJZUUUzN0RjZHI4Q2t4SU95N0MyanNLeGMxekY3Mk5MZlV1WGdRZm5FNzJ0a2hQUnJRUkt3?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Diyarbakır tarımında fıstık ve badem dönemi",
+   "text": "",
+   "outlet": "Tigris Haber",
+   "date": "2026-11-03",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU0JhX3JNa3UyS0FfMWxhNnZ2dkZGOWdoTk1sVktLUDRKOGZPZWRpVVo0dVoybl9oYTdjYVQ3UXlIX2ttMDJzeXVBSVVHMDRfLWFZcUVtbVdUR01VcV9qQll6SExRX3VmcTNGdUwxaGpvYldwMTFtRFVaLS1feHZvR2NPQ18wLWU2amNN0gGbAUFVX3lxTFBSUGpXaGRJdVAxM1VMLWZBeTc2UmV2MHNfTWdqM2U0ZUpwdnJyQ3hzd2hXZlY3TjhzeHp3VS1KZUh5T05WVDg0ajNHLVlicEwzQkdFdDRMNnlvM3JCN3pYVEhKa1QyMmRMUmZLNWJ5OXpzbnRsQ0s5WE96OEJiMzM1My1mSHE5WmltZlZ3eW1acnZQQ0JFU2x5cHFr?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fıstık üreticilerinin sorunları için ses yükseltildi: \"İthalat politikaları üreticiyi mağdur ediyor\"",
+   "text": "",
+   "outlet": "Gazete İpekyol",
+   "date": "2026-11-11",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZFNFNFBkNlB1VVhncGcxWGw1cG0zV1Q1Z1dtODU1Uk5YWTVmRUltRVZtRUFybE5ta3FGT3pVZkZGd1ZNZGlFM2FSZ3JjdzNXTlRuR1Q4dEF4d3lMcjJyWkZzMDNWeHJudUduUjhMU19yU3RxSjhNRkFlbnpWRVJVbDZheWozSmJjYnRqUERB?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Denizli’de Antep fıstığı hasadı başladı! Üreticinin yüzünü güldüren sezon",
+   "text": "",
+   "outlet": "Uzmanpara",
+   "date": "2026-09-20",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQzJsTm16TkMyNXE5WW42SWR2RnRLd0tvci1lVzRwa1Z1ZjJqa3hwNHhEUGFlVFc2aklZTnFaOTJkNnd6NGhmalNHU1BLMzFpZ0hOaldEaXdqckEzYmpUSnNDQ0RyVU1QNl9HbzRBT1J4VDdzVHpaY1N1VW0tNWhrS3hiRkZybm9mQldoWnFFeVlwZ1k2eUlDOXF6N0duQUhiM0dwdXJtc2lSdFNLVWlZQV95a0JlekRtU2VGLWJCN0k?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şanlıurfa’da fıstıkta işçi yevmiyesi belli oldu!",
+   "text": "",
+   "outlet": "Ajans Urfa",
+   "date": "2026-07-25",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNFh1amJXMWJJY1ZfeFBzdWpJdlVhSmY4emVVakNwYndoR0tnRGV6TXhJcVJZN2gtY2FzRDIzZXVmOUVXTlZfQWhMcGxFWWxwZkNIbEs1WnJhVEc3T3VLWFRoRWdWRjR5WC0xOVRtc2xFQzY1RnNkb2hESlpuM3hqUTNpeUVpVmtwWHJZeTE3VjfSAZYBQVVfeXFMTWFDeS1GbFNGd0ZZX2NfSlNLQlE2S3BHalgwbWVpbFNPblc4TUpQVnR2RzllOGR4XzZKb01xU3E5VEN0N0pNblpVTTNUT1NnR3d4VU1PVXZhaHVXQjlzbUpCY3o2UFFWcHozTG4wSmpuMnBFUkp6WS0zcm8tZUNIZy1lSkQzZy1qZDZPeWNRSEZ0X2tVUm5B?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Doski Vadisi'nde 50 yıllık Antep fıstığı üretimi: \"Yüksekova'da olmaz\" denilen ürün hasat ediliyor",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-10-21",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQnZiWnlER3JuVVV2dlZEamlQZG85Z1Z5X3R5Q1JEWjRiX0E2Z2NjaGZMYVVjUnc5T2xNaFE1WDgyeFpKeXcwa185ZkttU05uMktxNnp1YTdxSTdsaUdXNDh1Z0VObGJCa1NlRG12WlczWV9nMHFJZVNMYkZlOUdfRHNyWXZfNWpZQU1xQlVIczhoS084UHU0TVJGM0tUcnplbkNzeEV5MWhqVS0xTTN6NGFtOXhhcGZKOFZ1LUxlOXZ6ZzJ1NFZhR0tLQlBHSHhtVHVwSGpmYnNSSUVvVGxsWkRGRQ?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "2 bin lirayı buluyor. Hasat sezonu başladı",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-08-27",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcVRQWFVpX3F4MUpDNDNjZmk5bEdPRmt2LTVycl9uVUF3Q1dZNFlIQ2R5ZEF6MWF0djJnUEtOUlBtZFdmcFgxNXZmTng0UndLVjZIUENudE10eDlYbWZhX2dyR0NLbWZkVl9nVExFY1NHcXNZSzRRRTVqR3RSRXRfYk1IaEVpbDhvNDlNYi1xVnRLNmdiaEtGb0hB?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şanlıurfa’da fıstık üreticileri dikkat! Bu tarihten önce budama yapmayın",
+   "text": "",
+   "outlet": "Ajans Urfa",
+   "date": "2026-10-09",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQU1scTluMVY0Rm9yQnJLbmpSVTg5TlE3SzlJMHY1c29uRk9HVUJreEZUQ2I2WngxVm01UzZBTE9Dc045dnJUSWo4NGlJZzI4eWxSa2hSOEQ1T3ZvaWRCcVF1N1dmbkJTX1dXN1BwUDh2SlN5NnBEWlREN0xGdW1rM21aOWR3Y21qNURuczJfQXU3WG01UFpQbWtRcVFqMURqZEVmMzNQQ183RnBIRWVxT9IBtgFBVV95cUxNekl1eUM0VEtQcjM5VG1QcGFKLUU5RUdERk1nUnhadzJIR1hBalRhc3FCa2s3QVJRaVAzbFFScUh5R1BmWUdKQk5OVGljUWtCLWRqa1o2OEZpcy1YZzktcDdWeV9NRi1ESUtlc1o3TzhXcngzQXlfVjZCU2tzQl9kb0s1eFhTRW5fd2xYSkhxNm5Jb0lSUjZjbktBTWF0Rl9HVzhMTG8xN2U3cUpEZFVHTlQ4d2xCZw?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Osmaniye'de hasat başladı! Fiyatı yarı yarıya çakıldı...",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-09-25",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOHBPbUJlaTZDUV95TXJjaWpyN09pLU9WQTR2Y0dVRGpjc1lLdVpyMlR4ano1ak5zUEpSN3BCcEp0c2dJRUNXd2hxa2VYV2RfLXpFWEdBYWprbTFqdVNqaGVNcHJTWHhOM2lIWWRxLVVqaWhQeXNwWE84VzMyRC1wZmpSeVFSUUhfa3g1MGZBVVpvRlBIYTNJQUs2Tlo?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Edirne'de 'Meriç Alibeyköy Fıstık Hasadı Şenliği' düzenlendi",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-10-03",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNjVQaGhTRktWaVFNSWJJdFZrX3puYWtuSkxlTHJzeDlCTHNES0JGRGI4c1FvZkNNVVNuUVlFdWxkR0Q2VUtZNzdtbXl2azQzOG5zalRQQ2tKUW1qcThYa1B0OENwcXhQZG14NmRUUE9rdzlOS1l3dXFIMUhTSXhGSlp4NGUyM1JmaDFrSVczbEdkYWlaZU96UEhEbw?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "En büyük fıstık bahçesi Halfeti'de fıstık topladı",
+   "text": "",
+   "outlet": "MİA Haber",
+   "date": "2026-11-24",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVUNxekNNa1lrRk9DOXRuaVVHVDBhYjRDTEJ5dGlJOTJGMG05VTdTcDZ5YzItc3A1VUhnd1haWHoyaGNxRTBmdXB6cWNGdkd5WDhnaDlIdW9jLU9temcyal80dm5vMVdzb180T1hSX21veEVFWkd3eC1Fci11b0gtX3JBbGFpUE91SFRhZXp3?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Baklavacıların gözdesi zümrüt renkli fıstığın hasadı başladı",
+   "text": "",
+   "outlet": "Halk TV",
+   "date": "2026-08-22",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeTNNdTE3UDRKQmxKaDh2eG05c0RKb1VrNmJBM29RSVhXNU9vdFlHSXFpYmFUNVBZWDZoZUZrR0R0cmxVeGotUGo1LVVESUJHNjM4NnY1dE9qX1puc19HRWNnLVhkUWtsRkNrcW9hWExpbC1oVTFTSUdPMUNsNW4yR3pwUWMtdlprZmVLOHdDcDlfOVJLYTZwX0N4VnZDdm9s?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şanlıurfa Birecik'te zeytin ve fıstık fabrikasında elevatöre kapılan işçi yaralandı",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-11-15",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaHkySThRT05iSGVWOFVtdDV5bDRXR0ZtNVpvSUVpWmJYcUF0QzVDeU1zclkxTEN2VmYxejBNaDBvVy1YM1dFaHBsZ2VMTHMwM2plNWtQU29Wdy1pbW03bkdIT01Xa3VCYmlpRi1Sb0NqaGhLN05qR2Mzbm1uUW1DRHlPekNfenVjVTJVbVpFa09QZ3ZwSEkxaXY3aEpkZ0NqeWfSAZwBQVVfeXFMT1JqWjM0UV9VUjRSYkVCMFB0OE8zYjRVM1h0OUdVMXFIWC1Vd3ItQ09Qd2tKbTNNVFMzbUJWZnIwSU5fX2xzZ004MFZHRjhEOEtIYnJhSTdpemg3OUFQLWZ3MGtUNGZCSjZyZ0NKZTh6NWw1dzdrSGlnaFJrZW9UbVJKY21rVGNYbjN3QWViM09aeEs0WGN1MF96MjNM?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Antep Fıstığı Lisanslı Deposu yeni hasat sezonuna hazır - Finans haberlerinin doğru adresi - Mynet Finans Haber",
+   "text": "",
+   "outlet": "Mynet Finans",
+   "date": "2026-07-30",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN3FoQWJZQTVYcnpUTWdZOVVEU1dmaVA1SDhOVzVsLUJMakxUSDVSWDVJWWpxN2RiOUVMWS1EX2pCdGVBRDFtVnFjX0tmb09uSFNoS0w1aEZUTHNKX2JWS3NfMnd1WHAwX3RBZGFHaTZIQlc2U0FMeXluTm9nZzEyUDdiUXZJSHVjVlBJS213M3phbUk3cEdqNFNNbmw0WWVrRzRqR2VUcVdCZ1Rv0gGbAUFVX3lxTE01dTlLZXdaNTVnSzE2V0dqSzh0b01TNGRBVjRkVmJfZHRqOGhFTnU3Q0o4Vm9OTzhMNGxnTzlsSEZ1T2lFYmlBNlJHaU1qa09nX1NCbndKNnpRMFdlaDVtMW5ZOEd6em1iRWR4eUJIRWJBNl82NmhsTVBtQXJSdF91NHhBOEtQcGxLTVdzbGlwVUZxY3VFcXNVN29R?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Gaziantep’te fırtına ve dolu: Fıstık ve zeytin bahçeleri zarar gördü",
+   "text": "",
+   "outlet": "BirGün Gazetesi",
+   "date": "2026-05-04",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWFNnYjJzZENRMDBkcWhwR1NlUHNOVm53SDlkRUxfTlF4M0F5MFFnM3N4ZzVNV1RpU0o3NjlPLThFVXZ0c2xhUVN1TlhaT3dESzk1TmxqcU5oa2RkSkxqeFotdWx5VzhHQTBUSmJ0aHlHV1lKTEdGMW1SRndCeDFQYjFfVDYyOUt2SXU4SEJjai1iYlh6UjB1dGZBRDJCRHg5MVU0RQ?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Siirt fıstığında hasat heyecanı: Bu yıl yüksek verim bekleniyor! 'Yok yılı' tersine döndü!",
+   "text": "",
+   "outlet": "Haber 7",
+   "date": "2026-08-31",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTGJmdzJ1ZU1JajlDLVU3S3B4Q2tVUXJjTjE1WVJVazNyampHSkcxWGRKR0o3SXNjRUM2ZllFNUxlOGdyTkF5SW1nZF9PWWRHbmlTdzV2ZVlMaEg2a1UtdTQ2djVCNjdPZmxuX0hvdl9TRDN3amlPODkwN1AzQzEtTUlMVG5EbVdVVUxiMlVzM050NmczOFNUOUdKVWNoS3VTQ1FnU1VZaEtWMzJiemtubjcxMWt3R3picEdLbVZIa04zc0JCdUppdVhJTzBxYlXSAdIBQVVfeXFMTXo4am05NlVkOUdpWnFFbWZZNDVYVGM1RE10MEU2XzJHWkJDZlc2aklqMm5rN1U3QkJpN2Z6TGFST3BydVdLNlV6d3dtV2RQUl92dnFUVTAzTkJWazItY0NlRU1kdWRKOXlyVUVPc3Q2VzFLLS15MjVrV3pvcUEwbXh3THVQZHdzdDd3TkJ3OXJJVTQ2MlVzQkMtZEhnUmEwdllfbnVsRVA4ZWZwUzhwQW5FLVhFQmRNdmRrSGhxamdVdU9acC1PcWVwNGl5cjhQQm5B?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Siirt Fıstık Üreticileri Birliği Başkanı Aslan’dan ithalat ve yüksek maliyet tepkisi",
+   "text": "",
+   "outlet": "Kurtalan Gazetesi",
+   "date": "2026-10-24",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbXV4QUptNm15QndMRXNQTVBlb0VQa3Q5OHB6R2ItMU1oZG5WWjIxLUhFSHFNMVBJR1BJSlZkMG13VTVFUzUyVTRoaXlkRHNCa1kyeGM0eWZHeHh3WGlseFdLYko3MUo5LXhoQ0tlc0JHRjEyd0pQZU15RlF0a01EMWlsaVJtdTdKaHhzUHUzZEpCekFIaGRXUDRhVXRkNlNGeWd5elpfVmZsb3ZLVEdwMFNBdjJlVE1XMHF5YkN2Y0FacjRSeThzeGNSX2JPd09h?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Gercüş'te domuz sürüsü bağ ve fıstık bahçelerine zarar verdi",
+   "text": "",
+   "outlet": "Batman Çağdaş",
+   "date": "2026-08-18",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWDZvdF91V0VrcXJWUy1CT29KcHhaLVFCZEthaG5zcW5kZUF1M1hGdDNKdFpsalBGY19ZSVhlRkRiQXNTX2c5alBYVzRlU1pybEFPQWdabk5YejgwVlhZeWV1cy00cnB5elZpYUNTOHdlS0lYWGxxY0UyN3RnNXpuaHlid1A3NzQ4LVp2aDRBWHVQQQ?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los cultivos más rentables en España en 2026",
+   "text": "",
+   "outlet": "Plataforma Tierra",
+   "date": "2026-07-09",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeU83bmVDa181NjI1Qll0d1F0b0Z6MGNocUk0aDFVX2FJRmppanBWU3dsYm4zbWZVck9uUE9BT25vZkFmSTNtRHdZX0ROdXA4dmVzRi03VGtCYjF0aTB0SDlsRFZLMVUwbG0xNDhIQ1BQU19naWtVZjJ2YmJSaldHNkQxYw?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Granada explota el nuevo 'oro verde' y lidera la expansión del pistacho en Andalucía",
+   "text": "",
+   "outlet": "Ideal",
+   "date": "2026-09-23",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1ZQRHZKMXJVUld0MlEwMVV3YmlzeXRnZFREMHhmLXV3RG1qSVF0dnZTYXFOMnZCamJISWtrbGFUYnBNN2F2eDByMWpMaTJQR0Q5QTF5RGQwdG82eFpNR2xHcWZweExZR3oweUM3UXBja0dNWnlNV1Jrb0d1ZnR0LTZUVkE0aUhNMFliVGROdlB3eEdRQWRVd1ZRZHBHNTNNLUHSAacBQVVfeXFMTUwwSlZhZEliOXYxdWpxQkJiejJEQ2JfQW83OUZCUzhNd3YyMmROaW1DS2E2RGY3bW9uV0FzOXlmbWJNR2J3amp4dTMySDBWd0lRNnVndHJRR2FXV0JoQXhQa0dtdXZZLTczeVdVUmVkVXN2OHo5TUFPcU54TThVcUIwSnRURnR5YXZwai16WXM3WVZYSnVBQmpzRWs3ajJaRnFXbUlVY0U?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El pistacho gana terreno en el campo español: por qué cada vez más agricultores apuestan por este fruto seco",
+   "text": "",
+   "outlet": "Infobae",
+   "date": "2026-09-24",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQTI2X2hmXzR0Sk1oZFZiZWRUTGpNTnRYU0p6LUtxM1VUQlJicWRFREp5ZGRnMVhkVkdjazdVQTVaUEc2VkVhYjNxcHlqRXRvanlwTEg2eUcwTWtSaTdVc2x3RFdpZkJ5NXRNRF9McldXS3lHcGN2TWZVWWlmSjhKZUlLaGdBMzh3c1JlcTNXNzZpRGZQY0Q2eG4zSTl4TGdyZDhjNUFUSFltWXp5OVVGczRFMmp1UWpTMlpCZ0FXVmdhMy1RR1QzckV3bXlYdEpoMzZzMmdVYXB0S0FkTWxoUjQ3NlrSAf8BQVVfeXFMTVMyR2EyOTByTEtyN0FLdlVJSFpEYnBWbXV4aU9odm0zUnNNMkxQd3JOajhzVXhYakNjcUFLNk16SGxhdzdYS2pvRExTb25Sc3REbDI0YkVFUG5BWmlyUWkxcmpabDRpTzVCWjdZTjVYTWFiTmw3a0dlWnVIdGhDNW9HaGliQ3h5N3NUdEZXR2NkYnZOdmVEYjlpX3NicnFmX2ZHMkhoWVFCa3NOTDZFSjRzbi1LbXhPT1dkZ2RudG9xaDhtclZrUmxrc3d1RWJ4RUFaMk04bE1oRUY0LVEyNHFRRk53ZkVZSVBpcTdlYzRSVGxVRzBJblJkUzhZLUlF?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El pistacho, el nuevo oro verde: dispara su precio, se pone de moda, y no necesita mucha mano de obra",
+   "text": "",
+   "outlet": "Telecinco",
+   "date": "2026-05-08",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa3pEUGhxaUh4MUVhZFJLYk9vYWs2VkZFdUVoNlktSi1tM0Q0bFpuY0lrS2lqS0JKU2JZXzBCQ1lQZ2VqZk5WNjJXRW9tenVEQ0JZbTBYYXVBX2JrUXJTZXBlVEJ3RVQxcGNrTmRvcXM1blhWNzZwRHBBWWVtQnRvX0p4UFFxY3VqLXpBUUhSZ2MyRVpuWmJkYVR2ckgtdTkxZHU1Q3lvZzZuTDRVT2pYNHB3TUl1QmdiZG9kZFZ4NkptaUFkdFFOcg?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "“Si todo va bien puedes ganar mucho dinero, pero en el campo no hay nada exacto”: el 'boom' del pistacho llega a Lleida",
+   "text": "",
+   "outlet": "La Vanguardia",
+   "date": "2026-05-06",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZllBZ2tNS1NkaXNvSHQzSXB3eXJEcE9YVXdJc3VKTVBmcV9RTmVVMjQzV25zZnNxMjNvZlR5aFpQSThVend6S25mZUNPNkhSbHhVNDd4bHJCS3puLVJUc3ZfUFR6THB5Z3Z6MW56bDhIMWF0b3R3OHlaYlpMTDVTWTg5VzMzY1FRNUoybVVobFBWOF9IWUVtb0lweEgzNmN5U3RwQTV2S1BqSnl0ZktoUGRsVVhuMUtVT2ZvLTNSRVFFMk5sUzM3ODRPYzY5YTFQMkEyaDg3WkNvOTBLaGtOeHhhMTlRQldvZ2V3aTU1M3NWMFVOUUk2TGMyUDfSAYICQVVfeXFMT3djVkhKSTUzUUVOMVF6UzFGejVVdFRNcHpVUHY1ZWFvMFQ4TFNrWmJucjdNRGc0THVySVBpSnhDckRiUXA5TEhxcm9pX2JiMVp1a3ZkdHhtMUVpODFCT0V0TGUzQlB2SlZiYXBic1FnYzlfZHVhdTNvWDhwUm11RlpxS1FsbmFpRTdPWkZwNTdMZzRIaV9EUTE5VTFkUG85V3VRVjdtYlh5TlduVlhIcHNITXNuaEkzaDVGdkpEZ3FCRDVFelZ3SDE5VTZhODRYWUVuYnlBUDdiUXR2d0dvVWozWWFTOXBTSjQxWXJtNFNpaVRkSW1nZUdERFZtc1h4MUxB?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Productores de pistacho enfrentan crisis por clima en California: podrían perder hasta $400 millones",
+   "text": "",
+   "outlet": "Telemundo Fresno",
+   "date": "2026-08-06",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNTFSQ2s4VGhOUDMySHhVTC1majJRemNvRnJ6NmUtLVZ0cHhZTjgxUllpM3o4azlNR1Z2aEZ0eEY2MXNDVDQ0aFhOZ243ejdOVlY5Z0N4Vm1majB0UTRYa0pZTTR2Y2FEZkZSV2dtbUdQNmw3b2xZTTh4UlI0QS1sQ0tRN1k4TzFBdV9FeHpQRU5GUDRkekRIY3dlYlp5NndqN0tPcjZxeVI4M1hTTVJmSUJCTHFZT0pwUDVIYjUtc1FZckp2eHBhTHFXVWZqa0hPVE5Uajk2dU81VmV50gHkAUFVX3lxTE1nY2E3eGtIMkF6SGlUUzdCVklCQmFjRng4TFU2T3ZiV3JoNmI1U0ZXZkR2V3U3ZXRhWkxzU1djbVI3Y2ozR1otUWN4aVNiYnA2QzJ2c2kzNkZXM21FQWExQXEzdXdEQm1hLUJmUUQydmxBczh0N3pud1VuNk9kWHJfa1Zhb0lwclE5OHcxOVdpRHFoRkRLQV81NkxlWks3RE1QLU5PQ2xrbWRsZzYzZEZoVE55TEJzVk1xOWl0NmZOSkx5d1VraDg0Vzl1WlBRaDU0M00zS2ZJem1uZFNmM2dEb0FyVw?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La 'guerra' del pistacho: EEUU e Irán complican el futuro de los productores en Castilla-La Mancha",
+   "text": "",
+   "outlet": "COPE",
+   "date": "2026-05-26",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTlo2U29ORzNMdVdoU2Y3WUJiMmhTUi0yU2RodGo4bnZ0dTZRR0ZwTDIyOVowa2t0T1h3NmZfMkxTTEo4QmJUZ2VQdVpmTVZpeGNULTlibFctRDdnSWRXVkR2cENaWDd0aXdRc1dlVU5jT0pyU0U4NVpHdGpUN2JmSXAyaTlUaGhQeXU5R19xNy0xOGhHazVFMXZyLWdIVnNSalVlYWNnZE9HbExpUmYwdW5fSDlCME9rTXJ4dXNKTHN5UDdxblhmS1RqZzFYU2NKaF9ENVdpbW1CTUx3aF8tN3VQMGRiZ9IB6wFBVV95cUxOZlM5cHBxcDQxWjdBcEZoQnN5Z1JUSXE1U25Mc2V2amtGaHJ0bFNXYm5oQUU5UC1KbzNtS25CeFJhcDhhaUgzN0tfSEthYzAxc0tPcUxSQzJMZ2xvSFJVNlBreWszMDNhMHZjeTB3QXBBeG9hY29JTFo1Y3NaaHRsLU13LS1NNkwxeUtxYUhOUEJPd25ScjJVM0FPOVd4dEd1a3V6YVdsbnU4ekpzUGxfUEpVYklUWk9YOFJxb3pIaTRUWmtoQkhkOGZlaTJPTnJGb04wd01Hc0NERi14XzB1S1Z4amtjVlFYYTV3?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Castilla-La Mancha está en plena cosecha de pistacho",
+   "text": "",
+   "outlet": "cmmedia.es",
+   "date": "2026-09-14",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY3M5N3YwQ3NBa1VLYVI4NUVKMkRQREx2XzNQMmhsbXZvMmhTTTNBN3phVHZRZ2Q0YlpfVTVTS1ZfRGtKamhSVThEN1BETGNWMVlaMktsb2VyYlZCSFF3YV9fVnE3RHNreWtFYmJoNjIxemsyWkxZMmhCRng2c0k4M1VHRHlNTFNsZktDaHZZeFVGb3lqNGhTWHFR?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Pistacho 2026: cómo la guerra arruinó el boom del chocolate Dubai",
+   "text": "",
+   "outlet": "El Ecosistema Startup",
+   "date": "2026-04-15",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYUZ2WTJiLWNMbXpkZC1lVzNEdUU1T2JxZlpxaXR6UjlHcFlCUzE4NFpkTDVrVVBkd2xRUVhiVDUtVWVuclRMamNDNHo2dDZYeURUTVJzOEh1Y2lfTC1OaDE4dEVmTElOZlJTbU9ON1VXNGJ2RXJPQ3FuS1ViVld3U0hUUnRGa05sc1h0NU8zbGZ2X21CUzlUcWl1UQ?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Ondas de calor adelantan la cosecha de pistacho en California y dejan millonarias pérdidas",
+   "text": "",
+   "outlet": "Univision",
+   "date": "2026-08-19",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVUpmOWh6NzRHRnFseDY3MHlPOGJlcGYxcjNOZ1lmRl9NOHkyZW9vajRieFJqUURXaVlmQlF5MzF5Rm12VkprZTd0X3B3U1ZwR1ZhSy1YODNFZHZKb1RrZkdiUDhha1RBUlVrOVk2YU5FS3BFTHlybUZyaUprVXZsdld1RjdTajd2U1lJNGtYQTloLUdiUmxxeDBnc1l5Y1BOYkN0QjNKMWVlRlJ0YVh3Z0VXcDQtYkppdzlJU0VHNnZBdUVSYVBiaWVzNVRfTGVFMXIxc3Z1ZmRTRGxG?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Idlib inicia una prometedora temporada de pistacho pese a los desafíos",
+   "text": "",
+   "outlet": "سانا",
+   "date": "2026-08-04",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FRjBUYXEtbnhFVlNieWlJSmdwQ0lTMW9Xelh1OWtlQ0VQaEl5bnJVY3hOaVRTUHM0SzVtaFNZOEpLSVNlLWtYN3BMRQ?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Pistacho: la apuesta que crece a puro capital, entre productores históricos y fondos de inversión",
+   "text": "",
+   "outlet": "Diario de Cuyo",
+   "date": "2026-10-03",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZGVUNFNZSUhtT1pMbU5NeGUwcE9qRFBUcHVfSXlSZE9MXy1YWlQ5c0tnYlhRelNsT2JMZzVxd0F2alJ2Y3pTZzJkdm1CeW9jTFVtWUJkc0JxMFdGaXVvTWtmbVpSd09rSVVwbE5sbW9BR2N4TEV1RmJqdkp4RjZudEd1QTJ5UzFHU1NtR1diRGZSVGdwdk1CNkUtRzQ3LVdBc1BfcHBneDBKZWttOUNwRklqaUQwbllFRFNkWVNrd0tRX0k0SGkxU0ZiNWUtcWUtZTBkV2wyWDJiUQ?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "De la aceituna al pistacho, la alternativa al aceite en el olivar de Jaén",
+   "text": "",
+   "outlet": "RTVE.es",
+   "date": "2026-09-21",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTXVnOTR2UmZfaUp2UlFHbTZ1eWgwZ2VBVVRFTEI3cnZSTk5SelVHRUVzS3BTbjIxRnNPdWxETTRfb0dManFkalZScmJPbUhkSkZuRkNEeE9zMl9PQzBiOEhrbWRDMzJQWXFwSDF6N1U4NFlWeEhic1JYaVdrcmxrZnNIMk9qckdZaW56TEdzNDZKaWVnMHpRcExQUmVfS25aeXdn?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Pistacho surge como alternativa para diversificar la producción frutícola en Chile",
+   "text": "",
+   "outlet": "La Tribuna",
+   "date": "2026-09-08",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMm4tTGFsWGZnUmp1ZzlGSDVLdE01QU1BY2Z2RVM3QThDZG5BbURQS2ZDZ2lyVlZXQWVWQ2lxYjNmNWJGSnE5czgtbGhOejBKMnhnN0VkZV92YkJqVFU1NW8xTTkzYUZhYm1aQkI1LWFqNmZJX0xuV2h6THhrcWxTQm5kRVp6MzZnT05wRklDSk55MnFPWTA1eG4yemZhWUpzTE81WU1naklhUk9jdFVkcDBFVW13YWo2UDE2LWQ1Y1YtazNEMGNUOXYzcVFqNk1FU3fSAdoBQVVfeXFMT1k3RHdFM2tvLTlubFpsYzFjWkVob25veFNsWk1hY1VwN1VCaDlSdGc3TGxteFFaOW9yZXI4RTIwTjViU3FKTDNGVlNTMFB1UVNib25UUzZXNDRSenVxd0lQU2RDOGJMbC0yWnZfSW9PR0I3WDcxckpHeXp1VzcyaDAzMWFPSWdFcjZ5b204TnQ2MWN6SFRNV0lpTDlYOE5nMTk0dm5BZ0pFZXpnMjRnTG9nV0VDXzNLREJZRXlPU2VPX05rWnBNLVBFYy1lWjhNeW5hbUdhdUNrdWc?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Dentro del laboratorio que produce el pistacho español tres veces más rápido",
+   "text": "",
+   "outlet": "El Confidencial",
+   "date": "2025-09-29",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMFRDU1RKbGtzNUFqSzVKRGpnZEdhcFVhSlYtRDhuVEdSdXI5Y1FRYkgwUzFBdzdQQlFoZWY3RGFkUjlmUndHX1dsNWRBRjgtRWJueFdabDByenlQU2hNTkxaVnp2WHlMRkxtZGxHM3B1R09CSDJfU1VHUUl5RTBvblZpV0VLR0c3NGNuMTRfQmh4UjBObEV6Mg?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "ANTEP FISTIĞI FİYATININ TÜRKİYE’DE ÜRETİCİ KARARLARI ÜZERİNE ETKİSİNİN ANALİZİ",
+   "text": "Antep fıstığı özel iklim isteklerinden dolayı dünyada sadece belirli bölgelerde yetiştirilebilmektedir. Dünya’da Antep fıstığı üretiminde başta gelen ülke İran’dır. İran’ı A.B.D. ve Türkiye takip etmektedir. Türkiye’de Antep fıstığı üretimi çoğunlukla ülkenin Güneydoğu Anadolu Bölgesi’nde yapılmaktadır. Bu çalışmada dünyada Antep fıstığı üretim miktarı ve alanı bakımından Türkiye’nin payı, ülke ekonomisine olan katkısı, ihracat ithalat rakamları incelenmiştir. Bu kapsamda özellikle üreticinin eline geçen birim fiyatının zamana bağlı olarak üretim miktarını diğer fiyat dışı unsurlarla birlikte etkileyip etkilemediğinin değerlendirilmesi 1993-2014 yılları arası ikincil verilerden istifade edilerek yapılmıştır. İkincil veri analizinden elde edilen bulgulara göre, üretim miktarının dönemsel değişme gösterdiği Antep fıstığı üretimi, uzun ve kısa dönemde fiyat değişiminden miktar olarak düşük ",
+   "outlet": "Kastamonu Universitesi Iktisadi ve Idari Bilimler Fakultesi Dergisi",
+   "date": "2017",
+   "url": "https://openalex.org/W2767418754",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "ŞANLIURFA İLİNDE ANTEP FISTIĞI ÜRETİMİ VE MALİYET- KAZANÇ ANALİZİ",
+   "text": "Antep fistigi ulkemizde cok eskiden beri uretimi yapilan kulture alinmis bir bitkidir. Orta kusakta kis mevsiminin cok sert gecmedigi, yaz aylarinda ise kurakligin etkili oldugu bir iklim bu urunun yetismesi icin onemlidir. Ulkemizde genellikle pahali oldugu icin cerez olarak kullanimindan cok pasta, cikolata ve ilac yapiminda kullanilmaktadir. Antep fistigi dunyada ticari olarak az sayidaki ulke tarafindan uretilen ve daha cok gelismis ulkelerde tuketilen bir urundur. Dunyada Antep fistigi uretiminde 2017 verilerine gore Iran ilk sirada yer alirken bunu ABD ve Cin takip etmekte Turkiye ise 78.000 ton ile 4. sirada bulunmaktadir. Turkiye’de Antep fistigi uretiminin buyuk bir cogunlugu Guneydogu Anadolu Bolgesinden ozellikle Sanliurfa Ilinden karsilanmaktadir. Bu calismada Ulkemiz ve Sanliurfa ili ekonomisi icin buyuk onem arz eden bu urun incelenmektedir. Arastirmada ozellikle urunun San",
+   "outlet": "Avrasya Sosyal ve Ekonomi Araştırmaları Dergisi",
+   "date": "2019",
+   "url": "https://openalex.org/W2968988696",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Antep Fıstığı (Pistacia vera L.) Üretimi Yapan İşletmelerin Tarımsal Mekanizasyon Düzeylerinin Belirlenmesi: Türkiye, Siirt İli Örneği",
+   "text": "Bu çalışmada, Türkiye’nin Güneydoğu Anadolu Bölgesi’nde yer alan Siirt ili merkez ve ilçelerinde Antep fıstığı (Pistacia vera L.) üretimi yapan işletmelerin tarımsal mekanizasyon özelliklerinin belirlenmesi amaçlanmıştır. Bu amaçla fıstık tarımının yoğun olarak yapıldığı köylerde tabakalı örnekleme yöntemi kullanılarak seçilen 165 işletmede anket çalışmaları 2019 yılında yürütülmüştür. Yürütülen anket çalışmaları kapsamında, bölgedeki fıstık üreticilerinin arazi, traktör ve tarım alet makine varlıkları göz önünde bulundurularak, Siirt ilinin mevcut mekanizasyon düzeyi belirlenmeye çalışılmıştır. Araştırmada elde edilen verilerin değerlendirilmesi sonucunda, işletme başına düşen traktör sayısı 0.43 adet, işletme başına düşen traktör motor gücü 22.51 kW, ortalama traktör gücü 53.06 kW, traktör başına düşen alet-makine sayısı 2.02 adet, işletme başına düşen alet-makine sayısı 0.85 adet, bir",
+   "outlet": "Türkiye Tarımsal Araştırmalar Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.19159/tutad.675257",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Gaziantep ilinde Antep fıstığı üretimi ve pazarlama durumunun incelenmesi",
+   "text": "Bu çalışmada, Gaziantep ilinde Antep fıstığı meyvesinin üretim durumu, pazarlama yapısı, pazarlama fonsiyonlarının kullanımı, üretim ve pazarlama aşamalarında yaşanan sorunların belirlenmesi amaçlanmıştır. 2024 yılı verilerine göre Türkiye toplam Antep fıstığı üretiminin %31.1'ini karşılayan Gaziantep ili çalışma alanı olarak belirlenmiştir. Araştırma için Antep fıstığı yetiştiriciliği yapan üreticiler, pazarlama aşamalarında yer alan aracılar ve işletmeciler olmak üzere üç farklı anket yardımı ile yüz yüze görüşmeler yapılarak veriler toplanmıştır. Araştırma kapsamında işletmeler Antep fıstığı dikim alanına göre dört farklı gruba ayrılmıştır. Elde edilen bulgular frekans ve çapraz tablolar kullanılarak sunulmuştur. Gaziantep ilinde 2024 yılı Antep fıstığı dikim alanı 1.430.954 dekar, üretim miktarı 119.259 tondur. Gaziantep ilinin iklim özelliklerinin Antep fıstığı üretimine uygun olmas",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2026",
+   "url": "https://openalex.org/W7240305060",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Antep Fıstığı Üreten İşletmelerde Tarımsal ve Toplumsal Değişme: Gaziantep İli Örneği",
+   "text": "Bu çalışmanın amacı, Antep fıstığı üreten tarımsal işletmelerde yaşanan tarımsal ve toplumsal değişme eğilimlerini kuşaklararasında incelenmek, tarımı terk etme eğilimlerini saptamak ve çözüm önerileri sunmaktır. Çalışmanın ana materyalini Gaziantep İli köylerindeki Antep fıstığı üreticilerinden (74 üretici) yüz yüze görüşmeler yoluyla elde edilen birincil veriler oluşturmaktadır. Elde edilen veriler istatistiksel yöntemlerle (frekans, ortalama, Kruskal-Wallis vb.) değerlendirilmiş; toplumsal ve tarımsal yapıda meydana gelen değişmeleri ortaya koyabilmek için kuşaklararası analiz yapılmış ve çalışma yapısal-fonksiyonel bakış açısıyla ele alınmıştır. Çalışmada en önemli bulgu, üçüncü kuşağın tarımdan uzaklaşması ve tarım dışında çalışmaya eğilim göstermesi olarak saptanmıştır. Antep fıstığı tarımının geleceği ise üçüncü kuşağın eğitim kazanımlarına ve uygulanan tarım politikalarına bağlı ",
+   "outlet": "Tarım Ekonomisi Dergisi",
+   "date": "2017",
+   "url": "https://openalex.org/W2940578501",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye'de Antep fıstığı üretiminde iyi tarım uygulaması yapılan ve yapılmayan işletmelerin karşılaştırmalı ekonomik analizi",
+   "text": "Dünya genelinde tüketicilerin güvenilir gıdaya ulaşabilmeleri için, önlemler alınmaya çalışılmakta, çevre dostu tarımsal üretim yöntemleri ve karar mekanizmaları tarafından birçok uygulama, yasa, politika geliştirilmektedir. İnsan, bitki, hayvan ve çevreye zarar vermeyen sürdürülebilir bir üretimin sağlanması, artan tüketici bilinci ve duyarlılığı ile tüketicinin güvenilir gıdaya ulaşabilmesini sağlamak amacıyla geliştirilen sistemlerden birisi İyi Tarım Uygulamaları'dır (İTU). İTU, Gıda ve Tarım Örgütü (FAO) tarafından, \"tarımsal üretim sisteminin sosyal açıdan yaşanabilir, ekonomik açıdan karlı ve verimli, insan sağlığını koruyan, hayvan sağlık ve refahı ile çevreye önem veren bir hale getirmek için uygulanması gereken işlemler\" olarak tanımlanmaktadır. İyi Tarım Uygulamaları insan sağlığına ve çevreye zarar vermeyecek şekilde tarımsal üretimin yapılmasını, doğal kaynakların korunmasın",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7240954818",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Gıdada tağşiş tespiti için görüntü işleme ve yapay zekâ yaklaşımları: Antep fıstığı örneği",
+   "text": "Gıda güvenliği ve kalitesi, tüketici sağlığını korumak ve gıda endüstrisi açısından güvenilir bir ürün sunmak açısından kritik öneme sahiptir. Ancak, dünya genelinde gıda sahtekarlığı veya tağşiş sorunları, gıda endüstrisini tehdit eden bir sorun haline gelmiştir. Gıdalara kasıtlı olarak yabancı maddelerin eklenmesi veya düşük kaliteli malzemelerin kullanılması, tüketicileri yanıltarak sağlık riskleri ve güvenilirlik sorunlarına neden olmaktadır. Geleneksel yöntemlerle gıda tağşişinin tespiti karmaşık ve zaman alıcı olabilir. Ancak, son yıllarda görüntü işleme ve yapay zekâ teknikleri, bu soruna daha hızlı ve etkili bir şekilde yaklaşım sunmaktadır. Gıda sahtekârlığının tespiti ve gıda kalitesinin denetimi için görüntü işleme algoritmaları ve yapay zeka modelleri kullanmak, üreticilerin ve düzenleyicilerin daha hızlı ve doğru kararlar almasına yardımcı olacaktır. Bu tez çalışmasında, gıd",
+   "outlet": "Yozgat Bozok Üniversitesi - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7240398218",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Gaziantep İlinde Antep Fıstığı Üreten İşletmelerin Sosyo-Demografik Yapıları ve Üretim Durumu",
+   "text": "Bu çalışmada, Gaziantep ilinde Antep fıstığı üreten işletmelerin demografik yapılarının ortaya konulması, üretim durumunun belirlenmesi, üretim aşamasında işletme sahiplerinin yaptıkları işlemlerin incelenmesi, Antep fıstığı üretiminde yaşanan sorunların belirlenmesi ve üretimin geliştirilmesi yönünde önerilerin sunulması amaçlanmıştır. Türkiye’nin toplam Antep fıstığı üretiminin %31.13’ünü karşılayan Gaziantep ili çalışma alanı olarak belirlenmiştir. Araştırma kapsamına alınacak üretici sayısının belirlenmesinde “Oransal Örnekleme Yöntemi” kullanılmıştır. Antep fıstığı yetiştiriciliği yapan üreticiler ile yüz yüze görüşmeler yapılarak veriler toplanmıştır. Araştırma kapsamında işletmeler Antepfıstığı dikim alanına göre dört gruba ayrılmıştır. Gaziantep ilinin iklim özelliklerinin Antep fıstığı üretimi için uygun olması, yıllar itibari ile üretimde görülen artışın önümüzdeki yıllarda da ",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2026",
+   "url": "https://doi.org/10.24925/turjaf.v14i11.3123-3134.8981",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "TMS 16 Kapsamında Taşıyıcı Bitkiler ve Muhasebeleştirme Uygulamaları: Antep Fıstığı Örneği (Carrier Plants and Accounting Applications Under TAS 16: Pistachio Sample)",
+   "text": "Amaç –Tarım sektörünün küçülmesi, kuraklık ve iklim değişikliklerinin yaşanması, gelecekte tarımsal ürünlerde kıtlık yaşanabileceği ihtimali, tarım sektörüne bütün boyutlarıyla önem verilmesini gerektirmektedir. Tarımsal faaliyette bulunan işletmelerdeki muhasebe uygulamaları da bu açıdan üzerinde önemle durulması gereken boyutlardan biridir. TMS 16 Maddi Duran Varlıklar Standardı ile TMS 41 Tarımsal Faaliyetler Standardında yer alan hükümler bağlamında taşıyıcı bitki olarak kabul edilen ve ülkemizin önemli bir tarımsal ürünü olan Antep fıstığı yetiştiriciliği bu çalışmanın konusunu teşkil etmektedir. Çalışmanın amacı taşıyıcı bitkilerin TMS 16 Maddi Duran Varlıklar Standardı kapsamında muhasebeleştirilmesine ilişkin esasları ortaya koymaktır. Bu amaç doğrultusunda Antep fıstığı ağaçlarının ilgili standartlar çerçevesinde muhasebeleştirilmesine ilişkin işlemler uygulama örnekleri ile bir",
+   "outlet": "Journal of Business Research - Turk",
+   "date": "2023",
+   "url": "https://doi.org/10.20491/isarder.2023.1661",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "ANTEP FISTIĞI (PISTACIA VERA L.) YETİŞTİRİCİLİĞİNDE UZAKTAN ALGILAMA VE COĞRAFİ BİLGİ SİSTEMLERİNİN KULLANIMI",
+   "text": "Son yıllarda küresel ölçekte artan gıda ve diğer kaynakların talebi sonucu olarak yapılan yoğun tarımsal uygulamalar kimyasal gübre ve ilaçların daha fazla kullanımıyla toprağın, su kaynaklarının kirlenmesi ve tükenmesi, iklim değişikliği ve yüksek oranda biyolojik çeşitlilik kaybı gibi çeşitli sorunları beraberinde getirmektedir. Bu nedenle önceden yapılan verimlilik ve üretim arttırma hedefi yerine günümüzde Brundtland Raporu'nun 1987'de yayınlanmasından bu yana önem kazanan sürdürülebilir tarımsal uygulamalar ile üretimin sağlanması amaçlanmaktadır. Bu kapsamda ürün kalitesinin arttırılmasıyla elde edilen gelirleri artırma, daha az girdi kullanımıyla çevreye olan zararı azaltma, yeterli miktarda besleyici gıdaların üretimiyle gıda güvenilirliğini sağlama, doğal kaynakların ve doğal dengenin korunması gibi konular öncelikli hale gelmektedir (Velten ve ark., 2015). Sürdürülebilir tarımd",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7241349873",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye'de mevsimlik tarım işçilerinin çalışma yaşamı: Gaziantep'te fıstık toplama işçileri örneği",
+   "text": "Tarım sektörü, gıda gereksiniminin karşılanması için ülke ekonomilerinde önemli yer tutmaktadır. Bu bağlamda tarımsal üretim faaliyetlerinin gerçekleştirilmesine, mevsimlik tarım işçileri önemli katkılar sunmaktadır. Türkiye'de mevsimlik tarım işçilerinin sayısı kesin olarak bilinmemekle birlikte yılın belirli dönemlerinde binlerce mevsimlik tarım işçisinin çalıştığı tahmin edilmektedir. Türkiye'nin farklı bölgelerinde, farklı mevsimler itibariyle mevsimlik tarım işçileri, üretim ve hasat süreçlerinde yer almak için yer değiştirmektedir. Söz konusu yer değişikliği iller arasında gerçekleşebildiği gibi aynı il içerisinde de yaşanabilmektedir. Bu durum ise gezici ve geçici işçiliği meydana getirmektedir. Bu bağlamda ister gezici olsun ister geçici olsun mevsimlik tarım işçileri, yaşam ve çalışma koşullarından kaynaklı sorunlarla karşılaşmaktadır. Nitelik sahibi olmama, eğitimsiz olma durum",
+   "outlet": "Istanbul University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7241763633",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Siirt Yöresi Fıstık Üreticilerinin Sulama Egilimlerinin Belirlenmesi",
+   "text": "Antepfistigi yetistiriciligi Turkiye’de bircok Il’de yapilmasina karsin, agirlikli olarak, iklim ve topografyanin uygunlugu nedeniyle Guneydogu Anadolu Bolgesinde yapilmaktadir. Bolge illeri icerisinde Gaziantep ve Sanliurfa basta olmak uzere Adiyaman, Mardin ve Siirt’te yogun olarak yetistirilmekte olup bolge ekonomisi uzerinde onemli etkiye sahiptir. Ancak Gaziantep ve Sanliurfa gibi bolgelerde daha cok yerli cesitlerin yetistiriciligi yapilirken, Siirt yoresinde, bolgeye uyum saglamis Siirt cesidi yetistirilmektedir. Siirt Bolge ikliminin karasal ozellik gostermesi, yaz mevsiminin asiri sicak, yagis rejimindeki duzensizlik, fistik yetistiriciliginde diger kulturel uygulamalarla beraber bolgede sulamayi da zorunlu kilmaktadir. Fistik yetistiricilerin sulamaya karsi olan egilimlerinin belirlenmesi amaciyla, Siirt ili ve ilcelerinde, ureticilerle yuz yuze gorusme yoluyla yurutulen bu cal",
+   "outlet": "SDÜ Ziraat Fakültesi Dergisi",
+   "date": "2018",
+   "url": "https://openalex.org/W2907005164",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Siirt Fıstığı Yetiştiriciliğinde Üretici Davranışları",
+   "text": "Siirt fıstığı, antepfıstığı meyvesinin yöreye has bir çeşididir. Yöredeki birçok ailenin geçim kaynağı olan bu meyvenin üretim faaliyetlerinin nasıl yürütüldüğü büyük önem taşımaktadır. Bu çalışma, Siirt ilinde bulunan antepfıstığı üreticilerinin sahadaki üretim davranışlarını araştırmak amacıyla yürütülmüştür. Çiftçi Kayıt Sisteminde (ÇKS) kayıtlı olan fıstık üreticisi sayısı baz alınarak 99 üretici ile anket çalışması yapılmıştır. Üreticilerin eğitim durumu, sahip oldukları arazi varlığı, aile nüfusu, borçlanma durumları, toprak işleme teknikleri, toprak verimliliği durumu, sulama durumu, yetiştiriciliği yapılan çeşitler ve bahçelerde kullanılan tozlayıcı çeşitler gibi fıstık yetiştiriciliğinde uygulanan tüm işlemlerin nasıl yapıldığı ile ilgili temel sorular sorularak üreticilerin geleneksel hale gelmiş mevcut üretim alışkanlıkları tespit edilmeye çalışılmıştır. Çalışmamıza katılan ür",
+   "outlet": "ISPEC Journal of Agricultural Sciences",
+   "date": "2020",
+   "url": "https://doi.org/10.46291/ispecjasvol4iss2pp36-50",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Siirt, Batman ve Gaziantep İllerinde Fıstık İşleme Tesislerinin Sürdürülebilirliği",
+   "text": "Amaç: Bu çalışmada Siirt, Gaziantep ve Batman illerinde bulunan 30 fıstık işleme tesisinin 2021 yılına ilişkin verileri anket yoluyla elde edilmiş olup, tesislerin yapısal özellikleri, makine ve ekipman dağılımları, başlıca sorunları ve sürdürülebilirlik düzeyinin belirlenmesi amaçlanmıştır. Tasarım / metodoloji / yaklaşım: Tesislerinin ekonomik, sosyal, çevresel ve genel sürdürülebilirlik düzeyini belirlemek amacıyla kompozit sürdürülebilirlik endeksi hesaplanmıştır. Endeks değerlerinin belirlenmesinde Faktör Analizi kullanılmıştır. Faktör analizi yardımıyla fıstık işleme tesislerinin sürdürülebilirliğini kapsayan 13 temel sürdürülebilirlik göstergesi seçilmiştir. Bulgular: Fıstık işleyen tesislerin ekonomik sürdürülebilirlik endeksi, 0,36, sosyal sürdürülebilirlik endeksi 0,75, çevresel sürdürülebilirlik endeksi 0,30 ve genel sürdürülebilirlik endeksi 0,45 olarak belirlenmiştir. Fıstık",
+   "outlet": "Tarım Ekonomisi Dergisi",
+   "date": "2023",
+   "url": "https://doi.org/10.24181/tarekoder.1396452",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Fıstık (Pistacia vera L.) Yaprağından Gümüş Nanopartikül (AgNP)’lerin Sentezi, Karakterizasyonu ve Antimikrobiyal Aktivitesinin İncelenmesi",
+   "text": "Bu çalışmanın amacı, fıstık (Pistacia vera L.) bitki ekstraktı kullanılarak, yeşil sentez yöntemi ile gümüş nanopartikül (AgNP)’lerini sentezlemektir. Yeşil sentez; çevre dostu ve maliyet açısından ucuz olması, kimyasal ve fiziksel yöntemlerden daha çok tercih edilen nanopartiküllerin kolay bir şekilde elde edilmesi ile bilinen biyolojik bir yöntemdir. Reaksiyon sonucunda elde edilen AgNP’ler, UV görünür spektrofotometre (UV-vis), fourier-dönüştürülmüş kızılötesi spektroskopisi (FTIR), X-Işını kırınımı (XRD), termogravimetrik ve diferansiyel termal analizi (TGA-DTA), taramalı elektron mikroskobu ve enerji yayılımlı X-ışını cihazı (SEM-EDX) kullanılarak karakterize edilmiştir. Gümüş nanopartiküllerin 460.67 nm’de maksimum absorbansa sahip olduğu görülmüştür. AgNP’lerin indirgenmesinde rol olan fitokimyasalları analiz etmek için FTIR analizi yapılmıştır. Debye-Scherrer’s denkleminden yarar",
+   "outlet": "Türkiye Tarımsal Araştırmalar Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.19159/tutad.493006",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Pistacialarda sorun olan Septoria pistaciarum Caracc.’a karşı bazı fungisitlerin etkinliklerinin belirlenmesi",
+   "text": "Antep fıstığı (Pistacia vera L.), yüksek besin değerine sahip olması ve uluslararası pazarlarda da talep görmesi nedeniyle stratejik bir tarım ürünü olarak kabul edilir. Son yıllarda üretim alanlarının genişlemesiyle birlikte, Antep fıstığı yetiştiriciliği artarken, hastalık ve zararlılarla mücadele ön plana çıkmaktadır. Septoria pistaciarum Caracc.’ın, sebep olduğu Septoria yaprak lekesi hastalığı Antep fıstığı ağaçlarında yaprak lekeleri oluşturan önemli bir fungal patojendir. Bu çalışmada farklı Pistacia türlerinden elde edilen on izolat üzerinde farklı gruptan yer alan fungisitlerin etkinlikleri araştırılmıştır. Patojen fungusun in vitro miseliyal radial gelişimin inhibe edilmesinde azoxystrobin + difenoconazole etken maddeli fungisitin 1.25 ml l-1 dozunda %85.15 düzeyinde en yüksek oranda gelişimin engellendiği, dodine’in 0.3 ml l-1 dozunda fungal gelişimin %10.30 ile en düşük düzey",
+   "outlet": "Bitki Koruma Bülteni",
+   "date": "2025",
+   "url": "https://doi.org/10.16955/bitkorb.1572782",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Sert kabuklu meyve ağaçlarında sorun olan botryosphaeria geriye ölüm hastalık etmenlerine karşı endofit ve epifit bakteriyel izolatların in vitro biyokontrol etkinliklerinin belirlenmesi",
+   "text": "İnsanların sağlıklı beslenme konusunda bilinçlenmesinin bir sonucu olarak günümüzde sert kabuklu meyvelere olan ilgi giderek artmaktadır. Ülkemizde ekonomik öneme sahip yetiştiriciliği yapılan sert kabuklu meyvelerin başında Antep fıstığı (Pistacia vera L.), ceviz (Juglans regia L.), fındık (Corylus avellana L.) ve badem (Prunus dulcis L.) gelmektedir. Son yıllarda ülkemizde yetiştiriciliği yapılan ceviz, badem, fındık ve Antep fıstığı ağaçlarında geriye doğru ölüm, gövde, dal ve yapraklarda kurumalar şeklinde hastalık belirtilerine Botryosphaeria, Cytospora, Diplodia, Lasiodiplodia, Neofusicoccum ve Phomopsis cinslerine ait fungal etmenlerin neden olduğu bildirilmiştir. Sert kabuklu meyvelerde sorun olan bu etmenler konusunda çok sınırlı veri bulunduğundan, söz konusu hastalık etmenlere yönelik çalışmalara rastlanılmamıştır. Bu çalışmada, (i) ceviz, badem, Antep fıstığı ve fındık gibi f",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7240424780",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Classification of closed and open shell pistachio nuts by machine learning algorithms",
+   "text": "Antep fıstığı, besin değeri yüksek ve hoş tadı nedeniyle dünya çapında yaygın olarak tüketilen bir fıstık türüdür. Genellikle Antep fıstığı açık veya kapalı kabuklu olarak satılmaktadır. Ancak, kapalı kabuklu Antep fıstığı tüketiciler tarafından tercih edilmemekte ve bu da fıstığın ticari değerinin düşmesine neden olmaktadır. Üretim süreçleri ve işleme sırasında kalite kontrolünü sağlamak için açık ve kapalı uçlu Antep fıstığı kabuklarını ayırt edebilmek esastır. Bu işlem manuel olarak veya mekanik cihazlar kullanılarak yapılabilir. Manuel sınıflandırma işlemi işçiler tarafından yapılmakta olup bu şekilde yapılan ayırma işlemi zaman ve maliyet açısından verimsiz sayılmaktadır. Mekanik sınıflandırma işleminde ise fıstığının mekanik olarak ayrılması, ayıklama işleminde kullanılan iğne mekanizması nedeniyle açık kabuklu fıstıkların iç kısımlarına zarar verebilmektedir. Bu çalışma, Antep fıs",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7241810807",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tarımsal Atık Materyal Kullanılarak Sucul Çözeltiden Chrysoidine Y Boyasının Giderimi",
+   "text": "Özet -Bu çalışmanın amacı, adsorbent olarak Antep fıstığı kabuğu kullanılarak Chrysoidine Y azo boyasının adsorpsiyonunu araştırmaktır. Temas süresi, pH, partikül boyutu, başlangıç boya ve adsorbent dozajı, iyonik yükün sorpsiyona etkisi ve ayrıca adsorbentin rejenerasyon ve yeniden kullanım verimliliği araştırılmıştır. Maksimum sorpsiyon -0,212 +0,106 mm partikül boyutu, pH 5, 2,5 saat denge süresi ve 1,0-1,25 g/100 mL adsorbent dozajında elde edilmiştir. Adsorpsiyon kinetik çalışmaları verilerin sözde ikinci derece kinetik modelle en iyi korelasyonu sağladığını, bu durumda kimyasal sorpsiyonun hız sınırlayıcı aşama olabileceği belirlenmiştir. Korelasyon katsayılarına göre adsorpsiyon prosesinin Freundlich izotermine daha çok uyduğu görülmektedir. Fıstık kabukları 79,37 mg/g adsorpsiyon kapasitesi ile sucul çözeltiden Chrysoidine Y'nin giderimi için iyi bir performans göstermiştir. Adso",
+   "outlet": "International Journal of Multidisciplinary Studies and Innovative Technologies",
+   "date": "2020",
+   "url": "https://openalex.org/W3095198060",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Endüstriyel biyokütle atıklarının pirolizi ve ürünlerin karakterizasyonu",
+   "text": "Bu çalışmada bir tarım endüstrisi atığı olan Antep fıstığı (AF) kabuklarının termal bozunma karakteristiği ve piroliz kinetiği incelenmiştir. Termogravimetrik analiz (TGA) cihazı ile farklı ısıtma hızlarında (5, 10, 20 oC/dk) ve 80 mL/dk hızla beslenen inert azot atmosferinde piroliz işlemi gerçekleştirilmiş ve AF kabuklarının termal davranışı belirlenmiştir. TGA'dan alınan veriler izodönüşümsel Modifiye Kissinger-Akahira-Sunose, Ozawa-Flynn-Wall ve Dağılımlı Aktivasyon Enerjisi Modeli kullanılarak AF kabuklarının piroliz reaksiyonu kinetik parametreleri (aktivasyon enerjisi, frekans faktörü) hesaplanmıştır. Aktivasyon enerjisi ve frekans faktörü için ortalama değerler sırasıyla 127,9; 131,5; 128,3 kJ/mol ve 3,78E+07; 3,88E+07; 2,119E+13 dk-1 olarak hesaplanmıştır. Düşük enerji içeriğine sahip linyit kömürünün kullanımının yol açtığı sorunları azaltmak amacıyla AF kabukları farklı oranla",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7241463262",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estudio de la difusión del Almendro y Pistacho en Andalucía y España. Modelos Logísticos de Difusión de Innovaciones en Agricultura",
+   "text": "La difusión de innovaciones es considerada el determinante más importante del crecimiento económico (Stoneman, 1986). Las primeras referencias sobre difusión de cultivos se encuentran en estudios sobre el maíz híbrido en EEUU (Ryan y Gross, 1943 y Griliches, 1957), aunque sobre dinámica de poblaciones se encuentran en Verhulst (1847). El proceso de difusión tiene lugar cuando una innovación se comunica a través de los miembros de un grupo social (Rogers, 1995). Se han propuesto diversos modelos para explicar los aspectos temporales de la difusión (Floyd, 1968; Easingwood et al., 1981 y 1983; Skiadas, 1985; Skiadas y Giovanis, 1997; Bass, 1969 y 2004). La difusión se ha afrontado desde diferentes perspectivas y ha sido considerada en disciplinas como la biología, la demografía, la economía, la agricultura. Los modelos de difusión tienen tres propósitos (Rogers, 1995). En primer lugar, tie",
+   "outlet": "Universidad de Córdoba Insitutional Repository (Universidad de Córdoba)",
+   "date": "2026",
+   "url": "https://openalex.org/W7204505326",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Detecció i segmentació d'obertures de pistatxos usant Deep Learning",
+   "text": "[ES] El objetivo del proyecto es ser capaz de determinar si un pistacho aparece abierto o cerrado en una vista del mismo. Inicialmente, simplemente se realizará una clasificación abierto/cerrado. En una segunda fase, se pretende segmentar la apertura del pistacho con el fin de poder establecer medidas sobre la apertura (longitud y anchura de la apertura) empleando supervisión débil, es decir sin tener que anotar donde están las aperturas en las imágenes. La clasificación de pistachos es un problema de interés industrial, y de hecho las imágenes empleadas en el TFG han sido cedidas por una empresa que fabrica y comercializa máquinas de inspección automática. Para el desarrollo del TFG se emplearán redes convolucionales profundas.",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2025",
+   "url": "https://openalex.org/W7207154372",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Ensamblaje de modelos para el seguimiento de las necesidades hídricas de los cultivos leñosos mediante Teledetección",
+   "text": "La expansión de cultivos en regadío como el almendro y el pistacho en zonas áridas y semiáridas supone un desafío en un contexto de escasez de recursos hídricos. La Teledetección va ganando relevancia en el seguimiento de las necesidades hídricas de estos cultivos, gracias a la disponibilidad de imágenes de satélite cada vez con mayor resolución espacial y temporal. Sin embargo, los modelos presentan ciertas limitaciones que trasladan incertidumbre a las estimaciones. En este trabajo presentamos el ensamblaje de modelos como técnica para acotar la incertidumbre en las necesidades hídricas, con especial interés en los leñosos. El estudio se centra en la provincia de Albacete, durante los años 2022-2024, y se combinan dos modelos de balance de energía, como son METRIC y SenET_TSEB, con un modelo de balance de agua asistido por imágenes NDVI, para obtener series temporales de evapotranspira",
+   "outlet": "Congresos UEX actas de congresos",
+   "date": "2026",
+   "url": "https://doi.org/10.17398/3101-7177.2.183",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "LA TRANSICIÓN A LA SOSTENIBILIDAD DE LAS CADENAS DE VALOR AGROALIMENTARIAS EN ESPAÑA; UN NUEVO MODELO DE COOPERACIÓN. López-Tello Blazquez, Luisa",
+   "text": "El presente trabajo realiza un análisis crítico sobre el sistema agroalimentario en España y la necesidad de estudio que existe para someterlo a una transición que lo convierta en un modelo más justo y sostenible. Tras un estudio profundo de este sistema sociotécnico se manifiestan una serie de grietas dentro de las cadenas de valor agroalimentarias que impiden una transición sostenible del sistema. Cómo solución se propone el fenómeno de la cooperación; en especial el trabajo se centra en dos modos de asociación relevantes en el sistema agrario español que han paliado con éxito muchos de los problemas mencionados a lo largo del trabajo. No obstante, el trabajo estudia en profundidad el caso de una asociación agraria; la Asociación de Productores de Pistachos de Albacete, como un nuevo modelo de cooperación mixta que pretende acortar la cadena de valor del cultivo del pistacho con el obj",
+   "outlet": "Comillas Repository (Comillas Pontifical University)",
+   "date": "2022",
+   "url": "https://openalex.org/W7169965520",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Desarrollo de un sistema de riego con escasos recursos hídricos",
+   "text": "El proyecto que se presenta a continuación pretende estudiar, diseñar, calcular y optimizar el sistema de riego más apropiado para una explotación agrícola con escasos recursos hídricos y con una independencia plena del uso de electricidad, es decir, el objetivo final es conseguir un sistema de riego deficitario, donde tanto el consumo de energía y agua, como el coste económico del mismo sean especialmente bajos. Se ha considerado una explotación agrícola de árboles pistachos en la comunidad de Castilla-La Mancha, pues en la actualidad se está produciendo un fuerte incremento en el número de estas plantaciones en ausencia de riego. A pesar de que el cultivo del pistacho es una de las alternativas más rentables para la agricultura de secano, hay estudios que se han realizado a lo largo de los años y que demuestran que aunque el pistacho sea una planta productiva con un consumo de agua mín",
+   "outlet": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+   "date": "2019",
+   "url": "https://openalex.org/W2988260791",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Advances in performance and sustainability of metalsulfur batteries: functional materials for the transition from lithium to sodium",
+   "text": "La transformación digital, el crecimiento de infraestructuras basadas en inteligencia artificial, la expansión de los centros de datos y la electrificación del transporte han incrementado drásticamente la demanda de energía eléctrica y de sistemas eficientes de almacenamiento. En este escenario, las baterías son esenciales no solo para dispositivos electrónicos, sino también para infraestructuras críticas y vehículos eléctricos. Sin embargo, el sistema energético actual exige alternativas sostenibles que garanticen seguridad, estabilidad y menor impacto ambiental. Las baterías de ion litio (LIBs) han liderado el mercado gracias a su alta densidad de energía, eficiencia y fiabilidad. Su desarrollo (reconocido con el Premio Nobel de Química en 2019) permitió avances fundamentales en electrónica portátil y movilidad eléctrica. No obstante, su expansión global revela importantes limitaciones",
+   "outlet": "Universidad de Córdoba Insitutional Repository (Universidad de Córdoba)",
+   "date": "2026",
+   "url": "https://openalex.org/W7135165747",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Precisió i incertesa en la classificació d'imatges per a l'indústria alimentària: un enfocament basat en xarxes neuronals convolucionals deterministes i Bayesianes.",
+   "text": "[ES] Este Trabajo Final de Máster trata el problema de clasificación automática de imágenes de pistachos de las variedades Kirmizi y Siirta, mediante técnicas avanzadas de Deep Learning. El propósito principal es evaluar y comparar el rendimiento de modelos basados en redes neuronales convolucionales, tanto deterministas como bayesianos, considerando no solo su precisión, sino también su capacidad para estimar la incertidumbre asociada a las predicciones. Los modelos deterministas utilizados se basan en arquitecturas convolucionales preentrenadas sobre grandes conjuntos de imágenes, llevando a cabo una adaptación a la tarea mencionada mediante la técnica fine-tuning. Esta estrategia permite aprovechar el conocimiento previo adquirido por las redes, disminuyendo así el tiempo de entrenamiento y optimizando la generalización incluso con conjuntos de datos limitados. Por otra parte, se impl",
+   "outlet": "Hispana",
+   "date": "2025",
+   "url": "https://openalex.org/W7206367963",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Detección de riego mediante series temporales Sentinel-1 y Sentinel-2 sobre campos de frutales",
+   "text": "En países caracterizados por climas áridos y semiáridos, el riego juega un papel importante porque reduce la pérdida de rendimiento afectada por el estrés hídrico. Sin embargo, la sobreexplotación del agua por parte del sector agrícola puede conducir a la escasez de recursos hídricos. Es por esto que la extensión de los campos de regadío ha requerido la implementación de diversas estrategias y políticas de riego para el ahorro de agua. La gestión eficaz del agua regional o de mayor escala depende de la demanda de riego estimada a partir de mapas de áreas irrigables o de estadísticas nacionales y regionales de áreas irrigadas, que a menudo son inexactas. Estos datos estadísticos no siempre son de calidad confiable porque: (i) generalmente no reflejan en el tiempo la distribución espacial de las áreas irrigadas y de secano, (ii) también cuando los agricultores no reportan el riego. En cons",
+   "outlet": "Congreso Nacional de Riegos",
+   "date": "2024",
+   "url": "https://doi.org/10.17561/xxxix_cnr.d-03-2023",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Determinación de residuos de plaguicidas problemáticos en productos vegetales y suelos mediante cromatografía-espectrometría de masas en tándem",
+   "text": "Actualmente, el uso de productos fitosanitarios para proteger a los cultivos está muy extendido. La presencia de residuos de estos compuestos en productos alimentarios y en el medioambiente puede suponer un riesgo para la salud de las personas y de los animales, así como para los ecosistemas, si no existen controles rigurosos sobre su uso. Para autorizar un plaguicida y controlar la presencia de sus residuos, la legislación europea establece límites máximos de residuos (LMR), que, a nivel comunitario, deben cumplirse para asegurar la protección de la salud. Aunque existen muchos métodos analíticos destinados a determinar plaguicidas de diversas familias de forma conjunta (métodos multirresiduales), en ocasiones se deben desarrollar métodos específicos para ciertos plaguicidas problemáticos que, por sus propiedades fisicoquímicas, requieren tratamientos especiales, y que en cualquier caso",
+   "outlet": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+   "date": "2015",
+   "url": "https://openalex.org/W2501460452",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Aflatoxin Problem in International Trade of Pistachios and Solution Suggestions",
+   "text": "Consumption of hard-shelled fruits is increasing because of containing high amounts of mineral substances, vitamins, antioxidants, and polyphenols. Aflatoxins are toxic substances usually produced by fungi called Aspergillus flavus or Aspergillus parasiticus and have carcinogenic effect. Aflatoxin contamination in hard-shelled fruits, which have an important place in the domestic and foreign markets, is one of the leading negative situations that threaten human health and cause serious economic losses to producers in international markets. For this reason, aflatoxin contamination limit has been set for each hard-shelled fruit traded by food organizations. Fresh fruits, vegetables, and hard-shelled fruits have a substantial share in our country's agricultural exports. Among the hard-shelled fruits, pistachio is a product with high economic value and highly demanded both at national and in",
+   "outlet": "Bilecik Şeyh Edebali Üniversitesi Fen Bilimleri Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.35193/bseufbd.1038949",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "IRRIGATION FACILITIES, PROBLEMS AND SOLUTIONS CONCERNING PISTACHIO GROWING IN SIIRT REGION",
+   "text": "Growing of Siirt type of pistachio has a significant potential in the agriculture of Siirt province. As a result of the studies on this issue performed by public and legal institutions in recent years, while about 2000 tons of products were taken from the area in 4545.3 ha in 2002, these values reached about 11.000 tons of products in 25.000 ha by the end of 2014. Considering the climatic conditions of the region, the fact that summer is very hot and irregularity in the precipitation regime further increase the importance of irrigation and make it necessary for cultural practices in farming. However, pistachio orchards are not irrigated or tried to be contented with a little water due to the reasons such as the topographical structure of the area where farming is performed, irrigation water constraints, and any other reasons. The questionnaire study was carried out to determine the local",
+   "outlet": "AgroLife Scientific Journal",
+   "date": "2016",
+   "url": "https://doi.org/10.17930/agl201613",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A comprehensive approach to pistachio oil production",
+   "text": "Purpose The high content of unsaturated fatty acids and the elevated presence of bioactive compounds make pistachio oil a healthy product with great commercial potential. One of the primary constraints for its production is the lack of information regarding oil extraction from an industrial perspective. The purpose of this paper is to ensure the success of pistachio oil production at a commercial scale, attention should be paid to the effect of the main extraction procedures on the characteristics of oil, the consumer acceptance of these oils and their production cost. Design/methodology/approach Comparison and evaluation of the physicochemical and sensory characteristics and production cost of oil extracted using two different production lines (hydraulic press and screw press) are considered here. Findings Slight differences were found in the physicochemical analysis, but significant di",
+   "outlet": "British Food Journal",
+   "date": "2017",
+   "url": "https://doi.org/10.1108/bfj-08-2016-0373",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Distribution of water loss via evapotranspiration in a pistachio tree orchard under drip irrigation and non-irrigation conditions",
+   "text": "The present study aimed to measure the distribution of water loss via evapotranspiration (ET) in a pistachio tree orchard under drip irrigation and non-irrigation conditions at the experimental orchard of the Pistachio Research Institute, Gaziantep, Turkey. The experimental design consisted of a 10 × 10 m2 grid system constructed of PVC pipes spaced 2 m apart (horizontally and vertically) that was placed around each tree for the drip irrigation condition (water applied every 7 days) and the non-irrigated condition. Moisture content was measured using the neutron scattering method for both treatments. Water loss via ET was estimated based on the soil water balance method, which included measurement of soil moisture, precipitation, and irrigation. Total water loss via ET under drip irrigation conditions was 518 mm vs 220 mm under non-irrigated conditions. Water loss via ET for the total so",
+   "outlet": "Soil and Water Research",
+   "date": "2015",
+   "url": "https://doi.org/10.17221/60/2014-swr",
+   "countries": [
+    "FR",
+    "IT",
+    "TR",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Pistachio oil: A review on its chemical composition, extraction systems, and uses",
+   "text": "Pistachio is one of the preferred nuts worldwide due to the health benefits associated to its consumption. It contains 50–62% of oil that can be extracted with different methods: organic solvents, supercritical fluids, and pressure systems. The most common extraction methods to obtain virgin pistachio oils are the pressure methods (screw press or hydraulic press). Although slight variations can be found in the oil depending on the system used, the pistachio oil is characterized by the richness in unsaturated fatty acids. It also contains a high proportion of sterols compared to other nut oils, and exhibits a high antioxidant capacity. It can be used in many ways as a gourmet ingredient in the food industry and also in the cosmetic industry. Practical applications: Pistachio oil is a valuable product from the gastronomy point of view. Knowledge on the extraction process conditions may hel",
+   "outlet": "European Journal of Lipid Science and Technology",
+   "date": "2016",
+   "url": "https://doi.org/10.1002/ejlt.201600126",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Overwintering Ecology and Novel Trapping Strategies for Sustainable Management of the Common Pistachio Psyllid (Agonoscena pistaciae) in Pistachio Orchards",
+   "text": "The pistachio psyllid (Agonoscena pistaciae) is a significant pest in pistachio (Pistacia vera) orchards, leading to serious economic losses. Understanding its overwintering behaviour is essential for developing effective pest control strategies. This study aimed to identify the overwintering habitats of A. pistaciae and to explore an alternative nature-based trapping method to managing its population. Field surveys were conducted over two years (2020-2022) in five key pistachio-growing regions of southern Türkiye. Our findings suggest that the A. pistaciae primarily overwinters in the mature cones of Turkish pine (Pinus brutia) and Mediterranean cypress (Cupressus sempervirens), as well as on the semi-evergreen leaves of oak trees (Quercus brantii, and Q. infectoria). Based on these observations, we developed cone-based overwintering traps and deployed them in pistachio orchards. These ",
+   "outlet": "Insects",
+   "date": "2025",
+   "url": "https://doi.org/10.3390/insects16111150",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A regional supplementary cementitious material for the cement industry: Pistachio shell ash",
+   "text": "",
+   "outlet": "Journal of Cleaner Production",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.jclepro.2020.124810",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Biogas production from pistachio (Pistacia vera L.) processing waste",
+   "text": "",
+   "outlet": "Biocatalysis and Agricultural Biotechnology",
+   "date": "2015",
+   "url": "https://doi.org/10.1016/j.bcab.2015.10.009",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Value Chain Analysis of Siirt Pistachio Sector in Türkiye",
+   "text": "",
+   "outlet": "Applied Fruit Science",
+   "date": "2025",
+   "url": "https://doi.org/10.1007/s10341-025-01550-0",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Effect of Pistachio Vera Shell Ash on Concrete Performance",
+   "text": "Cement production is a major contributor to global energy consumption and CO2 emissions, prompting the need for sustainable alternatives in the construction industry. This study investigates the potential of Pistachio Vera Shell Ash (PSA), an agricultural waste, as a partial replacement for cement in concrete. PSA was substituted at 3%, 5%, and 10% by weight of CEM I 42.5 R cement in concrete mixtures, and its effects on the physical, mechanical, and microstructural properties of concrete were evaluated. The results indicate that as the PSA substitution rate increased, the water demand of the concrete mixtures rose, leading to reduced workability. At the 3% replacement level, the compressive strength of the concrete remained comparable to that of plain concrete and only a 10% reduction was observed at 28 days. However, higher substitution rates (5% and 10%) resulted in significant streng",
+   "outlet": "Bitlis Eren Üniversitesi Fen Bilimleri Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.17798/bitlisfen.1602440",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Pistachio genomes provide insights into nut tree domestication and ZW sex chromosome evolution",
+   "text": "Pistachio is a nut crop domesticated in the Fertile Crescent and a dioecious species with ZW sex chromosomes. We sequenced the genomes of Pistacia vera cultivar (cv.) Siirt, the female parent, and P. vera cv. Bagyolu, the male parent. Two chromosome-level reference genomes of pistachio were generated, and Z and W chromosomes were assembled. The ZW chromosomes originated from an autosome following the first inversion, which occurred approximately 8.18 Mya. Three inversion events in the W chromosome led to the formation of a 12.7-Mb (22.8% of the W chromosome) non-recombining region. These W-specific sequences contain several genes of interest that may have played a pivotal role in sex determination and contributed to the initiation and evolution of a ZW sex chromosome system in pistachio. The W-specific genes, including defA, defA-like, DYT1, two PTEN1, and two tandem duplications of six ",
+   "outlet": "Plant Communications",
+   "date": "2022",
+   "url": "https://doi.org/10.1016/j.xplc.2022.100497",
+   "countries": [
+    "AU",
+    "CN",
+    "DE",
+    "ES",
+    "TR",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of genetic structure of pistachio through whole genome resequencing",
+   "text": "Pistachio (Pistacia vera L.) is the only edible and cultivated species. Pistachio is the only economically importance and dioecious species in the genus Pistacia. There are basic problems in pistachio breeding such as dioecious flower structure, long juvenile period and alternate bearing. These problems can be overcome not with classical breeding methods, but with modern molecular breeding methods. In this study, very high numbers of single nucleotide polymorphism (SNP), insertion/deletion (InDel), structural variants (SV) and copy number variation (CNV) were determined by using the next generation sequencing data of the pistachio genotype obtained with 15x sequencing coverage. A total of 1,785,235 SNP, 260,683 InDel, 5,227 SV and 1,914 CNV variants identified in PvF217 pistachio genotype. The variant density was calculated as one variant per 292 base. The distribution of the obtained va",
+   "outlet": "International Journal of Agriculture Environment and Food Sciences",
+   "date": "2022",
+   "url": "https://doi.org/10.31015/jaefs.2022.1.18",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Biogas production from pistachio (Pistaciavera L.) de-hulling waste",
+   "text": "Pistachio processing wastes create significant waste management problems unless properly managed. However, there are not well-established methods to manage the waste generated during the processing of pistachios. Anaerobic digestion can be an attractive option not only for the management of pistachio processing wastes but also producing renewable energy in the form of biogas. This study investigated anaerobic digestibility and biogas production potential of pistachio de-hulling waste from wet de-hulling process. Best to our knowledge, this is the first report on biogas production from pistachio de-hulling waste. The results indicated that (1) anaerobic digestion of pistachio de-hulling wastewater, solid waste, and their mixtures in different ratios is possible with varying levels of performance; (2) 1 L of de-hulling wastewater (chemical oxygen demand concentration of 30 g/L) produced 0.",
+   "outlet": "International Journal of Green Energy",
+   "date": "2016",
+   "url": "https://doi.org/10.1080/15435075.2016.1206001",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A New Lightweight Hybrid Model for Pistachio Classification Using Transformers and EfficientNet",
+   "text": "In recent years, Vision Transformers (ViTs) have gained prominence as a highly effective method for image classification, often outperforming traditional Convolutional Neural Networks (CNNs). However, their relatively slow processing speed limits their practical use, particularly in real-time applications. Conversely, CNN-based transfer learning models provide faster inference but may struggle with classification accuracy on complex datasets. To address these challenges, Temporal Coordinate Attention (TCA) modules have been introduced to optimize efficiency and performance. This study proposes a hybrid architecture combining EfficientNet, Vision Transformer, and Temporal Channel Attention modules that integrates the accuracy of ViTs, the computational efficiency of CNNs, and the enhancement capabilities of TCA modules. The model is designed to classify Siirt and Kirmizi pistachio varieti",
+   "outlet": "IEEE Access",
+   "date": "2025",
+   "url": "https://doi.org/10.1109/access.2025.3567774",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Tracing pistachio nuts’ origin and irrigation practices through hyperspectral imaging",
+   "text": "Pistachio trees have become a significant global agricultural commodity because their nuts are renowned for their unique flavour and numerous health benefits, contributing to their high demand worldwide. This study explores the application of Hyperspectral Imaging (HSI) and Machine Learning (ML) to determine pistachio nuts' geographic origin and irrigation practices, alongside predicting essential commercial quality and yield parameters. The study was conducted in two Spanish orchards and employed HSI technology to capture spectral data. It used ML models like Partial Least Squares (PLS), Support Vector Machine (SVM), and Extreme Gradient Boosting (XGBoost) for analysis. The results demonstrated high accuracy in classifying pistachios based on origin, with accuracies exceeding 94%, and in assessing water content and colour pigments, where both PLS and SVM models achieved 99% accuracy. Th",
+   "outlet": "Current Research in Food Science",
+   "date": "2024",
+   "url": "https://doi.org/10.1016/j.crfs.2024.100835",
+   "countries": [
+    "DE",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Rapid detection of adulteration in pistachio based on deep learning methodologies and affordable system",
+   "text": "",
+   "outlet": "Multimedia Tools and Applications",
+   "date": "2023",
+   "url": "https://doi.org/10.1007/s11042-023-16172-5",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "labour",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S6",
+    "S7",
+    "S56"
+   ],
+   "tr": {
+    "title": "Fıstık Üretiminde İşçi Bulma Zorluğu ve Mevsimlik İşçilerin Zorlu Çalışma Koşulları",
+    "statement": "Üretim ölçeğini 30 bin fidanla başlayıp 1 milyon 250 bin adete çıkaran fıstık üreticileri tarlada çalıştıracak işçi bulamazken, fıstık toplayan gezici ve geçici mevsimlik tarım işçileri niteliksizlik, eğitimsizlik, yetersiz yaşam ve çalışma koşullarıyla karşı karşıyadır.",
+    "existing": "Mevsimlik tarım işçiliği istihdamı ve iller arası/il içi işçi göçü.",
+    "shortcoming": "İş gücü arzındaki yetersizlikler ve mevsimlik işçilerin yaşam/çalışma koşullarındaki olumsuzluklar üretimin sürdürülebilirliğini zorlaştırmaktadır.",
+    "doubt": "",
+    "impact": "1 milyon 250 bin fidanlık bahçelerde işçi temin edilememesi."
+   },
+   "en": {
+    "title": "Labor Shortages in Pistachio Production and Adverse Conditions for Seasonal Workers",
+    "statement": "Pistachio producers scaling operations from 30,000 to over 1,250,000 seedlings face critical shortages of field workers, while itinerant/temporary seasonal harvest workers deal with lack of training and poor living and working conditions.",
+    "existing": "Reliance on seasonal agricultural worker migration.",
+    "shortcoming": "Inadequate labor supply and poor working conditions jeopardize harvest timeliness and operational sustainability.",
+    "doubt": "",
+    "impact": "Inability to find sufficient harvest labor for orchards exceeding 1.25 million trees."
+   },
+   "strength": "strong",
+   "id": "c44-P1"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "researcher",
+    "farmer"
+   ],
+   "sources": [
+    "S57",
+    "S68",
+    "S70",
+    "S76",
+    "S78"
+   ],
+   "tr": {
+    "title": "Kuru ve Yarı Kurak Bölgelerde Su Kısıtı, Topoğrafya ve Sulamasız Yetiştiriciliğin Verim Kısıtları",
+    "statement": "Siirt ve Güneydoğu Anadolu'da topoğrafya ve su kısıtları nedeniyle bahçeler sulanamamakta veya yetersiz suyla işletilmektedir; damla sulamada evapotranspirasyon su kaybı 518 mm'ye ulaşmaktadır. İspanya'da (Castilla-La Mancha) kurak alanlarda fıstık dikimlerinin artması, kısıtlı su kaynakları altında kısıntılı sulama ve uydu tabanlı su gereksinimi kestirimlerini zorunlu kılmaktadır.",
+    "existing": "Damla sulama sistemleri, kısıntılı sulama (deficit irrigation) tasarımı ve Sentinel/NDVI tabanlı uzaktan algılama modelleri.",
+    "shortcoming": "Uzaktan algılama modellerindeki belirsizlikler ve sulama yapılmayan alanlarda yaz sıcakları ile düzensiz yağışlar nedeniyle potansiyel verim kaybı yaşanması.",
+    "doubt": "",
+    "impact": "Sulamasız koşullarda evapotranspirasyon su kaybının (220 mm) sulamalıya (518 mm) kıyasla düşük kalması ancak su kısıtı nedeniyle verim potansiyeline ulaşılamaması."
+   },
+   "en": {
+    "title": "Water Constraints, Topography, and Yield Limitations under Non-Irrigated Conditions in Arid Regions",
+    "statement": "In Siirt and Southeastern Turkey, due to topography and water scarcity, orchards are left unirrigated or under-irrigated; evapotranspiration water loss reaches 518 mm under drip irrigation vs 220 mm non-irrigated. In Spain (Castilla-La Mancha), expanding pistachio acreage under water scarcity requires deficit irrigation and remote sensing to monitor water needs amidst model uncertainties.",
+    "existing": "Drip irrigation systems, deficit irrigation designs, and Sentinel/NDVI satellite remote sensing energy balance models.",
+    "shortcoming": "Model uncertainties in remote sensing estimates, and severe yield limits in unirrigated orchards under high summer temperatures and irregular rainfall.",
+    "doubt": "",
+    "impact": "Sub-optimal crop yield under non-irrigated conditions due to water scarcity."
+   },
+   "strength": "medium",
+   "id": "c44-P2"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "federation",
+    "media"
+   ],
+   "sources": [
+    "S4",
+    "S11",
+    "S15",
+    "S29"
+   ],
+   "tr": {
+    "title": "Fıstık İhracatında Sert Düşüş ve İthalat Politikaları Kaynaklı Üretici Mağduriyeti",
+    "statement": "Türkiye'nin fıstık ihracatında 9 ayda 71 milyon dolarlık kayıp yaşanırken, fıstık üreticileri ve üretici birlikleri sürdürülen ithalat politikaları ve yüksek girdi maliyetlerinin üreticileri mağdur ettiğini belirtmektedir.",
+    "existing": "Sektör temsilcileri ve üretici birlikleri sorunları kamuoyuna duyurarak ithalat politikalarına tepki göstermektedir.",
+    "shortcoming": "Mevcut tepkiler ithalat baskısını ve yüksek girdi maliyetlerini engellemekte yetersiz kalmaktadır.",
+    "doubt": "",
+    "impact": "9 ayda 71 milyon dolarlık ihracat kaybı."
+   },
+   "en": {
+    "title": "Sharp Loss in Pistachio Exports and Producer Grievances Over Import Policies",
+    "statement": "Turkey experienced a $71 million loss in pistachio exports over a 9-month period, while producers and producer associations state that import policies and high input costs harm local growers.",
+    "existing": "Industry representatives and producer unions raise their voices against import policies.",
+    "shortcoming": "Public reactions have been insufficient to curb import pressures and rising input costs.",
+    "doubt": "",
+    "impact": "$71 million export loss in 9 months."
+   },
+   "strength": "medium",
+   "id": "c44-P3"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S61",
+    "S62",
+    "S80"
+   ],
+   "tr": {
+    "title": "Antep Fıstığı Bahçelerinde Fıstık Psillidi, Septoria ve Botryosphaeria Zararlı ve Hastalık Baskısı",
+    "statement": "Antep fıstığı üretim alanlarında fıstık psillidi (Agonoscena pistaciae) ciddi ekonomik kayıplara yol açmakta, patojen çam kozalakları ve meşe yapraklarında kışlamaktadır. Ayrıca Septoria yaprak lekesi ve Botryosphaeria kökenli geriye doğru ölüm/kuruma hastalıkları rekolteyi ve ağaç sağlığını tehdit etmektedir.",
+    "existing": "Fungisit uygulamaları (azoxystrobin + difenoconazole, dodine vb.) ve fıstık psillidine karşı kozalak bazlı kışlama tuzakları kullanılmaktadır.",
+    "shortcoming": "Dodine etken maddeli fungisitin fungal gelişimi engelleme oranı düşük kalmakta (%10.30) ve sert kabuklu meyvelerdeki fungal geriye ölüm etmenlerine karşı bilimsel veriler sınırlı kalmaktadır.",
+    "doubt": "",
+    "impact": "Önemli rekolte kayıpları ve ağaçlarda geriye doğru kuruma."
+   },
+   "en": {
+    "title": "Pest and Disease Pressure from Pistachio Psyllid, Septoria, and Botryosphaeria",
+    "statement": "In pistachio orchards, the common pistachio psyllid (Agonoscena pistaciae) causes severe economic losses by overwintering in pine cones and oak leaves. Additionally, Septoria leaf spot and Botryosphaeria dieback threaten tree health and yield.",
+    "existing": "Fungicide applications (such as azoxystrobin + difenoconazole, dodine) and experimental cone-based overwintering traps for psyllids.",
+    "shortcoming": "Certain fungicides like dodine yield low inhibition rates (10.30%), and data on fungal dieback pathogens in nut crops remain limited.",
+    "doubt": "",
+    "impact": "Significant yield losses and tree dieback."
+   },
+   "strength": "medium",
+   "id": "c44-P4"
+  },
+  {
+   "category": "labour",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "media",
+    "industry"
+   ],
+   "sources": [
+    "S10",
+    "S25"
+   ],
+   "tr": {
+    "title": "Fıstık İşleme Makinelerinde ve Elevatörlerde İş Kazaları ve Güvenlik Riski",
+    "statement": "Gaziantep ve Şanlıurfa Birecik'teki fıstık işleme tesisleri ve fabrikalarında, işçilerin kol veya vücutlarını fıstık çekme makinelerine ve elevatörlere kaptırması sonucu ağır yaralanmalı iş kazaları meydana gelmektedir.",
+    "existing": "Tesislerde standart fıstık çekme makineleri ve elevatörler kullanılmaktadır.",
+    "shortcoming": "İş makinelerinde yeterli koruyucu bariyer veya otomatik emniyet durdurma sistemlerinin bulunmaması yaralanmalara yol açmaktadır.",
+    "doubt": "",
+    "impact": "İşçilerin ağır yaralanması ile sonuçlanan tesis kazaları."
+   },
+   "en": {
+    "title": "Workplace Safety Hazards and Injuries in Pistachio Processing Machinery and Elevators",
+    "statement": "In pistachio processing plants and factories in Gaziantep and Sanliurfa Birecik, workers sustain severe injuries due to getting caught in pistachio processing (stripping) machines and elevators.",
+    "existing": "Standard pistachio processing machinery and plant elevators.",
+    "shortcoming": "Lack of sufficient physical safeguards or automatic safety shut-off mechanisms on processing machinery.",
+    "doubt": "",
+    "impact": "Severe worker injuries in processing facilities."
+   },
+   "strength": "medium",
+   "id": "c44-P5"
+  },
+  {
+   "category": "harvest_mech",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher",
+    "industry"
+   ],
+   "sources": [
+    "S63"
+   ],
+   "tr": {
+    "title": "Açık ve Kapalı Kabuklu Fıstıkların Ayrıştırılmasında İşleme Zorlukları ve Ürün Hasarı",
+    "statement": "Kapalı kabuklu Antep fıstıkları tüketiciler tarafından tercih edilmediği için ürünün ticari değerini düşürmektedir. Manuel ayıklama zaman ve maliyet açısından verimsizken, mevcut mekanik sınıflandırma cihazlarındaki iğne mekanizması açık kabuklu fıstıkların iç kısımlarına zarar vermektedir.",
+    "existing": "İşçilerle manuel sınıflandırma ve iğne mekanizmalı mekanik cihazlar kullanılmaktadır.",
+    "shortcoming": "Manuel yöntem zaman ve maliyet verimsizliğine yol açarken, mekanik iğne sistemleri kaliteli açık kabuklu fıstıkların içini zedelemektedir.",
+    "doubt": "",
+    "impact": "Kapalı kabuklu ürünlerde ticari değer kaybı ve mekanik ayıklamada ürün iç zedelenmesi."
+   },
+   "en": {
+    "title": "Processing Difficulties and Fruit Damage in Sorting Open vs. Closed Shell Pistachios",
+    "statement": "Closed-shell pistachios are less preferred by consumers, reducing commercial value. Manual sorting is inefficient in time and cost, whereas mechanical sorting devices using needle mechanisms damage the kernels of open-shell pistachios.",
+    "existing": "Manual sorting by workers and mechanical sorting with needle mechanisms.",
+    "shortcoming": "Manual sorting causes time and cost inefficiency, while needle-based mechanical devices physically damage high-value open-shell kernels.",
+    "doubt": "",
+    "impact": "Loss of commercial value for closed-shell products and physical kernel damage during mechanical sorting."
+   },
+   "strength": "weak",
+   "id": "c44-P6"
+  },
+  {
+   "category": "quality_safety",
+   "machine": false,
+   "region": [
+    "global",
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S75"
+   ],
+   "tr": {
+    "title": "Uluslararası Fıstık Ticaretinde Aflatoksin Bulaşanlığı ve İhracat Engelleri",
+    "statement": "Aspergillus flavus ve Aspergillus parasiticus fungusları tarafından üretilen kanserojen toksik maddeler olan aflatoksinler, sert kabuklu meyvelerde ve fıstıkta uluslararası ticarette ciddi sağlık riskleri ve ürün reddi nedeniyle üreticilerde ağır ekonomik kayıplara yol açmaktadır.",
+    "existing": "Gıda örgütleri tarafından her sert kabuklu meyve için aflatoksin bulaşanlık sınırları belirlenmiştir.",
+    "shortcoming": "Sıkı sınır değerler nedeniyle bulaşanlık engellenemediğinde ihraç partilerinin geri çevrilmesi ve ticari kayıplar yaşanması.",
+    "doubt": "",
+    "impact": "Uluslararası pazarlarda ihracat kısıtlamaları ve ticari kayıplar."
+   },
+   "en": {
+    "title": "Aflatoxin Contamination in International Pistachio Trade Creating Export Barriers",
+    "statement": "Aflatoxins, carcinogenic toxic substances produced by Aspergillus flavus and Aspergillus parasiticus, pose severe health risks in pistachio trade, leading to market rejections and significant economic losses for exporters.",
+    "existing": "Aflatoxin limits set by international food safety organizations for each nut type.",
+    "shortcoming": "Strict limit thresholds cause batch rejections in international trade when contamination cannot be prevented during growth or storage.",
+    "doubt": "",
+    "impact": "Export rejections and economic losses in international trade."
+   },
+   "strength": "weak",
+   "id": "c44-P7"
+  }
+ ],
+ "rejected": [
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S21",
+    "S37"
+   ],
+   "tr": {
+    "title": "Hasat Döneminde Fiyat Çakılması ve Uluslararası Rekabet Baskısı",
+    "statement": "Osmaniye gibi yerli üretim merkezlerinde hasat döneminde fıstık fiyatları yarı yarıya düşerken, İspanya'da (Castilla-La Mancha) üreticiler ABD ve İran arasındaki küresel rekolte ve fiyat rekabeti ('fıstık savaşı') nedeniyle pazar belirsizlikleri ile karşılaşmaktadır.",
+    "existing": "Üreticilerin ürünleri elde tutma veya dönemsel satış kararları.",
+    "shortcoming": "Fiyat dalgalanmalarına ve küresel arz baskısına karşı üreticiyi koruyacak pazar dengeleme mekanizmalarının yetersiz kalması.",
+    "doubt": "",
+    "impact": "Hasat zamanında ürün fiyatlarının %50 oranında düşmesi."
+   },
+   "en": {
+    "title": "Harvest-Season Price Drops and International Market Competition Impacting Local Producers",
+    "statement": "During harvest in domestic production hubs like Osmaniye, pistachio prices dropped by half, while producers in Spain (Castilla-La Mancha) face market uncertainty and competitive pressure due to global dynamics between the US and Iran.",
+    "existing": "Growers adjusting sales timing or considering crop diversification.",
+    "shortcoming": "Lack of market stabilization mechanisms to buffer local growers against severe price drops and global market pressures.",
+    "doubt": "",
+    "impact": "Pistachio prices dropping by 50% during the harvest season."
+   },
+   "issues": [
+    {
+     "kind": "unsourced_number",
+     "detail": [
+      "50"
+     ]
+    }
+   ]
+  }
+ ],
+ "not_found": {
+  "tr": "Kaynaklarda periyodisite (var yılı / yok yılı) fizyolojisine karşı doğrudan etkili teknolojik çözümlere ve hasat makinesi tasarımlarına dair detaylı veriler bulunmamaktadır.",
+  "en": "Detailed data regarding technological solutions against alternate bearing physiology and specific harvester machine designs were not found in the sources."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.6-flash",
+ "status": "ok"
+}

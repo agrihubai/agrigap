@@ -1,0 +1,1431 @@
+{
+ "crop": "c19",
+ "tr": "Elma",
+ "en": "Apple",
+ "date": "2026-12-15",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kütahya Pazarlar'da Elma ve Ayva Üreticileri Satamıyor",
+   "text": "",
+   "outlet": "Medya Midas",
+   "date": "2026-12-11",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qM1pGZGFoMVV4d1pxdVhJU1FaOU5RU1NmblVTYmJPdnlFQlpxbnkzcnRRNXZTVmdmTmI0RG1nalFVZHlnSkUxUmpPRzVTaHNucUktckQ5SGZUNFVXMmxWNF9YNGhJZ21NUm9ySjBoT1h5a1RjVmN1TnBTM1l3N3c?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Karaman elma üretimi rekor kırdı, fiyatlar dibe düştü",
+   "text": "",
+   "outlet": "https://www.agronews.com.tr/",
+   "date": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX0dZWFkyRi1EdkdOX1JsYzg1cmY0TEw3bm5aMmF4WGFoYnloTUhab21OWWdZamJ0aDFuZDNxTk1KRFpLS0JBa1dnNkk3SEUyT3EwMnE2Q3kyQkVycnV2MTBJRTYzeFJob0pWZXRHTndIYXRwbHYwOEp3Ums3ZlVIMWRUUEtnVHVCLVJBb2JxSkVvdDh2Y1I3UHR3?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kütahya Pazarlar'da Elma ve Ayvalar Satılamıyor",
+   "text": "",
+   "outlet": "Haber 26",
+   "date": "2026-12-11",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KTF9RQTdqUUtBZnY2RHktVjR6RzlRNnVTM3ZTdG14bkpUOVpnTUkybXIxZXFVQmxfekVrOWdPdVYzTkk3LWZ0d0pPejE2SXNFZ1JtV1FuQmkyVEZBd3l6NmR4WVRLYnp6RWVvS0o2ZWZZYVo0c0pDWTVCQQ?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fark 32 Haber. . Büyükkabaca’da Elma Hasadı Öncesi Üreticilerin Verim Beklentisi Arttı Büyükkabaca kabasında, eylül ayının ortalarında başlaması beklenen elma hasadı öncesi bahçelerde bakım ve ilaçlama çalışmaları sürüyor.",
+   "text": "",
+   "outlet": "Facebook",
+   "date": "2026-09-01",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNLUo0Nms1MmpBSEZsamdQN0FoVUZ2U3hCODZxc01UY0ZDVEU5dFV1a1J2OTdMak92bGNqalpyeFRzSkMzeU9ScjZzaXZNMWE5dkRPYzZ1TzZUSkM2QUVuYVF0Qy1KeTZyTmZMdlBsVkpFdmxOdjBqUHUxRmJHM1NwZnFlUUpTRmxGX1ZVNmRhcW1rWWxFcjV3eWlpM0xBLUNYVFVsMHJkeXN3Qjk1RXAyU0M1OF9vNXpqV3huVkFkS1F1Y0VJNExkT25aSHlSTzcxYnZnU3dncFprSERsYWtTd050alBhQVZWNjF6bXh2WHNOU0Rxdk03MkJ3aURTNjVBZmU1alJicEc?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "1 Milyon 200 Bin Tonluk Hasat",
+   "text": "",
+   "outlet": "Demokrat32.com",
+   "date": "2026-11-28",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Jd3dYWHVzczktZ195bW9TaGQzNnNfMi1fZkdPZUJTbkoyU0JVNEhxb0phenJKdHU5empGUDJsZ1NFMjJpcTJXZUxQWnQ2eTNKMUFwV05aby1zWW14OHVUSkJYVm1SSDg?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "'Sarı altın', elma ve kiraza rakip: Daha az masraf, daha kolay hasat! Kurutulunca fiyatı katlanıyor",
+   "text": "",
+   "outlet": "Ekonomim",
+   "date": "2026-11-11",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcjRudkl3dnNXczF6eWNpMjY4WTNJN1RhN3I5Tmd3NW5kMzQza0NoQ0FuaElmQlhNaGhYY1NTZkVIVGlkMXNpanRUMThra182eTFyeWJpZnE3QnJ2LTd1T1czTndsa3RvWG5LQXFrSHpDNGxuYzdWNE5teVgzc2w3U2NkR3ZBNVdNQXFzMmIxT2hDUW1ONFR1SXI3RG1zLUdyZTB3Q1NGQ2U5NV9vSW5wZGl4bFowNTRBN0JrdWhmanZpUVFfdE1NYTIwTkZhQWVoSUQzMWtNdjdlZG1sWkRGRm85VlQwMVk?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Elmada rekolte arttı, kalitede sorun var",
+   "text": "",
+   "outlet": "Ekonomi Gazetesi",
+   "date": "2026-10-19",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc043VU9mOEhJaGFhSXNGTWJZYm5ldF9xLW1tUUdSVGZMUExmamZJenY0UURMeFVSZlFIVktaLTNzbHZ2NFJJUHRzU2hSUE9yQnI2WnlTbVhkWDhiUzdRMnZhdmNtSFBSWkppQkdzYlQ3NDlKQkVmWGtuVHFST0lMcTVPbG5iOFE0NC0yNTJYWQ?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye’nin elma deposu Çivril’de hasat mesaisi",
+   "text": "",
+   "outlet": "Egeyön Haber",
+   "date": "2026-10-02",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTjQzbjFCRE9rYkFSbTFHMGx3NVRVMk10LUVsUFNmMDJQQi1jdTRKSE5qY0lKOEpOMUxjcUtDSWhFdVlxcGZ1WmNpcmJHV2VkYVR5bUV0bWQzRmE4eC1Eb0R4dFdYc3lWUTc4ckRjWTN5S3c5czVsNE5DVW1fZVRvUThXUThZTG9nWHc?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Meclis'te elma üreticisi için kritik çağrı: \"Markette 80 lira, dalında alıcı yok\"",
+   "text": "",
+   "outlet": "Akdeniz Gerçek",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNExvbjVpeE8xdGF0dFpKOWpLc3ZLZE96R05nRkV1VjFMQXFKMzU3MlR6ZVdHN09jQ1pBNkFvQTAtVWhTZzMxa09fZmJZMzlXUGg2eUpkNGkwWGI3QVRxYmxteE1DRFhaTkJDd2hMNnltQzFGTlV1QjlqRkgxQ1dHRDcyTXhRRDlSUTAxQ3ZzaDlzZVM5cFVVbVM2SVNBaTRwNWFzc0lfMENNc3ZmdDlVQ25FTExzc19RVGFTUDRNYWs?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Isparta'da elma hasadı sürüyor: “Market fiyatını çiftçinin görmesi mümkün değil”",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-10-20",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON1k1U2huTms1Z1hHd3l0NktGTUhGQUJxNk5jbVpfTGJyTHVKbmZmTUhaUHlMVUM3eFltUWJpeEVnLVp2SWVPcUZ5QU9nZVhRMDBJTEd1emtrUVpadG5CbEh6eXRrQWdSY1FFYXYzRmMwbGZmTGlnYlBSanh3VWIwV0l5X3ctSkZlUEFpWDZHaERUSXpuNlh0VjkxZ3ZUcjhBREc2bzBnTWdwVkVsQTk2cjZnRmU?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hasat zamanı beklenmedi: Urmiye'de ağaç dibi elmalar fabrikalara gidiyor",
+   "text": "",
+   "outlet": "Kurdistan24",
+   "date": "2026-10-05",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tNmtDZkRReGVpMU5Bam5PS0RzSFRIMFQyRnBzVkhnYjltSi10RXBuTnFLbWwxZ1ljMUlNcllWSmlyT3hMNTZuRUNhRTMxUG1IT0V6c0Fn?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "SEBEN\\'DE ELMA BAHÇELERİNDE HASAT MESAİSİ",
+   "text": "",
+   "outlet": "Bolu Ekspres",
+   "date": "2026-10-29",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2VmhBTi16NmNueG4wbWlVR0pGVm9rRE9WNjIzNmJrc1FGUFRsT1F5UW95LWhveExicjJnQlZaV1dUeTRnSGgzbjBMWkJycHNVQ2FqLVNOTzFOMFBRdW9WTQ?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "ELMA ÜRETİCİSİ MALİYET ALTINDA EZİLİYOR",
+   "text": "",
+   "outlet": "Yozgat Gazetesi",
+   "date": "2026-10-04",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQzlRWFNRbVFrTDJKTDI1SlQzOWw4ZGxGeHJPd0EyaTNubkw0WU9nWjJ1LXYwTnFJekhHUUt3eVJib0VKZG1jbDdvTEtKVkRtMklIWHQ5aXpHVFlwMndXUUZTbjRlT2NGZnFha2htSGNLckhxbGw4cVlNTjlBdzVsdDZoTEhCMXhHdTYtRGMzOU93N3pRV2J1ME96MVhzdw?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Akyazı Belediyesi Meclisi toplandı Kızıl Elma Millet Bahçesi maliyet rakamı dikkat çekti",
+   "text": "",
+   "outlet": "Akyazı Haber",
+   "date": "2026-10-06",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWi1SZEN2N3JIUWIwZ291ckMwN2VtOVdGanhrWVplcG10YlhOcUZGaTZCcTlGTFJoMWpMWnM2bEtoeGR5Rk5HaE5BRHdIYnJNTnozSm5lRWNoemMzOHUwZ2o0SUV5RUktTGVqVW5Ma0F3WGdrdWEtNzVadGlqQW9CSmxVWmVyb3E5UnhnM1dwd2hXbFM0ZzQyeE9ZQlZBQVV4M2E5Q1I0ZGxsZkNFN0VEdEZ0MDJBNVBIdUtEdFczTFg?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kayseri'de elmalar bu kez böyle toplandı!",
+   "text": "",
+   "outlet": "Kayseri Olay Haber",
+   "date": "2026-10-09",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM1NJMzRNSE1qM0VTVGZqTDRsRWZmN2U5UExJRmFBX3I0bVdnajdhRVRMaHJwVHc1M3FwXzl5Tl8zRk1lVXNoSThZUjI0bDd5WktiSkxNYVRscGUzdzltcC1BVi1icy1NYUd5dWptcUwxX1RZSkY3M09sMGZEY0Zkd2d3?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fark 32 Haber. . Isparta’da Elma Hasadı Tüm Hızıyla Devam Ediyor Eylül ayının ortalarında başlayan ve tescilli kokusu ile rengiyle öne çıkan Isparta elmasında hasat dönemi tüm hızıyla devam ediyor. Kent genelindeki binlerce dönüm elma bahçesinde sabahın erken saatlerinde başlayan mesai, akşam saatle",
+   "text": "",
+   "outlet": "Facebook",
+   "date": "2026-10-03",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQZ2t5RGp3eWtjWkRtSlFHbnNybUJwR3FIQ0MzUHpscnRfNXBlY21XNnRXS2V1V0wzVGxtZmZTNl9oaU5KZmFvYjYxS1BoallTdEx1QTVsQ1NwZFBkamJIRXVQNVdHcjBqa2lmUXQyaU5pU1lnSldCWl85d0hCTk40N3ZNMzJvUThJR0MzVm81MjNWeXhQc3hESk1XZldBZS12Vzh0QUJVb0o1ekF0S1NsVnNrejZsYVVVZkxMX2Q2QXZCU1Y0Y1hQMkhrYzJvU1dUVU0wMU5yWDAzUGNPZzFKZ283WV8xMGh6TzhxcEZUWS12R29YbjBFcTBjRFFDTjA5YlFuWDZOVnNLaDNQX1pV?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Elma 4 TL, elma suyu 119 TL: Üretici hasat yapamıyor",
+   "text": "",
+   "outlet": "agronews.com.tr",
+   "date": "2026-10-05",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYzZOemtlTFJJbnpZc0dXa2R3a29FQ1dhb2g1MXl5ZzVMaW0wN1pwdWx3UEU3MmNhUU9PZ0g2ZzJBYzJnSVN6Uk1QajNUdVRkNmthbWR2aC1DZ01YZEc5SUhlZ2FFeHp1bWtWX3YxRGM2SjNBcDJlRF9xLUhWXzY1djZMVU10OWI3Y1F6aHotbUsyeEhSMmtJ?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ömer Fethi Gürer: “Elma dalda, üretici zorda”",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-11-03",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQUhEVVpFSU5NRW9ZNzBER0NSbjRnSGdRMVMyWmZXQ3BGcFdnQVl1T0dMQnBmdDlQeEtTdmFLalFZdjV2LTBOZElOU1Nkc2pkWDlMNWd1RFdMTE9LM0pJaW4weDdGdVhaX1VwQnBQWHBJbDFhb1pPVnFpN0pEVzBNdm4xOWc?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fark 32 Haber. . Isparta'nın Eğirdir ilçesine bağlı Mahmatlar köyünde üreticiler, elma ve şeftalinin yanı sıra mürdüm eriği yetiştirerek geçimlerini sağlıyor.",
+   "text": "",
+   "outlet": "Facebook",
+   "date": "2026-09-17",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOc0hSRWlibnJwbVpCNmlKRERvMWVnTzRLNFZUWWVTWXdZU2FYUm1LOXg3Q2I3VDhyS3NPbzYxVG93SlNSRGhuNGI2OHFLeWpQLXlBTEp5N2I4Sk5PcVc5ZHNia3g2VHAzeVdfVEhzZGhlWUpkQ2w3Y3FqUllGRkExTUdQVXZKQk5UZFZnYlgyTm1HVTlFbG1ZMDZQVU9OemJXVHhYU3lMaDRJblNGUzRZSGRGQzNueWVmV2tyMnN5bWdiWXBZb0hySnNnaG1lcGp1Qzh5bDY5OXJxbExPZ3lUakhkY3JCcmRtNXRPbjZCWkRwRTNuTm5LN1lndjNSdmVsMUItbGtvcnhKV2pKTkcw?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tamer Geyik’ten Tarımda Maliyet Tepkisi: “4 Liraya Elma Toplatamıyoruz!”",
+   "text": "",
+   "outlet": "Kenthaber24",
+   "date": "2026-10-21",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVnBsQ3haRWhfYVpyUlFyOENoNHYwcWEwUGVLSk5CczdranpBUldPazU2b0tZODM2MG5STnBVNzNydXhidlJkUXRYMTFpUzhfOWw4N1FoYkswZG9fZ2NuNkFGd3pFNWkwWW01QWhsbEdRSWNNMUoxOGFOS1ZyNzFwQ1pnZmUxUmltMlZCNHM3c2RRZUJYMVVSX29iUTY?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Karaman'da 700 bin tonluk elma hasadında 30 binden fazla mevsimlik işçi çalışıyor",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-10-06",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMXBGWF8xM1FLQjRyalR3ZTVyTC1XX3hPTTZPTWFMc2QtdVNTNE1Fd0lJdFBnbVBrN1NYeVZlM050RE9MQ01yQkRwVUo1SnBvY0tWTXBfeXlIV013Wnh3QTk2Qjltbmx5MHFvQ2o1dklNTUZldTlld2QwQjdtVDhxYjc3YmtJdjEwSERYUWpMU0p3djVWZ0pNR0tHaTdJaU5WNDVxMFJjVkZrSFpuOUd6dTU5NkkzM0dsT2pxb3BLZ2R6dFVCTnlHLXVLYVZrRHItc3lRTUd5OGlTNzNZ?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tescilli uzun elma üreticinin yüzünü güldürdü",
+   "text": "",
+   "outlet": "Erzurum Pusula Gazetesi",
+   "date": "2026-10-09",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc1BaWFFQeVVNdnl4SWNVWGZZY05RWHo3QUNHNzRPS0tTdm9DRXd6S1pvbGJXLXNONFFMVmliM0VMMGhqYmFmQWQ4QTNTOHlWOHRtM1I5ZTVuQTdzY2MtSXVHSFI0bFE3dGxURXBFWEJxT2QxOGcyUjh4SWxsR0dSOTdMQWRUN0dPS3c?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Elma Hasadı Başlıyor: 20 Bin İşçi Çalışacak",
+   "text": "",
+   "outlet": "Demokrat32.com",
+   "date": "2026-09-16",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pY01pd01BVUM2VVhUanRMTnp4MmVqd1RXOC1fSm1uLW9IeWVMNy0zNVptakdaYXdTb1BMZWFGU3RmaVdhVVJFSE1oOHFoSFU5RlRaRUpic2dZWDRWaWtxTmNRcUV5d2YycHNGRTdydXUybHg4R0lzdQ?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kayseri'nin ünlü Yahyalı Elması için hasat zamanı!",
+   "text": "",
+   "outlet": "Kayseri Olay Haber",
+   "date": "2026-10-03",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTUY3T3JfSVpqcFBDa3RBYVNacXBuNkpyUDRRZzNpT1hBV1M5dERXc1lHaGtaU0JCbmtMMG5zQV9hTlUxczR3d1J1MUZEM2Z2NXgzMHNIRE5ScVBYMjVYVkpCRDhXUFNEMjBfRG5OQmh0OTlpSjVpOHh5NG1CMDg1TlBHeW1RTFlZVlRSdzNR?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Isparta'da elma hasadı başladı; rekolte beklentisi 1 milyon 250 bin ton",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-10-07",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMnY1WWlIYVlNNmVxTEZFWVJCYkIxVFJpZzJCZFE1eXE3VGQ3T3BTdkVnUWNpbHppc3hJcEZPa1JZVzJmUVZBQ2NwVGlYUTE3cHA2eGU4bmEyb2RtRG9xWUY4dkgwcEozdVBlb1RsNzZsSGRCRlIybFU4SE1qb3U1VjFfYVhKcU1TVVBhMUd0V1U1MXBFVWI5N0tnQ0hzaHBR?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "ELMA BAHÇELERİNDE HASAT ÖNCESİ KONTROLLER SÜRÜYOR",
+   "text": "",
+   "outlet": "Denizli Yeni Olay Haber",
+   "date": "2026-09-24",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSW8tS1I4QnV3b3hieEVPNlRKcTk0NlEtLVp1UGJ3ZzJUclhqbm1DeG1lWlhYaVF2S3RBb2FZbFJfUDBINXVDMXlvLS1NNXhiMWJTWmJWeXFjSTRySXBTbnFxZlZsdlZDMTMxVHdzXzh6NUJCbFBXNHl2ckl3LUlBdEhRcUpKN3laZndfbzgtVEhEa2VBSmc?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "TÜRKİYE'NİN ELMA BAHÇESİNDE HASAT HEYECANI BAŞLADI haberi",
+   "text": "",
+   "outlet": "ispartamanset.com",
+   "date": "2026-10-01",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc3pjVjBLd0dkenpXUjV6NEFjcFZyS1BBM056b2s0dzBIbnJmQmNqM3ZBa1NqOFB5amNQX1U0V3JPT0FiblF4MVNFSVhPY2xiQ0FwWFlRZTg4aGVENGx4WXg3ZzdpWV9RLUVjR1ljN2FZWlpFNTRYVDdpZHFrbFU4aXFkTHBMN1RHYVo3RGN5SVJQREZqcWQ1M3Z2cEI?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Dalında 25 liraydı 10 liraya düştü. Bu yıl rekolte yüksek",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-10-11",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPclBLYVlmMTRCalkxN0RqNUFnRUZnVHFsM21DSzJVRERDdEVFSVZvNzg4dTQzSl92RnZiaFlYOFpuTkgtRjIyNGxiTV8zYjZkdTNJN2RDQ0Y5Q2Nyd2Q0V0tuNDEzQ0w4UVRwOXZKN3FVYndUVnRtbVk1MHFncXNGRVhJMURqcjlyYUJUWmpKZmt5RDM3MGJUUWtzb2RMVllkUFBkRVZiRGM3WVFLRHc?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Malatya'da elma hasadı",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-10-19",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZkhscGJpSGpWczNwalJ6ZHd1YnluT1pBS0gybHhfQ1gtdVhXMVlLOHJFVjJYeTBhMzU4ZTZxZkliSEFONE5FZU0tRnRERVFPMGxxUTdPSGFwOFNHdUFnYkM1Wjl3U1JXWXlsYm1tOF82anV5OWdOZ1FwRnhDZmVXMA?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Elma hasadı görsel şölene dönüştü",
+   "text": "",
+   "outlet": "Antalya Ekspres",
+   "date": "2026-11-01",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uSnNtWjZva0lkb3lFWFhGdlowbW9sbjh1cVdNejFIN3pzd2VQRWFhSWprR2s1anBHM190TVBKeVF2WmVNSTdWclhTWkdRdklCRXBsNk5XdXl5dFY5a1pDQ3dwN2VPcUVINzRPQzc1SHYtSEtSUnc?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Precios del concentrado de manzana bajan en Europa, 9 dic 2026",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWUZMakttMGNuMFNTSXhEdGI0QXRrb1Y4bFJwQk5odFA1ZUNDck5jMFN0TTdxMzBfNHZYNzdMR3I0YWpsdEdBb0tzdGtXaGxENUVqRWhtV1ljZEY1UFhjcGtBYzBBVTR6WHRIcjc0dlVvTXZycERUYWJUeDlheTNvS3k1QkYzUEptc0VYZGMxbnU0MktXQkYzakk5dFhpWlhFN3ZhekVmdmgzMHdIR2h6enpIZFBGWUl3?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Productores de manzana de sidra avisan para estas navidades: \"Los costes sociales han subido un 4% o 5%, los abonos entre un 10% y un 20%, y el gasoil entre un 31% y un 50% de un año a otro\"",
+   "text": "",
+   "outlet": "COPE",
+   "date": "2026-09-23",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOdzM2a0pLOF9oZ3VUVDRURExtTkgzRGhkcWNCbkxfMzNZTm5UVWZNREhnaHVzSnNDZUlrME9PNmNvQXpTdWJ5M0t3cWx0V01OTi1iWWo3RWc4ZjBaY0FybC1mTjdvNzR6MzB3aEo0ak9yaElnYklOMnFFRWlwU0ZqYWcyR3MxR3BUb0hCNzRyUjJGbzQ0aWlCZ28zb21VN2lwUlNON2lQc2JqbXpqSS0xOEVGV19tRnJFZW5NcThhZ3VjdEk2VERyUy1rblI5dGptdC04NzZ1S0NPQ1JUZ1FzVXB3RW40VHVwdW1yREJEUjZwa2hqQ1pSTTlfMENXM19WT3VuY2dGenpkZktnWTBNX2lnNmwzRjdkQlBTVXhR0gGjAkFVX3lxTE15Y0dMMy1fYVZRazliMkVvano0cG9OZDRVLUh4RnYxMk9vdXE5QTRIYXExT0g2MGtRdGxUbHhrNnpLN1F4cHRRM1hXQVJaelR2RXBVNWR2ZFNqaWZoejBwRkNfWU1HcWdwaDJPMEI2S2pzOUFEUGIzMWtLcWMtN214RlRLQUZZNzNYbGFWeHJPcDVTY3BWVnVhYUllOVExbm0zdGtMQ3FBMkhZdUIxanI5U1VCT2dseFRfN2RvWDhfRmJqd2thV3hULUJod04wS1FFUWRVbHQ0SlZ2TVd1dUl4akJ0S3YtY0lPSHJyNDRUelFXQWxPSHBxUmJ0Q1FQUlEtbVBxMXZKeGJLa1BjQThUVHdWZzJLb0pobURyUExIblpYSQ?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los productores de manzana se preparan para una cosecha “de récord” marcada por el cambio climático",
+   "text": "",
+   "outlet": "Cadena SER",
+   "date": "2026-09-08",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOY0JNOFEyQ09BWDZlS1ppakp1Y2xqOGY4T3FWM0F4OGw2THVaRGQzZ3JKSzhpSlVLbl9lc21vN1dTNzE1Vm9BNzFvQXloUnVnTzJpZ29tcHJoODNndHE2My0xQzVRYlpzT3FGNzFFWHBVUk4wVnQzUmxEYUxPR1FDa0NWQ0V2b2lYS0MwdXVUc1I1OXZZTkMwMDBKby1JRF9MVUljLWZEUUtGbkF1Y3NUZWFkRjdveFJDT1pSN0EtUHBQQkpQOGwtbUJETk9LUkJCcmVyZmUyX0dvN1M2SzFTWXVmRi1lQXN0NTQ4bNIBgAJBVV95cUxPblRGRnVaSWZic2d0VWFrclNVTFBhUl9XYXRpYXlLUFdsMklaNFBtUEpkOFNXTnRCUVdfc3ZLdVVlLVVFNzlpY0JOYUVtMW9pR05nd1hFbnIwaE1zZ0w2ZVozMGo1UXh3bmdfRXdMRnQ3TUk4VHoxdF82c1dLMklMVHZ4RngzZHFGcTBMSkxHMjhYemdFTjg5Ny1OYlJCcm9SSEhEZ3lKV001WW9tbHM4ZFprOGNzN3hxWXFwQlhRX1NZdTQxMjJyLWNzVmhCVFdGNHdTbnZhZlRkTFFpSW40TGtjY28zNVRCNVNSUUtaWjhKOGNpLWxYajQ4RGpVODlE?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La sequía golpea a la sidra asturiana: los productores de manzana alertan que el 30 por ciento de la cosecha podría perderse este año",
+   "text": "",
+   "outlet": "La Nueva España",
+   "date": "2026-08-19",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNREx1dVZfVnpyYk9nVEZnZ1dUbVF4bmR3cUczSGFWVGk4cERETXBvd2N4eXhib3ZVX0k4ek4yd0lwVmtjTGJKUVlRTE1Kc1kwTjB1bmNGbTZnQzV5WkxyOTlUWUpsM3hVM3lvOVNWc25GRGwwLWppRW1OcHhyV3YzSEE1blZmS0pRNDlzQ9IBkgFBVV95cUxOZkw1T29RUWJ2bWxIVWpHSDV3ekxZdXVCTnhDVDZrLTJZVGV6U2Q1cU54NUtaWUNlYjZ3N0dDRFFWY1NlMzlBRkxLekxRb0s5QUQzNVhJT2tRbUNUczgwN2prOC1iWkczMFpSblptMzg2TlVwdl8tQ0UxS1EzbXE3ZDE1Ui1DWXMxN01VY2VISG04QQ?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El campo berciano necesita más de 1.500 temporeros para la fruta",
+   "text": "",
+   "outlet": "Diario de León",
+   "date": "2026-07-28",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNalB5TWRtTUFhMG1XRXpXWlN5UXNHWjdkSFpKVGJ3Y1VMWE45aU41NVpKTzJxd3MtOFhPMVlUX2JBRTRKM3J5bnJiMXFQQzBMaE9FbWdDWExqWVNCaDVJSHlIdnAwbTlHdGlVbENvZmo0YVh2S1c3SVR1ZnhGUjY3VUNtcVFKeE1KeDVjQ3A4QTh3Q3NUNFdQTXFCNWNIZlo1djAw0gGoAUFVX3lxTE5kSGo2TmtPQno5N1JWS0pWbVp1X3puMnlaSlVzc2FicDFrbGsyWERtRHpjaDl4Q2Exel9kclVtVnlOUmJ1N2V5N1Q3dENIMG12NUE5eU1wQnZlLXJ3ZV9lcWZycFdjdjhBMmRPV3pqOVZsRjJLSmFXT0lmRGhQM2FUNWJ3RGVPcU5FRmM4WkJRU1FOSHVUVnVubXBrU2pFLWU0ZWcyN3RPZA?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Sequía deja pérdidas de hasta $1,000 por manzana en un sector de El Salvador",
+   "text": "",
+   "outlet": "El Economista",
+   "date": "2026-09-09",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZGdVTXoxLXgydnhlOTNZYXBudWJabGVZT3JJRFMxTnpWYXMwb00wZ1FUYnFVa2gzR0ZlX1pVZjhzQVBCWC11N1pkSTQydnZtZ0t3c3JJTWNQRVNXNFl3bUhKLUNrcWZPUjY3WWlRT3dQc0ZrSnVOVGhaUjExYjYweEp2YzRDU1UwaHlZcnlwV1Zkb3FXdFkxMk0yOWNXVEt3WjRrZ3dyQjBlaVluTDFuWmpFZTVveV9GQ1hDQ2l5OUZOU09vQWYxb0dkd9IB0AFBVV95cUxPSWJzYkUxZC0zUXI0WGN2aThMVFE5WGlNR3lCVlhIV2pJQjRFUzBMcFAtNWlXSVNXdGVNTTFhU2F4X2h1QmlEY1Zhb0xWWkdYMWJWZ2lsclJwU1QzMkdSTWpjUmkyYkVxTS1lel83Qko5TC1YVl81RmVyQnpPcHpkVVlaUXNldUpLVG9LdFVnSVlXNkJhNU9RNnBDc1I5dFJ2bmIydEQ2Tlk1V1Ywekx4TEpNdFQ1eWhaRG81Q3JfeHdEZ2w5Y2FlTUZPRkNPMTlD?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Honduras: La sequía les quitó la cosecha y ahora les cobra para volver a empezar",
+   "text": "",
+   "outlet": "Infobae",
+   "date": "2026-09-15",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRTJtNktjLWRER051SDQ2eURhVmN5cmZfekFYVmdyeW9leDM1S29rTDdyX0VyZlJySER2UjJwUmtXWGdTcWtSMFoxRDQ1cnh1dDI2YVNyaS1FSzM0YnJvcWxldVN2bmJmV05lYXFfUjZfSFJXOHZ2YTJBVjVQWnVKYWU3cUxUZERER2M2U1Y5V1dYSC1NdmlGVEE3WkRWdDRRMGJRelBJSzBaOGdOYnBQdlVvcW53U09QejlYTTdYVVhxZ9IB3AFBVV95cUxQN09ZUGFuN2xPYWpJMXBHYjNhTWVsaDZvdW5Oa1pxRlF0Z2UxU3BNeWhvbXpaT3BwYVgwREcyLXdiTF9xSjRNRHlIV0FoMFVubmdWWkRlUW9fRlg2OEJ2N3RDUmRwN2ZteVhkQmV4bnNiTG5CLWo4MDQ3emx0N0s3V3RDdjlwVDdFQlVmUllyZnFNa3pGdTI4dmd0UlFVaDdOUTdYM2sxV0FONnJvVjFOSC1zdTFtbTVEZVBnR0FDVjdoWEN0VlFCbHM4OWh4VGZxLU1mTHlvd2pCcGtG?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los productores de manzana de sidra alertan de pérdidas de más de 50 toneladas en alguna pomarada: \"Debería haber coordinación\"",
+   "text": "",
+   "outlet": "COPE",
+   "date": "2026-09-16",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSkJTYlh4XzFuX3JROHpBcks3d1ZNY18yYjg4MFAxZW9kcFhsVHVaTE1ac3ZkTlVBaXJCSGttREZqV3BtMjZXbFNwVVNGMDZucXNtWmgwVWpOS0JIcE52TW9vNzVCeHdMMUFMVmdUVGxIWlQybmRWN0ZGU00wTDNIamc0bmIxRXdWaEhqZkFOWjRRT1hTLUtFQmU3dU9uaDh1ZzJTLVJJd0hKUWs1UzRDMXZLaXZCdEYyV3pTci1qZW5KMllJZFRfV011TzVpLWZHWW5TbmtFUlNKYmFlb29aVzdWVEw1cXgwMzg2S3phekM0UdIB9wFBVV95cUxOdGl5TnAxNDNlNi0yZllPcDI1cDhuZ3NOemhjTS1zOUtrSk9LOGlvdUg3ZXdvRFlldDdVU1BaWUlDdFpHN195QVc3QlNfRnlOb1RqQTBfWDhweDdQMXVDMDlySy1fUmFncV9QVHVnRTBYSzAwQjVKano2N2wzMUVVMGc0eDAyTjljLTlxWHJ0RDAtcVVaX1U0MnM1SWQ1eUVhSEM2RE91R010QVFsTXlsalI1WnEwaU5ZZFNUTUpFS2p4a092S3Y4MWM3RTFDcE8zOVFCcWVoV0VEM3dBbDNtbkFwMUFnWTEtSURKUFkzbUtVRDdZZVMw?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "INTERIOR PRODUCTIVO: General Roca, la capital de la manzana que todavía se cosecha a mano",
+   "text": "",
+   "outlet": "agendarweb.com.ar",
+   "date": "2026-10-15",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0s2b2tRTlQ4aW94cDFEZ0wtZUpJRGNyTHNsSG1zSEZEd1VuWUV3QXlnYjhWTTRnSWtMSm5TSnlQaWctaGhsS2Z4dC12b0ttUERVd0dKOXpEcXVBYkVWb3VyR2k3Vmh0XzhSa01WYVh4WXlBYjNBQy0tbzVOZENZXzZ4bktheHYtelBxaGZfWnVFNktlR1kxLU45UktRQ0V6NHpNaGdITERQd2J2YVAxQ2U0TmtqQU9zYjN0N1AzaTlxVTA?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Menor cosecha y fuertes contrastes en la campaña europea de manzana",
+   "text": "",
+   "outlet": "Valencia Fruits",
+   "date": "2026-10-27",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWd3eW0zcTVoWVN0WTRrZnN6T2ttblZPQVpqWmZMeWtCVVlFbGhwQnJiTkVBc2dtUG55TFBRNHJHdHA3Q0xaMHZXNTZNTWx4UGpPbGhoVlEyUURDWTdLZEdwcW9KaWgyV1loU2ZOckdPbllwcFZCX1Y3VUtlTVYwQWpSQnI4djFodDJYRmxqT2cyNTdUR0pXX3ZzUQ?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Agricultores de El Salvador reportan los primeros daños por poca lluvia",
+   "text": "",
+   "outlet": "La Prensa Gráfica",
+   "date": "2026-08-17",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT1Ayam00cVlNemY3UjJHcjhOSU1NaDlpZHlkdlJ2RXpOanFicW14ek9DLXVqM0VnYVlseEctYUdTc09mNjgtRWQwaWp3elo2XzJEei04eFIwbHpYenBGb2dWeEp0UURoeVg1Vl9wRkhkU3h5SlNpYTdJVjZuSGFZZmpZbnVGMWZXWWtNblEzdXdSbkhlakQ3Qmk1QzhfcEwwTEpDSTNnS1RvX1BBRFhpOEt0U2pwUEdxMzJ2QWN3SmFZWE82N1AydkZsbDhLZGc?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La sequía, las heladas y el calor llevan la cosecha de manzana de la UE a su nivel más bajo en casi una década",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-11-13",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSWh2NVJpaUdWWnItQXlwRmc4VFEtNWVWME9Hb2pQcVdXVFdTamR1dWFtSEY5ckE1U3ZHblVoazVBTzVNaUUteTM5UDctQkFyQTRRSlh1Z0lUQXRmYV80UXMwM0RRa0plOWc0c2s5N1liXzhQcEc3Ykp3ZFJhRnR3QS1WN0FlbEV5Qk9zOXBKSGZGd29VT2RkUmpCT2wzT0dpX05ZeHF1WE1ieDVUOU9PNk0zdjYwb1ZCbDloX2hSYVlDd2JPUVRaSTNEZmxjaHQ4VUhpMF9tLUdLY3N5c0ZmdG4wNlliVXIta2NGUUkwVQ?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cosecha de manzana será mayor en el interior que en la costa, condicionada por la falta de lluvia y el calor",
+   "text": "",
+   "outlet": "Estrategia Empresarial",
+   "date": "2026-12-11",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTnZsN1NQMGl5NjZKVE1jSGJVSXFCRjlLQjluVDMzUHN0bUY0eXlBd1phcXBCWVRpUDA1ZGNBcDYzNnJOX3JzZkFOZkdGS25IRURKYkIxbWpXcXUxaUp6NU1HMVBlQlpWNmRsa3RmNERLWHFBS21QNkE3d1RmeHBTUWliOXJXdXR1d24wLU1vWE9vWmp1eUZBdnlJdUprbmEtUlRfTG5aMU1rOFViMlNERkQ3ZjNpNVJnOG1XamIzb3ZpZnVkUnczSWFGUkFRdDJEYlFNMFV3TVZTUQ?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un robot recolector de manzanas con drones para sustituir la cosecha manual",
+   "text": "",
+   "outlet": "La Vanguardia",
+   "date": "2025-10-23",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTGF5ZF8xUlBXQVhvSXlKWGJZYkg5RFJaUXhqdTJ5ZWhKaW9kUzEzbDZzTkowS2dNZ0hGSVdQUzRJS1pRdUFWSjd3eHJtX2ltTkVyS1hWcDcycEhINTJLWDV5a0QzRGt5ZEFIM2NON0NLWjZYcFFVNmxZcFpPeGJJcVlwakV5VjZfcUpSVk5yRXZtVkJncDR2QnczNDJnWjVCMEVodHlRYVUta3B5bHpwc1cybE5BdXpsZld2RmRmUm9JbWPSAcgBQVVfeXFMUE9wamgzRkJvdVJfdExrcFdBcV9NSS1vUWFXVkNPNXVCYzBBUVBETHBBVHlDOEJmaDRQWnI0NXVvUlBocDI5ZkVhU2thcDVsSjZ4WmhZVks1cUozbDN1eFVnVWRkS0J2V0szMlRrM2MxME92N1QzSFJYQXR4MFBBaWZQQUhxSE12Mlh6bk1LVTB1ZHFCMk5YbDBnZmhxTVE0aDZfYWlKcmY5Y29yeUtCV1BNdlVtUnRsNjZZa3Y1VDViZ0ZkVDJfRGU?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El calor y la sequía condicionan la recogida de manzana estradense",
+   "text": "",
+   "outlet": "Faro de Vigo",
+   "date": "2025-08-23",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa0V5WVdqM1BtUjRyZlRjUVNrMnNjT0EteG5IZFpYQVVaZllvbmhKLTBEZ1RvcTZPbV9hVjlkLUpyYUwxZDdVbi1rUElnWHlDcEV0TjU0eXdrQ0VoWlc2Q05nTGZUd2xBbGt2RThJazRFRlZHc2tOWEFzdGM0amZSU1BweXZ3cEk4WHFvZ3ZPbTNUWUxvSUhnb3F6VkhTT3h3Y3pHS2lkX0xhSEZRT0JyNkNselfSAboBQVVfeXFMTWNHSHNjekRaYlpQcTNKaHNBZkI0eXRFZWRsN0JZZVlyTkxOaFc2LXBOYV9QY0RlMjhRQTRkX29BOF9rSkZDZkZKand2amRJdFVxTjhrbHBjU3BNSVdSZWdGd2ZiaHFxdFpuWnFZTVJ1TW53azlueVZPMmJ6OUZBX3l3LWhpWDA3Wk9oV0NfN2g1aDBmU2tyekRUWUhic2N2bGdlYXhFdXVzZ0xGcDFOODRVOUlsUlQtVUF3?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Üretici Bakış Açısıyla Elma İşletmelerinin Pazarlama Yapısının Değerlendirilmesi",
+   "text": "pazarlama yapısını ortaya koymaktır. Çalışmada kullanılan veriler 175 elma üreticisinden anket yoluyla elde edilmiştir. Sonuçlar pazarlama şekillerinin illere ve işletme büyüklüklerine göre değiştiğini göstermektedir. Isparta’da üretilen elmanın %71.83’ü, Karaman’da %43.54’ü ve Niğde’de %9.57’si soğuk hava deposundan pazara arz edilmektedir. Isparta’da elmanın %24.01’i, Karaman’da %24.19’u, Niğde’de ise %39.23’ü peşin olarak satılmaktadır. İşletme büyüklüğü arttıkça işletmelerin peşin satış oranları düşmektedir. Genel olarak değerlendirildiğinde üreticilerin %90.90’ı tüccara, %4.60’ı ihracatçıya, %3.40’ı komisyoncuya ve %1.10’u ise büyük marketlere satış yapmaktadır. Üç ilde de elma pazarlaması bireysel çabalarla yapılmaktadır. Genel olarak işletmeler pazarlamada sorun yaşadıklarını, pazarlama sorununu üretimi kısıtlayıcı bir faktör olarak değerlendirdiklerini, elma fiyatının üretim mali",
+   "outlet": "Meyve Bilimi",
+   "date": "2022",
+   "url": "https://doi.org/10.51532/meyve.1214496",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Aslan Hürkus: Kayıp Elmas Filminden Kahramanın Yolculuğuna Dair Bir Çözümleme",
+   "text": "",
+   "outlet": "Erciyes University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7239669913",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Elma Üretimi Maliyet Analizi Denizli Çivril Örneği",
+   "text": "",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7241525116",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Antalya İli Elmalı İlçesinde Bodur Elma Yetiştiriciliğinde Üretici Bilgi Kaynaklarının Belirlenmesi (Uzaktan Eğitim Tezsiz Yüksek Lisans)",
+   "text": "",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7241032146",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Konya İlinde Bodur ve Yarı Bodur Elma Üretiminin Maliyet Analizi",
+   "text": "Özet Bu araştırmada Konya ilinde bodur ve yarı bodur elma üretim maliyetlerinin belirlenmesi amaçlanmıştır. Araştırmanın ana materyalini Toprak Su ve Çölleşme İle Mücadele Araştırma Enstitüsü Müdürlüğü’ne ait arazide tesis edilen elma bahçesinden elde edilen veriler oluşturmuştur. Araştırma sonuçlarına göre yarı bodur ve bodur elma bahçesinin tesis masrafları toplamı sırasıyla 2,323.15TL/da ve 3,316.31TL/da olarak belirlenmiştir. Toplam işgücü isteği yarı bodur elma üretiminde dekara 95.14 saat, bodur elma üretiminde dekara 129.30 saat olarak bulunmuştur. İncelenen elma bahçesinde makine ve çekigücü isteği yarı bodur ve bodur elma üretiminde sırasıyla 6.13 saat/da ve 6.32 saat/da olarak hesaplanmıştır. Dekara üretim masrafı yarı bodur ve bodur elma üretiminde sırasıyla 697.44TL, 792.88TL olarak belirlenmiştir. Bodur elma üretiminde brüt, net ve oransal kar sırasıyla 1,253.15TL/da, 987.91",
+   "outlet": "Selcuk Journal of Agricultural and Food Sciences",
+   "date": "2017",
+   "url": "https://doi.org/10.15316/sjafs.2017.7",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Iğdır İli Elma Bahçelerinde Görülen Yabancı Ot Florasının Belirlenmesi ve Bölge Çiftçisinin Sorunları Çözmedeki Yaklaşımları",
+   "text": "This study was conducted to determine the weed species, their frequency, and density of weeds in the apple orchards of Iğdır province, as well as the approaches of the farmers in the region to solve the weed problems and their control methods. Surveys were conducted in 50 apple orchards in 2020. Besides, a questionnaire survey was conducted with 100 farmers engaged in apple growing. A total of 53 weed species belonging to 15 families, including 1 parasite, 2 narrow-leaved, and 12 broad-leaved weeds were identified. The highest number of weeds among these identified families were Asteraceae (12 species), Poaceae (12 species), and Brassicaceae (9 species), respectively. The weeds with the highest frequency were Bromus tectorum (84%), Echinochloa crus-galli (84%), and Trifolium pratense (82%). The weeds with the highest density were determined as T. pratense (76.44 plant/m2), Seteria viridi",
+   "outlet": "Commagene Journal of Biology",
+   "date": "2022",
+   "url": "https://doi.org/10.31594/commagene.1106320",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "\"Aslan Hürkuş Kayıp Elmas\" ve \"Aslan Hürkuş Görevimiz Gökbey\" Adlı Yerli Animasyon Filmlerinin Kök Değerler Eğitimi Üzerindeki Etkisi: Erzurum Örneği*",
+   "text": "Çalışmanın temel amacı TUSAŞ ve TRT ortak yapımı olan «Aslan Hürkuş Kayıp Elmas» (2019) ve “Aslan Hürkuş Görevimiz Gökbey” (2022) animasyon filmlerinin 10 kök değer açısından incelenerek öğretmenlerin filmlerdeki kök değerlere ilişkin görüşlerini sorgulamaktır. Öğretmenler, eğitim ortamında değer aktarımının doğrudan uygulayıcıları oldukları için filmlerde yer alan kök değerlerin eğitim süreçlerine entegrasyonu konusunda onların görüşleri; bu tür materyallerin eğitsel etkililiğini, uygulanabilirliğini ve öğrenciler üzerindeki yansımalarını değerlendirmek açısından önemlidir. Aynı zamanda öğretmenlerin bu tür yapımların sınıf içi kullanımına yönelik tutumları, benzer projelerin geleceği için yönlendirici niteliktedir. Çalışmanın bir diğer amacı ise filmlerdeki kök değerler üzerine öğrencilerin metaforik algılarını belirlemektir. Metaforlar, öğrencilerin zihinsel şemaları hakkında doğrudan",
+   "outlet": "Milli Eğitim Dergisi",
+   "date": "2026",
+   "url": "https://doi.org/10.37669/milliegitim.1618892",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Malatya’da Meyve Fidanı Yetiştiriciliğinin Durumu, Sorunları ve Çözüm Önerileri",
+   "text": "Malatya’da 2015 yılında yürütülen bu çalışmada, ilde fidan üretimi yapmakta olan 16 farklı üreticiile yüzyüze görüşülerek ve bu üreticilere ait fidan üretim alanları incelenerek elde edilen veriler çerçevesinde,Malatya ili fidancılık durumunun belirlenmesi amaçlanmıştır. Elde edilen verilere göre, ildekifidan üretim işletmelerinin küçük ölçekli ve yaklaşık %90’ının 50 da ve daha küçük üretim alanına sahipoldukları belirlenmiştir. Üretim durumları incelendiğinde; üretimin 1/3’ünü kayısı fidanı oluştururken,bunu elma, kiraz, armut ve badem fidanı izlemektedir. Üretilen fidanların %66.81’i Malatya’da, geri kalanıçevre illerde pazarlanmaktadır. Sertifikalı meyve fidanı fiyatı ortalama olarak 4.87 TL olarak bulunurken,en yüksek fiyat 6.5 TL ile kiraz fidanında tespit edilmiştir. Fidan üreticileri, üretimle ilgili süreçte önemlibir sorun olmadığını belirtirken, üretici birliklerinin olmayışı, ",
+   "outlet": "Iğdır Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+   "date": "2018",
+   "url": "https://doi.org/10.21597/jist.427854",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bursa ilinde üretilen yaş meyvelerin uluslararası pazarlamasında üretici örgütlerinin rolü",
+   "text": "Bursa ili Türkiye'nin hem tarımsal üretim hem de sanayi üretimi açısından önemli illerinden biridir. Bursa ili genel tarımsal üretiminin yanı sıra meyve üretiminde de önemli bir potansiyele sahiptir. Günümüzde üreticiler üretim sürecinde ve hastalık, zararlı mücadelesi konusunda büyük başarı sağlayabilmektedir. Ancak ürettikleri ürünü pazarlama konusunda yeterli teknik bilgi ve birikime sahip değillerdir. Oysaki üreticinin kendi ürününü pazarlayabilmesi onu doğru teknikler kullanılarak üretebilmesi kadar önemlidir. Ancak özellikle pazarlama konusu günümüzde halen üreticiler tarafından profesyonelce yapılamamaktadır. Araştırma süresince Bursa'da üretilen yaş meyvelerin üretim miktarları değerlendirilmiş ve ortaya üretim çoğunluğuna sahip yedi önemli tür çıkmıştır. Bunlar sırasıyla armut, şeftali, elma, üzüm, kiraz, çilek ve incirdir. Bursa ilindeki toplam meyve üretiminin %80,1'lik kısmın",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2015",
+   "url": "https://openalex.org/W3146090047",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tarım Sigortası Yaptıran ve Yaptırmayan Elma İşletmelerinin Maliyet ve Kârlılık Analizi: Denizli İli Çivril İlçesi Örneği",
+   "text": "Elma, dünyada ekonomik anlamda üretimi ve ticareti yapılan en önemli meyveler arasında yer almaktadır. Türkiye elma üretiminde, dünyada elma üretimi yapan 95 ülke arasında 2022 verilerine göre Çin’in ardından 2. sırada yer almaktadır. Türkiye’de elma üretiminde Isparta, Karaman, Niğde, Antalya, Denizli, Konya, Kayseri ve Mersin illeri öne çıkmaktadır. Araştırma verileri, üreticiler ile yüz yüze görüşülerek anket yöntemi ile elde edilmiştir. Elma üretimi yapan üreticilerin işletme başına ortalama üretim masrafları 70 254.18 TL olarak hesaplanmıştır. Bunun %57.18’i değişen masraf, %42.82’sini ise sabit masraflar olduğu tespit edilmiştir. Sigorta yaptıran üreticilerin üretim masrafları 97 597.14 TL, sigorta yaptırmayan üreticilerin ise 42 911.22 TL olarak tespit edilmiştir. İşletmelerin gayri safi üretim değeri ise sigorta yaptıran üreticilerde 120 318.06 TL, sigorta yaptırmayan üreticilerd",
+   "outlet": "Türk Bilim ve Mühendislik Dergisi",
+   "date": "2024",
+   "url": "https://doi.org/10.55979/tjse.1435821",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yalova İli Elma Bahçelerinde Sorun Olan Yabancı Ot Mücadelesinde Örtücü Bitki Kullanımının Bazı Toprak Özellikleri Üzerine Etkisinin Araştırılması",
+   "text": "",
+   "outlet": "Bahçe",
+   "date": "2016",
+   "url": "https://openalex.org/W7127850536",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Coğrafi İşaretli Ürünlerin Üretim, Pazarlama ve Markalaşma Sorunları: Kağızman Uzun Elması Örneği",
+   "text": "Sadece belirli bir bölgede yetiştirilebilen veya üretilebilen ürünler coğrafi işaretli ürünler olup bünyesinde birçok özgün özellik barındırmaktadır. Yerel coğrafyayı tanıtan ve o bölgenin kültürel zenginliğini ve doğasını yansıtan ürünlerin tanıtımı, pazarlanması ve markalaşması o bölgenin siyasal, ekonomik ve kültürel gelişimi açısından özellikle önemlidir. Bu çalışmada Kağızman Uzun Elması üretimi, pazarlaması ve markalaşmasında karşılaşılan sorunlar yarı yapılandırılmış görüşme tekniği kullanılarak nitel olarak belirlenmiştir. Bu kapsamda yedi üretici ve yedi pazarlamacı olmak üzere toplam 14 katılımcının görüşleri toplanmış ve analiz edilmiştir. Yapılan tahminlerde; Kağızman Uzun Elması'nın aroması, tadı, başka yerlerde yetiştirilebilme özelliği, uzun süre depolanabilme özelliği ve kendine özgü uzun bir şekle sahip özel bir elma çeşidi olduğu tespit edilmiştir. Ancak yetersiz ulusal",
+   "outlet": "Erzurum Teknik Universitesi Sosyal Bilimler Enstitusu Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.29157/etusbed.1558808",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "TATVAN İLÇESİNDE ELMA YETİŞTİRİCİLİĞİ",
+   "text": "Tatvan ilçesi Bitlis ilinin üretim bakımından elma yetiştiriciliğinin en yoğun yapıldığı ilçesidir. İlçe elma yetiştiriciliği açısından köklü bir kültüre sahip olup, elma yetiştiriciliği için optimumkoşullara sahiptir. İlçede yetiştirilen yerli elma çeşit ve genotipleri olmakla birlikte, geneldestandart çeşitlerle yetiştiricilik yapılmaktadır. Bu çalışma, Tatvan ilçesinde elmayetiştiriciliğinin yaygın olarak yapıldığı mahalle ve köylerde 2023 yılında gerçekleştirilmiştir. Anket kapsamında üreticilere toplamda 75 soru yöneltilmiş, verilen cevaplar ile ilçenin elmaüretimindeki genel durumu, elma yetiştiriciliği ve üretiminde gerçekleştirilen uygulamalar vekarşılaşılan sorunlar belirlenmeye çalışılmıştır. Çalışma kapsamında üreticilerin meyvecilikişletmelerinin yapısal özellikleri ve tarımsal uygulamalara yaklaşımlarının belirlenmesihedeflenmiştir. Çalışmada yaygın olarak elma yetiştiricili",
+   "outlet": "Van Yüzüncü Yıl University Academic Data Management System",
+   "date": "2023",
+   "url": "https://openalex.org/W7132537767",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Karaman ilindeki soğuk depolarının mevcut durumu, sorunları ve çözüm önerileri",
+   "text": "Bu çalışmada Karaman ilinde bulunan soğukhava depolarının mevcut durumu ve sorunları araştırılmıştır. Araştırmada sonuçlaraanket yoluyla ulaşılmıştır. Bu amaçla 37 depo sahibiyle yüz yüze görüşülmüştür. Mevcut soğuk hava depolarında önemli problemler olduğu tespit edilmiştir. Elektrik sarfiyatının yüksek olması, özellikle elma ile ilgili fiyatlarınbelirlenmesi için bir borsanın bulunmayışı, soğuk depo sahiplerinin herhangibir örgütlenmesinin olmayışı, soğuk hava depolarında modernizasyonun eksikliğive ihracatta önemli problemlerin olması bunlardan en önemlileridir. Buproblemler çözülürse, hem halk hem de ülke ekonomisi kazanacaktır.",
+   "outlet": "Derim",
+   "date": "2017",
+   "url": "https://doi.org/10.16882/derim.2017.305442",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Karaman İli Soğuk Hava Deposu İşletmeciliğinin Mevcut Durumu ve Sorunları",
+   "text": "Bu çalışmada, önemli bir elma üreticisi konumunda olan Karaman ilinde bulunan soğuk hava depo işletmelerinin mevcut durumu, yapısal özellikleri, depolanmada kullanılan sistemler ve depolama sırasında karşılaşılan sorunlar incelenmiştir. 2015 yılında yürütülen bu çalışma, halen faaliyette olan 18 soğuk hava deposunda faaliyet yılı, depo kapasitesi, personel durumu, depo ve depolarda bulunan ürünlerin özellikleri, depolama öncesi işlemler ve ürün ambalajlaması başta olmak üzere çeşitli sorulardan oluşan anket yolu ile gerçekleştirilmiştir. Elde edilen sonuçlara göre ilde bulunan soğuk hava depolarının %56’sının 1000-2999 ton kapasiteli olduğu ve %56’sının kapasitesinin tamamını kullandığı belirlenmiştir. Depoların %84’ü normal atmosferli ve %16’sı kontrollü atmosferden oluşmaktadır. İşletmelerde karşılaşılan en önemli sorunların başında üreticilerin standart dışı ürünlerini depolanmak iste",
+   "outlet": "Meyve Bilimi",
+   "date": "2017",
+   "url": "https://openalex.org/W2768648594",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Göller Bölgesi Elma Bahçelerinde Elma İçkurdu [Cydia pomonella L.] (Lep.: Tortricidae)] Mücadelesinde Çiftleşme Engelleyici Feromon Yayıcıların Etkisi",
+   "text": "Elma içkurdu, Cydia pomonella (L.) (Lepidoptera: Tortricidae) elma üretiminde ana zararlı konumundadır. Bu çalışmada çiftleşme engelleyici feromon yayıcıların elma içkurdu mücadelesindeki yeri araştırılmıştır. Çalışmalar 2020 yılında, Meyvecilik Araştırma Enstitüsü Müdürlüğünün araştırma bahçelerinde; 2021 yılında ise elma üreticilerinin ticari üretim yaptığı bahçelerde gerçekleştirilmiştir. Çalışmanın ilk yılında 18 dekar elma deneme bahçesinde feromon yayıcı (100 adet/da) uygulaması ve üç kez ilk döle karşı insektisit uygulanması sonucu %0, dört dekar elma bahçesinde sadece feromon yayıcı (100 adet/da) uygulaması ile %71 ve 13 kez insektisit uygulaması yapılan beş dekarlık bahçede ise %50 zarar oranı tespit edilmiştir. 2021 yılında Tepeli ve Eyüpler köylerindeki 30 üretici bahçesinde toplam 700 dekarda 70000 feromon yayıcı uygulanmış ve izleme tuzaklarında zararlı takipleri ve meyve in",
+   "outlet": "Meyve Bilimi",
+   "date": "2023",
+   "url": "https://doi.org/10.51532/meyve.1367991",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kurutmalık elma dilimleme makinası tasarımı ve prototipinin geliştirilmesi",
+   "text": "Kuru meyve sektörü ülkemiz ticaretinde her geçen gün artmaktadır ve sağlığa faydaları sebebi ile çok tercih edilmektedir. Elma kurusuda, kurutmalık meyveler içinde en çok tercih edilen ürünlerden biridir. Çiftçilerimiz kurutma öncesi dilimlemeyi elle ya da basit aletler kullanarak yapmaktadır. Bu durum ürün kalitesini düşürmekte ve yoğun işgücüne sebep olmaktadır. Elma kurusunda üretimin ve kalitenin arttırılması için mekanizasyon uygulamalarına ihtiyaç duyulmaktadır. Bu tez çalışmasında, elmanın kurutma öncesi aşaması olan dilimleme işlemi için bir prototip makine tasarımı ve imalatı yapılmıştır. Yapılan makine üç farklı devir ve üç farklı bıçak açıklığında denenmiştir. İş verimi, elma dilim kalınlıkları, güç tüketimi ve ürün kayıpları tespit edilmiştir. Elde edilen tüm verilerden grafikler oluşturulmuş ve yorumlanmıştır. Deneme sonuçlarına göre prototipin iş veriminin yeterli olduğu uy",
+   "outlet": "Isparta University of Applied Sciences - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7238716530",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Erzincan İli Organik Meyve Üretiminin Mevcut Durumu, Sorunları ve Fırsatları",
+   "text": "Hızlı nüfus artışı, ormanların tahribi, tarım alanlarının yanlış ve amaç dışı kullanımı, tarımda kullanılan kimyasal gübreler ve tarım ilaçları, endüstriyel atıklar gibi faktörler nedeniyle ekosistem ciddi tehdit altında kalmaktadır. Bu tehditlerin etkilerini azaltmak veya ortadan kaldırmak amacıyla organik tarım sistemi geliştirilmiş olup, günümüzde bu tarım yönteminin uygulanma alanı giderek genişlemektedir. Türkiye’nin Kuzeydoğu bölgesinde yer alan Erzincan ili mikro klima iklimi sayesinde birçok tarımsal ürünün yetiştiriciliği açısından önemli bir konumdadır. İlde tahıl, sebze ve meyve üretimi yapılmakta; ayrıca organik meyve yetiştiriciliği de dikkat çekici düzeydedir. Kimyasal gübre ve tarım ilacı kullanımının oldukça düşük seviyelerde olduğu Erzincan'da, organik ve organik geçiş sürecindeki ürünleri kapsayan toplam 8.200 dekarlık alanda, 152 çiftçi tarafından organik tarım faaliye",
+   "outlet": "Erciyes Tarım ve Hayvan Bilimleri Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.55257/ethabd.1736786",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "“ELMA AĞACI” MASALI ÜZERİNDE MİTOLOJİK BİR ÇÖZÜMLEME DENEMESİ",
+   "text": "Meraklılarına büyülü bir dünyanın kapılarını aralayan masallar, onlarıüreten toplulukların bilinç ve hayal gücüyle örülüdür. Bu örgüyü çözme uğraşıolarak adlandırılabilecek masal çözümlemeleri, sözkonusu toplulukların dünyayı,kendilerini ve kendileri dışındakileri nasıl algıladıklarını, neyi sorun olarak görüpbu sorunları nasıl çözüme kavuşturduklarını içeren sonuçlar barındırır. Çalışmada Umay Türkeş Günay’ın “Elazığ Masalları” adlı eserindenseçilen “Elma Ağacı” masalı üzerinde mitoloji kaynaklı bir çözümleme denemesiyapılmakta bu sayede masallarda var olan örgü-örtü açığa çıkarılmayaçalışılmaktadır. Elma, ejderha, küçük kardeş, dağ, kuyu, tüy, koç, kavak, Ankaüzerinde durulan başlıklardandır.",
+   "outlet": "Studies of the Ottoman Domain",
+   "date": "2015",
+   "url": "https://openalex.org/W2948463917",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "La manzana perdida de Russafa: estrategias de autogestión frente a procesos de gentrificación",
+   "text": "En el ámbito urbano se nos plantea abiertamente el reto y la necesidad de desarrollar un nuevo marco que pueda integrar protocolos de participación y gobernanza autogestionados, basados el desarrollo de estrategias bottom-up de resolución de conflictos y transformaciones urbanas. El reto para abordar este nuevo marco reside en redefinir los criterios de salud urbana para establecer nuevas relaciones en el territorio sobre bases más colaborativas, transdiciplinares e inclusivas. Vista la abundancia de solares en la ciudad de Valencia, fruto de la especulación continuada del centro histórico y del primer cinturón de Ensanche, podemos considerarlos como espacios de oportunidad, especialmente en barios sometidos a procesos de gentrificación acusada. Por ello, hemos lanzado un proyecto de reactivación de una manzana en el barrio de Russafa, esperando mejorar con ello la calidad urbana y gener",
+   "outlet": "kult-ur revista interdisciplinària sobre la cultura de la ciutat",
+   "date": "2016",
+   "url": "https://doi.org/10.6035/kult-ur.2016.3.5.7",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Diluyendo la manzana. Viviendas reprogramables en Cartagena",
+   "text": "En un mundo donde se prevé que para 2050 el 75-80 % de la población mundial vivirá en las ciudades, siendo mayor el porcentaje en Europa, es crucial pensar y proponer sobre vivienda colectiva. Teniendo en cuenta además que el tejido habitacional representa en torno al 80% de la ciudad, se hace inevitable parar el consumo masivo de territorio y mirar hacia la ciudad, buscando oportunidades para actualizar modelos anticuados en el camino hacia un desarrollo sostenible de las ciudades y de las viviendas en especial. En la ciudad como un ente complejo que es, convergen y coexisten casi todos los aspectos que en la sociedad actual se dan, y los que no, existen por ésta y la alimentan. La complejidad mencionada ha de ser filtrada por medio de conceptos aplicables a través de parámetros cuantificables para que estos materialicen las intenciones. Ciudad, sociedad, tecnología y recursos son los c",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2021",
+   "url": "https://openalex.org/W3165781466",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Calidad de productos deshidratados de manzana adicionados con componentes activos",
+   "text": "El objetivo de la presente investigación fue evaluar los atributos de calidad de manzanas secadas por aire convencional y liofilizadas, previo tratamiento de impregnación (IV) con vitamina E. El proceso de secado por aire convencional (PSAC) se realizó en un secador de bandeja a 40ºC, humedad relativa de 59±7% y velocidad del aire de 0,7 m/s; mientras que, el proceso de liofilización (PL) se realizó a presión de vacío de 1.2 x 10-3 kPa, temperatura del condensador de -45ºC y temperatura de la bandeja de 25ºC. La cuantificación de vitamina E se realizó por cromatografía de gases con detector de ionización de llama sobre extractos de las muestras en hexano. Las manzanas PSAC y PL presentaron 0,72±0,12 y 1,34±0,14mg dl-α-tocoferol acetato/g; 12,6±1,7 y 7,9±2,0% humedad, respectivamente. Los productos PSAC presentaron pardeamiento, mientras que los productos PL fueron más claros (>L*), verdo",
+   "outlet": "Revista de Ciencias Agrícolas",
+   "date": "2016",
+   "url": "https://doi.org/10.22267/rcia.163302.52",
+   "countries": [
+    "CO",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Selección de recubrimientos comestibles para extender la vida útil de manzana y pera",
+   "text": "En los últimos años, el creciente interés de los consumidores por productos saludables, sanos y seguros ha impulsado el desarrollo de recubrimientos comestibles como tecnología poscosecha que permite reducir las pérdidas de calidad y prolongar el periodo de vida de la fruta. La efectividad de los recubrimientos depende principalmente de la composición del recubrimiento, tipo de fruto y condiciones de almacenamiento. En este trabajo, se evalúa el efecto de 14 recubrimientos comestibles formulados con diferentes biopolímeros (almidón de maíz, almidón de patata (PS), hidroxipropilmetilcelulosa (HPMC), carboximetilcelulosa (CMC), goma arábiga (GA) y la combinación de almidón de yuca con goma gelano), lípidos (cera de abeja, ácidos grasos, mono y diglicéridos de ácidos grasos y aceite esencial de tomillo) y emulsificantes (Tween85, Span80 y lecitina) en la pérdida de peso, la firmeza y la pro",
+   "outlet": "Redivia (Instituto Valenciano de Investigaciones Agrarias (IVIA))",
+   "date": "2018",
+   "url": "https://openalex.org/W2963981941",
+   "countries": [
+    "EC",
+    "ES",
+    "GB"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Elaboración de films de gelatina con nanopartículas de timol para la conservación de manzana",
+   "text": "La creciente demanda por parte de los consumidores de alimentos seguros, de buena calidad y mínimamente procesados junto con la imagen negativa que tienen algunos envases de alimentos hoy en día, ha impulsado la investigación de nuevos métodos de envasado. Una posible alternativa es el uso de “films” y recubrimientos comestibles, que se definen como matrices continuas que pueden estar formadas por polisacáridos, proteínas o lípidos. Además, permiten la incorporación de diferentes agentes activos, como por ejemplo, antimicrobianos, antioxidantes o nutrientes, para prolongar la vida útil de alimentos. En este trabajo se elaboraron “films” de gelatina enriquecidos con timol y nanopartículas de APL con timol y se investigó el efecto del agente activo sobre la vida útil de manzanas “Gala”. La solución acuosa de timol se utilizó para medir la influencia de este agente activo sobre algunas prop",
+   "outlet": "Repositorio de la Universidad de Oviedo (RUO)",
+   "date": "2017",
+   "url": "https://openalex.org/W3152745266",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Características de los suelos y su fertilidad en relación con la incidencia de bitter pit en plantaciones de manzanas Golden",
+   "text": "En las áreas regadas del valle del Ebro y especialmente en una de sus principales zonas productoras en Lleida (NE de España), la manzana 'Golden Delicious' se comercializa tras un periodo de frigoconservación y el control de pérdidas durante este periodo es importante para el sector. Entre las fisiopatías causantes de estas mermas destaca el bitter pit. Si bien se han desarrollado métodos de predicción de dicha fisiopatía en cosecha mediante técnicas de laboratorio, la prevención en campo, antes de la plantación, resulta muy interesante dado el coste de esta incidencia. Los objetivos de este trabajo son identificar características edáficas simples que ayuden al agricultor en la decisión de establecer o no la plantación, y desarrollar modelos sencillos de predicción de bitter pit que permitan decidir en cosecha la conveniencia o no de la frigoconservación. Para alcanzar estos objetivos y ",
+   "outlet": "Informacion Tecnica Economica Agraria",
+   "date": "2018",
+   "url": "https://doi.org/10.12706/itea.2018.013",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Problemas morfológicos característicos de los pequeños municipios rurales: su difícil encaje en el marco del urbanismo convencional",
+   "text": "Tras una introducción sobre los principales rasgos morfogenéticos de los núcleos en el espacio rural, este artículo presenta algunos problemas morfológicos característicos en los pequeños municipios rurales, tales como las situaciones que hemos denominado de semimanzana, formaciones lineales o manzanas de grandes dimensiones. Para ello se analiza el tratamiento de estos problemas en el planeamiento urbanístico vigente en varios municipios concretos. A través de los casos analizados se constata la insuficiencia de los instrumentos urbanísticos tradicionales, tanto en la técnica de clasificación o delimitación del suelo urbano, como en las propuestas de ordenación pormenorizada para el tratamiento de las semimanzanas y manzanas de grandes dimensiones.",
+   "outlet": "Ciudades",
+   "date": "2021",
+   "url": "https://doi.org/10.24197/ciudades.24.2021.119-144",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Reflexión o diferencia: un estudio sobre la cuestión \"Hegel y el problema de la metafísica\"",
+   "text": "No resulta exagerado decir que el concepto de reflexión es la “manzana de la discordia” del hegelianismo postmetafísico. De una u otra manera, este concepto aparece en el centro de todas las disputas en torno a Hegel: de un lado, los críticos de Hegel han visto en él la marca inequívoca de la metafísica dogmática; mientras que de otro, los defensores han reivindicado el carácter crítico del mismo, llegando a ensalzar incluso su potencial antimetafísico. La razón de este diferente diagnóstico reside en un desacuerdo de fondo acerca del significado y función de este concepto en la filosofía de Hegel: si, por lo general, los críticos interpretan el concepto de reflexión desde el primado de la identidad (que aparece bajo las formas reflexivas de la autorreferencia y de la diferencia asumida); los defensores ven en ella el primado contrapuesto de la diferencia (presente en las formas igualmen",
+   "outlet": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+   "date": "2017",
+   "url": "https://openalex.org/W2799702683",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Edificios que hacen ciudad : la arquitectura de Gordon Bunshaft para la Gran Manzana : 1947-1967 = Buildings that make city: Gordon Bunshaft’s architecture for the Big Apple : 1947-1967",
+   "text": "The construction of each building appears with respect to the space between others. These volumes give way to future edifications. Each proposal participates in the inexhaustible character of the urban complex that surrounds it. The square can mean both free space for the project itself from which it derives, as an extension or part of the surrounding buildings. Hence the interest in this study is based on the scope of \"dilating the space between buildings\", at the same time, as they are incorporated into its vicinity according to the existence of buildings that accompany it. The research focuses on ten buildings located on the island of Manhattan, amid its network of streets and avenues, where each square meter of constructed solar and roof area achieves astronomical values. We try to deepen the decisions of the architect Gordon Bunshaft from his work in Skidmore, Owings & Merrill in th",
+   "outlet": "UPCommons institutional repository (Universitat Politècnica de Catalunya)",
+   "date": "2018",
+   "url": "https://doi.org/10.5821/dissertation-2117-113989",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Caracterización de mostos de manzana de sidra en base a su perfil aromático mediante cromatografía de gases utilizando fases estacionarias comerciales y basadas en líquidos iónicos de nuevo diseño",
+   "text": "El sector de la sidra es uno de los motores económicos de Asturias y el zumo de manzana de sidra es uno de los productos secundarios de la producción de sidra más consumidos y valorados gracias a sus excelentes cualidades organolépticas donde el aroma juega un papel destacado. Dado que, tanto las sidras como los mostos de las que provienen, se elaboran utilizando diferentes mezclas de manzana, el conocimiento de las características nutricionales y organolépticas que aportan individualmente puede conducir a productos más interesantes desde el punto de vista comercial y, además, permite obtener productos con propiedades concretas con la variación de la composición de la materia prima. El aroma de un mosto de manzana proviene de la percepción olfativa de los volátiles liberados por lo que su análisis permite conocer los matices aromáticos que contiene el zumo. Así, mediante técnicas de aisl",
+   "outlet": "Repositorio de la Universidad de Oviedo (RUO)",
+   "date": "2016",
+   "url": "https://openalex.org/W2913522843",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "El paseo imaginado. Dibujo y realidad en la construcción de un barrio funcionalista: Huerta del Rey (Valladolid)",
+   "text": "Huerta del Rey es un polígono residencial de Valladolid de manzana abierta con cierto prestigio nacional (1950s-1990s) que hoy se aproxima al paradigma de ciudad en el verde que ansiaba el Movimiento Moderno. Aunque está bastante documentado su proceso de desarrollo, las investigaciones no se han detenido en cómo se ha representado la creación de dicho paisaje “verde”. Buscamos en las fuentes originales de cada etapa para descubrir el dibujo o construcción de varios relatos en torno a ese objetivo abstracto común. La colocación, representación e ideación del “verde” generalmente remite a una disciplina poco valorada en nuestro país. Pero aquí nos descubre el reconocimiento de su importancia por parte de algunos profesionales “enterados” y preocupados, que posibilitó su configuración y riqueza de matices, a pesar de que no haya sido el resultado de un diálogo prioritario y cohesionado. En",
+   "outlet": "EGA Revista de expresión gráfica arquitectónica",
+   "date": "2017",
+   "url": "https://doi.org/10.4995/ega.2017.8871",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Espectroscopía Raman SERS para la detección de pesticidas. Desarrollo de sustratos fabricados con nanoimpresión",
+   "text": "La presencia de residuos de pesticidas en alimentos como las frutas presenta un problema en nuestros días, por lo que es necesario el desarrollo de técnicas rápidas, sensibles y rentables que ayuden a garantizar la seguridad alimentaria. En este trabajo se desarrolló un ensayo experimental para evaluar el desempeño de la espectroscopía Raman mejorada por superficie o SERS (de sus siglas en ingles “surface-enhanced Raman spectroscopy”) en la detección de pesticida en manzanas. El ensayo se basó en el desarrollo de sustratos SERS, fabricados mediante litografía por nanoimpresión, tanto rígidos como flexibles, y en la detección de fosmet patrón de laboratorio y su formulación comercial, realizando una pulverización en una manzana. Los espectros obtenidos permitieron identificar picos característicos de fosmet, demostrando la capacidad de detección de los sustratos flexibles en condiciones r",
+   "outlet": "Zaguan (Universidad de Zaragoza)",
+   "date": "2025",
+   "url": "https://openalex.org/W7112861077",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Apple Harvest and Problems in Turkey",
+   "text": "Modern Concepts & Developments in Agronomy Apple Harvest and Problems in Turkey Yasemin Vurarak1*, Mehmet Emin Bilgili1, Ahmet İnce2 and Ali Uzdil1 1Eastern Mediterranean Agricultural Research Institute Directorate, Turkey 2Department of Agricultural Machinery and Technologies Engineering, Turkey *Corresponding author: Yasemin Vurarak, Eastern Mediterranean Agricultural Research Institute Directorate, 01375 Adana, Turkey Submission: January 27, 2023;Published: February 06, 2023 DOI: 10.31031/MCDA.2023.12.000785 ISSN 2637-7659Volume12 Issue 2",
+   "outlet": "Modern Concepts & Developments in Agronomy",
+   "date": "2023",
+   "url": "https://doi.org/10.31031/mcda.2023.12.000785",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Global analysis of the apple fruit microbiome: are all apples the same?",
+   "text": "We present the first worldwide study on the apple (Malus × domestica) fruit microbiome that examines questions regarding the composition and the assembly of microbial communities on and in apple fruit. Results revealed that the composition and structure of the fungal and bacterial communities associated with apple fruit vary and are highly dependent on geographical location. The study also confirmed that the spatial variation in the fungal and bacterial composition of different fruit tissues exists at a global level. Fungal diversity varied significantly in fruit harvested in different geographical locations and suggests a potential link between location and the type and rate of postharvest diseases that develop in each country. The global core microbiome of apple fruit was represented by several beneficial microbial taxa and accounted for a large fraction of the fruit microbial communit",
+   "outlet": "Environmental Microbiology",
+   "date": "2021",
+   "url": "https://doi.org/10.1111/1462-2920.15469",
+   "countries": [
+    "AT",
+    "CA",
+    "CH",
+    "CN",
+    "ES",
+    "IL",
+    "IT",
+    "SE",
+    "TR",
+    "US",
+    "UY"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Unravelling the responses of different apple varieties to water constraints by continuous field thermal monitoring",
+   "text": "",
+   "outlet": "Scientia Horticulturae",
+   "date": "2022",
+   "url": "https://doi.org/10.1016/j.scienta.2022.111013",
+   "countries": [
+    "ES",
+    "FR"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Apple is trying to resolve many of their marketing and management problems",
+   "text": "This study mainly focusing on Apple marketing, sailing products and Apples customer's feedback. It could be successful in terms of business that innovate from Apple company to its customers yet the most important assets of the organization relationships with the media across all the productions units of apple. However, apple is facing poor human resources and procedures. In this study we are mainly focusing on SWOT analysis which innovates products and diversified portfolio of apple to show the strength and the stability of Apple. It increasing the demands of the products entering new markets that gives the employer new key to make them innovate more and create more. On the other hand, Apple is facing a very poor Human Resource planning as part of recruitment that paved way for dissatisfaction among the employees. In terms of expansion by Apple to Asian markets should be built new market",
+   "outlet": "Pressacademia",
+   "date": "2017",
+   "url": "https://doi.org/10.17261/pressacademia.2017.529",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Forgetting, Memory and the Problem of Identity in Modern Culture: The Case of 'Apples'",
+   "text": "Bu makale bireysel ve toplumsal düzeyde unutma, unutmayla bağlantılı olarak hafıza ve kimlik(sizleşme) sorunlarına odaklanmaktadır. Unutmanın modern kültüre özgü yaşam biçimlerinden kaynaklandığı varsayımıyla hareket edilmektedir. Herhangi bir şeyin \"gösteri\"lmedikçe anlam kazanamadığının düşünüldüğü modern yeni medya kültüründe bireylerin eylemleri yalnızca içi boşaltılan ve hızlıca unutulan seyirliklerden ibaret olmaktadır. Bu iç boşaltma ve anlamsızlaştırma tarihe, geleneğe, hafızaya ve kimliğe de benzer yollarla sirayet etmektedir. Kimlik; farklılıkların ve ayırt edilebilir özelliklerin ifade edilebilmesi için kullanılan bir terimdir. Bir kişi ismiyle, kökeniyle (geçmişiyle/hafızasıyla) diğerlerinden ayrılabilir. Tüm bunların unutulması, farklılıkların silinmesi ve yeni kimliğin ayırt edilebilir yanlarının olmaması bireyi ve toplumu önemli bir kimlik sorunuyla karşılaştırmaktadır. Ap",
+   "outlet": "Beytulhikme An International Journal of Philosophy",
+   "date": "2024",
+   "url": "https://doi.org/10.29228/beytulhikme.73301",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Potential to reduce pesticides in intensive apple production through management practices could be challenged by climatic extremes",
+   "text": "Apples are the third most produced fruit in the world, but their production is often pesticide-intensive. Our objective was to identify options for pesticide reduction using farmer records from 2549 commercial apple fields in Austria during five years between 2010 and 2016. Using generalized additive mixed modeling, we examined how pesticide use was related to farm management, apple varieties, and meteorological parameters, and how it affected yields and toxicity to honeybees. Apple fields received 29.5 ± 8.6 (mean ± SD) pesticide applications per season at a rate of 56.7 ± 22.7 kg ha-1, which included a total of 228 pesticide products with 80 active ingredients. Over the years, fungicides accounted for 71 % of the pesticide amounts applied, insecticides for 15 %, and herbicides for 8 %. The most frequently used fungicides were sulfur (52 %), followed by captan (16 %) and dithianon (11 %",
+   "outlet": "The Science of The Total Environment",
+   "date": "2023",
+   "url": "https://doi.org/10.1016/j.scitotenv.2023.162237",
+   "countries": [
+    "AT",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Decision-Making Approach Based on the Combination of Entropy and Rov Methods for the Apple Selection Problem",
+   "text": "Apple juice concentrate is the second consumed fruit juice all around the world, behind the orange juice concentrate. The characteristics of the apple juice concentrate namely the acidity level and the sweetness of the processed product vary depending on the variety of the apple. So the selection of the most appropriate apple among the alternatives in the fresh market is not easy task for food companies. This selection may be handled as Multi Criteria Decision Making (MCDM) problem. This paper presents the new decision making approach based on two MCDM methods, Entropy and ROV (Range of Value), for the apple selection problem of a food company that produces apple juice concentrate. Entropy method determines the weights of the criteria whereas ROV method ranks the alternatives. The invention of this paper is Entropy and ROV are combined firstly in the literature.",
+   "outlet": "European Journal of Interdisciplinary Studies",
+   "date": "2017",
+   "url": "https://doi.org/10.26417/ejis.v3i3.p81-6",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Kinetic changes of antioxidant parameters, ascorbic acid loss, and hydroxymethyl furfural formation during apple chips production",
+   "text": "In this study, the kinetic change of the antioxidant properties were determined during apple chips production using three different cultivars. Using a rotary forced-air dryer, apple slices were dried at three different temperatures (65, 70, and 75°C). The ascorbic acid content, total phenolic content (TPC), total flavonoid content (TFC), Oxygen Radical Absorbance Capacity (ORAC) and Trolox Equivalent Antioxidant Capacity (TEAC), and hydroxymethylfurfural content were analyzed. Phenolic compounds of apple chips were also identified by chromatographic separation. Thermal degradation of ascorbic acid was fitted to first-order reaction kinetics. TPC, TFC, ORAC, and TEAC values, and hydroxymethylfurfural content increased with drying time and temperature where the data were fitted to first-order and zero-order reaction kinetics. Reaction rate constants were influenced by temperature, based on",
+   "outlet": "Journal of Food Biochemistry",
+   "date": "2018",
+   "url": "https://doi.org/10.1111/jfbc.12676",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "VALUING APPLES: FROM THE MYSTIC APPLE TO THE DIGITAL APPLES OF THE 21st CENTURY",
+   "text": "Apple is one of the first pieces of food mentioned in the earliest stories and books of mankind and different values were attributed to apple throughout the whole history. Various societies contributed to the appreciation of it placing it in their lullabies or fairy tales as well as in their daily communication and diet. Even if it seems to be so common, humble, and accessible, the lack of it is also interpreted in different ways. Yet, nowadays, it became one of the main foods of the 21st century as well. Following a quantitative and descriptive methodology and analyzing the values attributed to Apple, this paper provides a glimpse of its history and aims to analyze the ‘Apple’ case in Turkey regarding it not only as a ‘mystic’ product affecting the whole humanity but also as an agricultural product to be paid attention with the new trends in food processing in its developing aspects. Wh",
+   "outlet": "European Journal of Economic and Financial Research",
+   "date": "2020",
+   "url": "https://doi.org/10.46827/ejefr.v4i4.974",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Finding the Mole and Choosing the Apple: Executive Function Challenges in Children with Developmental Language Disorder (DLD)",
+   "text": "BACKGROUND: Children with a developmental language disorder (DLD) frequently experience deficits in cognitive skills such as working memory (WM) and sustained attention (SA), which are closely related to language development. Yet, these cognitive deficits remain underexplored in early childhood, particularly during the preschool years. OBJECTIVE: This study explores WM and SA in Chilean preschoolers with a DLD compared to their typically developing (TD) peers, using the nonverbal tasks \"Torpo the Clumsy Mole\" for WM and the Continuous Performance Task (CPT) \"Duno and the Worms\" for SA, both from the Child Neuropsychological Evaluation Test (TENI in Spanish). METHOD: Thirty DLD and 30 TLD peers (aged 4 to 4 years 11 months) participated. Accuracy and reaction times in both tasks were assessed. RESULTS: The children with a DLD demonstrated significant deficits in working memory accuracy an",
+   "outlet": "Children",
+   "date": "2024",
+   "url": "https://doi.org/10.3390/children11121519",
+   "countries": [
+    "CL",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Examining Crop Yield Losses in Iğdır Plain Irrigation Systems in Türkiye Amidst Water Constraints",
+   "text": "Water stands as a crucial component of agricultural production. This study aims to propose water efficiency measures in agriculture as an essential element for climate change adaptation. In this study, yield losses in staple crops in agricultural regions are analyzed by using the most suitable methodologies, particularly in agriculture-reliant developing nations. Furthermore, this study seeks to determine the financial consequences of such losses. The methodology applied for this purpose was implemented in Türkiye’s Iğdır Plain, selected as the study site. As the first step, the yields of the first three most cultivated products in each product group were assessed under normal climatic conditions in terms of their crop water requirements and irrigation water requirements. Subsequently, the irrigation water supply was reduced by 10%, and the resulting yield losses were calculated per hect",
+   "outlet": "Sustainability",
+   "date": "2024",
+   "url": "https://doi.org/10.3390/su16145859",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Determination of Weeds Flora in Apple Orchards of Iğdır Province and Approaches of Farmers to Solve the Problems",
+   "text": "This study was conducted to determine the weed species, their frequency, and density of weeds in the apple orchards of Iğdır province, as well as the approaches of the farmers in the region to solve the weed problems and their control methods. Surveys were conducted in 50 apple orchards in 2020. Besides, a questionnaire survey was conducted with 100 farmers engaged in apple growing. A total of 53 weed species belonging to 15 families, including 1 parasite, 2 narrow-leaved, and 12 broad-leaved weeds were identified. The highest number of weeds among these identified families were Asteraceae (12 species), Poaceae (12 species), and Brassicaceae (9 species), respectively. The weeds with the highest frequency were Bromus tectorum (84%), Echinochloa crus-galli (84%), and Trifolium pratense (82%). The weeds with the highest density were determined as T. pratense (76.44 plant/m2), Seteria viridi",
+   "outlet": "Commagene Journal of Biology",
+   "date": "2023",
+   "url": "https://doi.org/10.31594/commagene.1255416",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Viscoelastic properties and compensation study of apple juice enriched with apple fiber",
+   "text": "",
+   "outlet": "LWT",
+   "date": "2021",
+   "url": "https://doi.org/10.1016/j.lwt.2021.111971",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Loss of nutrients from meadow-brown soils during irrigation of apple trees in the conditions of the dry subtropics of Azerbaijan",
+   "text": "The article presents the results of studies on the effect of water consumption, depending on the length (96, 144 and 192) meters of irrigation furrow with a slope of relief tg = 0.021 on the leaching of nitrogen, phosphorus and humus from irrigated soils of the dry subtropics of Azerbaijan under apple trees. Under conditions of leaching of nutrients, the effect of mineral and organic fertilizer systems on apple yields has also been studied. With a 96-meter furrow and a water consumption of 0.2 l/sec, the content of leached nutrients (N, P) and gross humus with soil was 0.01 % nitrogen and phosphorus, 0.02 % gross humus. Increase in water consumption from 0.2 l/sec. up to 0.4 l/sec. It has a negative effect on the leaching of humus, nitrogen and phosphorus from the soil. With a water consumption of 0.4 l/sec, these indicators increased markedly by 0.01 % for humus, nitrogen and phosphorus",
+   "outlet": "Pochvovedenie i agrokhimiya",
+   "date": "2024",
+   "url": "https://doi.org/10.51886/1999-740x_2024_1_75",
+   "countries": [
+    "AZ",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "media",
+    "government",
+    "researcher"
+   ],
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S9",
+    "S10",
+    "S17",
+    "S18",
+    "S28",
+    "S46"
+   ],
+   "tr": {
+    "title": "Düşük Dal Fiyatları, Toptancı Bağımlılığı ve Pazar Erişim Sorunları",
+    "statement": "Türkiye genelinde elma rekoltesinin yüksek olmasına karşın dalındaki fiyatlar 4 TL ile 10 TL seviyelerine kadar düşmüş, buna karşılık market fiyatları 80 TL'ye ve işlenmiş elma suyu fiyatı 119 TL'ye ulaşmıştır. Üreticilerin %90,90'ı ürününü tüccara satmakta ve pazarlama bireysel çabalarla yürütüldüğü için üretici maliyetinin altına mal satmakta veya alıcı bulamamaktadır.",
+    "existing": "Soğuk hava depolarında depolayıp tüccara veya komisyoncuya bireysel olarak satmak.",
+    "shortcoming": "Pazarlama organizasyonu eksikliği nedeniyle fiyat tespiti tüccara bağımlıdır ve işletme büyüklüğü arttıkça peşin satış oranları düşmektedir.",
+    "doubt": "",
+    "impact": "Dalda 4-10 TL'ye düşen fiyatlar, marketteki 80 TL'lik fiyat farkı ve satılamadığı için dalda kalan tonlarca ürün."
+   },
+   "en": {
+    "title": "Low Farmgate Prices, Wholesaler Dependency, and Market Access Issues",
+    "statement": "Despite high apple yields across Turkey, farmgate prices have dropped to 4–10 TRY, while retail market prices reach 80 TRY and apple juice prices reach 119 TRY. 90.90% of producers sell to middleman merchants via individual efforts, leaving growers unable to cover production costs or find buyers.",
+    "existing": "Storing apples in cold storage facilities and selling individually to merchants or brokers.",
+    "shortcoming": "Due to a lack of marketing organization, price determination depends on merchants, and spot-cash sales rates drop as farm size grows.",
+    "doubt": "",
+    "impact": "Farmgate prices dropping to 4–10 TRY vs. 80 TRY market prices, leading to unharvested fruit left on branches."
+   },
+   "strength": "strong",
+   "id": "c19-P1"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "ES",
+    "EU"
+   ],
+   "sources": [
+    "S34",
+    "S42",
+    "S43",
+    "S45"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "tr": {
+    "title": "İspanya ve AB Genelinde Kuraklık, Aşırı Sıcaklar ve Don Nedeniyle Rekolte Kayıpları",
+    "statement": "Aşırı sıcaklar, kuraklık ve don olayları Avrupa Birliği genelinde elma rekoltesini son 10 yılın en düşük seviyesine geriletmiştir. İspanya'da (Asturias ve Estrada) yetersiz yağışlar sidralık elma üretimini tehdit etmektedir.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Asturias'ta sidralık elma rekoltesinin %30'unun kaybolması riski ve AB elma rekoltesinde neredeyse son 10 yılın en düşük üretimi."
+   },
+   "en": {
+    "title": "Yield Losses Across Spain and the EU Due to Drought, Heatwaves, and Frost",
+    "statement": "Extreme heat, drought, and frost events have reduced the EU apple harvest to its lowest level in nearly a decade. In Spain (Asturias and A Estrada), lack of rain severely impacts cider apple production.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Risk of losing up to 30% of the cider apple harvest in Asturias and the lowest EU apple harvest in nearly a decade."
+   },
+   "strength": "medium",
+   "id": "c19-P2"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR",
+    "EU"
+   ],
+   "sources": [
+    "S61",
+    "S82"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "tr": {
+    "title": "Elma İçkurdu Mücadelesinde Biyoteknik Yöntem Yetersizliği ve Yoğun Pestisit Kullanımı",
+    "statement": "Elma üretiminde ana zararlı olan Elma İçkurdu (Cydia pomonella L.) ile mücadelede tek başına çiftleşme engelleyici feromon kullanımı %71 gibi yüksek bir zarar oranına yol açmaktadır. Yoğun elma üretimi yapılan AB alanlarında ise sezon başına ortalama 29.5 kez (56.7 kg/ha) pestisit uygulanmakta ve bunun %71'ini fungisitler oluşturmaktadır.",
+    "existing": "Sadece feromon yayıcı kullanmak veya sezon boyunca 13 kez insektisit püskürtmek.",
+    "shortcoming": "Tek başına feromon kullanımı %71 zarar oranı verirken, 13 kez insektisit uygulaması dahi %50 zarar oranında kalmaktadır. Sıfır zarar ancak feromonun ilk döle karşı 3 kez insektisit uygulamasıyla kombine edilmesiyle sağlanabilmiştir.",
+    "doubt": "Tek başına feromon yayıcılar kimyasal ilaçlamayı tamamen ortadan kaldırmaya yetmemektedir.",
+    "impact": "Feromon yayıcı tek başına kullanıldığında %71 meyve zararı; AB'de dekar/hektar başına yılda ortalama 29.5 kez ilaçlama yükü."
+   },
+   "en": {
+    "title": "Inadequacy of Standalone Mating Disruption and Heavy Pesticide Reliance for Codling Moth",
+    "statement": "The codling moth (Cydia pomonella L.) remains the primary pest in apple orchards. Using mating disruption pheromones alone results in a high fruit damage rate of 71%. In intensive EU orchards, growers apply pesticides an average of 29.5 times per season (56.7 kg/ha), 71% of which are fungicides.",
+    "existing": "Deploying pheromone dispensers alone or applying insecticides up to 13 times per season.",
+    "shortcoming": "Pheromones alone leave a 71% damage rate, while 13 insecticide sprays still result in 50% damage. 0% damage was achieved only when pheromones were combined with 3 insecticide sprays against the first generation.",
+    "doubt": "Biotechnical mating disruption alone cannot completely replace chemical sprays without combined insecticide intervention.",
+    "impact": "71% fruit damage under standalone pheromone treatment; 29.5 annual pesticide applications per field in intensive production."
+   },
+   "strength": "medium",
+   "id": "c19-P3"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "sources": [
+    "S54",
+    "S57"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "tr": {
+    "title": "Yerel ve Coğrafi İşaretli Elmalarda Tanıtım, Markalaşma ve Pazarlama Bilgisi Eksikliği",
+    "statement": "Kağızman Uzun Elması gibi coğrafi işaretli özel çeşitlerde yetersiz ulusal ve uluslararası tanıtım ile markalaşma sorunları yaşanmakta, Bursa gibi önemli üretim bölgelerinde ise üreticiler hastalık mücadelesinde başarılı olmalarına rağmen profesyonel pazarlama teknik bilgi ve birikiminden yoksun bulunmaktadır.",
+    "existing": "Bireysel çabalarla veya coğrafi işaret tesciliyle ürünü pazarlamaya çalışmak.",
+    "shortcoming": "Üretici örgütlenmesinin yetersizliği ve profesyonel pazarlama yönetiminin olmaması nedeniyle ürünler katma değerli markaya dönüştürülememektedir.",
+    "doubt": "",
+    "impact": "Coğrafi işaretli özgün çeşitlerin ve kaliteli yaş meyvelerin hak ettiği pazar değerini yakalayamaması."
+   },
+   "en": {
+    "title": "Lack of Branding, Marketing Expertise, and Promotion for Geographical Indication Apples",
+    "statement": "Geographical Indication varieties such as Kağızman Uzun Apple suffer from inadequate national/international promotion and branding. In major production hubs like Bursa, growers successfully manage field production but lack technical knowledge for professional marketing.",
+    "existing": "Attempting to sell produce through individual initiatives or standard Geographical Indication registration.",
+    "shortcoming": "Inadequate grower organizations and lack of professional marketing strategies prevent products from gaining brand value.",
+    "doubt": "",
+    "impact": "Failure of unique regional varieties and high-quality fresh fruit to achieve true market value."
+   },
+   "strength": "medium",
+   "id": "c19-P4"
+  },
+  {
+   "category": "input_cost",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "sources": [
+    "S32"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "tr": {
+    "title": "İspanya Sidralık Elma Üreticilerinde Girdi ve Sosyal Maliyet Artışları",
+    "statement": "İspanya'da sidralık elma üreticileri, bir yıldan diğerine sosyal maliyetlerin %4-5, gübre maliyetlerinin %10-20 ve yakıt (mazot) maliyetlerinin %31-50 oranında artması nedeniyle ağır maliyet baskısı yaşamaktadır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Mazot giderlerinde %31-50, gübre giderlerinde %10-20 ve sosyal yükümlülüklerde %4-5 oranında yıllık maliyet artışı."
+   },
+   "en": {
+    "title": "Escalating Input and Social Costs for Cider Apple Producers in Spain",
+    "statement": "Cider apple producers in Spain face heavy financial strain due to year-on-year cost increases of 4–5% in social costs, 10–20% in fertilizers, and 31–50% in diesel fuel.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Annual cost surges of 31–50% for diesel, 10–20% for fertilizers, and 4–5% for social charges."
+   },
+   "strength": "weak",
+   "id": "c19-P5"
+  },
+  {
+   "category": "harvest_mech",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "sources": [
+    "S62"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "tr": {
+    "title": "Kurutmalık Elma Dilimlemede Manuel Yöntemlerin İşgücü ve Kalite Kaybı Yaratması",
+    "statement": "Kurutmalık elma üretiminde dilimleme işleminin elle veya basit el aletleriyle yapılması yoğun işgücü kullanımına ve dilim kalınlıklarındaki dengesizlik nedeniyle ürün kalitesinin düşmesine yol açmaktadır.",
+    "existing": "Kurutma öncesi dilimlemenin elle veya basit aletlerle yapılması.",
+    "shortcoming": "Yoğun işgücü gerektirir ve kurutulmuş elma dilimlerinin standart kalitesini düşürür.",
+    "doubt": "",
+    "impact": "Elma kurusu üretiminde düşük ürün kalitesi ve yüksek işçilik zamanı kaybı."
+   },
+   "en": {
+    "title": "Manual Apple Slicing Causes High Labor Demand and Quality Degradation in Dried Apples",
+    "statement": "In dried apple production, performing pre-drying slicing manually or with primitive tools causes high labor intensity and reduces product quality due to uneven slice thickness.",
+    "existing": "Slicing apples manually or with basic tools before drying.",
+    "shortcoming": "Requires heavy manual labor and lowers the uniform quality of dried apple slices.",
+    "doubt": "",
+    "impact": "Reduced final product quality and increased labor hours in dried apple processing."
+   },
+   "strength": "weak",
+   "id": "c19-P6"
+  },
+  {
+   "category": "quality_safety",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "sources": [
+    "S70"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "tr": {
+    "title": "Golden Delicious Elmalarda Soğuk Depolama Sürecinde Bitter Pit (Acıkben) Kayıpları",
+    "statement": "İspanya'nın Lleida bölgesinde üretilen 'Golden Delicious' çeşidi elmalarda, soğukta depolama (frigoconservación) sürecinde bitter pit (acıkben) fisiopatisi gelişmekte ve bu durum depolama döneminde ciddi ürün kaybına neden olmaktadır.",
+    "existing": "Hasat sırasında laboratuvar teknikleriyle fisiopati tahmini yapmak.",
+    "shortcoming": "Hasat sonrası tahminler dikim öncesi toprak yapısından kaynaklanan riskleri engellemeye yetmemektedir.",
+    "doubt": "",
+    "impact": "Soğuk hava deposu ticareti sırasında bitter pit nedeniyle meydana gelen yüksek meyve fireleri."
+   },
+   "en": {
+    "title": "Bitter Pit Physiological Disorder During Cold Storage of Golden Delicious Apples",
+    "statement": "In the Lleida region of Spain, 'Golden Delicious' apples stored in cold rooms suffer from bitter pit disorder, causing significant physiological degradation and economic losses during post-harvest storage.",
+    "existing": "Predicting bitter pit incidence at harvest using laboratory testing.",
+    "shortcoming": "Post-harvest laboratory prediction does not prevent pre-planting edaphic risk factors in orchards.",
+    "doubt": "",
+    "impact": "Significant fruit wastage and commercial losses during cold preservation."
+   },
+   "strength": "weak",
+   "id": "c19-P7"
+  }
+ ],
+ "rejected": [
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "sources": [
+    "S59",
+    "S60"
+   ],
+   "voices": [
+    "researcher",
+    "industry"
+   ],
+   "tr": {
+    "title": "Soğuk Hava Depolarında Elektrik Maliyeti, Borsa Yokluğu ve Standart Dışı Ürün Baskısı",
+    "statement": "Karaman'daki soğuk hava depolarında elektrik sarfiyatının yüksek olması, depo işletmecilerinin örgütlenme eksikliği, modernizasyon yetersizliği ve elma fiyat tespiti için bir borsanın bulunmaması önemli sorunlar oluşturmaktadır. Ayrıca üreticilerin standart dışı ürünleri depolamak istemesi depo kalitesini düşürmektedir.",
+    "existing": "Depoların %84'ünde normal atmosferli depolama kullanılması.",
+    "shortcoming": "Kontrollü atmosfer oranının sadece %16'da kalması ve standart dışı ürünlerin depolanmaya zorlanması.",
+    "doubt": "",
+    "impact": "Karaman'daki soğuk hava deposu işletmelerinin %56'sının kapasite kullanım ve yüksek elektrik maliyet sorunları yaşaması."
+   },
+   "en": {
+    "title": "High Electricity Costs, Lack of Exchange Markets, and Substandard Fruit in Cold Storage",
+    "statement": "Cold storage facilities in Karaman suffer from high electricity consumption, lack of operator organization, insufficient modernization, and the absence of a dedicated apple commodity exchange. Additionally, farmers insistence on storing non-standard fruit degrades storage quality.",
+    "existing": "Using normal atmosphere storage systems in 84% of facilities.",
+    "shortcoming": "Controlled atmosphere storage accounts for only 16%, and storing low-grade apples reduces overall efficiency.",
+    "doubt": "",
+    "impact": "Operational challenges affecting cold stores where 56% operate at 1,000–2,999 ton capacity thresholds."
+   },
+   "issues": [
+    {
+     "kind": "unsourced_number",
+     "detail": [
+      "2.999"
+     ]
+    }
+   ]
+  }
+ ],
+ "not_found": {
+  "tr": "Elma bahçelerinde robotik veya dronlu otomatik hasat sistemlerinin Türkiye ve İspanya'daki ticari sahadaki kullanım oranı ve maliyet etkinliğine dair somut saha verisi bulunamamıştır.",
+  "en": "No concrete field data was found regarding the commercial adoption rate and cost-effectiveness of robotic or drone-assisted automated harvesting systems in Turkish and Spanish apple orchards."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.6-flash",
+ "status": "ok"
+}

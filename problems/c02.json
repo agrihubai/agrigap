@@ -1,0 +1,1438 @@
+{
+ "crop": "c02",
+ "tr": "Hıyar",
+ "en": "Cucumber",
+ "date": "2026-12-15",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İzmir, örtü altı salatalık üretiminde 3'üncü sırada",
+   "text": "",
+   "outlet": "Ege Postası",
+   "date": "2026-06-17",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcURQOFdpSEpfTm93cEdERzVkY1pFX2pxa1c4TXZTaF9iMm1iLXg3aElVZU9SV1REZEdTZHFLLUNmcEJRTi0ySGFoa1RRNDJOekJuVzBnS0NZMkw5a0NFM1FqRUhnLWZPTkNUYUVobkZDM3g0ZVJiNVRNcnlkckNTeHZpUXBiajZycTE2bVhmS2tVVGFm?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'de hasat mesaisi sürüyor! Mandalina, salatalık ve şeker pancarı tarladan sofralara uzanıyor",
+   "text": "",
+   "outlet": "A Haber",
+   "date": "2026-11-15",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeDZuUHc3ZmstWnZHeUF3bFRXNkhlamcyT2JDMDdNOTl1cVBXdlNjcjFBYjdmazNnYjlfeTVSSGJzdFVrRklHcVlLZ1VLbG0zcENqVUxLeDVDdmY5NFd4UzFERDJNVENOazVEQUFZOWNPdHMwZDZkMHVoUE4yV0p2YWhqOVBQQnBTdWRPdXBGcjJFeFMzaUhjWDVmeVkzREhsRnpycTNqLXRHNXZzemhvQVF0LU1SSHlwR2R2SXBnMVJIRHNudmN3dzlBRUhHZHZPTm1aNE1NMEJueDhDd2c?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İhsaniye’de turşuluk hıyar hasadı devam ediyor",
+   "text": "",
+   "outlet": "Gazete3",
+   "date": "2026-08-01",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44YnBOeElNREFwUWZtcnRqalZqSy1SaE5qMzIzZnVSWVlGWV9jc3Z5bGp2YTRBQU53Sm5NeTRUTTRBdTJ3MG1YM3V5SG53Tm1aMVhCcmxfRnpBb2NQMHp6TnFPZGRTeC1PeTBLNDVwQ05hV0NjS1p3QU91UEZjQQ?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ödemiş’te kornişon salatalık üreticileri tarlalarını sürüyor: Bir daha insan yiyeceği ekmeyeceğim!",
+   "text": "",
+   "outlet": "Yenigün Gazetesi",
+   "date": "2026-09-09",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSXNlb1g3RkZhQmNBazNmY3Uzc0Z6T2hpNDZtQU9mbklHeURQSGdTRm1mNE05YW9idFU4UmZIa3piellTUzRZdXBsZENMSVR3NWthRnNZU3hrR25DQTNOTzJEWG1rU1VDLWQ0SU0yYTZhQ0x2TGNuV21YNGtKdHVIZV9RMEV4OEk1NWtzc0s5S25jaTZ3cklSazJzb1l6blBGX3UyZi1sNTlGOGRGMnlVMXNtZElaX3lWQ010NEk4cjNuVVYyUWVTWmZnY1NZZVQyakV2NXZneVRTNlU?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mersin’de Çiftçilere Büyük Destek! 250 Bin Nergis Soğanı, 108 Bin Hıyar Fidesi Dağıtıldı",
+   "text": "",
+   "outlet": "Mersin Portal",
+   "date": "2026-10-25",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSE52TmNNRkZHT19RUWJCZXRCVkptLTM1QllZWUdCdEtFSl96OGR4QmlRUkI1Z096aVl4RXdqNmNkM3VEWWN6cFR1ai1wT1JfN3JpbUNCZHd0aEZxc1VIZG5nZHRnSUlUZk5WX1Y1alU0czUwakdRMUNBM05jVkhodWg0RHZKX0JnR2Q0amR1TldUcjJwZTJuY2NpTko0LVQ2YjBmZ3g4c08tWXdaN1Q1N1dFYjc?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Büyükşehir’in Hıyar Fidesi Desteği Aydıncık’ta Hasada Dönüştü",
+   "text": "",
+   "outlet": "Mersin Büyükşehir Belediyesi",
+   "date": "2025-12-26",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNGlsWTZ3aFZoc1NoR2hPY0hOM1llNzZlc0NERzh6LUtKTkVjTUhXMDNoMTdJUG1ucGliRjQ4UElRVlNvRGZXWkNuTlhGV1hsa1BnMXBNV1hKc1diMHA0djdYcktwaHUyOEJpcm9hTGNKTGFQSXRNUUNEaXliVlhoelQxaVlYRWVrM3dtX0VoaExqRnVoYWJWVlA4MWJLTG84TEtJTg?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'de hasat mesaisi sürüyor! Seferihisar'da mandalina, Mersin'de salatalık, Konya'da pancar",
+   "text": "",
+   "outlet": "A Haber",
+   "date": "2026-10-22",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb3VwVDJ4UF96OHozdF9DY28zUWxaaGo1M0FGQXRSN2ljLXpKZDV6NlZBX0UzQy10NDdSZHlFdGRxd3hJWDQwSlZZUmhXRUd2TFF0d2RZV21fVW9JekNVcS1QaXVlSlZvU1AyZXRXOWRqTVhPX0RBU0pJMGZYS1M2WFhabERqUElKcGdYcWNLSGJ3M1pycmJnbmdlQU5tT0gxSDY4UzZ6ZHpBV2c3TXBNRS1OYnZtSGNTN2UxQU5KR1dhalUzcmVWazBEd3U?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Salatalık tarlada yandı, fiyatı uçtu",
+   "text": "",
+   "outlet": "Para Dergi",
+   "date": "2024-08-12",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcTFDa19NQ2lCX2hWbTJDbko0NGVpcDhxdjFrV0V4SmJZUkRoYW4xSWJoTnVYcEVualdCc2xpWGlBSjdXbTY3ZmpsaXNHS050alJ1a0h1R2xpOXFobTVfQl91MDctaU4yb3k3bDAtTDM3VDhLS19LZmRscHRrMmtNa0l6NVFRbUpTX056NDdn0gGTAUFVX3lxTE1MT01fUzlRYm40Mm1RTVFMTldzSG56UzBQR0N1UXFEdTNOUkFGZjBZQ3NwcDlvN0xoLUlMRjZXMlRNSlI1akdFc3FmZUZKZlAwR0V6dC1Yd29tZTBrWTFzdHZGTVZlWUczWGpuNXA3dzFuQ1dISnZfOWJQWGhnUjR2VER0aXpGTy1SLTcxbGJwYWtJaw?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sabahın ilk ışıklarıyla başlıyor öğlene kadar sürüyor. Tarlada fiyatı 40 TL'yi buluyor",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-09-22",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbUhtM2g5dXRxN0lST29EelhoNmY2YWxPV3AySmtWNENWUTRXSm94amxjTnlFS3d0Y2hLWHpSLUhXWFlqMHFJTF8tbjRfNGkyTVEtR2l0WHZNY0JVZzRwY0NkdDFmel85TGNNRTMyWndCOXdrQzF5X1E2dTN0T1RXejBBSHhwbFhzZjhLanVYSWhHQ2QzNWRONm0xdDJ3TEpNdVR2cmVObTg2bGhHcC1xT2tPVld6SDk5MkY5TGhGVl9aN1psd2NwVW15Mk5hOG11RS1z?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Antalya'da çiftçiler 40 dereceye ulaşan sıcaklıkta sezonun ilk salatalık hasadına başladı",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2024-09-14",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQzlMVkp0YUNRMHBSVDhtUjd3b25ueV9CQm5JSHZwWnZLdFVXM2V0M2hvQWtYRnhFMVdYTExiZVJ1dzJMUE9HUVpRVEZDMlltQll3aTlfd1F3Vm9icmpHRENGS2ZkODVsdUotY1BRUl9XNTVUdlNmbm02WGdZdENCNE1JVTVaLUk2TmE2ZDNsVUpTUjdUV1RFeEg2MkxvU3lNLWFKRVFsc0ZvWDZQM1JtU1ZiWVdDM2p6OEl0bDlVSV85TFFuSlEwYg?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Afyon’da Kornişon Salatalık Hasadı Sürüyor: Tarlalarda Yoğun Mesai",
+   "text": "",
+   "outlet": "Afyon Postası",
+   "date": "2025-08-05",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcjZFbl9JN2YwV1Fkcl85VDM5TVFCWDFvOFMxWGp5ZlY2ckd0WFI5ejhyYmpqTTZrZ2EwTlRhTXFVdVBiaHFqMzZ3djhPak1ZSGlpZTBIakI5dldlZ1RkR0dDd0FQNGFENmRYZkZaaFpUMm94UURCcWNaTjFNNllJSnVUWExnb3A3MGN1U0k1Y0hkc3FMTktvOHV2Tno?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bir haftada Avrupa'nın reddettiği ürünler: Limon, salatalık, lokum, fındık…",
+   "text": "",
+   "outlet": "Diken",
+   "date": "2025-03-03",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS05TQVktN2dCaDRsY2R5Q2tpUlZnSVJQMVJuc2lHVVJjMHQxbUFfV3pRM2lrQTVNbFFQYVh0MHY5aWwwM05OWW1nOExXcWVLb3dwY2tFOERtX3VJVlNwZ0NydHBidEpUNWJkZ01fZUFOekhFemFhSEV3Z3l4enVJOGEwY2xvZWtBRlFZdDU3Mnc0NGllMEtBUFhhZw?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ata tohumu Karaköy salatalığında hasat başladı",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-05-19",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTmRtZ0Fmejdua2pwRzQyNS1nVmxqUXktVGpBS255aWJsX0YxZllSQ1huRWtONS1qTHJya0ZLeXQ2WW5SQXlZM0l3b3g2YmFyYktlczYzODRNdC1lbHY0WlBZMFE4WUJmcjI3eUNKODFqUEo5N3doSG11SVF3UFRZc3VsMjdzazAyS2gwMEtQY3Z4LTNH?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "SALATALIK ÜRETİCİSİNİN YÜZÜNÜ GÜLDÜRDÜ",
+   "text": "",
+   "outlet": "Mersin Hakimiyet Gazetesi",
+   "date": "2024-11-24",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb2NQYmxSeVJXODdvSHdkdVpIZjdNQkxqbEh6M2Z4ZmdnNHlUV2ZuV0NPREtPLWR0TWhKQXZlVFJUWlJ3cjZNWHlGbHhKLW9MSGZDemlkMGtHQnRUaTZLdzB0WTNtaGZkUFJNQmFVOG43M2lZLWFLTjlDN2htRWUwVzJBQVpmaVBtejZubU55QVM?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Anadolu'da hasat bereketi: Salatalık hasadı başladı",
+   "text": "",
+   "outlet": "A Haber",
+   "date": "2026-05-07",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTE91NEZuVWlFY2szNlpOWTk5RkNHeXdlVDNlTFVKejczbWlrN091dDgyM1o3c3M3bS16Wl9wZGNNMVRNZHZxYXhIRWo1RDFyNE04VGhQcGdpdV9PWkpTc3ZiRmJTLXFxd0Q3TjZpOE92SmtwVDhFdG5sbW52SHRCTmFCb205R3VoZlc0U0UzcU9BTTRDWGpoVXdpQUQ0QQ?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kornişon salatalık hasadı devam ediyor",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2025-08-05",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQakJJNkFPY0VVd1YwRi05NUlzQUswRDVvSlYyUDdwRExVdlZKNDh4eUJDaFBQcUpKZ1dZaE12Snk5V0NFcW5zcVhDaGFZZTBnbmhwQy01YlBCQkxEU1N4enJQNl9hV2VFajk3VTBvN2Rfc1V6QWlsUWh0MnNYUENIRzFvTTROZGlxdkh6QmZjbDBoUF8xYkVR0gGcAUFVX3lxTE5nM3l2Q3ZRVTBkaE5fNW5SWDBlWU4zbE5DZG9JQ2RDYWFOdWFZMHFzRFBQaW9JeFoyMnZUMHlRWTNfMzh4Q1hjdlVhMlNsMHRueWF5VXloMEhfUkJjMy1CNnVTOUVHMVRqc0RXYlRrT2J1Y1lZUFpkUkRCRUQ3WUxGRXVDUWZleXdyYW9tVmh1SG5ROGI2N0wxUHdUQQ?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mersin'de seralarda salatalık hasadı başladı: Ürün bolluğu üreticileri sevindirdi",
+   "text": "",
+   "outlet": "A Haber",
+   "date": "2026-10-13",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeUhpcnhyaTJRQTBFbF9HeS14eVlPNk5QdXdvTWZXVDRyam41MVI0VVFrUlhTR0tMSmdqbl9lcmExYUhnNjEtMXc1RmdCUk5rbmJqQi1wekRybWJQT2tPRWdEajM3T3dtODlmQnN3Y2ZvZG1WRlJOczBYSTNtcmw4eElmRFhBRUVKS3Bsa0ltMzU1dmF5MHdyNzZNbUlGVnFTMUltT3l1YzRMNmZraF91MGFQRlRSMDlTQXRFYlB5TlUwQlQwMVhiQzlUQThQWEhPcUxlQnhPM1ZoenM3TVpXUDk2cWppZTBrX3VTTGV3?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Amik Ovası'nda hasat başladı: Tarlada 15 TL, markette 30 TL",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2025-04-30",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdFpvdVV1MG92dzhNQ0VLYl93d2RSN0NESWVIbS1QTGc4YzN3QVAtbU5iRXVSWm5zMkNhRDVCdWRzWXhEZThJamtfQTdJLXR5RHNsYm9yMkUwYlVSaVdIelFZOERvb3cyNzIxY3VZT0RrdUhiQlpGZldsNi1tUVRYODNqTWNaYWxDcFJLUWlfeldWN1ZXYVRvTzZTeEUzc3o0eFE?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ukrayna'nın 'domates' ve 'dikenli salatalık' kararı için çözüm çağrısı - Antalya Haberleri",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2025-10-29",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd2dSM1k1R19EXzF3OFNmcFlwY3BmVVJIenR3UnNGMW9RLVJ3VUdLT0dsQm9EZlVtaU9yVVhFaWZ2d3psdnpYS0hsOENFTklLM1AxNUtZaG5XUElvLTFRcHVZaUNqMWZDMVpCMzNxU1ctMlMzZzk1TU4xWXhva3oyVnMzb0hncS1kejcwMWZGemRJdU5pTFhyc3lIdWU?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarlada 15 TL'ye alıcı buluyor",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2025-04-27",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM2JRNnFJS0luaVhKY3VqWEIxLVdHUmhjQVVCVlBDR3JmU2pXeTlPYjFHS3d5eHRwdW9xTHBEd0ZDc2ZVZVZ3anFNUWJ2ZGFRalctUTFTTHlmV0JBNWh1S0hGdGhFSTRqMHNpMzNqcUtQVTdtenZLcDI1emFxa1B5QVBTYTh4dUhfazVQbW40SFc2SUY5aG5kM1dKYm0xbXR5b0F4R2l1OUxLcWZPU1hNaHZESFYwTHY0UGfSAb8BQVVfeXFMUHY4RVpJd2xYc0hfRFFvVk8wbGtGZXI1N0p5c09BUUVyR1ZEZGVYRm1fanV2OEVLN19sdXdKRzA1ejlsQ1NROTZ6aUpoWldkSUR1Y2xXNWpWNlNSNnpRZnBoSkNhbDRmODZBMjN4SkotTFRXNmZQSlFPbl9sNEh2MjF0dkxkWHpWZG9iX3JfdFpBTVpzQTlMQnFYT2k0ZHdkbTJ2NUI5TEg3UTlGZzRWMHRhS3hOWW84dlJ1MEE4MlE?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Salatalık salgını yayılıyor.. 'Kaynağını bilmediğiniz salatılıkları atın' uyarısı!",
+   "text": "",
+   "outlet": "Gıda Bülteni",
+   "date": "2025-05-31",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa0o2OEVWU1lwYmZFbVlBYmlmU2NrQkJIVU40cXpfOFlxdHdlRTRTSWk4WWlMNjI1eWpKYWh3aV9SQ0ZrMXRrTzdqeUg4WUpQVmNscGNpRG1EUUFHOE11bm9WWUFCQ3J2enAyMlExT1h4UkhZOTEzbzlxUndod25XM1h0WkFudHlndHoyNUxTTFNVOXFPeks3ZTk0Q1U3VFNoMVB3cGJHcVFkdFZETnVCOFZodVZvdw?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aydıncık’ta salatalık hasadı başladı",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2025-12-05",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWExjbS14MVlpREgxYnBMaHRfU0hscEhfVGJGN0JyS214bDJfeE1BVHlTcU1mOHlQOG5ONkFNYmR6cHR0THg0VTJEdUFCWGQ4RVlsRFRIa2ZsRDFKRXVVNUJEdmdzaVlzYUVKTjU3MUx0RGdlcDV1U0ttUl95c3VnQVdCeWg0bmk1akE5T0xoY3BPa0d6VmVZMFV0LURyQQ?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kadın çiftçi tarımda devrim yarattı! Topraksız tarımla 26 günde salatalık, 30 günde marul üretiyor",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2024-06-01",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZGhxbVlHRVdHajNKZTdVdXNHcGNHdlhrcFNoc0JLcUI2cWZ5dExTOWVNLXg2dVY0WnF6aU1fbU9JRFRMZU1qeHRPZGdjbFRsMW53cGhFdVVWSG4zemNjMEoyWFhBa0xFMWtjZ1BmcVBkd1RYbWJxdHJsSTUtTGhmWTMzaUJuSGdxMUFnUlliSDNIamN3TC13c3ZJQWlqVC1ub1YzOXVYVXNRZw?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hatay'da açık alanda salatalık hasadı başladı, tarla fiyatı: 30 TL",
+   "text": "",
+   "outlet": "agronews.com.tr",
+   "date": "2024-04-30",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONTFCamptUk81Y1VzVEsyUUZIdWJsS2pDSHFUZTdyM2pxTXJMb3pBODE2czRiOHpfckowOC1jb3U0X3A1b2RmTE9XM0hJRnBFX2Y2RlZ1alphd1luVnN3ZDRfd0E5d2tvWjFLVDBOcUM5Y2xwQUZZNUhseWJ5aEUzUkszUFZWQzNsQm9WVnF1dTFTNXpTSzZUekNaMlVwSkpwUFBaWTBnM1Nxdw?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarlada 5 TL Olan Salatalık Tezgahta 40 TL",
+   "text": "",
+   "outlet": "webagron",
+   "date": "2024-07-16",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CSk05RElPS3VxYzdEaWpRLWpZYklsTTNCdW5OQmU3cWhLZWdPUjZwbTk3VVdvUGIxaHZMN0t0cmhCZUd1czY0Tzd4YTZhcDNqQmRkYXJrWVBCUmdKM01YZjNoSzNDakVkYzhzVHFvQWx1Y2E4eTBlQk1UaHc?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Nam Luong Nehri Boyunca Umutlar - Bölüm 3: Geçim Kaynaklarını Dönüştürmek, Zenginliğe Ulaşmak",
+   "text": "",
+   "outlet": "Vietnam.vn",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdkpvLWF3d0txM0RYaThGRGVFeGFsOWI3Q3QtV1Y2U3NhXy01Ym9ad3pvc3EwVkdRYUZyUVpmbVZBZWhMOEFxTy1iSV81M0lYTG5Bb2lVNnlEWGRMMmZ5QzcxcWJSYjNCLTBBVjg4aVhlSzM2ZmxqcHhBcUxybWw3Z1FXVXJpay1SNnBSWjVnYjMxUmVSVDN5YkNTOA?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Batman'da salatalık üreticisi dertli: Verim düştü, maliyet arttı",
+   "text": "",
+   "outlet": "Çınarın Sesi",
+   "date": "2026-07-27",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMVBSRnB6Y08tSkN2RW04ODM4U0NsSFg4eHlFb2xtdWdodkJSejRWLUpkM2gzZi04TU8yclBQdW9rbjhfS3d6aUxnZ3ZmNGpLMGhGXzNoTFJlTHZEMWdPZW5NV3ZRWXdvTTF2RnhBR2xtcjhLQTdBclNlWDFfNTFFbU11dGtIRWtYbHJwajNfY05MREJpbnFZQ1YtMkJTZ3JQUmRZ0gGzAUFVX3lxTE55WXdNekZHSlZhMkNKSTFOb3hPN05iZEVVQ0xDeUhfZWhPUUJYOTJYR0VuZ3ppU01raGtPZ25udXBqYXBYR0xkY1JBY25JNGdiMDN4WENQSG9zWmpMTEV1RGhvMmtIakV3eGdqOW45cWNrZk5Oc1FQVGx2TFRKbWlabEM0R291UFVlejE2MTdzRHM2Y1JyQ29TMk9aeExVSkpJQWhxRF8wRmQ0OU5wVU5aWGc0?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarlada 30, markette 60 liraya çıkıyor. Hasadı tek tek yapılıyor",
+   "text": "",
+   "outlet": "Nefes Gazetesi",
+   "date": "2026-09-26",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMV94RWNOUmpLM2RnUnBwdWZyVHZ0ODlTZnl1UlFrRjU2ekxSVG01MFE3aU1tb252MTJza0RndmxFQUdHRGdzZkNqUEctTDlOcW4yVmtQOC1GdkZJcU80S3dQVmNiQ0daTHlydjRZN081Z3BTQllycms1NVFsWWFnelZDbGxoRkYzdVJnckdMUDFGWWxXXzF0R0FB?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çubuk'ta salatalık hasat başladı",
+   "text": "",
+   "outlet": "Haberler",
+   "date": "2026-07-10",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeVpTOFlwVzFYU1pwRzJFVmxKUXhDZW1na2t6c05MQ3JiaUFqbG00bE04R2ljVU5mZ25idEpqMXIxdEE1OWRyaURQa21nN1J0cGY2ZGhaZlZsMU9hZmdyekZCbWJPOEF3a3I2S0huWGNFXzJ1VFZXSW5WYW1HbUw4TXJuR3ZfYUhpMGM2VDVVVFB6ZWx6QndPTnhvdWVLVmpqQUkydE9qbFRmVy1jSjY0Y2dlWVlTUdIBsgFBVV95cUxNVk41SU9PcUxOZVlLWVc1ZG15QmV2ZVBXQTlOWVFtRjBOU1lBMXJ5emk4OGdmRWU1LTFvcThDZlFpU3JHYUJzS1oxZ1NwbXh3eExPNl92MEJVU3ktN3dkbEc4djZMeFd6d0trV192T2lqRkZhMW8wS0tYdzVPQWJFaDBGOVBYNTB4QWExLWdYS2pJV3BsVXVrZUR6ZnJMYkg3Uk1GVUxPNjNRc01ZNUdfdDdR?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Afyon’da gönüllü gençler kornişon salatalık hasadında buluştu",
+   "text": "",
+   "outlet": "Afyon Haber",
+   "date": "2026-08-06",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSE1YNnNybEtMQllIRnRrTWxBbjNBWXB3N2tKM1luUlZyNi1lZXA3SE5nX3Fpc3h4cGNZS3AyUmc2QlU2QlQ5R3RTYzlkcEtmSGJKVUw1cnpVZDFXbDNCbUQ1aEVSZVY2d05SQXR0Q3doLVdlZm1FUU9icXltM3pPT2FUQ2RDSDVtcjR5NXJmTUs?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Heatwaves cause UK cucumber shortage",
+   "text": "",
+   "outlet": "Fruitnet",
+   "date": "2026-07-22",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeU1RN0ZaeXM4bHZaMEFfYmY1MUNvRkp2d3lpbUN5eDZEWlJscGxEekF2Y2RXUXY2WmZrSHRKX0ZJczdIS0MtZUV1RkVwZVNOUmZfcjdmMWZ1Z3BDTnF3dGw4eFM1dHdXbG9LNkpWR19OdTNZT3ZtNlNjTnJrdlFjazJGNVh2eVVnTFlpWUVvT1VDN0J4dFVrMjVCQVhJbEE?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Watermelon, bangi, and cucumber farming gains popularity in Kutubdia",
+   "text": "",
+   "outlet": "bdglobaltimes.com",
+   "date": "2026-12-14",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVVDc0trUGo4VTIzNm10V19uYmFsYWZMN3RkZjdhVjB2d1hKdXktWXY4aUhPbGFJM2pBaTNuQWNhU1dpbEQ3VS16YlVFakg0cVR5WC13UXJTOHY1ZUM5V1d6dnRtTUxIMFV1S1BDaEJiamFDNWVXdGtPWUV1X0dzdXhZOGxvRHFQTng3azFSTHlOUWhUMHpNSXhtNFA?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Heatwaves across Europe cause cucumber shortage and empty shelves",
+   "text": "",
+   "outlet": "The Times",
+   "date": "2026-07-22",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS3ZIdTZiTFluTGh6M0wweU0xUnVSRW1SYXpIclpvOGIyQzlGenlVbDM5aFlZY3FMZndVUXlTWUJ2SFhGVk1pRVJQaXI4Q1R3UkYtelN5VVYtcWFTMFd0QlItbU5Pakh6WjhxeVF4ejZBRHA5aEJERWxmRkUwMFVXdndCd1BvdVZDeloxUkhmMDRRaDZSbmMzd0xxcXY2NjNsUFhsMg?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Shoppers facing tomato and cucumber shortages due to Iran war",
+   "text": "",
+   "outlet": "The i Paper",
+   "date": "2026-04-02",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTGZoazdKQ1BXaExvem90VlpQelVBZlhzRTlBVjJONlhsbDQwXy1iWTY1UXpPRkRNVnVQdVdVdU9WR0RtUUZ1X0VfM2wzWGVRX3VMVzV3VFFUUmw2cnBoa2VFMTR1WGh5dmFOUXZQVlhVWUNpR0JKQzBsZzdfcGEwU3pYS29SaXRyV3pF?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Greek cucumber growers face higher costs and weather-related cultivation challenges",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-11-26",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUkRHOHV3T3FpdjBfelpkeWdDQWpVRFBzZTJBM2hpd3Z2TlRpdjNPUmo2UXVfWjJrdXNlM21qLW9FbUo2NFlpdXFyeXFfeEEteHpHbE1jdjA4MHl6QW85N1Vob01YTFhrMVlnS0VfSGI5eFB5MW9FcGdkVG9mVjlxNC1GSm5BaEJpNzQwS1Qtbm5hQWg2eTF3QVA0Q05pSGc1LXJmZWNEamp0Rm9yUy1xOGVzSFRPbnpzM3gwMTFLN2JtdC1WcHl1czlQQkFvZXNVMzE4ZHNIUHM?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Cucumber prices in Ukraine soar to S4.40 amid supply shortage",
+   "text": "",
+   "outlet": "EastFruit",
+   "date": "2026-11-14",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObW1Ea0RKeFNwejBJT1lnem9ZN2NicFJUZUdmczVCTHBvbmhNTGpSVlN6QzBnY0dULW1IM1pNSi1DX19Va3U0bjY0OFVOeWpHQjRwT3VwcHpEb3owLW5pVm02Q0ZBcnZqNEpNUEFORnBxUkZTMjFRZEJld0FFOHMtV0Z1T2oyR2xWODNQRlNoOXR1bDM0bS03cXROTnpadw?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Tobacco pest from Asia affects cucumber and pepper production in Andalucía",
+   "text": "",
+   "outlet": "Sur in English",
+   "date": "2026-04-20",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSk5Jbk1QY0VxMnFReEd5LW9uNDhUcHpnelJ0dk5leUV3RXdXMk1pTDFNOXlKVUFiUlBPNGhzbGY3czQyS1RLYVNLOHROeE5GS1o4dDRwdU0zV20yRHVldDFLMjZvUllwcGRXWG1hb3ZrLVNGeUFyc2hjTEx5c28xWHk3dE4tWEIwRlhxRFZZcThyLTM0LURhbHNJNWxUd3RkNXc?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "“This cucumber season proves how fickle the market is”",
+   "text": "",
+   "outlet": "Hortidaily",
+   "date": "2026-06-11",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSmc3S2lrLVVQekwzejluTGtSYlNoUHh6N0ltNEkwWDU5dXdvQ1VDbUhwOWRrY1BDa3FhbUxtSDB0b0M0aEZuMGhtYmZHQS1tYUQ3MXpOZkFzNDg1bmhWWWlMMWZDREFxd0tCUklVZnpnclB3RE1WUmxUQmU0cmlNNFRGT3VyQnhwd2dmQ05sZTZXZy1GNnVTTzhUTlU?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Cucumber farming brings prosperity to Jamuna char farmers",
+   "text": "",
+   "outlet": "Bangladesh Sangbad Sangstha (BSS)",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92YVRLMGNlNFItMENzQjQxdFlmWlVqdVpTajdUS0llMGZHN3VydXpiNUhsWE01cU1DY2R6dXIwT09kQmRCTlF1QXFGYm9BMmtMMDNOVHVlMTBzaE0?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "The 6 Stages of Cucumber Plant Growth",
+   "text": "",
+   "outlet": "The Spruce",
+   "date": "2026-05-24",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wbUg1SjctNVFwVS1yMUpsdmp0TXdBN0dkRm9uVG5YQjlfeURkVFh5TzRIOGp5LW5GMUJKaDRndndTMXhGLVRoNGxWdnpVTUJ5QThDSEt5UkRqN3RUZlRpUmVxaVltRWR4WGh1QmV3bVE?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Sainsbury’s agrees 10-year supply deals in tomatoes, peppers and cucumbers",
+   "text": "",
+   "outlet": "Fruitnet",
+   "date": "2026-07-23",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNb1JiR1ZZdGVvQ0ZoQU91T2Q5TFFjaW51ZlUyX01FdlBYUW9kMlowZTJmblFNX0E3RVpHSUJmd2V3RFZPaDBwYXEyM1drbGk5THRndTRXUU9FZmpnVmU4OUQxNUFEeHNlenpXcFlXZGxsNjlhRVBGYnN4YTFvM0o2bHZWYUZPY3FzX0o4TGxrVXZwSmZyWkpJY0Z5ZXlvMXR0Nkk2b0hpaFZyUnZkano3b2dYMUFYZEtkZW1CMndhTDlxbDRhOTl3VkFJVjgyWlE?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Cucumber Prices Are Rising Again in Ukraine",
+   "text": "",
+   "outlet": "EastFruit",
+   "date": "2026-10-24",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWE1YV2ZXc3dXNUJxQnFDbmt2WnpZMUo5c1RmZFpJaDgwUkNHc2hfaWg5VXhLY1BXM3FON1Rhc1ZmMU1IbHlPeF8wU0VWMzlFdzZiRkt5VkI1VzZMbnk5RlN6SEJnTXRVT3VWc1BLX1l2LUctbUFjSFQzWjlwbElCRElQSk9KUQ?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Russia reports pest detections in imported tomatoes and higher cucumber imports",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-10-28",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcXlDWGdFOE9ESnVFWm5IWDFqbDllaFEzdDRzVngtRVo3WjFHVy1xUVBvd19WQXFLdWpoWVNwNTA4UVQwSGNLcFJBRUw4QTBaUUJoa2lMMXZnWERnUjhCNzJvNk5SRm80TXZ1RGpiNGNYcTFRZTRsdE50RWlZbGFxU0FZdE5pRGduSmExa0k1dGdUdU41X19nYmVCeUFVZkRrQnBmZTJ3SXlfcEJXVDRfWGxYVlBsWXk4Smd0Q1ZxdEMwT3V3dXI0?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Afghan cucumber growers in Ghazni report losses as prices fall below costs",
+   "text": "",
+   "outlet": "Hortidaily",
+   "date": "2026-05-15",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVWVhS1hBN083RG8zQTV2TWhsYVhpY0ZnLUlnU1gzM2p1SmQzTVNrVWRUZy1rZ1NsN1hDSWxxdElQMEV1YWx1cFR4TEtBM0cxRDA3d19DTkkza0NYQmpPMnA4bjlEZDJBZFNuZWlQUWU4R2F6TDdkYnhONFdsMTZyX0JkTE1pTF9VRHdiNWl1SUhUNWNRODVsOEc5dDdhbkN3QTllUW9qWmVObHdpejl2R1JZTUxLbUwyc3c?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "What the price of a cucumber tells you about the future of your food shop",
+   "text": "",
+   "outlet": "The i Paper",
+   "date": "2026-08-14",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOelRhWjR1S3o0WTJwYnBOVkREWUsxam5PSS1VUE4wVTN6VGg5a1UzbWxTeU1qWm9CWDQ1UWpKcFM2N1pHY3NOc29laFNfckQ1TTlwOVdDZWxJYjIxQzNpd0Q0LUVXTUxtWF9Qdnp0aEUtZUNEZUlROTlic1dUdVNWX0pRak9obW5mTnc?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Antalya İlinde Örtü Altı Yetiştiriciliğinde Karşılaşılan Bitki Koruma Sorunları ve Üretici Bilinç Düzeyi",
+   "text": "Bu çalışma, Antalya’nın modern sera alanları bakımından önemli bir konumda olan Serik ilçesinde yürütülmüştür. İlçede örtü altı yetiştiriciliği yapan üreticilerin, üretim sorunları ve bu sorunlara yönelik çözüm üretme sürecindeki bilgi düzeyleri ile ürünlerdeki hastalık ve zararlılarla mücadele yöntemleri incelenmiştir. Araştırma Serik merkez ilçe ve merkez ilçeye bağlı 10 köyde bulunan toplam 100 örtü altı üretici ile yüz yüze yapılan anketlerden elde edilen bilgilere dayanmaktadır. Çalışmada ayrıca, Antalya ilinde örtü altı sebze üretiminde öne çıkan domates, biber, patlıcan ve hıyar ürünlerinde sorun olan hastalık ve zararlılar ile mücadele yöntemleri hakkında bilgiler sunulmuştur. Araştırma bulgularından bazılarına göre, üreticilerin dörtte biri entegre mücadele yöntemlerinden yararlandıklarını belirtirken dörtte üçü ise kimyasal mücadele yaptıklarını ifade etmişlerdir. Diğer yandan ",
+   "outlet": "Gaziosmanpaşa Bilimsel Araştırma Dergisi",
+   "date": "2018",
+   "url": "https://openalex.org/W2902203701",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Ticari Fideliklerde Sorun Olan Kabakgil Bakteriyel Hastalık Etmenlerinin İzolasyonu ve Hıyar Köşeli Yaprak Leke Hastalığının Biyolojik Mücadelesi",
+   "text": "Pseudomonas syringae pv. lachrymans’ın neden olduğu Hıyar Köşeli Yaprak Leke Hastalığı kabakgillerde verim kayıplarına neden olan önemli bir bakteriyel hastalıktır. Bu çalışmada, Adana’da bulunan ticari fideliklerde sorun olan kabakgil bakteriyel hastalık etmenlerinin tanılanması ve yerel antagonistleri kullanarak Hıyar Köşeli Yaprak Leke Hastalığı’nın biyolojik mücadelesi araştırılmıştır. Adana’da yapılan ziyaretlerde 27 izolat Pseudomonas syringae pv. lachrymans ve 14 izolat Pseudomonas syringae pv. syringae olarak tanılanmıştır. Biyolojik mücadele çalışmalarında 298 adet aday antagonist bakterinin in vitro antimikrobiyal etkisi, fosforu çözme, siderofor üretimi ve IAA üretme yeteneği incelenmiş ve biyolojik tohum uygulamaları için 15 adet antagonist bakteri seçilmiştir. kurulan birinci biyolojik tohum denemesinde, 12 etkili antagonist hastalığı %21-78 oranında baskılamıştır. İkinci to",
+   "outlet": "Çukurova Üniversitesi Ziraat Fakültesi dergisi/Çukurova tarım ve gıda bilimleri dergisi :/Çukurova tarım ve gıda bilimleri dergisi",
+   "date": "2024",
+   "url": "https://doi.org/10.36846/cjafs.2024.153",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Hıyar Yetiştiriciliği",
+   "text": "Bu bölüm, Cucumis sativus L. türüne ait hıyarın kökeni, botanik özellikleri ve modern yetiştirme teknikleri üzerine kapsamlı bilgiler sunmaktadır. Kabakgiller (Cucurbitaceae) familyasına ait olan hıyar, dünya genelinde yaygın olarak yetiştirilen önemli bir sebze türüdür ve Türkiye, önde gelen üretici ülkeler arasında yer almaktadır. Bölümde bitkinin kök, gövde, yaprak, çiçek ve meyve yapısı ayrıntılı olarak tanımlanmış; çiçeklenme tipleri (monoik, gynoik ve partenokarpik) açıklanmıştır. Hıyarın ekolojik istekleri vurgulanarak, optimum sıcaklık (18–25°C), iyi drene olmuş verimli tınlı topraklar ve uygun nem koşullarının önemi belirtilmiştir. Tohum ekimi, fide dikimi, sulama, gübreleme, budama, herekleme, yabancı ot ve zararlı yönetimi gibi yetiştirme uygulamaları detaylandırılmıştır. Ayrıca, sera ve açık alan yetiştiriciliği arasındaki farklılıklar, doğru dikim sıklığı ve çevresel yönetim",
+   "outlet": "Akademisyen Kitabevi eBooks",
+   "date": "2025",
+   "url": "https://doi.org/10.37609/akya.2909.c838",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Örtüaltı Hıyar Yetiştiriciliğinde Sorun Olan Kök-ur Nematodlari (Meloidogyne spp.)’na Karşı Kimyasal Mücadeleye Altaernatif Mücadele Olanaklarinin Araştırılması",
+   "text": "Bu çalışma, örtüaltı hıyar yetiştiriciliğinde sorun olan kök-ur nematodları (Meloidogyne spp.)’na karşı kimyasal mücadeleye alternatif mücadele olanaklarını araştırmak amacıyla 2017-2018 yıllarında Kocaeli ilinde yürütülmüştür. Denemeler, saksı denemesi şeklinde tesadüf parselleri deneme desenine göre 8 karakter ve 10 tekerrürlü olarak gerçekleştirilmiştir. Deneme yerleri Başiskele ilçesi Kullar mahallesinde yer alan üreticiye ve Arslanbey Meslek Yüksek Okulu’na ait ısıtmasız seralardır. Domates saf kültürden elde edilen ikinci dönem kök-ur nematodu (Meloidogyne incognita) larvaları, Ceylan F1 hıyar çeşidi bitkileri, Hint hardalı (Barassicae Juncae), Kadife çiçeği (Tagetes erecta) bitki aksamları, Susam yağı (Nemax®), Trichoderma herzianum Rifai KRL-AG2 4x106 spor/g (T-22 Planter Box®), Arbüskülar Mikorizal Fungus (Endo root®, %23,5 canlı Glomus spp.) ve karşılaştırma ilacı Fenamiphos et",
+   "outlet": "Kahramanmaraş Sütçü İmam Üniversitesi Tarım ve Doğa Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.18016/ksutarimdoga.vi.882089",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Muğla İli Örtü Altı Domates Yetiştiriciliğinde Fitopatolojik Uygulamalar ve Üretici Bilincinin Değerlendirilmesi",
+   "text": "Bu çalışmada domates üretiminin yoğun olarak yapıldığı Muğla ili Seydikemer, Fethiye ve Ortaca ilçelerinde örtü altı domates yetiştiriciliği yapan üreticilerin yetiştiricilik deneyimleri, karşılaştıkları fitopatolojik sorunlar, bitki koruma uygulamaları konusunda bilgi düzeylerinin ve tarımsal ilaç kullanımındaki eğilimlerinin belirlenmesi amaçlanmıştır. Bu amaçla, 2019 yılında basit tesadüfi örnekleme yöntemine göre örtü altı domates yetiştiriciliği yapan ve rastgele seçilen 100 üreticiyle birebir görüşülerek, 55 soruluk anket çalışması yürütülmüş ve verilen cevaplar değerlendirilmiştir. Elde edilen sonuçlara göre, üreticilerin %85’inin ilkokul mezunu olduğu, daha çok polietilen (%61) örtülü seraları tercih ettikleri, genellikle 1-2 dekar arasında değişen küçük ölçekli aile işletmelerinde uzun yıllar yetiştiricilik yaptıkları belirlenmiştir. Bu seralarda başta domates (%51) olmak üzere ",
+   "outlet": "Adnan Menderes Üniversitesi Ziraat Fakültesi Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.25308/aduziraat.1021823",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Seleksiyon Yoluyla Elde Edilen Bazı Turşuluk Hıyar Islah Hatlarının Verim ve Kalite Performanslarının Belirlenmesi",
+   "text": "Son yıllarda ülkemizde kornişon hıyar üretimi önemli artış göstermiştir. Bu ürünler, turşuluk konserve sanayisinde fermantasyon ve pastörizasyon amacıyla değerlendirilmektedir. Bu amaçla yüksek verimli, kaliteli ve ekolojik koşullara uyumlu çeşitlerin belirlenmesi büyük önem taşımaktadır. Üretici açısından verim ön planda olsa da, meyve rengi, iç boşluğu ve boy/çap oranı gibi kalite kriterleri de önemlidir. Bu çalışmada 5 yeni aday ve 2 ticari (Vertina-Nunhems ve Sound-Rijk Zwaan) kornişon hıyar çeşidinin verim ve kalite özellikleri değerlendirilmiştir. Tesadüf blokları deneme deseninde, üretici koşullarında 3 tekerrürlü yürütülen çalışmada, 24 hasat yapılmış ve meyve boy sınıflarına göre verim, çap, boy ve renk (L*, a*, b*) analiz edilmiştir. Veriler, özellikle Aday Çeşit 1’in toplam verim (1705,54 kg/da) ve I. boy meyve verimi (830,53 kg/da) bakımından en yüksek performansa sahip olduğ",
+   "outlet": "Bahçe",
+   "date": "2025",
+   "url": "https://doi.org/10.53471/bahce.1754484",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "ÇANAKKALE İLİ VE İLÇELERİNDEKİ SOĞANLI SÜS BİTKİLERİNDE HIYAR MOZAİK VİRÜSÜ ENFEKSİYONUNUN SEROLOJİK VE MOLEKÜLER YÖNTEMLER İLE ARAŞTIRILMASI",
+   "text": "Süs bitkileri yetiştiriciliğinde hastalık ve zararlılardan kaynaklanan çok sayıda sorun ortaya çıkmaktadır. Bu hastalıklar arasından viral kaynaklı patojenler bitkiden bitkiye mekanik yollardan kolaylıkla bulaşabilmeleri, tohum, vejetatif üretim materyali ve vektör böcekler aracılığı ile hızlı bir şekilde yayılabilmeleri ve kimyasal mücadele yönteminin bulunmaması nedeni ile diğer bitki hastalıklarına göre farklı bir öneme sahiptirler. Bu virüs hastalıklarından bir tanesi de Hıyar mozaik virüsü (Cucumber mosaic virus; CMV)'dür. CMV, Tütün mozaik virüsü'nden sonra dünyada en fazla konukçu dizisine sahip olan ikinci virüstür. Bu çalışma kapsamında Çanakkale ili ve ilçelerindeki soğanlı süs bitkilerinde (nergis, sümbül, zambak) CMV varlığı araştırılmıştır. Bu amaçla 2012-2015 yılları arasında arazi çıkışları yapılarak virüs ve virüs benzeri hastalık semptomu gösteren 128 soğanlı süs bitkisi",
+   "outlet": "Çanakkale Onsekiz Mart University AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W2547952993",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yayla koşullarında örtüaltı yetiştiriciliği yapan işletmelerin maliyet ve karlılığının analizi: Antalya ili Elmalı ilçesi örneği",
+   "text": "Türkiye örtüaltı sektörü son yılarda hızlı bir gelişme göstermiş, alan ve üretim miktarı açısından önemli düzeylere ulaşmıştır. Antalya bölgesi başta olmak üzere, yoğun bir şekilde yapılan örtüaltı yetiştiriciliğinden elde edilen ürünler, Türkiye yaş sebze ve meyve ihracatında oldukça önemlidir. Son yıllarda Türkiye'nin ihracat yaptığı ülkelerdeki talebin şekli değişmekte olup sadece kış aylarında değil yılın on iki ayına uzanan bir talep oluşmuştur. Türkiye oluşan bu talebi karşılamak bakımından örtüaltı üretimini yayla bölgelerine kaydırmak durumundadır. Bu çalışmada Antalya ili Elmalı ilçesi örnekleminde örtüaltı üretim faaliyeti yapan işletmelerinin ekonomik yapısı irdelenerek, yayla örtüaltı üretiminin bölge ekonomik kalkınmasına katkısı araştırmak yayla şartlarında örtüaltı tarımına yatırım yapacak olan işletmelere, yatırımcılara yol gösterici veriler sağlamaktır. Buna göre çalışma",
+   "outlet": "Süleyman Demirel Üniversitesi - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7240572037",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’de domatesin ekonomik analizi",
+   "text": "Bu çalışmada sebze üretiminde ekim alanı açısından birinci sırada yer alan, sebze ihracatı açısından da %50 oranında bir pay ile önemli bir yere sahip olan domatesin 2020 yılında uygulanabilir olması amacıyla, Türkiye’deki üretici–tüketici fiyatları ile pazarlama marjı, 2019 yılı verileri kullanılarak incelenmiştir. Çalışmada zaman serisi olarak, 2003-2019 yılları arası seçilmiş ve önemli görülen üretim miktarı ve verim parametreleri hesaba katılarak, domatesin üretim–tüketim, dış ticaret, fiyat dalgalanmaları ve pazarlama marjı üzerinde durulmuştur. Çalışmada öncelikli olarak domatesin cari fiyatlarına bağlı olarak reel fiyatları (2019= 100) hesaplanmıştır. İkinci aşamada, domatesin cari ve reel fiyatları ile pazarlama marjları hesap edilmiştir. Üçüncü aşamada yalnızca cari fiyatlara bağlı olarak üretici ve tüketici zincirleme indeksleri hesaplanarak, yıllık enflasyon oranları ile karşı",
+   "outlet": "Mediterranean Agricultural Sciences",
+   "date": "2021",
+   "url": "https://doi.org/10.29136/mediterranean.734756",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "ANTALYA İLİ KUMLUCA İLÇESİ ÖRTÜ ALTI İŞLETMELERİNİN ÖZELLİKLERİ VE ERZURUM İLİ ÖRTÜ ALTI ÜRETİCİLİĞİNİN GELİŞTİRİLME OLANAKLARI",
+   "text": "Amaç: Örtü altı yetiştiriciliği; getirisinin yüksek olması, kısa sezonlarda ürünün yetiştirilip tüketime hazır hale gelmesi, üretici açısından maliyetin kısa sürede karşılanması ve ülke ekonomisine sağladığı katkılar nedeniyle; tarla tarımına göre daha çok özen gösterilmesi gereken bir üretim çeşididir. Örtü altı yetiştiriciliği ve seracılık ülkemizde tüm bölgelerde aynı seviyede gelişim göstermemiştir. Bu çalışmanın amacı; Antalya, Kumluca yöresinde yapılan örtü altı yetiştiriciliğine dair gözlem ve verilerle elde edilen bilgiler ışığında Erzurum'da örtü altı yetiştiriciliğin geliştirilebilirliği ve geleceği konusunda değerlendirmeler sunmaktır. Bulgular: Çalışma sonucunda seracılık açısından önemli bir potansiyele sahip olan Kumluca'da örtü altı üretimin geleneksel olarak yürütüldüğü işletmeler ile Erzurum'da yapılan örtü altı yetiştiriciliğinin uygulama açısından bazı benzerliklere sa",
+   "outlet": "Ataturk University - AVESIS",
+   "date": "2020",
+   "url": "https://openalex.org/W7239989193",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mersin İlinde Bazı Önemli Sebzelerin Karlılığı",
+   "text": "Bu çalışmada, Mersin İlinde örtü altında yetiştirilen domates, biber, patlıcan, hıyar, kabak ve fasulye üretiminin maliyet ve karlılık göstergeleri hesaplanmıştır. Araştırma verileri 2019 yılına aittir. Yapılan hesaplama sonucunda 2019 yılında domates, biber, patlıcan, hıyar, kabak ve fasulye maliyetleri sırasıyla 0,81 TL/kg, 3,06 TL/kg, 1,79 TL/kg, 0,88 TL/kg, 2,07 TL/kg ve 1,06 TL/kg olarak hesaplanmıştır. İncelenen ürünlerin karlılıklarının karşılaştırılması, brüt kâr, net kâr ve nispi kâr hesaplanarak yapılmıştır. Araştırma sonuçlarına göre, Mersin İlinde üretimi yapılan domates, biber, patlıcan, hıyar, kabak ve fasulyenin çiftçiye sağladıkları net gelir ve diğer karlılık göstergeleri bakımından tercih edilebilir ürünler olduğu belirlenmiştir.",
+   "outlet": "Ziraat Mühendisliği",
+   "date": "2020",
+   "url": "https://doi.org/10.33724/zm.708295",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Meyve ve sebze üretiminde ortaya çıkan kayıplar üzerinde etkili olan faktörler: İzmir ili örneği",
+   "text": "Bu çalışmanın amacı, meyve ve sebze üretiminde ortaya çıkan kayıplar üzerinde etkili olan faktörlerin belirlenmesidir. Bu amaçla, İzmir ilinde üretim değeri açısından göreli öneme sahip meyvelerden üzüm, kiraz ve incir ile sebzelerden domates, hıyar ve biber araştırmanın ürün kapsamına seçilmiştir. Bu ürünlerin üreticileri ile yüz yüze 146 anket yapılmıştır. Üretim aşaması; hasat öncesi, hasat aşaması ve hasat sonrası olmak üzere ürünlerin satışına kadar olan çiftlik süreçlerini kapsamaktadır. Araştırmada, her aşamaya ilişkin kayıplar üzerinde etkili olan faktörler ayrı ayrı incelenmiş ve birlikte değerlendirilmiştir. Araştırma sonuçlarına göre, meyve ve sebzelerde ortaya çıkan kayıplar üzerinde etkili olan faktörler mevcut literatürle uyumludur. Mevsimsel faktörler, teknik bilgi eksikliği, soğuk muhafaza olanaklarının sağlanamaması ve ekonomik faktörler belli başlı kayıp nedenleridir. A",
+   "outlet": "Mediterranean Agricultural Sciences",
+   "date": "2020",
+   "url": "https://doi.org/10.29136/mediterranean.659011",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Sera Sebze Üreticilerinin Topraksız Teknikleri Kullanma Eğilimini Etkileyen Faktörlerin Analizi: İzmir’in Menderes İlçesi Örneği",
+   "text": "Bu araştırmanın temel amacı, İzmir’in Menderes ilçesinde serada sebze üretimi yapan üreticilerin topraksız teknikleri kullanma eğilimini etkileyen faktörleri analiz etmektir. Araştırmada veriler oransal örnekleme yöntemi kullanılarak belirlenen 94 üreticiden yüz yüze anketler yapılarak elde edilmiştir. Araştırmada ilk olarak üreticilerin sosyo-ekonomik özellikleri incelenmiş, ardından üreticilerin topraklı koşullarda geleneksel yöntemlerle hıyar üretiminin teknik ve ekonomik yönleri analiz edilmiştir. Üreticilerin serada topraksız tekniklerle sebze üretme eğilimini etkileyen faktörlerin analizinde lojistik regresyon (logit) modellerinden yararlanılmıştır. Araştırma sonuçlarına göre, üreticilerin yaşı ortalama 46,94, eğitim süresi ise ortalama 9,30 yıl olarak belirlenmiştir. Üreticilerin seracılık deneyimi ortalama 16,28 yıldır. İşletmelerde ortalama sera alanı 5,78 dekar, ortalama sera s",
+   "outlet": "Anadolu Ege Tarımsal Araştırma Enstitüsü Dergisi",
+   "date": "2024",
+   "url": "https://doi.org/10.18615/anadolu.1514390",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Başlıca Sebze Ürünlerinde Üretim Maliyetlerini Etkileyen Faktörlerin Belirlenmesi",
+   "text": "Çalışmanın temel amacı Antalya ilinde yoğun olarak yetiştirilen başlıca sebzelerin (domates, biber, patlıcan, kabak ve hıyar) üretim maliyetlerini ve ekonomik sonuçlarını hesaplayarak üretim maliyetlerine etki eden faktörleri belirlemektir. Bu amaca yönelik olarak Antalya ilinde sebze üretimi yapan ve tabakalı tesadüfi örnekleme yöntemine göre belirlenen 232 adet işletmeyle anket çalışması gerçekleştirilmiştir. Anket sonucunda biber, domates, kabak, patlıcan ve hıyar ürünlerinin 1 kg maliyetleri sırasıyla 2.41 TL, 2.37 TL, 2.69 TL, 3.07 TL ve 2.46 TL olarak hesaplanmıştır. Çalışma kapsamında ürünlerin maliyetlerine ek olarak brüt ve net kârları hesaplanmıştır. Biber üretiminin 1 kg brüt kârı 0.39 TL, 1 kg net kârı -0.24 TL, domates üretiminin 1 kg brüt kârı 0.35 TL, 1 kg net kârı -0.26 TL, kabak üretiminin 1 kg brüt kârı 0.23 TL, 1 kg net kârı -0,56 TL, patlıcan üretiminin 1 kg brüt kârı",
+   "outlet": "Kahramanmaraş Sütçü İmam Üniversitesi Tarım ve Doğa Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.18016/ksutarimdoga.vi.764181",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bazı bitki ekstraktlarının kök ur nematodlarına (Meloidogyne spp.) etkinliğinin belirlenmesi",
+   "text": "Hıyar, Cucurbitaceae familyasının en önemli üyelerinden birisi olup ülkemizde yazlık sebzeler grubunda yer alır. Bazı hastalık ve zararlılar, hıyar üretimini olumsuz yönde etkilemektedir. Ekonomik olarak ciddi verim kayıplarına neden olan bitki paraziti nematodlar, hıyar üretimini önemli ölçüde sınırlandırmaktadır. Bitki paraziti nematodlardan biri olan kök-ur nematodları (Meloidogyne spp.), geniş konukçu dizisine sahip olması ve önemli kültür bitkilerinde meydana getirdiği zarar nedeniyle önemli bir türdür. Bu çalışmada mersin (Myrus spp.), okaliptus (Eucalyptus spp.), kekik (Tymus spp.), sarımsak (Allium sativum) ve zeytin kara suyu (Olea europaea) ekstraktları 1000 ml/da ve 5000 ml/da iki farklı dozda uygulanmıştır. Denemeler 2020 yılının Nisan-Temmuz ve Temmuz-Ekim ayları arasında sera koşullarında yürütülmüştür. Üretim sezonunda her parselden 10 adet bitki sökülmüş ve sökülen bitkil",
+   "outlet": "Çanakkale Onsekiz Mart University Institutional Repository",
+   "date": "2022",
+   "url": "https://openalex.org/W7201934359",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tokat Kabakgil Üretim Alanlarında Enfeksiyon Oluşturan Virüslerin Belirlenmesi",
+   "text": "Karadeniz ve İç Anadolu bölgeleri arasında geçitkuşağında yer alan Tokat Türkiye sebze üretiminde önemli bir paya sahip olup,yörede üreticiler için sebzeler önemli bir gelir kaynağını oluşturmaktadır. Ancak son yıllarda yörede artan virüs enfeksiyonlarından dolayı sebzeüretiminde problemler yaşanmaktadır. Bu çalışmada Tokat ilinde yoğun olarakkabakgil (karpuz, kavun, kabak ve hıyar) yetiştirilen alanlarda sorun olanvirüslerin belirlenmesi amaçlanmıştır. Bu amaçla Tokat ilinin Merkez, Erbaa,Niksar, Pazar ve Turhal ilçelerindeki kabakgil alanlarında 2014 yılındagerçekleştirilen surveylerde; yapraklarda iplikleşme, kabarcıklaşma ve mozaik;bitkinin genelinde rozetleşme, gelişme geriliği ve bodurlaşma; meyvede şekilbozukluğu belirtisi gösteren bitkilerden toplam 571 yaprak örneği toplanmıştır. Alınan örnekler, Kabak sarı mozaik virüsü (Zucchini yellow mosaic virus;ZYMV), Hıyar mozaik virüsü (",
+   "outlet": "Gaziosmanpaşa Bilimsel Araştırma Dergisi",
+   "date": "2018",
+   "url": "https://openalex.org/W2915776778",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Modern Dünyanın Eşiğinde Osmanlı Mutfağında Turşunun Yeri",
+   "text": "Hükümdar sofralarından sıradan halkın masasına turşu, eski zamanlardan itibaren insanların vazgeçilmez gıdalarından biri olmuştur. Bu özelliği ile tüketim gıdaları arasında hep ön sıralarda yer almıştır. Tarihte, Türk mutfak kültürü içerisinde de turşunun oldukça müstesna bir yeri vardır. Osmanlı Devleti’nin zengin kültürel ve coğrafi yapısının çeşitliliği pek çok ürünün turşusunun yapılmasını sağlamış, böylece Türk toplumunda geniş bir turşu kültürü oluşmuştur. Toplumumuzda turşunun fazla tüketilmesinin sebebi sadece lezzeti değildir. Bu gıdanın tüketilmesinin ana sebeplerinden birisi de vücuda sağladığı faydalardır. Osmanlı toplumunda, soğan, kebere, kavata, hıyar, patlıcan, nane, çiçek, limon, sarmısak, üzüm ve daha birçok sebzenin turşusu yapılıyordu. Bu çalışma, Osmanlı mutfak kültürünün bir parçası olan turşuya odaklanmakta, özellikle 18. yüzyıla kadar turşunun hem saray hem de hal",
+   "outlet": "Vankulu Sosyal Araştırmalar Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.55089/yyuvasad.1132597",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Van sebze ekim alanlarında mor çiçekli canavar otu (Phelipanche ramosa (L.) Pomel) bulaşıklığı",
+   "text": "Çalışmanın yürütüldüğü Van ve ilçelerinde son yıllarda artan sebze yetiştiriciliği beraberinde bazı bitki koruma sorunlarının ortaya çıkmasına neden olmuştur. Parazit ve oldukça istilacı olan canavar otları bu sorunların en önemlileridir. Van’da sebze (domates, hıyar, biber, patlıcan, sakız kabağı) yetiştirilen alanlarda canavarotu sorununu belirlemek amacıyla 2019 yılı Ağustos-Ekim aylarında bir sürvey yürütülmüş ve sorun olan canavar otlarının tür ve yoğunlukları saptanmıştır. Van’da toplam 12 bin dekar alanda hıyar, domates, biber, patlıcan ve sakız kabağı yetiştirilmektedir. Sürvey alanları, bu alanın yaklaşık %8’ini oluşturmuştur. Çalışmada öncelikle sebze bahçelerinde rastlanan canavar otunun türü teşhis edilmiş, ardından bulaşıklık oranları (%) ve her bir bitkideki ortalama sürgün sayıları belirlenmiştir. Elde edilen sonuçlara göre, tüm alanlarda tek tür olarak mor çiçekli canavar",
+   "outlet": "Van Yüzüncü Yıl University Academic Data Management System",
+   "date": "2021",
+   "url": "https://openalex.org/W7131978720",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Antalya İli Kumluca İlçesi Sera İşletmelerinin İncelenerek Erzurum İli Seralarının Geliştirilme Olanaklarının Araştırılması",
+   "text": "Örtü altı yetiştiriciliği; getirisinin yüksek olması, kısa sezonlarda ürünün yetiştirilip tüketime hazır hale gelmesi, üretici açısından maliyetin kısa sürede karşılanması ve ülke ekonomisine sağladığı katkılar nedeniyle; tarla tarımına göre daha çok özen gösterilmesi gereken bir üretim koludur. Örtü altı yetiştiriciliği ve seracılık ülkemizde tüm bölgelerde aynı seviyede gelişim göstermemiştir. Bu çalışmanın amacı; Antalya, Kumluca yöresinde örtü altı yetiştiriciliği için elde edilen bilgiler ışığında Erzurum’da örtü altı yetiştiriciliğin geliştirilebilirliği konusunda değerlendirmeler sunmaktır. Kumluca yöresinin seracılık açısından önemli bir başarı sağlamış olması ve bu konuda elde edilmiş tecrübeler incelendiğinde, Kumluca örtü altı yetiştiriciliğinin Erzurum örtü altı yetiştiriciliğini geliştirmeye dayalı bazı yol gösterici unsurlara sahip olduğu görülmektedir. Erzurum bulguları in",
+   "outlet": "Erciyes Tarım ve Hayvan Bilimleri Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.55257/ethabd.1159764",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Biofortificación con potasio en pepinos: daños por frío",
+   "text": "Las políticas de biofortificación están aumentando en los últimos años como una forma de enriquecer los productos vegetales con un ahorro en costes. El incremento de la ingesta de potasio tiene efectos beneficiosos sobre la salud humana: reduce la presión arterial, el riesgo de trastornos del corazón, cerebrovasculares y renales, así como la prevención de desequilibrios hidroelectrolíticos, entre otros. Por esta razón, en nuestro estudio hemos aumentado el contenido de potasio del pepino a través de la biofortificación y se ha estudiado la interacción de este elemento con el sodio, por su relación con la presión arterial. El pepino fue elegido por su fácil manejo, inclusión en multitud de preparaciones culinarias, además de su bajo aporte calórico y, por ser un cultivo de gran importancia económica en España, concretamente en Andalucía (poniente almeriense). La investigación se realizó c",
+   "outlet": "Institutional Repository of the University of Granada (University of Granada)",
+   "date": "2016",
+   "url": "https://openalex.org/W2727289812",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Calidad morfológica y fisiológica de pepinos cultivados en diferentes concentraciones nutrimentales",
+   "text": "Las características de calidad de los frutos de pepino están relacionadas con la nutrición mineral. De su mejor conocimiento depende el manejo poscosecha efectuado para mantener la calidad final. Por lo anterior, se hizo una investigación en la Universidad Autónoma Chapingo (México), con el objetivo de determinar cuál de las concentraciones de la solución nutritiva universal de Steiner más utilizadas por los agricultores, tiene mejor efecto sobre las principales características de calidad de los frutos de pepino cultivado en invernadero. Se evaluaron las variables: longitud, diámetro ecuatorial, firmeza, grados Brix, acidez total titulable (ATT), clorofila total, luminosidad y color. Se utilizó diseño de bloques al azar con cuatro tratamientos: 25%, 75%, 125% y 175% de la solución nutritiva universal de Steiner. De acuerdo con los resultados obtenidos, la longitud y diámetro ecuatorial d",
+   "outlet": "Revista Colombiana de Ciencias Hortícolas",
+   "date": "2015",
+   "url": "https://doi.org/10.17584/rcch.2015v9i1.3746",
+   "countries": [
+    "CO",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Factores de susceptibilidad al Virus del mosaico del pepino dulce (Pepino mosaic virus, PepMV): identificación, caracterización de su papel en la biología del virus y uso como dianas de mejora de resistencias",
+   "text": "El virus del mosaico del pepino dulce (Pepino mosaic virus, PepMV) se ha convertido en un factor limitante para la producción y calidad del tomate en la Región de Murcia. Aunque se ha descrito la existencia de algunas posibles fuentes donadoras de resistencia a PepMV, éstas parecen parciales, controladas por genéticas complejas y específicas de cepa viral. Por lo tanto, se hace necesario abordar estrategias alternativas para el desarrollo de variedades de tomate resistentes a PepMV. Esta es la finalidad de este trabajo, cuyo fundamento es el siguiente: Los virus son parásitos obligados que necesitan de la maquinaria celular del huésped para su multiplicación. La mutación o pérdida de los factores del huésped que son requeridos por los virus para completar sus ciclos (factores de susceptibilidad) puede dar lugar a alelos recesivos que confieran resistencia a virus. Así pues, el presente t",
+   "outlet": "Workshop en Investigación Agroalimentaria (WiA)",
+   "date": "2024",
+   "url": "https://doi.org/10.31428/10317/10881",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Análisis estructural y funcional de la proteína de la cápsida del virus del mosaico del pepino dulce",
+   "text": "En este trabajo se ha estudiado la proteína de la cápsida (CP) del virus del mosaico del pepino dulce (PepMV) bajo un punto de vista estructural y funcional. PepMV es un virus filamentoso flexuoso que pertenece al género Potexvirus y a la familia Alphaflexiviridae. Es el causante de una enfermedad que afecta a cultivos de tomate por todo el mundo y provoca importantes pérdidas económicas. Además del interés agronómico, PepMV ha despertado interés biotecnológico y existe un importante arsenal de clones basados en PepMV con diferentes usos potenciales y que facilitan el estudio de la biología del virus. En el capítulo 1 se presenta y discute la estructura de la partícula de PepMV resuelta por criomicroscopía electreónica (crioEM) con una resolución de 3.9 Å. La arquitectura de PepMV es una hélice levógira formada por CPs que protegen el RNA viral. El mapa tridimensional (3D) casi a nivel a",
+   "outlet": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+   "date": "2019",
+   "url": "https://openalex.org/W3000410641",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estrategia de gestión del virus del mosaico del pepino y sus vectores en cultivos hortícolas por medio de productos naturales.",
+   "text": "[ES] Los virus vegetales causan considerables daños y pérdidas económicas en los cultivos de todo el mundo. El virus del mosaico del pepino (Cucumber mosaic virus, CMV) es el miembro tipo del género Cucumovirus, de la familia Bromoviridae. El CMV es el virus con mayor rango de huéspedes y uno de los virus de plantas con distribución geográfica más amplia, siendo el primer causante de pérdidas económicas en hortícolas y ornamentales al aire libre. En España ha sido citado prácticamente en todas las provincias. Los pulgones son una de las principales plagas de los cultivos hortícolas, produciendo daños directos en la planta debido a su alimentación y además son vectores de importantes virosis. La mayoría de virus vegetales transmitidos por pulgones, incluido el CMV, se inoculan de forma no persistente. El control directo de las enfermedades virales no es posible y los insecticidas sintétic",
+   "outlet": "Hispana",
+   "date": "2019",
+   "url": "https://openalex.org/W2909520541",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación de la aplicación de silicio (Si) en cultivo de pepino (Cucumis sativus L.) “tipo Almería” en suelo",
+   "text": "La nueva agricultura del siglo XXI se enfrenta a múltiples retos ya que tiene que producir más alimentos, con el fin de alimentar a una población creciente y reducir, de aquí a 2030, el uso y el riesgo de los plaguicidas químicos y más peligrosos en la UE en un 50%. Por lo tanto, se buscan nuevas soluciones que satisfagan todos estos problemas y obtener un efecto positivo en la producción, en las enfermedades y plagas, en la calidad de la fruta y en el estado nutricional de las plantas, como es el uso del silicio (Si) como base nutricional del cultivo. Los resultados obtenidos del silicio en el ensayo en invernadero con un cultivo de pepino “tipo Almería”, tras evaluar la producción, la incidencia de enfermedad de Botrytis cinerea, la calidad del fruto de pepino y el estado nutricional del cultivo de los diferentes tratamientos en base a silicio se obtuvo que en los cinco tratamientos co",
+   "outlet": "Repositorio Institucional de la Universidad de Almería",
+   "date": "2023",
+   "url": "https://openalex.org/W7113670031",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Edición de genes de tomate que codifican potenciales factores provirales para el virus del mosaico del pepino dulce",
+   "text": "El virus del mosaico del pepino dulce (PepMV; especie Pepino mosaic virus, género Potexvirus; familia Alphaflexiviridae) es un virus de ARN de cadena sencilla y polaridad positiva que causa una de las principales enfermedades que afectan a los cultivos de tomate de todo el mundo, provocando importantes pérdidas económicas. En la actualidad, no se dispone de variedades de tomate comerciales resistentes a PepMV y las fuentes de resistencia descritas son poco apropiadas para su uso en programas de mejora. Así, la identificación de dianas genéticas para conseguir resistencia a este virus tiene un gran interés aplicado. Por otra parte, el sistema experimental PepMV/tomate está adquiriendo una importancia creciente, por lo que profundizar en el conocimiento de los aspectos moleculares de la interacción PepMV/tomate tiene, en sí mismo, un importante interés de tipo fundamental. En el primer cap",
+   "outlet": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+   "date": "2020",
+   "url": "https://openalex.org/W3108002855",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Localización subcelular e interacciones moleculares de la proteína 2b del virus del mosaico del pepino: su relevancia en la función supresora de silenciamiento génico",
+   "text": "El silenciamiento génico es una importante resistencia de las plantas frente a los virus que limita su acumulación y su dispersión a nivel celular, local y sistémico. Los virus vegetales han desarrollado proteínas con actividad supresora del silenciamiento de RNA que pueden interferir con esta defensa en diferentes puntos; algunos supresores virales unen y secuestran directamente los RNAs pequeños (small RNAS, sRNAs) que dirigen el silenciamiento hacia dianas específicas previniendo su incorporación a los complejos de silenciamiento inducido por RNA (RNA-induced silencing complex, RISCs) y su acción degradadora de RNAs virales de secuencia complementaria, mientras que otros interaccionan con componentes proteicos de la maquinaria de silenciamiento inhibiendo su función o degradándolos. En algunos casos un mismo supresor puede actuar de ambas maneras. El Virus del mosaico del pepino (Cucu",
+   "outlet": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+   "date": "2016",
+   "url": "https://openalex.org/W2297638655",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Medida y simulación de la evapotranspiración de un ciclo de cultivo de otoño de pepino en un invernadero mediterráneo en el litoral de Almería",
+   "text": "La nueva normativa que regula los cultivos en invernadero, la escasez de recursos hídricos en la provincia de Almería, el aumento del coste de los insumos y las exigencias del consumidor de una agricultura más respetuosa con el medio ambiente, acentúan la necesidad de desarrollar planes de riego basados en la estimación de la evapotranspiración del cultivo (ETc) y de abonado basados en las necesidades nutritivas de los mismos, con el objetivo final de optimizar el uso de los recursos. Se han realizado medidas precisas de la ETc diaria en un cultivo de otoño de pepino (2022/23) con un lisímetro de pesada y microlisímetros. Además, se han medido los datos climáticos requeridos para determinar la evapotranspiración de referencia (ETo) diaria con los métodos recomendados para cultivos en invernadero: Hagreaves-Samani (ETo-HS), Radiación FAO24 (ETo-FAO24) y un método de radiación calibrado en",
+   "outlet": "Repositorio Institucional de la Universidad de Almería",
+   "date": "2023",
+   "url": "https://openalex.org/W7112076904",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Un nuevo virus emergente, ToLCNDV : transmisión, sintomatología y diagnóstico",
+   "text": "Actualmente el gran factor limitante de los cultivos hortícolas y ornamentales a nivel mundial, son las enfermedades causadas por virus, y más aun las virosis emergentes, como es el caso del virus del rizado de la hoja del tomate de Nueva Delhi (Tomato Leaf Curl New Delhi Virus, ToLCNDV). Este virus causa importantes pérdidas en los países donde se encuentra, en los cultivos de cucurbitáceas que son calabacín, pepino, melón, sandía, calabaza y luffa y en solanáceas en tomate, pimiento, patata y berenjena. Este virus apareció en la región en el año 2013 y ha causado numerosas pérdidas económicas en el cultivo del calabacín en Almería y Murcia. Es transmitido por Bemisia tabaci (Gennadius, 1889), la mosca blanca del tabaco, es una de las plagas más importantes a nivel mundial por ser vector de numerosas virosis, en donde se encuentra el nuevo virus emergente ToLCNDV. Hoy en día, no hay des",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2015",
+   "url": "https://openalex.org/W965413659",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Aplicación tópica de dsRNAs para control de enfermedades y plagas en los cultivos: retos y oportunidades",
+   "text": "El control de plagas y enfermedades emergentes en nuestra agricultura se enfrenta a numerosos retos. En particular, el control de los virus en los cultivos, ante la aparición de nuevas cepas o la llegada desde otros territorios de otras especies, requiere de un enfoque multidisciplinar por parte de los investigadores, técnicos y agricultores. Los métodos habituales para el control de estos patógenos se basan, por un lado, en estrategias de manejo, ya sea el control del vector, control de semillas, desinfección, etc., y por otro, la introgresión de resistencias en los cultivares. Una alternativa que se perfila prometedora y que se encuentra en el foco de la investigación actual es el control de estas enfermedades mediante el llamado SIGS. Este método consiste en tratamientos tópicos mediante spray con moléculas específicas derivadas de los propios virus en forma de RNA de doble cadena (ds",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2026",
+   "url": "https://doi.org/10.5281/zenodo.23392622",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estudio de la construcción «No me importa un pito» y sus variantes en los atlas lingüísticos regionales del español europeo",
+   "text": "El objetivo principal de esta investigación es estudiar la variación que presenta el elemento que ocupa la casilla léxica de la construcción fraseológica no importar un pito/bledo/pimiento/pepino desde un punto de vista diatópico. Para ello, se parte de los datos que ofrece la geografía lingüística regional del español europeo y se analiza desde diferentes perspectivas con el fin de complementar la información que ofrecen otros estudios cuyos datos proceden de fuentes lexicográficas y de corpus. Los resultados obtenidos, más allá de evidenciar la variación léxica de la construcción en relación con el territorio, revelan datos de interés sobre los problemas metodológicos de la geolingüística en el ámbito fraseológico. Asimismo, los datos de los atlas reflejan diferencias notables respecto a los que proporcionan otras fuentes documentales analizadas por otros investigadores, lo que demuest",
+   "outlet": "Revista signos",
+   "date": "2026",
+   "url": "https://doi.org/10.4151/s0718-09342026012101454",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Sea Cucumber Trade and Sustainability in Türkiye: Progress, Problems, and Opportunities",
+   "text": "Türkiye is rich in sea cucumber stocks and therefore offers ample opportunities for becoming the leading exporter in the world. This study aims to explore sea cucumber export trends in Türkiye for the first time using annual series data. Export-related information has been compiled from official data records and interviews with the managers of exporting companies. The data set includes the sea cucumber export process in Türkiye, export destinations, temporal shifts in export, and export tendency according to Harmonized System codes. Türkiye is in a competitive and advantageous position in the global market. This study has revealed that the export of sea cucumber products from Türkiye has performed well and seems to have grown well over the years, mainly when exporting to high-demand countries. Investing in the sea cucumber sector will also pay off through long-run economic growth and dev",
+   "outlet": "AQUATIC SCIENCES AND ENGINEERING",
+   "date": "2023",
+   "url": "https://doi.org/10.26650/ase20231276000",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Population dynamics of Meloidogyne incognita on cucumber grafted onto the Cucurbita hybrid RS841 or ungrafted and yield losses under protected cultivation",
+   "text": "",
+   "outlet": "European Journal of Plant Pathology",
+   "date": "2017",
+   "url": "https://doi.org/10.1007/s10658-016-1135-z",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Genetic Diversity of Cucumber Mosaic Virus in Cucumber Plants Grown in Diyarbakır Province",
+   "text": "The cucumber plant (Cucumis sativus L) is an important cultivated plant produced worldwide. Cucumber mosaic virus (Cucumber mosaic virus, CMV), one of the common viral diseases, causes economic losses by reducing the yield and quality of the cucumber plant. In the observations performed in Diyarbakır in September 2021, cucumber plants showing virus-like symptoms such as mosaic, irregular yellowish spots, and deformity on the leaves were observed. Symptomatic and non-symptomatic samples were collected and subjected to a polymerase chain reaction (PCR) using CMV-specific primers, and the produced DNA bands were visualized on an agarose gel. CMV infection was detected in seven of the 15 samples. Bacterial cloning and sequencing of a randomly selected specimen determined that the CMV partial coat protein gene was 593 bp long and was registered in the NCBI database with the accession number M",
+   "outlet": "Türk doğa ve fen dergisi :/Türk doğa ve fen dergisi",
+   "date": "2024",
+   "url": "https://doi.org/10.46810/tdfd.1266565",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Strain Diversity and Resistance to Cucumber Green Mottle Mosaic Virus (CGMMV) in Cucumber",
+   "text": "Cucumber green mottle mosaic virus (CGMMV) is a tobamovirus that causes disease in cucumber crops worldwide, leading to significant economic losses. To study the variability of CGMMV in southeastern Spain, partial genome sequences were obtained from isolates collected in 2017 and 2020 from cucumber crops. Phylogenetic analyses revealed that isolates clustered into two major groups, Asian (AS)-like and European (EU)-like CGMMV isolates. These two groups coexisted in the same area, crops, and even individual plants, although the AS type predominated. The accumulation and symptom expression of molecularly cloned isolates from these two groups were assessed in two cucumber cultivars (resistant and susceptible) under both summer and winter conditions. An in planta antagonistic interaction was detected between the AS and EU isolates, in which the accumulation of CGMMV-EU was suppressed during ",
+   "outlet": "Plant Disease",
+   "date": "2026",
+   "url": "https://doi.org/10.1094/pdis-07-25-1348-re",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mapping Cucumber Vein Yellowing Virus Resistance in Cucumber (Cucumis sativus L.) by Using BSA-seq Analysis",
+   "text": "Cucumber vein yellowing virus (CVYV) causes severe yield losses in cucurbit crops across Mediterranean countries. The control of this virus is based on cultural practices to prevent the presence of its vector (Bemisia tabaci) and breeding for natural resistance, which requires the identification of the loci involved and the development of molecular markers for linkage analysis. In this work, we mapped a monogenic locus for resistance to CVYV in cucumber by using a Bulked Segregant Analysis (BSA) strategy coupled with whole-genome resequencing. We phenotyped 135 F3 families from a segregating population between a susceptible pickling cucumber and a resistant Long Dutch type cucumber for CVYV resistance. Phenotypic analysis determined the monogenic and incomplete dominance inheritance of the resistance. We named the locus CsCvy-1. For mapping this locus, 15 resistant and 15 susceptible hom",
+   "outlet": "Frontiers in Plant Science",
+   "date": "2019",
+   "url": "https://doi.org/10.3389/fpls.2019.01583",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Tomatoes, Sea Cucumbers, and AI",
+   "text": "Could the combination of tomatoes, sea cucumbers, and AI be the glocal recipe for sustainable urban development systems? In this text, we review some of the implications of oceanic expansion, proposing an experiment to extract these and other conclusions that may help us realize its importance and the role of architects and urban designers in it. This research assumes that the coastline is fictitious, just like the boundary of cities that usually coincides with it. The city is part of the marine ecosystem and sprawls over it, primarily for productive purposes. Productivity models have shaped our cities since the beginning of civilization; thus, we must strive to understand the relationship between cities and the sea to respond to the new eco-social interactions and urban challenges arising from it. Urban and marine ecosystems constitute a single metabolism; therefore, circular models sho",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2026",
+   "url": "https://doi.org/10.5281/zenodo.21771040",
+   "countries": [
+    "AU",
+    "ES",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mechanisms of resistance to powdery mildew in cucumber",
+   "text": "Podosphaera xanthii causes powdery mildew of cucumber, and is associated with significant yield and quality losses. Development of resistant or tolerant varieties is the most effective and eco-friendly strategy for powdery mildew management. An important host resistance mechanism is based on the recognition of conserved resistance genes, resulting in durable resistance. To determine powdery mildew resistance mechanisms in cucumber, total RNAs were isolated from the powdery mildew resistant cultivar Meltem, the tolerant line VT18, and the susceptible local variety Camlica. Expression levels of nine genes in these plants were analysed by Reverse Transcription Polymerase Chain Reaction (RT-PCR). The host reactions were assessed using microscope observations of stained specimens. Serine/threonine (STN7), transcription factor (WRKY22), serine/threonine-protein kinase (D6PKL1), and serine/thre",
+   "outlet": "Phytopathologia Mediterranea",
+   "date": "2022",
+   "url": "https://doi.org/10.36253/phyto-13313",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Application of Logistic Regression Models for the Marketability of Cucumber Cultivars",
+   "text": "The aim of this study is to establish a binary logistic regression method to evaluate and select cucumber cultivars (Cucumis sativus L.) with a longer postharvest shelf life. Each sample was evaluated for commercial quality (fruit aging, weight loss, wilting, yellowing, chilling injury, and rotting) every 7 days of storage. Simple and multiple binary logistic regression models were applied in which the dependent variable was the probability of marketability and the independent variables were the days of storage, cultivars, fruit weight loss, and months of evaluation. The results showed that cucumber cultivars with a longer shelf life can be selected by a simple and multiple binary logistic regression analysis. Storage time was the main determinant of fruit marketability. Fruit weight loss strongly influenced the probability of marketability. The logistic model allowed us to determine the",
+   "outlet": "Agronomy",
+   "date": "2019",
+   "url": "https://doi.org/10.3390/agronomy9010017",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of Sheep Wool as a Substrate for Hydroponic Cucumber Cultivation",
+   "text": "The problem of the use and disposal of horticultural substrates is an important element of the optimization of plastic greenhouse production in terms of economic and environmental efficiency. The production of mineral substrates is associated with a high energy expenditure, which generates costs and greenhouse gas (GHG) emissions. An important factor is also the transport of professional substrates over long distances. The research objective was to evaluate the possibility of using sheep wool to create horticultural substrates in the hydroponic production of cucumber. The modifier of production technology was the use of substrates of various origins. The experiment was based on the use of two substrates: one was a conventional substrate, made of mineral wool, and the other was made of greasy Gissar sheep wool, which is considered waste or a nuisance byproduct of sheep farming today. The ",
+   "outlet": "Agriculture",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/agriculture13030554",
+   "countries": [
+    "CZ",
+    "PL",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Pollen tube emergence is mediated by ovary-expressed ALCATRAZ in cucumber",
+   "text": "Pollen tube guidance within female tissues of flowering plants can be divided into preovular guidance, ovular guidance and a connecting stage called pollen tube emergence. As yet, no female factor has been identified to positively regulate this transition process. In this study, we show that an ovary-expressed bHLH transcription factor Cucumis sativus ALCATRAZ (CsALC) functions in pollen tube emergence in cucumber. CsALC knockout mutants showed diminished pollen tube emergence, extremely reduced entry into ovules, and a 95% reduction in female fertility. Further examination showed two rapid alkalinization factors CsRALF4 and CsRALF19 were less expressed in Csalc ovaries compared to WT. Besides the loss of male fertility derived from precocious pollen tube rupture as in Arabidopsis, Csralf4 Csralf19 double mutants exhibited a 60% decrease in female fertility due to reduced pollen tube dis",
+   "outlet": "Nature Communications",
+   "date": "2023",
+   "url": "https://doi.org/10.1038/s41467-023-35936-z",
+   "countries": [
+    "CN",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "In Vitro Applications in Cucumber (Cucumis sativus L.)",
+   "text": "Cucumber (Cucumis sativus L.), a vital horticultural crop in the Cucurbitaceae family, has been widely studied for its physiological, developmental, and genetic traits. In vitro culture techniques have played a critical role in facilitating genetic improvement, trait selection, and propagation of elite lines. This review comprehensively discusses the major in vitro techniques applied in cucumber research, including callus induction, shoot organogenesis, somatic embryogenesis, haploid production, and protoplast culture. Among various explants used, cotyledons, hypocotyls, and shoot apices are the most responsive for regeneration. Optimization of culture media especially the use of cytokinins (BAP, kinetin) and auxins (NAA, IAA) has significantly enhanced regeneration rates. In recent years, genetic transformation using Agrobacterium tumefaciens has gained prominence, particularly when cou",
+   "outlet": "Agricultural sciences.",
+   "date": "2025",
+   "url": "https://doi.org/10.5772/intechopen.1012826",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Resistance to Cucumber green mottle mosaic virus in Cucumis sativus",
+   "text": "",
+   "outlet": "Euphytica",
+   "date": "2018",
+   "url": "https://doi.org/10.1007/s10681-018-2286-0",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of Root Pruning on Cucumber Seedling Growth",
+   "text": "Plant growth regulator as chemical stopper application which is the most common practice in nurseries is practical in order to regulate height control and development on seedlings. However, the problems experienced after application of chemicals and the fact that the application is not organic brought up alternative control methods. This study was conducted in order to investigate the effect of different types of root pruning and chemical regulator application on cucumber (cv. Murat F1) seedling quality. Cucumber seeds were sown on 25.07.2017 in peat (vermiculite was used as only the cover) in styrofoam tray with 128 holes at a commercial seedling company under polyethylene covered greenhouse. After the germination room, seedlings were put in the seedling adaptation greenhouse and growth there until transplanting. When the seedlings reached 1-2 true leaves, applications were performed. I",
+   "outlet": "International Journal of Scientific and Technological Research",
+   "date": "2019",
+   "url": "https://doi.org/10.7176/jstr/5-5-05",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Recent advances in sea cucumber peptide: Production, bioactive properties, and prospects",
+   "text": "Sea cucumber is a precious and nutritious food with abundant protein and other bioactive compounds, among which sea cucumber peptide (SCP) exhibits many beneficial functions. Although research on the development of SCP is attracting more attention, the ability to translate these new findings into industrial practice and new products remains immature. This review summarizes the production and characterization of SCP and emphasizes recent advances in its bioactive properties, including antioxidative, angiotensin‐I converting enzyme‐inhibitory, immunomodulatory, anticancer, antifatigue, and neuroprotective effects. Meanwhile, the challenges and prospects of SCP development have been discussed in both scientific research and commercialization. SCP shows great potential in health promotion, yet several challenges need to be solved: the validation of health claims, clarification of its mechani",
+   "outlet": "Food Frontiers",
+   "date": "2022",
+   "url": "https://doi.org/10.1002/fft2.196",
+   "countries": [
+    "CN",
+    "EG",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "ES",
+    "TR",
+    "EU"
+   ],
+   "voices": [
+    "researcher",
+    "media"
+   ],
+   "sources": [
+    "S37",
+    "S61",
+    "S69",
+    "S74",
+    "S79",
+    "S80",
+    "S81"
+   ],
+   "tr": {
+    "title": "Viral hastalık salgınları ve beyazsinek/afit vektör baskısı",
+    "statement": "Hıyar mozaik virüsü (CMV), yeşil benekli mozaik virüsü (CGMMV), Yeni Delhi virüsü (ToLCNDV) ve damar sararma virüsü (CVYV) gibi viral etmenler; tütün beyazsineği (Bemisia tabaci) ve afitler aracılığıyla hızla yayılarak bitkilerde cüceleşme, mozaik ve meyve deformasyonlarına yol açmaktadır.",
+    "existing": "Vektör böceklerle kimyasal mücadele, kültürel önlemler ve genetik dayanıklılık ıslahı (ör. CsCvy-1 lokusu, CGMMV dayanıklı çeşitler).",
+    "shortcoming": "Virüslere karşı doğrudan küratif kimyasal tedavi bulunmamaktadır; afitler ve beyazsinekler virüsleri non-persistent veya kalıcı şekilde hızla yaymakta, Güneydoğu İspanya'da Asya kökenli ve Avrupa tipi CGMMV suşları bir arada bulunabilmektedir.",
+    "doubt": "",
+    "impact": "Endülüs, Almería, Murcia ile Türkiye'de Tokat ve Diyarbakır gibi üretim havzalarında ciddi ürün ve gelir kayıplarına neden olmaktadır."
+   },
+   "en": {
+    "title": "Viral disease outbreaks and vector pressure from whiteflies and aphids",
+    "statement": "Viral pathogens including Cucumber mosaic virus (CMV), Cucumber green mottle mosaic virus (CGMMV), Tomato leaf curl New Delhi virus (ToLCNDV), and Cucumber vein yellowing virus (CVYV) spread rapidly via vectors like Bemisia tabaci and aphids, causing stunting, mosaic symptoms, and fruit malformations.",
+    "existing": "Chemical control targeting vector insects, cultural practices, and breeding for host resistance (e.g., the CsCvy-1 locus, CGMMV-resistant varieties).",
+    "shortcoming": "There is no direct curative chemical treatment for plant viruses; insect vectors transmit them rapidly, and coexisting viral strains (such as Asian and European CGMMV isolates in SE Spain) complicate genetic resistance.",
+    "doubt": "",
+    "impact": "Causes extensive crop and economic losses in major production regions across Andalusia, Almería, Murcia, Tokat, and Diyarbakır."
+   },
+   "strength": "strong",
+   "id": "c02-P1"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR",
+    "EU"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S4",
+    "S18",
+    "S25",
+    "S27",
+    "S28",
+    "S35"
+   ],
+   "tr": {
+    "title": "Tarlada düşük alım fiyatları, yüksek girdi maliyetleri ve aşırı pazar marjı",
+    "statement": "Girdi maliyetleri artarken ürünün tarladaki satış fiyatı maliyetin altında kalmakta, tarla ile perakende tezgah fiyatı arasındaki makas açılmaktadır. Kornişon ve sofralık hıyar üreticileri emeğinin karşılığını alamamaktadır.",
+    "existing": "Üreticilerin tarladaki ürünü sürüp gıda üretimini terk etmesi veya hasat maliyetini azaltmaya çalışması.",
+    "shortcoming": "Aracı zincirleri ve pazarlama mekanizmaları üretici lehine kâr bırakmamakta, Batman'da verim düşüp maliyet artarken Ödemiş'te çiftçiler tarlalarını sürmektedir.",
+    "doubt": "",
+    "impact": "Tarlada 5 TL olan salatalık tezgâhta 40 TL'ye, 15 TL olan ürün markette 30 TL'ye, 30 TL olan ürün ise 60 TL'ye çıkmaktadır."
+   },
+   "en": {
+    "title": "Depressed farm-gate prices, soaring input costs, and extreme market margins",
+    "statement": "While input costs escalate, farm-gate cucumber prices often fall below production expenses, coupled with a widening gap between farm prices and retail store prices, pushing growers to economic distress.",
+    "existing": "Producers plowing under unharvested crops and abandoning vegetable cultivation.",
+    "shortcoming": "Intermediary market chains fail to deliver fair returns to growers; in Batman yields declined as costs rose, and in Ödemiş gherkin farmers plowed down their fields in protest.",
+    "doubt": "",
+    "impact": "Discrepancies such as 5 TL/kg in the field vs. 40 TL on counters, 15 TL vs. 30 TL in markets, and 30 TL vs. 60 TL leave primary producers operating at a loss."
+   },
+   "strength": "medium",
+   "id": "c02-P2"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "TR",
+    "EU"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S8",
+    "S10",
+    "S31",
+    "S33",
+    "S35"
+   ],
+   "tr": {
+    "title": "Aşırı sıcak dalgaları ve güneş yanıklığı kaynaklı ürün kayıpları ve arz kıtlığı",
+    "statement": "Yaz aylarında 40°C'ye ulaşan aşırı sıcak hava dalgaları hıyar bitkilerinin tarlada yanmasına, verimin düşmesine ve hem açıkta hem örtüaltında ciddi arz eksikliklerine yol açmaktadır.",
+    "existing": "Hasat mesaisini sabahın erken saatlerine çekmek.",
+    "shortcoming": "Erken hasat mesaisi çalışanları sıcaktan kısmen korusa da aşırı sıcaklıkların bitki fizyolojisi, çiçek tutumu ve meyve yanması üzerindeki yıkıcı etkisini engelleyememektedir.",
+    "doubt": "",
+    "impact": "Antalya'da üreticiler 40 derecede hasat yapmak zorunda kalırken, tarlada yanan ürünler nedeniyle fiyatlar fırlamış, Birleşik Krallık ve Avrupa'da market raflarında hıyar kıtlığı yaşanmıştır."
+   },
+   "en": {
+    "title": "Severe crop sunburn and supply shortages driven by extreme heatwaves",
+    "statement": "Intense summer heatwaves with temperatures reaching 40°C cause severe crop sunburn in fields and greenhouses, leading to harvest collapses and retail cucumber shortages.",
+    "existing": "Shifting harvest operations to early morning hours.",
+    "shortcoming": "Adjusting labor schedules provides partial relief for field workers but cannot mitigate the physiological damage, flower drop, and fruit burning caused by extreme heat.",
+    "doubt": "",
+    "impact": "Antalya farmers face harvesting under 40°C conditions, while heat damage in fields led to price spikes and empty cucumber shelves across the UK and Europe."
+   },
+   "strength": "medium",
+   "id": "c02-P3"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S49",
+    "S60",
+    "S78"
+   ],
+   "tr": {
+    "title": "Örtüaltı hıyar üretiminde kök-ur nematodları (Meloidogyne spp.) kaynaklı verim kayıpları",
+    "statement": "Örtüaltı hıyar yetiştiriciliğinde kök-ur nematodları (Meloidogyne spp., Meloidogyne incognita) kök sistemine zarar vererek ciddi ekonomik verim kayıplarına yol açmakta ve üretimi sınırlandırmaktadır.",
+    "existing": "Fenamiphos gibi kimyasal nematisitler, Hint hardalı, kadife çiçeği, susam yağı, biyolojik ajanlar (Trichoderma harzianum, mikorizal fungus), bitki ekstraktları ve Cucurbita RS841 gibi anaçlara aşılama.",
+    "shortcoming": "Kimyasal mücadeleye getirilen kısıtlamalar ve çevreye olumsuz etkileri bulunurken; alternatif bitkisel ekstrakt ve biyolojik yöntemlerin etkinlikleri saha koşullarında değişkenlik gösterebilmektedir.",
+    "doubt": "",
+    "impact": "Antalya ve Kocaeli gibi sera üretim merkezlerinde üretim kapasitesini doğrudan tehdit etmektedir."
+   },
+   "en": {
+    "title": "Yield losses caused by root-knot nematodes (Meloidogyne spp.) in protected cucumber cultivation",
+    "statement": "Root-knot nematodes (Meloidogyne spp., Meloidogyne incognita) severely restrict protected cucumber production by infesting the root system and causing major yield losses.",
+    "existing": "Chemical nematicides like fenamiphos, biofumigant plants (Indian mustard, marigold), sesame oil, biocontrol agents (Trichoderma, mycorrhiza), plant extracts, and grafting onto rootstocks such as Cucurbita RS841.",
+    "shortcoming": "Chemical options face environmental and regulatory restrictions, while biological agents and plant extracts show variable efficacy under practical greenhouse conditions.",
+    "doubt": "",
+    "impact": "Directly threatens production capacity in key greenhouse hubs like Antalya and Kocaeli."
+   },
+   "strength": "medium",
+   "id": "c02-P4"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "TR",
+    "EU"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S57",
+    "S84"
+   ],
+   "tr": {
+    "title": "Hasat sonrası depolama kayıpları ve soğuk muhafaza yetersizliği",
+    "statement": "Hıyar meyveleri hasat sonrasında su kaybı, pörsüme, sararma, üşüme zararı ve çürüme gibi kalite bozulmalarına karşı son derece hassastır. Uygun soğuk muhafaza altyapısının eksikliği hasat sonrası kayıpları artırmaktadır.",
+    "existing": "Raf ömrü uzun çeşitlerin seçimi ve lojistik regresyon modellemeleri ile depolama takibi.",
+    "shortcoming": "Depolama süresi uzadıkça meyve ağırlık kaybı pazarlanabilirlik ihtimalini hızla sıfıra yaklaştırmakta, sahada soğuk muhafaza olanaklarının yetersizliği kayıpları tetiklemektedir.",
+    "doubt": "",
+    "impact": "İzmir ili sebze üreticileri araştırmasında hasat sonrası kayıpların başlıca nedenleri arasında soğuk muhafaza eksikliği ve teknik bilgi yetersizliği saptanmıştır."
+   },
+   "en": {
+    "title": "Postharvest deterioration, weight loss, and cold storage deficiencies",
+    "statement": "Harvested cucumbers suffer rapid quality deterioration including moisture loss, wilting, yellowing, chilling injury, and decay, heavily worsened by the absence of cold storage facilities.",
+    "existing": "Selection of cultivars with prolonged postharvest shelf life and logistic regression modeling for storage evaluation.",
+    "shortcoming": "Storage duration and fruit weight loss sharply diminish marketability, while field-level cold chain and postharvest infrastructure remain insufficient.",
+    "doubt": "",
+    "impact": "Surveys in Izmir province show technical knowledge gaps and lack of cold storage are prime drivers of postharvest losses in vegetable crops including cucumber."
+   },
+   "strength": "medium",
+   "id": "c02-P5"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S47"
+   ],
+   "tr": {
+    "title": "Ticari fideliklerde köşeli yaprak lekesi bakteriyel enfeksiyonu",
+    "statement": "Pseudomonas syringae pv. lachrymans etmeninin neden olduğu hıyar köşeli yaprak lekesi hastalığı, ticari fideliklerde ve kabakgil üretiminde erken dönemde verim ve fide kayıplarına yol açmaktadır.",
+    "existing": "Antagonist bakteriler (yerel izolatlar) kullanılarak biyolojik tohum uygulamaları.",
+    "shortcoming": "Seçilen antagonist bakterilerin hastalığı baskılama oranı laboratuvar ve ilk denemelerde %21 ile %78 arasında geniş bir aralıkta kalmaktadır.",
+    "doubt": "",
+    "impact": "Adana'daki ticari fideliklerde yapılan sürveylerde 27 izolat P. syringae pv. lachrymans ve 14 izolat P. syringae pv. syringae tanılanmıştır."
+   },
+   "en": {
+    "title": "Bacterial angular leaf spot infection in commercial cucumber nurseries",
+    "statement": "Angular leaf spot caused by Pseudomonas syringae pv. lachrymans causes substantial yield and seedling losses in commercial nurseries and cucurbit fields during early development stages.",
+    "existing": "Biological seed treatments utilizing local antagonistic bacterial strains.",
+    "shortcoming": "Disease suppression rates by antagonistic bacteria vary widely between 21% and 78% in experimental trials.",
+    "doubt": "",
+    "impact": "Surveys in commercial nurseries in Adana identified 27 isolates of P. syringae pv. lachrymans and 14 isolates of P. syringae pv. syringae."
+   },
+   "strength": "weak",
+   "id": "c02-P6"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S73"
+   ],
+   "tr": {
+    "title": "Akdeniz seralarında su kaynaklarının kısıtlılığı ve sulama optimizasyonu zorluğu",
+    "statement": "Almería kıyısındaki sera hıyar üretiminde su kaynaklarının kıtlığı, artan girdi maliyetleri ve sıkılaşan çevre normları nedeniyle bitki su tüketiminin (evapotranspirasyon, ETc) hassas şekilde belirlenmesi zorunlu hale gelmiştir.",
+    "existing": "Tartılı lizimetreler, mikrolizimetreler ve ETo tahmin modelleri (Hargreaves-Samani, FAO24 radyasyon yöntemi) ile sulama planlaması.",
+    "shortcoming": "Modellerin sera içi mikroklimaya tam kalibre edilmesi teknik donanım gerektirmekte ve üretici düzeyinde doğrudan uygulanması zor olmaktadır.",
+    "doubt": "",
+    "impact": "Almería seralarında sonbahar hıyar döngüsünde su ve gübre kullanımının optimize edilmemesi kaynak israfına ve girdi maliyetlerinin katlanmasına yol açmaktadır."
+   },
+   "en": {
+    "title": "Water scarcity and irrigation optimization hurdles in Mediterranean greenhouses",
+    "statement": "In Almería greenhouse cucumber farming, severe water scarcity, soaring input costs, and stringent environmental regulations make accurate estimation of crop evapotranspiration (ETc) essential yet demanding.",
+    "existing": "Irrigation scheduling utilizing weighing lysimeters, micro-lysimeters, and reference evapotranspiration models (Hargreaves-Samani, FAO24 Radiation).",
+    "shortcoming": "Translating complex climatic models and sensor calibrations into everyday fertigation practices remains challenging for standard commercial growers.",
+    "doubt": "",
+    "impact": "Failure to accurately optimize water and nutrient supply directly exacerbates input expenditures and environmental pressure in the coastal Almería greenhouse district."
+   },
+   "strength": "weak",
+   "id": "c02-P7"
+  }
+ ],
+ "rejected": [
+  {
+   "category": "regulation",
+   "machine": false,
+   "region": [
+    "TR",
+    "EU"
+   ],
+   "voices": [
+    "researcher",
+    "media",
+    "federation"
+   ],
+   "sources": [
+    "S12",
+    "S19",
+    "S46"
+   ],
+   "tr": {
+    "title": "Kimyasal mücadele bağımlılığı, kalıntı sorunları ve ihracat engelleri",
+    "statement": "Örtüaltı hıyar yetiştiriciliğinde üreticilerin büyük çoğunluğu kimyasal ilaçlara bağımlı kalmakta; bu durum pestisit kalıntıları nedeniyle Avrupa pazarında ürünlerin reddedilmesine ve Ukrayna gibi pazarlarda ithalat kısıtlamalarına yol açmaktadır.",
+    "existing": "Entegre mücadele (IPM) yöntemleri.",
+    "shortcoming": "Antalya Serik'te üreticilerin sadece dörtte biri (%25) entegre mücadele uygularken, dörtte üçü (%75) doğrudan kimyasal mücadeleye devam etmektedir.",
+    "doubt": "",
+    "impact": "Avrupa Birliği bildirimlerinde Türk hıyarlarının iade edilmesi ve Ukrayna pazarında dikenli hıyara getirilen kısıtlamalar ihracatçıları ve üreticileri zora sokmaktadır."
+   },
+   "en": {
+    "title": "High chemical pesticide reliance leading to residue alerts and export rejections",
+    "statement": "A predominant reliance on chemical pesticides in greenhouse cucumber production generates chemical residue risks, resulting in border rejections in the European Union and import barriers in markets like Ukraine.",
+    "existing": "Integrated Pest Management (IPM) practices.",
+    "shortcoming": "In Serik (Antalya), only one-fourth (25%) of greenhouse growers implement IPM, whereas three-fourths (75%) depend strictly on chemical spraying.",
+    "doubt": "",
+    "impact": "Leads to frequent rejections of Turkish cucumbers at European borders and regulatory trade halts on prickled cucumbers in Ukraine."
+   },
+   "issues": [
+    {
+     "kind": "unsourced_number",
+     "detail": [
+      "25",
+      "75"
+     ]
+    }
+   ]
+  }
+ ],
+ "not_found": {
+  "tr": "Hıyar hasadında işgücü temini krizinin net rakamları veya mekanize hasat ekipmanlarının ekonomik fizibilitesine dair veri kaynaklarda yer almamaktadır.",
+  "en": "Data regarding exact labor shortage figures for cucumber harvesting or the economic feasibility of harvest mechanization machinery are not reported in the sources."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

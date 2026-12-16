@@ -1,0 +1,364 @@
+{
+ "id": "transfer:c35:prune:mech",
+ "created": "2026-12-16T11:52:27.087332+00:00",
+ "candidate": {
+  "id": "transfer:c35:prune:mech",
+  "type": "transfer",
+  "crop": "c35",
+  "op": "prune",
+  "layer": "mech",
+  "w": 296,
+  "tr": 1,
+  "es": 5,
+  "eu": 48,
+  "score": 2.473,
+  "regulations": [
+   "eu-machinery-2023-1230",
+   "tr-makine-emniyeti-2026",
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act"
+  ],
+  "target": "",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ]
+ },
+ "query": "(maize OR corn) AND (pruning OR thinning OR deleafing OR \"de-leafing\" OR topping OR \"canopy management\") AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)",
+ "published": false,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "date": "2026-12-16",
+   "status": "rejected",
+   "reason": "unsourced_number: ['85%', '95%']",
+   "content": {
+    "relevant": true,
+    "relevance_reason": {
+     "tr": "Mısır tarımında erken dönem fide seyreltmesi (thinning) ve hibrit tohum üretiminde tepe püskülü koparma/uç alma (detasseling/topping) işlemleri iş gücü ve genetik saflık açısından kritik mekanik müdahale alanlarıdır.",
+     "en": "In maize cultivation, early-stage seedling thinning and detasseling/topping in hybrid seed production are critical mechanical intervention areas directly affecting labor and genetic purity."
+    },
+    "tr": {
+     "title": "Mısırda Yapay Zekâ Destekli Hassas Fide Seyreltme ve Tepe Püskülü Koparma Sistemleri",
+     "finding": "Bu analize göre mısırda seyreltme ve uç alma iş adımı, literatürde çoğunlukla yapay zekâ modeli budama algoritmalarıyla karıştırılmakla birlikte, gerçek tarla uygulamalarında fide seyreltme kararları (%98,84 doğruluk) ve hibrit tohumlukta kaçırılan tepe püsküllerinin İHA ile tespiti (%89,5 mAP) düzeyinde doğrulanmış, ancak bu algılamaları doğrudan mekanik kesici/koparıcı donanımlarla birleştiren otonom saha çözümleri sınırlı kalmıştır.",
+     "problem": "Geleneksel mısır tarımında fide seyreltme ve hibrit tohum üretiminde tepe püskülü alma işlemleri yoğun el işçiliği gerektirmekte, insan kaynaklı yorulma sonucunda ideal bitki aralıkları korunamamakta veya gözden kaçan püsküller genetik saflığı bozmaktadır. Sıra arasındaki yaprak örtüşmeleri, zemin engebesi ve hızlı büyüme periyodu mekanik müdahalelerin hassasiyetini zorlaştırmaktadır.",
+     "existing": [
+      {
+       "what": "Bilgisayarlı görü ve derin öğrenme güdümlü fide seyreltme karar sistemi",
+       "where": "Çin ve ABD",
+       "how": "SAM tabanlı sıfır örnekli etiketleme ve iyileştirilmiş kum saati (hourglass) ağı kullanılarak 1020 görüntü ve 2756 fide üzerinde fide merkezleri tespit edilmiş ve otomatik seyreltme karar algoritması uygulanmıştır.",
+       "pros": "Fidelerin ayıklanması ve sağlıklı bitkilerin korunmasında %98,84 doğruluk oranı ve %97,66 anahtar nokta tespit başarımı.",
+       "cons": "Karar algoritmasının fiziksel bir mekanik ayıklama/kesme mekanizmasıyla entegre saha çalışması sunulmamıştır.",
+       "source_dois": [
+        "10.1109/tafe.2025.3526963"
+       ]
+      },
+      {
+       "what": "İHA tabanlı kaçırılan tepe püskülü tespit ve haritalama sistemi (MTDP-YOLO)",
+       "where": "Çin",
+       "how": "YOLOv11 mimarisi, HGNet omurgası ve model budama teknikleri ile sıkıştırılarak (1,6 M parametre, 5,8 GFLOPs) 9146 görüntülük veri setinde kaçırılan püsküller İHA görüntüleriyle tespit edilip coğrafi olarak konumlandırılmıştır.",
+       "pros": "Gözden kaçan küçük veya yaprakla örtülmüş püsküllerde %89,5 mAP@0.5 başarımı ve kenar cihazlarda çalışabilecek düşük hesaplama yükü.",
+       "cons": "Sistem yalnızca algılama ve konumlandırma yapmakta olup tepe püskülünü fiziksel olarak koparan mekanik bir donanım içermemektedir.",
+       "source_dois": [
+        "10.1109/access.2026.3706285"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Görüntü İşlemeli Sıra Üstü Hassas Fide Seyreltme Aksamı",
+       "how": "Kum saati ağı tabanlı fide merkezi tespiti ve karar algoritmasını (%98,84 doğruluk) traktör arkasına veya hafif robotik şasiye monte edilen yüksek hızlı mekanik kesici bıçaklarla birleştirmek; kenar cihazda çalışan hafifletilmiş modellerle sıra takibini ve fide elemesini eşzamanlı gerçekleştirmek.",
+       "difference": "Mevcut yalnızca yazılımsal kalan seyreltme kararlarını, gerçek zamanlı sıra algılama ve seçici mekanik fide kesme aktüatörü ile fiziksel makineye dönüştürür.",
+       "overcomes": [
+        "Doğruluk & hata payı",
+        "İşçilik & ergonomi"
+       ],
+       "effect_assumptions": "İş gücü ihtiyacını azaltma ve verim artışı etkisi; fide merkezleme ağının tarla zeminindeki çamur, toz ve değişken ışıkta %97 üzerindeki tespit performansını koruyabilmesine ve mekanik kesicinin sıra hızına yetişebilmesine bağlıdır.",
+       "regulation_fit": "AB Makine Tüzüğü (2023/1230) ve Türkiye Makine Emniyeti Yönetmeliği'nin hareketli kesici aksam ve otonom kontrol gerekliliklerine tabidir. Yapay zekâ entegrasyonu için AB Yapay Zekâ Yasası ürün güvenliği takvimine (Ağustos 2028) uyumluluk gerektirir.",
+       "premortem": "Değişken güneş ışığı ve yoğun yabancı ot örtüşmesi durumunda fide merkezinin yanlış konumlanması sonucu ana kültür bitkisinin kesilmesi ve bitki sıklığının telafi edilemez şekilde bozulması.",
+       "min_experiment": "1020 görüntüdeki karar modelinin, tek sıralı mekanik prototip kesici kola aktarılarak 1 dekarlık test parselinde en az %95 doğru fide seyreltme başarısıyla çalıştırılması."
+      },
+      {
+       "title": "İHA Koordinat Destekli Mekanik Tepe Püskülü Koparma/Uç Alma Sistemi",
+       "how": "Hibrit mısır tarlalarında MTDP-YOLO tabanlı İHA taraması ile tespit edilen (%89,5 mAP@0.5) kaçırılan püskül koordinat verilerini, traktör veya yüksek çatılı mekanik püskül koparma makinesine aktararak yalnızca hedeflenen bitkilerde seçici uç alma/koparma yaptırmak.",
+       "difference": "Tüm parseli körlemesine budayan ve yapraklara zarar veren geleneksel tepe kesme makineleri yerine, İHA tespitiyle konumu belirlenen püsküllere odaklanan seçici mekanik müdahale sağlar.",
+       "overcomes": [
+        "Doğruluk & hata payı",
+        "Görüş engeli (yaprak, örtüşme)",
+        "Veri & bağlantı"
+       ],
+       "effect_assumptions": "Genetik saflık garantisi ve operasyon maliyeti avantajı; İHA'dan alınan 9146 görüntülük benzeri karmaşık saha verisinin gecikmesiz olarak yer makinesine aktarılmasına ve yer makinesinin GNSS/konum hassasiyetinin santimetre düzeyinde kalmasına bağlıdır.",
+       "regulation_fit": "Makineler arası veri aktarımı ve telemetri AB Veri Yasası (2023/2854) ve Siber Dayanıklılık Yasası (2024/2847) kurallarıyla uyumlu olmalı; makine bileşenleri AB Makine Tüzüğü (2023/1230) emniyet şartlarını sağlamalıdır.",
+       "premortem": "İHA ile yer makinesi arasındaki koordinat senkronizasyonunda oluşabilecek sapmalar nedeniyle mekanik koparıcının tepe püskülü yerine yaprak ayasını parçalayarak fotosentez kapasitesini düşürmesi.",
+       "min_experiment": "100 metrelik hibrit tohumluk mısır sırasında İHA ile tespit edilen kaçırılan püsküllerin yer makinesine koordinat olarak iletilmesi ve mekanik ünitenin bu püsküllerin en az %85'ini başarıyla koparması."
+      }
+     ]
+    },
+    "en": {
+     "title": "AI-Driven Precision Seedling Thinning and Detasseling Systems in Maize",
+     "finding": "According to this analysis, although the pruning and thinning stage in maize is frequently confounded with neural network pruning algorithms in recent literature, actual field applications are validated for seedling thinning decisions (98.84% precision) and UAV-based missed tassel detection (89.5% mAP) in hybrid seed production, yet autonomous field solutions integrating these detections with mechanical cutters remain limited.",
+     "problem": "In maize production, seedling thinning and detasseling in hybrid seed cultivation require intensive manual labor. Fatigue-induced inaccuracies compromise optimal plant spacing or leave undetected tassels that jeopardize genetic purity. Inter-row leaf occlusion, uneven ground, and short operational time windows hinder mechanical precision.",
+     "existing": [
+      {
+       "what": "Computer vision and deep learning driven seedling thinning decision system",
+       "where": "China and USA",
+       "how": "Using a SAM-based zero-shot labeling approach and an improved hourglass network, maize seedling centers were identified across 1020 images and 2756 seedlings to execute an automated thinning decision algorithm.",
+       "pros": "98.84% precision in identifying removal candidates and preserving healthy plants, with 97.66% correct keypoint positioning.",
+       "cons": "The decision algorithm was not integrated or field-tested with a physical mechanical thinning actuator.",
+       "source_dois": [
+        "10.1109/tafe.2025.3526963"
+       ]
+      },
+      {
+       "what": "UAV-based missed tassel detection and geolocation system (MTDP-YOLO)",
+       "where": "China",
+       "how": "Using YOLOv11 with an HGNet backbone and model pruning techniques (compressed to 1.6 M parameters and 5.8 GFLOPs), missed tassels were detected and geolocated from UAV imagery across a 9146-image dataset.",
+       "pros": "89.5% mAP@0.5 on small and occluded tassels with low computational overhead suitable for edge devices.",
+       "cons": "The method only detects and maps coordinates without physical mechanical detasseling hardware.",
+       "source_dois": [
+        "10.1109/access.2026.3706285"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Vision-Guided Intra-Row Precision Seedling Thinning Implement",
+       "how": "Integrate the hourglass network-based seedling center detection and decision algorithm (98.84% precision) with high-speed mechanical cutting blades mounted on a tractor-hitched or robotic chassis, executing row navigation and selective seedling removal simultaneously via lightweight edge models.",
+       "difference": "Transforms purely software-based thinning decisions into a physical operational tool featuring real-time row perception and selective mechanical cutting actuators.",
+       "overcomes": [
+        "Doğruluk & hata payı",
+        "İşçilik & ergonomi"
+       ],
+       "effect_assumptions": "Labor savings and yield preservation depend on maintaining keypoint detection accuracy above 97% under field dust, mud, and variable lighting, as well as mechanical cutting actuators matching operating travel speed.",
+       "regulation_fit": "Subject to mobile machinery safety mandates under the EU Machinery Regulation (2023/1230) and TR Machinery Safety Regulation. Embedded AI follows the EU AI Act timeline for high-risk products (August 2028).",
+       "premortem": "Mislocalization of seedling centers caused by fluctuating illumination and weed canopy overlap, resulting in the accidental removal of primary crop seedlings and irreversible stand loss.",
+       "min_experiment": "Deploying the algorithm tested on the 1020-image dataset onto a single-row mechanical prototype arm to verify over 95% thinning precision across a 0.1-hectare test plot."
+      },
+      {
+       "title": "UAV Coordinate-Guided Mechanical Detasseling/Topping System",
+       "how": "Transfer geolocation data of missed tassels identified via UAV-based MTDP-YOLO (89.5% mAP@0.5) to a high-clearance mechanical detasseling rig or tractor implement, enabling targeted mechanical tassel removal exclusively on flagged coordinates.",
+       "difference": "Replaces indiscriminate mechanical topping that slices excessive upper leaves with coordinate-guided selective detasseling based on lightweight aerial detection.",
+       "overcomes": [
+        "Doğruluk & hata payı",
+        "Görüş engeli (yaprak, örtüşme)",
+        "Veri & bağlantı"
+       ],
+       "effect_assumptions": "Preserving genetic purity and reducing manual roguing costs rely on low-latency transfer of 9146-image-scale field detection telemetry to the ground machine, with centimeter-level ground positioning accuracy.",
+       "regulation_fit": "Complies with telemetry and interoperability rules under the EU Data Act (2023/2854) and Cyber Resilience Act (2024/2847), while cutting elements meet EU Machinery Regulation (2023/1230) requirements.",
+       "premortem": "Spatial positioning offsets between the UAV survey map and ground machinery causing the mechanical arm to shred productive canopy leaves instead of severing the missed tassel.",
+       "min_experiment": "Feeding UAV-detected missed tassel coordinates along a 100-meter hybrid maize row to a ground mechanical cutting rig to demonstrate at least 85% successful tassel eradication."
+      }
+     ]
+    },
+    "proposals_meta": [
+     {
+      "type": "machine",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-machinery-2023-1230",
+       "tr-makine-emniyeti-2026",
+       "eu-ai-act"
+      ],
+      "source_dois": [
+       "10.1109/tafe.2025.3526963",
+       "10.1016/j.atech.2026.102212",
+       "10.3390/s26102952"
+      ],
+      "novelty_query": "maize automated seedling thinning machine vision"
+     },
+     {
+      "type": "machine",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-machinery-2023-1230",
+       "eu-data-act",
+       "eu-cra"
+      ],
+      "source_dois": [
+       "10.1109/access.2026.3706285",
+       "10.3389/frobt.2021.600410"
+      ],
+      "novelty_query": "UAV missed tassel detection mechanical detasseling"
+     }
+    ]
+   },
+   "relevance": {
+    "tr": "Mısır tarımında erken dönem fide seyreltmesi (thinning) ve hibrit tohum üretiminde tepe püskülü koparma/uç alma (detasseling/topping) işlemleri iş gücü ve genetik saflık açısından kritik mekanik müdahale alanlarıdır.",
+    "en": "In maize cultivation, early-stage seedling thinning and detasseling/topping in hybrid seed production are critical mechanical intervention areas directly affecting labor and genetic purity."
+   },
+   "sources": [
+    {
+     "doi": "10.1109/tgrs.2018.2830823",
+     "title": "An Integrated Skeleton Extraction and Pruning Method for Spatial Recognition of Maize Seedlings in MGV and UAV Remote Images",
+     "year": 2018,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1016/j.atech.2026.102212",
+     "title": "Real-time maize crown detection and robotic autonomous navigation for precision fertilization via lightweight-improved deep learning",
+     "year": 2026,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1109/tafe.2025.3526963",
+     "title": "Optimizing Maize Cultivation: A Vision-Based AI-Driven Methodology for Automated Seedling Thinning",
+     "year": 2025,
+     "countries": [
+      "CN",
+      "US"
+     ]
+    },
+    {
+     "doi": "10.3389/frobt.2021.600410",
+     "title": "Maize Tassel Detection From UAV Imagery Using Deep Learning",
+     "year": 2021,
+     "countries": [
+      "SA",
+      "US"
+     ]
+    },
+    {
+     "doi": "10.3390/s23135995",
+     "title": "Early Identification of Root Damages Caused by Western Corn Rootworms Using a Minimally Invasive Root Phenotyping Robot—MISIRoot",
+     "year": 2023,
+     "countries": [
+      "US"
+     ]
+    },
+    {
+     "doi": "10.3390/s26102952",
+     "title": "Maize Detection and Row Extraction Using Maize–YOLO and IPM–Clustering Method for Autonomous Agricultural Navigation",
+     "year": 2026,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.25165/j.ijabe.20211406.5079",
+     "title": "Effects of mechanical operation-induced root injury on maize growth and yield",
+     "year": 2021,
+     "countries": [
+      "BE",
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.5039/agraria.v14i4a6655",
+     "title": "Performance of cover and corn plants in different mechanical and biological management associations",
+     "year": 2019,
+     "countries": [
+      "BR"
+     ]
+    },
+    {
+     "doi": "10.1109/tafe.2026.3711909",
+     "title": "Leveraging Label-Free and Gradient-Based Pruning for Efficient Neural Networks in Maize Disease Detection",
+     "year": 2026,
+     "countries": [
+      "JP"
+     ]
+    },
+    {
+     "doi": "10.3390/s22207707",
+     "title": "Adaptive Multi-ROI Agricultural Robot Navigation Line Extraction Based on Image Semantic Segmentation",
+     "year": 2022,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1109/access.2026.3706285",
+     "title": "A UAV-Based Method for Detecting and Geolocating Missed Tassels in Hybrid Maize Seed Production",
+     "year": 2026,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.31545/intagr/110845",
+     "title": "Accurate measurements and establishment of a model of the mechanical properties of dried corn kernels",
+     "year": 2019,
+     "countries": [
+      "CN"
+     ]
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "Doğruluk & hata payı",
+     "en": "Accuracy & error rate",
+     "n": 6
+    },
+    {
+     "tr": "Veri & bağlantı",
+     "en": "Data & connectivity",
+     "n": 4
+    },
+    {
+     "tr": "Görüş engeli (yaprak, örtüşme)",
+     "en": "Occlusion (leaves, overlap)",
+     "n": 2
+    },
+    {
+     "tr": "Eğim & arazi yapısı",
+     "en": "Slope & terrain",
+     "n": 1
+    },
+    {
+     "tr": "Dar alan (sıra arası, sera koridoru)",
+     "en": "Narrow space (rows, greenhouse aisles)",
+     "n": 1
+    },
+    {
+     "tr": "Maliyet & yatırım",
+     "en": "Cost & investment",
+     "n": 1
+    },
+    {
+     "tr": "İşçilik & ergonomi",
+     "en": "Labour & ergonomics",
+     "n": 1
+    },
+    {
+     "tr": "Küçük işletme ölçeği",
+     "en": "Small farm scale",
+     "n": 1
+    }
+   ],
+   "novelty": [],
+   "checks": {
+    "issues": [
+     {
+      "kind": "unsourced_number",
+      "detail": [
+       "85%",
+       "95%"
+      ]
+     }
+    ]
+   }
+  },
+  "audit": null
+ }
+}

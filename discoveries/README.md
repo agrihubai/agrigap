@@ -7,6 +7,9 @@ Durum kararı: **A** çözüm var ve yaygın · **B** çözüm başka yerde var 
 
 | Tarih | Rapor | Ürün | Bölge | Durum | Olgunluk | Tür |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | [Trabzon hurması: Kaynak tüketimi takibi (su, enerji, girdi) işinde makine & donanım: dünyada yalnızca 0 yayın; aynı gruptaki ürünlerde bu iş için ortanca 24 yayın](2026-12-16-trg-074-trabzon-hurmasi.md) | Trabzon hurması | TR+EU | D | insufficient_evidence | Otomatik tarama |
+| 2026-12-16 | [Domates: Topraksız tarımda drenaj suyu ve kullanılmış yetiştirme ortamı (kaya yünü, kokopit) atığı — pazar ve maliyet yapısıyla kesişimi](2026-12-16-trg-037-domates.md) | Domates | TR+EU | C | no_field_proven | Otomatik tarama |
+| 2026-12-16 | [Portakal: Hasat işçiliği açığı ve pazarlanamayan (fire) meyvenin değerlendirilmesi — su kullanımı ve su kirliliğiyle kesişimi](2026-12-16-trg-036-portakal.md) | Portakal | TR+EU | C | no_field_proven | Otomatik tarama |
 | 2026-12-14 | [Trabzon hurması: Stok & lojistik işinde makine & donanım: dünyada yalnızca 3 yayın; aynı gruptaki ürünlerde bu iş için ortanca 30 yayın](2026-12-14-trg-070-trabzon-hurmasi.md) | Trabzon hurması | TR+EU | D | insufficient_evidence | Otomatik tarama |
 | 2026-12-14 | [Elma: Maliyet, kayıt & sertifikasyon işinde yazılım & yapay zekâ: dünyada 181 yayın var, TR kaynaklı yayın yok](2026-12-14-trg-035-elma.md) | Elma | TR | B | field_reported | Otomatik tarama |
 | 2026-12-14 | [Böcek frass'ı: Böcek çiftliği: yem/substrat kontaminasyonu, frass gübresi ve mevzuat boşluğu](2026-12-14-trg-034-bocek-frass-i.md) | Böcek frass'ı | TR+EU | A | no_field_proven | Otomatik tarama |

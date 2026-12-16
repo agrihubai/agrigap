@@ -1,0 +1,93 @@
+{
+ "id": "neighbor:c17:weed:digi",
+ "created": "2026-12-16T11:56:42.541670+00:00",
+ "candidate": {
+  "id": "neighbor:c17:weed:digi",
+  "type": "neighbor",
+  "crop": "c17",
+  "op": "weed",
+  "layer": "digi",
+  "w": 3,
+  "tr": 0,
+  "es": 0,
+  "eu": 0,
+  "score": 0.652,
+  "regulations": [
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act"
+  ],
+  "target": "",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ],
+  "neighbor": "c11",
+  "neighbor_w": 28,
+  "expected": 17
+ },
+ "query": "(mushroom OR Agaricus) AND (weed OR weeding OR hoeing OR \"inter-row\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+ "published": false,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "date": "2026-12-16",
+   "status": "irrelevant",
+   "reason": "Mantar yetiştiriciliği kapalı ortamlarda, pastörize veya sterilize edilmiş kompost ve substrat üzerinde gerçekleştirildiğinden yabancı ot ve çapalama iş adımı bu kültür için tarımsal olarak anlamsızdır. Taranan kaynaklardaki eşleşme, bitki sinyallemesi makalesinde yer alan 'mushrooming' (hızla yayılan/artan) ifadesinin mecazi kullanımından kaynaklanan hatalı bir anahtar kelime eşleşmesidir.",
+   "content": null,
+   "relevance": {
+    "tr": "Mantar yetiştiriciliği kapalı ortamlarda, pastörize veya sterilize edilmiş kompost ve substrat üzerinde gerçekleştirildiğinden yabancı ot ve çapalama iş adımı bu kültür için tarımsal olarak anlamsızdır. Taranan kaynaklardaki eşleşme, bitki sinyallemesi makalesinde yer alan 'mushrooming' (hızla yayılan/artan) ifadesinin mecazi kullanımından kaynaklanan hatalı bir anahtar kelime eşleşmesidir.",
+    "en": "Because mushroom cultivation is carried out in controlled indoor facilities on pasteurized or sterilized compost and substrates, weeding and hoeing do not exist as an agronomic practice for this crop. The match in the literature search is a false positive caused by the figurative use of the term 'mushrooming' (rapidly expanding) in a crop signaling review."
+   },
+   "sources": [
+    {
+     "doi": "10.1016/j.aiia.2020.11.001",
+     "title": "Crop plant signaling for real-time plant identification in smart farm: A systematic review and new concept in artificial intelligence for automated weed control",
+     "year": 2020,
+     "countries": [
+      "CN",
+      "US"
+     ]
+    },
+    {
+     "doi": "10.1093/aob/mcq194",
+     "title": "Plant Cuttings",
+     "year": 2010,
+     "countries": []
+    },
+    {
+     "doi": "10.1093/biosci/biz115",
+     "title": "Gardening of the Future—From Outer to Urban Space",
+     "year": 2019,
+     "countries": []
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "Görüş engeli (yaprak, örtüşme)",
+     "en": "Occlusion (leaves, overlap)",
+     "n": 1
+    },
+    {
+     "tr": "Maliyet & yatırım",
+     "en": "Cost & investment",
+     "n": 1
+    },
+    {
+     "tr": "İşçilik & ergonomi",
+     "en": "Labour & ergonomics",
+     "n": 1
+    }
+   ],
+   "novelty": [],
+   "checks": {
+    "issues": []
+   }
+  },
+  "audit": null
+ }
+}

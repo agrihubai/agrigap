@@ -1,6 +1,32 @@
 {
- "generated": "2026-12-11T15:19:18.778043+00:00",
+ "generated": "2026-12-16T11:56:42.544934+00:00",
  "cards": [
+  {
+   "id": "neighbor:c17:weed:digi",
+   "file": "neighbor-c17-weed-digi.json",
+   "type": "neighbor",
+   "crop": "c17",
+   "op": "weed",
+   "layer": "digi",
+   "status": "irrelevant",
+   "published": false,
+   "created": "2026-12-16T11:56:42.541670+00:00",
+   "title_tr": "",
+   "title_en": ""
+  },
+  {
+   "id": "transfer:c35:prune:mech",
+   "file": "transfer-c35-prune-mech.json",
+   "type": "transfer",
+   "crop": "c35",
+   "op": "prune",
+   "layer": "mech",
+   "status": "rejected",
+   "published": false,
+   "created": "2026-12-16T11:52:27.087332+00:00",
+   "title_tr": "Mısırda Yapay Zekâ Destekli Hassas Fide Seyreltme ve Tepe Püskülü Koparma Sistemleri",
+   "title_en": "AI-Driven Precision Seedling Thinning and Detasseling Systems in Maize"
+  },
   {
    "id": "neighbor:c29:climate:mech",
    "file": "neighbor-c29-climate-mech.json",

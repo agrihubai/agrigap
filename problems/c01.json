@@ -1,0 +1,1386 @@
+{
+ "crop": "c01",
+ "tr": "Biber",
+ "en": "Pepper",
+ "date": "2026-12-16",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hindistan’da Biber Fiyatları Sabit, 15 Ara 2026: EUR 4.68/kg FOB",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ0tzN1RBOEpGOVh6UDVxMGV5eERaRGNWX2hNNFNGalF6TFFpWGh3NktvMFpBdXVVMHNpZTExRHhqaUFjZ2VHOUxxRnJOelJWVEp5NjZWLTdyd2x1MktBMFlBOGliRFVEMHpGR2I1NUY4aGtoWkhIR253YWE0UG94TWFkQTJWZlFnT1I5LUNUcEwzTG1rSks0LWhLTEVqXzVzbmZpLTZYNkxRUUQ1Wk1MMA?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Günlerce güneşte kurutuluyor. Hasat başladı, tarlada kilosu 200 TL'yi buluyor",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-09-25",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQajRDNFBvTXVoRUNxUkVBWlFOMzFrVnY2WnBYWVltQW9XWGdadkk5YjE2Z3RPbFBnQTczMVlLTjlsajVPVFpqUlJSX1VNcUFVTXRKYXFhSDdzdFBLYzU4RXNwck5LY1R0dG1xYWdzQjhJUmJjSFhxeHZVeVlUWm1fQWxIRnNybGFlbTUtaV9vQUpwa0dmbDBGMDVqSDZVLS13czE1WTE5dDZ0UWVDUmlUdjRneHEyQjlvRmdycXNwaV95NmgxQlE?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İslahiye'de biber fabrikasında çıkan yangında 4 ton biber zarar gördü",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-11-10",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPT3FvTTBVbk1RaHp1TTUxWGItVkFHYnNEYWNXTEdld0tVazdlMzF2QXlOaHpJV2VROHVjR3NIY1R3QndXTllMZE1CYzB1NXBQdEs4bjc4VHBfNnlXOVZoR0tfNW9ETFdXS1prTnhxSEVxWFp5bVFiVXJkdzU3dW5tc0dTUlFEdGZaV3I3NFpWRl9RZ0JnTTUwLUNpZjNJSk1PNjZFQ0ZoQ3JYZTZFTFZWem9MZDRSV1Rsenp4bXpSUm1yd1EwcFR0aHQ0RnZDQWJ1?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bafra'da kapya biber hasat başladı",
+   "text": "",
+   "outlet": "Ekonomim",
+   "date": "2026-09-09",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOXVpSDFKN3Z6RFc0QnRTUnRSZHdScGRQRDhnSURYeHpZWHdWbEZFcV9sQUJOanBsdU03SkJtNXRUczdwZi1TRWhXU1FYWjNVWnpGNXhuX2hBSzFPcjBZUGlUaEMyWU5oU1dVdHV0czlCalNiZ3ZVc3l6bndubnhsVFJjTGZjMmlYUUoyT256OHVrdw?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Coğrafi İşaret Tescilli Maraş Biberinde Hasat Başladı: 30 Bin Ton Üretim Bekleniyor",
+   "text": "",
+   "outlet": "Yeşil Afşin Gazetesi",
+   "date": "2026-09-25",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN2FMUmI3Q0t6V3JDSm94LXVOaXlXQmtoN2lEem0xSDhuTFJ1TmgtUFk0ZUVJZk05MHJ4NnZfcHpBSUlhR0hNRV9sV1pzRXZFVlR3bEdZSWNCLWpSRG9wR2tsMENEU0M2M0NYS1ZzZVktM0dmM0g5ZjNNLU1pRERUOFNqOGI0VGFWV0NVYlNNMlc3UmxmOURDV0lBX0trdGdjZzFDVThkRXVWWmVVRFE?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kumluca'da 50 Bin Metrekarelik Serada 3 Kuşak Biber Üretiminde Yeni Hasat",
+   "text": "",
+   "outlet": "Akdeniz Gerçek",
+   "date": "2026-10-23",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRDVOV2IzUGp6anFJbWN2c3RHWVNfOENCY0UwZDJreno4UU9uM0pleUhDdk5WMkxReEtoSUZZN0x2eXV4bVp1WHNFNE9BYS1jNXd0VC05eWFuOUpMZVBhek9YNy1QLXRfRjFNN3Vtcmk3Uk44SWdFZnZsSno5dFBrMURDbkdqcS1KY2hubGNadjB6ZmFWM29LalFyRTBZenNQeE9uLUJUSW1uTmtlODFaVVBfdXdlNVJHMDNCMDc4eEJFMk96?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kumluca'da biber üreticisinin hasat mesaisi",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-06-09",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaldZZVdEOWtFVkhwbW9DNF90U0c4bEViVE1rZHR2QmlBM05Vd0lwOGNwdHFfQzFYZHNKdHlHeUZiY2w4RU9fQjdMVWpERFlIbUpWNFFQaElJUGJjWHpvdVViYlBZeDlJYnNUb1FycndSM3ZoODlmQ09QRFAzWk0taFFqR0R6cWNCZy1QMVBn0gGSAUFVX3lxTE1rLVU1OVRCV29WOWhtNmctdlJGRVBjOVV1TzZqVHdrbEFtX05hTkZEYXh5UXpiOXQxeUNWbk9zRWZTTlJxTFBLTTVQdC1aMTc2SXVYOUg4MVY4V0NKMHRNaVRjQzZ3Y2lGdWRhRFlLNjFTZFFCdjVYLUlxUWg2RVBZTVNOVTl5WE4xWkJXbXNOOXpR?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "BAFRA OVASI'NDA KAPYA BİBER HASAT ETKİNLİĞİ YAPILDI.",
+   "text": "",
+   "outlet": "Turkuvaz Radyolar",
+   "date": "2026-09-10",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZGFxZU9rMDh6N2ZzbmRTSDJSYkE0cThacEp0b0pQNU5nbURZQmhDUTN1V29RV0c5QkEyM3B4NDltLW5vYXIzVmg2akpoVHJTeGhvNXQtb0RHWDIycWVxUVZOWHJ4R2pFaHlvZHp3SlB4dWMtaUNXNTVkTFBRNU5FYnVMUFBBQWRNcmhnVDU5OGVTbU15R3E1MkZBV1BaYjF2X2ltT3c3al9NSnhLUXVQQ1g4dXlKZw?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Jalapeno biber için hasat ve hastalık kontrolü",
+   "text": "",
+   "outlet": "Gazete3",
+   "date": "2026-09-03",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HS1paOS0wUmNjS3VtdG9jVGxhQzNRa0FtN0dNX1ZFX2otS2J6SlE3d1ZPQl9jNi1PU05QLWowbVFEbmd1djlZQk9MY0doMjJzLXc3d3JWQmV2VlVsVXJMMllpSXFTOHMxRGMxOEZ6bzZLZEZVUTNqWHo2S19FZ2s?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kırmızı altın için beklenen gün geldi! Gaziantep’te hasat başladı, 8 bin işçi tarlalara indi",
+   "text": "",
+   "outlet": "Uzmanpara",
+   "date": "2026-09-21",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR1ZxQkhobjNSbC1SRVUwNDhXWHV3MmRwYVlxbjhKaWdtQlEwM1FJYUNkTE4zVkdSNmpIX1FwbUtFUlpOTXRPb2Z6TmlGMG9wTF8xaE5CLTgyZlNpZWFVbVU2NjFiWjM3d0pna2VKejM5MEV3Z1lieEZZNkt1d1AyTy13Y1RlMThnZkNwMXFWenZlTUlpVHFiR29uSmFESVdxWDFYTnptcG1MakxEZnppend4LTdnSWxLUTdxSXJST1NFQnI0TmxscnpNM2RXZXNlYzlDZlB1Q20?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hatay'da salçalık biber mesaisi: Damlar kırmızıya büründü",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-09-06",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT0ZCbUZvRzIzcHdhdy15bGNqRHBXTE9jZ2dfNllncmg3NTFHbEFXaTZnNFJTQnV2TXI1b0w4QkZfT0tTRWdEdXhFN0VwT2NzSk1PY1p1QVlvS21CSnJBbzNSVVZSN25jRzRzVEdmVklNUGN4bU9waVRmRDIwcDQtQmNuOE5ubjc2ZEF4SU1FZVg2aTJmbGpmV0F0Q2l4b0dG?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kavurucu sıcakta yakıcı hasat başladı! Tonu 7.000 TL’den toplanıyor",
+   "text": "",
+   "outlet": "KARAR",
+   "date": "2026-09-08",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdFJwSFNDcVNsVGVPTzRLcDBGN2l0b3JSc3M3OHQ2MkhlS1N3VmRybnJmZVBrbnpYUzJsNGhGZXRQSVFDR01tdzRLZURyWlFpd2RvYTlkTXRicV9pWDNEZ3U3ZnV6TDNpUlQ0MGIzYVlmcENQNlB1Mk1LdmozdDhzQlFZRThPMmNFZ0hvWjBJTHplajJvVlIydUQzZ3EyclJ4M2dTSk9PY1JPeUYxLUVKZA?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Meksika mutfağından yemek yiyen hastanelik oldu; ABD’de jalapeno biber salgını",
+   "text": "",
+   "outlet": "Gıda Bülteni",
+   "date": "2026-08-23",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGVlaktZRldWSGpLUVBxcTBmQld6alJQYl9ZQjlnbUVYRmpCbm5aeHdpRmZ0ODNLc3NhSUktMzhPN3hzZ2dORkZhaF95UE5tbzM0UmVOVGllRjM5Ml91bXNJNWtaZzY4SW00MW8zbV9ZZEtwbzVONFFiZElYZzhIYzhnMHdib1U4NGQwNjVuSDgzLW5TZElHYURveF9QRnhoNWlmYXBoSmgzcmt2a1dIMGRENlMtdw?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Saat 06.00'da geliyorlar, ne zaman isterlerse bırakıyorlar. Hasat başladı, bir ton 7 bin lira",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-09-05",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeTY4WHhIQjV2RFRXSkl1UjRXU3VHYVhKblZDbERUSUlSUVF1VjNmQXplWUJVQTgtYjlCbjdXQk04S2RDbm9PTkdyMDMwNERIcGwzbmFkZllHaTFkMG9QWjhoaXFNREpST2V2M3l2M0FhTGM1TWVVMUJVMHZDRV8xRnpZbFpKY0taUC1HR3pvV0NDNVd1RVZLWnhHa3lJVnEzSG5QT3pMSHdzaVRaWUoxd1pQeVh4Mi02VF9qVHp2UXNfSmJoWjgxbV84b0hWMGhqZG1qdXEwOFM?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Gaziantep'te en acı hasat İslahiye ilçesinde kırmızı biber hasadı başladı",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-09-05",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZEJjajdnM1AxWkV4d21MZi1vWGtfOUZOTWRFZ0hMZ1ZUWEtadE5keFFBM3FjRHMtMjFOSHFCaEZYcWR2dWZuc0JUS0RsaHhxTGJBQndENHdXTlNHRTVvN1Z3cV9RVEtMTm9CNVItZ0Z2dF9LdEtDTGlQZ0IyWHItaENiMFpFZ0NoZjRHNWg1ZWdSY29oUG9qR1YzODdHMWFncjh4R2lHT0FHS2JwUk9lWFVHT2YtaHFHYjVZRUtNOGNOZ0VEMjRpcmVHbXhpMFdwbG16cFRn?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Coğrafi işaretli Arslanlar biberinde hasat başladı",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-07-22",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTVNkMGtiVGZGQzJxUGNTOTBkbnFuUkxmMWZmbTh5TlQ0UE9wRGwzcFZyR2o3U2dpM1BFY0dNcUxvamVHc1ZUSEItUEhQSk9Ha3VoMGJsTU01cFFCeTY5SFYyY2hkUnRwdWNpRjlreVAwaEpiRDA2SktWS3lsT093dVZkNll3MnMzNHRIS0JqdFR4aFMwdTZVUtIBnAFBVV95cUxONjRmb2ZyY1I0Y05Rd2lLdjZxeWRrVHRncWk2NmljZTdUYWlQRm5SVlBUM21XM3M1YUctUW15VlVCMENFYzF2LW1JMkg1SE1BZUFhMmN4Vk9FbVd6RlRKWWswODh1RUVnUDJtTTh3UXRWZDhEV2dkYl84YkhsNWVYZjNlRXJ4WjV2TnhJNllpbGRiNzZvOUlkYU1SX18?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bir yandan hasat ediliyor, bir yandan iplerle asılıyor! 500 TL’den mahallenin geçim kaynağı oluyor",
+   "text": "",
+   "outlet": "KARAR",
+   "date": "2026-09-17",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUU0ySmNRNjN6Y3ZfWkpVMlgwQkNuMFE4V0NZTS1HWHpiUWlrdF9VS3J6WHNjZjJmdnFQVFRvSG1La1NsZW80c0xFNE1XMV95VlhKT3dTWDh4Zy11aVBVNDd2UmRTc1R4dHVzWndxMEI3akN0cUtJVlUyVEhuU3UxZXF6a19pbkFfWVc0TU5hcnAzclB2d2FjclhsX0ZUZTQ1YTNTTUJSNnZEODJZeGc?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarlada kilosu 20, manavda 100 TL. Saat 06.00'da başlıyorlar",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-09-27",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTVZmSUxpTUtTWml1Y3pHdkZITXUwcjZTZ3VabG5paGFQWTZVT29UMFM5ZzVzZkZvWV9pMXh6dTFWQVo0LW9QZG1rNUxCenZwR3QtRGJ1bjJlWlRYem1ScTl6Y2ZEc0paS19ka3hWZFBuQW9tc2kzTElIdThhTnZuU2N5bVJ0NUIxUkpFb1pBWldNSjNWZzBDY0xzMEtQVWw5SmhFLVFSZ05TMXhmTEE?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kahramanmaraş'ta salçalık biber hasadı başladı Maraş'ın kırmızı altınında hasat başlandı, etli ve aromalı yapısıyla dikkat çekiyor",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-08-26",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVTRTbHBxYk9Td1V0ekVNWkNRVGlycHFsenJWZ2YzSjZMSU1HMFhKMXp1ZTk3TnU2RkFOQ0lfRWNha0RFXzNIX0pWZXNVWnlVSHVCOEItNF9BbXBRSWRtSVg3RlBkWS1JRDlWUF9iU1FmbTV0MW9NQ3BUTTc2WTBMcWx5c2h5ZHF2cVZFT2l4clZqQzNrX3ota0l0MkNZYjhRR3NpeTdva1UxaWh4bFpBQkJPQUdnTmhPelBHQXpTaHVXZ1ZDck5ZdUJ2aFRadjlIbnhRb3VOYmQ3Ui1lc21zY3BURk5LSXpyWUtkTVB3?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa'da 90 yaşındaki anne oğlunun biber tarlasında nöbette",
+   "text": "",
+   "outlet": "Bursa Hayat Gazetesi",
+   "date": "2026-10-12",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYjY2VVBubGoyS0FOVnNORVFkaFoyRjZWV2tlYi14STBSckJMb3NNYUZ1b3dRbTZuUG9VZk4wWWR5bWR5MklXTHJsMzRORDlVcFF1ODZRUnY2U092OGxZeTlMR2xYVkZRdXNUZjE1Z1lDbml5YVBmUzBJalVtQk5DLWpsMGcxckJOR3poRUVuUU9YRXZUR0E0MHByaGlJdHFDUnZheg?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Üretici zarar edince tarım zehrine mecbur kaldı",
+   "text": "",
+   "outlet": "BirGün Gazetesi",
+   "date": "2026-07-06",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTjdyekxDSGJBZ09iQXl1akZiakI0aUV3a1Q0b0hqQ2tUdm0wQmJJX3JkZ2lMLWR4YWJGdWlTbTNwTHZxRlVPSUctempadTFPRmpOaHVxQjNKYVZMOU9HZVpqTkRVbUpJM0IyLTNYS2pvaVhDemU2MWd0aDBVYWFna2dMbklQenpqWms0?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Soğandaki fiyat artışına karşı gümrük vergisi indirildi; ceviz, makarna ve kurutulmuş biber ithalatında maliyet arttı",
+   "text": "",
+   "outlet": "T24",
+   "date": "2026-07-14",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWEF2NVd6Q25XczRRLXdXMHpnUnhvdjJMT1pKbm9wR3BCT0VhV1Y4UVl6UnY0YlpRMjhXQWVfa21rbURtdk5UbmplcUNBcGdOOU11TkNrZS1kNlgxRWdiS1M2RE9WcVBmT0VUc0Exd0Nha3EtclJrMWdacmtUc1ViSDV2TzFxal9HVThRclVhU2JBa0xZUk1ibzhzZU5MWFNxVEVQdUJFTVVQaFZZX1VlU2hYMXJvN21NcXYwcDdRX2lGQkRaV2lSZThaNXhNZU5uZERyX3JEaXpXNEhzcHRQTThKb20?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Maraş Biberinde Hasat Başladı!",
+   "text": "",
+   "outlet": "Aksu TV Haber",
+   "date": "2026-09-26",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VbklPdG9vTkZ3dnlvNWUwS2tlVVVzck45TTdiTVN6dC1qQXcydVdic2dENG4yeExoOXVLUmhfTnY3MEg2b2RJODZfVVlzR3ZEcTllTERJY25jX1JEbGpLa09uSmhGU1lz?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Salihli'de kapya biberde hasat zamanı",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-09-02",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLTROb3RuU08yanZlSE5OOWVEQUhZQ2p4LXpwZV9ocDZJRU0wTnBlRzR2UWVGV0xfMGNMa25IYjNkbUVUZWlBcWFiTTh3dk5yS1lROWVGXy1wN2hrX2RPeXRVWi1UX2ZnNERrQ2toa2FhcHVDYXBHemwwSTVfRDNqM29zbnp1Q2d0bWdHeFhTTHB3eWZKUGZnMkZIYjhoSkNzTlE?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'de hasat bereketi! Hünnap, biber ve ayçiçeği mesaisi",
+   "text": "",
+   "outlet": "A Haber",
+   "date": "2026-10-11",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMDh6ajNXaUFia1RSZGFZZElQeFd2SU5jcFR1M2pidjAwN25SQnRxaV8xS2FtWDN3LTFsTXNSR19HRmlMM0tMZlN2NDNOeWxGV3lncTBab2RpbTJCcUVuOWlINDkwVG1mQi0xLXVnVjNWc3Atb3J3M01tUDlQQndRSlJKbGdmRU9maVdhZGpYTjR3czExUTc5RlU1cksyc2xvdGc?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa’da 90 yaşındaki annenin sözleri duygulandırdı: “Emeğim helal olsun”",
+   "text": "",
+   "outlet": "bursa tv",
+   "date": "2026-10-12",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSnJSakVxV2oycWZhbkRuSGt1OGx5VDhjaUtuendQb0FHSkFMRDAwZXU0U1RQZ0gwTzRZRU1SRDVaNzJRdzRPcnZjbVVFYUxFRmxIMXNKRHd3cEdLeGhRdVBYOElRM295YmZ6T2NGVUFtNHp1amsyWlZWYTNyMW9wLUlla3FjLXR3ZXlTLVpGNGRnSGU5QUdWcEE4azA?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bafra Haberleri - Bafra Ovası'nda kapya biber hasadı: Üretim alanı arttı, ürün azaldı - Samsun Haberleri",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-08-28",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZGRDYTlWZUNiUHUyUFlhWWF6dzNtV0ZCWmc4YkhTYjl2QzJ0bmVGcndOSkhqMHRUYVJSUGRMa1lfZVFsVHJ3YndON1U3LV9WUEtKUXgwUVRqS2o3UGF5dVhic1MxSTRuT1ZjWWlHb3I2cURpN2VZbWRmVGdKbndLQ1ZlX2ZURHhUcDJHVEZ0Y2dGbnBrSmtLMXBLdjcxTlNjX3prbllLZmdxTTV2VkN3?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Edirne’nin meşhur Karaağaç acı biberinde, oyun havalarıyla hasat",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-07-28",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWGMyRTRfdFR5MlFnZ1UwSFRQSDdfclh5ZGE4YkRZZFo1bGYyMmFqdGdIX0tmeXNlbjJWM1ZIVTZzQ2EwdjZXRll6VHN1cUpqMnZpcUFxNGd0bS1HRmtNRThTSXRfZUZxQ1VNUEgzdlc2X3pVMjFsS0RmejctWmJVSGxkdlZyYThJcWVZcWZlZ3NhNTBkclJjdmpzaEI1dw?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aydın'da korku dolu anlar! Kılıçla kendisine ve ailesine zarar verdi, biber gazıyla etkisiz hale getirildi",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-05-19",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVDZySi1iWHlQWHZOcHJQM2FsTHo0WEQxSEQ2SE5VT1dYb21Remc1cE1INXpDYWZ3elhTRmtodjF1Z3J3TXpFZTVsck5kR19lSXFKWTF2ZzhwSFpFQ0FkUUItX2pQd2VtbkFCTHRnMGwxWmVlUGVpYjZLcklXVzhOd1BFQ2h0OWRGZGpwZktSYjNRVUluZkN2Rk1rN3Z3TnllWnQ2aUZRSXgzeU0yTG52LXRUOFZpTC1xemQzSzRmRWNER2hOWFA0OUVQT0t3TjY4ajktMEdlRUNkSkN3ZmJ3bg?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İşçi Partisi Genel Başkanı'na İşçi Bayramı'nda biber gazı",
+   "text": "",
+   "outlet": "Sözcü Gazetesi",
+   "date": "2026-05-01",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaExLVlJwWDdYTHBmcGJvazBnejRfN1hJNlhzaDJYck9NN2Z1b0F0Y09hZURDT1lvTmpEYnJXT1ZvOTVUd1JmejQxbmo1aUotczJLT0ZEczE0akNsbDVYSGNWblpaY21TVEZGZzNURXJ2Q1V1WGxTRHZ6Wkk5RUIwa0JWTDhlLWJxb2pHbnJEWjEtbnhv0gGaAUFVX3lxTE9oZERzcm8yOXFCaVYxU1hTWU5ncHBVYWxkTTMyM29JSjFGREhIYVU3U25qcUp6VTBTU0t4YlFITzYwZnExRWVzczhvNVhfbk5mWTBiaUZlSUpCV1U4bmktdThSRkFXb3c5SlR0OUJwVnFDTzRzU1NkS28yU1E5d2c1cnNiUVlfQzJGYW9KdlVyZnpQNmpOUFlwTWc?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El pimiento almeriense busca respuestas ante una de sus campañas más complicadas",
+   "text": "",
+   "outlet": "La Voz de Almería",
+   "date": "2026-12-11",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM2kwOEhNeGN2U0tfbFEwU1lRcko4ajEtNEQ2Zmsta2NmT1lKaC14VF9lRjN4djk3Ni1RMnN5WFFWSlRQSFF2RlRYeERmTnpmMWd6dEJOb1J5MDJFMVdpdVY2U0g3VnNCbW44N0pHZ3ZJcmt4ZFdFTWZBcm5uVF82WnYySGluVHdyVlhmUHdUTDB0YmtyOWVPOG9ZRGd2RWlOeXdQcTJqNC1kcFROaUprNl90MFQ3MFE?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El campo de Almería, “desesperado” por la plaga del Thrips parvispinus que azota los cultivos de pimiento: piden que se autoricen insecticidas más potentes",
+   "text": "",
+   "outlet": "Infobae",
+   "date": "2026-11-26",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOajdlclhoaGswSkljUEtFX1hRV3RzdmFqN2NIM0M2a3BWajNTdTlRY0tOUWRmbFpfRFAyaG44dEF2UDdxZU5wNm13UUNpR2tDNWJUTldNNVQwM0tvam9fTEhxcGlHYmVROTdReTRGY3RKV2VjZy0yYWprSVVBcDZ5dXVSOURKU3dQQ0VCUHJveWI3Nm9EWVVMNkRlNEt3dEJuaXE4QTJsSVRNS01oeGRLNFdGN3B5b3BPcnJ5QlRRdU80LV92RVE1VzE0Y2R0MVoyR0NyMDFfVTFwR1A5SFZLdVZSNVhfNjM2R3I2TlB6Q0NCRDFrY0hCcTdMcE1aM1ZVdm1tZmlEU0NkQ25GY3dxN2RTMXVIWmUzRmxZeFBab9IBugJBVV95cUxPMldydE9UTHFNaV9qRDVYNUhaZXk3SjEzdUtjOWRnQ09POTVLVkQ0N3NGaXdha183OTdPYzJtbDhwRXVPMGhYTTVYNUVXdUhFdjRLNlVFVU9yWXVmby1tTU0tWEhzZzRBM003UWNaNDNkZzU1dElCRTNMOEctTDUycnlLYXZqNXU0YjJCRUl5aG9zR2lueDZGSHFrTkEtazdTLWpnOVlHZFJOR0JTT1h6YzI3dDc3S2l2MUZjNjk4cDZUWVN4YjR5bm5lREFuZW1VYmVYdml1dGxDTGxHWUZtWHBrZzRJSFQ5amlvUWl6SGlCTTBLN24zMzBiNGM4eGZOVlFMZTkzTnhTcXUxb0F0MGZTZUM2N3ZKdmtZMW5INmE3bWM5MW9wRmgyR1d0M1R4endfYmdfRGxoUQ?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La plaga que amenaza al pimiento de Almería: los agricultores alertan de que afecta al 100 % de los cultivos",
+   "text": "",
+   "outlet": "El Debate",
+   "date": "2026-10-16",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVV9tdWZTMjFmZVdjaVJ3dUpzcThKVmVVMjYzUEVuQzRuVXZlSHc4cDJ6bGF3LTJWUnl2OWViTS1wUXNraTl6SzhoMXBjSnNIandFTHh0QlJ3WDJ2NXVFUFdkV0d6MTBSaWRoLWxpU3dBZ1p1cmZVRFhMREYxZ0REVFhqa3BlZkdzLU5oMHRNbTRmTVh2OTl6UnlxU0hyZE1qb0NUUnItc21vUkRkZlZKTGxIbWhyUWJ3VE5kS1poWURVOVl3ODBpMEszWXBkcjTSAdQBQVVfeXFMTVdTMi1UMFR1cng0NHRydGk2aWxJYVlvQzRmMFkydU9PanRXZHFqa1dUSV91aUQ2dWd2MS1vSk5ya0lKSURDanRRZEM4YWEwZ0pxZEFGZUw0S2Z5WkI2aHJuVzRTNFBUbWlYWTBlWTJibk9WOHBjUHhXb21wX3U2cXJLVHBzQXhkbGRwZEhCZ29jX0stYnR5TVljYkw1Nk5NemNtX3dseW9fMlk1ZjlxTmpLakZhbVRCMHF2OEpPRXp1UmFzYUFLLWdSeXhrNm5lUHgxaTY?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los agricultores de Almería están al límite por el avance de la plaga del Thrips parvispinus en los cultivos",
+   "text": "",
+   "outlet": "Diario de Sevilla",
+   "date": "2026-11-27",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaU5FbWcydnQ5cXF5Q0ZPV1NLTXgyTi0xcXhKbTZONzZERjhlSlBvZFpWQ0QxamNwb2VqWkRPcExzY0xzQTJKZUJxcDh5d3VoME1zM3lVTDBscFMxdUhDdXpvZ0l3c0tvX2xubEhPc0ltTHZBcXRsSlZXQ2RwazBEajRPWlRVYzlNd1pBYzlLSUVOV1E1WF9jRldFcFIwMGJB?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El \"Thrips parvispinus2 provoca ya el arranque de más de 1.200 hectáreas de pimiento en Almería",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-11-18",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc2lUUFZncUN5THo1bzFIRTlaX2tLaFgyU3FkT0xXYm5EdXV3amVuQW40TmhOWDdkd1NDTDU5MmU2XzVfcWkwTVhVLXBYSnJ1YmlkUjdNRVlFdTQ3amxxeUoyTm9aTWh3S1FxQTlHbUFrT3JvUjBOYklHV2RvLWZsS01qNk1selJodTZjX3luY2JHQlI5UEcxY2xoeG4wdkx6RDFxckdXc1FCVEk1XzRucm1jVUJrM3RrLXF0ODV4alRDZHR0cU9OSlVhdXhNNXZ3ei04ZkdoaG5BNU0?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Adoración Blanque (Asaja Almería): “Afrontamos la campaña de tomate y pimiento con cautela”",
+   "text": "",
+   "outlet": "Valencia Fruits",
+   "date": "2026-09-15",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2Nubm5fZG9yRC15bHgxRHctZFN0SVBYcFU2M1NWYm5YdUcxbktXdHA3UVh3M1FZU1RtYXpNYVNUS1dTWVJfOUtOUGU5UndmQnl3MFdGeVpFRUY2by1DV0xPalpoTzdVZlFTUmlSQUxPS2ZLTUt5X1V3c1ppWHYwSDJZVy1wUDBZRTZVS3gtcjVqOWV3dHM1ckFyakJ4VXFTN1Y2WEF0Q3JpT2FWcnVLeG9KVmQ?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La plaga de Thrips parvispinus deja 360.000 toneladas de pimiento perdidas y 540 millones de euros en Almería",
+   "text": "",
+   "outlet": "Agronews Castilla y León",
+   "date": "2026-11-12",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWHBzV0NENVlfYVN3eXZyNmdmbUM1MWhDd1ViOUthVjZiaVpGN2NrNDFsbzBjZF9LamRTRUJKR1Rtd2NsT09WOUJUWERPWXZ6b3h3cnE0V1JMRHprd3V3Nzd4NWQxcFdtblBFMHU3WF96UkJFWDRiTGJZcUZDaHNibHRJY3JoWURqY2VON1d6UXdjUQ?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La Junta destina 2,9 millones a los agricultores que han perdido todo el pimiento por la plaga del parvispinus en Almería y Granada",
+   "text": "",
+   "outlet": "Agroinformacion",
+   "date": "2026-08-12",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZWIxYkhDWjNpNEVZT1l3RUZ5NzVPY0xSZVdhd2NtZkFmb3gtME01M2pkUUhFTGRoWHk3ZWRIdlIxTmdQUjJRUFRXQml1VEZHNHBGTVlCOUd4aU5QeHpyTWdDTHhlWDZrRUswaUU1cEcwSktqYkhOSDQzU2VWQWhuUDhpV1NPZ1UtN1Q5ZktobXJ2dkpHaFdPVU9WdXVLOWMtSEdYU2tBUExDSi1wcXhqaFFJMGExM181XzEyRUc5Q3RGZ3FBaVk0TEt2ejlDVktmdi10UC1xMFBGTkxQSnptZnA5dm9jczlvNUNuSG5LZVY?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La producción de pimiento najerano podría duplicar o triplicar la cosecha de 2025",
+   "text": "",
+   "outlet": "hortidaily.es",
+   "date": "2026-09-21",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVUY2UjBFUWU2U3JDNERkMFdlMmhCTmlDLWpOdjRLRm9WRGtvWXhnSjI0X1JvWFRJNFczUVFEbUN4Mk5VZXpRVkY3MUJVcjBfMDEtajlGenJWZEpZS1Ixb3VzdkR3dmZvNjdHaURDelNKZDQ1bkdOS3gweFRxZmdNUm95YzF6dF8zOVg3V204NHYtc1NHWmpRNmgxaDFyLUZXSHFMZEY5NThJdEYzR3hwU2pMY0hUWTJhYTV1RHh0Uk56QQ?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La Junta declara una plaga de Thrips parvispinus que obliga a agricultores de Almería a arrancar cultivos",
+   "text": "",
+   "outlet": "Ideal",
+   "date": "2026-04-17",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONmtGLXRWdV9rbTU5TlpwMmRtS3lScGFvZmtWQ0swRVhPVjk4WGZuNU0tdkRxSkJkczFnVlNKeHZhT1AxTzk4VG91dmI4RGZZRjNQUTJ0MklrMXl0bU5tSDBkSXZONGRGWHNrU0h1bW0taWV3eDV3d1otRm5jVkZUM3NRSzdlZWpFckNkTUdmcWd3S2NjaFBFeG8wd3V5YXY5U3EzMVBrVzF3VEpYeDVQek5YcG9lRkJ5dUNzemE3NNIBxAFBVV95cUxNdFphbGNtUlhudk1vMUdNcUpqNy02WXh6WVE0Y1BvNGEtUGJRZ2hkbUk2RjJfLTU3NG1ITW5hdlJGLTE4eDFQcGVZUU9hRlZVZmcyR0s4RkNlUjg2RG4tTUw0QnY2MkJQbWdOQjRiWmc3c0MzWG56T1lWRWRNMXQ5TE05ekhvYWdRM2toektOZ3ZLSEhSblc4d2UtYTBlOHFFWFNHZnRTMDRZUW5VR3JUaGFXTGVNR0hGQUlvVFJiVVFRNmxq?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "recolección: La campaña del pimiento de Lebrija, a pleno rendimiento",
+   "text": "",
+   "outlet": "Canal Sur",
+   "date": "2026-08-23",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTEhjbGhzSG1uMXE5VVc2OVB0XzdhZm1tZE5KNEhETV9aYi1NYVU4Y1QtMXRRdDUwanFqUFN1RVA0czFGdmJubzZYcHpZVzA2bmJoOHBwMzRRa0xmY0h0VjdOUk1XaC1zTW55MU1YdVhRbXJReEo0UXVNMTltY2Y2VXRoSl92cDl3ODZfTGl5UDNNTEJTcEpBQU43TXZnV0I2aTJwQjNhX2xRODY2?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Asaja alerta que el rechazo del insecticida complica frenar la plaga del pimiento",
+   "text": "",
+   "outlet": "Andalucía Información",
+   "date": "2026-10-30",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWU5zR2lkU1ExNmhmVmFFY2Z0X1B5Zi1sTVlTcms2M3VIS191ZlBFUlB4OEIxYnlWanZlUkR5NDhmOUhYM29uU0ZMSjNMMWpOMzh1c0RzaFFJeE5OMjVRZ1RFaDhGb3RIT29OdnBDWXN2bkE3OWl0bWx0Y2Z0V2prbmZWcFYxT3d4emVhNnJKdjNBLWZ3LURHdndIMlExN2ZIWWpISmp3ZG5zR0ZHejF1Q3A0WDZabTRlRzhMQ0tBMUFXd19QNXVvX2xOcmN1c0lXYXEtdjhvWjk1RXRHaFNQZ29pak9SbmlZVGN6U0xR0gHzAUFVX3lxTE0wbEJacmx2SG5qVTlyOWZYQmczdTVqelpGS3lRQmpUMDlSd21Idm15c1JvR3NmdTNUOGNtcnZpY1F5Y1R3endCYzJBQkt0SjVNOUd6ODg2QV9mMzRVQkQwSVBxRDI2QjhPUWxwdk84VkNjcjZFUmxmMzJabzh0dTFmYTFvaUFtUVFhSU1pZFBtV3NpOEVDSFpXd0hTNHlsT1BfSzZTZ1MxRVVWcXZhcE9CQkd2UjUyT2g1WGF5THk2N01hU0JXaDBsOG1CYjNCTlZLR2xNRGFlMm1vc04yWGVoWU9UbUV3TGVkS3hHSUd4blpDMA?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los mayoristas europeos avisan: el pimiento español ha desaparecido de los mercados por la plaga que ya arruinó a los agricultores almerienses",
+   "text": "",
+   "outlet": "El HuffPost",
+   "date": "2026-03-14",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOV3pHM1hDdTNESG52Z0w4Qk1oQ2hhbVZBNnRENDM3SmUtMXpacThuYmtqamI3V25KSlZod1dxem92OG9oZTdENzd5N3RTZ1hLOW96b0RvYTZTTEpRQ2dwODRnQkRndVBBVlVLd0RaWGpZZDFWSGJyUFJqWjVjUTVzTmRMUzRmM2M4MEZlMnU5Y3FMcU9aeDFoSlYwdi1aLW44MXFTdEJOZEhLYWdoVlAtb1RPU0w5cjRRLW5lZ0tFTnhzYUVoM3phb1Q3YWdrZjQtSkdDQXlLUk1sTUhLUjZMS2FQd3RWalB0eXhISERJbDLSAYQCQVVfeXFMTjRGWFRGdllxLWVPbzBGWVdQdFhlQmF3aXBBYXhsRDZKeHprOGxaR3gzS3lPLUYtVEpMTEcxV0M0UFZUTGd4cTVVZ1BzNGgzTGRDUGZWRzRVcUN1S0lkUXk5cHBWZTlwV29Pb25uTFVoNnAyTnVFdm9RYW93ZW9OeURHWGtoX21XN1ZUQnh4UG5KWmE3VHhVOXVoVDVkOExXMTUwaU0wR2ZfR2IwdW4xUUVwenlDTkc1aXdzWWd5cTBYVGliazN1c0xYeHRweHZCWVlNRGQwWk5lNGIzSzZTUTBBLUktZXc3TnJnNGlTLUs3aUZZZmJabmt3NVZyMWZVOFlvRU0?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Ramiro Arnedo impulsa sus variedades de pimiento adaptadas a la cosecha mecánica y renueva su línea de melón",
+   "text": "",
+   "outlet": "COPE",
+   "date": "2026-10-08",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaldEN2hLSkdxczBuNHdDUFJBcWdfZTZmb19sTlEtODlBcmt1M3hsdXJPVFpUbWZyRE12aV9aNGYwdExHazVVWnU4Ykthem44UXF3WktGRFBhYVdiSkRTY0NZTkhjLWZCSVIxdTh3bTV2WWhPQ3M5ZEpHUHFvdlRJaS1yRFZzRGF5cEdHX3N4c2RWNHpzWmo2SmRRa0JRVFhlUi11UWNqU3J0VDQ2dkpSRG9tbEY3anhCZ3hzU240eEI4bFFtaFlBLW5keUNvdkRxNnRralRodklVOU9RWjhDOW50TlpTbUFDLVFKSGQ2NnpRMFIybGxvdEJYbjgyMGhadEoySXBFQURBWXZjMlBvRlpB0gGXAkFVX3lxTE5qUGdGNm93YVlCQU9ubzRQRHJxcG9ONWowMGRjWmRIX0lkbG1SZXRna2FPR1diT2drTXJSNUFnWGw1NV96UWdfbXZWZkdnTVExcVI1bEJ2bmFMcktlcU40QnRtYVg1SXZYY3VrNkVZNHV0RmtKNTJuYy1hcUxYN2lMVFBkNndDOWpaRVhzR3RjcVU3bWRsMVd0MHpuR1lrMXkzZUU0Z2Q2VXd5ZFFSdy1PV2FOU1VwdmZ6UDVNbGMxVHdLaW5OYW9DQ2dPQTNRampISDZvZWtZN25wbS1rQmh6bE42SFRSWVA0aTJjMzBKdFZvMXhIMUVVbHdrOFhrVlJDclV3eUJCdmRjcDQ4TmYwZ2FCcHRldw?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "ASAJA Almería exige ampliar la rebaja fiscal del 10% al campo: los plásticos agrícolas quedan fuera",
+   "text": "",
+   "outlet": "agronewscastillayleon.com",
+   "date": "2026-11-08",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd0VFVTBiYldvLXoyaTdTTmVoSXRVWi10R2EtZnRXMGd4SS1kVUlhZWZuTzJpN2JhYmlic1BrYWNjWkFvbVlwN1M3UkdGOFZIWWV0RTh6bHR1bmJxNEZ5VGVpZ01JN3N4MzhrUVQtcnVmVHVTSUs4QktFdmJpbG9XczhJOVpPRFJNTUtQN0hMdllRRmFLWmpMbm9VdFlnTy1T?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Üretici Koşullarında Biber Yetiştiriciliği",
+   "text": "Dünyada nüfus artışına paralel olarak artan gıda ihtiyacı ile birlikte tarımsal su ihtiyacı da artmaktadır. Kullanılabilir su kaynaklarının sınırlı olduğu bilinen bir gerçektir. Sulama, modern tarımın vazgeçilmez bir parçası olup bitki üretiminde en önemli tarımsal girdilerden birini oluşturmaktadır. Ancak, tarımda uygulanan aşırı su kullanımı karşılaşılan en önemli sorunlardan bir tanesidir. Tarımsal üretimde aşırı su kullanımı taban suyu seviyesini yükselterek tuzluluk, çevre kirliliği vb sorunlara yol açabilmektedir. Buna ilave olarak, bitkinin ihtiyacından fazla suyun tarımda kullanılması, kıt bir kaynak olan iyi kalitedeki suyun israf edilmesi demektir. Bilindiği gibi ülkemizde suyu en fazla kullanan tarım sektörüdür. Bu koşullar altında, tarımsal üretimde sulama suyundan yapılabilecek tasarruf çok önemli olmaktadır. Bu nedenle, üretici koşullarında bir bitki türü için ve belirli bi",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7241426906",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Antalya İlinde Örtü Altı Yetiştiriciliğinde Karşılaşılan Bitki Koruma Sorunları ve Üretici Bilinç Düzeyi",
+   "text": "Bu çalışma, Antalya’nın modern sera alanları bakımından önemli bir konumda olan Serik ilçesinde yürütülmüştür. İlçede örtü altı yetiştiriciliği yapan üreticilerin, üretim sorunları ve bu sorunlara yönelik çözüm üretme sürecindeki bilgi düzeyleri ile ürünlerdeki hastalık ve zararlılarla mücadele yöntemleri incelenmiştir. Araştırma Serik merkez ilçe ve merkez ilçeye bağlı 10 köyde bulunan toplam 100 örtü altı üretici ile yüz yüze yapılan anketlerden elde edilen bilgilere dayanmaktadır. Çalışmada ayrıca, Antalya ilinde örtü altı sebze üretiminde öne çıkan domates, biber, patlıcan ve hıyar ürünlerinde sorun olan hastalık ve zararlılar ile mücadele yöntemleri hakkında bilgiler sunulmuştur. Araştırma bulgularından bazılarına göre, üreticilerin dörtte biri entegre mücadele yöntemlerinden yararlandıklarını belirtirken dörtte üçü ise kimyasal mücadele yaptıklarını ifade etmişlerdir. Diğer yandan ",
+   "outlet": "Gaziosmanpaşa Bilimsel Araştırma Dergisi",
+   "date": "2018",
+   "url": "https://openalex.org/W2902203701",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Avcı Akar, Amblyseius swirskii Athias-Henriot (Swirski ve Amitai 1982)’nin Biber Seralarında Üretici Koşullarında Çiçek tripsi, Frankliniella occidentalis (Pergande) (Thysanoptera: Thripidae)’e Karşı Kullanımı",
+   "text": "Çiçek thripsi, Frankliniella occidentalis (Pergande) (Thysanoptera: Thripidae) seralarda yetiştirilen ürünlerde ekonomik verim kaybına sebep olan en önemli zararlılarından birisidir. Ülkemizde bu zararlıya karşı yaygın biçimde kimyasal mücadele uygulanmaktadır. Anavatanı Akdeniz Havzası ülkelerden ve bazı biyolojik mücadele firmaları tarafından temin edilebilen avcı akar, Amblyseius swirskii Athias-Henriot (Swirski ve Amitai 1982) (Acari: Phytoseiidae)’nin biber seralarında thrips kontrolünde etkili olduğu bilinmektedir. Yürütülen bu çalışmada avcı akarın, thrips üzerindeki etkinliği üretici koşullarında Tarsus / Mersin de don beklenen günlerde ısıtılan serada denenmiştir. Seranın deneme için ayrılan kısmı (300 m2) bitki boyuna ulaşan yükseklikte tül kullanılarak üç bölüme ayrılmıştır. Seranın geri kalan bölümü üreticinin kendi uygulamasına bırakılmış ve bu kısım denemenin ilaçlı kontrol",
+   "outlet": "Uluslararası Tarım ve Yaban Hayatı Bilimleri Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.24180/ijaws.559289",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Adana İli Açık Alan Biber Yetiştiriciliğinde Sorun Olan Arthropoda Şubesine Bağlı Zararlı ve Yararlı Türlerin Saptanması",
+   "text": "Adana ili açık alan biber yetiştiriciliğinde sorun olan Arthropoda şubesine bağlı zararlı türler ile bunların parazitoit ve predatörleri bu çalışmada saptanmaya çalışılmıştır. Çalışma 2017-2018 yıllarında yürütülmüş olup, 8 takıma bağlı 22 familyadan 40 zararlı tür belirlenmiştir. Bu türler içerisinde biberde en yaygın ve yoğun olarak görülen türlerin; Frankliniella occidentalis Pergande, Thrips hawaiiensis Morgan, Myzus persicae Sulzer, Aphis gossypii Glover, Bemisia argentifolii Bellows & Perring, Phenacoccus madeirensis Green ve Nezara viridula L. olduğu belirlenmiştir. Diğer taraftan 8 takıma bağlı 24 familyadan 27 faydalı tür tespit edilmiş, bunlardan en yaygın ve yoğun olarak görülen türler arasında Coccinella septempunctata L. ve Hippodamia (Adonia) variegata Goeze öne çıkmıştır.",
+   "outlet": "Çukurova Üniversitesi Ziraat Fakültesi dergisi/Çukurova tarım ve gıda bilimleri dergisi :/Çukurova tarım ve gıda bilimleri dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.36846/cjafs.2022.76",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Amasya ili biber tarlalarında sorun olan yabancı otlara karşı etkili herbisitlerin ve minimum dozlarının saptanması",
+   "text": "Bu çalışmada biber tarlalarında sorun olan yabancı otlara karşı çıkış öncesi ve çıkış sonrası bazı herbisitlerin biber verimi, biberde fitotoksite ve yabancı otlara olan etkileri ile ilgili araştırmalar yapılmıştır. Bu çalışma Karadeniz bölgesi Amasya İli Eraslan ve Büyük Kızılca köylerinde 2019- 2020 yetiştirme döneminde, iki lokasyonda, Sera Demre biber çeşidi ile yürütülmüştür. Çıkış öncesi, pendimethalin, çıkış sonrası olarak metribuzin ve quazilofop- P- ethyl kullanılmıştır. Çıkış öncesi ve çıkış sonrası herbisitler kullanıldıktan sonraki 7, 14, 28 ve 56. günlerde yabancı ot sayıları ve türleri kaydedilmiştir. Çıkış öncesi herbisitlerin kullanılan farklı dozlarının on bir farklı yabancı ot türüne karşı etkinliklerinin % 21 ile % 100 arasında değiştiği görülmüş, çıkış sonrası herbisitlerin ise on bir farklı yabancı ot türü üzerindeki etkilerinin % 11 ile % 100 arasında değiştiği gözl",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7241701993",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "YAŞ MEYVE VE SEBZE İHRACATI TEDARİK ZİNCİRİNDE ÜRETİCİ-İHRACATÇI İLİŞKİLERİNİN İNCELENMESİ: ANTALYA İLİ ÖRNEĞİ",
+   "text": "Bu araştırmanın temel amacı, Antalyaili yaş meyve ve sebze ihracatı tedarik zincirinde üretici-ihracatçıilişkilerinin incelenmesi ve aktif tedarik zincirinin modellenmesidir. Bu amaçla, Antalya ilinden ihracatıgerçekleştirilen yaş meyve ve sebze sektörünü temsil eden ve ihracatta değer vemiktar olarak en önemli 3 ürün ( domates, biber, portakal ) çalışma kapsamınaalınmıştır. Çalışmanın ana materyalini; Antalya ili Merkez, Serik, Finike veKumluca ilçelerinde yaş meyve ve sebze ihracatı yapan firmalar, firmalara ürüntemininde rol alan aktörler ve üreticiler ile yapılan anketlerden elde edilenbirincil veriler oluşturmuştur. Araştırmada kullanılan birincil veriler 2017yılı Kasım ve 2018 yılı Mart aylarında 30 ihracatçı firma,23 komisyoncu, 2 tüccar ve 52 üretici ile yüzyüze yapılan anketlerden vegörüşmelerden elde edilmiştir. Söz konusu anketler ve görüşmeler nitel verianalizi yöntemlerinden",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2020",
+   "url": "https://openalex.org/W7241356139",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Organik ve konvansiyonel sivri biber üretiminin ekonomik yönden karşılaştırılması",
+   "text": "Bu araştırmada, Bursa İli’nde açıkta sivri biber üretimi ele alınmış organik ve konvansiyonel sivri biber üretiminin ekonomik yönden karşılaştırılması yapılmıştır. Araştırmada tam sayım örnekleme yöntemi kullanılarak mevcut üreticilerden yüz yüze anket yöntemiyle elde edilen veriler analiz edilmiştir. Araştırma sonuçlarında organik ve konvansiyonel sivri biber üretim maliyetleri birbirine yakın çıkmıştır. Organik sivri biber üretiminde ana giderler olan gübre, fide, kira, faiz, işçilik de dahil olmak üzere toplam maliyet 3381,7 TL, konvansiyonel sivri biber üretiminde ise ilaç, gübre, fide, kira, faiz, işçilik de dahil olmak üzere toplam maliyet 3794,7 TL olarak hesaplanmıştır. Bursa İli’nde organik sivri biber üretiminde yıllık verim ortalama olarak dekar başına 1850 kg olarak bulunmuştur. Bu miktar konvansiyonel sivri biber üretiminde ise dekar başına 3150 kg olarak bulunmuştur. Bölged",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2020",
+   "url": "https://openalex.org/W3037684836",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Biber üreticilerinin iyi tarım uygulamaları hakkında farkındalık düzeylerinin belirlenmesi",
+   "text": "Yürütülen bu araştırma ile Şanlıurfa ilindeki biber üreticilerinin bireysel ve işletme özellikleri incelenerek, iyi tarım uygulamalarını (İTU) benimsemede etkili olan faktörler belirlenmeye çalışılmıştır. Araştırmada, Şanlıurfa İl’inde Şanlıurfa biberi üretimi yapan 90 üretici ile yüz yüze anket yapılmak suretiyle elde edilen veriler analiz edilmiştir. Analiz sonuçlarına göre biber üreticisi işletmecilerin önemli bir kısmının ilkokul (%37.78) ve ortaokul (%24.44) mezunu olduğu belirlenmiştir. Biber üretiminde daha çok yabancı işgücünden faydalandıkları belirlenmiştir. Araştırmada, işletme arazisinin %35.39’unda sebze üretimi saptanmıştır. Biber üreticilerin tamamının İTU’nı yapmadıkları belirlenmiş olup %44.45’inin ise İTU’ dan haberdar bile olmadıkları saptanmıştır. Üreticilerin İTU’nı yapmama nedenleri arasında uygulama kriterlerini bilmeme (%25.50) ilk sırada yer almaktadır. İTU ile i",
+   "outlet": "Harran Tarım ve Gıda Bilimleri Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.29050/harranziraat.739545",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kandil Dolma Biber Çeşidinin Modifiye ve Kontrollu Atmosfer Koşullarında Depolanma Olanağı",
+   "text": "Bursa-Orhangaziilçesinde özel üretici bahçesinden temin edilen meyve örnekleri 120Csıcaklık ve %90-95 oransal nemde normal atmosfer (NA), modifiye atmosfer (MA) vekontrollü atmosfer (KA) koşullarında 35 gün depolanmışlardır. Depolamada 0, 14,28 ve 35 gün sonra meyve örneklerinin titre edilebilir asitlik, askorbik asitiçeriği, suda çözünebilir kuru madde, klorofil-a, klorofil-b, toplam klorofilmiktarı ve ağırlık kaybındaki değişimler ve görsel olarak pazarlanabilirlik kalitesiizlenmiştir. Bulgularımıza göre, dolmabiber meyvelerinin TETA değeri depolamanın ilk dönemlerinde artış, daha sonraazalma şeklinde gerçekleşmiştir. Gerek ilk dönemdeki artış gerekse sonrakidönemdeki azalma NA koşullarında MA ve KA koşullarında depolanan ürünlere göredaha fazla olmuştur. Depolama süresince askorbik asit miktarı tüm depolamauygulamalarında belirgin olmuş ancak azalma oranı NA’de daha fazlagerçekleşmişt",
+   "outlet": "Meyve Bilimi",
+   "date": "2018",
+   "url": "https://openalex.org/W2911077206",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Biberde TSWV dayanımının yerli kapya biber çeşitlerine moleküler işaretleyiciler kullanılarak aktarılması",
+   "text": "Ülkemizde yoğun bir şekilde üretimi ve tüketimi yapılan biber tiplerinin başında kapya biberi gelmektedir. Taze tüketimin yanı sıra, sanayi alanında da çok fazla kullanım alanları bulunmaktadır. Son dönemlerde kapya biber üretimini etkileyen faktörlerin başında tomato spotted wilt virüs (TSWV) hastalığı gelmektedir. TSWV hastalığının kimyasal mücadelesi bulunmamasından dolayı, üretimlerde verim kayıplarına sebep olarak, tarımda büyük ekonomik kayıplara neden olmaktadır. TSWV hastalığı ile en etkin mücadele yöntemlerinin başında, bu hastalığa dayanıklı çeşitlerin kullanılması gelmektedir. Bu çalışmada, yerel kapya biber çeşidine (Ata-16) TSWV ye dayanıklı olduğu bilinen ticari olarak satışı yapılan kapya biber çeşidinden (Nr-07), moleküler markör yöntemleri kullanılarak TSWV dayanıklılık geninin aktarılmasını sağlayarak, üretimde hem ekonomik kayıpları en aza indirmek, hem de yerel kapya ",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7132652710",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Büyümeyi teşvik eden bazı bakterilerin sivri biber ( Capsicum annuum var. longum )gelişimi üzerine etkileri",
+   "text": "İnsanlığın var olma temelini oluşturan beslenme ihtiyacı gün geçtikçe artan nüfus neticesinde tarımın önemini net bir şekilde ortaya koymaktadır. Tarım faliyetlerinin bu denli kilit rol oynaması üzerinde yapılan çalışmaların ve tarımsal desteklerin ne kadar önem arz ettiği ortaya çıkmaktadır. Tarımsal üretimde kullanılan kimyasal gübreler verim artışını sağlarken maliyetlerin artmasını ve uzun vadede toprak tuzluluğunun artmasına da neden olmaktadır. Diğer yandan şu an ülkemizde gübreleme bilincinin oluşmaması sonucunda verimli toprak kayıpları, çevre kirliliği veya tam aksi bir durum gübrelemenin yeterli miktarda yapılmaması nedeniyle verimde düşüşler yaşanmaktadır. Çalışmamızda ülkemizde ve dünyada tüketimi ve üretimi doğru orantılı şeklide artan Demre Biberi bitkisine (Capsicum annuum L.) 13 adet kök bakteri (PGPR) ırkı (Bacillus megaterium RC34, Bacillus pumılus RC356, RC16, Bacillus",
+   "outlet": "Eskişehir Osmangazi University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7240721749",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Sera yetiştiriciliğinde sorun olan zararlıların örneklenmesi ve mücadelesinde ışık destekli (LED) renkli yapışkan tuzakların kullanım olanakları",
+   "text": "Bu çalışmada, yeşil ve mor ışık yayan UV diyot (Light Emitting Diodes-LED) ile desteklenmiş Beyaz, Sarı, Mavi renkli ve Şeffaf yapışkan tuzakların önemli sera zararlıları Bemisia tabaci Genn., Frankliniella occidentalis (Pergande) ve Liriomyza trifolii Burgess'yi çekme ve bu zararlılara karşı mücadele kullanım olanaklarının belirlenmesi amaçlanmıştır. Denemeler, Mersin ilinde domates, biber ve patlıcan yetiştirilen üç ayrı serada, 2009 ve 2010 yıllarında yürütülmüştür. Ayrıca, laboratuvar koşullarında da aynı tuzak tipleri ve LED ışıklarla sera çalışmalarını desteklemek amacıyla denemeler yürütülmüştür. Sera koşullarında, domates ve biber bitkilerinde gerçekleştirilen denemelerden elde edilen verilere bağlı olarak, renkli yapışkan tuzaklara yapılan LED desteğinin L. trifolii'yi yakalamada pozitif bir etkisinin olmadığı, B. tabaci için ise Mor LED destekli Sarı yapışkan tuzakların diğer t",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7132704123",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yayla koşullarında örtüaltı yetiştiriciliği yapan işletmelerin maliyet ve karlılığının analizi: Antalya ili Elmalı ilçesi örneği",
+   "text": "Türkiye örtüaltı sektörü son yılarda hızlı bir gelişme göstermiş, alan ve üretim miktarı açısından önemli düzeylere ulaşmıştır. Antalya bölgesi başta olmak üzere, yoğun bir şekilde yapılan örtüaltı yetiştiriciliğinden elde edilen ürünler, Türkiye yaş sebze ve meyve ihracatında oldukça önemlidir. Son yıllarda Türkiye'nin ihracat yaptığı ülkelerdeki talebin şekli değişmekte olup sadece kış aylarında değil yılın on iki ayına uzanan bir talep oluşmuştur. Türkiye oluşan bu talebi karşılamak bakımından örtüaltı üretimini yayla bölgelerine kaydırmak durumundadır. Bu çalışmada Antalya ili Elmalı ilçesi örnekleminde örtüaltı üretim faaliyeti yapan işletmelerinin ekonomik yapısı irdelenerek, yayla örtüaltı üretiminin bölge ekonomik kalkınmasına katkısı araştırmak yayla şartlarında örtüaltı tarımına yatırım yapacak olan işletmelere, yatırımcılara yol gösterici veriler sağlamaktır. Buna göre çalışma",
+   "outlet": "Süleyman Demirel Üniversitesi - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7240572037",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Doğu Akdeniz bölgesinde yetiştirilen biberlerde virüs hastalıklarının saptanması ve Karaisalı biber populasyonunun en yaygın virüse karşı reaksiyonu ile bazı dayanıklılık genlerinin belirlenmesi",
+   "text": "Bu çalışmada, 2014-2017 yılları arasında Adana, Mersin, Hatay, Kahramanmaraş ve Osmaniye illerinde açık alanda yetiştirilen biber çeşitlerinde virüs hastalıklarının saptanması ve karakterizasyonu amacıyla survey çalışmaları yapılmıştır. Toplanan biber örneklerinin, Cucumber mosaic virus (CMV), Tobacco etch virus (TEV), Potato Y virus (PVY), Tomato spotted wilt virus (TSWV), Pepper mild mottle virus (PMMoV), Tobacco mosaic virus (TMV), Tomato mosaic virus (ToMV), Alfalfa mosaic virus (AMV), Pepper veinal mottle virus (PVMV) ve Pepper mottle virus (PepMoV) ile bulaşık olduğu DAS-ELISA ve RT-PCR yöntemleri kullanılarak belirlenmiştir. Belirlenen tekli ve karışık enfeksiyonlar birlikte değerlendirildiğinde; virüs belirtileri açısından şüpheli olarak toplanan örneklerde, Adana ilinde %30,1 ile PVY, Hatay ilinde %28,5 ile PVY ve CMV, Kahramanmaraş ilinde %43,1 ile CMV, Mersin ilinde %23,7 ile ",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7240993285",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Biber meyvelerinde hasat sonrası çürümelere sebep olan bazı fungal hastalık etmenlerine karşı Isothiocyanate bileşiklerinin antifungal etkilerinin belirlenmesi",
+   "text": "Depolanmış ürünlerde sorun olan fungal hastalık etmenleri, hasat sonrası ürünlerde kaliteyi sınırlandıran önemli faktörlerden biridir. Hasat sonrası kurutulmalık biberler mikotoksin üreten fungal patojenler tarafından çok sık enfekte olmaktadırlar. Aspergillus niger, Alternaria alternata ve Fusarium incarnatum, birçok bitkide hasat öncesi ve sonrası dönemlerde hastalıklara neden olan potansiyel mikotoksin üretebilen önemli fungal etmenlerdir. Brassica spp. tarafından üretilen ve geniş antimikrobiyal etkiye sahip olan isothiocyanate (ITC)’lar, glukozinolatların biyolojik olarak aktif bozulma ürünleri ile bağlantılı allelokimyasal bileşiklerdir. Bu çalışmada, farklı kimyasal yapıdaki isothiocyanate bileşiklerden methyl isothiocyanate (MITC), 2-propenyl (Allyl) isothiocyanate (AITC), benzyl isothiocyanate (BITC) ve ethyl isothiocyanate (EITC)’ın Aspergillus niger, Alternaria alternata ve Fu",
+   "outlet": "Harran Tarım ve Gıda Bilimleri Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.29050/harranziraat.1136632",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Hibrit biber (Capsicum annuum L.) ıslahında biyolojik test ve moleküler işaretleyici yardımıyla hat ve aday hibritlerin geliştirilmesi",
+   "text": "ÖZET HİBRİT BİBER (Capsicum annuum L.) ISLAHINDA BİYOLOJİK TEST VE MOLEKÜLER İŞARETLEYİCİ YARDIMIYLA HAT VE ADAY HİBRİTLERİN GELİŞTİRİLMESİ Domates lekeli solgunluk virüsü (Tomato spotted wilt virus=TSWV), biber yetiştiriciliğinde zarar veren önemli virüs hastalıkları arasında yer almaktadır. Kimyasal mücadelesi bulunmayan bu hastalığa karşı en etkili yöntem dayanıklı çeşitlerin geliştirilmesidir. TSWV, biberde Capsicum chinense orijinli tek dominant Tsw geni ile kontrol edilmektedir. Bu tez çalışmasında; biyolojik (klasik) ve moleküler test (markır yardımlı seleksiyon-MAS) yöntemleri uygulanarak TSWV'e dayanıklı (Tsw geni içeren) hat ve aday hibritlerin geliştirilmesi amaçlanmıştır. Çalışma, Batı Akdeniz Tarımsal Araştırma Enstitüsü (BATEM), Sebzecilik ve Süs Bitkileri Bölümü Aşağı Kocayatak araştırma seraları/kompartmanları ve Moleküler Biyoloji Bölümü laboratuarlarında 2012-2017 yılla",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7240956092",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mineral gübre ve bitki gelişmesini teşvik edici bakteri uygulamalarının kapya biber (Capsicum annuum L. cv. Kapya) bitkisinin gelişimi ve verimi üzerine etkileri",
+   "text": "Artan çevre duyarlılığı, tarımsal üretimde kimyasal girdilerin yerini alabilecek biyolojik alternatiflerin araştırılmasını hızlandırmıştır. Bu araştırmanın amacı, mineral gübre NPK (20 kg da-1 N, 8 kg da-1 P ve 8 kg da-1K), iki ticari mikrobiyal gübre ve kombinasyonu (BMusaVita (TM1), BMusaGren (TM2) ve TM1+TM2), azot fikseri, fosfat çözücü ve ACC deaminaze ve indol asetik asit üretici bakterilerden oluşturulan sıvı taşıyıcı easlı bir üçlü bakteri formülasyon (GF4: Pseudomonas fluorescens RC86+ Bacillus subtilis RCS631+ Bacillus megaterium RC33) ve üç adet dörtlü bakteri formülasyonu (F1: Pseudomonas fluorescens RC512 + Bacillus subtilis RC111 + Bacillus megaterium RC491 + Bacillus thuringiensis RC591; F2: P. fluorescens RC512 + Pseudomonas stutzeri RC281 + B. subtilis RC111 + Bacillus licheniformis RC601; F3: P. fluorescens RC512 + B. subtilis RC111 + B. megaterium RC491 + Pantoea agglo",
+   "outlet": "Çanakkale Onsekiz Mart University AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7239913730",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "DOMATES VE BİBER BİTKİLERİNDE GÖRÜLEN TOMATO BROWN RUGOSE FRUİT VİRUS (TOBRFV), TOMATO SPOTTED WİLT VİRUS (TSWV) VE PEPİNO MOSAİC VİRUS (PEPMV) HASTALIK ETMENLERİNE KARŞI MULTİPLEKS PRİMER VE PROB GELİŞTİRİLMESİ",
+   "text": "Domates (Solanum lycopersicum) vebiber (Capsicum annuum), dünyada olduğu gibi ülkemizde de insan gıdasıolarak çok farklı kullanımları olan ve ülke ekonomisine katkı sağlayanvazgeçilmez sebze türleridir. Virüs hastalıkları domates üretimindeki en önemlisorunlardan biridir. Virüslere karşı kullanılan kimyasal savaş yöntemininuygulanamaması ve diğer kontrol yöntemlerinin üretici firma tarafındanbilinmemesi virüs kaynaklı kayıpların artmasına neden olmaktadır. Bu çalışmada,üç önemli bitki virüsünün eş zamanlı tespiti için üç farklı primer-prob çiftinesahip Taqman® prob tabanlı Real-time multiplex PCR yöntemi geliştirilmiştir. Domates ve biberde çok fazla verim kaybına neden olan bu virüsler, TomatoBrown Rugose Fruit Virus (ToBRFV), Tomato Spotted Wilt Virus (TSWV)ve Pepino Mosaic Virus (PepMV)’ dir. Yukarıda bahsedilen üç virüsün kılıfprotein dizileri, Ulusal Biyoteknoloji Bilgi Merkezi'nden",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7241145413",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "The detection of virus diseases of pepper in the east mediterranean region and determination of the reaction of Karaisali pepper population against the most common virus and some resistance genes.",
+   "text": "ve Osmaniye illerinde açık alanda yetiştirilen biber çeşitlerinde virüs hastalıklarının saptanması ve karakterizasyonu amacıyla survey çalışmaları yapılmıştır. Toplanan biber örneklerinin, Cucumber mosaic virus (CMV), Tobacco etch virus (TEV), Potato Y virus (PVY), Tomato spotted wilt virus (TSWV), Pepper mild mottle virus (PMMoV), Tobacco mosaic virus (TMV), Tomato mosaic virus (ToMV), Alfalfa mosaic virus (AMV), Pepper veinal mottle virus (PVMV) ve Pepper mottle virus (PepMoV) ile bulaşık olduğu DAS-ELISA ve RT-PCR yöntemleri kullanılarak belirlenmiştir. Belirlenen tekli ve karışık enfeksiyonlar birlikte değerlendirildiğinde; virüs belirtileri açısından şüpheli olarak toplanan örneklerde, Adana ilinde %30,1 ile PVY, Hatay ilinde %28,5 ile PVY ve CMV, Kahramanmaraş ilinde %43,1 ile CMV, Mersin ilinde %23,7 ile CMV ve Osmaniye ilinde %47,6 ile CMV yaygın olarak bulunmuştur. Karaisalı bib",
+   "outlet": "Çukurova University Institutional Repository",
+   "date": "2017",
+   "url": "https://openalex.org/W7132079997",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Caracterización genética de la resistencia a Meloidogyne incognita de la línea de pimiento P26",
+   "text": "Meloidogyne incognita es uno de los principales patógenos del pimiento. En los últimos años las limitaciones en el uso de desinfectantes químicos han motivado el empleo de alternativas, como las resistencias genéticas. Se conocen tres genes mayores de resistencia frente al nematodo (Me1, Me3 y N). Se han encontrado variedades con resistencia parcial de naturaleza genética desconocida, como el caso de la línea P26 y cuya caracterización genética es el objetivo de este trabajo. Para ello P26 se ha cruzado con una línea susceptible (DLL) obteniéndose la F1, F2, y retrocruces BC1 y BC2, y se ha evaluado su nivel de resistencia frente a M. incognita. Los resultados revelan que se trata de una resistencia monogénica, de tipo cuantitativo con efectos aditivos, y con posibles interacciones con otros genes que modifican su expresión.",
+   "outlet": "Workshop en Investigación Agroalimentaria (WiA)",
+   "date": "2024",
+   "url": "https://doi.org/10.31428/10317/10839",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación de productos bioestimulantes para el control de Phytophthora capsici en Pimiento",
+   "text": "Los bioestimulantes de plantas son productos que \"contienen sustancias y/o microorganismos cuya función cuando se aplican a las plantas o la rizosfera es estimular los procesos naturales para mejorar/beneficiar la absorción de nutrientes, la eficiencia de nutrientes, la tolerancia al estrés abiótico y la calidad del cultivo (EBIC, 2012). Con el objetivo de cumplir con las regulaciones legales de la Unión Europea, una empresa de protección de cultivos facilitó una selección de productos bioestimulantes para determinar su posible fungitoxicidad y eficacia en el control de oomicetos. Estos productos se han preparado comercialmente para el control de las enfermedades causadas por Phytophthora. Los componentes de su formulación están codificados como L01-L13 y los bioestimulantes como A y B. En este estudio, titulado 'Evaluación de productos bioestimulantes para el control de Phytophthora cap",
+   "outlet": "Hispana",
+   "date": "2018",
+   "url": "https://openalex.org/W2943443141",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Etiología, epidemiología y control de las virosis del cultivo de pimiento en Euskadi",
+   "text": "Las enfermedades virales se han convertido en uno de los principales problemas fitosanitarios para los productores de pimiento de Euskadi. En esta Tesis se han realizado varias prospecciones a gran escala para conocer cuáles son los virus que mayores daños generan en estos cultivos. En la prospección de 2014 (DAS-ELISA), tobacco mild green mosaic virus (TMGMV) y potato virus Y (PVY) resultaron los más importantes. PVY resultó más importante en cultivo al aire libre (27,3%) que en condiciones de invernadero (12,3%). Por el contrario, los virus pertenecientes al género Tobamovirus y tomato spotted wilt virus (TSWV) prevalecieron en condiciones de invernadero (28,9% y 5,2%). Todos los aislados de PMMoV detectados se clasificaron como patotipo P1.2. En la prospección de 2019 (Hibridación molecular, HM), se analizaron 21 virus y 2 viroides. Fueron detectados 10 virus pero no se detectaron vir",
+   "outlet": "Communities in ADDI (University of the Basque Country)",
+   "date": "2024",
+   "url": "https://openalex.org/W7110500632",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Balance de agua y nitrógeno en un cultivo de pimiento grueso en el Campo de Cartagena",
+   "text": "Se diseñó un experimento consistente en la construcción de 8 lisímetros de drenaje bajo invernadero en Torre‐Pacheco. En los años 2003, 2004, 2005 y 2006 se ensayaron en dicho invernadero tres técnicas de cultivo diferentes (T‐E:ecológico, T‐I:integrado y T‐C:convencional) en pimiento grueso, que han permitido, contando con la información obtenida durante cuatro años sobre abonado nitrogenado y riego, evaluar las pérdidas de nitratos en el agua de drenaje. Los resultados permiten comprobar como es la relación entre el nitrógeno aportado y el lixiviado para los sistemas de cultivo estudiados, corroborando como una mayor cantidad de abonado se corresponde con una lixiviación de nitrógeno mayor, para las mismas dosis de riego; pero sin perder de vista que en las parcelas testigo, sin aportación de nitrógeno mineral, se han medido considerables lixiviaciones de nitratos, aunque menores que e",
+   "outlet": "Workshop en Investigación Agroalimentaria (WiA)",
+   "date": "2024",
+   "url": "https://doi.org/10.31428/10317/10853",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Ensayo de vermicompost en sustrato de fibra de coco con cultivo de pimiento (Capsicum annum)”tipo lamuyo”",
+   "text": "En la agricultura intensiva almeriense se están produciendo una serie de problemas como es la degradación del suelo, la pérdida de materia orgánica, los residuos agrícolas generados por la agricultura intensiva y el cambio hacia una agricultura ecológica. Debido a todos los problemas mencionados se han buscado soluciones como es el uso del estiércol, el cual no es muy recomendable por su mala calidad como enmienda orgánica causada generalmente por su pH ligeramente alcalino y una conductividad eléctrica elevada. Por lo tanto, se buscan nuevas enmiendas orgánicas que satisfagan todos estos problemas y obtenga un efecto positivo en la morfología y en la producción en la planta de pimiento, como es el uso del vermicompost como enmienda orgánica. Los resultados obtenidos del vermicompost en el ensayo en invernadero con cultivo de pimiento \"tipo lamuyo\" en sustrato de fibra de coco, tras eval",
+   "outlet": "Repositorio Institucional de la Universidad de Almería",
+   "date": "2020",
+   "url": "https://openalex.org/W3160695005",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Caracterización de aislados del virus del bronceado del tomate (TSWV) que superan las resistencias de los genes Sw-5 en tomate y Tsw en pimiento. Identificación de una fuente de tolerancia en pimiento",
+   "text": "[EN] Tomato spotted wilt virus is one of the most widespread and economically important viruses worldwide. It infects a large number of plant species, being the tomato and pepper the most affected. TSWV is transmitted from one plant to another by various species of thrips in a circulative and propagative manner, being Flankliniella occidentalis the main vector. The best strategy for disease control in tomato and pepper has been breeding resistant cultivars, but only tomato with the gene Sw-5 and pepper with gene Tsw have been effective against a wide spectrum of TSWV isolates, but resistance-breaking isolates often arise. To obtain a more effective and durable control is necessary: A) the genetic and biological characterization of conventional and resistance-breaking isolates of TSWV; B) the understanding the evolutionary and epidemiological factors involved in the emergence and dispersi",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2015",
+   "url": "https://doi.org/10.4995/thesis/10251/51460",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estudio comparativo de la evolución de los parámetros de calidad en pimiento verde almacenado a dos condiciones de temperatura",
+   "text": "El pimiento (Capsicum annuum L.) es susceptible a desarrollar daños por frío (DPF) a temperaturas inferiores a 7 ºC. El objetivo del estudio es evaluar la evolución de los parámetros de calidad del pimiento verde, tipo ‘Lamuyo’, bajo dos regímenes de temperatura (2 y 7 ºC). Los resultados obtenidos mostraron una mayor pérdida de peso en los pimientos almacenados a 7 ºC. Por otro lado, los pimientos conservados a 2 ºC presentaron valores superiores de firmeza, sólidos solubles totales y acidez total en comparación con los pimientos almacenados a 7 ºC. Por último, los pimientos conservados en frío presentaron una incidencia elevada de DPF. En conclusión, los parámetros evaluados han mostrado que los pimientos almacenados a 2 ºC presentan una mayor calidad durante la conservación postcosecha. Sin embargo, dichos pimientos presentaron la mayor incidencia de DPF, derivando en la búsqueda de n",
+   "outlet": "Congreso Ibérico y Congreso Iberoamericano de Ciencias y Técnicas del Frío (CYTEF)",
+   "date": "2023",
+   "url": "https://doi.org/10.31428/10317/11539",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Ecología y cambio cultural en una comunidad del oeste español: Tensiones en torno a los cultivos del tabaco y el pimiento en Jaraíz de la Vera",
+   "text": "El agua y la tierra constituyen el sustrato material esencial, la infraestructura ecológica, que hace posible el desarrollo de una sociedad próspera basada originalmente en la agricultura de huerta y de regadío en Jaraíz, un municipio de la comarca de La Vera en el norte de la provincia de Cáceres (España). La construcción del pantano de Rosarito en el río Tiétar, y la puesta en marcha de su infraestructura de canales, hace viable el incremento de los cultivos de tabaco y de pimiento en las denominadas “vegas”, modificando radicalmente el modo de vida de Jaraíz y sus habitantes. Ello ha generado toda una cultura basada en estos dos productos que, aunque conviven en un mismo espacio ecológico, generan importantes diferencias ideológicas, culturales y simbólicas. El cultivo del pimiento es una actividad tradicional con una cultura propia y diferenciada, resultado de una evolución agro-cult",
+   "outlet": "Institutional Repository University of Extremadura (University of Extremadura)",
+   "date": "2016",
+   "url": "https://openalex.org/W2404929231",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "El efecto biofumigante de especies de la familia Brassicaceae en hongos fitopatógenos",
+   "text": "La intensificación de la actividad agrícola ha favorecido, por una parte, la pérdida de materia orgánica relacionada directamente con la fertilidad natural de los suelos, y por otra parte, la proliferación de organismos patógenos causantes de enfermedades en los cultivos. La prohibición actual de numerosos agroquímicos ha desencadenado la búsqueda de técnicas viables y sostenibles para el control de hongos fitopatógenos, responsables de cuantiosas pérdidas de producción de cultivos. En esta memoria de tesis se estudió el efecto de las técnicas de biofumigación, biosolarización y solarización en el control de las especies fúngicas P. nicotianae y F. oxysporum, causantes de las enfermedades de la tristeza del pimiento y fusariosis vascular del tabaco en la Comunidad Autónoma de Extremadura. Esta memoria se divide en dos bloques: - En el primero se describen los ensayos realizados en condic",
+   "outlet": "Deposito de Investigacion Universidad de Sevilla (University of Seville)",
+   "date": "2019",
+   "url": "https://openalex.org/W2974615665",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Caracterització de la tercera generació d'autofecundació d'una població MAGIC en pimentó (Capsicum spp.)",
+   "text": "[ES] El pimiento, chile o ají, es uno de los cultivos hortícolas más importantes en el mundo. Sin embargo, las variedades más cultivadas nacionalmente son híbridos F1 de tipos varietales comerciales, lo que está favoreciendo la pérdida de variabilidad o erosión genética. Las poblaciones multiparentales MAGIC son un tipo de población experimental que permite obtener una amplia base genética a partir de la combinación de más de dos parentales. Las líneas recombinantes inmortales derivadas de este tipo de poblaciones tienen una gran utilidad desde el punto de vista de los estudios de asociación genética (GWAS) para encontrar QTLs responsables de caracteres de interés. En este trabajo, se caracterizó fenotípicamente una población MAGIC de pimiento en su tercera generación de autofecundación (S3) para caracteres de interés, mediante descriptores desarrollados por el IPGRI. Se analizó la diver",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2023",
+   "url": "https://openalex.org/W7139263478",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Molecular identification of nematode resistance in pepper",
+   "text": "[SPA] La importancia de estudiar el comportamiento de las resistencias a nematodos del pimiento (Capsicum annuum) en el Campo de Cartagena es cada vez mayor dada la dificultad de control de este patógeno del suelo que produce pérdidas de producción, siendo cada vez más restrictivo la aplicación de productos fitosanitarios. La obtención de variedades portadoras de genes de resistencia al patógeno es uno de los objetivos actuales del programa de mejora de pimiento cultivado en intensivo del Instituto Murciano de Investigación y Desarrollo Agrario y Medioambiental (IMIDA). El presente trabajo consiste en seleccionar aquellos marcadores moleculares más efectivos para la identificación de los genes Me1 y Me7, que son responsables de la tolerancia frente a Meloidogyne incognita. Para realizar el estudio del genotipo de las resistencias se han seleccionado cuatro variedades comerciales con valo",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2024",
+   "url": "https://openalex.org/W7112266451",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Resistencia inducida por Bencilaminopurina en judía frente a Phytophthora capsici: Enzimas defensivas",
+   "text": "[Resumen]: La judía (Phaseolus vulgaris L.) es una legumbre con unas amplias cualidades nutricionales, la principal fuente de proteínas vegetales y una planta de gran interés económico; por ello su cultivo se ha extendido por todo el mundo. La judía se ve expuesta a fitopatógenos que le causan múltiples enfermedades. Uno de estos fitopatógenos es Phytophthora capsici, que fue detectado por primera vez en una plantación de pimiento y ahora se sabe que afecta a más especies causando daños en los cultivos y grandes pérdidas económicas. En este trabajo se compara la actividad de tres enzimas defensivas (peroxidasa, quitinasa y glucanasa) entre diferentes tratamientos para comprobar si están implicadas en la resistencia frente al citado patógeno inducida por la aplicación exógena de Bencilaminopurina (BAP) sobre las hojas de judía. La BAP es una hormona vegetal involucrada en varios procesos ",
+   "outlet": "RUC (Universidade Da Coruña)",
+   "date": "2020",
+   "url": "https://openalex.org/W3035011237",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Adaptive frequency median filter for the salt and pepper denoising problem",
+   "text": "In this article, the authors propose an adaptive frequency median filter (AFMF) to remove the salt and pepper noise. AFMF uses the same adaptive condition of adaptive median filter (AMF). However, AFMF employs frequency median to restore grey values of the corrupted pixels instead of the median of AMF. The frequency median can exclude noisy pixels from evaluating a grey value of the centre pixel of the considered window, and it focuses on the uniqueness of grey values. Hence, the frequency median produces a grey value closer to the original grey value than the one by the median of AMF. Therefore, AFMF outperforms AMF. In experiments, the authors tested the proposed method on a variety of natural images of the MATLAB library, as well as the TESTIMAGES data set. Additionally, they also compared the denoising results of AFMF to the ones of other state‐of‐the‐art denoising methods. The resul",
+   "outlet": "IET Image Processing",
+   "date": "2020",
+   "url": "https://doi.org/10.1049/iet-ipr.2019.0398",
+   "countries": [
+    "TR",
+    "VN"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Sweet pepper and nitrogen supply in greenhouse production: Critical nitrogen curve, agronomic responses and risk of nitrogen loss",
+   "text": "",
+   "outlet": "European Journal of Agronomy",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.eja.2020.126046",
+   "countries": [
+    "CR",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A Comprehensive Review of Pesticide Residues in Peppers",
+   "text": "Pesticides are chemicals that are used to control pests such as insects, fungi, and weeds. Pesticide residues can remain on crops after application. Peppers are popular and versatile foods that are valued for their flavor, nutrition, and medicinal properties. The consumption of raw or fresh peppers (bell and chili) can have important health benefits due to their high levels of vitamins, minerals, and antioxidants. Therefore, it is crucial to consider factors such as pesticide use and preparation methods to fully realize these benefits. Ensuring that the levels of pesticide residues in peppers are not harmful to human health requires rigorous and continuous monitoring. Several analytical methods, such as gas chromatography (GC), liquid chromatography (LC), mass spectrometry (MS), infrared spectroscopy (IR), ultraviolet-visible spectroscopy (UV-Vis), and nuclear magnetic resonance spectros",
+   "outlet": "Foods",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/foods12050970",
+   "countries": [
+    "EG",
+    "KR",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Pepper and Eggplant Genetic Resources",
+   "text": "",
+   "outlet": "Compendium of plant genomes",
+   "date": "2021",
+   "url": "https://doi.org/10.1007/978-3-030-30343-3_6",
+   "countries": [
+    "AR",
+    "ES",
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Extension of Storage Life and Delay of Quality Losses in Capia Pepper by Modified Atmosphere Packaging Impregnated with Thyme Oil",
+   "text": "The effect of Modified Atmosphere Packaging (MAP) impregnated with thyme oil (TO) on the quality and bioactive compounds of capia pepper cv. AG48 F1 during storage was investigated. For this purpose, harvested peppers were divided into 3 groups. The first group (MAP+TO) sample were placed in MAP impregnated with TO, second group (MAP) were placed only in MAP and the last group (Control-C) peppers packaged in plastic boxes. All peppers were stored at 8±1°C and 90±5% relative humidity for 40 days. For shelf-life studies, peppers were stored at 20°C and 60±5% relative humidity for 2 days after cold storage. Modified Atmosphere Packaging treatments showed significantly better results than the C group for the quality parameters. The MAP+TO was the most effective treatment, especially in reducing the weight loss, preserving the firmness and acidity loss, and slowing down the respiration rate. ",
+   "outlet": "Horticultural Studies",
+   "date": "2025",
+   "url": "https://doi.org/10.16882/hortis.1845203",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Repeated loss of the ability of a wild pepper disease resistance gene to function at high temperatures suggests that thermoresistance is a costly trait",
+   "text": "Specificity in plant-pathogen gene-for-gene (GFG) interactions is determined by the recognition of pathogen proteins by the products of plant resistance (R) genes. The evolutionary dynamics of R genes in plant-virus systems is poorly understood. We analyse the evolution of the L resistance locus to tobamoviruses in the wild pepper Capsicum annuum var. glabriusculum (chiltepin), a crop relative undergoing incipient domestication. The frequency, and the genetic and phenotypic diversity, of the L locus was analysed in 41 chiltepin populations under different levels of human management over its distribution range in Mexico. The frequency of resistance was lower in Cultivated than in Wild populations. L-locus genetic diversity showed a strong spatial structure with no isolation-by-distance pattern, suggesting environment-specific selection, possibly associated with infection by the highly vir",
+   "outlet": "New Phytologist",
+   "date": "2023",
+   "url": "https://doi.org/10.1111/nph.19371",
+   "countries": [
+    "ES",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Melatonin effects in enhancing chilling stress tolerance of pepper",
+   "text": "",
+   "outlet": "Scientia Horticulturae",
+   "date": "2021",
+   "url": "https://doi.org/10.1016/j.scienta.2021.110434",
+   "countries": [
+    "PL",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Encapsulation of pepper oleoresin by supercritical fluid extraction of emulsions",
+   "text": "",
+   "outlet": "The Journal of Supercritical Fluids",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.supflu.2016.02.009",
+   "countries": [
+    "BR",
+    "ES",
+    "FR"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of Electrostatic Spraying Equipment in a Greenhouse Pepper Crop",
+   "text": "Greenhouse vegetable production is of great importance in southern Europe. It is a cultivation system characterised by a high planting density and environmental conditions that favour the development of pests and diseases. Although alternatives to chemical pest and disease control have been used over recent years in greenhouse crops, it is still mostly plant protection products that are used to protect crops and prevent crop losses. Hand-held spraying equipment is mainly used to apply plant protection products to this type of crop. This equipment is technologically basic, offering low deposition efficiency in the plant canopy, high losses to the ground, and a high risk of worker exposure. In this context, it is important to utilise technologies that reduce the problems associated with using the conventional hand-held sprayers in greenhouses. This study evaluated the deposition and unifor",
+   "outlet": "Horticulturae",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/horticulturae8060541",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Different Responses of Various Chlorophyll Meters to Increasing Nitrogen Supply in Sweet Pepper",
+   "text": "Intensive vegetable production is commonly associated with excessive nitrogen (N) fertilization and associated environmental problems. Monitoring of crop N status can enhance crop N management. Chlorophyll meters (CMs) could be used to monitor crop N status because leaf chlorophyll (chl) content is strongly related to crop N status. To monitor crop N status, relationships between CM measurements and leaf chl content require evaluation, particularly when excessive N is supplied. The SPAD-502 meter, atLEAF+ sensor, MC-100 Chlorophyll Concentration Meter, and Multiplex sensor were evaluated in sweet pepper with different N supply, throughout the crop, ranging from very deficient to very excessive. CM measurements of all sensors and indices were strongly and positively related to leaf chlorophyll a + b content with curvilinear relationships over the entire range of chl measured (∼0-80 μg cm-",
+   "outlet": "Frontiers in Plant Science",
+   "date": "2018",
+   "url": "https://doi.org/10.3389/fpls.2018.01752",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Physiological changes of pepper accessions in response to salinity and water stress",
+   "text": "New sources of water stress and salinity tolerances are needed for crops grown in marginal lands. Pepper is considered one of the most important crops in the world. Many varieties belong to the genus Capsicum spp., and display wide variability in tolerance/sensitivity terms in response to drought and salinity stress. The objective was to screen seven salt/drought-tolerant pepper accessions to breed new cultivars that could overcome abiotic stresses, or be used as new crops in land with water and salinity stress. Fast and effective physiological traits were measured to achieve the objective. The present study showed wide variability of the seven pepper accessions in response to both stresses. Photosynthesis, stomatal conductance and transpiration reduced mainly under salinity due to stomatal and non-stomatal (Na+ accumulation) constraints and, to a lesser extent, in the accessions grown u",
+   "outlet": "Spanish Journal of Agricultural Research",
+   "date": "2017",
+   "url": "https://doi.org/10.5424/sjar/2017153-11147",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Fresh and fresh-cut fruit vegetables: Peppers",
+   "text": "",
+   "outlet": "Elsevier eBooks",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/b978-0-12-804599-2.00041-7",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Resistance of pepper lines against Meloidogyne incognita",
+   "text": "Root-knot nematodes (Meloidogyne spp. (Nematoda: Meloidogynidae)) are important pests of pepper causing important crop losses. The study was carried out in joint of Biological Control Research Station and Alata Horticultural Research Station from 2010 to 2014. Fifty-seven pepper lines were tested at 25 ± 2.0°C against Meloidogyne incognita (Kofoid & White) Chitwood, populations collected from the pepper fields in Mersin. Results of infection of nematodes were evaluated as gall index 60 days after inoculation. The 27 of the lines were considered resistant with 0-2 gall index and 30 were considered susceptible with 3-5 gall index. The homozygous pepper lines determined to be resistant were tested 3 times using different M. incognita populations. The pepper lines resistant for nematodes were crossed with susceptible lines having high yield and fruit quality characteristics. The nematode res",
+   "outlet": "Turkish Journal of Entomology",
+   "date": "2015",
+   "url": "https://doi.org/10.16970/ted.68513",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Influence of temperature and ultrasound on drying kinetics and antioxidant properties of red pepper",
+   "text": "Red pepper samples (1 m/s) were dried at different temperatures (30, 50, 70 °C) without and with (20.5 kW/m3; 21.7 kHz) ultrasound application. The antioxidant capacity (AC), the total phenolic content (TPC), and the ascorbic acid (AA) content of fresh and dried red pepper samples were used as indicators of the quality of the dried products. Ultrasound application significantly improved the kinetics in every case, influencing not only the effective diffusivity but also the mass transport coefficient thus implying a reduction in energy needs. Drying significantly reduced AC, TPC, and AA, this reduction being significantly smaller at 70 °C due to the shorter drying time. Compared with conventional drying, ultrasound application reduced the loss of antioxidant properties at 50 °C but produced greater degradation at 70 °C, which points toward an optimal drying temperature when using ultrasou",
+   "outlet": "Drying Technology",
+   "date": "2018",
+   "url": "https://doi.org/10.1080/07373937.2018.1473417",
+   "countries": [
+    "ES",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "ES",
+    "EU"
+   ],
+   "voices": [
+    "farmer",
+    "federation",
+    "government",
+    "media"
+   ],
+   "sources": [
+    "S31",
+    "S32",
+    "S33",
+    "S34",
+    "S35",
+    "S37",
+    "S38",
+    "S40",
+    "S42",
+    "S43"
+   ],
+   "tr": {
+    "title": "Almería Seralarında Thrips Parvispinus İstilası ve İlaç Kısıtlamaları",
+    "statement": "İspanya Almería ve Granada'daki sera biber üretimini istila eden Thrips parvispinus zararlısı, bazı bölgelerde ürünlerin %100'ünü etkileyerek seraların sökülmesine ve İspanyol biberinin Avrupa toptan pazarlarından çekilmesine yol açmıştır. Üreticilerin ve üretici birliklerinin (ASAJA) daha etkili kimyasal böcek ilaçlarının onaylanması talebinin reddedilmesi salgının durdurulmasını zorlaştırmaktadır.",
+    "existing": "Endülüs Bölgesel Hükümeti (Junta) üreticilere 2,9 milyon avro yardım bütçesi ayırmış ve seralardaki enfekte bitkiler sökülmüştür.",
+    "shortcoming": "Etkili böcek ilaçlarının kullanımına izin verilmemesi ve mevcut mücadele yöntemlerinin yetersiz kalması zararlının yayılmasını engelleyememiştir.",
+    "doubt": "",
+    "impact": "1.200 hektardan fazla biber serası sökülmüş, 360.000 ton biber kaybı ve 540 milyon avro ekonomik zarar meydana gelmiştir."
+   },
+   "en": {
+    "title": "Thrips Parvispinus Outbreak and Insecticide Restrictions in Almería Greenhouses",
+    "statement": "The invasive pest Thrips parvispinus has infested greenhouse pepper crops in Almería and Granada (Spain), affecting up to 100% of crops in some areas, forcing the uprooting of greenhouses, and causing Spanish peppers to disappear from European wholesale markets. The rejection of growers' and grower associations' (ASAJA) requests to authorize more potent insecticides complicates stopping the pest.",
+    "existing": "The Regional Government of Andalusia (Junta) allocated 2.9 million euros to affected farmers, and infected crops were uprooted.",
+    "shortcoming": "Refusal to authorize effective insecticides and insufficiency of current control methods have failed to halt the spread of the pest.",
+    "doubt": "",
+    "impact": "Over 1,200 hectares of peppers uprooted, 360,000 tonnes of pepper lost, and 540 million euros in economic losses."
+   },
+   "strength": "medium",
+   "id": "c01-P1"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "ES",
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S48",
+    "S55",
+    "S61",
+    "S63",
+    "S70"
+   ],
+   "tr": {
+    "title": "Domates Lekeli Solgunluk Virüsü (TSWV) ve Genetik Direncin Kırılması",
+    "statement": "Biber seralarında ve açık tarlalarda çiçek thripsi (Frankliniella occidentalis) vektörlüğüyle yayılan Domates Lekeli Solgunluk Virüsü (TSWV), biber üretiminde ağır verim ve ekonomik kayıplara yol açmaktadır. Hastalığa karşı doğrudan kimyasal mücadele bulunmamakta ve mevcut dayanıklı çeşitlerde kullanılan tek dominant Tsw direnç genini aşan yeni virüs izolatları ortaya çıkmaktadır.",
+    "existing": "Tsw geni taşıyan dayanıklı çeşitlerin ıslahı ve tripslere karşı Amblyseius swirskii gibi predatör akarlarla biyolojik mücadele.",
+    "shortcoming": "Virüsün Tsw direncini kıran izolatlarının türemesi tohum direncini boşa çıkarmakta; kimyasal mücadelenin olmaması nedeniyle viral bulaşma durdurulamamaktadır.",
+    "doubt": "",
+    "impact": "Geniş çaplı verim ve ekonomik kayıplar."
+   },
+   "en": {
+    "title": "Tomato Spotted Wilt Virus (TSWV) and Breakdown of Genetic Resistance",
+    "statement": "Tomato Spotted Wilt Virus (TSWV), transmitted by western flower thrips (Frankliniella occidentalis) in greenhouse and open-field pepper crops, causes severe yield and economic losses. There is no chemical cure for the virus, and resistance-breaking isolates that overcome the single dominant Tsw resistance gene in commercial pepper cultivars frequently emerge.",
+    "existing": "Breeding pepper cultivars carrying the Tsw resistance gene and biological control of thrips vectors using predatory mites like Amblyseius swirskii.",
+    "shortcoming": "Emergence of resistance-breaking virus strains renders genetic resistance ineffective, and absence of chemical cures leaves growers vulnerable to crop failure.",
+    "doubt": "",
+    "impact": "Widespread yield and economic losses in pepper production."
+   },
+   "strength": "medium",
+   "id": "c01-P2"
+  },
+  {
+   "category": "soil",
+   "machine": false,
+   "region": [
+    "ES",
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S46",
+    "S68",
+    "S78",
+    "S86"
+   ],
+   "tr": {
+    "title": "Aşırı Sulama ve Azotlu Gübreleme Kaynaklı Nitrat Yıkanması ve Tuzluluk",
+    "statement": "Sera biber yetiştiriciliğinde aşırı su ve kimyasal azotlu gübre kullanımı, Campo de Cartagena gibi bölgelerde drenaj sularıyla yoğun nitrat sızıntısına, Akdeniz Bölgesi'nde ise taban suyunun yükselerek toprak tuzlanmasına yol açmaktadır. Mineral azot verilmeyen parsellerde dahi drenaj suyunda belirgin nitrat kayıpları kaydedilmektedir.",
+    "existing": "İntegral ve organik yetiştiricilik modelleri ile klorofil metrelerle (SPAD, atLEAF+) azot seviyesini izleme.",
+    "shortcoming": "Mevcut sulama ve gübreleme pratiklerinde drenajla nitrat kaybı tam olarak önlenememekte, kıt tatlı su kaynakları israf edilmektedir.",
+    "doubt": "",
+    "impact": "Toprak tuzluluğu artışı, drenaj suyu nitrat kirliliği ve tarımsal tatlı su israfı."
+   },
+   "en": {
+    "title": "Nitrate Leaching and Soil Salinization from Over-Irrigation and Excess Nitrogen",
+    "statement": "Excessive irrigation and chemical nitrogen fertilization in greenhouse pepper crops lead to heavy nitrate leaching into drainage water (in Campo de Cartagena) and rising water tables that induce soil salinization (in the Mediterranean). Even in control plots without mineral nitrogen addition, considerable nitrate losses occur through drainage.",
+    "existing": "Integrated and organic cultivation practices and crop nitrogen monitoring via chlorophyll meters (SPAD, atLEAF+).",
+    "shortcoming": "Existing fertigation practices fail to prevent substantial nitrate runoff into drainage water, causing pollution and depleting scarce water resources.",
+    "doubt": "",
+    "impact": "Elevated soil salinity, groundwater nitrate contamination, and waste of scarce high-quality water."
+   },
+   "strength": "medium",
+   "id": "c01-P3"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "ES",
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S65",
+    "S75",
+    "S89"
+   ],
+   "tr": {
+    "title": "Kimyasal Yasakları Altında Kök-Ur Nematodu (Meloidogyne incognita) Tehdidi",
+    "statement": "Mersin ve Campo de Cartagena gibi yoğun biber tarımı yapılan bölgelerde Meloidogyne incognita kök-ur nematodu ciddi üretim kayıplarına neden olmaktadır. Kimyasal toprak dezenfektanları ve bitki koruma ürünlerinin yasal düzenlemelerle giderek daha fazla kısıtlanması veya yasaklanması, üreticilerin nematod kontrolünde elini kolunu bağlamaktadır.",
+    "existing": "Me1, Me3, Me7 ve N direnç genlerini içeren hatların geliştirilmesi.",
+    "shortcoming": "Kimyasal mücadelenin kısıtlanması karşısında piyasadaki çeşitlerin önemli bir kısmının duyarlı kalması ve mevcut genetik direnç kaynaklarının kısmi ya da karmaşık kalıtım göstermesi.",
+    "doubt": "",
+    "impact": "Biber tarlalarında ve seralarda ciddi kök hasarı ve rekolte kayıpları."
+   },
+   "en": {
+    "title": "Root-Knot Nematode (Meloidogyne incognita) Threat Under Chemical Restrictions",
+    "statement": "Root-knot nematode Meloidogyne incognita causes severe yield and production losses in intensive pepper growing regions like Mersin and Campo de Cartagena. Increasing legal restrictions and bans on chemical soil fumigants and phytosanitary products make controlling this soil-borne pest exceptionally difficult.",
+    "existing": "Breeding pepper varieties carrying Me1, Me3, Me7, and N resistance genes.",
+    "shortcoming": "With chemical disinfectants restricted, many commercial varieties remain susceptible, and some genetic resistance sources exhibit only partial or complex additive resistance.",
+    "doubt": "",
+    "impact": "Severe root galling, crop stunting, and yield reductions in intensive pepper fields."
+   },
+   "strength": "medium",
+   "id": "c01-P4"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S14",
+    "S18"
+   ],
+   "tr": {
+    "title": "Hasat İşçilik Maliyetleri ve Tarla ile Manav Arasındaki Fiyat Farkı",
+    "statement": "Türkiye'de biber hasadında ton başına toplama işçiliği maliyetinin 7 bin lirayı bulması ve işçilerin sabah 06.00'da gelip istedikleri saatte işi bırakması hasat takvimini zorlarken, tarlada kilogramı 20 TL olan biberin manav tezgahında 100 TL'ye satılması üreticinin kazancını baskılamaktadır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Ton başına 7.000 TL hasat toplama maliyeti; tarlada 20 TL olan ürünün manavda 100 TL'ye satılması (5 kat fiyat farkı)."
+   },
+   "en": {
+    "title": "Harvest Labor Costs and Disparity Between Farm-Gate and Retail Pepper Prices",
+    "statement": "In Turkish pepper harvest, picking labor costs have reached 7,000 TL per ton and laborers arrive at 06:00 and leave whenever they want, disrupting operational scheduling; simultaneously, pepper sold for 20 TL/kg at the farm gate reaches 100 TL/kg at retail greengrocers, severely compressing grower margins.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Harvest picking cost of 7,000 TL per ton; a 5-fold price spread between farm-gate (20 TL/kg) and retail (100 TL/kg)."
+   },
+   "strength": "medium",
+   "id": "c01-P5"
+  },
+  {
+   "category": "quality_safety",
+   "machine": true,
+   "region": [
+    "EU"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S85"
+   ],
+   "tr": {
+    "title": "Sera Biberinde El Pülverizatörlerinin Yetersizliği ve İşçi Maruziyeti",
+    "statement": "Güney Avrupa sera biber üretiminde yüksek bitki yoğunluğu ve hastalık baskısı nedeniyle bitki koruma ürünleri hâlen çoğunlukla el tipi püskürtme ekipmanlarıyla uygulanmaktadır. Bu ilkel ekipmanlar, bitki kanopisinde düşük tutunma ve birikim etkinliğine, kimyasalın toprağa yüksek oranda damlayarak israf olmasına ve uygulayıcı personelde yüksek pestisit maruziyeti riskine neden olmaktadır.",
+    "existing": "Geleneksel el tipi püskürtme tabancaları ve elektrostatik püskürtme denemeleri.",
+    "shortcoming": "Geleneksel el ekipmanlarının püskürtme homojenliği düşüktür; zemin kayıpları ve işçi sağlık riskleri yüksektir.",
+    "doubt": "",
+    "impact": "Yüksek oranda kimyasal israfı, toprak kirliliği riski ve doğrudan işçi pestisit maruziyeti."
+   },
+   "en": {
+    "title": "Inefficiency of Hand-Held Sprayers and Worker Exposure in Greenhouse Peppers",
+    "statement": "In southern European greenhouse pepper cultivation, high planting density and high pest pressure force growers to rely heavily on hand-held spraying equipment for pesticide applications. This technologically basic equipment results in poor spray deposition within the crop canopy, significant chemical losses to the ground, and high risks of pesticide exposure for operators.",
+    "existing": "Conventional hand-held spraying guns and experimental electrostatic spraying systems.",
+    "shortcoming": "Conventional hand-held sprayers provide uneven canopy coverage, cause heavy chemical runoff onto the soil, and pose serious occupational health hazards.",
+    "doubt": "",
+    "impact": "Substantial chemical waste, soil deposition, and direct operator exposure risk."
+   },
+   "strength": "weak",
+   "id": "c01-P6"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S71"
+   ],
+   "tr": {
+    "title": "Yeşil Biber Depolamasında Soğuk Zararı ile Ağırlık Kaybı Arasındaki Çelişki",
+    "statement": "Lamuyo tipi yeşil biberlerin hasat sonrası depolanmasında 7 °C altındaki sıcaklıklarda üşüme/soğuk zararı (DPF) gelişmektedir. 7 °C'de muhafaza edilen biberlerde yüksek oranda ağırlık kaybı görülürken, meyve sertliği ve asitliğinin korunduğu 2 °C rejiminde ise meyvelerde yoğun soğuk zararı lezyonları ortaya çıkmaktadır.",
+    "existing": "2 °C ve 7 °C sıcaklık rejimlerinde soğuk hava muhafazası.",
+    "shortcoming": "7 °C su ve ağırlık kaybını önleyemezken, 2 °C meyve dokusunda şiddetli soğuk zararı lezyonlarına yol açarak pazarlanabilirliği düşürmektedir.",
+    "doubt": "",
+    "impact": "Depolama süresince pazarlanabilir meyve kalitesinde bozulma ve fire artışı."
+   },
+   "en": {
+    "title": "Trade-off Between Chilling Injury and Weight Loss in Cold Storage of Green Peppers",
+    "statement": "Green peppers (Lamuyo type) are susceptible to chilling injury (DPF) when stored at temperatures below 7 °C. While storage at 7 °C leads to higher fruit weight loss, storing at 2 °C—which better preserves firmness and total acidity—causes high incidence of severe chilling injury lesions.",
+    "existing": "Cold storage under 2 °C or 7 °C temperature regimes.",
+    "shortcoming": "Storage at 7 °C fails to prevent excessive weight loss, whereas storage at 2 °C induces high chilling injury, limiting postharvest marketability.",
+    "doubt": "",
+    "impact": "Loss of postharvest quality and marketable volume."
+   },
+   "strength": "weak",
+   "id": "c01-P7"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "Türkiye'de biber hasadında makineli hasat makinelerinin kullanım oranı ve dekar başına makineleşme maliyet verileri kaynaklarda bulunamadı.",
+  "en": "Adoption rates of mechanical pepper harvesters and per-decare mechanization cost figures in Turkey were not found in the sources."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

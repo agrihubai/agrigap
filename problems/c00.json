@@ -1,0 +1,1070 @@
+{
+ "crop": "c00",
+ "tr": "Domates",
+ "en": "Tomato",
+ "date": "2026-12-16",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’nin Domates Üretimindeki Kayıpları ve Rekabet Gücü",
+   "text": "Türkiye uygun iklim koşulları nedeniyle çok sayıda meyve ve sebzede dünya üretiminde ve ihracatında önemli paya sahiptir. Bu ürünler içerisinde yer alan domates, Türkiye’deki sebze üretiminin %40’ından fazlasını karşılayan, iç tüketimde de yüksek tüketim miktarları nedeniyle önemli olan ve gıda sanayine hammadde sağlayan en önemli üründür. Bu çalışmada, önemli ihraç ürünlerimizden olan domateste üretimin ilk aşamalarındaki kayıplar incelenmiş ve Balassa’nın Açıklanmış Karşılaştırmalı Üstünlükler (AKÜ) endeksi ile domates ve domates salçası için rekabet gücü belirlenmiştir. Türkiye’de incelenen sebzeler içinde en fazla kaybın olduğu ürün domatestir. Domates üretiminde 2000-2019 yılları arasında kayıplar artmış ve üretici fiyatları reel olarak azalmıştır. Türkiye, domateste 3.19 ve domates salçasında 5.49 ile rekabet gücüne sahip olmakla birlikte, incelenen dönemlerde AKÜ’nün azaldığı beli",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2021",
+   "url": "https://doi.org/10.22004/ag.econ.382374",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S1"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Antalya İlinde Örtü Altı Yetiştiriciliğinde Karşılaşılan Bitki Koruma Sorunları ve Üretici Bilinç Düzeyi",
+   "text": "Bu çalışma, Antalya’nın modern sera alanları bakımından önemli bir konumda olan Serik ilçesinde yürütülmüştür. İlçede örtü altı yetiştiriciliği yapan üreticilerin, üretim sorunları ve bu sorunlara yönelik çözüm üretme sürecindeki bilgi düzeyleri ile ürünlerdeki hastalık ve zararlılarla mücadele yöntemleri incelenmiştir. Araştırma Serik merkez ilçe ve merkez ilçeye bağlı 10 köyde bulunan toplam 100 örtü altı üretici ile yüz yüze yapılan anketlerden elde edilen bilgilere dayanmaktadır. Çalışmada ayrıca, Antalya ilinde örtü altı sebze üretiminde öne çıkan domates, biber, patlıcan ve hıyar ürünlerinde sorun olan hastalık ve zararlılar ile mücadele yöntemleri hakkında bilgiler sunulmuştur. Araştırma bulgularından bazılarına göre, üreticilerin dörtte biri entegre mücadele yöntemlerinden yararlandıklarını belirtirken dörtte üçü ise kimyasal mücadele yaptıklarını ifade etmişlerdir. Diğer yandan ",
+   "outlet": "Gaziosmanpaşa Bilimsel Araştırma Dergisi",
+   "date": "2018",
+   "url": "https://openalex.org/W2902203701",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S2"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Domates Üreticilerinin Pazarlama Sorunları: Bir Alan Araştırması",
+   "text": "",
+   "outlet": "Çanakkale Onsekiz Mart University AVESIS",
+   "date": "2026",
+   "url": "https://openalex.org/W7239962771",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S3"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "DOMATES KURUTMADA ÜRETİM BASAMAKLARININ VE MEKANİZASYON TALEPLERİNİN İNCELENMESİ",
+   "text": "Kurutulmuş domates ihracatı, Türkiye’nin kurutulmuş sebze ihracat kalemleri arasında hem miktar hem de satış değeri açısından uzun yıllardır ilk sırada yer almaktadır. Salçalık domates olarak üretilen bu domatesler, dikine boyuna tam ortadan ikiye dilimlenerek yere serilmekte ve çeşitli koruyucu uygulamalarından sonra güneşte kurutulmaktadır. Çoğunlukla Ege Bölgesi’nde yapılan kurutmalık domates üretiminde büyük oranda insan iş gücü kullanılması, kalite ve üretim miktarı açısından çeşitli problemlere yol açmaktadır. Bu doğrultuda sektörün kaliteyi ve verimi artırmak için mekanizasyona dair beklentileri yüksektir. Bu çalışmada Ege Bölgesi’nde bulunan, 47 işletmeye ait 93 adet kurutma alanı ziyaret edilmiştir. Ziyaretler esnasında işletmelere ait, genel işletme, üretim, koruyucu uygulama, kurutma alan, işletme – gider, işçilik bilgileri ve sektörde karşılaşılan sorunları kapsayan birtakım ",
+   "outlet": "Tarım Makinaları Bilimi Dergisi",
+   "date": "2020",
+   "url": "https://openalex.org/W3028251144",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S4"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Muğla İli Örtü Altı Domates Yetiştiriciliğinde Fitopatolojik Uygulamalar ve Üretici Bilincinin Değerlendirilmesi",
+   "text": "Bu çalışmada domates üretiminin yoğun olarak yapıldığı Muğla ili Seydikemer, Fethiye ve Ortaca ilçelerinde örtü altı domates yetiştiriciliği yapan üreticilerin yetiştiricilik deneyimleri, karşılaştıkları fitopatolojik sorunlar, bitki koruma uygulamaları konusunda bilgi düzeylerinin ve tarımsal ilaç kullanımındaki eğilimlerinin belirlenmesi amaçlanmıştır. Bu amaçla, 2019 yılında basit tesadüfi örnekleme yöntemine göre örtü altı domates yetiştiriciliği yapan ve rastgele seçilen 100 üreticiyle birebir görüşülerek, 55 soruluk anket çalışması yürütülmüş ve verilen cevaplar değerlendirilmiştir. Elde edilen sonuçlara göre, üreticilerin %85’inin ilkokul mezunu olduğu, daha çok polietilen (%61) örtülü seraları tercih ettikleri, genellikle 1-2 dekar arasında değişen küçük ölçekli aile işletmelerinde uzun yıllar yetiştiricilik yaptıkları belirlenmiştir. Bu seralarda başta domates (%51) olmak üzere ",
+   "outlet": "Adnan Menderes Üniversitesi Ziraat Fakültesi Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.25308/aduziraat.1021823",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S5"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Domates (Solanum Lycopersicum L.) Yetiştiriciliğinde Üretici ve Çeşit Faktörünün Bitki Besin Maddesi Konsantrasyonu Üzerine Etkisi",
+   "text": "Bitkileringenetik kapasitesi bitki besin maddesi içeriğini, verim ve meyve kalitesinietkilemektedir. Birçok araştırmacı tarafından göz ardı edilen üretici faktörüise, bitki besin maddesinin konsantrasyonlarına bağlı olarak ürün verim vekalitesindeki diğer önemli varyasyon kaynağıdır. Araştırma ile birlikte, çeşitve üretici faktörlerinin yaprak ve meyvede besin maddesi konsantrasyonu üzerineetkilerini karşılaştırmak hedeflenmiştir. Çeşit faktörünün, yaprakta bulunan K,Ca ve Mg konsantrasyonları üzerinde istatistiksel olarak (p<0.05) farkoluşturduğu tespit edilirken, üretici faktörünün ise N, P, K, Ca, Mg, Mn ve Znkonsantrasyonları üzerinde istatistiksel olarak (p<0.05) fark oluşturduğutespit edilmiştir. Meyvede bulunan bitki besin elementlerideğerlendirildiğinde; çeşit faktörünün P ve Ca konsantrasyonları üzerindeistatistiksel olarak (p<0.05) fark oluşturduğu tespit edilirken, üreticifakt",
+   "outlet": "Harran Tarım ve Gıda Bilimleri Dergisi",
+   "date": "2018",
+   "url": "https://openalex.org/W2906313231",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S6"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kurutmalık domates üretiminde teknoloji düzeyinin ve mekanizasyon beklentilerinin belirlenmesi",
+   "text": "Türkiye 11.850.000 ton domates üretimi ile dünyada 4. sırada yer almaktadır. Türkiye'de üretilen domatesler sofralık taze tüketim, sanayide yapılan üretim ve kurutmalık domates üretimi olarak üçe ayrılmaktadır. Kurutmalık domates üretimi fabrikalarda (semi dried) ve kurutma sergilerinde (sun dried) olmak üzere iki alanda yapılmaktadır. Son yıllarda, kurutmalık domates üretiminde kâr marjında azalış olduğundan, sektör maliyetleri düşürmek istemektedir. Türkiye'de kurutulmuş domates üretimi yapan tahmini 90 işletme olduğu düşünülmektedir. Yapılan araştırmalar sonucu 47 işletmeye ait 90 kurutma alanına ulaşılmıştır. Yerinde gözlem ve inceleme çalışmaları ile birlikte kurutulmuş domates üretim süreçleri ve üretim bilgileri belirlenmiştir. Ziyaret edilen işletmelerden %5'inde kısmi mekanizasyon olarak manuel kesme makinesi kullanılırken, %95'inde tamamen insan işgücüne dayalı bıçak kullanılma",
+   "outlet": "Süleyman Demirel Üniversitesi - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7240823204",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S7"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bursa İli Mustafakemalpaşa İlçesi Salçalık Domates Üretimi Yapılan Tarlaların Potansiyel Beslenme Sorunları",
+   "text": "Bu çalışma, Bursa ili Mustafakemalpaşa ilçesinde salçalık domates üretimi yapılan tarım topraklarının verimlilik durumlarını belirlemek amacıyla yürütülmüştür. Bu kapsamda 0–20 cm derinlikten 40 örnek alınmıştır. Örneklerin %50’si hafif tuzlu, %5’i orta tuzlu bulunurken, %83’ü hafif alkali reaksiyon göstermiştir. Örneklerin %27’si kireçsiz, %30’u az kireçli, %43’ü orta kireçli bulunmuştur. Organik madde içerikleri genellikle yetersizdir. Toprakların azot içeriği örneklerin %3’ünde az, %17’sinde fazla seviyede bulunurken fosfor %5’inde az, %62’sinde fazla %8’inde çok fazla seviyede belirlenmiştir. Potasyum bakımından örneklerin %15’i çok az, %12’si fazla düzeyde bulunurken %47’sinde kalsiyum, %80’inde magnezyum fazla olarak belirlenmiştir. Örneklerin %92’sinde demir yüksek, %13’ünde çinko ve %82’sinde mangan az bulunmuştur. Örneklerin bakır içeriklerinin yeter değerden 4,59 ila 35,21 kat ",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7239516989",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S8"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "DOMATES ÜRETİMİ İÇİN MEKANİZASYON UYGULAMALARINDA ENERJİ TÜKETİMİ VE SERA GAZI SALIMLARI",
+   "text": "PROGRAMI NOT: • Kongre Merkezinin Kuralları Gereğince Kongre Alanına Sadece Sunum Yapacak Kişi Alınabilecektir. Refakatçi Veya Dinleyici Olması Durumunda Önceden Dinleyici Ücreti Yatırılması Gerekmektedir. • Oturum Başlamadan Önce Tüm Katılımcıların Sunum Salonunda Bulunmaları Gerekmektedir . Oturum Başladıktan Sonra Kimse Salona Alınmayacaktırkongre Katılım Sertifikaları, Tüm Katılımcıların Sunumları Bitince Verilecektir. • Kayıt İşlemleri Oturum Saati Başlamadan En Az",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2020",
+   "url": "https://openalex.org/W7241198287",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S9"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Üretici Gözünden Biyolojik Mücadele",
+   "text": "Biyolojik mücadele, sürdürülebilir tarım için vazgeçilmez bir unsurdur. Son yıllarda kimyasal mücadelenin beraberinde getirdiği çevre kirliliği, insan sağlığına olumsuz etkileri, hedef canlıdaki direnç problemi gibi pek çok dezavantaj, yapılan bilimsel araştırmalar ile kanıtlanmıştır. Bu çalışmaların en önemli çıktılarından biri biyolojik mücadelenin üreticiler tarafından fark edilmesi ya da bilinirliğinin arttırılmasıdır. Bu amaç doğrultusunda etkisi daha önceki çalışmalarla kanıtlanmış biyolojik mücadele etmenleri; yumurta parazitoiti Trichogramma evanescens Westwood (Hymenoptera: Trichogrammatidae) ve larva parazitoiti Habrobracon hebetor Say (Hymenoptera: Braconidae) kullanılarak Ankara ili Nallıhan ilçesinde Domates güvesi’nin[ (Tuta absoluta Meyrick (Lepidoptera: Gelechiidae)] biyolojik mücadelesi üreticiler ile birlikte 2022 yılında yürütülmüştür. Süreç içerisinde yayım organların",
+   "outlet": "Türk Tarım ve Doğa Bilimleri Dergisi",
+   "date": "2024",
+   "url": "https://doi.org/10.30910/turkjans.1496432",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S10"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Sofralık Domates Üretiminde Gelir, Verim ve Maliyet Faktörlerinin Farklılık Analizleri: Çanakkale İli Örneği",
+   "text": "Bu çalışmanın amacı Çanakkale ilinin bitkisel üretim deseni içinde önemli bir yere sahip olan sofralık domates yetiştiriciliğinde işletme büyüklük grupları itibariyle gelir, verim ve maliyet faktörlerinde farklılıkların olup olmadığının incelenmesidir. Bu amaçla sofralık domates üretimi yapan 99 adet tarım işletmesi ile görüşülmüş olup, örnek hacmin belirlenmesinde Tabakalı Örnekleme Yöntemi kullanılmıştır. İşletme büyüklük grupları arasında gelir, verim, birim alana kullanılan girdi miktarları ve girdilere ilişkin harcamalar arasındaki farkların belirlenmesinde Tukey HDS Testi kullanılmıştır. Araştırma sonuçları birim alana kullanılan girdi miktarı bakımından; verim, tarımsal mücadele ilacı kullanımı ve mazot kullanımında farklılıklar olduğunu göstermektedir. Verim bakımından 1. grup ile 4. grup arasında, tarımsal mücadele ilacında 1. grup ile 3. grup arasında ve mazot kullanım miktarın",
+   "outlet": "ÇOMÜ Ziraat Fakültesi Dergisi",
+   "date": "2023",
+   "url": "https://doi.org/10.33202/comuagri.1287922",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S11"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Van İli Sebzeciliğinde Üretici ve İşletme Profiline Yönelik Değerlendirmeler",
+   "text": "Çalışmada, Van ilinin 6 ilçesinde (Gevaş, Edremit, Erciş, Tuşba, İpekyolu ve Muradiye) sebze üreticilerinin sosyo ekonomik ve demografik yapıları ile işletme yapılarının ortaya konulması amaçlanmıştır. Çalışma, Van ilinin 6 ilçesinde 2024 yılı çiftçi kayıt sistemine kayıtlı toplam 194 üreticiden oransal örnek hacmi formülüyle belirlenen 112 katılımcı ile yüz yüze anket yöntemi kullanılarak gerçekleştirilmiştir. Elde edilen veriler SPSS istatistik paket programında değerlendirilmiştir. Sebze üretimi yapan çiftçilere ilçeler bazında üretici profili ve işletme profilini belirlemeye yönelik sorular sorulmuştur. Elde edilen bulgularda, sebze üreticilerinin %96.4’ünün erkek üreticilerden oluştuğu, üreticilerin %43.8’sinin 60 yaş üzeri, %45.5’inin ise 40-60 yaş arasında olduğu, eğitim düzeyi bakımından ise katılımcıların %49.1’inin ilkokul mezunu olduğu saptanmıştır. Bununla birlikte sebze üret",
+   "outlet": "ANADOLU JOURNAL OF AGRICULTURAL SCIENCES",
+   "date": "2026",
+   "url": "https://doi.org/10.7161/omuanajas.1914801",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S12"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Antalya ili örtü altı domates yetiştiriciliğinde sorun olan canavar otunun mücadelesinde tuzak bitkilerden yararlanma olanaklarının araştırılması",
+   "text": "Canavar otu (Phelipanche ramosa/ Phelipanche aegyptiaca) domateste verim ve kalite kayıplarına sebep olan tam parazit bir yabancı ottur. Dünyada olduğu gibi ülkemizde de canavar otları ile mücadelede mekanik, fiziksel, kimyasal ve biyolojik mücadele yöntemleri uygulansa da bunların hiçbiri tek başına yeterli olamamaktadır. Farklı tuzak bitkilerin kullanımı canavar otu popülasyonunu azaltmada kullanılmaktadır. Bu tezde canavar otunun sorun olduğu Elmalı, Kaş (Antalya) ve Çavdır (Burdur) ilçeleri domates seralarında survey çalışmalarıyla canavar otu yoğunlukları tespit edilmiş ve canavar otuna karşı arpa (Hordeum vulgare L.), buğday (Triticum aestivum L.), yulaf (Avena sativa L.), keten (Linum usitatissimum L.) ve fiğin (Vicia sativa L.) tuzak bitki olarak kullanımı araştırılmıştır. Denemeler petri, hidroponik, saksı ve arazi denemesi olarak 4 aşamada yürütülmüştür. Petri denemeleri için t",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7241357954",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S13"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Domates Alanlarında Sorun Olan Mor Çiçekli Canavar Otu Phelipanche ramosa L na Karşı Bazı Bitkilerin Allelopatik Etkileri",
+   "text": "",
+   "outlet": "Erciyes University - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7239634130",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S14"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "YAŞ MEYVE VE SEBZE İHRACATI TEDARİK ZİNCİRİNDE ÜRETİCİ-İHRACATÇI İLİŞKİLERİNİN İNCELENMESİ: ANTALYA İLİ ÖRNEĞİ",
+   "text": "Bu araştırmanın temel amacı, Antalyaili yaş meyve ve sebze ihracatı tedarik zincirinde üretici-ihracatçıilişkilerinin incelenmesi ve aktif tedarik zincirinin modellenmesidir. Bu amaçla, Antalya ilinden ihracatıgerçekleştirilen yaş meyve ve sebze sektörünü temsil eden ve ihracatta değer vemiktar olarak en önemli 3 ürün ( domates, biber, portakal ) çalışma kapsamınaalınmıştır. Çalışmanın ana materyalini; Antalya ili Merkez, Serik, Finike veKumluca ilçelerinde yaş meyve ve sebze ihracatı yapan firmalar, firmalara ürüntemininde rol alan aktörler ve üreticiler ile yapılan anketlerden elde edilenbirincil veriler oluşturmuştur. Araştırmada kullanılan birincil veriler 2017yılı Kasım ve 2018 yılı Mart aylarında 30 ihracatçı firma,23 komisyoncu, 2 tüccar ve 52 üretici ile yüzyüze yapılan anketlerden vegörüşmelerden elde edilmiştir. Söz konusu anketler ve görüşmeler nitel verianalizi yöntemlerinden",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2020",
+   "url": "https://openalex.org/W7241356139",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S15"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "TÜRKİYE’DE DOMATES ÜRETİMİNDE İÇ TİCARET HADLERİ",
+   "text": "Türkiye, uzun yıllardır enflasyon ile mücadele eden ülkeler arasında yer almakta olup enflasyon tarım sektörünü de etkisi altına almaktadır. Enflasyonun etkisini anlamak ve dolayısıyla Sektörler arasındaki kaynak transferinin durumu ve yönünün yıllar itibariyle belirlenmesi açısından iç ticaret hadleri önem taşımaktadır. İç ticaret hadleri, tarım sektöründen tarım dışı sektörlere kaynak aktarımını göstermektedir. Böyle bu yöntemle, sektörel olarak ekonomik refah değişmelerini takip etmek ve tarım kesiminin satın alma gücündeki değişiklikleri anlamak mümkün olmaktadır. İç ticaret hadlerinin tarımın aleyhine gelişmesi tarımın diğer sektörler tarafından vergilenmesini, lehine gerçekleşmesi ise tarım dışı sektörlerden tarıma kaynak aktarımını göstermektedir. Sektörler arası fiyat değişimleri ve seyri, tarım politikaları kapsamında desteklemelerin ve teşviklerin belirlenmesini de etkilemekted",
+   "outlet": "Ziraat Mühendisliği",
+   "date": "2019",
+   "url": "https://doi.org/10.33724/zm.536548",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S16"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "BATAKOVASI (ÇANAKKALE) AÇIK ALAN DOMATES YETİŞTİRİCİLİĞİNDE DOMATES GÜVESİ Tuta absoluta (Meyrick, 1917)’NIN POPÜLASYON DEĞİŞİMİNİN BELİRLENMESİ",
+   "text": "Çalışma, Çanakkale ilinde 2016-2017 yıllarında Domates güvesi, Tuta absoluta'nın popülasyon değişimini belirlemek amacıyla yürütülmüştür. Araştırma, Merkez ilçe Batakovası'nda bulunan üretici parsellerindeki açık alan domates bitkilerinde yürütülmüş olup, zararlının popülasyon değişiminin belirlenmesi amacıyla delta tipi feromon tuzaklar kullanılmıştır.E3, Z8, Z11-Tetradecatrienil içeren feromon tuzakları domates dikiminden önce Mart ayı başında parsellere asılmış ve domates bitkilerinin fenolojik gelişme dönemleri, çalışma boyunca kayıt edilmiştir. Zararlının erkekleri, ilk defa 2016 yılında 15 Mart tarihinde ve 2017 yılında ise 20 Mart tarihinde tuzaklarda yakalanmıştır. Çalışma boyunca, tuzaklarda yakalanan T. absoluta erginlerinin sayısı, Temmuz, Ağustos, Eylül ve Ekim aylarında yaklaşık 4 ay boyunca yüksek seviyelerde bulunmuş ve bu zararlının yaklaşık 9 ay doğada aktif olduğu belir",
+   "outlet": "Bahçe",
+   "date": "2020",
+   "url": "https://openalex.org/W3014822317",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S17"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’nin Hatay İlinde Açıkta Domates Üretiminin Pazarlama Yapısının Analizi",
+   "text": "Bu çalışmada, Türkiye’nin güneyinde Akdeniz bölgesinde yer alan Hatay ilinde açıkta domates üretiminin pazarlama organizasyonunun etkinliği, üretim ve pazarlama esnasında yaşanan sorunların tespiti ve çözüm önerilerinin ortaya konulması amaçlanmıştır. Açıkta domates yetiştiriciliği yapan üreticiler ve açıkta domates ticareti yapan aracılar olmak üzere 2 farklı anket yardımıyla görüşmeler yapılarak veriler toplanmıştır. Anket yapılacak üretici sayısı belirlenirken “Basit Tesadüfi Örnekleme Yöntemi” kullanılmıştır. Araştırma 2020 yılında Hatay ilinin Arsuz, Reyhanlı, Samandağ, Antakya ve Kırıkhan ilçelerinde yapılmıştır. Anketler, açıkta domates üretimi yapan 60 üretici ve 10 aracıyla görüşülerek tamamlanmıştır. Ortalama yaşı 50.47 olan işletme sahiplerinin domates üretimini ortalama 16.13 yıldır yaptıkları belirlenmiştir. Üretilen domatesler sofralık ve salçalıktır. Üreticiler, ürettikler",
+   "outlet": "Türkiye Tarımsal Araştırmalar Dergisi",
+   "date": "2023",
+   "url": "https://doi.org/10.19159/tutad.1197136",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S18"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Farklı bölgelerden elde edilen propolis ekstraktlarının kimyasal bileşenlerinin ve domates bitkisinde sorun olan toprak kökenli bazı fungal hastalık etmenleri üzerine antifungal özelliklerinin belirlenmesi",
+   "text": "Domates ülkemizin en önemli sebzelerinden biridir. Domateslerde solgunluk, kök ve kökboğazı çürüklüğü hastalıklarına neden olan Sclerotinia sclerotiorum, Sclerotium rolfsii, Rhizoctonia solani ve Macrophomina phaseolina domateslerde düşük verime neden olan önemli biyotik faktörler arasında yer alırlar. Toprak kökenli hastalıklarla kimyasal mücadelenin yanısıra pek çok alternatif mücadele yöntemi bulunmaktadır. Bu çalışma ülkemizin farklı bölgelerindeki illerden (Ordu, Edirne, Muğla, Ardahan ve Hatay) temin edilen propolis'in ethanol ekstraktı (EEP)'nın kimyasal bileşenleri GC-MS ile belirlenmesinin yanısıra, EEP'nin farklı konasntrasyonlarının Sclerotinia sclerotiorum, Sclerotium rolfsii, Rhizoctonia solani ve Macrophomina phaseolina'nın misel gelişimi üzerine olan antifungal etkinliklerini belirlenmesi amacıyla yürütülmüştür. GC-MS sonuçlarına göre EEP'nin ana bileşenleri temin edildikl",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7240470525",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S19"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Domates Pazarlama Kanalları ve Pazar Marjının Belirlenmesi",
+   "text": "Çalışmanın temel amacı; domates pazarlama kanallarını ve pazarlama aktörlerinin piyasadaki pazar marjlarını belirlemektir. Bu amaç doğrultusunda domatesin yoğun olarak yetiştirildiği Antalya’nın; Alanya, Demre, Kaş, Merkez, Kumluca, Manavgat ve Serik ilçelerinde her ilçeden en az 10 kişi olmak üzere toplamda 80 komisyoncu fazla ve 80 tüccarla görüşülmüştür. Ayrıca üretim bölgesinden domatesin en pazarlandığı Ankara, İzmir, İstanbul ve Konya’daki toptancı hallerinde faaliyet gösteren toplam 116 komisyoncuyla görüşülmüştür. Bu dört ilde; perakende satış yapan süpermarket, manav ve pazar yerlerinde ürün izleme yöntemi kullanılarak her ilden en az 10 tane olmak üzere 40 farklı nihai satış noktasında aktörlerin piyasada oluşturdukları katma değer ve maliyetler; değer zinciri analiziyle hesaplanmıştır. Bu analizle her bir aktörün maliyet ve satış fiyatları belirlenmiştir. Değer zinciri analizi",
+   "outlet": "Yüzüncü Yıl Üniversitesi Tarım Bilimleri Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.29133/yyutbd.748026",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S20"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Tomate canario de exportación: una evaluación de costes",
+   "text": "El objetivo de este trabajo es evaluar los costes de producción de tomate de exportación en Canarias y compararlos con los de sus principales competidores. Se ha adoptado un enfoque de costes basados en las actividades. La información se ha obtenido a partir de las respuestas proporcionadas por una muestra de agricultores y centros de empaquetado a dos cuestionarios relativos, respectivamente, a las fases de cultivo y empaquetado desarrolladas en una campaña agrícola. Finalmente, se ha evaluado el coste de transporte y distribución hasta la venta al mayorista en el destino europeo. El resultado es que, una vez contemplados los costes financieros, un kilogramo de tomate puesto en el punto de venta en destino europeo costaría algo más de 1,05 euros en el caso canario, aproximadamente 80 céntimos de euro para el tomate peninsular y claramente menos de 70 céntimos para el marroquí.",
+   "outlet": "Informacion Tecnica Economica Agraria",
+   "date": "2018",
+   "url": "https://doi.org/10.12706/itea.2018.017",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S21"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación de la rentabilidad del tomate canario de exportación",
+   "text": "El objetivo de este trabajo es evaluar la rentabilidad del cultivo de tomate de exportación en Canarias, tanto cuando el producto se destina a su mercado europeo tradicional como cuando se comercializa finalmente en el mercado local. Para ello, la evaluación de costes se ha aproximado a partir del enfoque de costes de actividad, que pone de manifiesto la debilidad competitiva del producto canario frente a sus principales competidores en el mercado europeo. Los ingresos estimados, considerando precios de mercado y auxilios públicos, resultan insuficientes para cubrir los costes, de modo que el cultivo no es rentable sea cual sea el destino final de la fruta. Ahora bien, si se reduce el número de productores, el mantenimiento de las fichas financieras asignadas a las diferentes líneas de ayuda contribuiría a mitigar las pérdidas de los productores que sobrevivan.",
+   "outlet": "RIULL (Universidad de La Laguna)",
+   "date": "2016",
+   "url": "https://openalex.org/W2346534779",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S22"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Puesta en valor de variedades tradicionales de tomate",
+   "text": "Las variedades tradicionales de tomate son apreciadas por los consumidores, que están dispuestos a pagar mayores precios por recuperar el sabor del tomate. Este interés ha propiciado que los estudios referentes a estos materiales se hayan multiplicado durante los últimos años, aunque normalmente se ciñen a pocas variedades, pocas poblaciones por variedad, o a aspectos muy concretos de sus características. El presente trabajo aborda una caracterización de variedades tradicionales del levante español que permita reunir e integrar los resultados de caracterización morfo-agronómica, organoléptica, funcional y molecular, en un intento de poner en valor estos importantes recursos fitogenéticos. Dentro de las poblaciones de las variedades tradicionales evaluadas se han observado niveles elevados de variación en características morfo-agronómicas y funcionales. Dicha variación puede deberse a fac",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2015",
+   "url": "https://doi.org/10.4995/thesis/10251/48532",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S23"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Viabilidad comercial del tomate español en la Unión Europea",
+   "text": "ResumenEste trabajo estudia la situación comercial del tomate español en el mercado de la Unión Europea de 28 miembros, tomando como referencia a Almería como principal provincia vendedora. Este cultivo representa el 26% del valor de la cartera de productos de las empresas comercializadoras, por lo que cualquier crisis que le afecte pondría en cuestión la viabilidad económica del sector en su conjunto. El análisis realizado se basa en una revisión a largo plazo de las variables comerciales más relevantes (flujos de compraventa, precios y costes). En los últimos años, se aprecia que las ventas españolas a Francia, Países Bajos, Reino Unido y Alemania muestran síntomas de agotamiento debido al aumento de la oferta intra y extra europea. Esta situación está provocando tensiones en el margen del agricultor debido a unos precios fluctuantes, pero con tendencia negativa. Se comprueba, por tant",
+   "outlet": "Informacion Tecnica Economica Agraria",
+   "date": "2018",
+   "url": "https://doi.org/10.12706/itea.2018.023",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S24"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Actividad biológica de extractos vegetales del semidesierto mexicano para manejo de Fusarium oxysporum de tomate",
+   "text": "Fusarium oxysporum causa pérdidas en la producción de tomate, para su control se emplean fungicidas químicos que afectan el medio ambiente y causan problemas de resistencia; por lo que se han desarrollado alternativas como los extractos vegetales. El objetivo del presente trabajo fue evaluar la efectividad biológica de extractos de plantas del semidesierto mexicano contra F. oxysporum bajo condiciones de invernadero. Los tratamientos fueron: T1 = A. lechuguilla hoja (250 mg L-1), T2 = C. illinoinensis ruezno (250 mg L-1), T3 = L. graveolens hoja (500 mg L-1), T4 = L. graveolens tallo (125 mg L-1), T5 = testigo químico, T6 = testigo absoluto (inoculado) y T7 = control; a los que se les evaluó la incidencia y severidad de la enfermedad, y variables morfométricas. Se observó disminución de la incidencia y severidad de la enfermedad con extractos de A. lechuguilla hoja y L. graveolens tallo,",
+   "outlet": "Ecosistemas y Recursos Agropecuarios",
+   "date": "2021",
+   "url": "https://doi.org/10.19136/era.a8n2.2745",
+   "countries": [
+    "ES",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S25"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Primado de semillas de tomate (\"Solanum lycopersicum\") con soluciones nutritivas",
+   "text": "El tomate (S. lycopersicum) está considerado, en términos económicos, la especie hortícola más importante del mundo. Sin embargo, al ser una especie glicófita (poco tolerante a la sal) presenta una pérdida de valor comercial al ser cultivada en suelos con alto contenido salino, algo común en la mayoría de los suelos de cultivo. El estrés salino provoca numerosos efectos negativos en las plantas, sobre todo en la etapa de germinación de semillas. En este trabajo se pretende exponer semillas de tomate a diferentes sales minerales a modo de elicitores (KNO3, Ca(NO3) y KH2PO4) para mejorar su rendimiento en la germinación en condiciones de laboratorio con visiones a usos comerciales para cultivo en suelos. Además, se obtendrá una concentración óptima de cada compuesto (elicitor) y se realizará un cultivo de semillas tratadas con esas concentraciones frente a un gradiente de NaCl, con el obje",
+   "outlet": "RIULL (Universidad de La Laguna)",
+   "date": "2018",
+   "url": "https://openalex.org/W2979201216",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S26"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Ensilados de tomate de destrío para la alimentación de rumiantes",
+   "text": "En este trabajo se estudió el aprovechamiento de subproductos agroindustriales en la alimentación de rumiantes a través de la elaboración de ensilados de tomate de destrío en combinación con paja de cereal (ETP) o con capota de almendra (ETC). El objetivo fue evaluar la viabilidad técnica y nutricional del ensilaje, evaluando su composición química, la evolución del proceso de ensilaje, así como la extensión y ritmo de degradación ruminal y los parámetros de fermentación ruminal en ensayos in vitro. Durante el proceso de conservación, se observó una acidificación adecuada en ambos ensilados. En el ETP el pH descendió a 4,19, reflejando una fermentación activa. En el ETC, el descenso fue más moderado, a 4,49, ya que partía de un pH inicial más bajo, lo que permitió un control de la proteólisis y evitó pérdidas excesivas de proteína bruta. En las incubaciones in vitro a 24 h, la producción",
+   "outlet": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+   "date": "2025",
+   "url": "https://openalex.org/W7113772782",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S27"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Aceptación de variedades tradicionales de tomate en mercados locales. Un estudio de valoración contingente",
+   "text": "ResumenUna alternativa a la creciente globalización alimentaria son los cultivos de variedades agrícolas locales y su comercialización a través de canales cortos o mercados locales. Sin embargo, muchas de las variedades tradicionales autóctonas adolecen de diversos problemas de vulnerabilidad a enfermedades y menor productividad que las hacen menos atractivas para los agricultores. La mejora genética de estas variedades mediante retrocruzamiento y selección natural permite obtener variedades mejoradas que solucionan estos problemas productivos, aunque en último término han de ser aceptadas por los consumidores. En este trabajo se analiza la aceptación de los consumidores locales de dos variedades tradicionales de tomate mejoradas genéticamente mediante el análisis de la disposición a pagar por ellas y en comparación con sus homólogas sin mejorar. El método empleado ha sido la valoración ",
+   "outlet": "Informacion Tecnica Economica Agraria",
+   "date": "2015",
+   "url": "https://doi.org/10.12706/itea.2015.005",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S28"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Análisis funcional de un factor de transcripción F-box de tomate",
+   "text": "El tomate (Solanum lycopersicum L.) es uno de los cultivos hortícolas de mayor importancia en la industria alimentaria a nivel mundial, con una gran relevancia económica y además una excelente especie modelo para el estudio del desarrollo de los frutos carnosos. La caracterización funcional de genes de esta planta es crucial para lograr una mejora efectiva en la producción y calidad del fruto, y para ello resulta esencial la utilización de la edición genética, con este propósito, se emplean varias estrategias como la generación de mutantes de pérdida o ganancia de función en el gen de estudio. Uno de los últimos avances en el campo de las herramientas biotecnológicas es el surgimiento y perfeccionamiento de la técnica CRISPR/Cas, con la cual se ha conseguido una modificación precisa y eficiente en los genes de interés para el mejoramiento genético de plantas.",
+   "outlet": "Repositorio Institucional de la Universidad de Almería",
+   "date": "2023",
+   "url": "https://openalex.org/W7112726420",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S29"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Conservación de tomate de destrío mediante ensilaje y valoración en rumiantes",
+   "text": "El tomate es una de las hortalizas más cultivadas a nivel mundial, y España se sitúa entre los principales productores. Sin embargo, una parte significativa de la cosecha se descarta por no cumplir los estándares de calidad exigidos para su comercialización, lo que genera un subproducto conocido como tomate de destrío. Debido a su elevado volumen y rápida descomposición, este constituye un problema ambiental. El tomate de destrío presenta un alto contenido de humedad, lo que dificulta su conservación y aprovechamiento. Una alternativa para su valorización es el ensilaje, aunque este requiere la mezcla con otros alimentos que reduzcan el nivel global de humedad. El objetivo de este trabajo fue evaluar el ensilado de tomate de destrío combinado con pulpa de remolacha o con salvado de trigo, analizando su composición química y su valor nutritivo mediante incubaciones in vitro con líquido ru",
+   "outlet": "Hispana",
+   "date": "2025",
+   "url": "https://openalex.org/W7130763401",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S30"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Calidad de tomate cultivado con agua desalada en sistema hidropónico. Póster",
+   "text": "El uso del agua marina desalinizada como una alternativa a los recursos de agua convencionales cada vez gana más interés debido al gran déficit hídrico de algunas zonas del planeta como es el caso de la cuenca mediterránea. Por ello, se estudió el efecto del riego con agua marina desalinizada, y de pozo, así como una mezcla de ambas (para reducir costes), sobre la calidad del tomate (una de las hortícolas con mayor tolerancia a la salinidad), cultivado en suelo normal o en hidroponía. El uso de agua marina desalinizada no afectó en gran medida a la calidad fisicoquímica del tomate (sólidos solubles, acidez titulable, firmeza y color). Por otra parte, el agua marina desalinizada aumentó la capacidad antioxidante total del tomate mientras que otros compuestos como la vitamina C no se vieron altamente afectados. En conclusión, el uso de agua marina desalinizada no compromete la calidad del ",
+   "outlet": "Congreso Nacional de Riegos",
+   "date": "2020",
+   "url": "https://doi.org/10.31428/10317/8667",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S31"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Eficiencia nutritiva para calcio en distintas variedades de tomate (Solanum lycopersicum Mill.)",
+   "text": "El tomate (Solanum Lycopersicum Mill.), es uno de los vegetales más cultivados en el mundo, no solamente por su valor económico sino también por su valor nutricional. Con la creciente demanda por los consumidores, y la introducción de los distintivos de calidad, ésta se ha convertido en una gran preocupación comercial. La calidad del fruto y el rendimiento comercial de tomate son sustancialmente afectados por los trastornos fisiológicos: podredumbre apical (BER) y Cracking. Por ello, surge la necesidad de desarrollar cultivos que absorben y utilicen los nutrientes de manera más eficiente. El desarrollo de nuevos cultivares con mayor NUE, junto con las mejores prácticas de manejo contribuirá a sistemas agrícolas sostenibles que protegen y promueven el suelo, el agua y la calidad del aire. En este estudio, se evalúa la eficiencia en absorción, transporte y redistribución del calcio en dife",
+   "outlet": "Repositorio Institucional de la Universidad de Almería",
+   "date": "2016",
+   "url": "https://openalex.org/W2953770508",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S32"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Four bottlenecks restrict colonization and invasion by the pathogen Ralstonia solanacearum in resistant tomato",
+   "text": "Ralstonia solanacearum is a bacterial vascular pathogen causing devastating bacterial wilt. In the field, resistance against this pathogen is quantitative and is available for breeders only in tomato and eggplant. To understand the basis of resistance to R. solanacearum in tomato, we investigated the spatio-temporal dynamics of bacterial colonization using non-invasive live monitoring techniques coupled to grafting of susceptible and resistant varieties. We found four 'bottlenecks' that limit the bacterium in resistant tomato: root colonization, vertical movement from roots to shoots, circular vascular bundle invasion, and radial apoplastic spread in the cortex. Radial invasion of cortical extracellular spaces occurred mostly at late disease stages but was observed throughout plant infection. This study shows that resistance is expressed in both root and shoot tissues, and highlights the",
+   "outlet": "Journal of Experimental Botany",
+   "date": "2019",
+   "url": "https://doi.org/10.1093/jxb/erz562",
+   "countries": [
+    "ES",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S33"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Domateste Salisilik Asit Uygulamasıyla Soğukta Depolama Süresince Kalite Kayıplarının Azaltılması",
+   "text": "Çalışma, derim sonrası salisilik asit (SA) ile muamele olmuş Anıt F1 domates çeşidinin soğukta muhafaza süresince meyve kalitesinde meydana gelen değişimi belirlemek amacı ile yürütülmüştür. Bu amaçla ticari derim döneminde toplanan domatesler, farklı dozlarda SA+Tween 20 [0 (kontrol), 0.5, 1 ve 2 mM] içeren çözeltiye 10 dak süre ile daldırılmıştır. Daha sonra meyveler karton kutulara yerleştirilmiştir. Ambalajlanmış domatesler 8 °C’de %90±5 oransal nem koşullarında 25 gün depolanmış ve 5 gün aralıklarla bazı fiziksel ve kimyasal analizler (ağırlık kaybı, meyve eti sertliği, suda çözünebilir kuru madde miktarı, titre edilebilir asitlik, pH, meyve kabuk rengi, solunum hızı, etilen üretim miktarı, dış görünüş, tat, üşüme zararı ve çürüme oranı) yapılmıştır. SA uygulamaları kontrol grubuna göre titre edilebilir asitlik miktarının korunması bakımından olumlu sonuçlar vermiştir. Domateslerde ",
+   "outlet": "Uluslararası Tarım ve Yaban Hayatı Bilimleri Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.24180/ijaws.536754",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S34"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Sanayi Domatesi Üretimi ve Pazarlamasında Karşılaşılan Sorunlar: Torbalı İlçesi Örneği",
+   "text": "Dünyada yetiştiriciliği yapılan önemli sebzelerden biri olan domates, gıda sanayiinde önemli hammaddelerden birisidir. Sanayi Domatesi üretiminde ise Türkiye dünyada önemli üretici ülkeler arasındadır. İzmir ili, Bursa ve Manisa’nın ardından sanayi domatesi ekiliş alanı ve üretim miktarı açısından üçüncü sırada yer almaktadır. Araştırmanın ana materyalini Torbalı’da 67 üretici ile yapılan anketlerden derlenen veriler oluşturmuştur. Bu çalışmada, İzmir’in önemli sanayi domatesi üretim yerlerinden biri olan Torbalı’da üreticilerin domates üretimi ve pazarlama açısından yaşadığı sorunlar ortaya koyulmuş ve bu sorunlara ilişkin çözüm önerilerinde bulunulmuştur.",
+   "outlet": "Tarım Ekonomisi Dergisi",
+   "date": "2018",
+   "url": "https://doi.org/10.24181/tarekoder.471632",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S35"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mitigating Crop Losses: AI-enabled Disease Detection in Tomato Plants",
+   "text": "Fostering crop health is vital for global food security, underscoring the need for effective disease detection. This research introduces an innovative artificial intelligence (AI) model designed to enhance the detection and diagnosis of diseases in tomato plants, particularly focusing on Early Blight and Late Blight. Significantly, our model leverages cutting-edge image processing techniques to improve disease detection efficiency, outperforming traditional methods in terms of speed and accuracy. Our results demonstrate an impressive model accuracy of 92.58% on training data and 86.83% on validation data, showing the effectiveness of AI in diagnosing plant diseases. These high accuracy rates underline the potential of our model for timely disease classification, allowing for immediate and appropriate interventions. However, our research also identified a potential overfitting problem in ",
+   "outlet": "International Conference on Frontiers of Information Technology (FIT)",
+   "date": "2023",
+   "url": "https://doi.org/10.1109/fit60620.2023.00043",
+   "countries": [
+    "CA",
+    "DE",
+    "ES",
+    "PK"
+   ],
+   "via": "OpenAlex",
+   "id": "S36"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Technological innovations for reducing tomato loss in the agri-food industry",
+   "text": "Food loss and waste has a detrimental impact on the economy, food security and the environment, especially at a time when more than 700 million people around the world suffer from hunger. Fruit and vegetables are highly perishable products and, as a result significant amounts are wasted at various stages of the food supply chain. In addition to this, the hard truth is that a high percentage of fresh produce is wasted because it does not meet quality requirements, mainly in terms of aesthetics. One potential solution to reduce fruit and vegetables losses would be to implement technologies in the industry capable of identifying products that may then be discarded at their destination, which will lead to the search for other commercial strategies, including valorization ones. With this focus, the case of tomato, one of the most produced and consumed commodities worldwide and responsible for",
+   "outlet": "Food Research International",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/j.foodres.2025.115798",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S37"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Correction to: Four bottlenecks restrict colonization and invasion by the pathogen Ralstonia solanacearum in resistant tomato",
+   "text": "Aquesta és una correcció a l'article 10.1093/jxb/erz562",
+   "outlet": "Journal of Experimental Botany",
+   "date": "2022",
+   "url": "https://doi.org/10.1093/jxb/erac086",
+   "countries": [
+    "ES",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S38"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Sınıflandırma Probleminde Derin Özellik Birleştirme Yaklaşımıyla Domates Yaprağı Görüntülerinde Hastalık Tespiti",
+   "text": "Domates, yaşadığımız coğrafya ve dünyanın birçok yerinde üretimi yapılan ve en çok tüketilen önemli sebze türlerindendir. Domates üretiminde verim ve kaliteyi olumsuz yönde etkileyen en önemli faktörlerin başında zararlı organizma olarak adlandırılan hastalık gelmektedir. Domates, çevresel ve iklim faktörlerine bağlı olarak ekim sürecinin her aşamasında birçok hastalığa yakalanabilir. Bitki hastalıklarında yapılması gereken ilk şey hastalığın doğru tespit edilmesi ve gereken önlemlerin alınmasıdır. Bu çalışmada 9 hastalıklı ve 1 sağlıklı sınıftan oluşan toplam 18.160 domates yaprağı görüntüsü bulunan veri seti kullanılmıştır (Kaggle, 2021). Genel erişime açık Kaggle domates yaprağı hastalığı veri seti üzerinde deneysel sonuçlar elde edilmiştir. Analizler yapılırken veri seti, %80 eğitim ve %20 test verisi olarak ayrılmıştır. Çalışmada, Evrişimli Sinir Ağı (CNN) tabanlı DenseNet-201, ResN",
+   "outlet": "European Journal of Science and Technology",
+   "date": "2022",
+   "url": "https://doi.org/10.31590/ejosat.1216380",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S39"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Weight loss revisited: Tomato weight loss modelling as affected by genotype, relative humidity and temperature",
+   "text": "Weight loss is an important subject in horticulture. We propose a kinetic model, consisting of two processes to describe tomato weight loss. The first process describes the conversion of ‘bound’ to ‘free’ water within the fruit, the second process describes the interaction with the outside environment as affected by temperature and relative humidity (RH). We conducted repeated weight measurements of ‘Brioso,’ ‘Capricia,’ and ‘Roterno’ tomatoes, stored at three temperatures and exposed to five RH levels (applied continuously or by switching from one to another RH level) over a 30-day period. Minimal loss was induced by storage at 100 % RH and 1-MCP (1.5 ppm for 24 h). Maximal weight loss was accomplished by storage at 0 % RH and ethylene (100 ppm for 24 h). The calibrated model accounted for 99.7 % of the encountered variation. A simplified weight loss model was applied to phenotype the w",
+   "outlet": "Postharvest Biology and Technology",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/j.postharvbio.2025.113747",
+   "countries": [
+    "ES",
+    "NL"
+   ],
+   "via": "OpenAlex",
+   "id": "S40"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Path Loss Determination Using Linear and Cubic Regression Inside a Classic Tomato Greenhouse",
+   "text": "The production of tomatoes in greenhouses, in addition to its relevance in nutrition and health, is an activity of the agroindustry with high economic importance in Spain, the first exporter in Europe of this vegetable. The technological updating with precision agriculture, implemented in order to ensure adequate production, leads to a deployment planning of wireless sensors with limited coverage by the attenuation of radio waves in the presence of vegetation. The well-known propagation models FSPL (Free-Space Path Loss), two-ray, COST235, Weissberger, ITU-R (International Telecommunications Union-Radiocommunication Sector), FITU-R (Fitted ITU-R), offer values with an error percentage higher than 30% in the 2.4 GHz band in relation to those measured in field tests. As a substantial improvement, we have developed optimized propagation models, with an error estimate of less than 9% in the ",
+   "outlet": "International Journal of Environmental Research and Public Health",
+   "date": "2019",
+   "url": "https://doi.org/10.3390/ijerph16101744",
+   "countries": [
+    "CO",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S41"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Pest problems in field tomato crops in Spain",
+   "text": "Tomato is an important crop in Spain (60,000 ha in 1982), both outdoors and in greenhouses. The relative importance of pests is different in zones where outdoor crops coexist with greenhouse production than in other areas where no greenhouse cultivation exists. In the first ones, Trialeurodes vaporariorum , aphids (several species) and Liriomyza trifolii are the main pests. In the second ones, Tetranychus sp., Heliothis armigera and cutworms cause the main economic damage. In Catalunya (first situation) a mirid bug Dicyphus tamaninii may be useful for decreasing greenhouse whitefly populations, but its feeding habits on tomato fruits may risk its possibilities as a biological control agent in tomato crops. It is necessary to implement a system for monitoring H. armigera and leaf-eating caterpillar populations in order to improve microbial insecticide sprayings. Field tomato pests and the",
+   "outlet": "CRC Press eBooks",
+   "date": "2020",
+   "url": "https://doi.org/10.1201/9781003079347-32",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S42"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Tomato landraces as a source to minimize yield losses and improve fruit quality under water deficit conditions",
+   "text": "",
+   "outlet": "Agricultural Water Management",
+   "date": "2019",
+   "url": "https://doi.org/10.1016/j.agwat.2019.105722",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S43"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Production and Marketing Problems of Tomato Producers and Quit of Tomato Production: The Case of the Central District of Tokat Province",
+   "text": "The cultivation areas and production amount of tomatoes, which are important in economic terms and are included in plant production, are decreasing every year. In this study, which examines the problems of producers in the production and marketing of tomato production, which requires intensive and high cost, the situation of abandonment in tomato cultivation was also examined. In the province of Tokat, 76 tomato producers in the villages of the center were interviewed by means of a questionnaire. It has been observed that the producers, who are considered to be among the active working population, have 25 years of experience in tomato cultivation and their education level is at primary school level. While the biggest problem of tomato producers in production is disease and loss of product, the biggest problem in marketing is low price and price instability. It has been determined that 49",
+   "outlet": "Journal of Agricultural Faculty of Gaziosmanpasa University",
+   "date": "2024",
+   "url": "https://doi.org/10.55507/gopzfd.1368427",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S44"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Recovery of the Old Limachino Tomato: History, Findings, Lessons, Challenges and Perspectives",
+   "text": "",
+   "outlet": "Studies in systems, decision and control",
+   "date": "2020",
+   "url": "https://doi.org/10.1007/978-3-030-51047-3_7",
+   "countries": [
+    "BE",
+    "CL",
+    "ES",
+    "GB",
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "First report of Tomato brown rugose fruit virus on tomato in Turkey",
+   "text": "Since January 2019, greenhouse tomato plants growing in Demre near Antalya in the Mediterranean region of Turkey were observed to have leaves with chlorotic mosaic, mottling, rugosity and occasional narrowing (Fig. 1). Necrotic spots were observed on the peduncle, calyces and petioles and the fruit was rough with chlorotic and necrotic patches (Fig. 2). These symptoms resemble those caused by several different tomato viruses. Twenty-seven diseased tomato samples were collected from two greenhouses (of which approximately 20% of the total area of 0.7 ha was diseased) and tested by RT-PCR for the presence of Pepino mosaic virus, Tobacco mosaic virus (TMV), Tomato mosaic virus (ToMV) and Tomato spotted wilt virus. Since the results of these assays were all negative a generic primer set (F-3666/R-4718) was used to detect tomato-infecting tobamoviruses by RT-PCR (Luria et al., 2) and this res",
+   "outlet": "New Disease Reports",
+   "date": "2019",
+   "url": "https://doi.org/10.5197/j.2044-0588.2019.039.018",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "EFFECT OF GOOD AND POOR POSTHARVEST HANDLING PRACTICES ON THE LOSSES IN LETTUCE AND TOMATO SUPPLY CHAINS",
+   "text": "The amount of losses caused by good (GHP) and poor (PHP) practices in the post-harvest processes of lettuce and tomato was determined under real supply chain conditions. Along with the commercial losses, changes in the nutritional and microbiological quality of crops were also quantified. The results showed that the weight loss of lettuce and tomato was reduced three and nine-fold, respectively by GHP during supply chains. The retail-display and transportation of the product in the postharvest process were determined to be the most critical supply chain stages affecting quality. The nutritional quality of crops exposed to PHP has shown differences by both crop and compound. The microbial quality of the produces, however, was adversely affected by the poor postharvest handling practices. In conclusion, still huge amounts of postharvest losses can be avoided if already known good postharve",
+   "outlet": "GIDA / THE JOURNAL OF FOOD",
+   "date": "2021",
+   "url": "https://doi.org/10.15237/gida.gd21049",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Tomatoes",
+   "text": "",
+   "outlet": "Springer eBooks",
+   "date": "2020",
+   "url": "https://doi.org/10.1007/978-3-030-22304-5_17",
+   "countries": [
+    "ES",
+    "FR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Metabolic transition in mycorrhizal tomato roots",
+   "text": "Beneficial plant-microorganism interactions are widespread in nature. Among them, the symbiosis between plant roots and arbuscular mycorrhizal fungi (AMF) is of major importance, commonly improving host nutrition and tolerance against environmental and biotic challenges. Metabolic changes were observed in a well-established symbiosis between tomato and two common AMF: Rhizophagus irregularis and Funneliformis mosseae. Principal component analysis of metabolites, determined by non-targeted liquid chromatography-mass spectrometry, showed a strong metabolic rearrangement in mycorrhizal roots. There was generally a negative impact of mycorrhizal symbiosis on amino acid content, mainly on those involved in the biosynthesis of phenylpropanoids. On the other hand, many intermediaries in amino acid and sugar metabolism and the oxylipin pathway were among the compounds accumulating more in mycorr",
+   "outlet": "Frontiers in Microbiology",
+   "date": "2015",
+   "url": "https://doi.org/10.3389/fmicb.2015.00598",
+   "countries": [
+    "CH",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Novel combination of ethylene oxidisers to delay losses on postharvest quality, volatile compounds and sensorial analysis of tomato fruit",
+   "text": "Ethylene is a phytohormone naturally produced by plants and fruits (especially climacteric ones) all along the growing stage. During post-harvest, it is one of the main agents involved in the ripening of tomato fruits, even leading to severe quality losses. The aim of the present study was to determine, in tomato fruit, the possible effect of two different ethylene removal through oxidation mechanisms (ultraviolet light and KMnO4 filters) on postharvest quality, antioxidant capacity, volatile compounds and sensory analysis carried out by experts. Two temperatures were selected for the use of this system, 8 °C and 20 °C. The use of this novel combination of techniques promoted the preservation of the physical and bioactive parameters analysed. A higher presence of volatile compounds related to early stages of fruit ripening was also observed in the treatments where ethylene removal was us",
+   "outlet": "LWT",
+   "date": "2022",
+   "url": "https://doi.org/10.1016/j.lwt.2022.114054",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Nitrogen Metabolism and Growth Enhancement in Tomato Plants Challenged with Trichoderma harzianum Expressing the Aspergillus nidulans Acetamidase amdS Gene",
+   "text": "Trichoderma is a fungal genus that includes species that are currently being used as biological control agents and/or as biofertilizers. In addition to the direct application of Trichoderma spp. as biocontrol agents in plant protection, recent studies have focused on the beneficial responses exerted on plants, stimulating the growth, activating the defenses, and/or improving nutrient uptake. The amdS gene, encoding an acetamidase of Aspergillus, has been used as a selectable marker for the transformation of filamentous fungi, including Trichoderma spp., but the physiological effects of the introduction of this gene into the genome of these microorganisms still remains unexplored. No evidence of amdS orthologous genes has been detected within the Trichoderma spp. genomes and the amdS heterologous expression in Trichoderma harzianum T34 did not affect the growth of this fungus in media lac",
+   "outlet": "Frontiers in Microbiology",
+   "date": "2016",
+   "url": "https://doi.org/10.3389/fmicb.2016.01182",
+   "countries": [
+    "BR",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Estimation of Photosynthesis Loss Due to Greenhouse Superstructures and Shade Nets: A Case Study with Paprika and Tomato Canopies",
+   "text": "In horticultural greenhouses, the photosynthetic photon flux density (I) is inevitably lower than that outside because of interference from greenhouse superstructures (e.g., reflection and absorption of radiation by greenhouse coverings and superstructures). In addition, during hot seasons in many regions, I can be lowered by shade nets installed to reduce excessive radiation. These reductions in I can cause a decrease in the canopy photosynthetic rate (A c), potentially leading to crop yield losses. This study investigated to what extent A c is reduced inside a modern greenhouse and under a shade net in comparison with that outside. A simple A c model (i.e., canopy-scale photosynthesis-light curves) was parameterized based on the measurements of A c and I for paprika and tomato canopies using the open-chamber method. In addition, based on the measurements of I, linear regression models ",
+   "outlet": "HortScience",
+   "date": "2022",
+   "url": "https://doi.org/10.21273/hortsci16384-21",
+   "countries": [
+    "ES",
+    "JP"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Tomato Yellow Leaf Curl Sardinia Virus, a Begomovirus Species Evolving by Mutation and Recombination: A Challenge for Virus Control",
+   "text": "The tomato leaf curl disease (TYLCD) is associated with infections of several species of begomoviruses (genus Begomovirus, family Geminiviridae) and causes severe damage to tomatoes throughout tropical and sub-tropical regions of the world. Among others, the Tomato yellow leaf curl Sardinia virus (TYLCSV) species causes damage in the Mediterranean Basin since early outbreaks occurred. Nevertheless, scarce information is available about the diversity of TYLCSV. Here, we study this aspect based on the sequence information accessible in databases. Isolates of two taxonomically differentiated TYLCSV strains can be found in natural epidemics. Their evolution is mostly associated with mutation combined with selection and random genetic drift and also with inter-species recombination which is frequent in begomoviruses. Moreover, a novel putative inter-strain recombinant is reported. Although no",
+   "outlet": "Viruses",
+   "date": "2019",
+   "url": "https://doi.org/10.3390/v11010045",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Economic activities results and problems of the farm engaged in production of stick tomatoes in Erdemli (Mersin) Province",
+   "text": "This study was carried out to investigate the socio-economic status of the stick-grown tomatoes located in Erdemli district of Mersin province and to examine the annual activity results and to reveal the problems. The data used in the research were obtained from questionnaires conducted with 44 selected farms by stratified random sampling method. The data obtained is for the 2016 production period. In the farmer surveyed, the operating area per farm was 7.01 da. In the enterprises, the average active capital per farm (69,916 $), 89.62% of the land capital and 2,40% of the operating capital. The ratio of own capital in the passive capital is 85.22%. In the examined farm, the average net yield was 3,150 $, the agricultural income was 5,483 $, the financial profitability was 4.29% and the economic profitability was 4.39%. As a result of the pie tomato cost analysis, the cost of tomato was d",
+   "outlet": "IOP Conference Series Earth and Environmental Science",
+   "date": "2018",
+   "url": "https://doi.org/10.1088/1755-1315/142/1/012077",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Preservation Challenges in Cherry Tomatoes: Evaluating Freezing Methods for Improved Color and Structural Integrity",
+   "text": "Cherry tomato (Solanum lycopersicum L. var. cerasiforme) is a high-value horticultural product widely consumed due to its desirable sensory qualities and health-promoting properties. However, preserving its quality during freezing remains challenging, particularly because of freezing-induced skin cracking and color degradation. This study evaluated the effects of four freezing methods, multistage freezing (MF), individual quick freezing (IQF), static freezing (SF), and vacuum-assisted IQF (V + IQF), on the quality of cherry tomatoes during six months of storage at − 20 °C. Enzymatic activities of pectin methylesterase (PME), polygalacturonase (PG), and lipoxygenase (LOX), along with physicochemical properties including pH value, titratable acidity, soluble and total solids, lycopene content, color, and skin cracking, were determined. IQF resulted in the highest level of skin cracking, wh",
+   "outlet": "Food Biophysics",
+   "date": "2026",
+   "url": "https://doi.org/10.1007/s11483-026-10122-y",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Loss of S -nitrosoglutathione reductase disturbs phytohormone homeostasis and regulates shoot side branching and fruit growth in tomato",
+   "text": "S-Nitrosoglutathione plays a central role in nitric oxide (NO) homeostasis, and S-nitrosoglutathione reductase (GSNOR) regulates the cellular levels of S-nitrosoglutathione across kingdoms. Here, we investigated the role of endogenous NO in shaping shoot architecture and controlling fruit set and growth in tomato (Solanum lycopersicum). SlGSNOR silencing promoted shoot side branching and led to reduced fruit size, negatively impacting fruit yield. Greatly intensified in slgsnor knockout plants, these phenotypical changes were virtually unaffected by SlGSNOR overexpression. Silencing or knocking out of SlGSNOR intensified protein tyrosine nitration and S-nitrosation and led to aberrant auxin production and signaling in leaf primordia and fruit-setting ovaries, besides restricting the shoot basipetal polar auxin transport stream. SlGSNOR deficiency triggered extensive transcriptional repro",
+   "outlet": "Journal of Experimental Botany",
+   "date": "2023",
+   "url": "https://doi.org/10.1093/jxb/erad166",
+   "countries": [
+    "BR",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  }
+ ],
+ "problems": [
+  {
+   "category": "harvest_mech",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher",
+    "industry"
+   ],
+   "sources": [
+    "S4",
+    "S7"
+   ],
+   "tr": {
+    "title": "Kurutmalık domates işlemede yüksek işçilik bağımlılığı ve mekanizasyon yetersizliği",
+    "statement": "Ege Bölgesi'nde kurutmalık domates üretiminde dilimleme ve serme işlemleri çok büyük oranda insan gücüne bağımlıdır; incelenen 47 işletmenin %95'inde kesim işlemi tamamen bıçakla elle yapılmakta, bu durum işçilik maliyetlerini artırıp kalite ve verim kaybına yol açmaktadır.",
+    "existing": "İşletmelerin sadece %5'inde kısmi mekanizasyon sağlayan manuel kesme makineleri kullanılmaktadır.",
+    "shortcoming": "Manuel makineler kısıtlı kalmakta, sektörün geneli bıçakla kesim yaptığı için azalan kâr marjları karşısında yüksek işçilik masraflarını karşılayamamaktadır.",
+    "doubt": "",
+    "impact": "Ziyaret edilen 47 işletmeye ait 90-93 kurutma alanının %95'i tamamen elle kesim yapmakta ve kâr marjları giderek düşmektedir."
+   },
+   "en": {
+    "title": "High labour dependency and lack of mechanisation in dried tomato processing",
+    "statement": "In the Aegean region, slicing and spreading operations in sun-dried tomato production heavily rely on manual human labour; 95% of the 47 investigated processing facilities cut tomatoes entirely by hand with knives, leading to increased labour expenses and losses in quality and yield.",
+    "existing": "Only 5% of the visited enterprises use manual cutting machines as partial mechanisation.",
+    "shortcoming": "Manual slicing machines remain severely limited; the majority relies on manual labor, which fails to offset declining profit margins amidst rising operational costs.",
+    "doubt": "",
+    "impact": "95% of the 90-93 drying yards belonging to 47 visited enterprises depend entirely on manual knife-cutting while facing declining profit margins."
+   },
+   "strength": "medium",
+   "id": "c00-P1"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S10",
+    "S17"
+   ],
+   "tr": {
+    "title": "Açık alan domates üretiminde Tuta absoluta'nın uzun süreli popülasyon baskısı",
+    "statement": "Çanakkale Batakovası'ndaki açık alan domates üretiminde Domates güvesi (Tuta absoluta) doğada yaklaşık 9 ay boyunca aktif kalmakta ve Temmuz-Ekim arasındaki 4 aylık periyotta tuzaklarda sürekli yüksek yoğunlukta seyretmektedir.",
+    "existing": "Delta tipi feromon tuzakları, kimyasal insektisitler ve Trichogramma evanescens / Habrobracon hebetor gibi biyolojik mücadele etmenleri kullanılmaktadır.",
+    "shortcoming": "Zararlının 9 ay boyunca aktif kalması ve kimyasallara karşı geliştirdiği direnç, yoğun ve maliyetli ilaçlama ihtiyacı doğurmaktadır.",
+    "doubt": "",
+    "impact": "Popülasyon 4 ay boyunca aralıksız yüksek seviyede seyretmekte ve zararlı yılın yaklaşık 9 ayı boyunca tarla koşullarında aktif kalmaktadır."
+   },
+   "en": {
+    "title": "Prolonged population pressure of Tuta absoluta in open-field tomato production",
+    "statement": "In open-field tomato fields of Çanakkale Batakovası, the tomato leafminer (Tuta absoluta) remains active in nature for approximately 9 months and sustains peak adult flight counts across a 4-month window from July through October.",
+    "existing": "Delta-type pheromone monitoring traps, chemical sprays, and bio-agents such as Trichogramma evanescens and Habrobracon hebetor are applied.",
+    "shortcoming": "Extended seasonal activity and insecticide resistance make continuous suppression difficult and escalate crop protection costs.",
+    "doubt": "",
+    "impact": "Tuta absoluta adults persist at critical population levels for roughly 4 months and remain biologically active in fields for up to 9 months annually."
+   },
+   "strength": "medium",
+   "id": "c00-P2"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S1",
+    "S47"
+   ],
+   "tr": {
+    "title": "Tedarik zincirinde yetersiz hasat sonrası uygulamalara bağlı yüksek domates kayıpları",
+    "statement": "Türkiye'de sebzeler içinde oransal olarak en fazla ürün kaybının yaşandığı ürün domatestir; kötü hasat sonrası uygulamalar perakende ve taşıma evrelerinde domates ağırlık kayıplarını iyi uygulamalara göre 9 kat artırmaktadır.",
+    "existing": "İyi hasat sonrası yönetim pratikleri (GHP) ve soğuk zincir/ambalajlama uygulamaları önerilmektedir.",
+    "shortcoming": "Sahada yaygın devam eden kötü hasat sonrası pratikler (PHP), nakliye ve reyon aşamalarında mikrobiyolojik bozulmayı ve aşırı ağırlık firelerini tetiklemektedir.",
+    "doubt": "",
+    "impact": "Kötü hasat sonrası uygulamalar altında domateste meydana gelen ağırlık kaybı, iyi uygulamalara kıyasla tam 9 kat daha fazladır."
+   },
+   "en": {
+    "title": "Severe tomato postharvest loss driven by substandard supply chain handling",
+    "statement": "Tomatoes exhibit the highest quantitative loss rates among all vegetables examined in Turkey; substandard postharvest handling practices escalate product weight loss by nine-fold relative to good handling practices during transit and retail display.",
+    "existing": "Adoption of good postharvest handling practices (GHP) and packaging protocols.",
+    "shortcoming": "Prevalent poor handling (PHP) across transit and display stages causes accelerated microbial degradation and massive moisture loss.",
+    "doubt": "",
+    "impact": "Tomato weight loss under poor handling conditions is multiplied by nine times compared to recommended postharvest standards."
+   },
+   "strength": "medium",
+   "id": "c00-P3"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S27",
+    "S30"
+   ],
+   "tr": {
+    "title": "Iskarta domateslerin (destrío) yüksek nem ve hızlı bozulma nedeniyle bertaraf güçlüğü",
+    "statement": "İspanya'da taze pazar kalite standartlarını karşılamadığı için ayrılan büyük hacimli ıskarta domatesler (destrío), aşırı nem içeriği ve hızlı çürüme sebebiyle saklanamamakta ve çevre kirliliğine neden olmaktadır.",
+    "existing": "Tahıl samanı, badem kabuğu, şeker pancarı posası veya buğday kepeği gibi kuru yan ürünlerle karıştırılarak silaj yapılması denenmektedir.",
+    "shortcoming": "Yüksek nem oranı nedeniyle ıskarta domates tek başına silolanamamakta, nemi dengelemek için harici kuru tarımsal atık girdisi bulunması zorunlu olmaktadır.",
+    "doubt": "",
+    "impact": "Büyük miktarlarda ortaya çıkan ıskarta domates, hızlı çürümesi nedeniyle değerlendirilmediğinde ciddi bir çevresel atık problemi oluşturmaktadır."
+   },
+   "en": {
+    "title": "Disposal and conservation barriers of culled tomatoes due to extreme moisture and rapid decay",
+    "statement": "In Spain, substantial volumes of harvested tomatoes are discarded (tomate de destrío) for failing cosmetic market standards; their high water content and rapid decomposition trigger environmental hazards and hinder direct conservation.",
+    "existing": "Silage production by co-ensiling culled tomatoes with dry agro-industrial coproducts like cereal straw, almond hulls, beet pulp, or wheat bran.",
+    "shortcoming": "Tomatoes cannot be ensiled alone due to excessive moisture, necessitating nearby availability of compatible dry co-substrates to prevent spoilage and effluent loss.",
+    "doubt": "",
+    "impact": "Massive volumes of culled fresh produce pose disposal and decomposition challenges unless mixed with supplementary co-products."
+   },
+   "strength": "medium",
+   "id": "c00-P4"
+  },
+  {
+   "category": "soil",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S8"
+   ],
+   "tr": {
+    "title": "Salçalık domates topraklarında tuzluluk, besin dengesizliği ve aşırı bakır birikimi",
+    "statement": "Bursa Mustafakemalpaşa'da salçalık domates üretimi yapılan tarım topraklarında ciddi tuzluluk ve mineral dengesizlikleri tespit edilmiştir; alınan örneklerin bakır içeriği yeterlilik eşiğinin 4,59 ila 35,21 katı seviyesinde birikmiştir.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "İncelenen 40 parselin %50'si hafif tuzlu, %5'i orta tuzlu, %83'ü hafif alkali, %82'si mangan bakımından yetersiz ve tamamına yakınında bakır 4,59-35,21 kat fazla bulunmuştur."
+   },
+   "en": {
+    "title": "Salinity, nutritional imbalance, and severe copper accumulation in processing tomato soils",
+    "statement": "Agricultural soils used for processing tomato production in Bursa Mustafakemalpaşa suffer from salinity and critical nutrient imbalances, with copper levels accumulating between 4.59 and 35.21 times above the adequacy threshold.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Of 40 soil samples, 50% are slightly saline, 5% moderately saline, 83% slightly alkaline, 82% deficient in manganese, and copper exceeds adequate levels by 4.59 to 35.21 times."
+   },
+   "strength": "weak",
+   "id": "c00-P5"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S46"
+   ],
+   "tr": {
+    "title": "Örtü altı domates alanlarında Tomato brown rugose fruit virus (ToBRFV) zararı",
+    "statement": "Antalya Demre'deki domates seralarında saptanan ToBRFV virüsü; yapraklarda mozaik, büzüşme, daralma ve meyvelerde nekrotik lekeler ile pürüzlülük oluşturarak ürünü ticari olarak pazarlanamaz hale getirmektedir.",
+    "existing": "Geleneksel virüsler (TMV, ToMV, PepMV, TSWV) için uygulanan rutin teşhis ve kontrol pratikleri yürütülmüştür.",
+    "shortcoming": "Standart testlerle tespit edilemeyen virüs, seralarda hızla yayılarak doğrudan meyve kalitesini bozmaktadır.",
+    "doubt": "",
+    "impact": "Demre'de tespitin yapıldığı 0,7 hektarlık sera alanının yaklaşık %20'si hastalıktan doğrudan etkilenmiştir."
+   },
+   "en": {
+    "title": "Tomato brown rugose fruit virus (ToBRFV) outbreaks in greenhouse tomato cultivation",
+    "statement": "ToBRFV identified in greenhouse tomatoes in Demre, Antalya causes chlorotic mosaic, leaf deformation, and rough fruit surfaces with necrotic patches, directly degrading the commercial marketability of the crop.",
+    "existing": "Standard RT-PCR assays and control protocols aimed at common viruses like TMV, ToMV, and TSWV were applied.",
+    "shortcoming": "These conventional diagnostic protocols failed to detect the emerging pathogen, allowing widespread crop injury before genetic identification.",
+    "doubt": "",
+    "impact": "Approximately 20% of the total 0.7 ha greenhouse area sampled in Demre was diseased."
+   },
+   "strength": "weak",
+   "id": "c00-P6"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S13"
+   ],
+   "tr": {
+    "title": "Örtü altı domateste canavar otu (Phelipanche spp.) istilası ve mücadele yetersizliği",
+    "statement": "Antalya (Elmalı, Kaş) ve Burdur (Çavdır) seralarında domatese musallat olan tam parazit canavar otları (Phelipanche ramosa ve P. aegyptiaca) verim ve kalite kaybına neden olmakta, mevcut mücadele yöntemleri tek başına baskılamada yetersiz kalmaktadır.",
+    "existing": "Mekanik, fiziksel, kimyasal ve biyolojik kontrol teknikleri ile arpa, buğday, yulaf, keten ve fiğ gibi tuzak bitki uygulamaları denenmektedir.",
+    "shortcoming": "Uygulanan mekanik, fiziksel ve kimyasal yöntemlerin hiçbiri paraziti tek başına ortadan kaldırmada yeterli olamamaktadır.",
+    "doubt": "",
+    "impact": "Elmalı, Kaş ve Çavdır ilçelerindeki seralarda parazit popülasyonu yaygın verim ve kalite kaybı yaratmaktadır."
+   },
+   "en": {
+    "title": "Broomrape (Phelipanche spp.) infestation and control failure in greenhouse tomatoes",
+    "statement": "Holoparasitic broomrapes (Phelipanche ramosa and Phelipanche aegyptiaca) in tomato greenhouses of Antalya (Elmalı, Kaş) and Burdur (Çavdır) cause significant yield and quality losses, while existing control methods fail to solve the infestation individually.",
+    "existing": "Mechanical, physical, chemical, and biological measures, alongside trap cropping (barley, wheat, oat, flax, and vetch), are utilized.",
+    "shortcoming": "None of the single mechanical, physical, chemical, or biological methods provide sufficient suppression on their own.",
+    "doubt": "",
+    "impact": "Endemic presence in greenhouse production clusters across Elmalı, Kaş, and Çavdır results in sustained harvest losses."
+   },
+   "strength": "weak",
+   "id": "c00-P7"
+  }
+ ],
+ "rejected": [
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "ES",
+    "EU"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S21",
+    "S22",
+    "S24"
+   ],
+   "tr": {
+    "title": "Kanarya Adaları ve İspanya domates ihracatında yüksek maliyet ve rekabet gücü kaybı",
+    "statement": "Kanarya Adaları menşeili ihracat domatesinin Avrupa pazarındaki teslim maliyetinin kilogram başına 1,05 avronun üzerine çıkması, İspanya anakarası (yaklaşık 0,80 avro) ve Fas (0,70 avronun altında) karşısında rekabet şansını bitirmekte; kamu desteklerine rağmen maliyetler karşılanamamaktadır.",
+    "existing": "Mevcut kamu destek hatları ve finansal sübvansiyonlar uygulanmaktadır.",
+    "shortcoming": "Piyasa fiyatları ve kamu destekleri toplamı üretim ve lojistik maliyetlerini karşılamaya yetmemekte, üretici sayısı azalsa dahi kârlılık sağlanamamaktadır.",
+    "doubt": "",
+    "impact": "Kanarya domatesinin maliyeti 1,05 avro/kg'ı aşarken rakip Fas ürünü 0,70 avronun altındadır; gelirler maliyetlerin altında kalmaktadır."
+   },
+   "en": {
+    "title": "High production costs and loss of competitiveness in Canary Islands and Spanish tomato exports",
+    "statement": "The final delivery cost of Canary Islands export tomatoes to European destination markets exceeds 1.05 euros per kilogram, severely impairing competitive capability against mainland Spain (~0.80 euros) and Morocco (<0.70 euros), rendering operations unprofitable despite subsidies.",
+    "existing": "Public financial support lines and subsidies are currently allocated to producers.",
+    "shortcoming": "Market prices combined with public aids are insufficient to cover overall production and transport costs, leaving farms non-viable.",
+    "doubt": "",
+    "impact": "Canary tomato costs exceed 1.05 EUR/kg compared to under 0.70 EUR/kg for Moroccan competitors, resulting in persistent financial deficits."
+   },
+   "issues": [
+    {
+     "kind": "unsourced_number",
+     "detail": [
+      "0.7"
+     ]
+    }
+   ]
+  }
+ ],
+ "not_found": {
+  "tr": "İspanya ve AB kaynaklarında son dönem girdi maliyet artışları (gübre, enerji) ile kuraklık su kısıtlamalarının domates dekar maliyetlerine etkisine dair sayısal veri bulunamamıştır.",
+  "en": "Quantitative field data regarding the per-hectare impact of recent input cost hikes (fertilizer, energy) and drought water restriction quotas in Spain and the EU could not be found."
+ },
+ "counts": {
+  "news": 0,
+  "paper": 56
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

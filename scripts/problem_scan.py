@@ -133,24 +133,44 @@ def google_news(key, log):
     return out
 
 
-def gdelt(key, log):
-    nm = names(key)
-    q = f'("{nm["en"]}" OR "{nm["tr"][0]}" OR "{nm["es"]}") (sourcecountry:turkey OR sourcecountry:spain)'
-    url = "https://api.gdeltproject.org/api/v2/doc/doc?" + urllib.parse.urlencode(
-        {"query": q, "mode": "artlist", "format": "json", "maxrecords": 50, "timespan": "3months", "sort": "hybridrel"})
-    try:
-        data = json.loads(http_get(url, 60) or "{}")
-    except Exception as e:
-        log.append(f"gdelt: {type(e).__name__}")
-        return []
+def gdelt_search(names, log, maxrecords=40):
+    """GDELT DOC API (son 3 ay). Türkiye ve İspanya kaynakları ayrı sorgulanır; hız sınırı için aralarda beklenir,
+    429/5xx'te bir kez yeniden denenir. Hata kodu günlüğe yazılır."""
+    terms = " OR ".join(f'"{n}"' for n in names if n)
     out = []
-    for a in data.get("articles", []):
-        d = a.get("seendate", "")[:8]
-        out.append({"type": "news", "lang": (a.get("language") or "")[:2].lower(), "title": clean(a.get("title"), 300),
-                    "text": "", "outlet": a.get("domain", ""), "date": f"{d[:4]}-{d[4:6]}-{d[6:8]}" if len(d) == 8 else "",
-                    "url": a.get("url", ""), "via": "GDELT"})
+    for country in ("turkey", "spain"):
+        url = "https://api.gdeltproject.org/api/v2/doc/doc?" + urllib.parse.urlencode(
+            {"query": f"({terms}) sourcecountry:{country}", "mode": "artlist", "format": "json",
+             "maxrecords": maxrecords, "timespan": "3months", "sort": "hybridrel"})
+        data = None
+        for attempt in range(2):
+            try:
+                raw = http_get(url, 60)
+                data = json.loads(raw) if raw.strip().startswith("{") else {}
+                if not data and raw.strip():
+                    log.append(f"gdelt/{country}: {raw.strip()[:60]}")
+                break
+            except urllib.error.HTTPError as e:
+                log.append(f"gdelt/{country}: HTTP {e.code}")
+                if e.code not in (429, 500, 502, 503) or attempt:
+                    break
+                time.sleep(12)
+            except Exception as e:
+                log.append(f"gdelt/{country}: {type(e).__name__}")
+                break
+        for a in (data or {}).get("articles", []):
+            d = a.get("seendate", "")[:8]
+            out.append({"type": "news", "lang": (a.get("language") or "")[:2].lower(), "title": clean(a.get("title"), 300),
+                        "text": "", "outlet": a.get("domain", ""),
+                        "date": f"{d[:4]}-{d[4:6]}-{d[6:8]}" if len(d) == 8 else "", "url": a.get("url", ""), "via": "GDELT"})
+        time.sleep(6)  # GDELT: en fazla 5 saniyede bir istek
     log.append(f"gdelt: {len(out)}")
     return out
+
+
+def gdelt(key, log):
+    nm = names(key)
+    return gdelt_search([nm["en"], nm["tr"][0], nm["es"]], log, 25)
 
 
 def openalex(key, log):

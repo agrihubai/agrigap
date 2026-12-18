@@ -89,23 +89,7 @@ def google_news(key, log):
 
 def gdelt(key, log):
     m = MACH[key]
-    names = [m["en"][0], m["tr"][0], m["es"][0]]
-    q = f'({q_or(names)}) (sourcecountry:turkey OR sourcecountry:spain)'
-    url = "https://api.gdeltproject.org/api/v2/doc/doc?" + urllib.parse.urlencode(
-        {"query": q, "mode": "artlist", "format": "json", "maxrecords": 40, "timespan": "3months", "sort": "hybridrel"})
-    try:
-        data = json.loads(ps.http_get(url, 60) or "{}")
-    except Exception as e:
-        log.append(f"gdelt: {type(e).__name__}")
-        return []
-    out = []
-    for a in data.get("articles", []):
-        d = a.get("seendate", "")[:8]
-        out.append({"type": "news", "lang": (a.get("language") or "")[:2].lower(), "title": ps.clean(a.get("title"), 300),
-                    "text": "", "outlet": a.get("domain", ""), "date": f"{d[:4]}-{d[4:6]}-{d[6:8]}" if len(d) == 8 else "",
-                    "url": a.get("url", ""), "via": "GDELT"})
-    log.append(f"gdelt: {len(out)}")
-    return out
+    return ps.gdelt_search([m["en"][0], m["tr"][0], m["es"][0]], log, 20)
 
 
 def openalex(key, log):

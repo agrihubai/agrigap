@@ -632,9 +632,11 @@
     "focus_en": "Field monitoring (disease, yield) — machinery & hardware: 416 publications worldwide, none from TR",
     "crop_label_en": "Barley",
     "query": "(barley) AND (monitoring OR \"disease detection\" OR \"yield estimation\" OR \"yield prediction\" OR phenotyping OR scouting) AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)",
-    "status": "pending",
+    "status": "published",
     "suggested_by": "Teknoloji Boşluk Haritası",
-    "matrix_cell": "c34|scout|mech"
+    "matrix_cell": "c34|scout|mech",
+    "report": "discoveries/2026-12-18-trg-038-arpa.md",
+    "processed_at": "2026-12-18T05:19:44.533873+00:00"
   },
   {
     "id": "TRG-039",
@@ -648,9 +650,11 @@
     "focus_en": "Tillage & soil analysis — software & ai: 193 publications worldwide, none from TR",
     "crop_label_en": "Maize",
     "query": "(maize OR corn) AND (tillage OR \"soil preparation\" OR seedbed OR plough OR plow OR subsoiler OR \"soil sampling\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
-    "status": "pending",
+    "status": "published",
     "suggested_by": "Teknoloji Boşluk Haritası",
-    "matrix_cell": "c35|soil|digi"
+    "matrix_cell": "c35|soil|digi",
+    "report": "discoveries/2026-12-18-trg-039-misir.md",
+    "processed_at": "2026-12-18T05:19:48.323548+00:00"
   },
   {
     "id": "TRG-040",
@@ -1241,5 +1245,72 @@
     "d_candidate": true,
     "report": "discoveries/2026-12-16-trg-074-trabzon-hurmasi.md",
     "processed_at": "2026-12-16T11:56:45.692836+00:00"
+  },
+  {
+    "id": "TRG-075",
+    "production_system": "Çok Yıllık Bahçe & Bağcılık",
+    "crop_group": "Meyveler",
+    "crop": "Avokado",
+    "crop_en": "avocado",
+    "stage": "Toprak & Girdi",
+    "region": "TR",
+    "focus": "Ekim, dikim & aşılama işinde yazılım & yapay zekâ: dünyada 92 yayın var, TR kaynaklı yayın yok",
+    "focus_en": "Sowing, planting & grafting — software & ai: 92 publications worldwide, none from TR",
+    "crop_label_en": "Avocado",
+    "query": "(avocado) AND (sowing OR seeding OR seeder OR transplanting OR transplanter OR planting OR grafting) AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+    "status": "pending",
+    "suggested_by": "Teknoloji Boşluk Haritası",
+    "matrix_cell": "c30|plant|digi"
+  },
+  {
+    "id": "TRG-076",
+    "production_system": "Açık Tarla Tarımı",
+    "crop_group": "Tarla Bitkileri",
+    "crop": "Mercimek",
+    "crop_en": "lentil",
+    "stage": "Yetiştirme & Bitki Koruma",
+    "region": "TR+EU",
+    "focus": "İklim koruma (don, dolu, sera iklimi) işinde makine & donanım: dünyada yalnızca 2 yayın; aynı gruptaki ürünlerde bu iş için ortanca 26 yayın",
+    "focus_en": "Climate protection (frost, hail, greenhouse climate) — Machinery & hardware: only 2 publications worldwide; median of 26 for this task in the same crop group",
+    "crop_label_en": "Lentil",
+    "query": "(lentil) AND (frost OR hail OR \"shade net\" OR shading OR \"greenhouse climate\" OR windbreak) AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)",
+    "status": "published",
+    "suggested_by": "Teknoloji Boşluk Haritası (D adayı)",
+    "matrix_cell": "c41|climate|mech",
+    "d_candidate": true,
+    "report": "discoveries/2026-12-18-trg-076-mercimek.md",
+    "processed_at": "2026-12-18T05:19:38.048602+00:00"
+  },
+  {
+    "id": "TRG-077",
+    "production_system": "Açık Tarla Tarımı",
+    "crop_group": "Tarla Bitkileri",
+    "crop": "Arpa",
+    "crop_en": "barley",
+    "crop_label_en": "Barley",
+    "stage": "Yetiştirme & Bitki Koruma",
+    "region": "TR",
+    "focus": "Saha gözlemi (hastalık, verim izleme) işinde makine & donanım: dünyada 416 yayın var, TR kaynaklı yayın yok — pazar ve maliyet yapısıyla kesişimi",
+    "focus_en": "Field monitoring (disease, yield) — machinery & hardware: 416 publications worldwide, none from TR — overlap with market and cost structure",
+    "query": "((barley) AND (monitoring OR \"disease detection\" OR \"yield estimation\" OR \"yield prediction\" OR phenotyping OR scouting) AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)) AND (price OR market OR consumer OR economic OR cost OR profitability)",
+    "link_domain": "market",
+    "status": "pending",
+    "suggested_by": "TRG-038"
+  },
+  {
+    "id": "TRG-078",
+    "production_system": "Açık Tarla Tarımı",
+    "crop_group": "Tarla Bitkileri",
+    "crop": "Mısır",
+    "crop_en": "maize OR corn",
+    "crop_label_en": "Maize",
+    "stage": "Toprak & Girdi",
+    "region": "TR",
+    "focus": "Toprak işleme & analiz işinde yazılım & yapay zekâ: dünyada 193 yayın var, TR kaynaklı yayın yok — toprak sağlığıyla kesişimi",
+    "focus_en": "Tillage & soil analysis — software & ai: 193 publications worldwide, none from TR — overlap with soil health",
+    "query": "((maize OR corn) AND (tillage OR \"soil preparation\" OR seedbed OR plough OR plow OR subsoiler OR \"soil sampling\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)) AND (\"soil organic\" OR \"soil health\" OR erosion OR microbiome)",
+    "link_domain": "soil",
+    "status": "pending",
+    "suggested_by": "TRG-039"
   }
 ]

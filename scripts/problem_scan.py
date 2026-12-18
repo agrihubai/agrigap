@@ -248,8 +248,8 @@ def build_prompt(key, sources):
     return "\n".join(lines)
 
 
-def gemini_extract(models, prompt):
-    body = {"systemInstruction": {"parts": [{"text": SYSTEM}]},
+def gemini_extract(models, prompt, system=None):
+    body = {"systemInstruction": {"parts": [{"text": system or SYSTEM}]},
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}
     tried = []

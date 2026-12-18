@@ -1,0 +1,669 @@
+{
+ "generated": "2026-12-18T12:16:04+00:00",
+ "groups": {
+  "tillage": {
+   "tr": "Toprak işleme",
+   "en": "Tillage"
+  },
+  "sowing": {
+   "tr": "Ekim ve dikim",
+   "en": "Sowing and planting"
+  },
+  "fertilising": {
+   "tr": "Gübreleme",
+   "en": "Fertilising"
+  },
+  "spraying": {
+   "tr": "İlaçlama",
+   "en": "Spraying"
+  },
+  "irrigation": {
+   "tr": "Sulama",
+   "en": "Irrigation"
+  },
+  "harvest": {
+   "tr": "Hasat",
+   "en": "Harvest"
+  },
+  "transport": {
+   "tr": "Taşıma ve yükleme",
+   "en": "Transport and loading"
+  },
+  "livestock": {
+   "tr": "Hayvancılık",
+   "en": "Livestock"
+  },
+  "greenhouse_post": {
+   "tr": "Sera ve hasat sonrası",
+   "en": "Greenhouse and post-harvest"
+  }
+ },
+ "order": [
+  "m11",
+  "m31",
+  "m01",
+  "m23",
+  "m17",
+  "m36",
+  "m15",
+  "m12",
+  "m30",
+  "m16",
+  "m19",
+  "m04",
+  "m29",
+  "m25",
+  "m38",
+  "m39",
+  "m09",
+  "m05",
+  "m07",
+  "m08",
+  "m13",
+  "m14",
+  "m18",
+  "m20",
+  "m21",
+  "m22",
+  "m24",
+  "m26",
+  "m27",
+  "m28",
+  "m32",
+  "m33",
+  "m34",
+  "m35",
+  "m37",
+  "m02",
+  "m03",
+  "m06",
+  "m10"
+ ],
+ "machines": [
+  {
+   "machine": "m11",
+   "group": "fertilising",
+   "tr": "gübre dağıtıcı",
+   "en": "fertiliser spreader",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m31",
+   "group": "transport",
+   "tr": "traktör kepçesi",
+   "en": "front loader tractor",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m01",
+   "group": "tillage",
+   "tr": "pulluk",
+   "en": "plough",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m23",
+   "group": "harvest",
+   "tr": "biçerdöver",
+   "en": "combine harvester",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 5
+  },
+  {
+   "machine": "m17",
+   "group": "spraying",
+   "tr": "sırt pülverizatörü",
+   "en": "knapsack sprayer",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 1
+  },
+  {
+   "machine": "m36",
+   "group": "greenhouse_post",
+   "tr": "sera arabası",
+   "en": "greenhouse trolley",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m15",
+   "group": "spraying",
+   "tr": "tarla pülverizatörü",
+   "en": "boom sprayer",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 1
+  },
+  {
+   "machine": "m12",
+   "group": "fertilising",
+   "tr": "sıvı gübre tankeri",
+   "en": "slurry tanker",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m30",
+   "group": "transport",
+   "tr": "traktör",
+   "en": "farm tractor",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 1
+  },
+  {
+   "machine": "m16",
+   "group": "spraying",
+   "tr": "atomizör",
+   "en": "airblast sprayer",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m19",
+   "group": "irrigation",
+   "tr": "damla sulama",
+   "en": "drip irrigation",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m04",
+   "group": "tillage",
+   "tr": "rotovatör",
+   "en": "rotary tiller",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 1
+  },
+  {
+   "machine": "m29",
+   "group": "harvest",
+   "tr": "fındık toplama makinesi",
+   "en": "hazelnut harvester",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 1
+  },
+  {
+   "machine": "m25",
+   "group": "harvest",
+   "tr": "pamuk toplama makinesi",
+   "en": "cotton picker",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 1
+  },
+  {
+   "machine": "m38",
+   "group": "greenhouse_post",
+   "tr": "kurutma makinesi",
+   "en": "grain dryer",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 4
+  },
+  {
+   "machine": "m39",
+   "group": "greenhouse_post",
+   "tr": "boylama makinesi",
+   "en": "fruit grading machine",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 3
+  },
+  {
+   "machine": "m09",
+   "group": "sowing",
+   "tr": "fide dikim makinesi",
+   "en": "vegetable transplanter",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m05",
+   "group": "tillage",
+   "tr": "dipkazan",
+   "en": "subsoiler",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m07",
+   "group": "sowing",
+   "tr": "mibzer",
+   "en": "seed drill",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m08",
+   "group": "sowing",
+   "tr": "hassas ekim makinesi",
+   "en": "precision planter",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m13",
+   "group": "fertilising",
+   "tr": "ahır gübresi dağıtıcı",
+   "en": "manure spreader",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m14",
+   "group": "fertilising",
+   "tr": "fertigasyon",
+   "en": "fertigation system",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m18",
+   "group": "spraying",
+   "tr": "sera ilaçlama",
+   "en": "greenhouse sprayer",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m20",
+   "group": "irrigation",
+   "tr": "tamburlu sulama",
+   "en": "sprinkler irrigation",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 1
+  },
+  {
+   "machine": "m21",
+   "group": "irrigation",
+   "tr": "pivot sulama",
+   "en": "center pivot irrigation",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m22",
+   "group": "irrigation",
+   "tr": "dalgıç pompa",
+   "en": "irrigation pump",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m24",
+   "group": "harvest",
+   "tr": "patates hasat makinesi",
+   "en": "potato harvester",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 1
+  },
+  {
+   "machine": "m26",
+   "group": "harvest",
+   "tr": "silaj makinesi",
+   "en": "forage harvester",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m27",
+   "group": "harvest",
+   "tr": "balya makinesi",
+   "en": "baler",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 1
+  },
+  {
+   "machine": "m28",
+   "group": "harvest",
+   "tr": "sarsıcı hasat makinesi",
+   "en": "tree shaker",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 1
+  },
+  {
+   "machine": "m32",
+   "group": "transport",
+   "tr": "tarım römorku",
+   "en": "farm trailer",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m33",
+   "group": "livestock",
+   "tr": "sağım makinesi",
+   "en": "milking machine",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m34",
+   "group": "livestock",
+   "tr": "yem karma makinesi",
+   "en": "feed mixer wagon",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m35",
+   "group": "livestock",
+   "tr": "gübre sıyırıcı",
+   "en": "manure scraper",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m37",
+   "group": "greenhouse_post",
+   "tr": "sera havalandırma",
+   "en": "greenhouse ventilation",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m02",
+   "group": "tillage",
+   "tr": "kültivatör",
+   "en": "field cultivator",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m03",
+   "group": "tillage",
+   "tr": "diskaro",
+   "en": "disc harrow",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m06",
+   "group": "tillage",
+   "tr": "merdane",
+   "en": "land roller",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  },
+  {
+   "machine": "m10",
+   "group": "sowing",
+   "tr": "patates dikim makinesi",
+   "en": "potato planter",
+   "date": "",
+   "status": "queued",
+   "needs": 0,
+   "types": {
+    "inadequate": 0,
+    "better_exists": 0,
+    "new_need": 0
+   },
+   "linked": 0
+  }
+ ]
+}

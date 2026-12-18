@@ -1,0 +1,89 @@
+name: AgriGap Makineler (ücretsiz)
+
+# Tarım makinelerinin (pulluk, gübre dağıtıcı, kepçe…) bugün nerede yetmediğini haberlerden ve yayınlardan bulur:
+# yetersiz kalan, daha iyisi olup yaygınlaşmayan ve yeni ortaya çıkan ihtiyaçlar. Ücretsiz Gemini yalnızca toplanan
+# kaynakları okur. Salı, Perşembe ve Cumartesi çalışır (Gerçek Sorunlar Pzt/Çar/Cum; ücretsiz kota paylaşılmasın diye).
+# Her seferinde sıradaki 3 makine (machines/config.json). Elle: Actions → AgriGap Makineler → Run workflow.
+
+on:
+  schedule:
+    - cron: '41 8,11,15 * * 2,4,6'
+  push:
+    branches: [main]
+    paths: ['machines/config.json', 'scripts/machine_scan.py']
+  workflow_dispatch:
+    inputs:
+      machines:
+        description: 'Makine anahtarları, virgülle (ör. m11,m31). Boş: sıradaki makineler.'
+        required: false
+        default: ''
+      count:
+        description: 'Boş bırakılırsa taranacak makine sayısı'
+        required: false
+        default: '3'
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: agrigap-makineler
+  cancel-in-progress: false
+
+jobs:
+  makineler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Bugün zaten çalıştı mı?
+        id: guard
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          TODAY=$(date -u +%Y-%m-%d)
+          # Bugün çalışıp tüm ürünlerde başarılı olduysa atla; yapay zekâ adımı kota yüzünden düştüyse yedek deneme yeniden dener.
+          LAST=$(python -c "import json;d=json.load(open('machines/last_run.json'));ok=all(r.get('status')=='ok' for r in d['results'].values());print(d.get('started','')[:10] if ok else '')" 2>/dev/null || true)
+          if [ "$EVENT" = "schedule" ] && [ "$LAST" = "$TODAY" ]; then
+            echo "Bugün zaten çalıştı."; echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Kaynak topla ve makine ihtiyaçlarını çıkar
+        id: scan
+        if: steps.guard.outputs.skip != 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          MACHINES: ${{ inputs.machines }}
+          COUNT: ${{ inputs.count || '3' }}
+        run: python scripts/machine_scan.py
+
+      - name: main dalına yükle
+        if: steps.guard.outputs.skip != 'true'
+        run: |
+          git config user.name "agrigap-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add machines
+          git diff --cached --quiet && { echo "Değişiklik yok."; exit 0; }
+          git commit -m "makineler: $(python -c "import json;print(', '.join(json.load(open('machines/last_run.json'))['machines']))")"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            echo "Yükleme denemesi $i başarısız; tekrar deneniyor."; sleep 10
+          done
+          exit 1
+
+      - name: Siteyi yenile (GitHub Pages)
+        if: steps.guard.outputs.skip != 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" || true

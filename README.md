@@ -32,6 +32,16 @@ Her ürün için sahadaki gerçek sorunlar; yalnızca makalelerden değil, haber
 
 Pazartesi, Çarşamba ve Cuma sabahı sıradaki 3 ürün taranır; sıra [`problems/config.json`](problems/config.json) içindedir (önce C ve D raporlarındaki ürünler). Veri: `problems/<ürün>.json`, `problems/index.json`, son çalışma günlüğü `problems/last_run.json`. Bu adım sonraki aşamaların (sorun kartları, makine tasarımcıları için çözüm önerileri) temelidir.
 
+### Makineler (yeni sekme)
+
+Bir zamanın sorunlarını çözmek için doğan makinelerin (pulluk, gübre dağıtıcı, kepçe, biçerdöver…) bugün nerede yetmediğini bulur ([`scripts/machine_scan.py`](scripts/machine_scan.py), [`agrigap-makineler.yml`](.github/workflows/agrigap-makineler.yml)). Gerçek Sorunlar ile aynı altyapı: haber + yayın kaynakları toplanır, ücretsiz Gemini yalnızca bunları okur, aynı otomatik kontroller uygulanır. İhtiyaçlar üç türe ayrılır:
+
+- **Yetersiz kalıyor:** ihtiyaç aynı ama koşullar değişti (mevzuat, işçilik, yakıt, toprak, iklim, küçük/eğimli parsel, iş güvenliği…).
+- **Daha iyisi var, yaygın değil:** daha etkili sürüm var; neden yaygınlaşmadığı kaynaklardan yazılır.
+- **Yeni ihtiyaç:** yeni ortaya çıkan, uygun aleti olmayan sorun.
+
+Her ihtiyaçta "neyi yapamıyor", "daha iyi sürümler", "neden yaygın değil" ve "yeni tasarımın şartı" alanları vardır; çözüm ya da icat önerilmez. Gerçek Sorunlar'daki ilgili ürün sorunları makineye kural tabanlı bağlanır. 39 makine, 9 grup ([`machines/config.json`](machines/config.json)); Salı, Perşembe ve Cumartesi 3'er makine taranır.
+
 ### Teknoloji Boşluk Haritası
 
 Uygulamanın ikinci sekmesi. 48 ürün × 18 iş adımı (toprak işlemeden hasada, depolamadan stok ve maliyet takibine) tablosunun her hücresi için iki katmanda yayın sayar: **makine & donanım** ve **yazılım & yapay zekâ**. Sayılar yazar ülkesine göre bölünür (dünya, Türkiye, İspanya, AB). Mor hücreler dünyada neredeyse hiç çalışılmamış konuları, sarı hücreler dünyada çalışılmış ama seçilen bölgede yayını olmayan (aktarım adayı) konuları gösterir.

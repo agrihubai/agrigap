@@ -196,6 +196,9 @@ table.mx td.sel button{outline:3px solid var(--loam);outline-offset:-3px}
 .pb-tag.mach{background:var(--loam);color:var(--film)}
 .pb-card details{font-size:13px}.pb-card details li{margin:3px 0}
 .pb-meta{color:var(--mute);font-size:14px;margin:4px 0 14px}
+.mc-group{margin:10px 0 2px;font-size:13px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.pb-tag.t-inadequate{background:#F6DED3;color:#7A2E10}.pb-tag.t-better_exists{background:#DCE8F4;color:#1F4E7A}.pb-tag.t-new_need{background:#E5DDF3;color:#4B2E7A}
+.pb-card dd.req{font-weight:600}
 .id-intro{max-width:72ch;color:var(--mute);margin:20px 0 10px}
 .id-stage{display:flex;gap:10px;align-items:flex-start;background:var(--sheet);border:1px dashed var(--line);border-radius:12px;padding:12px 14px;margin:0 0 16px;font-size:14px;max-width:760px}
 .id-sec{margin:22px 0 0}
@@ -340,6 +343,7 @@ tr.det dt{color:var(--mute)}tr.det dd{margin:0;word-break:break-word}
   <nav class="tabs" aria-label="AgriGap">
     <a href="#/" data-tab="reports" data-i18n="tabReports"></a>
     <a href="#/sorunlar" data-tab="problems" data-i18n="tabProb"></a>
+    <a href="#/makineler" data-tab="machines" data-i18n="tabMach"></a>
     <a href="#/harita" data-tab="map" data-i18n="tabMap"></a>
     <a href="#/atlas" data-tab="atlas" data-i18n="tabAtlas"></a>
     <a href="#/oneriler" data-tab="ideas" data-i18n="tabIdeas"></a>
@@ -374,7 +378,12 @@ const T = {
     back:"Tüm raporlar", decision:"Durum kararı", crop:"Ürün", region:"Bölge", solution:"Çözüm türü", date:"Tarih",
     md:"Raporun Markdown dosyası", enNote:"", trOnly:"", link:"Görünmeyen bağlantı",
     auto:"Otomatik tarama", deep:"Derin rapor", kind:"Rapor türü",
-    tabProb:"Gerçek Sorunlar",
+    tabProb:"Gerçek Sorunlar", tabMach:"Makineler",
+    mcIntro:"Bir zamanın sorunlarını çözmek için doğan makineler (pulluk, gübre dağıtıcı, kepçe…) bugün nerede yetmiyor? Her makine için haberler ve Türkçe, İspanyolca, İngilizce yayınlar toplanır; ücretsiz bir yapay zekâ (Gemini) yalnızca bu kaynakları okuyup ihtiyaçları üç türe ayırır: koşullar değiştiği için yetersiz kalan, daha iyisi olduğu hâlde yaygınlaşmayan ve yeni ortaya çıkan, aleti olmayan ihtiyaçlar. Çözüm ya da icat önermez; yalnızca yeni bir tasarımın karşılaması gereken şartı kaynaklara dayanarak yazar. Kaynaksız ya da kaynağında geçmeyen sayı yazan ihtiyaç otomatik olarak reddedilir. Gerçek Sorunlar sekmesindeki ilgili ürün sorunları da makineye bağlanır. İnsan tarafından doğrulanmamıştır.",
+    mcType:{inadequate:"Yetersiz kalıyor",better_exists:"Daha iyisi var, yaygın değil",new_need:"Yeni ihtiyaç"},
+    mcDriver:{regulation:"mevzuat",labour:"işçilik",energy_cost:"enerji/yakıt",input_cost:"girdi maliyeti",soil:"toprak",climate_water:"iklim & su",small_farm_slope:"küçük/eğimli parsel",safety:"iş güvenliği",precision_data:"hassasiyet & veri",environment:"çevre",crop_quality:"ürün kalitesi",other:"diğer"},
+    mcBorn:"İlk çözdüğü sorun", mcShortfall:"Neyi yapamıyor", mcBetter:"Daha iyi sürümler", mcWhyNot:"Neden yaygın değil", mcReq:"Yeni tasarımın şartı",
+    mcLinked:n=>`Ürün taramasından bağlı sorunlar (${n})`, mcNone:"Henüz taranmış makine yok. İlk tarama tamamlanınca burada görünecek.", mcEmpty:"Bu makinede kontrolden geçen ihtiyaç yok.", mcCrops:"Ürünler",
     pbIntro:"Her ürün için sahadaki gerçek sorunlar. Kaynaklar haberler (Google News, GDELT) ile Türkçe, İspanyolca ve İngilizce yayın ve bildirilerdir (OpenAlex). Ücretsiz bir yapay zekâ (Gemini) yalnızca bu kaynakları okur ve sorunları çıkarır; çözüm önermez. Kaynağı olmayan ya da kaynağında geçmeyen sayı yazan sorun otomatik olarak reddedilir. Kanıt gücü kural tabanlıdır: güçlü = en az 3 kaynak, hem haber hem yayın; orta = 2 kaynak; zayıf = 1 kaynak. İnsan tarafından doğrulanmamıştır.",
     pbPick:"Ürün seç", pbQueued:"sırada", pbNone:"Henüz taranmış ürün yok. İlk tarama tamamlanınca burada görünecek.",
     pbMeta:(d,n,p,m)=>`Tarama: ${d} · ${n} haber, ${p} yayın · model: ${m||"—"}`, pbMachOnly:"Yalnızca makine/ekipmanla çözülebilecekler",
@@ -433,7 +442,12 @@ const T = {
     back:"All reports", decision:"Decision", crop:"Crop", region:"Region", solution:"Solution type", date:"Date",
     md:"Markdown source of this report", enNote:"This in-depth report is available in Turkish only.", trOnly:"Turkish only", link:"Hidden link",
     auto:"Automatic scan", deep:"In-depth report", kind:"Report type",
-    tabProb:"Real Problems",
+    tabProb:"Real Problems", tabMach:"Machines",
+    mcIntro:"Machines born to solve the problems of their time (ploughs, fertiliser spreaders, loaders…): where do they fall short today? For each machine, news and Turkish, Spanish and English papers are collected; a free AI (Gemini) only reads these sources and sorts the needs into three types: falling short because conditions changed, a better option exists but has not spread, and a new need with no suitable tool. It does not propose solutions or inventions; it only states, from the sources, what a new design would have to meet. A need with no source, or with a number its source does not contain, is rejected automatically. Related crop problems from the Real Problems tab are linked to each machine. Not verified by a human.",
+    mcType:{inadequate:"Falls short",better_exists:"Better exists, not adopted",new_need:"New need"},
+    mcDriver:{regulation:"regulation",labour:"labour",energy_cost:"energy/fuel",input_cost:"input costs",soil:"soil",climate_water:"climate & water",small_farm_slope:"small/sloped plots",safety:"safety",precision_data:"precision & data",environment:"environment",crop_quality:"crop quality",other:"other"},
+    mcBorn:"Originally solved", mcShortfall:"What it cannot do", mcBetter:"Better versions", mcWhyNot:"Why not adopted", mcReq:"Requirement for a new design",
+    mcLinked:n=>`Linked problems from the crop scan (${n})`, mcNone:"No machine scanned yet. Results will appear here after the first scan.", mcEmpty:"No need passed the checks for this machine.", mcCrops:"Crops",
     pbIntro:"Real field problems for each crop. Sources are news (Google News, GDELT) and Turkish, Spanish and English papers and proceedings (OpenAlex). A free AI (Gemini) only reads these sources and extracts the problems; it does not propose solutions. A problem with no source, or with a number that its source does not contain, is rejected automatically. Evidence strength is rule-based: strong = at least 3 sources, both news and papers; medium = 2 sources; weak = 1 source. Not verified by a human.",
     pbPick:"Pick a crop", pbQueued:"queued", pbNone:"No crop scanned yet. Results will appear here after the first scan.",
     pbMeta:(d,n,p,m)=>`Scanned: ${d} · ${n} news, ${p} papers · model: ${m||"—"}`, pbMachOnly:"Only problems a machine or equipment could solve",
@@ -1009,6 +1023,63 @@ function showCrop(){
   problemsPage();
 }
 
+/* ---------- Makineler ---------- */
+const mc = {index:null, data:{}, sel:"", loading:false};
+function loadMachines(){
+  if(mc.index) return Promise.resolve();
+  return fetch("machines/index.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{mc.index=d||{machines:[],groups:{}};}).catch(()=>{mc.index={machines:[],groups:{}};});
+}
+function machinesPage(){
+  if(!mc.index){ app.innerHTML = `<p class="id-intro">${t("mcIntro")}</p>`; return; }
+  const rows = mc.index.machines||[], G = mc.index.groups||{};
+  const done = rows.filter(r=>r.status && r.status!=="queued");
+  if(!mc.sel && done.length) mc.sel = done[0].machine;
+  const nm = r => lang==="en" ? r.en : r.tr;
+  const groups = Object.keys(G).filter(g=>rows.some(r=>r.group===g));
+  const chips = groups.map(g=>`<div class="mc-group">${esc((G[g]||{})[lang]||g)}</div><div class="pb-crops">`+rows.filter(r=>r.group===g).map(r=>
+    r.status==="queued" ? `<button type="button" disabled>${esc(nm(r))} <small>${t("pbQueued")}</small></button>`
+    : `<button type="button" data-k="${r.machine}" aria-pressed="${r.machine===mc.sel}">${esc(nm(r))} <small>${r.needs}</small></button>`).join("")+`</div>`).join("");
+  let body = "";
+  const d = mc.data[mc.sel];
+  if(!done.length) body = `<p class="why">${t("mcNone")}</p>`;
+  else if(!d) body = `<p class="why" role="status">…</p>`;
+  else {
+    const L = x => (x&&x[lang]) || (x&&x.tr) || {};
+    const by = Object.fromEntries(d.sources.map(s=>[s.id,s]));
+    const src = s => `<li>[${s.id}] <span class="pb-tag">${t("pbType")[s.type]||s.type}</span>${s.url?`<a href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.title)}</a>`:esc(s.title)} <span class="pb-meta">${esc([s.outlet,s.date].filter(Boolean).join(" · "))}</span></li>`;
+    const card = n => { const x = L(n);
+      return `<article class="pb-card">
+        <span class="pb-tag t-${n.type}">${t("mcType")[n.type]}</span><span class="pb-tag ${n.strength}">${t("pbStr")[n.strength]}</span><span class="pb-tag">${esc(t("mcDriver")[n.driver]||n.driver)}</span>${(n.region||[]).map(r=>`<span class="pb-tag">${esc(r)}</span>`).join("")}
+        <h3>${esc(x.title)}</h3><p class="st">${esc(x.statement)}</p>
+        <dl>${x.shortfall?`<dt>${t("mcShortfall")}</dt><dd>${esc(x.shortfall)}</dd>`:""}${x.better_versions?`<dt>${t("mcBetter")}</dt><dd>${esc(x.better_versions)}</dd>`:""}
+        ${x.why_not_adopted?`<dt>${t("mcWhyNot")}</dt><dd class="doubt">${esc(x.why_not_adopted)}</dd>`:""}${x.requirement?`<dt>${t("mcReq")}</dt><dd class="req">${esc(x.requirement)}</dd>`:""}
+        ${(n.crops||[]).length?`<dt>${t("mcCrops")}</dt><dd>${esc(n.crops.join(", "))}</dd>`:""}</dl>
+        <details><summary>${t("pbSources")(n.sources.length)}</summary><ul>${n.sources.map(id=>by[id]).filter(Boolean).map(src).join("")}</ul></details>
+      </article>`; };
+    const born = L(d.born_for), nf = L(d.not_found);
+    const linked = d.linked||[];
+    body = `<p class="pb-meta">${t("pbMeta")(d.date,d.counts.news,d.counts.paper,d.model)}</p>
+      ${typeof born==="string"&&born?`<p class="pb-meta"><b>${t("mcBorn")}:</b> ${esc(born)}</p>`:""}
+      ${d.status==="gemini_failed"?`<p class="why">${t("pbFailed")}</p>`:""}
+      ${d.needs.length?d.needs.map(card).join(""):d.status==="ok"?`<p class="why">${t("mcEmpty")}</p>`:""}
+      ${linked.length?`<section class="pb-card"><h3>${t("mcLinked")(linked.length)}</h3><ul>${linked.map(l=>`<li><a href="#/sorunlar" data-crop="${l.crop}">${esc(lang==="en"?l.crop_en:l.crop_tr)}</a>: ${esc(lang==="en"?(l.en||l.tr):l.tr)} <span class="pb-tag ${l.strength}">${t("pbStr")[l.strength]||""}</span></li>`).join("")}</ul></section>`:""}
+      ${typeof nf==="string"&&nf?`<p class="pb-meta"><b>${t("pbNotFound")}:</b> ${esc(nf)}</p>`:""}
+      ${d.rejected.length?`<details class="pb-meta"><summary>${t("pbRejected")(d.rejected.length)}</summary><ul>${d.rejected.map(n=>`<li>${esc(L(n).title||L(n).statement)} — ${esc(n.issues.map(i=>i.kind+(Array.isArray(i.detail)&&i.detail.length?": "+i.detail.join(", "):"")).join("; "))}</li>`).join("")}</ul></details>`:""}
+      <details class="pb-meta"><summary>${t("pbSources")(d.sources.length)}</summary><ul>${d.sources.map(src).join("")}</ul></details>`;
+  }
+  app.innerHTML = `<p class="id-intro">${t("mcIntro")}</p>${chips}<section class="id-sec">${body}</section>`;
+  app.querySelectorAll(".pb-crops button[data-k]").forEach(b=>b.onclick=()=>{mc.sel=b.dataset.k; showMachine();});
+  app.querySelectorAll("a[data-crop]").forEach(a=>a.onclick=()=>{pb.sel=a.dataset.crop;});
+  if(mc.sel && !mc.data[mc.sel] && !mc.loading) showMachine();
+}
+function showMachine(){
+  if(!mc.data[mc.sel]){ mc.loading = true; const k = mc.sel;
+    fetch(`machines/${k}.json`,{cache:"no-store"}).then(r=>r.json()).then(d=>{mc.data[k]=d;})
+      .catch(()=>{ mc.data[k] = {sources:[],needs:[],rejected:[],counts:{news:0,paper:0},date:"—",not_found:{},born_for:{}}; })
+      .then(()=>{ mc.loading = false; if(location.hash.startsWith("#/makineler")) machinesPage(); }); }
+  machinesPage();
+}
+
 /* ---------- Etki ve Değer Atlası ---------- */
 const atl = {loaded:false, err:false, promise:null, cfg:null, src:{}, obs:[], checks:[], techs:{}, products:[],
   sel:{p:[], r:[], s:[], c:[], i:[]}, sub:null, res:null, open:new Set()};
@@ -1395,7 +1466,7 @@ function oppsHtml(){
 }
 
 function route(){
-  const tab = location.hash.startsWith("#/harita") ? "map" : location.hash.startsWith("#/mevzuat") ? "reg" : location.hash.startsWith("#/oneriler") ? "ideas" : location.hash.startsWith("#/atlas") ? "atlas" : location.hash.startsWith("#/sorunlar") ? "problems" : "reports";
+  const tab = location.hash.startsWith("#/harita") ? "map" : location.hash.startsWith("#/mevzuat") ? "reg" : location.hash.startsWith("#/oneriler") ? "ideas" : location.hash.startsWith("#/atlas") ? "atlas" : location.hash.startsWith("#/sorunlar") ? "problems" : location.hash.startsWith("#/makineler") ? "machines" : "reports";
   document.querySelectorAll(".tabs a").forEach(a=>a.setAttribute("aria-current", a.dataset.tab===tab ? "page" : "false"));
   if(tab==="map"){
     const mm = location.hash.match(/^#\/harita\/([^/]+)\/([^/]+)(?:\/([^/]+))?/);
@@ -1407,6 +1478,8 @@ function route(){
   if(tab==="ideas"){ document.title = t("tabIdeas")+" — AgriGap";
     const again = ()=>{ if(location.hash.startsWith("#/oneriler")) ideasPage(); };
     loadCards().then(again); loadAtlas().then(again).catch(again); ideasPage(); return; }
+  if(tab==="machines"){ document.title = t("tabMach")+" — AgriGap";
+    loadMachines().then(()=>{ if(location.hash.startsWith("#/makineler")) machinesPage(); }); machinesPage(); return; }
   if(tab==="problems"){ document.title = t("tabProb")+" — AgriGap";
     loadProblems().then(()=>{ if(location.hash.startsWith("#/sorunlar")) problemsPage(); }); problemsPage(); return; }
   if(tab==="reg"){ document.title = t("tabReg")+" — AgriGap"; regPage(); return; }

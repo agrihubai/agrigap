@@ -1,0 +1,1414 @@
+{
+ "crop": "c04",
+ "tr": "Kabak",
+ "en": "Zucchini & squash",
+ "date": "2026-12-18",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kabak çekirdeğinde hasat zamanı",
+   "text": "",
+   "outlet": "halk54.com",
+   "date": "2026-09-21",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4NkE2QkhnTUx3SUladW9sZmxBYU4wMi0wMVRZb21ELWdYYmt3WTNVYlJBN0ZFWU4wVVBCbkc2UzYxYi1hM0txaEpLdDlGb2JxTFlXbzBPWHNmU25yNVNiMFdJVmU?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "\"Türkiye'nin kabak çekirdeği ambarı\" Kayseri'de tarlalar sarıya büründü",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2026-10-09",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNEZFVGN3YnRKeHZRRWkwSkp3TnVYVHBoZTBNS28yM052ZllhWWIyVmNoYmJxOHRWcVFudEd4UGJ0d2ZLNDhHOEMzUDVhTTNRNUhXNjJOOE9wNmkwRjFCQmhFMzJvMXpUTU9rZ3ctc1NsWjIyajloeVAxTHA5V3lLeWZMMzJqb3BzUlBqNHVGOUMyWW1wSElSRkVVWEVwTUZQX29Xb0ctLTdVdXhr?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Nevşehir'de tescilli çerezlik çekirdek elde edilen kabakta hasat zamanı",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-10-22",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT2Z3NEFFRzhfYy0zNG95ekxBZzV0a1o2SnJadWlIR3h3UGswd0dMTkRPbGdlOEZpR0U3Nnhvc0lNb0p4YTZ1SldGWU5YRUxIeXhOd3JZUkR6ZmpQZUQxdXFwMHRncF9Hc3poTkhwSnhhUmxqeno0MEZBODVSNkdfdl9VcC16LWhUM2t1MWR4NlFuTVEzQmhRZTB3R0pzWUVPRlRxM2JDVmRrZHFr?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Altıntaş’ta öğrencilerin emeği kabak tatlısı oldu",
+   "text": "",
+   "outlet": "Medya Midas",
+   "date": "2026-10-27",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdUw4MktGUDFiQmJzNUJJNGUtQWNpamlJbGN6eEUyMk9iUWliSWZDN3czdmlnNnA0aEhUb1kzMHI1SkxzVmhUeE9JYmdmUVhPQmoxQ195UUZGZ3EtT3VtWERfZ2ctOHZlak5uYk91d1p1OGhubFMxT2Fod1RjajRxTWdxSDhkenR6T0ptVQ?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Nevşehir'de çerezlik kabak çekirdeği hasadı yapıldı",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-10-22",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTzNqWWhCUXNSTS00RjV5UTl3T04zeWlRZlV3anNtTFd2SjY2dzRlaVBJdllaU2dhN0U2OTczczBxZUsydVdMVjUyNVJvR09PMm0tOGNXU3dZamxxR0JpYXk4UVNyZ2F6djI0anpSUS0xSzJlRGF1MkVmNUt5S0F6aDFEWUNGUUEwNnpTN2dHSTdLTngxSXFOM3AyV0V5SFlESFZUSVFnRERXTUMzanRkN2JfWC0wa1k?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Gürkan Akgüneş | Karpuzun tadı neden kaçtı? Kabak aşısı tüketiciyi karpuzdan uzaklaştırıyor mu?",
+   "text": "",
+   "outlet": "T24",
+   "date": "2026-06-14",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObmNHTmk0MVBGQ25uS2dHNnRMVkFlbTBoVXdjdThrQ1hZWXlqZ0VtUlBwaDgzN1YzaElhMEZoRFAzZnlRM09DTWFZNE1sVThhcjA1TVBmdmhtQjNHbUdhalhPWnVqRmFBc1hnazRWdWU5N2tBRm5aYmEyNEViaWpTTFFoLVhUSnVtcnhiLXd4N2E1am5WY2hfRG9nb2t6M0R5RlhWUzZ2RjZwWS1vVDJYZDVrd1lQdWhNOE9WQXhyTmNxaGs?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Nevşehir’in ‘Sarı altını’, şimdi hasat zamanı",
+   "text": "",
+   "outlet": "Gün Haber",
+   "date": "2026-10-15",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYWZEbjc5b2x3ZlJ1dXB3S056VjJBVXJpa0czQ09hZVdGeXJJcUR0dk9Qa2ljNGhvbHN6UlBSRmRXUllnMEVDVGdOUllPTHR0TDdITldtaEp2NURSLWY1ZXlQX2dOdWdNV0xxWWhaVmpLNW5CU3BKMUIxdk9nOVJpX1dOMzJ2a3BlODZN?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ahlat'ta 3 kiloluk patates, Elazığ'da 38 kiloluk kabak! Görenler şaşkınlığını gizleyemedi",
+   "text": "",
+   "outlet": "Milliyet",
+   "date": "2026-11-01",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVFVwOUNtSEl4LWtCRVFoM2wwYldQcjlhQXJiX1lqT2F5eWpGSl9Ob0VjTURNYWViTjV0TVU0OTBXV3o1RVczNzdjY3pmUGdlemNxQ2E0UFRUSDJDTzBDS0xuSllkVWM5akRtbDF3V25KR3hCUnRKVVB2djJaYk9XTVBUYXo2Z29xN0Y5UFVjcWNWd0VIbEFhNVFGeklkUEJEcUFRb1NkT3IxZXZBaHFON0pkeFRQTkRIWm5NN0tIQjVqSTJsMDZ3?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "KYK yurdunda işçi kıyımı: “52 yaşında kim işe alır beni?”",
+   "text": "",
+   "outlet": "BirGün Gazetesi",
+   "date": "2026-06-27",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZWpnU2J3dGhHTjVyVnZIM0M0SFBFOS1vbDhsTnRnRjFQZ0ZnZkw3dnZtWHd5ckFHM2RzajB1SWluMVZNN25IeHlFOVB1VDdQei1EZU9YVmhiZjVBRE14cnJwVnJMV2NKT0tEeXRUM1hBSzN2dE5LUG1sWkREUlExQm82UXdJRGk2MkV2M1ZwRU5ZVFE?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kayseri'nin o ilçesinde 10 bin çiftçi üretiyor! Başarısı 4 kıtada 40 ülkeye ulaştı",
+   "text": "",
+   "outlet": "Kayseri Olay Haber",
+   "date": "2026-10-24",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZTFFbXBxQ2otblY1cU1vQUZHQjQwRG15MUExOWNzbUFxOW9NT0lnZ3ZEcWQxNThZWHN3NWdqV3lCdUVpRkkzQnQ1THF2ajVKWFNFTktvNU5Ma2ZPS0pVWkxXR05ITkpzZnFxS2FDdVBHMFJpektMZjVJbDhPYjhyakhfUVAwRm85UFBrOHV3LXVjVWJEZ3liUVJ5SG1wbDFvSmh6dUV2MDNJUEppbVUwcVdCVmxtOHRG?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tanesi 30 kiloya ulaştı: Hasat başladı çiftçinin yüzü gülüyor",
+   "text": "",
+   "outlet": "Yeni Şafak",
+   "date": "2026-10-14",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEJqNERfUUh3dzFfMjZlcWtrZGJyWG9LR2FyWFZHR3Jqc2JQOXpvRnVtdjFfS2t4b0N3NnlOTXphYnAyNmY3bm0zcHpMemFzbXJMZnV0LU1PaXh1QmszQXYyNzRQQzhtaG1NNlpkeHpYSWlyZGVSQjV6S2VVYmVHUWVId1BGWmZTbnBTMVFqQVByeXNGekNRRnpZWWhNT3l4N3IzQmNmRG1sa3c?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "‘Sarı altın’da şimdi hasat zamanı",
+   "text": "",
+   "outlet": "Milliyet",
+   "date": "2026-11-03",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeUwxbmdqR1FaOTlQWVBPYkNidzFwUkZRbTB1R2dNYk1zRWplYk0zY3Z5Nk90cjVFX2kwck9tWHU3ZlM1WFZJSkIyekZSV05ELUg5VVBmM1k1c0tiWHBEUVBvM2RBNUNHNU5pQmFMNERhbUxGLUJyWGZGd1dDU1doOA?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sakarya'nın coğrafi işaretli bal kabağında hasat başladı",
+   "text": "",
+   "outlet": "https://www.agronews.com.tr/",
+   "date": "2026-10-13",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc2FUUl85V2VlMUFlblZFNXdTbFRUZXF3aHRSMU55VndjRVZLa2lhQnR0MjNfQlhQMk80RTQ0WlVDZXNPTXpoejJWODU4c0NPSnJiWW50MWdnSE5SWmgxSG0tMDFndWtZLWdjajRuUk5BcmxOUEJnX0xWWWYybkViSzdfeXluaTVvY3BMTFc1MDJZdDBtTEoxR2N6MDM1M0E?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "4.000 tonu aşkın hasat yapılıyor! Elazığ’da yeni dönem başladı",
+   "text": "",
+   "outlet": "KARAR",
+   "date": "2026-09-12",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYjRlQkgyVFpFbFFVR3lhNHF6aHc4N3RXVTlCbWU3dlpOVnlWTEZmQWlScEd2RE5qSWlKWUd6WE1ISmgtRkszR0lJQ2pvSm5OOWNLUm5kRmk3NER3cVZtREx3SERIM2xSMnBpQndvTkRVT1hQY2UwSWlTOW10ZV9PRnVaZjhKRHBac1oyYk11dmlPMEtXeWItWThzZzFvdTJRdFo5YXd2ZTc3aFpF?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kabak çekirdekleri 4 ülkede toplatılıyor: Salgın hastalık endişesi",
+   "text": "",
+   "outlet": "Gazete Pencere",
+   "date": "2026-09-09",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMXBtS2J6QzRpejlrUWZTR0VBWTc5WERvdXd2X0FOVl9JckhCOVZ5OUYzUzRjTHRMUG1jTzBCRi1wN0xXT3lra2dESWE2T3JId042eUJSMkdRUFNRdERRSmxYc3NSQjZfZkU2TTJVNXZHYnlqTUs1eEplTVRUcTY1b1M2M3VsZVVWVnhNTDZseDlMRzYxZWRuZllxUjZIbDV6UVhoRzZkTUVkckJPZ3c0?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya’da çerezlik kabakta hasat öncesi hazırlıklar tamamlandı",
+   "text": "",
+   "outlet": "Saray Medya",
+   "date": "2026-09-19",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ3AwUmhYRDdRcTlCZmNPR3MyVkdGVURUQlNVS2l6RmVMSFpkRzR3bG1nVlI1SkwxeG1Qc1ZSRnFyLXhERWxiOVhqQ2ZkNTR4V01KbURWTXItOFRJZUZNRGowdlI4SS1KOVFoanhDalRRUmU2MFhXdGItVEQ5aVVhYzk5OU84eWpjQUZjVHBCT1VhQnBia0FUOWE1akQ0VEhpVkRGQw?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'nin kabak çekirdeği Konya'dan çıkıyor",
+   "text": "",
+   "outlet": "Saray Medya",
+   "date": "2026-09-20",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdjQxMkZ0Z0RfZVUzWG1UVW9ab242RGhIdWFMT2FCRC0wOGU3czJzNFlRWlJNUm0tOVowU21tQTdqSm5fTDNQWDVKNUZCeXE4aFBIM3N1ckR5dWtENTNyVlhrVWVHczVrLWlIVEpPMlVjVU9wRVlxSmdrTGMxSVIyTnJIRzlucm12TDIyR01yYw?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Nevşehir'de coğrafi işaret tescilli çerezlik kabak çekirdeği hasat edildi",
+   "text": "",
+   "outlet": "Yeni Şafak",
+   "date": "2026-10-22",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdzg2U195UVhSUXFkc1U5LWFJTlhLSVAyb0JfWVdfLVZXNENSSlVKS3pZd3NNSTF2Ql85NjZEbDJNT0NtRmw1Y3Z0WVBLUUlYMUpBQmlsSFNGYUptUTFKYmNDVFdpVXZTQ3F6QkwxM2dRekVTajlSb0EwbnZOV1lYMjhtZVExYVExYmZ0Q3RLNEc2SW9Kc3NNZHRTTGxpUEl0aVBCVV9seXJCVW1veVFLX3UtRFh2OVA4YXVv?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ankara'da Kabak Çekirdeği Hasadı Başladı: Üretici Rekolteden Ne Bekliyor?",
+   "text": "",
+   "outlet": "Memleket",
+   "date": "2026-09-21",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeEhiYVIyU2RTVEJIMHFvYlRxT2xTVWNKNkpmQTU3ckJzS3NueDkzUktuQmpPV2pGZjAzckhWN2lCSURjcVRZcVNPTmlDZ2tMZm1fcFlNSU9TTWtEaVJUUzdqcWFtTHhPcmc5eUdhYzVJdVRpVFVFZmpvSElmMDFYa1ctemRsbHR1emlZV0dsYVlGZXEtZjNzdndhaG96WnBnYkpJWnJWdFB0b0JQVUVmeA?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kabak Çekirdeğinde Salmonella Alarmı: 81 Kişi Hastalandı, 4 Ülkede Raflardan Toplatıldı",
+   "text": "",
+   "outlet": "Onedio",
+   "date": "2026-09-08",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOGlnZ3MzVFBUR0RYWVdEcE1qY3czVTZwWkRDMDI3dDVSVzBLa3BTcGVBZ1NEeDNwY0tlYlFIMmRYNXBoYnFSN3F3V3pkeFhvZGRlcGIwdktXZTJUZG80ckpEZEp2cTlZWUthUnVDa3E4dFZTQVJpaFFqMkNTNFN0V3hLdVpFZFJOVVpHNWFCY2t2SGhGd1dJbXppLU1qYXZCbmpjclJEV0oxM0p0YkhBaExEaDcwTzBVbVE?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Demirören hamile işçiyi işten attı, soL haber yaptı, işçi kazandı, kabak yerel medyaya patladı",
+   "text": "",
+   "outlet": "soL Haber",
+   "date": "2025-08-09",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYUxSYjUtYmJ3N3FqaTd5dy0wcjZCRVpRXzFFNkxtRmFBY3h1bXZQQy1fRWtzZ0Y2WHcxMWRyUUQxbHNoMm5UcGlkYkhSa3RkQjNFblRBOV84XzVXNHhIbXJDdzhCVkRCU3IzLVZSR0JWOVlRa2VQUXBoWlZzYTNhSnhFZ3kwSzFlNWl2TFE3UWw5ZHVwRGVZd1AzLTE0RGJNY1ZZbUpqYWE0QTBSdi1JZnRxbmJlcDJEOXEyZHVYTQ?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kabuğu yok, 105 günde hasat ediliyor! Siyah altın Kayseri'de neden üretilmiyor?",
+   "text": "",
+   "outlet": "Kayseri Olay Haber",
+   "date": "2025-12-25",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdi1lRU9wS2tEZDM3NERVRGpXcEd1TzNmb0syVEduM01ueUdOVzd2czNDVzhvWHhYV3JDaDJYTWFpa0NNc2NuZFhMbGE2WmhxbG8xWUx6VUYzTGthS2hDS2dubVVySHFRaUtxUlUxcTNpV040U09wanp3VHVFVkNkbTA1NGkyMjJKdmp2ejVraWVOUlpBZVgwYUoweDE3TTFRRUJiamVtVVJua0l0ckZ3S3hR?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Duc Quang'da meyvelerle dolu yemyeşil kabak asmalarına hayran kalın.",
+   "text": "",
+   "outlet": "Vietnam.vn",
+   "date": "2026-04-15",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0taWVRaE9peHZESDVENFUteE54YktPczRoaEZhSTFRcTFNUUFlQWZkZWFmakhST3JXckwyQUVRTlV0OFZCYXFBLW1xdURqbm1meGNSSGhOQng5VW01TElvMXlHTG14a1pHSnh2d2x2SVpzcFJUYUJxRmhwRQ?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Polatlı’da kabak çekirdeği hasadı başladı - Ankara Haberleri",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2025-08-25",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQmZPVUFieUhUY0VvQXEyMnRKM2xzTjNLbkFYRWx0ck1TazlSbkNQSFhlemlESzg1aEN0OHBVWTA2RkJXUVkxQ3ByYWJzb0NLb0Jjc3l3UFBUbkk4ZTMzX0Y1LUdYOFFod0hMUUJDZkFGbHQ4Z1NoMGlvMFdwUDJ0b0J2OHVVaXVkeXExSWVQVE85bzdYS1U5LQ?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aydın’da, kuraklık ve kıtlığa karşı çalışma yapan bir araştırma firması kabak unu üretti",
+   "text": "",
+   "outlet": "Söke Ekspres",
+   "date": "2024-10-09",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWE4zU2M4eG96N2lFQl8wdFBIS3VUS2pQcHZpMWNKcFN4YzZZcXdOcmNSanhrb0lYLUJCX3Njb09KSjNCZ0llMF9TUmVtaTdOMWtqc3VyRmRhaXM4RUNjYkZjajlGNmZKNFpjNkpTR0dCczl2OWp3R1pTM3lyM1J6WHhHMjFwT2V3QzBQc29jRDZHTWZRdFB6Rk13cVlNQVF2MlFGZk5QbTFhNFpwdTV2YmpaS0laQlRNcTFYOTFMUERjRERpRlBhNNIBzgFBVV95cUxPWlFaVVhGdjkzX2tCRUVmTGpSUXVYREhENERhakg0Y1ZrOUlRZHJidlgzdUVtTlB1S01QQWhZRG9tM3Y4R2hwOFJtbTFBOXZqamdXWTQ5U0x3RWlBdnhBQkNMdFhrSE9US2tLNUsxLXlpWXozN0lHTnBrUTdRSWcwdE52SG4yWVZsX1RvODA0cGRvQnRCQVNqamZpVmYtX0dJN1kwMG1oZThQV1MzTmZSOGlWbGl4ZmF2U3FKcEQxZUFDbVU4YlB0QlkwLTU4QQ?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sağlık açısından çok faydalı! Kalpten mideye kadar koruyor... Hasat dönemi başladı",
+   "text": "",
+   "outlet": "Kayseri Olay Haber",
+   "date": "2024-09-28",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdUpvdHNoZkgteE1Ha3puMDVNT1VCWmhLWU5PaGgwcElwUFRQaENpREl4anc3MktzV1Y4MERpWXNJblFpbVVfS3JfNHRqbDBoTzBXVF9DVkkzZ2RCcXlqNURXUnFoRFJKdk1JSXVkZzNPVVVOSFRJazdJOExETGl3VDlvdEJYbWxHRTN5RlZhNnpWZEd0YjA3OVloSGRLblR2alRTdURDbGhUUnBfN3lPUXFxanA?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "HOBİ OLARAK EVİNİN BAHÇESİNE KABAK EKTİ, 500 KİLO HASAT YAPTI",
+   "text": "",
+   "outlet": "Çağdaş Burdur Gazetesi",
+   "date": "2024-09-01",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVBxZjBaWmJYSzdRVzF0R3NpQnRtdzc1U0lJSG1Ed0lKREVpODUxUVpRS01JckszQVQ3c3UwN0JabU16bEhFeHN5eFktNHBHZjFUUTdzMFpqYl9tX1lITkJ1VWloOEE4dUZ2M0xRa09ZaXNtdmYzbWdSQUxkZm8yUEVnemFKMFJ0WVlXSFdlNGdka3N1MDZuLU9rRQ?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hatay’da Beyaz Kabak Hasadı Başladı",
+   "text": "",
+   "outlet": "8 Gün Haber",
+   "date": "2025-09-20",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95TkRnRHdqMDFXOFNhM1UxZ3ZrXzlfcjRyS3JKQXNQQ0hsTWVJOEh1cktvT3UzeXVtTUJqQUMyaThPRHJqT3Y5UHI2d1dOMTFKeHBvYzJoTWdwM0h2SkV6Rl9tSHY2ZTB1?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kilolarca ağırlığa ulaşan tescilli beyaz kabakta hasat başladı",
+   "text": "",
+   "outlet": "Batman Çağdaş",
+   "date": "2025-09-20",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQnAxYTc1MlZyM1JNd2RsYzl2RU53bDBCczZydXhkaF9OZl9ZdFMteGZobVItMHRlZUFoTk5kVHlKZmtLRG5BaXp6SFhCX3ZNOVZKOU1adzliN3F0WFVqdXYzSmJuc2RLUGw2WmNNQWNlSXF1VlU2MXJFcUlKZVlFd0lSZmlwTkhhMV9UUlZseXBuZnR5eHc?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Naranco RZ es el nuevo calabacín de Rijk Zwaan con resistencias a oídio y Nueva Delhi",
+   "text": "",
+   "outlet": "eComercio Agrario",
+   "date": "2026-05-13",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZWtvNzIwdGxXYUU4ZVNMdmNwT1YtQVRUUmROWG1xNkkwWjhhMTFGeVVPNnJ0cmxGLWxrMHlvclNwWVJmUmRZV0V1dnlSc19OZ1VsaXRTYXlETUZtRTZkLUVEcUdiWmFhOGNSbHd5Q0dlT1FSWXE5amFRcXF4MTNYMzFUZC03Q0tRUXg5djFkWnRBdXRvNGp6RVhZd2FjNFk3TnotdDJ5UHl1cnBLS0JOSVVDSTROZw?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Adra respalda las reivindicaciones de agricultores y pescadores ante el aumento de los costes de producción",
+   "text": "",
+   "outlet": "Fhalmeria",
+   "date": "2026-10-13",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOak41UXRDTE9naUZlMTJmRzNQODVfempNVE5KUTFoSWNRc3hGS2ZPUjZwZy1ReVNNU1Q4QzhCZ1Axakt3YjIzQXhsRkZIWmFNUEljUl9pOWdlYUNlS3B2YUhvWGV0MmxvOHViTXRBU18ycWptWFBwWGxBdWw0czl4dUtBelQ1VEJjaExWdTl6c3NBVEN1aWVGWTN6aWpKZHFqSS0zR2JCLWF4X0lab1BvRG53dnRSeTgwZmppQlBqNUpTaTdwUzlqY2cwWFFUcTI5bUdnQlRHOGEwM1ptU3B5Q1NwUUE?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Naranco RZ, el calabacín de invierno con resistencia a plagas y productividad garantizadas",
+   "text": "",
+   "outlet": "Revista Mercados",
+   "date": "2026-03-24",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOUltaXJwTnc1YjJxR1dPN3Npd19Kd1pyaHpUY0V2dm9XUFdXVVA2UnZabjF2Qkdla0lDQjBVR0dveWlBUFVucEkzUWJDTDZuOGpUUlg2WVZrMkhkNDVMUzM0QUxJYkg1ai1UNFE1UlplMHBNS0VEYmVRbHc3cHJvdzJxQ3hJNTEy?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Nueva variedad de calabacín para cubrir el ciclo productivo con mayor estabilidad y rentabilidad",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-05-22",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUjNqdXppOFJfRzVVTXRHV0dMcmZQNC1xYTdJcHctUlVzT1JtbHFJbkdVdXBkdFhaRV9EMWI1aVIxbXh4VkcxMDJrcVE0YlViQjNDbDlPUUtEeEdKWU9VM1lRdjJXcUhxdEFKNWIxQkM3emJpSmR1X3A4Z2dUMFR2MEFBeG5LMUEyTTVkOG5VU1dQSlFaNE5SWjVLOXNBcDE0LXBEZVB5WkRzVlBxbm5WV1BZVl9rZHlQTjhaalpmdDZsZ0pWeXJzM1ZQbWxIN1dMQXotMC1TNm83eXlMZWc?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "ASAJA Almería exige ampliar la rebaja fiscal del 10% al campo: los plásticos agrícolas quedan fuera",
+   "text": "",
+   "outlet": "agronewscastillayleon.com",
+   "date": "2026-11-08",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd0VFVTBiYldvLXoyaTdTTmVoSXRVWi10R2EtZnRXMGd4SS1kVUlhZWZuTzJpN2JhYmlic1BrYWNjWkFvbVlwN1M3UkdGOFZIWWV0RTh6bHR1bmJxNEZ5VGVpZ01JN3N4MzhrUVQtcnVmVHVTSUs4QktFdmJpbG9XczhJOVpPRFJNTUtQN0hMdllRRmFLWmpMbm9VdFlnTy1T?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La Junta declara una plaga de Thrips parvispinus que obliga a agricultores de Almería a arrancar cultivos",
+   "text": "",
+   "outlet": "Ideal",
+   "date": "2026-04-17",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONmtGLXRWdV9rbTU5TlpwMmRtS3lScGFvZmtWQ0swRVhPVjk4WGZuNU0tdkRxSkJkczFnVlNKeHZhT1AxTzk4VG91dmI4RGZZRjNQUTJ0MklrMXl0bU5tSDBkSXZONGRGWHNrU0h1bW0taWV3eDV3d1otRm5jVkZUM3NRSzdlZWpFckNkTUdmcWd3S2NjaFBFeG8wd3V5YXY5U3EzMVBrVzF3VEpYeDVQek5YcG9lRkJ5dUNzemE3NNIBxAFBVV95cUxNdFphbGNtUlhudk1vMUdNcUpqNy02WXh6WVE0Y1BvNGEtUGJRZ2hkbUk2RjJfLTU3NG1ITW5hdlJGLTE4eDFQcGVZUU9hRlZVZmcyR0s4RkNlUjg2RG4tTUw0QnY2MkJQbWdOQjRiWmc3c0MzWG56T1lWRWRNMXQ5TE05ekhvYWdRM2toektOZ3ZLSEhSblc4d2UtYTBlOHFFWFNHZnRTMDRZUW5VR3JUaGFXTGVNR0hGQUlvVFJiVVFRNmxq?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Kairoh: el calabacín que desafía al calor",
+   "text": "",
+   "outlet": "Gastroactitud",
+   "date": "2025-12-08",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUzhxRzFBSjRSODhXVzV5cHVUb1VzbURxRDdycEFtY29FR1pkRGNMVHNXS1gyRnhZUndPeVBKcF9pNDJJVS1Gd0VOVS00MHRKNHVZak9la291bFY3M3RvU2luNzVSa1Y0TkN2WW9oa3QwZDVKYXFYblgtcWo4bDhKZ1RIY9IBiAFBVV95cUxNVnNJTzZFZHVSU1hNdmdjMTUyLWNOcXpwTWxsTzR3WmdTdnpCQ2JHeUlIeDBXeDVvcXlldXpPTHJ2azY5enc5Q0dCWjFydmdMTnBHZHEzZUVnN0paRTR6SUpuSVJDRzhFV3FSYml5aXJIdTBuaVhrSk11c2QxZzdlUkdxMGJQUmM2?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Almería.-La campaña agrícola prevé plantaciones tardías con más pepino y calabacín y menos pimiento",
+   "text": "",
+   "outlet": "Tapas Magazine",
+   "date": "2025-08-25",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeFZBYkhhTk04dEFWY0ZKMXlEWXZXOUR1Wi1uOWxlUkdTTVNRMGktZmtNV2duV0JRekVBNHE3djY1aUM3UDhjYUttcC1FR0xIMHJQZGk3Z3Rkb1JlbmFpQUhuUnNZVEI3NzVPZFV4bTZKZWdBRTdsSm9lNUtjcTZZOVlpQThyWUR2M09hYXNfOTJKbVNfRGVFeVZ1YThJVkdGZ3lIcnZkbFB3UUFjMEQ5UjVvOTMzelpZMndHVlJFdkpKMXAyZEhV?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Análisis de la campaña hortofrutícola de Almería 2024/2025",
+   "text": "",
+   "outlet": "Plataforma Tierra",
+   "date": "2026-05-11",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZlpVdXMwdm80VF94S1VNRkxiWjdLRUpId3RhWFBvdHk0WXBVS25VQkJ5bG9xNXEtYmcwbDlSSWJRZUZLb3NwOFlQSmRpTTR2ckt3bUVIVV84Q2hHem1TS3dvVUp1SktVXzBFQVVKX0p4SHQteFFfRzRrLThyWWlOUXZMeUx3RzdoTENkbGE1N1JjMzVHczd5ZmVMdWk5dzJfZEcyUm5HelFvOEk?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Raffaello y Salzillo, la apuesta de Semillas Fitó en calabacín de otoño-invierno",
+   "text": "",
+   "outlet": "A en verde",
+   "date": "2024-09-03",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR2VmOVhrNzFtU1gtVGR4RG9jTUJ6OVpibFhuSFRZcUdseWdtUW5CcVMzOEtoR0V5NFZMMDl4TERWV3V1WlE4bThPUXpVVFBuNHVySUJWZzlYdFRpc3dpREg2d0h5WXpjWGNlSi1NeTJLVXVjQkFnbVRQMnd4bW5nY0laQlZiZ3JlMjVkZkdHcGZvUS1iWTJuSmtwRmliMkJQcHN3cTlFaw?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Syngenta tiene un nuevo calabacín para invierno",
+   "text": "",
+   "outlet": "eComercio Agrario",
+   "date": "2026-03-05",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTEg5Rk5oQlpuNHJHVlBzdmdkZWYyWDVicHVoYjVwYnlMR09fZ21QcE11TlRCbnlxZjlza1lad1IwRFFtLTB3cTlMbGpfMG1OSlVnNFNvZnNTeUhzRjVXMThBak5ya1NRTnJ2RVhNZFN0Q1JLNTg4UHFDb0ZGejhOX3Bjaw?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Raffaello, el calabacín de Semillas Fitó que destaca por su elevado rendimiento",
+   "text": "",
+   "outlet": "Fhalmeria",
+   "date": "2025-09-18",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaUEwZmVDQXhGaVRKWHFRYTF5R3FHUFV5VEN3VWVva2FNQTV6Z1J3QjFJVHpZQ3JtZDd0QXhIY0ZISTdvWTU2VWx1N2RLVmljanVFRVhYb3pFS21KbmxQVUhFaG9KODE0czB5ZEpKVHY3YldQTk9Pb3lsSXZkWVkzYkxCS3RGdURxa25Qd2JSdVNLMlhxMk93Z2gyMGVUdWk1QXRybTU2SVlFX2dJTlZYUW1vOVR2aFNfeURZS25mbw?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Nuevas variedades de tomate y calabacín de HM.CLAUSE para 2026",
+   "text": "",
+   "outlet": "Revista Mercados",
+   "date": "2026-02-17",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZWHdrRXo1Q3NBNmZqbXdsSjFDRjl1bTctY211bG85MnZGb2xmT2dqbGxWTGhPYmRqN3o5QVNtVnNwR0JSNVV0WHYtY0NBcTNrZVNKR1Nmc0c5Vm1NcTdQQVY1dkNHMVFLYTdPaHBHN1B0bi15MlUxQXZuUEI?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Semillas Fitó irrumpe en el otoño-invierno con el calabacín Raffaello y Salzillo",
+   "text": "",
+   "outlet": "A en verde",
+   "date": "2025-09-15",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMmM0ak4ta1Y1VnREVmxXeExkdHY0RV9RY0hNc29QNFNIVGdXZ0ZkcThQeWZlWGV0RFdwM29LWXVwVVRvSEc3OEpUTVRwa3F6YTdScTNZRjNjZnVBZHpFUTN5MFZPRVNvckRGODdIX0R5NVNLTGk1NVJZMVRwb1ZUaWdNWFlqQnVRMExxeXRGaXBPSDdGYVB6MlcyQ1dMaWhaRG1VaXRnSzA?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Kai, «la variedad más rentable de Almería para temprano y primavera tardía»",
+   "text": "",
+   "outlet": "Revista Mercados",
+   "date": "2025-09-17",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVlhEaHBWVFE3TDVvZjZhS1JrclpvXzh5YnFvSGg2WnBCak5NbzRiaDY0YmRCX1JLVjctT1Zpcm5uYWw4c0dOejFETFpuLV9fcXBwQWE2RFJoSS1fUkFaM2R3SEs3ZnRvSVI0R01BbnJndWx0NWZPaVJURFlnUlpKTWd3NzFSTEhtRUpNT0doVkd1X0xSUFBKcEpKOEozekpqYVk0?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Rijk Zwaan presenta Naranco RZ, el calabacín de planta muy compacta y de frutos rectos y comerciales",
+   "text": "",
+   "outlet": "Fhalmeria",
+   "date": "2026-03-20",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaHVOblVpbUhPTXdINS1ORENzcVNHTUV1aWxlcmV5RGd1Q2xDRW85Y2ZUd3BsTUl1NjZvRFBiRmJpWGFrQlVMWkoyMS1xUGowdlpyY3VaQ21GZ1RLR2l5RUdia25uQ1FDQkZ6TkNic0Q4U1BOa1N2YjFlTmJqTm1YSV90dFBOOUxXSTlkZHNLWXExN2dRWDUxckljOFlWMHhDMlJzUXF2aDhBbUxYMU9nOTFiQVp5T0s1c0hsS19VTlZRbFlMWnhaY0tLWW15MUc0ZHBlVkdaNDlFRzll?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Nevşehir ili kabak ekiliş alanlarında sorun olan canavar otları (Orobanche spp.)'nın yaygınlık ve bulaşıklık düzeyinin saptanmasına yönelik çalışmalar",
+   "text": "NEVŞEHİR İLİ KABAK EKİLİŞ ALANLARINDA SORUN OLAN CANAVAR OTLARI (OROBANCHE spp.)'NIN YAYGINLIK VE BULAŞIKLIK DÜZEYİNİN SAPTANMASINA YÖNELİK ÇALIŞMALAR YÖNELİK ÇALIŞMALAR Duygu GÜZEL Erciyes Üniversitesi, Fen Bilimleri Enstitüsü Yüksek Lisans Tezi, Ocak 2020 Danışman: Prof. Dr. Doğan IŞIK ÖZET İnsan beslenmesinde büyük öneme sahip olan kabak bitkisi, Cucurbitaceae familyasında yer almaktadır. Nevşehir ilinde yapılan bu çalışmanın amacı; çerezlik kabak ekiliş alanlarında sorun olan canavar otu türlerinin tespiti, tespiti yapılan türlerin rastlama sıklıklarının saptanması ve en yaygın olan canavar otu (Orobanche spp.) türünün kültür bitkisi konukçularının belirlenmesi olmuştur. Nevşehir ili çerezlik kabak ekim alanlarında sorun olan canavar otu türlerinin yaygınlık ve bulaşıklık düzeyinin saptanması amacıyla 2018 yılının Temmuz ve Ağustos aylarında 130, 2019 yılının Temmuz ve Ağustos ayları",
+   "outlet": "Erciyes University - AVESIS",
+   "date": "2020",
+   "url": "https://openalex.org/W7239474563",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Nevşehir ili çerezlik kabak tarlalarında sorun olan canavar otları (Phelipanche spp.)’nın yaygınlık ve bulaşıklık düzeyinin saptanmasına yönelik çalışmalar",
+   "text": "İnsan beslenmesinde büyük öneme sahip olan kabak bitkisi, Cucurbitaceae familyasında yer almaktadır. Nevşehir ilinde ilk kez yapılmış olan bu çalışmanın amacı; çerezlik kabak tarlalarında sorun olan canavar otu türleri (Phelipanche spp.)’nin tespiti, rastlama sıklıklarının saptanması ve tespit edilen canavar otu türleri (Phelipanche spp.)’nin kültür bitkisi konukçularının belirlenmesidir. Nevşehir ili çerezlik kabak tarlalarında sorun olan canavar otu türleri (Phelipanche spp.)’nin rastlama sıklıklarının saptanması amacıyla 2018-2019 yıllarında tesadüfü olarak belirlenen toplam 232 çerezlik kabak tarlasında survey yapılmıştır. Yapılan bu survey çalışmaları sonucunda; çerezlik kabak ekim alanlarında saptanan canavar otu türünün Phelipanche ramosa olduğu bulunmuştur. Gerçekleştirilen survey sonuçlarına göre; 2018 yılında Phelipanche ramosa’nın rastlama sıklığının il ortalaması %8.68, bitki",
+   "outlet": "Harran Tarım ve Gıda Bilimleri Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.29050/harranziraat.1125904",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "KABAK KEMANE İÇİN POZİSYON DEĞİŞTİRME ÖNERİLERİ",
+   "text": "Kabak kemane günümüzde daha çok birinci pozisyonda icra edilen bir çalgıdır ve çalgının ses genişliği en az iki buçuk oktava kadar çıkabiliyor olsa da, özellikle halk müziği örneklerinin icrasında en tiz perdenin oktav La perdesine kadar kullanıldığı görülmektedir. Bu perde, birinci pozisyonda kabak kemanenin birinci teli olan Re telinde 4 numaralı parmakla seslendirilmektedir. Si bemol perdesi oktav La perdesinin hemen altında yer aldığı için bu perdeyi, birinci pozisyonda 4 numaralı parmakla seslendirm ek mümkündür ve zaman zaman bu perdenin bu şekilde basıldığı görülmektedir. Fakat, Si natürel, Sib2, Do ve Re perdelerinin Sib perdesine nazaran daha uzak olmasından dolayı pozisyon değişikliği yapılmadan bu perdeleri basmak imkansızdır. Halk müziği örneklerinde, oktavda yer alan Sİ natürel, Sib2 ve Do perdelerinin yer aldığı eserler ise icracılar tarafından pest taraftan icra edilmekted",
+   "outlet": "Eurasian Journal of Music and Dance",
+   "date": "2019",
+   "url": "https://doi.org/10.31722/ejmd.668511",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "YAZLIK KABAK (Cucurbita pepo L.) GERMPLAZMININ KABAK SARI MOZAİK VİRÜS (ZYMV) DAYANIKLILIĞI AÇISINDAN SSR MARKIRLARI İLE İNCELENMESİ",
+   "text": "Yaz Kabağı (Cucurbita pepo L.) ticari açıdan önemli bir üründür. Fakat kabak üretiminde ürün kaybına yol açan en önemli etmenlerden biri ZYMV kabak sarı mozaik virüsüdür. Virüs, kabakta % 95'e varan verim kayıplarına neden olabilmektedir. Virüs bulaşması sonucu bitki bodur kalır, meyvesinde eşit olmayan yüzey rengi ve yumrulu bölgeler oluşumu şeklinde çeşitli semptomlar gözlenir. Virüs (ZYMV), yaprak biti vektörleri ile bitkiye yayılır. Yaprak biti vektörlerini kontrol etmek için yapılan kimyasal uygulama enfeksiyonu engellemede genellikle başarısızdır. Bu nedenle klasik ıslah yöntemleri, bu virüse karşı dayanıklı olan bitkilerin elit genotiplerini belirlemek için kullanılır, ancak bu zaman alıcı bir süreçtir. Klasik ıslah yöntemleri yerine markırlar yardımıyla seleksiyon (MAS), kolayca tanınabilen, önemli karakterleri kontrol eden genlerle sıkı bir bağlantı içinde olan moleküler markırl",
+   "outlet": "Çanakkale Onsekiz Mart University AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7239965065",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yazlık kabak (Cucurbita pepo L.) germplazmının kabak sarı mozaik virüsü (ZYMV) dayanıklılığı açısından moleküler olarak değerlendirilmesi",
+   "text": "Yaz Kabağı (Cucurbita pepo L.) kolay yetişebilen bir çok açıdan özellikle ticari olarak değerli bir bitkidir. Fakat kabağı enfekte eden Kabak Sarı Mozaik Virüsü (ZYMV) sebebiyle önemli derecede ürün kaybı yaşanmaktadır. Çünkü virüs bulaşan kabak da çeşitli semptomlar gözlenir bunlardan biri bitkinin bodur kalması, meyvesinde ve yapraklarında dengeli olmayan yüzey rengi, yumrulu bölgeler ortaya çıkar. Öyleki bu ürün kaybı %95 kadar ulaşılabilir. (ZYMV) Kabak Sarı Mozaik Virüsü, yaprak biti vektörü sayesinde bitkiye taşınır. Yaprak biti vektörlerini denetim altına almak için uygulanan kimyasallar enfeksiyonu engellemekte yetersizdir. Virüsü kontrol edebilmek için seçilen diğer yöntem klasik ıslah. Bu yötemle virüse karşı dayanıklı bitkilerin elit genotiplerini belirlenir, fakat klasik ıslah yöntemi zaman isteyen bir yöntemdir. Klasik ıslah'ın yerini (MAS) markırlar yardımıyla seleksiyon al",
+   "outlet": "Çanakkale Onsekiz Mart University AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7201924002",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kütahya ilinde yetiştirilen çerezlik kabak çekirdeklerinin verim ve kalitelerinin belirlenmesi",
+   "text": "Bu araştırmada, Kütahya ili ve ilçelerinde çerezlik kabak çekirdeği üretici arazilerinin toprak özelliklerinin, hasat edilen tohumların besin elementi miktarlarına, yağ içeriklerine ve yağ asidi bileşenlerine etkileri araştırılmıştır. Bu amaçla, Kütahya İl Gıda, Tarım ve Hayvancılık İl Müdürlüğü'nün çiftçilere çerezlik kabak tohumluğu dağıttığı tarlalardan ekim öncesi 44 adet toprak örneği alınmıştır. Toprak analizleri yapılmış ve elde edilen sonuçlara göre dekara 10 kg azot (N), 10 kg fosfor (P), 9 kg potasyum (K) ve eksikliği belirlenen mikroelementleri yeterli seviyeye getirecek miktarda gübre önerilmiştir. Bu proje ile hasat edilen kabak tohumların verimi, morfolojik özellikleri, besin elementi içeriği, yağ içeriği ve yağ asidi bileşenleri belirlenmiştir. Araştırma alanındaki toprakların çoğunlukla killi tınlı, kireçli, organik madde içeriğinin orta, N içeriğinin yeterli, P içeriğini",
+   "outlet": "Eskişehir Osmangazi University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7240798144",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "KÜLLERİNDEN DOĞACAK KAYIP BİR DEĞER: MITRIP FAYIK (FAİK ERENER)",
+   "text": "Van halk müziği kültürüne emek veren en önemli kişilerden biri FaikErener’dir. Van Nüfus Müdürlüğü kayıtlarına göre Faik Erener 1893 yılındadoğmuş, 1971 yılında vefat etmiştir. Günümüzde öne çıkan birçok Vantürküsünün bestecisi, kaynak kişisi ya da aktarıcısı olan Faik Erener, daha önceçaldığı kabak kemane çalgısı gibi keman çalgısını dizine koyarak çalması ileünlenmiştir. Yaşadığı dönemde sesinin güzelliğinden dolayı “Van Bülbülü”olarak da anılan Faik Erener halk arasında “Mıtrıp Fayık” lakabıylatanınmaktadır. Bu araştırmada, ağırlıklı olarak TRT kurumunun Van türküderlemeleri arşiv kayıtlarından yararlanılmıştır. Ayrıca bu çalışma Van’daFaik Erener hakkında bilgi sahibi kişilerin görüşleri yanında ulaşılabilinenakrabalarından derlenen bilgilerin de bir araya getirilmesiyle hazırlanmıştır. Van’da yüzyıllardır yerleşik olarak yaşayan Mıtrıplar’ın Van halk kültürüneözelde ise müzik kültür",
+   "outlet": "Yüzüncü Yıl Üniversitesi Sosyal Bilimler Enstitüsü Dergisi",
+   "date": "2018",
+   "url": "https://openalex.org/W2995488476",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çerezlik Kabak (Cucurbita pepo L.) Hatlarının Düşük Sıcaklıkta Çimlenme Özelliklerinin Belirlenmesi",
+   "text": "Bu çalışma ile çerezlik kabak tohumlarının bölgemizdeki çimlenme oranları, tohumların nem kapsamları ve tohumların protein, şeker ve yağ içerikleri araştırılmıştır. Bölgenin ekolojik koşulları göz önüne alındığında özellikle çerezlik kabak tohumlarını ekim zamanı düşük toprak ve hava sıcaklığı nedeniyle çimlenme ve çıkış kayıpları olmaktadır. Bu tezin amacı Kayseri ilinin Develi ve Tomarza ilçelerinden toplanıp S5 ve S6 kademesine kadar kendilenmiş 15 adet hat da 12 ve 15°C’de çimlenme; çimlenmenin, tohumun yağ, protein düzeyleriyle ilişkisini araştırmak amacıyla yapılmıştır. Kabak tohumlarının 12 ve 15°C’deki çimlenme oranları, ortalama çimlenme süresi ve indeksi hesaplanmış, 15 °C’de %86 - 100, 12°C’de ise çimlenme performansları ise %55 - 100 oranındadır. Tohumlarının protein içeriği %18.76 - 29.48 yağ içeriği ise %30.85 - 45.93 değerleri arasında değişmiştir. Çimlenme testleri sonuçl",
+   "outlet": "Erciyes Tarım ve Hayvan Bilimleri Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.55257/ethabd.1101820",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Pirinç unu katkılı kabak püresinin üç boyutlu yazma işlemi için hazırlanması",
+   "text": "Yapılan bu tez kapsamında doğal hali ile üç boyutlu gıda yazma işlemi için uygun olmayan kabak püresi örneklerinin pirinç unu katkısı ile basılabilir hale getirilmeleri ve baskı kalitesi üzerine etki eden değişkenlerin belirlenmesi amaçlanmıştır. Kabak püresi miktarının %10, 30 ve 50'si kadar pirinç unu eklenmesi ile örnekler hazırlanmıştır. Oda sıcaklığında Herschel-Bulkley modeline uyan pirinç unu eklenmiş kabak pürelerinin reolojik analizleri sonucu doğrusal viskoelastik bölge içerisinde depolama modülü değerleri kayıp modülü değerlerinden yüksek olduğu belirlenmiştir. Aynı örneklerin ısıtılmaları sonucunda 65oC'den sonra pirinç unu içerisindeki nişastanın jelatinizasyonu sonucunda görünür viskozite ve depolama modülü değerlerinde artış olduğu ölçülmüştür. Bu nedenle çalışmada kullanılan üç boyutlu gıda yazıcısının baskı yüzeyi sıcaklığı 65oC'ye ayarlanarak yazma işlemi sırasındaki de",
+   "outlet": "Çanakkale Onsekiz Mart University AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7201923164",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çerezlik Kabak Bitkisinde (Cucurbita pepo L.) Farklı Gelişme Dönemlerinde Uygulanan Su Stresinin Verime ve Ürün Kalitesine Etkisi",
+   "text": "Bu araştırmada İç Anadolu Bölgesinde yetiştirilen çerezlik kabak bitkisinin farklı gelişme dönemlerinde uygulanan su stresine karşı tepkisi incelenmiştir. Araştırma 2016 yetiştirme döneminde Erciyes Üniversitesi Tarımsal Araştırma ve Uygulama Merkezi (ERÜTAM) kampüs arazisinde yürütülmüştür. Çalışmada çerçeveli olarak nitelendirilen ve çerezlik tüketim için yetiştirilen kabak popülasyonu (Cucurbita pepo L.) kullanılmıştır. Denemede vejetatif gelişme dönemi (VG), çiçeklenme dönemi (ÇD), meyve tutumu ve olgunlaşma dönemlerinde (MO) üç sulama konusu bulunmaktadır: i) optimum sulamanın uygulandığı tam sulama konusu (S100), ii) tam sulamanın %50’si (S50) ve iii) hiç sulama uygulanmayan konu (S0). İlgili dönem bittiğinde ise normal sulamalara devam edilmiştir. Tesadüf bloklarında bölünmüş parseller deneme deseninde yürütülmüş olan bu çalışmada 3 bitki gelişme dönemi ve 3 su uygulaması ile 9 ko",
+   "outlet": "Erciyes University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7239538210",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Ticari fideliklerde sorun olan kabakgil bakteriyel hastalık etmenlerinin izolasyonu ve hıyar köşeli yaprak leke hastalığının biyolojik mücadelesi",
+   "text": "Pseudomonas syringae pv. lachrymans'ın neden olduğu Hıyar Köşeli Yaprak Leke Hastalığı kabakgillerde verim kayıplarına neden olan önemli bir bakteriyel hastalıktır. Bu çalışmada, Adana'da bulunan ticari fideliklerde sorun olan kabakgil bakteriyel hastalık etmenlerinin tanılanması ve yerel antagonistleri kullanarak Hıyar Köşeli Yaprak Leke Hastalığının biyolojik mücadelesi araştırılmıştır. Adana'da ticari kabakgil fidesi üretilen alanlar gezilerek hasta hıyar fidelerinden 19 adet ve kabak fidelerinden 8 adet olmak üzere toplam 27 izolat Pseudomonas syringae pv. lachrymans olarak tanılanırken 14 farklı hasta kavundan elde edilen izolatlar Pseudomonas syringae pv. syringae olarak tanılanmıştır. Biyolojik mücadele çalışmalarında kabakgil yetiştirilen toprak, yeşil aksam, meyve ve tohumlardan toplam 134 adet yerel aday antagonist bakteri izole edilmiş ve laboratuvarımız kültür koleksiyonunda ",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7241717811",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mikro İktisat",
+   "text": "Mikro İktisata Giriş Berna BALCI İZGİ Talep, Arz ve Denge Berna BALCI İZGİ Tüketici Kuramı Mustafa GÖMLEKSİZ Üretici Kuramı Önder DİLEK Tam Rekabet ve Eksik Rekabet Ferda NAKIPOĞLU ÖZSOY Tekel (Monopol) Piyasa Özcan ÖZKAN Tuğçe KAYAGİL Monopolcü Rekabet Yunus EDİZ Seçkin KABAK Örneklerle Oligopol ve Oyun Teorisi Kıymet YAVUZASLAN Üretim Faktörleri Piyasaları Seçkin KABAK Yunus EDİZ Ertan BECEREN Piyasa Başarısızlıkları ve Eksik Rekabet Hayriye Hilal BAĞLITAŞ Kamusal Mal ve Hizmetler Emine FIRAT Dışsallıklar Aslı ÖZPOLAT Asimetrik Bilgi Feyza ÖZDİNÇ Devlet ve Piyasa Feyza ÖZDİNÇ Genel Denge ve Refah Ekonomisi Sevim AKGÜL",
+   "outlet": "Akademisyen Kitabevi eBooks",
+   "date": "2024",
+   "url": "https://doi.org/10.37609/akya.3210",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Toprak Özelliklerinin Çerezlik Kabağın Verim ve Kalitesine Etkileri",
+   "text": "Bu araştırmada, Kütahya il ve ilçelerinde çerezlik kabak çekirdeği üretimine başlayan üretici arazilerinin toprak özelliklerinin, hasat edilen tohumların özellikleri üzerine etkileri araştırılmıştır. Bu amaçla, Kütahya Tarım ve Orman İl Müdürlüğü‘nün çiftçilere çerezlik kabak tohumluğu dağıttığı tarlalardan (44 adet) ekim öncesi toprak örnekleri alınmıştır. Toprak analizleri yapılmış ve elde edilen sonuçlara göre dekara 10 kg azot (N), 30 kg fosfor (P2O5), 11 kg potasyum (K2O) ve eksikliği belirlenen mikro elementleri yeterli seviyeye getirecek miktarda gübre önerilmiştir. Bu araştırma ile hasat edilen kabak tohumlarının verimi, morfolojik özellikleri, yağ ve protein içeriği belirlenmiştir. Araştırma alanındaki toprakların çoğunlukla killi tınlı, kireçli, organik madde içeriğinin orta, N içeriğinin yeterli, P içeriği yetersiz olarak belirlenmiştir. Toprakların mikro element içerikleri is",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2021",
+   "url": "https://doi.org/10.24925/turjaf.v9i5.909-918.4329",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mersin İlinde Bazı Önemli Sebzelerin Karlılığı",
+   "text": "Bu çalışmada, Mersin İlinde örtü altında yetiştirilen domates, biber, patlıcan, hıyar, kabak ve fasulye üretiminin maliyet ve karlılık göstergeleri hesaplanmıştır. Araştırma verileri 2019 yılına aittir. Yapılan hesaplama sonucunda 2019 yılında domates, biber, patlıcan, hıyar, kabak ve fasulye maliyetleri sırasıyla 0,81 TL/kg, 3,06 TL/kg, 1,79 TL/kg, 0,88 TL/kg, 2,07 TL/kg ve 1,06 TL/kg olarak hesaplanmıştır. İncelenen ürünlerin karlılıklarının karşılaştırılması, brüt kâr, net kâr ve nispi kâr hesaplanarak yapılmıştır. Araştırma sonuçlarına göre, Mersin İlinde üretimi yapılan domates, biber, patlıcan, hıyar, kabak ve fasulyenin çiftçiye sağladıkları net gelir ve diğer karlılık göstergeleri bakımından tercih edilebilir ürünler olduğu belirlenmiştir.",
+   "outlet": "Ziraat Mühendisliği",
+   "date": "2020",
+   "url": "https://doi.org/10.33724/zm.708295",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Obtaining Of Total Protein From Some Plant Pulps Extracted By Supercritical Carbon Dioxide Extraction Method, Use İn Skin Care Cream And Examination Of İts Effectiveness",
+   "text": "Son yıllarda ilaç gıda ve kozmetik alanında üretilen ürünlerin kalitesi, içeriği ve doğal olup olmadığı tüketiciler tarafından sorgulanmaya başlanmıştır. Özellikle gıda ve kozmetik alanında kullanılan hammaddelerin kaynağının bitkisel kökenli olması tercih sebebi olmaya başlamıştır. Bitkisel proteinler, hücre onarımında ve hücre yenilemede çok önemli rol oynamaktadır. Bununla birlikte, bu alanda artan üretici firma sayısı nedeniyle rekabet artmıştır. Üreticiler, yeni inovatif ürünler üzerine Ar-Ge çalışmalarına önem vermeye başlamış, ekonomik açıdan katma değeri yüksek ürünler üretmeye yönelmişlerdir. Son dönemde en popüler olan ürünler hücre yenileme hızı yüksek ve yaşlanma hızını yavaşlatan ürünlerdir. Bu anlamda bitkisel proteinler hücre yenilemede etkin bileşenler içermesi nedeniyle, üreticiler bitkisel proteinleri hammadde olarak kullanmaya başlamıştır. Bu çalışmada bitkisel protein",
+   "outlet": "Mersin Üniversitesi Açık Erişim Sistemi/Mersin University Open Access System",
+   "date": "2025",
+   "url": "https://openalex.org/W7165070777",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tokat Kabakgil Üretim Alanlarında Enfeksiyon Oluşturan Virüslerin Belirlenmesi",
+   "text": "Karadeniz ve İç Anadolu bölgeleri arasında geçitkuşağında yer alan Tokat Türkiye sebze üretiminde önemli bir paya sahip olup,yörede üreticiler için sebzeler önemli bir gelir kaynağını oluşturmaktadır. Ancak son yıllarda yörede artan virüs enfeksiyonlarından dolayı sebzeüretiminde problemler yaşanmaktadır. Bu çalışmada Tokat ilinde yoğun olarakkabakgil (karpuz, kavun, kabak ve hıyar) yetiştirilen alanlarda sorun olanvirüslerin belirlenmesi amaçlanmıştır. Bu amaçla Tokat ilinin Merkez, Erbaa,Niksar, Pazar ve Turhal ilçelerindeki kabakgil alanlarında 2014 yılındagerçekleştirilen surveylerde; yapraklarda iplikleşme, kabarcıklaşma ve mozaik;bitkinin genelinde rozetleşme, gelişme geriliği ve bodurlaşma; meyvede şekilbozukluğu belirtisi gösteren bitkilerden toplam 571 yaprak örneği toplanmıştır. Alınan örnekler, Kabak sarı mozaik virüsü (Zucchini yellow mosaic virus;ZYMV), Hıyar mozaik virüsü (",
+   "outlet": "Gaziosmanpaşa Bilimsel Araştırma Dergisi",
+   "date": "2018",
+   "url": "https://openalex.org/W2915776778",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Başlıca Sebze Ürünlerinde Üretim Maliyetlerini Etkileyen Faktörlerin Belirlenmesi",
+   "text": "Çalışmanın temel amacı Antalya ilinde yoğun olarak yetiştirilen başlıca sebzelerin (domates, biber, patlıcan, kabak ve hıyar) üretim maliyetlerini ve ekonomik sonuçlarını hesaplayarak üretim maliyetlerine etki eden faktörleri belirlemektir. Bu amaca yönelik olarak Antalya ilinde sebze üretimi yapan ve tabakalı tesadüfi örnekleme yöntemine göre belirlenen 232 adet işletmeyle anket çalışması gerçekleştirilmiştir. Anket sonucunda biber, domates, kabak, patlıcan ve hıyar ürünlerinin 1 kg maliyetleri sırasıyla 2.41 TL, 2.37 TL, 2.69 TL, 3.07 TL ve 2.46 TL olarak hesaplanmıştır. Çalışma kapsamında ürünlerin maliyetlerine ek olarak brüt ve net kârları hesaplanmıştır. Biber üretiminin 1 kg brüt kârı 0.39 TL, 1 kg net kârı -0.24 TL, domates üretiminin 1 kg brüt kârı 0.35 TL, 1 kg net kârı -0.26 TL, kabak üretiminin 1 kg brüt kârı 0.23 TL, 1 kg net kârı -0,56 TL, patlıcan üretiminin 1 kg brüt kârı",
+   "outlet": "Kahramanmaraş Sütçü İmam Üniversitesi Tarım ve Doğa Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.18016/ksutarimdoga.vi.764181",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Eskişehir ili kabakgil ekim alanlarında görülen virüs hastalıklarının belirlenmesi",
+   "text": "Amaç: Bu araştırma, Eskişehir ili kabakgil ekim alanlarında virüs enfeksiyonlarını ve bazı yerel çerezlik kabak genotiplerinin Zucchini yellow mosaic potyvirus (ZYMV) ve Watermelon mosaic potyvirus (WMV)’ye reaksiyonlarının belirlenmesi amacıyla yapılmıştır. Materyal ve Metod: 2019 yılı Ağustos-Eylül aylarında Eskişehir ili kabakgil ekim alanlarında gerçekleştirilen surveyler sonucunda toplanan 164 adet bitki örneği DAS-ELISA yöntemi ile ZYMV, WMV, Cucurbit aphid borne yellows polerovirus (CABYV), Cucumber mosaic cucumovirus (CMV), Papaya ringspot potyvirus-watermelon (PRSV-W), Cucurbit green mottle mosaic virus (CGMMV) ve Squash mosaic comovirus (SqMV) etmenlerine karşı testlenmişlerdir. Bulgular: DAS-ELISA sonuçlarına göre, kabakgil bitkilerinde CABYV (%49.35), WMV (%44.87), ZYMV (%24.35), CMV (%17.30), PRSV-W (%1.28) ve SqMV (%1.92) ve yabancı ot örneklerinde ise ZYMV (%12.5) ve CABYV",
+   "outlet": "Ege Üniversitesi Ziraat Fakültesi Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.20289/zfdergi.840301",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Antalya ilinde tüketicilerin coğrafi işaretli ürünler ile ilgili farkındalıklarının saptanması ve tüketim davranışlarının analizi",
+   "text": "Bu çalışma, Antalya ilinde tüketicilerin coğrafi işaretli ürünlere yönelik farkındalık düzeylerini, algılarını ve satın alma davranışlarını incelemek amacıyla gerçekleştirilmiştir. Araştırmanın ana amacı, coğrafi işaretli ürünlerin tüketici tercihlerindeki yerini belirlemek ve bu ürünlere ilişkin tutumları ortaya koymaktır. Araştırmada nicel araştırma yöntemi kullanılmış olup, veriler anket tekniği ile elde edilmiştir. Çalışmanın örneklemini Antalya ilinde yaşayan toplam 384 katılımcı oluşturmaktadır. Elde edilen veriler istatistiksel yöntemler kullanılarak analiz edilmiştir. Araştırma sonuçlarına göre katılımcıların %49,7'sinin coğrafi işaret kavramını daha önce duymadığı, %50,3'ünün duyduğu tespit edilmiştir. Coğrafi işaretli ürünleri tanıyan katılımcılar, bu ürünleri daha çok ürünün ait olduğu coğrafya ve geleneksel üretim yöntemleriyle ilişkilendirmektedir. Coğrafi işaretli ürünlerin",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2026",
+   "url": "https://openalex.org/W7241336183",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación del efecto de diversos productos bioestimulantes y fitorreguladores en la producción y calidad de un cultivo de calabacín (Cucurbita pepo L.)",
+   "text": "RESUMEN: En la actualidad, es muy común oír entre los agricultores que para obtener un buen rendimiento por unidad de superficie en un cultivo de calabacín es necesario dar el famoso “porro”, es decir, una aplicación exógena de auxinas de síntesis química. Pero realmente, el cuaje de los frutos también puede ser inducido mediante la polinización natural (abejas o abejorros) o la aplicación de bioestimulantes sin hormonas de síntesis química en su composición, de forma que se pueden obtener un buen rendimiento y frutos de calidad a la vez que presentan menos residuos, son producidos medioambientalmente de una forma más correcta y tienen una mejor aceptación por parte de los consumidores. En un invernadero de tipo parran “raspa y amagado” localizado en el levante almeriense con suelo arenado cultivado con calabacín (Cucurbita pepo L.), en un ciclo de producción otoño-invierno durante la ca",
+   "outlet": "Repositorio Institucional de la Universidad de Almería",
+   "date": "2020",
+   "url": "https://openalex.org/W3135914325",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Un nuevo virus emergente, ToLCNDV : transmisión, sintomatología y diagnóstico",
+   "text": "Actualmente el gran factor limitante de los cultivos hortícolas y ornamentales a nivel mundial, son las enfermedades causadas por virus, y más aun las virosis emergentes, como es el caso del virus del rizado de la hoja del tomate de Nueva Delhi (Tomato Leaf Curl New Delhi Virus, ToLCNDV). Este virus causa importantes pérdidas en los países donde se encuentra, en los cultivos de cucurbitáceas que son calabacín, pepino, melón, sandía, calabaza y luffa y en solanáceas en tomate, pimiento, patata y berenjena. Este virus apareció en la región en el año 2013 y ha causado numerosas pérdidas económicas en el cultivo del calabacín en Almería y Murcia. Es transmitido por Bemisia tabaci (Gennadius, 1889), la mosca blanca del tabaco, es una de las plagas más importantes a nivel mundial por ser vector de numerosas virosis, en donde se encuentra el nuevo virus emergente ToLCNDV. Hoy en día, no hay des",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2015",
+   "url": "https://openalex.org/W965413659",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Diseño y desarrollo de una aplicación para detección de cultivos mediante texturas",
+   "text": "En el presente trabajo se diseña y desarrolla un sistema para la identificación del fruto en los cultivos agrícolas de calabacín. Para la identificación del fruto se emplean imágenes obtenidas por una cámara dentro del espectro visible en entornos de exterior. La principal complejidad radica en la diferenciación del fruto de las hojas y el tallo, ya que estos tres elementos presentan texturas semejantes que en ocasiones pueden ser complicadas de diferenciar hasta por un experto humano. El problema se ha abordado mediante el análisis de texturas obtenidas mediante la matriz de coocurrencia y el histograma. Con la información obtenida mediante la matriz de coocurrencia se entrena un sistema basado en aprendizaje supervisado y un sistema capaz de identificar el fruto del calabacín usando la distancia Euclídea y la de Mahalanobis.",
+   "outlet": "Library Open Repository (Universidad Complutense Madrid)",
+   "date": "2017",
+   "url": "https://openalex.org/W2770950004",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Tratamientos poscosecha para el control de los daños por frío en frutos climatéricos y no climatéricos",
+   "text": "Dado que en los frutos climatéricos la mayoría de los procesos relacionados con la maduración están regulados por el etileno, esta hormona podría participar en el desarrollo de los daños por frío (DF). En el caso de los frutos no climatéricos, aunque el etileno no interviene en el desencadenamiento y desarrollo de la maduración, podría también tener un efecto inductor de los DF en las especies sensibles, ya que también el deterioro se inicia por la degradación de las membranas celulares. En la presente Memoria se realizó un estudio de conservación de dos frutos sensibles a DF, uno climatérico como la chirimoya y otro no climatérico como el calabacín, a temperatura que no causa DF (10ºC para calabacín y 12ºC para chirimoya) y temperatura que causa DF (1ºC para calabacín y 4ºC para chirimoya). Tras un periodo de mantenimiento a temperatura ambiente se analizaron los síntomas de DF, las mod",
+   "outlet": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+   "date": "2016",
+   "url": "https://openalex.org/W2533706573",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estrategia de gestión del virus del mosaico del pepino y sus vectores en cultivos hortícolas por medio de productos naturales.",
+   "text": "[ES] Los virus vegetales causan considerables daños y pérdidas económicas en los cultivos de todo el mundo. El virus del mosaico del pepino (Cucumber mosaic virus, CMV) es el miembro tipo del género Cucumovirus, de la familia Bromoviridae. El CMV es el virus con mayor rango de huéspedes y uno de los virus de plantas con distribución geográfica más amplia, siendo el primer causante de pérdidas económicas en hortícolas y ornamentales al aire libre. En España ha sido citado prácticamente en todas las provincias. Los pulgones son una de las principales plagas de los cultivos hortícolas, produciendo daños directos en la planta debido a su alimentación y además son vectores de importantes virosis. La mayoría de virus vegetales transmitidos por pulgones, incluido el CMV, se inoculan de forma no persistente. El control directo de las enfermedades virales no es posible y los insecticidas sintétic",
+   "outlet": "Hispana",
+   "date": "2019",
+   "url": "https://openalex.org/W2909520541",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Voluntariado de cooperación internacional para la identificación de virus de plantas en las islas Galápagos",
+   "text": "Entre junio y septiembre de 2022 se desarrolló un trabajo de voluntariado en cooperación internacional con la Agencia de Regulación y Control de la Bioseguridad y Cuarentena para Galápagos (ABG), en las islas Galápagos, Ecuador. ABG es la autoridad que controla la bioseguridad, la cuarentena, la sanidad animal y vegetal, así como la protección de los ecosistemas insulares y marinos de las islas Galápagos. El objetivo del proyecto fue generar conocimiento sobre los virus presentes en cultivos tradicionales y en especies naturales de las zonas de transición entre las zonas agropecuarias y las zonas protegidas del Parque Nacional Galápagos, contribuyendo a la protección del ambiente y al uso sostenible de los recursos naturales del archipiélago de Galápagos. Los virus de ADN circular de cadena sencilla (ssDNA) causan graves pérdidas en muchos países de zonas templadas con una economía basad",
+   "outlet": "Encuentros en la Biología",
+   "date": "2026",
+   "url": "https://doi.org/10.24310/enbio.17.193.2025.18551",
+   "countries": [
+    "EC",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Introgression of virus and fungal resistance into traditional genetic backgrounds of melon and Cucurbita spp.",
+   "text": "[ES] La familia de las cucurbitáceas representa uno de los grupos hortícolas más extensos y ampliamente cultivados. En ella se incluyen especies de gran relevancia económica a nivel mundial, como el melón y el calabacín, entre otras. Sin embargo, su producción se ve gravemente amenazada por numerosos estreses bióticos, entre ellos virus como el Tomato leaf curl New Delhi virus (ToLCNDV). Este virus ha emergido en los últimos años como uno de los principales problemas fitosanitarios que afectan a las cucurbitáceas en regiones mediterráneas y asiáticas. Este begomovirus, transmitido principalmente por la mosca blanca (Bemisia tabaci), causa amarilleo, mosaico y acucharado en las hojas y en algunas especies puede producir deformaciones en los frutos y detención en el crecimiento de la planta, reduciendo drásticamente el rendimiento y la calidad de los cultivos. En la presente tesis se ha ab",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2025",
+   "url": "https://doi.org/10.4995/thesis/10251/227937",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "El virus del mosaic del meló d'Alger (WMV): caracterització d'aïllats i programa de millora per a la resistència en meló",
+   "text": "[ES] El virus del mosaico de la sandía (Watermelon mosaic virus, WMV) es uno de los principales agentes limitantes en el cultivo de cucurbitáceas en España, causando importantes pérdidas de rendimiento y calidad. En este trabajo se han caracterizado 22 aislados de WMV obtenidos en cultivos de melón, sandía, pepino, calabacín y calabaza de dos campos de la Comunidad Valenciana, mediante la secuenciación parcial de los genes P3 y NIb. Los análisis filogenéticos confirman que todos los aislados pertenecen a cepas emergentes, responsables del desplazamiento de las clásicas, con predominio de perfiles estables en Museros y mayor diversidad en Alcàsser. Además, se ha evaluado la resistencia al WMV en una población de melón con resistencia derivada de la accesión TGR-1551. Las plantas han sido cultivadas en cámara de cultivo e inoculadas mecánicamente con el virus, se han valorado los síntomas ",
+   "outlet": "Hispana",
+   "date": "2025",
+   "url": "https://openalex.org/W7207242088",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Cálculo de factores de procesado de residuos de plaguicidas en la elaboración de alimentos transformados de frutas y hortalizas : biodisponibilidad in vitro e ingestión estimada",
+   "text": "El ataque de las plagas y enfermedades a los cultivos agrícolas, responsables de pérdidas superiores a un tercio de su producción, hace que el uso de los plaguicidas en el momento actual siga siendo una necesidad. Por ello, es necesario minimizar todo lo posible el impacto negativo que su uso tiene sobre la población y la seguridad alimentaria, estableciendo indicadores de su comportamiento en los alimentos y límites máximos de residuos (LMR). En este sentido, en la presente Memoria se estudian y calculan los factores de procesado, la biodisponibilidad in vitro y la ingestión diaria estimada (IDE) de los residuos de una amplia gama de insecticidas y fungicidas en frutas (albaricoque, melocotón, naranja y uva de vinificación) y hortalizas (calabacín, lechuga y tomate) comercializadas en fresco y manufacturadas industrialmente. La metodología analítica multirresidual, extracción QuEChERS y",
+   "outlet": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+   "date": "2016",
+   "url": "https://openalex.org/W2566750357",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Comparación de los extractos fermentados de consuelda (Symphytum officinale L.) y borraja (Borago officinalis L.) y sus efectos como biofertilizante en agricultura ecológica.",
+   "text": "Los extractos fermentados son preparados que se elaboran a partir de materia orgánica vegetal que se deja fermentar. La borraja y la consuelda pertenecen a la familia de las boragináceas, que son plantas consideradas en nuestros campos como adventicias, la consuelda crece principalmente en el norte de la península mientras que la borraja es más predominante y se distribuye por casi toda la península ibérica. Ambas son conocidas por sus propiedades medicinales y alimenticias, pero además la consuelda es conocida como fertilizante natural. Con objeto de comprobar si la borraja posee propiedades fertilizantes parecidas a las que se conocen de la consuelda nace este estudio. De este modo será posible disponer de un recurso más en nuestras latitudes para mejorar la producción de los cultivos y que los propios agricultores puedan elaborar a coste cero. Para ello se han preparado extractos ferm",
+   "outlet": "RODIN (Universidad de Cádiz)",
+   "date": "2015",
+   "url": "https://openalex.org/W1022849424",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estudio de la resistencia a ToLCNDV en mutantes de insensibilidad a etileno de Cucurbita pepo",
+   "text": "Resumen: El virus Tomato Leaf Curl New Delhi (ToLCNDV) fue descrito por primera vez en 1995 en la India. Se trata de un Begomovirus de genoma bipartido perteneciente a la familia Geminiviridae. En 2012 fue detectado en España produciendo numerosas pérdidas en los cultivos de cucurbitáceas, mayoritariamente en calabacín (Cucurbita pepo). El virus es transmitido por mosca blanca (Bemisia tabaci) y hasta la fecha las estrategias de control de la enfermedad se han basado en el control del vector. Por lo que el desarrollo de variedades resistentes en calabacín no sólo es deseable, si nonecesario. El etileno es una hormona con un importante papel en el desarrollo de las plantas. Está implicada en la determinación del sexo, la maduración y senescencia de los frutos, la epinastia de las hojas y en la germinación de las semillas. Además, en procesos de desarrollo junto con otras hormonas, el etil",
+   "outlet": "Repositorio Institucional de la Universidad de Almería",
+   "date": "2020",
+   "url": "https://openalex.org/W3156972164",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Control fisiológico y molecular de la partenocarpia en la familia Cucurbitaceae",
+   "text": "El desarrollo del fruto en ausencia de polinización y fecundación es lo que se conoce con el nombre de partenocapia. Aunque lo más notable de estos frutos es la ausencia de semillas, el interés agronómico de los mismos está también ligado a las producciones fuera de temporada. De esta forma, el ser humano históricamente ha ido seleccionando frutos sin semillas hasta generar numerosas variedades que hoy día se encuentran en el mercado. Además, la partenocarpia proporciona una alternativa a la fructificación en ausencia polinización, algo beneficioso teniendo en cuenta el grave peligro al que se encuentra el empleo de polinizadores debido a la pérdida de hábitats y prácticas asociadas a la agricultura intensiva. Puesto que el cuajado y desarrollo del fruto sin semillas es un proceso condicionado por un estrecho control genético, hormonal y ambiental, tradicionalmente se ha optado por la in",
+   "outlet": "Repositorio Institucional de la Universidad de Almería",
+   "date": "2023",
+   "url": "https://openalex.org/W7113374518",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Unravelling the role of abscisic acid in chilling tolerance of zucchini during postharvest cold storage",
+   "text": "",
+   "outlet": "Postharvest Biology and Technology",
+   "date": "2017",
+   "url": "https://doi.org/10.1016/j.postharvbio.2017.07.004",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Auxin signalling regulation during induced and parthenocarpic fruit set in zucchini",
+   "text": "",
+   "outlet": "Molecular Breeding",
+   "date": "2017",
+   "url": "https://doi.org/10.1007/s11032-017-0661-5",
+   "countries": [
+    "ES",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Exogenous γ-aminobutyric acid treatment improves the cold tolerance of zucchini fruit during postharvest storage",
+   "text": "",
+   "outlet": "Plant Physiology and Biochemistry",
+   "date": "2019",
+   "url": "https://doi.org/10.1016/j.plaphy.2019.01.023",
+   "countries": [
+    "ES",
+    "NL"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Quality of Fresh Cut Zucchini as Affected by Cultivar, Maturity at Processing and Packaging",
+   "text": "Appropriate plant material at processing and film packaging selection has a strong influence on product quality preservation. This is the first report studying the feasibility for minimal processing of four zucchini cultivars at two maturity stages, immature (MS1) and mature, stored at 6 °C during 10 days under different packaging conditions. The treatments consisted a 4 × 2 × 2 × 3 factorial combination of variety, maturity at processing, film packaging and storage time, including correlation studies between quality parameters. Negative effect on final quality after processing at MS1 was observed as a result of a higher respiration rate (between 15.91 and 20.12% than at mature), CO2 production and soluble solid consumption contributing to loss of firmness, slice discolouration and less overall quality. After 10 days under 25 µm film, cv. ‘Cronos’ showed the highest values in total chlor",
+   "outlet": "Packaging Technology and Science",
+   "date": "2016",
+   "url": "https://doi.org/10.1002/pts.2214",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Image processing methods to evaluate tomato and zucchini damage in post-harvest stages",
+   "text": "Through the supply chain, the quality or quality change of the products can generate important losses. The quality control in some steps is made manually that supposes a high level of subjectivity, controlling the quality and its evolution using automatic systems can suppose a reduction of the losses. Testing some automatic image analysis techniques in the case of tomatoes and zucchini is the main objective of this study. Two steps in the supply chain are considered, the feeding of the raw products into the handling chain (because low quality generates a reduction of the chain productivity) and the cool storage of the processed products (as the value at the market is reduced). It was proposed to analyze the incoming products at the head the processing line using CCD cameras to detect low quality and/or dirty products (corresponding to specific farmers/suppliers, it should be asked to imp",
+   "outlet": "International journal of agricultural and biological engineering",
+   "date": "2017",
+   "url": "https://doi.org/10.25165/j.ijabe.20171005.3087",
+   "countries": [
+    "CN",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Nutritional and sensorial characteristics of zucchini (Cucurbita pepo L.) as affected by freezing and the culinary treatment",
+   "text": "The objective of this study was to analyze the effect of freezing and different culinary treatments (stir-fried and steamed) on the nutritional composition, bioactive compounds, and sensorial characteristics of zucchini. The zucchini was stir-fried for 8 min at 250ºC and steamed for 13 min at 100ºC. The freezing of raw zucchini did not significantly affect its nutritional compounds. The stir-frying process provoked important moisture loss; this being higher when zucchini was previously frozen. The content of ash, proteins and fats significantly increased in stir-fried zucchini. There was an important decrease in antioxidant activity and phenolic compounds when the zucchini was frozen. The antioxidant activity was much greater in the stir-fried produce in comparison to steamed and raw. Freezing the raw zucchini provoked a significant loss in its adhesiveness qualities and hardness. A lowe",
+   "outlet": "International Journal of Food Properties",
+   "date": "2020",
+   "url": "https://doi.org/10.1080/10942912.2020.1826512",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Changes in Morphology, Metabolism and Composition of Cuticular Wax in Zucchini Fruit During Postharvest Cold Storage",
+   "text": "Cuticle composition is an important economic trait in agriculture, as it is the first protective barrier of the plant against environmental conditions. The main goal of this work was to study the role of the cuticular wax in maintaining the postharvest quality of zucchini fruit, by comparing two commercial varieties with contrasting behavior against low temperatures; the cold-tolerant variety 'Natura', and the cold-sensitive 'Sinatra', as well as 'Sinatra' fruit with induced-chilling tolerance through a preconditioning treatment (15°C for 48 h). The freshly-harvested 'Natura' fruit had a well-detectable cuticle with a significant lower permeability and a subset of 15 up-regulated cuticle-related genes. SEM showed that zucchini epicuticular waxes mainly consisted of round-shaped crystals and clusters of them, and areas with more dense crystal deposition were found in fruit of 'Natura' and",
+   "outlet": "Frontiers in Plant Science",
+   "date": "2021",
+   "url": "https://doi.org/10.3389/fpls.2021.778745",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of Ethylene-Insensitive Mutation etr2b on Postharvest Chilling Injury in Zucchini Fruit",
+   "text": "Zucchini is a vegetable fruit that is very susceptible to postharvest chilling injury, and fruit ethylene production is correlated with chilling injury sensitivity, such that the more tolerant the cultivar, the lower is its ethylene production. It is expected that zucchini fruit with reduced sensitivity to ethylene would have a higher chilling injury tolerance. In this study, we compared the postharvest fruit quality of wild type and ethylene-insensitive mutant etr2b, in which a mutation was identified in the coding region of the ethylene receptor gene CpETR2B. Flowers from homozygous WT (wt/wt), mutant plants in homozygous (etr2b/etr2b) and heterozygous (wt/etr2b) were hand-pollinated, and all fruits were harvested with the same length, at about 8 days after pollination. After harvesting, fruit of each genotype was randomly divided in 3 batches of 12 fruits each (four replications with ",
+   "outlet": "Agriculture",
+   "date": "2020",
+   "url": "https://doi.org/10.3390/agriculture10110532",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Application of polysaccharide-based edible coatings to improve the quality of zucchini fruit during postharvest cold storage",
+   "text": "The use of edible coatings has surged as a response to the ever-increasing demand for ecologically-friendly methods for maintaining fruit quality during storage. This study analyses the application of different polysaccharide-based coatings, carboxymethylcellulose, chitosan, dextrin and starch, and the use of a plasticizer agent, glycerol, with dextrin shown to be the most effective in maintaining the postharvest quality of zucchini fruit during cold storage. Subsequently, to improve these results, the nutraceutical additives oleuropein and olive oil, were tested in combination with dextrin. Results showed that dextrin coatings reduced weight loss, chilling injury, and oxidative stress in zucchini fruit at low temperature, maintaining fruit quality. The natural additives obtained from the olive tree showed a higher induction of antioxidant enzymes as well as a greater accumulation of asc",
+   "outlet": "Scientia Horticulturae",
+   "date": "2023",
+   "url": "https://doi.org/10.1016/j.scienta.2023.111941",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "First RNA-seq approach to study fruit set and parthenocarpy in zucchini (Cucurbita pepo L.)",
+   "text": "BACKGROUND: Zucchini fruit set can be limited due to unfavourable environmental conditions in off-seasons crops that caused ineffective pollination/fertilization. Parthenocarpy, the natural or artificial fruit development without fertilization, has been recognized as an important trait to avoid this problem, and is related to auxin signalling. Nevertheless, differences found in transcriptome analysis during early fruit development of zucchini suggest that other complementary pathways could regulate fruit formation in parthenocarpic cultivars of this species. The development of next-generation sequencing technologies (NGS) as RNA-sequencing (RNA-seq) opens a new horizon for mapping and quantifying transcriptome to understand the molecular basis of pathways that could regulate parthenocarpy in this species. The aim of the current study was to analyze fruit transcriptome of two cultivars of",
+   "outlet": "BMC Plant Biology",
+   "date": "2019",
+   "url": "https://doi.org/10.1186/s12870-019-1632-2",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effectiveness of Some Biological and Chemical Fungicides to Control Powdery Mildew in Zucchini",
+   "text": "Powdery mildew is one of the most devastating diseases affecting zucchini (Cucurbita pepo L.), leading to substantial economic losses by reducing plant vigor, yield, and fruit quality in open-field cultivation. The primary causal agents are Erysiphe cichoracearum and Podosphaera xanthii (syn. Sphaerotheca fuliginea) common pathogens of cucurbit crops. Traditional management has relied heavily on chemical fungicides, however, their continuous use has led to the development of resistance, environmental pollution and health concerns regarding pesticide residues. Therefore, the search of safe and sustainable alternatives has become a priority for integrated disease management. The objective of the current research was to determine the efficacy of three chemical fungicides (Baymert, Heros, and Pancho) and two biological control agents (Trichoderma sp. and Penicillium sp.) to decrease infectio",
+   "outlet": "Tekirdağ Ziraat Fakültesi Dergisi",
+   "date": "2026",
+   "url": "https://doi.org/10.33462/jotaf.1789987",
+   "countries": [
+    "SY",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Assessment of Different Cucurbit Genotypes for Resistance to Zucchini Yellow Mosaic Virus (ZYMV)",
+   "text": "Members of the Cucurbitaceae family, which includes species with quite different characteristics, have been used for food, medicine, and ornamental purposes for a long time. However, most plant diseases and pests cause yield and quality losses in cucurbits, and one of the most important of these diseases is zucchini yellow mosaic virus (ZYMV), which one of the most common potyviruses worldwide and causes serious yield losses in cucurbit production worldwide. Zucchini Yellow Mosaic Virus shows symptoms such as yellowing, mottling, curling, deformation, mosaic, shortening and thickening of the internodes, and may also cause loss of yield and quality. As widely known, there is no effective chemical control of viral diseases, and the use of resistant or tolerant varieties is the most effective solution. In this study, 92 watermelon genotypes, 14 zucchinis (pumpkin seeds) and 29 ornamental pu",
+   "outlet": "Tekirdağ Ziraat Fakültesi Dergisi",
+   "date": "2024",
+   "url": "https://doi.org/10.33462/jotaf.1283160",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "UV-B alleviates postharvest chilling injury of zucchini fruit associated with a reduction in oxidative stress",
+   "text": "Cold storage is widely used to preserve the physical and chemical qualities of fresh fruit and vegetables. However, some tropical and subtropical fruit are very sensitive to cold, exhibiting external and internal chilling injury (CI) symptoms when stored at low temperatures. In this study, we analyze the effect of UV-B irradiation on chilling injury and oxidative stress of zucchini fruit (Cucurbita pepo) from three hybrid cultivars that differ in their sensitivity to CI. Fruit with an average length of 20 cm was irradiated with 1.1 W m−2 of UV-B for 4 hours before storage for 7 days at 4 °C. The fruit of the three cultivars responded positively to UV-B, significantly reducing the CI index, weight and firmness loss, H2O2 content, and membrane damage during cold storage. The fruit exposed to UV-B also exhibited higher levels of flavonoid content and antioxidant capacity, which correlated w",
+   "outlet": "Postharvest Biology and Technology",
+   "date": "2024",
+   "url": "https://doi.org/10.1016/j.postharvbio.2024.112850",
+   "countries": [
+    "AR",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Heat and mass transfer modeling of microwave infrared cooking of zucchini based on Lambert law",
+   "text": "In this study, the change in the temperature and moisture content of zucchini cooked in microwave and infrared combination oven were modeled by finite element method. The exact form of Lambert law was used to predict the microwave power. Experimental temperature data at different positions of zucchini and moisture content data were used to verify the models obtained for different microwave (10, 30, and 50%) and infrared power (10, 40, and 70%) combinations for 600 s. Measured data and the model were in good agreement with an average root mean square error of 5.66°C for temperature and 2.52% for moisture content. The effects of microwave and infrared powers on rate of heat and mass transfer of zucchini were analyzed. Practical Applications Microwave–infrared combination heating offers considerably faster heating with main disadvantage of hot and cold spots. By the help of mathematical exp",
+   "outlet": "Journal of Food Process Engineering",
+   "date": "2021",
+   "url": "https://doi.org/10.1111/jfpe.13895",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "input_cost",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "researcher",
+    "federation"
+   ],
+   "sources": [
+    "S31",
+    "S34",
+    "S62"
+   ],
+   "tr": {
+    "title": "Artan üretim maliyetleri karşısında kabakta negatif net kâr marjı",
+    "statement": "Tarımsal girdi fiyatları (plastik örtü, gübre, enerji) kabak üretim maliyetlerini artırırken, satış fiyatları masrafları karşılamamakta ve üreticileri net zarara sokmaktadır.",
+    "existing": "İspanya'da tarımsal girdilere yönelik vergi indirim talepleri.",
+    "shortcoming": "Almería'da tarımsal plastikler %10'luk vergi indiriminin dışında bırakılarak seracıların maliyet yükünü hafifletmemiştir.",
+    "doubt": "",
+    "impact": "Antalya'da yapılan araştırmada 1 kg kabak üretim maliyeti 2,69 TL, brüt kâr 0,23 TL iken net kâr kilogram başına -0,56 TL olarak gerçekleşmiştir."
+   },
+   "en": {
+    "title": "Negative net profit margins in squash/zucchini amid surging production costs",
+    "statement": "Escalating agricultural input expenses (greenhouse plastics, fertilizers, energy) push zucchini production costs above farm-gate returns, forcing growers into net financial losses.",
+    "existing": "Requests for tax relief on agricultural inputs in Spain.",
+    "shortcoming": "In Almería, agricultural plastics were excluded from the 10% tax reduction, leaving greenhouse growers with unmitigated input costs.",
+    "doubt": "",
+    "impact": "In Antalya, the cost of producing 1 kg of squash was calculated at 2.69 TL, yielding a gross profit of 0.23 TL and a net loss of -0.56 TL per kg."
+   },
+   "strength": "strong",
+   "id": "c04-P1"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S49",
+    "S50",
+    "S61",
+    "S63",
+    "S66",
+    "S71",
+    "S75",
+    "S88"
+   ],
+   "tr": {
+    "title": "Kabak sarı mozaik virüsü (ZYMV) ve Yeni Delhi virüsü (ToLCNDV) kaynaklı ağır verim kayıpları",
+    "statement": "Yazlık ve çerezlik kabak üretim alanlarında ZYMV ve beyazsinekle taşınan ToLCNDV virüsleri bitkide bodurlaşma, yaprak deformasyonu ve meyvede alacalı lekelere yol açmaktadır. Virüs etmenlerine karşı kimyasal mücadele vektör böcekleri engellemede yetersiz kalmaktadır.",
+    "existing": "Vektör yaprak bitleri ve beyazsineğe karşı kimyasal insektisit uygulamaları ve klasik ıslah çalışmaları.",
+    "shortcoming": "İnsektisitler virüsün non-persistent bulaşmasını engelleyememekte; klasik ıslah yöntemleri ise elit hatları belirlemede çok zaman almaktadır.",
+    "doubt": "",
+    "impact": "ZYMV enfeksiyonları kabakta %95'e varan verim kayıplarına yol açabilmektedir. Eskişehir'de virüs surveylerinde CABYV %49,35, WMV %44,87, ZYMV ise %24,35 oranında tespit edilmiştir."
+   },
+   "en": {
+    "title": "Severe yield losses caused by Zucchini Yellow Mosaic Virus (ZYMV) and Tomato Leaf Curl New Delhi Virus (ToLCNDV)",
+    "statement": "In summer squash and pumpkin cultivation, ZYMV and whitefly-transmitted ToLCNDV cause plant stunting, severe leaf mosaic, and fruit deformation. Direct chemical control against vector insects fails to prevent viral transmission.",
+    "existing": "Chemical insecticide sprays against aphid and whitefly vectors, and conventional resistance breeding.",
+    "shortcoming": "Insecticides are largely ineffective in preventing non-persistent virus transmission, while conventional breeding to select elite resistant lines is extremely time-consuming.",
+    "doubt": "",
+    "impact": "ZYMV infection can cause yield losses of up to 95%. Surveys in Eskişehir revealed infection rates of 49.35% for CABYV, 44.87% for WMV, and 24.35% for ZYMV."
+   },
+   "strength": "medium",
+   "id": "c04-P2"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "ES",
+    "global"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S68",
+    "S84",
+    "S85",
+    "S89"
+   ],
+   "tr": {
+    "title": "Hasat sonrası soğuk depolamada kabağın üşüme zararına (chilling injury) yüksek duyarlılığı",
+    "statement": "Klimakterik olmayan kabak meyveleri hasat sonrası soğuk depolama sıcaklıklarına (1-4 °C) maruz kaldığında hızlı doku bozulması, çukurlaşma, sertlik kaybı ve oksidatif stres geliştirmektedir.",
+    "existing": "Dekstrin bazlı yenilebilir kaplamalar, UV-B ışınlaması ve 15 °C'de ön koşullandırma uygulamaları.",
+    "shortcoming": "Yenilebilir kaplama veya ışınlama gibi deneysel uygulamaların endüstriyel soğuk zincir hatlarına tam entegrasyonu sınırlıdır; genotipik duyarlılık devam etmektedir.",
+    "doubt": "",
+    "impact": "Düşük sıcaklıkta saklanan hassas çeşitlerde membran geçirgenliği bozulmakta, hızlı ağırlık kaybı ve yüzey çöküntüleri pazarlanabilir ürün değerini düşürmektedir."
+   },
+   "en": {
+    "title": "High susceptibility of zucchini fruit to chilling injury during postharvest cold storage",
+    "statement": "Non-climacteric zucchini fruit are extremely sensitive to cold storage temperatures (1-4 °C), rapidly developing membrane breakdown, surface pitting, firmness loss, and severe oxidative stress.",
+    "existing": "Polysaccharide/dextrin-based edible coatings, pre-storage UV-B irradiation, and pre-conditioning treatments at 15 °C.",
+    "shortcoming": "Integrating coating and irradiation treatments into standard commercial cold chain protocols remains difficult, and varietal chilling sensitivity persists.",
+    "doubt": "",
+    "impact": "Storage at chilling temperatures leads to severe fruit softening, weight loss, and tissue degradation, degrading market quality."
+   },
+   "strength": "medium",
+   "id": "c04-P3"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S46",
+    "S47"
+   ],
+   "tr": {
+    "title": "Çerezlik kabak alanlarında parazit canavar otu (Phelipanche ramosa) yayılımı",
+    "statement": "Nevşehir çerezlik kabak ekim alanlarında kök paraziti olan canavar otları (Phelipanche ramosa) kültür bitkisini konukçu edinerek besin ve su alımını kısıtlamakta ve tarlalarda yayılmaktadır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Nevşehir'de 232 çerezlik kabak tarlasında yapılan sürveylere göre Phelipanche ramosa'nın rastlanma sıklığı il genelinde ortalama %8,68 olarak saptanmıştır."
+   },
+   "en": {
+    "title": "Spread of parasitic broomrape (Phelipanche ramosa) in snack pumpkin fields",
+    "statement": "In confectionary pumpkin fields of Nevşehir, the root-parasitic weed Phelipanche ramosa parasitizes pumpkin crops, depleting water and nutrients and expanding across cultivated acreage.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Field surveys across 232 pumpkin fields in Nevşehir determined an average provincial occurrence frequency of 8.68% for Phelipanche ramosa."
+   },
+   "strength": "medium",
+   "id": "c04-P4"
+  },
+  {
+   "category": "quality_safety",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S65",
+    "S76"
+   ],
+   "tr": {
+    "title": "Örtü altı kabak yetiştiriciliğinde meyve tutumu için kimyasal oksin ('el porro') kullanımına bağımlılık",
+    "statement": "Almería'da sonbahar-kış dönemi seralarında doğal tozlaşmanın yetersiz kalması nedeniyle üreticiler meyve tutumunu sağlamak için sentetik oksin hormonu ('el porro') püskürtmek zorunda kalmaktadır.",
+    "existing": "Bumblebee/bal arısı salımı ve sentetik hormon içermeyen biyostimülant kullanımı.",
+    "shortcoming": "Biyostimülant ve doğal tozlayıcı alternatifleri bulunsa da üreticiler arasında kimyasal hormon uygulaması yaygın kalmaya devam etmekte, bu da kimyasal kalıntı endişesi doğurmaktadır.",
+    "doubt": "",
+    "impact": "Doğal tozlaşma eksikliği partenokarpik çeşit geliştirilmesini veya kimyasal girdi kullanımını zorunlu kılmaktadır."
+   },
+   "en": {
+    "title": "Dependence on synthetic auxin applications ('el porro') for greenhouse zucchini fruit set",
+    "statement": "Due to poor natural pollination during the autumn-winter greenhouse cycle in Almería, growers rely heavily on exogenous synthetic auxin hormone sprays ('el porro') to induce fruit set.",
+    "existing": "Use of natural pollinators (bees, bumblebees) and non-hormonal biostimulants.",
+    "shortcoming": "Despite available alternatives, synthetic auxin use remains deeply entrenched, raising residue concerns among consumers.",
+    "doubt": "",
+    "impact": "Ineffective pollination in off-season crops compels growers to depend on chemical hormone treatments or bred parthenocarpy."
+   },
+   "strength": "medium",
+   "id": "c04-P5"
+  },
+  {
+   "category": "quality_safety",
+   "machine": false,
+   "region": [
+    "EU",
+    "global"
+   ],
+   "voices": [
+    "media"
+   ],
+   "sources": [
+    "S15",
+    "S20"
+   ],
+   "tr": {
+    "title": "Kabak çekirdeğinde Salmonella kontaminasyonu ve çok uluslu ürün toplatma dalgası",
+    "statement": "Paketli kabak çekirdeği ürünlerinde tespit edilen Salmonella bakterisi salgına neden olmuş, halk sağlığı riski gerekçesiyle ürünler market raflarından toplatılmıştır.",
+    "existing": "Perakende seviyesinde acil ürün geri çağırma ve toplatma prosedürleri.",
+    "shortcoming": "Kontaminasyon ancak ürün pazara girip tüketiciler hastalandıktan sonra tespit edilebilmiştir.",
+    "doubt": "",
+    "impact": "Salmonella bulaşmış kabak çekirdekleri nedeniyle 81 kişi hastalanmış ve ürünler 4 ülkede toplatılmıştır."
+   },
+   "en": {
+    "title": "Salmonella contamination in pumpkin seeds triggering multi-country recalls",
+    "statement": "Salmonella contamination detected in packaged pumpkin seeds caused illness outbreaks, prompting widespread product recalls from retail shelves across multiple countries.",
+    "existing": "Emergency product recall and market withdrawal mechanisms.",
+    "shortcoming": "Contamination was identified only after commercial distribution and consumer sickness had occurred.",
+    "doubt": "",
+    "impact": "81 people fell ill from contaminated pumpkin seeds, leading to recalls across 4 countries."
+   },
+   "strength": "medium",
+   "id": "c04-P6"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "government",
+    "media"
+   ],
+   "sources": [
+    "S35"
+   ],
+   "tr": {
+    "title": "Almería seralarında Thrips parvispinus salgını ve ürün sökümü zorunluluğu",
+    "statement": "İspanya Almería'daki seralarda Thrips parvispinus zararlısının hızlı yayılımı ve ağır hasarı nedeniyle resmi makamlarca salgın ilan edilmiş, üreticiler seralardaki mahsullerini sökmek zorunda kalmıştır.",
+    "existing": "Resmi karantina ve mücadele tedbirleri.",
+    "shortcoming": "Zararlının hızlı yayılımı ve baskılanamaması nedeniyle üreticiler tarladaki/seradaki bitkileri tamamen sökmek zorunda kalmaktadır.",
+    "doubt": "",
+    "impact": "Almería'da çok sayıda üretici mahsulünü tamamen sökerek sezonda doğrudan ürün ve gelir kaybı yaşamıştır."
+   },
+   "en": {
+    "title": "Thrips parvispinus outbreak forcing crop eradication in Almería greenhouses",
+    "statement": "The rapid expansion of the invasive pest Thrips parvispinus in Almería greenhouses prompted regional authorities to declare an official pest outbreak, forcing growers to tear out their crops.",
+    "existing": "Official phytosanitary and eradication declarations.",
+    "shortcoming": "Rapid pest spread and inadequate chemical or biological suppression leave growers with no choice but total crop removal.",
+    "doubt": "",
+    "impact": "Multiple growers in Almería have been forced to pull up their crops, resulting in total seasonal production loss."
+   },
+   "strength": "weak",
+   "id": "c04-P7"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S53"
+   ],
+   "tr": {
+    "title": "Ekim dönemindeki düşük sıcaklıkların çerezlik kabakta çimlenme ve çıkış kaybına yol açması",
+    "statement": "İç Anadolu ekolojisinde (Kayseri Develi ve Tomarza) çerezlik kabak ekim döneminde yaşanan düşük toprak ve hava sıcaklıkları tohum çimlenmesini baskılayarak çıkış kayıplarına yol açmaktadır.",
+    "existing": "Soğuğa dayanıklı hatların kendilenerek geliştirilmesi çalışmaları.",
+    "shortcoming": "Geliştirilen hatlar arasında düşük sıcaklık çimlenme kabiliyeti bakımından yüksek varyasyon sürmektedir.",
+    "doubt": "",
+    "impact": "15 °C'de %86-100 arasında seyreden tohum çimlenme oranları, sıcaklık 12 °C'ye düştüğünde bazı hatlarda %55 seviyesine kadar gerilemektedir."
+   },
+   "en": {
+    "title": "Low temperatures during sowing causing seed germination and emergence losses in snack pumpkin",
+    "statement": "In the ecological conditions of Central Anatolia (Kayseri Develi and Tomarza), low soil and ambient temperatures at sowing severely impede pumpkin seed germination and field emergence.",
+    "existing": "Breeding and selecting inbred lines tolerant to low-temperature germination.",
+    "shortcoming": "Wide performance gaps persist among lines under low-temperature conditions.",
+    "doubt": "",
+    "impact": "Germination rates of 86-100% at 15 °C drop to as low as 55% in certain lines when temperatures decline to 12 °C."
+   },
+   "strength": "weak",
+   "id": "c04-P8"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "Türkiye'deki çerezlik ve yemeklik kabak hasadında makineleşme oranları, çekirdek ayıklama makinelerindeki dane kırma/kayıp oranları ile hasat sonrası depolama firesine dair nicel veri kaynaklarda bulunamamıştır.",
+  "en": "Quantitative data regarding mechanization rates in pumpkin harvesting, seed cracking/loss rates during mechanical extraction, and postharvest storage loss volumes in Turkey were not found in the sources."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

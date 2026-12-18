@@ -1,0 +1,1408 @@
+{
+ "crop": "c05",
+ "tr": "Karpuz",
+ "en": "Watermelon",
+ "date": "2026-12-18",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Diyarbakır karpuzunda hasat başladı: Karpuz ucuz, maliyet yüksek",
+   "text": "",
+   "outlet": "Evrensel",
+   "date": "2026-07-18",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdW5GenF4VHBZckFzY1lIYXlSTHhINGtJbDRtQWZ3R2FpdElKX2czRy1mNzh1WHZjQWVvRy1fNnpicEJGOVhwV1ZLX2lSNEdCQlF5UDM3UTZKd0E5a0NtVXZCS2dZZWxOanlXY25GUnJwN09YVFZnZS1PeXJWQjhJcTNaRzRzLUFyWkQ5ZVZCY2VLU2JDZFlqaHdLTmxJalhWVEdv?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Karpuz hasadına başlayan Yozgatlı üretici: “Çiftçiliğin sürdürebilir bir tarafı kalmamış”",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-08-02",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1B6dW1ZVmstVDVrVlphTHlNRl9BNmVmRTVRSGdSU0tycWxzY0VScWVYNGQ3VVp1cWhMREM2U0h1ZGlrWWZrX01tSjF5NS1ueFg5Yy1iSWZFSGZlcmt3ZlJLaDNvdjFUVFZZWW52UEFMV01EaUhram9jMjBPaWM1aFhvNTJjZFRxU2FDeWpvTmI3SnRtdXV1bWhCSGdnTWdYOEw1aDhhX0ZUZWUwbmp5TlVBOU1Ub2w3cmxSaGcyVTc?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Antalya Serik’te geri sayım başladı: Karpuz sezonu erken açılıyor",
+   "text": "",
+   "outlet": "İletişim Başkanlığı",
+   "date": "2026-04-12",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbjR2aHFQejFQc2ZkSkJmMFFhbXM5bWJwUkNlZUo0R2U1T2lwb1hNbUJ2V0Y3VGNMOFBzSXV3RWVjeXRiYlNjUWRMMDdLc3JXTy1ORVdpTnlra2oyNjhVWFJua0l4dGNyd19tdlg2Z19nYUgwWjFWdm1YbHNVVklCb01taHM3UHVUMG91T1Rrem0xRFBxdmExSDk4WUFfM0NKdVFOTzFWWnJ2WG51UWpBQ25UZUlvZw?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Beyağaç'ta üretici Parıldayan, 10 ton Pijamalı karpuz hasat etti",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-09-23",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbzJSU2lkT0ZCTVJzdFpHaW8wN3NjYjE2dDVXYUN3R19FeTRPLTB6Qm4ydUpOM1B2Wk9hU1hXdG9hOU9XSjFRR0lIa3VualF0WnE0dFdKaURPSHR6M0FzWXFtaklOU3c5V0lGVlB0d3NFNUtuVkIzVDNyTE5EX0JZNmJuVEQ0M3pmQnVVZTAxcDljMGxFR1pwVk00NA?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Karpuz üreticisinin isyanı: Maliyet artıyor, ürünün fiyatı yerinde sayıyor",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-07-20",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRFhUSXI1MVJ6RmtPRnRGWEUwWU1mQUl6YmZNXzZqOVhMNGdQb0pwbDV2amgtZDJhRVZoNG5BR3BLQjN5UnA1S3hMM19hOEVLNzExWjZ5S25jMmVwZjFsR004QTQ3d1FKMXlHbnpnaGw5YjJkY0d5aUNrbFUtN0x1VDBPcm9PUlNxOVpNcDh5bVEyRmJlaEhETzBFamsxMjhldXdwLVllckliRnZlWnl0X2RDYUExeHRKZkloRWw4RC1LSWxGNW1VSjln?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Dışı karpuz yeşili, içi kavun sarısı! Adana'da sarı karpuz hasat için gün sayıyor",
+   "text": "",
+   "outlet": "KARAR",
+   "date": "2026-06-27",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbnBobG5HYUtCZzhUelo1dTFiaXl0aXpNenZ3cGxXMWJCNUlvMHFZeVdWVXY2SjZCMVgzZ3Vmd2dVVDRhQWk4Tng1ZGFFS1UxZGUtVHVlbkstbFpYcDdOU25PVEptLXA4RVEzWE1iY1VhQi1vaVFhMGpSY1ZMajR1UEJlSU5pMWg4MHlMTHhTT3R3VVR6NlhNcllCVVloYlp5Vm03YmZyd3lhSUcwM3haOE5VeTd2dFE?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bafra Ovası'nda kavun-karpuz bereketi: Baldan tatlı hasat",
+   "text": "",
+   "outlet": "Samsun Haber",
+   "date": "2026-08-06",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ1ExMTZGZmJBSE9ya1ZiV2FDWGVnQTBXQTUtMm41NDVkQkFwNXBzbmhFLXVZSy1mNzF3Mkl4bUpPMUE4dklDaE9TcDVSZERJUGh4N1pUWDhSb2dBWk44R0ROS1NZUk9MMXNxYXhOUlpmVG1QQjFsbUlFdTBSYXBRUmpCcFBaNlQzbkxZ?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Adana'da hasat devam ediyor. Kilosu 15 TL'ye kadar düştü",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-06-03",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONGIyUTZhUWFqVUdHTW16U0ppaG1VejhhOFNuUHBYcUVucDMtekV3ODRzUVljd3gtc2dyaTVkMGVNcDdCZnhLRUs5eGNJV2dKUVNOb1JSYUFhcFVUWVhXYko3dmhjYS1xWHNOeW1vQ0FId2xmVFJjeW8yOXhiZEdOTXFPWlFUNjFPUFpsN0dQaTU1aVFTakVzSTNYWm5nNjZ2WXI0Z2lrbzN6UQ?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarlada Rengi Gören Şoke Oluyor: Kabuğu Koyu Yeşil, İçi Sapsarı Karpuz Hasat İçin Gün Sayıyor!",
+   "text": "",
+   "outlet": "Çanakkale Kalem Gazetesi",
+   "date": "2026-09-23",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM0tqUDRJUndwWGMxeEw2a2ZqS09TT2JidVZ2aHNiTTZkbFpJTjQ4ZHk1WTV2dzQ0QjdNVkFXNWlfZVdmeDIwbl9kMUtJM0g0MktPZlVtbThNc1ZoSGYxUlBxNlVCbGlRd21zcVdQcFdydHp2WkpQand0aWpHUTlGMlpUbDNwZ0ZUVkNscUFwOUF4S25JeG94RjFSUEpKeHpzdUE1NWpSQXlfUWNxWl9ndVRVR0VzdzI4RWpyX2N2RmFBaVdLeTRfWkc0d2pkbzNrby1R?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Gürkan Akgüneş | Karpuzun tadı neden kaçtı? Kabak aşısı tüketiciyi karpuzdan uzaklaştırıyor mu?",
+   "text": "",
+   "outlet": "T24",
+   "date": "2026-06-14",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObmNHTmk0MVBGQ25uS2dHNnRMVkFlbTBoVXdjdThrQ1hZWXlqZ0VtUlBwaDgzN1YzaElhMEZoRFAzZnlRM09DTWFZNE1sVThhcjA1TVBmdmhtQjNHbUdhalhPWnVqRmFBc1hnazRWdWU5N2tBRm5aYmEyNEViaWpTTFFoLVhUSnVtcnhiLXd4N2E1am5WY2hfRG9nb2t6M0R5RlhWUzZ2RjZwWS1vVDJYZDVrd1lQdWhNOE9WQXhyTmNxaGs?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'nin en bereketli tarım arazilerinde hasat başladı: Kilosu 25 liradan satılıyor",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-05-21",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbF9KeF9vLXlPS19BUUZoSzJnNEEyeHZfU09iRVEzZ2hYcUl6MmNSaW1YTndWdEZHeTJGenhKZnlaZHM2WWdPRWx1QndvSWJJdUZocVpxOUduUmsyQmNnbWQ0Y1ZIYm1rR0hDclJSRWVjYV8wMEZPbTluUk5Oc0poVVdhX0VSN0xSS2dsQzIxZjNoMFg1eXJONHA4ejhhTFdiS2dBekZfb2xtUWxSZlZVLU9yaENzSmViUExRSzg3MzFIRGtnbi1J?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ata tohumundan pijamalı karpuz üretti",
+   "text": "",
+   "outlet": "Nefes Gazetesi",
+   "date": "2026-09-23",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXc25uLWVodEJxV2FTRUdIYUhpRzdEbDdOWGk5OTVTZDhBellVeEdmNlI1YUFfTFdQTWZuRlBWZEZiaEswNEtzM0toQkF5eWlIN3NPU24ycFF4MkhGNmFIOE1GQUZ6WlV2SG52YnRkZEQydmgtbGpGNA?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa’da karpuz tarlada kaldı! Üretici 2,5 liraya bile alıcı bulamadı",
+   "text": "",
+   "outlet": "bursa tv",
+   "date": "2026-08-30",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSWlRVGZsdTJBcEhNTlFVVHc0ck1OdTEzTEhPcjYwbjdKY1dfQXM1MHZqWGFmYnNQVHBQeTZ1LUNpX0FGRkctc3o0MTBxRTdNX0F5TGJCbU1xT1pFU2tScnpGOTVoYm5XV1RGUkppWlRNNFd0enVpVzBVOVVjZklDSk5JeGJKbGtqNnRVUmJIclVsTktxckZrZw?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "5 dönümden 6 ton karpuz: İlk hasat yapıldı",
+   "text": "",
+   "outlet": "Ekonomist",
+   "date": "2026-07-27",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVnpFS2d2YzFBanc1TjdqMDNENWt1MndjN1UtZjQ4M2QyQ3ZiYTVfV005NDdwaW0yMVJCSGZWRDNjQzcwaWE2MFF2V0tSOXJtVTN0QWR0bXYyRkNOV2FNWXRKMjlrUHFtYkU0TlF4OW9jSXU4a0J1aWhEcW1TRE9VWHFNWUNhZkFoMUE?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Manisa’da karpuz üreticisi zarar ettiğini dile getirdi: \"Her yıl daha fazla maliyetle üretim yapıyoruz ama ürünün fiyatı yerinde sayıyor",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-07-20",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPNU84bDJsS1FiR19pT0lKVEZsUFZJcEtnR2lGbzRqU3ZPMFFnTU1wVlRmZ0RhZnFmXzdybWMwN01NM0QweUVMbEs2a19TRko3UVg3LTh5QUkwWm5tSzBWai10QzNQaFNlUWZUa3NxQ3R5WFc1UVU0dTBxM3hMVzBxZkZJbXVIU3Njd1N2RUFFbW85Tm92dWJnYTNydjhQNUFidFpCQmRmN0Nfcjc4cnZrUVo1UG53QVhyVTRoTEJJazh5cDVWLWg4U1ZPLW95Y1pKLU5uQ1dERmQwU3d2QUNCZEdZcHVWeDFGaXlNZGpFa3ZHS3piQ04tbzFQOWZXcl84?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa'da karpuz tarlada kaldı, üretici zarar etti",
+   "text": "",
+   "outlet": "Evrensel",
+   "date": "2026-08-30",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVkZ4NUJBdk4yTERpdGktbXFiQkhOcFRHVDZkdk01b2dzeE9kckluRGFPZlFqb1RDT0ZKU3MxTzgtMTU0ajVxd2dnZ1hoRlIxVjRoZlpDNUNGaDZkZzdYWVNlOE9qV1VHa2E1OG5wNThZRXR1Mmw4WloyS2V4VUdmNUJYU3I0XzdLX2hFaUpYMA?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Karpuz Üreticileri Zarar Ediyor",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-08-30",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQy16S1c0OGRPQkxGN2ROSVpNYTdSaUtCT0ZheGlXNzdlQ09Kc3pySFhCd0JkVnRGZ1I0LUVNb3N4NXc1VDRFd19jcDlwdXdtdHNLYXZfQWt1N3BmMnZSS3VNbGdiQTZBTV9KVThPNkVxWDRQZ0ZjYlN6T1E5Q3g4RjJlREJ3d9IBgwFBVV95cUxPaTFoSld5Nm50UXUydGNiaDdPaEdTSzFzN2NYdzBCUHVsOUhYUTJyOUtJTUNRc1dqbFpNdVgtSG80Tko4dEtpTVZ5Q0w3cnJjWktfNkppRWtoY3k3SjVSdmRTWVR5STd6cWk2Q1VaZnhfY1czVzhIeEhuRXREdDdVM2J0RQ?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tezgaha çıkmadan önce üretici uyardı. İyi karpuz seçmenin en basit yolu",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-07-01",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMnlxV0J5QU1waVJtU3k3bXdzRnVxYkdvSUliUjVmYzNmNlRObDRqakU0eEFrY0pUMEFyNXNwMVhKVWJERlVoQkxrVVhSLXQ5ZnMyeXVKeUhMWC1PZ2RKN1NMNlFBTHRndDJkaE14S1k2MkxRQ2NyTHdBQkxPaXNGaU0tN3VCVGlwTHJGMVpBRm5nQmc4SjRaZGxBUWs5Z3hGNjRPOV8zNkNocWJvejh6Si1oR19lS3JLODU1T2VYZ0Q?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ağrı'da hasat başladı. Tonlarca verim bekleniyor",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-09-03",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0l5RHd4R2E1Uzh5bkRHa1BGYl9BYkhzWjczOTFibjNvanBsT0NtT2tPekRQcnEzN29jMTh3VkZwZnZ2OEFKUVVkNVYtbDBiTlZxWXdONGUwYzBXc19OX051dG0zOTZKd2FSdXUwRlB6OHBsaS1zZXRWRVFNNUxWd19BdnBFRVdINi1XZjNpRHlDelhZN1lsOS03ajZaeHVK?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Doğu Anadolu Bölgesi'nde ilk karpuz hasadı yapıldı",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-06-30",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdzlWckpPeVoyVWpCUGNpcXJ3QXpuMUxwZG9XQkZMQ04zTVhsZmFsVGlUaFJjM0EwOTRDelZBQmZOUnluaFI1YUx5NGxLUVJNQjdtTWRqNEVLclpWaGllOTJjOTNpbWRwWi1ValljQkcyWlpJd0xCOEZfUWUxMERycEdNTk5zYVlRRkwwR1o1aWw?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fiyatını bile sormuyorlar! Sadece o bölgede yetişiyor: Hasadı başladı, yoğun ilgi görüyor",
+   "text": "",
+   "outlet": "Gazete Vatan",
+   "date": "2026-05-28",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcUJETFBzMUlqbVV0MVpGeDFKbFhfT0oydy0xWXU5clpOUkRtUTF2b2ozdW1mcTNfcFVJdV9ycnRRRVktQnNyRHMwT2tlVzdlRFRMSW44SXM2Q0JXR1gyb0xWb2V2anRSN2JGbDUxNjIwS0VfYUZiYU5wa3NCVjVzTnZodnpFM3JGd19USUFjZ3ZwYlJKRWYyYnIzaEt2N1JZUE8yUlJlZ0JwcHZZYk0wZGJ2RUtuNWNUcUQ0Nzh5ZVl6al9NZzVUYg?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şanlıurfa’da karpuzun rengi de mevsimi de farklı! Hasadı yeni başladı",
+   "text": "",
+   "outlet": "Gazete İpekyol",
+   "date": "2026-10-10",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaUo0dnZUd2h4bGtmc2FMamJYdGlaV2VXbVF2NVRLOTRERHREckczdV8zbGNPQm9KZ1JyQXdqQzhTa0c2bmlSM04zNUFadC1jMWFRNWRsT0RPTXRXNWYtdmMtMzYydkVwbUhmckpCQ29RbjVpVzRYSEktbVc5Smc3N2pxd1ZSR0xuWGc?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bafra Ovası'nda baldan tatlı hasat: Kavun-karpuz bereketi",
+   "text": "",
+   "outlet": "kizilirmakgazetesi.com",
+   "date": "2026-08-06",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLU5zQmlfa1BXZDNHbTVsckg2enZmRWtGU3JIODVnNFF6ZmRXNV9TUloxeWFtUmZsNVpMMy1jbjRGUVJEWjl1dzd2T1NsQjdjV3Bzc0pYcVdLYUMxUXdScHJmekIyeHJLMmxSQ1dwTHZjRlczVGJLQ19FWUxRaU80LVgwUDllbjVMNjFpbS1UNFRTZjhEb1NIekJUQkI?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Suriye karpuzunda hastalık alarmı; ithalatı yasaklandı",
+   "text": "",
+   "outlet": "Gıda Bülteni",
+   "date": "2026-04-29",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPclFLSGozUVZsUEx5UVdldFctcDJlWEFFeWxNbDJWREJsV1lQcXFzZXFfQVZSNmN1Yy1BLVZFUG9HdHVKakZvd1lSS05LM3ItLXEwN28zV0tjTWlKcHVCYm5CVW93ZE5zZnNtaUNPTldBbjQtZFJuVEtEYnNLZ0cwdTRXM3ZhTndteUZnc3RMTG0teTZSZ3hR?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bafra Ovası'nda baldan tatlı hasat: Tarlada 3 lira, tüketici 'büyük' diye almıyor",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-08-08",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUszSTBBeFhLaEVDRDFuSWhLYmhZUWk3QjM5bk5FYjRoV3JwbEIwZFY0b0M1Y0QySklrSjRWQmVsWGpZLU1oa0cyOFhOR19Bd0RBNFRFRmlCbDY0ZjFOUU54N0dnNEx4RWpYNV95X3NKOG9sdUNVNmRQVXNtRUpzeEFhTFdOSTNzN3o2THM2Ung5dEZPUzFkTGlyVmk2NGhXcFhYeFVWalJROEZVVGg1RnJWTGZqd3NTeG9iWGJB?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bereket var, kazanç yok: Karpuzda acı hasat",
+   "text": "",
+   "outlet": "Odatv",
+   "date": "2026-06-12",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU2toU2V5SWppZ3owcGFfbUJmd3FOUWFEbXhraFBVcTI3TFBrY0prZW5rSndrUW1tT0xDRVYzNDhqZlVuZ19BaFc0R01rRzJKYXR4V1l0cnNuUk1jcUdlRDFtcmZVOTlDSVRYZDVpcDA3UDZDTTdESllJWnZKS3RMeGRSR1owQzQwS09SdXoxVURPZEtQ?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "MUŞ KARPUZUNDAN EKONOMİYE 2,1 MİLYAR TL’LİK KATKI BEKLENİYOR",
+   "text": "",
+   "outlet": "Muş Şark Haber",
+   "date": "2026-09-01",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaE9zRTBEeU1PZjhVN3lUQl91QlVxWmdmZTNXV1dsZWFDRndZNzBpaTZ5NG5lR3d3bFpDN2JGQnRUeFhKczhhb3pQLUkybGtRTTNXRnpMaW1MX1JfTkpjb0M5NkdfWlRrYWdhZzFKeXNkUEVRVHRxd1BYdXRtWWh4RkRrVkpmdzZjY21KREtENWdCY1lpQjZYNmJ3OA?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Muş Ovası'nda beklenen hasat başladı: Günde 20 tır yükleniyor",
+   "text": "",
+   "outlet": "Sözcü Gazetesi",
+   "date": "2026-08-06",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOODJmVkRnak5WV2txUFVDdUpaWEhkb05xVnZiSmVhYzFFLW1iYzF6SVhLZ3J1WlVEQ01GdWZjWUJLYXVJRnB0LXhwSFR5WWQ2dHVPOWFkVC1YTGg2dVBVV2JiNVd5M3JlOGNpTV8tS2Y1N1pxdE5sdHJkQWZmeWN4cUhmS0J1NW5UUFphOVFfbF9qNElGS0E?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Markette 15 lira, tarlada sıfır lira! Dev hasat göz göre göre çürümeye terk edildi",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-09-13",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWFQ1cDN6ZXlGT3J1X3E0QTZCampLSWZPNDFDdDdlNDMyMFAyWU52aFFHckxaWlVyWDlzRzFYV0hpLUp2c3ZSRmFyZklUM3FVbDhvMFoteUZiY3hUQmE1LVdScXZYTTc5TWVfZnhsQUpmWU04czlOZ3BNTk9DZXZIeVZ4NDVPaVVpU0ZhS3pwNG9kVGFoUG9wSzVDNmQySTJLdXZIR19PUDR5RDVDM05vN1pqenAtc2pXT0hrRjFTSmtDQQ?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Karpuz seçerken sadece vurmak yetmez: Uzmanından iyi karpuzu anlamanın en kesin yolu",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-06-27",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMzh6dVFJYmZ6eFNzZWZPdVlLQ1JTVXN0cHVFdjRLbnRYLUdjYmJpc2NXS2YzNk1tTXUzWUpqYWUzWkYwYXNEeXVxZThIaXVSRzBpUTIwRkZyQUs0d0lxTUUyaXlmTlpULUdQQjRjbjFaOGlua0xQV2pDVFoxMERSYnJ0YmRVYjItYU9yc0c3ZVBXMGotckVmeEhiUVJ6Qm5vdUZ3MGdfNGFRUE1ReE53akt2VEJDVnBwcWJRM3lXNm1xQTJNLVE?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los agricultores alertan del precio del melón y la sandía: \"Llevamos todo el verano por debajo del coste de producción\"",
+   "text": "",
+   "outlet": "Antena 3 Noticias",
+   "date": "2026-09-07",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUy1GNDBNNTZSaUpPeHpJamNadnJucEkwT1dUR29DTDEwWlgxdzZHbDFJMG5OYWJLODdOdF9fc1h0MElibnRMeW9yemlRQ1MwSGg4NUJfYlVvUHRfak5pUXlnRWlpSVY3VkR2bkFwNHBZbllFTHJrLUZabC1rbG8tdXNOWmtEeGp6MktBdUZraTIyQWpkUDhnY3E2alpHQnM4QW5IYmpVdHdMVU0yNjMxM1QyRVNZUVJnOHlkdWhvT2dsSDdkRlFCWS1sb3I4OFRaUjNONy1HeXBPMzFfU1h2dThrWTFZRFBRbHhVbzE4dTVWTkVBMUxiVNIB-AFBVV95cUxNOWlMbWF1TVF0dS1iRXlEQlBZTXJBX0NZS1dSYkU3dHFOdXN6TUwzZzN6S2FiX1BXa2RlY1hNcF9LVFVnaWlDY1l3ZkFZNXRKZVgxT2ZiYVU3cGc5alJ4cVRWT1VKV0FCUVJ4d3BISjdBTURSd00zeUZ5WXFycTNib1lEZUJPdVVOVnRuOTk1OWtBdEs3R3FLbjlId0ZWZU5UMkZfWGh2TjZjRzMxeUR2cmlxdDIzdHc1TU5SM2x2bnFQVFNoa01wbFZnQnVnNjgzV2lRWTQ2VWZwZ0dlOTFpWEc3NHRQMWdiSGREYmNYMHYyQ0R0RzlrMQ?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La campaña de melón y sandía comienza en Córdoba con mejor cosecha e inestabilidad en los precios",
+   "text": "",
+   "outlet": "ABC",
+   "date": "2026-06-22",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSUk5UmdCbXhjckJQSmpSU0l3dS1Sa3IwVDl2VnF6SDhFTzgyUHRPQnRQNnNfeGJmbzNsU2p2eGY2WkdUcG5MQ3JRZkxqNWloVk5mcGtiNVFwSWowSVE5SDdOSGhsLUlYdVNROHhUNFZUcFlYb05CdTBZeXA5ZTJITDNLWGo5NDVlSEREVzk4YnBtbTdUU09Cd0U5TVZFZUNHV0VxT0t2S3BkckdJN3ZfZy1xRDJ0Wk51TWg40gHAAUFVX3lxTE5yNF84U3haU1p4UFdnWTlJb1VIeEFmQmQtVWt3MktZRHg1ZEt2dk5BYjJyTWhMRnlHZ1BPcHNWakpCYlF0bGV4WjRHTGRVQVFWa25sLW1vNHNoLVVmRFlzdGt5M1ljbkNPOGhwRnVDZXZGaGZhUVBxVno2V1FMRlpkWEJCUTlzQU04LXJJRU43MVA0dEJJVlBGOV9oejZMM0xGcXl6SjR3MnBTVmp1cHZEb1MyMUlpLVhWNmh2YmZpeA?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Castilla La Mancha: Las últimas cotizaciones del melón y la sandía se sitúan por debajo de los costes de producción",
+   "text": "",
+   "outlet": "agropopular.com",
+   "date": "2026-10-01",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoQUdIQ1JvNHI4bEtEc0pfVUk0LU84VGJ5THB4cnZMNVBCOTdNZW9zU2V6ckJhMVZJbUJFdWZWZk5FVGh4UG1TdE5aYjZJVHF0c3FVZ1JnenRxak51OHpv?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El calor favorece un exceso de sandía en Ibiza y satura el mercado",
+   "text": "",
+   "outlet": "Diario de Ibiza",
+   "date": "2026-07-11",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWdkamhwQzRWMUx3T3VnZWd0NGNEbWVJR2ZZUkp4YUhiNjhocHcycXZ5OGNQak5FZDluY1JMendIMnVtYW96aW5HR244TXhpdVJhVDdIWmxGMTdsT3FvTkoxT085RDd4NUJfN3VKLW8xNnc3T0tOVi13alJKaXctSFh2OXZ5OGRLVXpaenRPaUN3Qlk0clFMQl9SRdIBoAFBVV95cUxOWnZiSVcxSklkWEdINWNGajdOVmNVblFfOW9SMS05ZlVvSERrRWhZUko4aHJOdklsR0hzWWdKMDFSTkJKelZoWjF4d2V1QTRMLWdwTHE0S3Y0ZERCY2pFaWZYVXBIb3U2NExuaUpkVFlQMkRMRHd0NERFaEtUMVU5UG11d3lTa0NkcG1faGZSSWF1VXVfOTQwbE9CZ05WbGpH?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"Si el melón o la sandía cuestan menos de 80 céntimos el kilo, los agricultores perdemos dinero. Tenemos que sumar los 25 céntimos de criarlo, otros 30 de almacén y el porcentaje de las grandes superficies\"",
+   "text": "",
+   "outlet": "COPE",
+   "date": "2026-07-31",
+   "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPUWJqbWlaWEM1SFEtamlWX0hZdWoyMEZIZk1wY0RHdXRsTnVoVGNtRUFpdEtCbGxya1hDYmRfbWxxN3NBbEdxeXVNeTZUSm5TWHowMzNjUXVSU1VEdFdOcVBoVC1yLWgxdXJLQ2lKRUM5LXlKTnpJUlF3TkxRZE5OWmNaQ19TbndWYkZPMUpTSEtXX1JMZkQwZy1wcFVsd2NxOEdCcURiNkt0QThBVHZFeHJSTkMtQW9qU3JYdGloYllDcTZWYXZkZmI1U29Tam40d1JYU1lURHBFWkVwRHNNQWJKeXdfNmphTVNSZDAtV003bk16czNmTWdQZjFWZXA3NUpRVGhRTWxSdGZ1Vl9uODgtZTJGczllS2htbUZrdHJXWDhMV21WUmFYZjhCNlJaalVNQ2tCdTR2d3h1WUxBemRNVFpocnd1OUFwNzhDVU13eDktc0pWdDVRQ2ZVT2pkTnNRX1pMSEpsWmdEUnfSAfMCQVVfeXFMTkxxc1NOYUg3aUVwRGhmcjJtVWhQTElaTElkbUNtbEpfX3Q4ME02RmZoS2FlNl85YTVWNkh5Nk9EbkxLZnZld25tLWdmbVhSMUFFZThULVh0WWs5VDRzQW5BazNqUE9Hd1E0bkl4a0RVZFVodWpPc3lXcVlhbXdCVlQtYzJtcktQNzJBellPQW1JRTQtZGZ3aUdZSnQtc2s4WDVJU254NUNxZ0R4UEZDYVRzTjFQd2huRjJ5LU16M1UtQU1JWU1XTDN6VndTT3BibUJ0X2x5WDBoOVh6a0JEWG5NempPVGl3cVlmcU1NSkxyOXhaZkxiUnlYeTBQTDNJb3VVbzNCNHBRUXFLZ3h3OTRfT3dnV0JmZlZpZjRVV3lNbGVUdjZBTm9LN3ZGR0RUOEI3LXFYVThmRXlqM0tLTTg5U0tibnpLaXVCOHJCVXRIWGo1MUhlRWFPTi0zeHdKRklpdWg4ek10bWZLeTJVRmgtZ2s?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El campo español vende melón y sandía a pérdidas ante la competencia de Marruecos, Turquía o Egipto: “Deberíamos tener todos las mismas reglas de juego”",
+   "text": "",
+   "outlet": "Infobae",
+   "date": "2026-09-05",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPR1lyWHF0R3lTbDd0X1czRlRLNXNILXdqVmNvZlFJQzZMb1hDcFN2U282QkNibC1KSUlaWFNyR2t1c1FEa0x0ZFl0dGdCQzI3M0d0U2U5aXBLT1pQTlMzYVd3VzRVQ3RnaFdfVXhUZ3oxVnd0eTVfLVBXdFozUkMwSFBCSy1tanBaUU1FQWpsaTRkbFN0aFJVVFZnUElxdmUzNzdMUFBMVFpPV1M2SEx1UFhJRnNGMkZEY0FlVW8yNUZMZHdFa2lSbUt3cGxIb3B5QTVab2pEVjg5MEhaNTVwR1liaDdiRjBLbWU3d0FEQ1U4ZGdKSVlDbTVoOW1uT08yMGktV0lBejV3UE5FQW1lZ1VOa3NiQy15RzlZ0gG2AkFVX3lxTE01UnlvcDJmMnVKYnUxQVBlVzJ3alBYWHp0S1RRZXl5RDY0TkVUbDc1b0VZOU4tYkNwdDk2SnZMZjVTSXpBdVR4VTFkMmRVWmRfOTlKSXd4czh6MmJCNFJsU0dFaGJndG5YRjBLMXM3dEpTN2REeF9mQ2Rfdjd0dTh5bTMwRzMwNkNsX3R4WkhFTEV0eVBvTXFhMndjbHhLR3QwZmdPdGVWSHZ4cjMwdVB2Z1FBdVl5LW1HZktHWEZWSTdham53Nm9OMGxjblFOVkNxWGs1U3VLV2c0MXlaX2lFVVBuVGlLUVJabG1BeEdBNlN0UUxISVA3MFNXS2tDOERTaXhSZ2VDSXVrUHhLQ0Nnd1lNd2ZBR3F4VDRXN1hiM2hjRDUyaVFicm1hT2JERk1YbnhkMmc?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La plaga del trips del tabaco adelanta la campaña de la sandía en la Costa",
+   "text": "",
+   "outlet": "Ideal",
+   "date": "2026-04-29",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTFhmWEtsNnd6enZCd2V4aU1BU3dmQ2ZWS2hGT3JBUGdvWk5ILVViV1JWSkpjV0ZnVHJobEFGblNsTEk3LURsZDh6UmdEdkpRRmwxMkVaSFIyYk9BajIzWWk5bVpZSXJyc2hPeHF5ejR3UjJVclZYa1JJRWc3NE5vaFFqUDR6alpheVZscnFObVRzMXpOMG1YcTc0VHppbl9HSTl5cmZDcWhqd9IBrwFBVV95cUxNa0dwZWcxQjkxbUtiWHZVX09VaUZ0Ukw1T01fSEZCMktwNWxTODRRNXNhVXRydUR5R0lZeFJHWmJJXzNqTTlRSWl5eThrdHVwMjNZaXhobDhzcVRMemc4dk1PYVRVM0NQUHJOQ0VZaWJsdFpkR2hHNXRyS1V6aERGTkQ1QlNJMjEybHhCajM1ejk0UDZqejJYWmQwVjNlZHRtYUd2NFpHSllybVN5Y1NN?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Caída del 5% en la superficie de sandía: alerta clave en un mercado volátil y con costes en alza en Castilla-La Mancha",
+   "text": "",
+   "outlet": "agronewscastillayleon.com",
+   "date": "2026-04-12",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TaTg5NWpvS2ZvZW1sLVZ3c0Y3TjRJTDVUQ1JQazBhNGlFSDJ6TWVqbTItQmNZTUJrVTFCaldGOVlJcWVrZlJoQnNxeWY5SklhZm5XYXdiY0MxTTRTWHJsYWwyNnlxTm44SHJfag?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Lluvias dejan millonarias pérdidas a productores de sandía",
+   "text": "",
+   "outlet": "https://www.latribuna.com.py/",
+   "date": "2026-10-23",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEJEVGF1UE5KaG9Lb1IyUXBPcGlLUGFFQWgxeW5TTjRUaVlVc3dkbk9xNkhIR2tEWGV6dWV4dmZOcEp5TVF6Mm10X1lqTmVuOFhfOXFGbTE1Y25EZm5PQjNjMlBvTGZ4dU44eXdfbkJEVmZGRHdocnBMV2k3ZVlzVmV6RzdBeVVXWlR2YzM5TDdJbWNaTDFmQjFSWVhQcVB1Q1I0aTB3akdEb0gwYUdHLVFyYklGa0NwUGc?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "ASAJA denuncia los precios ruinosos del melón y la sandía que no cubren los costes de producción",
+   "text": "",
+   "outlet": "Asaja Ciudad Real",
+   "date": "2025-08-07",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRWpFZU5BMXpZWU9Id0Jibkh6LWtuckFiQmphV2pNN1FxT3lBWVpuRi1JcjY0ZGhoMVQ3WDR3RWxsOWFfY1d0WGNFamNhb0RyZ1I1N3llMWlQbE43Y1dwNU9wa1h5Z0VfVVI5Qlgxek9WOG0tWXR4ZnRvUUd4ZFJFUGRoMm1vbkRmcFRTVlBMd1l5a1NLekxoZExjXzdsSGE3VnU4Z3Y0WGx2MHdENkhKQVliSENib05HZ1FvNGdlTnVoTXRZaDFldVF3?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La sequía golpea a la horticultura en Chaco: advierten pérdidas en cultivos de sandía y zapallo",
+   "text": "",
+   "outlet": "Noticias Ambientales",
+   "date": "2026-11-06",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVHhBc2dIMWtlV2dGeEoxZWFMaG9weHJQLUFBVFNQbUJHSXVBMzlkV1lNeW5NbU82NC10ekIwQ1haODB3Z2xMUWxIRE5Xa3Vpa2Qtc1FzS3NXUWhSRkZvWF9TelN0VHZncl9hMXFVUHQ0LThpYU5nN2o1V1ZOTng5MGc3LU1JRWZYYzJHQ0JRcTRmOW5heVM5SXdCS1VXQTc4VGxUbVdxVWJiWXlYQUgtUFRvLTZkd25qMFBxRl83SzBSdWZOME9TUjNJSHFFcUxuSmlCRDlFcG9PUdIB3wFBVV95cUxPR3pmb0swbkQyMVR6SndBMU9KbmY0RjRvOFhWOGdZMGp0cDFfdndrZDlXZ3h5dVMzWU5ReVJYTnNGQ04yQV9MSkpOb1VUWEtHVnl3UFJDYzhGenA4VmlKeE5tWUxBb1k0OWFIY0hLMk5ObjBuV09aNlNld2VPUEE2Q3pMUjdNTkdiVUhadXdwRC1FUUJuQklJT2t3V3h1TmhnYmpycFk5dmJMZ1ZGOG1mbjdqSXBVMmdFaXg2eFVpdW5mTHhWd0dQRktNOEktbC1CZ1haSEdXNkRWS0RkRlJn?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El sector del melón y la sandía afronta el verano con un escenario favorable",
+   "text": "",
+   "outlet": "Valencia Fruits",
+   "date": "2026-07-14",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wcTlIaUdEWWcxV0RCV2tjR2tLNnBQTGdwM0xRdmZXOTJCQ0p5SWFjdElGVGRvNmNEdDBZVUlUZTRoTHBXMmZheVlMMk51Vk52VFRxUDMtNDUzaERrNTdCa1BxSkx6R2ZhdXA2ank2eElOTVp3UllnZQ?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Pérdidas totales de mil 300 hectáreas de cultivos de sandía y melón en los valles de Guaymas y Empalme dejo 'Polo'",
+   "text": "",
+   "outlet": "critica.com.mx",
+   "date": "2026-10-09",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdmRKTF82cEt5eUlkLWhxMWZKUW1PUWZHUWUtXy1wOEs1ME5NUlBGYVRRMHNUb01ReVlFQXg5aGFvemZ1YmZUT25uR1RlTkZYc0diaURydmE4QUtBWHg0ZVM0dnE3ZTBLWDA2ZGpZQ292dFRzcnFwa0pTdXljSUdYT0t0Z1Y?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Santiago Apóstol de Tomelloso reducirá un 25% las siembras de melón y sandía para evitar más pérdidas",
+   "text": "",
+   "outlet": "La Voz de Tomelloso",
+   "date": "2026-11-17",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYkZ0RUR0cUtGM183ZENTTHJLY1ZobzhpcXhnVVdSNm9ndkREMi15cDVnSlNsRzZ1SHRiMklCM256bWpLOVZNajRxQ21ZemEyVl9maTRuc1I3eXpmR2RyeV9GNFptTTNoMTYycktWSHJaQkdCRm12MG0yZXpMSFF2ZUs3bUNKMzZvdG1tT2dzUzA5dGI3UTdTVWV6TkdjSURzSjhPX0NuZzdrZmNSNExXWHkyTQ?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cosecha de sandía y melón mejora a nivel nacional pero los bajos precios en origen siguen preocupando al sector",
+   "text": "",
+   "outlet": "Agroinformacion",
+   "date": "2024-08-12",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOakViUVVUYzF4ckZxSi1sS004Q3ZHN1JpNTdtZG5ya0hnMFBKSGJ1SW1IZ1FlekZ1dDNPbloyMkhHZUZWYlF4el9qZVFEWktOZDQ0SzhjNkg1UG9MdTdrbVI5bWVrckRTQTZqeWxVeXVYR2hqME1pUFhIRkVJZFA0WlljdGxtSmE3M1BONHg3T0NTbGh1bEhsZVhBbE9KcnBieFhIMTZXTURCVHIwNDNFVDR4MXFWTHRnazB1d0ZSbTRwekZkdWoxYjNuenlvZm1FNkMyZm5Gcm45Ukk?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Karpuz Yetiştiriciliği",
+   "text": "Karpuzun anavatanı Afrika’dır. Çin, en büyük karpuz üretici ülkedir, bu ülkeyi ikinci sırada Türkiye takip etmektedir. Türkiye’de domatesten sonra en fazla üretilen sebze karpuzdur. Türkiye’de en fazla karpuz üreten iller Adana ve Antalya’dır. Örtüaltı karpuz yetiştiriciliğinin çok büyük bir kısmı alçak tünellerde ve Çukurova’da gerçekleştirilmektedir. Karpuz, likopen içeriği en fazla olan sebzelerdendir. Tek yıllıktır ve yerde sürünerek gelişir. Çiçek yapısı monoik ve andromonoiktir, bu nedenle mutlaka tozlayıcıya ihtiyaç duyar. Meyveler genellikle 3.5-15 kg ağırlığında olup, 120 kg kadar büyük ve 1.0-3.5 kg aralığından daha küçük istisnalar da vardır. Ağır toprak koşullarından hoşlanmaz, kumlu-tınlı topraklardan hoşlanır. Toprak profilinin 1 m’den daha derin olması ve taban suyunun da 1 m’den daha aşağıda olması gereklidir. Optimum sıcaklık isteği 27-30 o C’dir, fakat 35-45 o C’de zara",
+   "outlet": "Akademisyen Kitabevi eBooks",
+   "date": "2025",
+   "url": "https://doi.org/10.37609/akya.2909.c841",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Allopoliploid karpuz anaçlarının geliştirilmesi",
+   "text": "ALLOPOLİPLOİD KARPUZ ANAÇLARININ GELİŞTİRİLMESİ Alim AYDIN Erciyes Üniversitesi, Fen Bilimleri Enstitüsü Doktora Tezi, Ekim 2022 Danışman: Prof. Dr. Halit YETİŞİR ÖZET Günümüzde aşılı karpuz üretiminde Cucurbita ve Lagenaria türleri anaç olarak kullanıldığında aşı uyuşmazlığı, bazı fizyolojik bozukluklar ve meyve kalitesinin olumsuz etkilediği bildirilmiştir. Bu sorunları çözmek için alternatif yaklaşımlardan biri de Citrullus genetik kaynaklarının kullanılmasıdır. Ancak, Citrullus genotiplerinin Cucurbita ve Lagenaria anaçlarına göre daha zayıf olması bir dezavantaj olarak belirtilmektedir. Bitki gücünü artırmanın yollarından biri, kromozom sayısının çoğaltılmasına dayalı poliploidi ıslahıdır. Poliploid karpuz anaçları geliştirme çalışmasında bitkilerin yaşama oranı %77, poliploidleşme oarnı ise sırası ile stoma gözlemlerine ve flow sitometri analizine göre %11 ve %3 olmuştur. Flow sito",
+   "outlet": "Erciyes University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7239643080",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Antalya ilinde karpuz üretimi ve pazarlama yapısı",
+   "text": "Bu tez çalışmasında, Antalya ilinde karpuz üretim ve pazarlama yapısının kantitatif ve kalitatif boyutta ortaya konulması amaçlanmıştır. Bu kapsamda, bölgede karpuz üretiminin yaygın olduğu Serik ve Aksu ilçelerinde toplam 70 üreticiyle gerçekleştirilen yüz yüze anket yöntemiyle elde edilen birincil veriler kullanılmıştır. Çalışmada kullanılan anket formunda çiftçi, çiftlik, üretim ve pazarlama profilinde açıkkapalı uçlu, çoktan seçmeli, önem sıralaması ve Likert Ölçeği formatındaki soru tipleri kullanılmıştır. Verilerin SPSS programında basit tanımlayıcı istatistikler ve Ki-kare testi ile analiz ve değerlendirmesi yapılmıştır. Çalışmada elde edilen sonuçlara göre, bölgede karpuz üreticilerinin üretim sürecindeki en önemli sorunları girdi fiyatlarının yüksekliği, hastalık ve zararlılar, sulama ve işgücü tedariki olarak belirlenmiştir. Pazarlama aşamasında ise monopilistik pazar yapısı ya",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7241112984",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Aşılı bazı karpuz çeşitlerinin soğukta muhafazasında kalite özelliklerindeki değişimler",
+   "text": "Bu çalışmada, Nun9075 anacı üzerine aşılı ‘Crimson Tide’, ‘Zeugma’ ve ‘Starburst’ karpuz çeşitlerinin soğukta muhafazasında kalite özelliklerindeki değişimler belirlenmiştir. Karpuzlar Tarım ve Orman Bakanlığı Alata Bahçe Kültürleri Araştırma Enstitüsü (Erdemli, Mersin, Türkiye)’nde yetiştirilmiş ve 5 hafta süreyle 4 °C sıcaklık ve %90‒95 oransal nemde depolanmıştır. Karpuzun 6 farklı kısımından meyve örneği alınmıştır. Farklı ortamlarda muhafaza edilen meyve örneklerinde fungal bozulmalar ve fizyolojik değişiklikler çeşitli fiziksel ve kimyasal yöntemler kullanılarak analiz edilmiş ve ortaya çıkan farklılıklar kayıt edilmiştir. Analizler muhafaza süresince haftalık aralıklarla yapılmıştır. Elde edilen bulgulara göre, depolama süresince her üç çeşitte de ağırlık kayıpları çok düşük (<%1) olmuştur. Muhafaza sırasında her üç çeşitte de fungal ve fizyolojik bozulmalar saptanmamıştır. Zeugma",
+   "outlet": "Mustafa Kemal Üniversitesi Tarım Bilimleri Dergisi",
+   "date": "2023",
+   "url": "https://doi.org/10.37908/mkutbd.1246799",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kuraklık stresi uygulanan karpuz (Citrullus lanatus (Thunb.) Mansf.) bitkisinde hormonal değişim ve etkileşimlerin incelenmesi",
+   "text": "Küresel ölçekte yaşanan iklim değişiklikleri ve kuraklık önemli bir sorun olarak gündemi meşgul etmektedir. Kuralık stresinin olumsuz sonuçlarını gözlemleme ve çözüme odaklı çalışmalar önem kazanmıştır. Bu çalışma, karpuz (Citrullus lanatus (Thunb.) Mansf.) bitkisinin Crimson Sweet (standart) çeşidi ve Diyarbakır (yerel üreticilerden temin edildi) genotipi olmak üzere iki farklı karpuz genotipi kullanıldı. Deneme tesadüf parselleri deneme desenine göre iklim odasında, 25 0C sıcaklık, %65 oransal nem ve 600 µmol m-2 s-1 ışık yoğunluğunda 16 saat aydınlık, 8 saat karanlık koşullarında yürütüldü. Bitkiler farklı Polietilen Glikol (6000) dozları kullanılarak hidroponik ortamda yetiştirildi. PEG (6000) dozları (%2.5, %5, %7.5 ve %10) kullanılarak, uygulama yapılması akabinde 4. ve 8. günler olmak üzere iki ayrı zamanda bitkilerden kantitatif örnekler alınmıştır. Kök, gövde ve yaprak ağırlıkla",
+   "outlet": "Van Yüzüncü Yıl University Academic Data Management System",
+   "date": "2023",
+   "url": "https://openalex.org/W7239696060",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Farklı su kısıtı koşullarında salisilik asit ve prolin uygulamalarının karpuz bitkisinin (Citrullus lanatus) verim, kalite parametreleri ve enzim aktiviteleri üzerine etkisi",
+   "text": "Günümüzde kısmi zamanlı yaşanan ancak gelecekte artacağı belirtilen kuraklık koşullarında, tarımsal girdilerin en önemli unsuru olan sulama suyuna erişim imkanı sınırlı bir hal alacaktır. Bu nedenle, yenilikçi yetiştirme tekniklerine duyulan ihtiyaç giderek önem kazanmaktadır. Bu çalışmada, kısıtlı sulama koşullarında salisilik asit (SA) ve prolin (P) uygulamalarının karpuzda verim, kalite ve bitki su tüketimi üzerine etkileri araştırılmıştır. Bu amaçla, ilk aşamada arazide uygulanacak dozu belirlemek için, yetiştirme saksılarına dikilen karpuzlara, 4 farklı sulama suyu düzeyinde (S1:%100, S2: %80, S3:%60 ve S4:%40), 5 farklı Salisilik asit dozu (SA1: 1 mM, SA2: 2 mM, SA3: 3 mM, SA4: 5 mM ve SA5: 7 mM) ve 5 farklı Prolin dozu (P1: 1 mM, P2: 3 mM, P 3: 7 mM, P 4: 15 mM ve P 5: 20 mM) kullanılarak sera ortamında ön uygulama çalışması yapılmıştır. Dozlar belirlendikten sonra, 2018 ve 2019 y",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7241919274",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tokat Kabakgil Üretim Alanlarında Enfeksiyon Oluşturan Virüslerin Belirlenmesi",
+   "text": "Karadeniz ve İç Anadolu bölgeleri arasında geçitkuşağında yer alan Tokat Türkiye sebze üretiminde önemli bir paya sahip olup,yörede üreticiler için sebzeler önemli bir gelir kaynağını oluşturmaktadır. Ancak son yıllarda yörede artan virüs enfeksiyonlarından dolayı sebzeüretiminde problemler yaşanmaktadır. Bu çalışmada Tokat ilinde yoğun olarakkabakgil (karpuz, kavun, kabak ve hıyar) yetiştirilen alanlarda sorun olanvirüslerin belirlenmesi amaçlanmıştır. Bu amaçla Tokat ilinin Merkez, Erbaa,Niksar, Pazar ve Turhal ilçelerindeki kabakgil alanlarında 2014 yılındagerçekleştirilen surveylerde; yapraklarda iplikleşme, kabarcıklaşma ve mozaik;bitkinin genelinde rozetleşme, gelişme geriliği ve bodurlaşma; meyvede şekilbozukluğu belirtisi gösteren bitkilerden toplam 571 yaprak örneği toplanmıştır. Alınan örnekler, Kabak sarı mozaik virüsü (Zucchini yellow mosaic virus;ZYMV), Hıyar mozaik virüsü (",
+   "outlet": "Gaziosmanpaşa Bilimsel Araştırma Dergisi",
+   "date": "2018",
+   "url": "https://openalex.org/W2915776778",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Farklı kurutma sistemlerinde pazar dışı kalan karpuzların su içeriğinin düşürülmesinin ve sitrik asit katkısının silaj kalitesine etkisi",
+   "text": "Bu çalışmanın amacı tarlada bırakılan veya pazarlama noktalarında satılmayan suca zengin taze karpuzların, elektrik enerjisi ile çalışan kurutma kabinleri ve solar kurutma kabinlerinde pörsütülmüş silajlık karpuzların mikrobiyolojik popülasyonu ve aflatoksin içerikleri ile silajların mikrobiyolojik popülasyonu, aflatoksin düzeyleri, ham besin madde düzeyleri ve fiziksel analizlere göre silolanma olanağının ortaya konmasıdır. Çeşme suyu ve bıçakla temizlenmiş karpuzlar 0.3-0.5 cm kalınlığında dilimlenmiştir. İşlemler sırasında dilimlenmiş karpuzların yarısına %0.4 sitrik asit katılmıştır. Bu iki dilimlenmiş pazar dışı karpuz grubu laboratuvar kurutma dolabında 60 oC' de ve solar enerji kabininde pörsütülmüştür. Pörsütülmüş karpuza %1 düzeyinde tuz katılmıştır. Bu işlemler araştırmanın deneme gruplarını oluşturmuştur. Buna göre araştırma grupları, sitrik asit katılmayan solar kabinde pörsü",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7240339489",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mersin ili Tarsus ilçesinde hazır fide kullanarak sebze yetiştiren işletmelerin incelenmesi",
+   "text": "Yaş sebze yetiştiriciliği tarım sektörünün önemli alt sektörlerinden biridir. Sebzecilik sektöründe küçük tarım alanlarından yüksek verim ve kaliteli ürün elde etmek, sebze yetiştiriciliğinde kaliteli sebze fidesi kullanılarak üretime başlamak önemli bir yere sahiptir. Bu çalışmanın amacı, Mersin ili Tarsus ilçesinde sebze yetiştiriciliği yapan işletmelerin hazır fide kullanımının önemi ve avantajlarının araştırılması amaçlanmıştır. Çalışmanın ana materyalini Mersin ili Tarsus ilçesinde sebze yetiştiriciliği yapan işletme sahipleri verileri oluşturmaktadır. Araştırmada kullanılan veriler sebze yetiştiriciliği yapan 47 tarım işletmesiyle anket yöntemi kullanılarak elde edilmiştir. Araştırma kapsamında Basit Tesadüfi Örnekleme yöntemi ve hazır fide kullanarak sebze yetiştiriciliği yapan işletmelerin bulundukları durumları ortaya çıkarılabilmesi amacıyla GZFT(güçlü yönler, zayıf yönler, fır",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7240459624",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Küçük menderes havzası'nda sürdürülebilir arazi planlaması",
+   "text": "Sürdürülebilirlik, ekonomik ve teknolojik gelişmelerle birlikte önem kazanmış bir kavram olup çevrenin ve doğal kaynakların insan ihtiyaçlarını karşılaması ile birlikte, gelecek nesillerin haklarını da gözeterek yararlanılmasını öngören çevreci bir dünya görüşüdür. Ekonomik büyüme hedeflerine ulaşırken doğanın tahrip olması temelde sürdürülebilirliğin önündeki en büyük sorun olmaktadır. Sanayi, ticaret, turizm ve tarım alanlarında önemli gelişmeler kaydeden İzmir çevresi ve özellikle çalışma alanının (Torbalı, Tire, Ödemiş gibi) etkilemiştir. Bu gelişmeler sonucu I. sınıf tarım arazileri yerleşim alanları ve sanayi bölgeleri haline gelmiştir. Tarımsal alanlar da VII. sınıf yüksek eğimli orman arazilerine doğru kaymıştır. Havzada gözlenen bu süreç Küçük Menderes Havzası'nın (KMH) çalışma alanı olarak belirlemede etkili olmuştur. Bu çalışma KMH tarımsal potansiyeli yüksek olan sahalarda ya",
+   "outlet": "Dokuz Eylül University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7241561609",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Batı Akdeniz Bölgesinde Tarımsal Ormancılık Üretim Sistemleri II: Agrisilvikültürel Üretim Sistemi ve Özellikleri",
+   "text": "Isparta’da İlinde iklimin, arazi yapısı ve koşullarına uygun olarak tarımsal üretimler yapılmaktadır. İl genelinde geleneksel tarımsal uğraşlariçinde tarımsal ormancılık çalışmaları da görülmektedir. Isparta İli bünyesindeki köylerde çok sayıda ağaç ve bitki türü tarımsal üretime katılmaktadır. Ev bahçelerinde en çok kavak türü dikilmiştir. Kavaklar rüzgârperdesi ve sınır belirtme amaçlı tesis edilmiştir. Kavak ağaçlarından gölge,yakacak ve yapacak odun ihtiyaçları da karşılanmaktadır. Köylerin tarımsal üretim yapılan bahçelerinde Kavak (Populus L.), Populus canadensis,Söğüt (Salix alba L.), akasya (Acacia L.) ve İğde (Elaegnus angustifoliavar. orientalis (L.) Ktze.) türleri dikilmiştir. Aksöğüt (Salix alba L. köyyollları boyunca yolunun her iki tarafında ve tarlaların sınırlarına tesisedilmiştir. Yalancı iğde türünden gölge amaçlı yararlanıldığı gibi zamanlaağaçlar budanarak dallarından",
+   "outlet": "Isparta University of Applied Sciences - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7238711039",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "SISTEMA DE IDENTIFICACIÓN ENFERMEDADES Y PLAGAS EN EL CULTIVO DE SANDÍA",
+   "text": "En este estudio se desarrolló una aplicación móvil bajo el nombre “Sandiapp”, con el objetivo de identificar las diferentes plagas y enfermedades que afectan el cultivo de sandía en el municipio de San Bernardo del Viento - Córdoba. Para cumplir con este objetivo, se realizó un levantamiento de campo utilizando el método cuantitativo, como estudio sistemático de los hechos dentro de los cuales se presentó el caso, para obtener información útil para formular la propuesta y sustentar la propuesta a través de un sistema que a través del aprendizaje automático identifica los tipos de plagas y enfermedades que afectan los cultivos de sandía. Para el desarrollo de este proyecto se utilizaron ciertos algoritmos de visión artificial, el cual consiste en reconocer formas, distancias, ángulos, colores y determinar las dimensiones de la planta de sandía. Para realizar este procedimiento se ha consi",
+   "outlet": "REVISTA COLOMBIANA DE TECNOLOGIAS DE AVANZADA",
+   "date": "2023",
+   "url": "https://doi.org/10.24054/rcta.v2i42.2674",
+   "countries": [
+    "CO",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Desarrollo de métodos de fenotipado de aroma en sandía y melón y su aplicación a la evaluación de líneas de mejora de portainjertos",
+   "text": "El melón (Cucumis melo L.) y la sandía (Citrullus lanatus Thunb.) son frutos muy consumidos en épocas de calor ya que son alimentos refrescantes por su alto contenido en agua y su bajo aporte calórico. Ambas especies tienen en común que es difícil intuir su calidad interna a partir del aspecto exterior. Debido a la dureza de ambos en estado maduro, ni siquiera es posible para un consumidor estándar apreciar el grado de maduración de la fruta. Por esta razón, el auge del consumo de ambos se ha conseguido a través de la oferta de fruta cortada y, en la actualidad, a través de productos de cuarta gama. En cualquier caso, la consolidación de su mercado pasa necesariamente por satisfacer las expectativas de calidad organoléptica demandadas por el consumidor. Por esta razón, los programas de mejora que pretenden abarcar mercados de calidad tratan de desarrollar nuevas variedades que maximicen ",
+   "outlet": "Repositori UJI (Universitat Jaume I)",
+   "date": "2017",
+   "url": "https://doi.org/10.6035/14002.2017.518484",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Effect of hydrogen addition to methane-air jet flame based on Sandia flame D",
+   "text": "The present study investigates the effect of hydrogen addition to methane-air jet flame based on Sandia flame D. For this purpose, RANS simulations with a global four-step mechanism were first compared with other reduced (1-step, 2-step) and detailed mechanisms (DRM-19, GRI-Mech 3.0) using the standard k-e model. The accuracy of the simulations was further verified based on the LES wall-adapting local eddy-viscosity (WALE) model. The turbulence-chemistry interaction was described by the eddy dissipation concept (EDC) model. All simulations were carried out with Open FOAM. Simulation results with two main turbulence models, RANS and LES, were compared with available experimental data. The results showed the good agreement between experimental data and simulations for the selected flame using the global four-step mechanism. Other reduced and detailed chemical mechanisms were not attractive",
+   "outlet": "European Congress on Computational Methods in Applied Sciences and Engineering (ECCOMAS)",
+   "date": "2022",
+   "url": "https://doi.org/10.23967/eccomas.2022.100",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Aerial Tramway Sustainable Monitoring with an Outdoor Low-Cost Efficient Wireless Intelligent Sensor",
+   "text": "Infrastructures such as aerial tramways carry unique traffic operations and have specific maintenance requirements that demand constant attention. It is common that old structures lack any type of automatization or monitoring systems, relying only on human judgment. Owners are interested in implementing techniques that assist them in making maintenance decisions, but are reluctant to invest in expensive and complex technology. In this study, researchers discussed with the owners different options and proposed a sustainable and cost-efficient solution to monitor the Sandia Peak Tramway operations with just two strategically located acceleration sensors. To maximize the success options researchers worked with the owners and developed a sensor that satisfied their needs. A Low-cost Efficient Wireless Intelligent Sensor 4—Outdoors (LEWIS 4) was developed, tested and validated during the expe",
+   "outlet": "Sustainability",
+   "date": "2021",
+   "url": "https://doi.org/10.3390/su13116340",
+   "countries": [
+    "ES",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluation of a low-cost approach to 2-D digital image correlation vs. a commercial stereo-DIC system in Brazilian testing of soil specimens",
+   "text": "Due to their cost, high-end commercial 3D-DIC (digital image correlation) systems are still inaccessible for many laboratories or small factories interested in lab testing materials. These professional systems can provide reliable and rapid full-field measurements that are essential in some laboratory tests with high-strain rate events or high dynamic loading. However, in many stress-controlled experiments, such as the Brazilian tensile strength (BTS) test of compacted soils, samples are usually large and fail within a timeframe of several minutes. In those cases, alternative low-cost methods could be successfully used instead of commercial systems. This paper proposes a methodology to apply 2D-DIC techniques using consumer-grade cameras and the open-source image processing software DICe (Sandia National Lab) for monitoring the standardized BTS test. Unlike most previous studies that the",
+   "outlet": "Archives of Civil and Mechanical Engineering",
+   "date": "2021",
+   "url": "https://doi.org/10.1007/s43452-021-00325-0",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Avaluació dels riscos microbiològics en síndria precortada mitjançant l'eina Risk Ranger",
+   "text": "[ES] La sandía fresca cortada es un alimento listo para el consumo cuya demanda ha aumentado debido a los cambios en los hábitos alimentarios. Sin embargo, el procesado mínimo elimina la barrera protectora natural del fruto y puede favorecer la proliferación de microorganismos patógenos. El presente trabajo realiza una evaluación semicuantitativa de riesgos microbiológicos asociado al consumo de sandía cortada mediante la herramienta Risk Ranger, considerando diferentes escenarios de manipulación y conservación. Se analizan los principales patógenos de interés (Salmonella spp., Escherichia coli, Listeria monocytogenes y Staphylococcus aureus), integrando información procedente de la literatura científica y de organismos oficiales. Los resultados muestran que las deficiencias higiénicas y la pérdida de la cadena de frío incrementan significativamente el riesgo microbiológico, mientras que",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2026",
+   "url": "https://openalex.org/W7205614159",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "El virus del mosaic del meló d'Alger (WMV): caracterització d'aïllats i programa de millora per a la resistència en meló",
+   "text": "[ES] El virus del mosaico de la sandía (Watermelon mosaic virus, WMV) es uno de los principales agentes limitantes en el cultivo de cucurbitáceas en España, causando importantes pérdidas de rendimiento y calidad. En este trabajo se han caracterizado 22 aislados de WMV obtenidos en cultivos de melón, sandía, pepino, calabacín y calabaza de dos campos de la Comunidad Valenciana, mediante la secuenciación parcial de los genes P3 y NIb. Los análisis filogenéticos confirman que todos los aislados pertenecen a cepas emergentes, responsables del desplazamiento de las clásicas, con predominio de perfiles estables en Museros y mayor diversidad en Alcàsser. Además, se ha evaluado la resistencia al WMV en una población de melón con resistencia derivada de la accesión TGR-1551. Las plantas han sido cultivadas en cámara de cultivo e inoculadas mecánicamente con el virus, se han valorado los síntomas ",
+   "outlet": "Hispana",
+   "date": "2025",
+   "url": "https://openalex.org/W7207242088",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Un nuevo virus emergente, ToLCNDV : transmisión, sintomatología y diagnóstico",
+   "text": "Actualmente el gran factor limitante de los cultivos hortícolas y ornamentales a nivel mundial, son las enfermedades causadas por virus, y más aun las virosis emergentes, como es el caso del virus del rizado de la hoja del tomate de Nueva Delhi (Tomato Leaf Curl New Delhi Virus, ToLCNDV). Este virus causa importantes pérdidas en los países donde se encuentra, en los cultivos de cucurbitáceas que son calabacín, pepino, melón, sandía, calabaza y luffa y en solanáceas en tomate, pimiento, patata y berenjena. Este virus apareció en la región en el año 2013 y ha causado numerosas pérdidas económicas en el cultivo del calabacín en Almería y Murcia. Es transmitido por Bemisia tabaci (Gennadius, 1889), la mosca blanca del tabaco, es una de las plagas más importantes a nivel mundial por ser vector de numerosas virosis, en donde se encuentra el nuevo virus emergente ToLCNDV. Hoy en día, no hay des",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2015",
+   "url": "https://openalex.org/W965413659",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Disseny d'una estratègia de monitorització i seguiment d'un cultiu de síndria amb diferents programes de fertilització a Benicarló (Castelló), usant dades del satèl·lit Sentinel-2.",
+   "text": "[ES] El cultivo de sandía ha tomado una auge significativo y considerable en los dos últimos años como consecuencia de la crisis alimentaria, ocasionada por la COVID, las restricciones en el comercio exterior y comercio internacional, y la crisis energética. Por este motivo, el interés por los agricultores y las empresas de producción y comercialización de frutas y hortalizas en la Comunidad Valenciana ha sido creciente en estos años. En paralelo a este interés, las nuevas tecnologías aplicadas al manejo agronómico de los cultivos están ocasionando una transformación tecnológica del sector de la producción de alimentos; y como resultado de la misma, los sistemas agrícolas resultan más productivos y más eficientes en el uso de los inputs de producción. En concreto, en este trabajo se aplicarán dos tecnologías recientes como es el uso de microorganismos y la teledetección. Se estableció un",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2025",
+   "url": "https://openalex.org/W7149219257",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Macrophomina phaseolina: determinació de l'agressivitat d'aïllats del fong identificats en cucurbitàcies i estudi de la resistència derivada de l'entrada de meló PI 185111",
+   "text": "[ES] Macrophomina phaseolina (Mp) es el agente causal de la denominada podredumbre carbonosa. Produce pérdidas económicas importantes en numerosos cultivos hortícolas, entre ellos en las cucurbitáceas como el melón (Cucumis melo), la sandía (Citrullus lanatus) y las calabazas (Cucurbita spp). Este hongo está ampliamente extendido en las regiones tropicales y templadas del planeta. En este trabajo se evaluarán aislados de Mp muestreados en distintas zonas de cultivo de la península, sobre raíz y tallo de melón. Estos aislados han sido seleccionado por su caracterización a nivel morfológico y por comparación de su secuencia ITS ribosomal. Esta caracterización ha permitido seleccionar por su morfotipo un conjunto de aislados de los que se evaluará la patogenicidad. Se empleará inoculación mediante toothpick, sobre distintos genotipos resistentes y susceptibles de melón. Como control se empl",
+   "outlet": "Hispana",
+   "date": "2025",
+   "url": "https://openalex.org/W7206749360",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Techno-economic sensitivities of horizontal conveyance components on LCOE for a particle-based CSP plant",
+   "text": "A design study was conducted at the National Solar Thermal Test Facility (NSTTF) at Sandia National Laboratories in Albuquerque, NM with the objective of identifying the technical readiness level, performance limits, capital and O&M costs, and expected thermal losses of particle handling and conveyance components in particle-based CSP plant. Key findings indicated that skips and high temperature particle conveyance technology is available for moving particles up to 615°±25° C. This limits the use of mechanical conveyance above the heat exchanger and suggests vertical integration of the hot storage bin and heat exchanger to facilitate direct gravity fed handling of particles. Skip rails and support structures add significant cost and must be factored into cost analysis. Chutes can be a low cost option for particle handling but uncertainties in tower costs make it difficult to know whether",
+   "outlet": "AIP conference proceedings",
+   "date": "2023",
+   "url": "https://doi.org/10.1063/5.0148853",
+   "countries": [
+    "ES",
+    "IT",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Two-stages optimised design of the collector field of solar power tower plants",
+   "text": "In solar power tower (SPT) systems, selecting the optimum location of thousands of heliostats and the most profitable tower height and receiver size remains a challenge. Given the complexity of the problem, breaking the optimisation process down into two consecutive steps is suggested here; first, a primary, or energy, optimisation, which is practically independent of the cost models, and then a main, or economic, optimisation. The primary optimisation seeks a heliostat layout supplying the maximum annual incident energy for all the explored combinations of receiver sizes and tower heights. The annual electric output is then calculated as the combination of the incident energy and the simplified (annual averaged) receiver thermal losses and power efficiencies. Finally, the figure of merit of the main optimisation is the levelised cost of electric energy (LCOE) where the capital cost mode",
+   "outlet": "Solar Energy",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.solener.2016.06.065",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Meta's Challenge with Olives and Watermelon: The Case of Blocking Posts About Gaza",
+   "text": "Digitalization stands out as an important factor transforming social structures and forms of communication in today's society. Social media offers a socio-political ground for participatory democracy and an alternative to traditional media in a globalizing world. Recently, Israel's attack on Gaza and the massive genocide in the region have caused a great resonance on the internet and social media. The aim of this study is to examine the censorship mechanisms applied by social media platforms during Israel's attacks on Gaza. The main question of the research is how social media censorship mechanisms affect freedom of expression and digital activism. As a result of the research, it has been observed that since the first days of the war, especially on Facebook and Instagram, posts were removed biasedly, and the accounts of people who frequently posted such posts were slowed down, and their ",
+   "outlet": "Medya ve Din Araştırmaları Dergisi",
+   "date": "2024",
+   "url": "https://doi.org/10.47951/mediad.1526043",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Fruit quality assessment of watermelons grafted onto citron melon rootstock",
+   "text": "BACKGROUND: The grafting of watermelons (Citrullus lanatus) is a common technique that increases yield under stressful soil conditions. The most common rootstocks for watermelons are Cucurbita hybrids. However, they often have a negative impact on fruit quality. Exploiting novel Citrullus germplasm such as citron melon (Citrullus lanatus var. citroides) is an alternative to avoid these quality problems. RESULTS: Citron melon has been validated as watermelon rootstock, comparing its effects on watermelon quality to those of Cucurbita hybrids. Larger fruits with thicker rinds were observed in fruits from plants grafted onto both citron and Cucurbita rootstocks. The citron melon had no significant effect on flesh sugars or acid profiles compared to non-grafted watermelons, except for an increase in glucose and malic acid content, which also occurred in the Cucurbita rootstocks. The aroma pr",
+   "outlet": "Journal of the Science of Food and Agriculture",
+   "date": "2016",
+   "url": "https://doi.org/10.1002/jsfa.7915",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Examining Crop Yield Losses in Iğdır Plain Irrigation Systems in Türkiye Amidst Water Constraints",
+   "text": "Water stands as a crucial component of agricultural production. This study aims to propose water efficiency measures in agriculture as an essential element for climate change adaptation. In this study, yield losses in staple crops in agricultural regions are analyzed by using the most suitable methodologies, particularly in agriculture-reliant developing nations. Furthermore, this study seeks to determine the financial consequences of such losses. The methodology applied for this purpose was implemented in Türkiye’s Iğdır Plain, selected as the study site. As the first step, the yields of the first three most cultivated products in each product group were assessed under normal climatic conditions in terms of their crop water requirements and irrigation water requirements. Subsequently, the irrigation water supply was reduced by 10%, and the resulting yield losses were calculated per hect",
+   "outlet": "Sustainability",
+   "date": "2024",
+   "url": "https://doi.org/10.3390/su16145859",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Association Mapping for Drought Tolerance in Watermelons (Citrullus lanatus L.)",
+   "text": "Drought stress significantly impacts global agricultural productivity, necessitating the identification of resilient genotypes and genetic markers to develop stress-tolerant crops. This study evaluates 48 watermelon (Citrullus lanatus L.) genotypes under controlled drought conditions to assess their morphological, physiological, and molecular responses. Key parameters such as root length, plant height, stem diameter, SPAD index (Soil and Plant Analysis Development index), and MDA levels (Malondialdehyde) were measured. Genotypes W20, W48, W13, and W60 exhibited superior drought tolerance, characterized by enhanced biomass retention, water-use efficiency, and photosynthetic capacity. Correlation analysis revealed significant relationships among traits, such as a strong positive correlation between plant height and stem diameter (r = 0.84) and a negative correlation between MDA and root le",
+   "outlet": "Horticulturae",
+   "date": "2025",
+   "url": "https://doi.org/10.3390/horticulturae11020193",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Assessment of watermelon accessions for salt tolerance using stress tolerance indices",
+   "text": "Salt stress is the most significant constraint for agricultural production in arid and semi-arid regions. Thus, genetically improved stress-tolerant varieties are needed for the future. The identification of salt-tolerant genotypes is the starting point for such breeding studies. This study was conducted to determine and assess the tolerance of different watermelon genotypes under saline conditions. Twenty-two watermelon genotypes and accessions were grown in pots with 3 kg of soil in four saline stress conditions (0 mmol kg-1 as the control, 25, 50 and 100 mmol kg-1 NaCl). The detrimental effects of salt stress on the plants were evident with increasing doses of NaCl. Stress indices calculated over the plant dry weights under the 100 mmol kg-1 salinity level were used to assess the salt tolerance of the genotypes. Stress intensity was calculated as 0.76. Such a value indicated that the ",
+   "outlet": "Ciência e Agrotecnologia",
+   "date": "2017",
+   "url": "https://doi.org/10.1590/1413-70542017416013017",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The rootstock potential of Citron (Citrullus amarus) for watermelon",
+   "text": "Nowadays, global warming, abiotic and biotic stress factors pose significant challenges to the planet. Based on the increase in the population, the crop production of most agriculturally, economically, and nutritionally important crops as well as watermelon should be increased to their maximum. Grafting is a horticultural method by which the plant tissues are connected to enable the plants to continue growing together. It is usable technique to develop several horticultural traits in watermelon production such as yield and fruit quality and quantity. The main purpose of this study was to analyze the rootstock potential of citron (Citrullus amarus) genotypes for watermelon in terms of total yield, fruit characteristics and fruit quality (sugar and carotenoid contents). This study was conducted in the open field under low tunnel conditions within two successive years in Adana, Türkiye. The",
+   "outlet": "International Journal of Agriculture Environment and Food Sciences",
+   "date": "2025",
+   "url": "https://doi.org/10.31015/2025.2.19",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Molecular Cloning and Characterization of Lipoxygenase Genes in Watermelon",
+   "text": "Lipoxygenases (LOX) are the enzymes of the oxidoreductase group that catalyze the oxidation of cis, cis 1,4-pentadiene group unsaturated fatty acids. Lipoxygenases peroxidate the normal substrates of unsaturated fatty acids, while simultaneously causing indirect oxidation (co-oxidation) of xanthophylls and lutein, especially carotenoids and thus causing discoloration. Lipid peroxidation is generally accepted as an indicator of membrane degradation or loss of function. Studies show that the changes in membrane lipids play an important role in the rapid softening and deterioration of fruits and vegetables. In this study, the isolation and characterization of lipoxygenase genes which are very important in terms of watermelon fruit and which are effective in preventing the bad taste, aroma and discoloration and lipid peroxidation have been made. In this study, lipoxygenase genes were identif",
+   "outlet": "Biology Bulletin",
+   "date": "2025",
+   "url": "https://doi.org/10.1134/s1062359025611966",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Traditional Pit Growing Method of Diyarbakir Watermelon",
+   "text": "Watermelon, it is known as the symbol of Diyarbakır province and is identified as a specific vegetable. It is not only the symbol of the city, but also has an important position in cultural and the economic life of the region. In the study, it is aimed to introduce the genotypes of Diyarbakır watermelon and the growing of pit method that is specific to Diyarbakır watermelon. There are 5 different types of watermelon known as Diyarbakır watermelon which are described and explained from past to present. These types are; Beyaz Kıs, Kara Kıs, Pembe, Ferik Pasa and Surme genotypes. Today, Surme is the only type that is cultivated among these types. The watermelon known as Diyarbakır watermelon is Surme type and its growing is still being done. The most important characteristics of this type are its delicious and large size. Watermelons of 60-75 kg in the past seem to have lost their originali",
+   "outlet": "International Journal of Scientific and Technological Research",
+   "date": "2019",
+   "url": "https://doi.org/10.7176/jstr/5-12-11",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Differential reproduction of Meloidogyne incognita and M. javanica in watermelon cultivars and cucurbit rootstocks",
+   "text": "The suitability of watermelon cultivars and cucurbit rootstocks as hosts to Meloidogyne incognita and M. javanica was determined in pot and field experiments. Meloidogyne incognita showed higher reproduction than did M. javanica on watermelon and cucurbit rootstocks. The watermelon cultivars did not differ in host status when challenged with these two species and supported lower nematode reproduction than the cucurbit rootstocks. Rootstocks Lagenaria siceraria cv. Pelops and Cucurbita pepo AK 15 supported lower reproduction than did the squash hybrid rootstocks (C. maxima × C. moschata). Egg production increased (P < 0·05) with a rising initial inoculum level (Pi) in the non‐grafted Sugar Baby but the reproduction factor Rf (eggs per plant/ Pi) was similar at two Pi levels. The total egg production in the plants grafted onto squash hybrids RS 841 and Titan was greater (P < 0·05) at the h",
+   "outlet": "Plant Pathology",
+   "date": "2015",
+   "url": "https://doi.org/10.1111/ppa.12394",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Assessment of watermelon maturity using portable new generation NIR spectrophotometers",
+   "text": "The non-destructive evaluation of internal maturity in watermelons, which are large fruits with a thick rind, during their development on the vine can be considered as a challenge for the growing sector. Near infrared spectroscopy (NIRS) was used to assess in situ soluble solid content (SSC), the main parameter to establish full maturity, in 249 intact watermelons, of which, 152 had a striped light green rind and 97 a solid dark green rind. Two handheld new generation spectrophotometers were compared for this purpose. Different pre-processing methods and the partial least squares (PLS) regression algorithm were used to build global calibration models and specific calibration models for each one of the two types of watermelon analysed. The results obtained for the global models showed that NIRS is a suitable technology for screening the fruit for maturity, and that the linear variable fil",
+   "outlet": "Scientia Horticulturae",
+   "date": "2022",
+   "url": "https://doi.org/10.1016/j.scienta.2022.111328",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Genetic Diversity and Association Mapping for Salinity Tolerance in Watermelon (Citrullus Lanatus L.)",
+   "text": "",
+   "outlet": "Journal of Plant Diseases and Protection",
+   "date": "2025",
+   "url": "https://doi.org/10.1007/s10343-025-01141-9",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Genetic variability of watermelon mosaic virus isolates infecting cucurbit crops in Italy",
+   "text": "",
+   "outlet": "Archives of Virology",
+   "date": "2020",
+   "url": "https://doi.org/10.1007/s00705-020-04584-9",
+   "countries": [
+    "ES",
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effectiveness of SIFT Features in Enhancing Watermelon Leaf Disease Classification Accuracy",
+   "text": "The prompt and precise identification of plant diseases is essential for mitigating yield losses and safeguarding global food security. This study examines the categorization of watermelon leaf diseases utilizing both unprocessed grayscale pixel values and manually derived visual features obtained through the Scale-Invariant Feature Transform (SIFT). Two categorization models, Support Vector Machines (SVM) and Artificial Neural Networks (ANN), were developed and assessed. A bespoke picture collection was utilized, comprising healthy watermelon leaves and those afflicted with prevalent illnesses including mosaic virus, downy mildew, and anthracnose. The preprocessing stages encompassed scaling, conversion to grayscale, and normalizing. In the initial method, the flattened pixel values were directly fed into the models. SIFT descriptors were calculated and averaged to create feature vector",
+   "outlet": "International Conference on Computer Systems and Technologies (CompSysTech)",
+   "date": "2025",
+   "url": "https://doi.org/10.1109/compsystech65493.2025.11137117",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A Study of the P1 Gene in Türkiye for Genetic Diversity of Watermelon Mosaic Virus",
+   "text": "",
+   "outlet": "Journal of Plant Diseases and Protection",
+   "date": "2025",
+   "url": "https://doi.org/10.1007/s10343-025-01164-2",
+   "countries": [
+    "ID",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Rootstocks Affected Postharvest Performance of Grafted ‘Crisby’ and ‘Crimson Tide’ Watermelon Cultivars",
+   "text": "Watermelon fruit from ‘Crisby’ (CR) and ‘Crimson Tide’ (CT) grafted onto Ferro, RS841, Argentario and Macis rootstocks and non-grafted CR and CT were compared for their postharvest quality at 7 °C for 21 days. Changes in rind thickness, weight loss, fruit flesh firmness, taste, total soluble solids, juice pH, titratable acidity, chilling injury and fungal decay, flesh color values, hallow heart, ripening, citric and malic acid, glucose, fructose, sucrose, total sugar, β-carotene and lycopene were determined during storage at a weekly interval. Watermelon fruit cv. CT grafted on Ferro, RS841 and Argentario rootstocks had thicker rind, lower ripening score, higher flesh firmness and lycopene content, more intense red color during storage, compared to non-grafted fruit. In comparison to non-grafted fruit, CR fruit grafted on Ferro, RS841 and Argentario rootstocks had thicker rind and higher",
+   "outlet": "Tarım Bilimleri Dergisi",
+   "date": "2018",
+   "url": "https://doi.org/10.15832/ankutbd.345469",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "First report of natural infection of wild carrot by Watermelon mosaic virus in Turkey",
+   "text": "Wild carrot (Daucus carota) grows in a wide range of temperate climates around the world, far beyond its native origins in the Mediterranean and Asia. Furthermore, it can serve as an alternative host and a source of inoculum for a variety of plant pathogens (Randa-Zelyüt 2022). In the province of Çanakkale, which is located in the Southern Marmara region of Turkey and has intensive agriculture, symptoms including mosaic and leaf deformation were observed in wild carrots found around fields in 2021 (Figure 1). Five plants, three diseased and two asymptomatic, were collected. For molecular diagnosis, nucleic acid was extracted from 100 mg of leaf tissue using the CTAB isolation method described by Li et al. (2008). Samples were tested by RT-PCR using universal potyvirus primers as described by Zheng et al. (2010). Three of the five samples yielded amplicons from the nuclear inclusion b reg",
+   "outlet": "New Disease Reports",
+   "date": "2022",
+   "url": "https://doi.org/10.1002/ndr2.12107",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of Resistance to Gummy Stem Blight in a Population of Recombinant Inbred Lines of Watermelon × Citron",
+   "text": "Gummy stem blight (GSB), a major disease caused by Stagonosporopsis cucurbitacearum (syn. Didymella bryoniae), has caused significant losses of watermelon in the United States. The lack of progress in the development of resistant cultivars is the result of complex inheritance of resistance and breeding strategies that rely on single-plant selection. Because the sources of resistance are wild watermelon relatives, good fruit quality has been difficult to maintain during the selection process. Three hundred recombinant inbred line (RILs) in a population that carries resistance genes to GSB as well as good fruit quality were produced. This was accomplished by crossing and intercrossing resistant plant introductions, crossing the resulting progenies with elite cultivars, intercrossing those progenies, and, finally, self-pollinating to the S 3 generation. The 300 RILs were evaluated for disea",
+   "outlet": "HortScience",
+   "date": "2021",
+   "url": "https://doi.org/10.21273/hortsci15599-20",
+   "countries": [
+    "TR",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The sex-determining gene CitACS4 is a pleiotropic regulator of flower and fruit development in watermelon (Citrullus lanatus)",
+   "text": "",
+   "outlet": "Plant Reproduction",
+   "date": "2018",
+   "url": "https://doi.org/10.1007/s00497-018-0346-1",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Post-Harvest Fruit Quality Changes in Grafted and Ungrafted 'Crimson Tide' Watermelon Variety",
+   "text": "In this study, changes in the post-harvest fruit quality of 'Crimson Tide' watermelon variety grafted onto Nun9075 and ungrafted 'Crimson Tide' were investigated. Watermelons were grown at the Alata Horticultural Research Institute, Erdemli, Mersin, Turkey, and stored at 4 degrees C and 90-95% relative humidity for 5 weeks. The total soluble solid and titratable acid contents, weight loss, fungal decay, physiological disorders, vitamin C, antioxidant activity, total phenolic substance and sugars were evaluated. Quality analyses were determined at weekly intervals throughout the storage period. The results demonstrated that weight loss of grafted and control fruits were found to be very low (1%) during the storage. Fungal and physiological disorders were not observed in grafted or control watermelon fruits during storage. Total soluble solid, vitamin C, antioxidant activity, and total phe",
+   "outlet": "Journal of Agricultural Science and Technology",
+   "date": "2024",
+   "url": "https://doi.org/10.22034/jast.26.5.1113",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Assessment of the Current Status of Potyviruses in Watermelon and Pumpkin Crops in Spain: Epidemiological Impact of Cultivated Plants and Mixed Infections",
+   "text": "Viral infections on cucurbit plants cause substantial quality and yield losses on their crops. The diseased plants can often be infected by multiple viruses, and their epidemiology may depend, in addition to the agro-ecological management practices, on the combination of these viral infections. Watermelon mosaic virus (WMV) is one of the most prevalent viruses in cucurbit crops, and Moroccan watermelon mosaic virus (MWMV) emerged as a related species that threatens these crops. The occurrence of WMV and MWMV was monitored in a total of 196 apical-leaf samples of watermelon and pumpkin plants that displayed mosaic symptoms. The samples were collected from 49 fields in three major cucurbit-producing areas in Spain (Castilla La-Mancha, Alicante, and Murcia) for three consecutive (2018-2020) seasons. A molecular hybridization dot-blot method revealed that WMV was mainly (53%) found in both c",
+   "outlet": "Plants",
+   "date": "2021",
+   "url": "https://doi.org/10.3390/plants10010138",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Pollination Effectiveness of the Hoverfly Eristalinus aeneus (Scopoli, 1763) in Diploid and Triploid Associated Watermelon Crop",
+   "text": "Watermelon (Citrullus lanatus) is an important crop worldwide. Pollination of this crop is carried out by insects, with honey bees (Apis spp.) and bumble bees (Bombus spp.) as the most used in greenhouse production. Nevertheless, due to the extreme conditions in closed enclosures, these hymenopterans suffer management and behavior problems leading to insufficient pollination. The effectiveness of three release densities (15, 30, and 45 individuals/m2) of Eristalinus aeneus was compared in diploid- and triploid-associated watermelon varieties under protected cultivation. Floral visits, pollen-pistil interaction after pollen transport, yield, and fruit quality were evaluated. The number of floral visits increased with release density in both pistillate and staminate flowers. No significant differences were observed, however, among release densities or between flower types in the duration o",
+   "outlet": "Insects",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/insects13111021",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "BREEDING BASED ON MULTI CRITERIA USING WEIGHT-BASED RANKING METHOD IN FORAGE WATERMELON",
+   "text": "M. TOKAT, R. ACAR and A ÖZKÖSE Citation: Tokat M, Acar R, Özköse A (2025). Breeding based on multi criteria using weight-based ranking method in forage watermelon. SABRAO J. Breed. Genet. 57(1): 13-24. http://doi.org/10.54910/sabrao2025.57.1.2. Summary Important problems may appear in the selections made by considering more than one characteristic in plant",
+   "outlet": "SABRAO Journal of Breeding and Genetics",
+   "date": "2025",
+   "url": "https://doi.org/10.54910/sabrao2025.57.1.2",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "media",
+    "researcher"
+   ],
+   "sources": [
+    "S1",
+    "S2",
+    "S5",
+    "S8",
+    "S13",
+    "S15",
+    "S16",
+    "S17",
+    "S25",
+    "S29",
+    "S48"
+   ],
+   "tr": {
+    "title": "Girdi maliyetleri ile tarla fiyatları arasındaki makas ve tekelci pazar baskısı nedeniyle karpuzun tarlada çürümesi",
+    "statement": "Türkiye genelinde (Adana, Bursa, Manisa, Diyarbakır, Bafra) mazot, gübre ve fide gibi girdi maliyetleri hızla yükselirken, tarlada alıcı bulunamaması veya fiyatların 2,5 - 3 TL'ye kadar gerilemesi nedeniyle üreticiler maliyetlerini karşılayamamakta; markette 15 TL olan ürün tarlada sıfır liraya düşerek çürümeye terk edilmektedir. Antalya'da yapılan saha araştırmaları da üreticilerin en büyük sorununun yüksek girdi fiyatları ve tekelci tüccar/pazar yapısı olduğunu teyit etmektedir.",
+    "existing": "Erken hasat yaparak turfanda fiyat yakalama veya yerel pazarlarda doğrudan satış denemeleri.",
+    "shortcoming": "Aracı ve komisyoncu zincirinin kırılması zor olmakta, piyasa doyduğunda hasat ve nakliye maliyeti tarladaki satış değerini aştığı için ürün toplanmamaktadır.",
+    "doubt": "",
+    "impact": "Bursa ve diğer üretim havzalarında tonlarca karpuz 2,5 TL'ye bile alıcı bulamadığı için hasat edilmeyip tarlada kalmıştır."
+   },
+   "en": {
+    "title": "Watermelon crops rotting unharvested due to wide input-cost to farm-gate price gap and monopolistic market structure",
+    "statement": "Across Turkey (Adana, Bursa, Manisa, Diyarbakır, Bafra), skyrocketing costs of inputs such as fuel, fertilizer, and seedlings clash with collapsed field prices dropping to 2.5 - 3 TL or finding no buyers at all. While retail shelves sell watermelon for 15 TL, field prices drop to zero, leaving harvests to rot. Surveys in Antalya confirm that excessive input costs and monopolistic wholesale market structures represent the primary constraints.",
+    "existing": "Early harvesting for early-season price premiums or attempting direct-to-consumer local marketing.",
+    "shortcoming": "Middlemen networks dominate logistics, and once regional markets saturate, the cost of harvesting and hauling exceeds field sales value, forcing abandonment.",
+    "doubt": "",
+    "impact": "Tons of marketable watermelons in regions like Bursa remained unharvested because offers below 2.5 TL failed to cover harvest labor."
+   },
+   "strength": "strong",
+   "id": "c05-P1"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES",
+    "EU"
+   ],
+   "voices": [
+    "researcher",
+    "government"
+   ],
+   "sources": [
+    "S24",
+    "S52",
+    "S63",
+    "S64",
+    "S84",
+    "S88"
+   ],
+   "tr": {
+    "title": "Karpuz mozaik virüsü (WMV) ve yeni gelişen potyvirüslerin verim ve meyve morfolojisini tahrip etmesi",
+    "statement": "Karpuz mozaik virüsü (WMV), Fas karpuz mozaik virüsü (MWMV) ve Bemisia tabaci ile taşınan ToLCNDV, hem İspanya'da hem Türkiye'de kabakgil üretimini ciddi şekilde kısıtlamaktadır. İspanya'da incelenen alanların %53'ünde WMV tespit edilmiş olup klasik suşların yerini alan agresif yeni suşlar hızla yayılmaktadır. Türkiye'de (Tokat, Çanakkale) tarladaki yabani havuçların virüs rezervuarı işlevi gördüğü, enfeksiyonun yapraklarda iplikleşme, bodurluk ve meyvelerde ağır şekil bozukluğuna yol açtığı belgelenmiştir.",
+    "existing": "İthalat yasakları (Suriye karpuzunda olduğu gibi), TGR-1551 gibi genetik kaynaklardan direnç aktarımı ve insektisitlerle vektör kontrolü.",
+    "shortcoming": "Virüslerin yabani konukçularda doğal rezervuar oluşturması ve yeni agresif suşların ortaya çıkması nedeniyle kimyasal vektör mücadelesi ve mevcut direnç hatları yetersiz kalmaktadır.",
+    "doubt": "",
+    "impact": "İspanya'da (Castilla-La Mancha, Murcia, Alicante) taranan cucurbit alanlarında virüs pozitifliği %53'e ulaşmış; Almería ve Murcia'da cucurbit ürünlerinde yaygın ekonomik kayıplara neden olmuştur."
+   },
+   "en": {
+    "title": "Watermelon mosaic virus (WMV) and emerging potyviruses damaging crop yield and fruit morphology",
+    "statement": "Watermelon mosaic virus (WMV), Moroccan watermelon mosaic virus (MWMV), and whitefly-transmitted ToLCNDV represent critical limiting factors across production regions in Spain and Turkey. In Spain, emerging WMV strains are displacing classic variants and were detected in 53% of surveyed cucurbit fields. In Turkey (Tokat, Çanakkale), wild carrot weeds act as continuous infection reservoirs, with viral attacks producing severe filiform leaves, stunting, and deformed unmarketable fruits.",
+    "existing": "Cross-border phytosanitary import bans (e.g., Syrian imports), breeding resistance introgressions (e.g., TGR-1551), and chemical vector control.",
+    "shortcoming": "Broad wild weed reservoirs and the rapid displacement of classic viral isolates by emerging aggressive strains hinder long-term control via conventional vector spraying.",
+    "doubt": "",
+    "impact": "Surveys across 49 fields in Spain showed 53% WMV presence; ToLCNDV and potyvirus epidemics caused severe yield reductions across Spanish and Turkish cucurbit districts."
+   },
+   "strength": "strong",
+   "id": "c05-P2"
+  },
+  {
+   "category": "quality_safety",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES",
+    "global"
+   ],
+   "voices": [
+    "researcher",
+    "media"
+   ],
+   "sources": [
+    "S10",
+    "S47",
+    "S70",
+    "S83"
+   ],
+   "tr": {
+    "title": "Cucurbita ve Lagenaria anaçlarına aşılama sonucu oluşan meyve kalitesi, kabuk kalınlığı ve aroma bozulmaları",
+    "statement": "Toprak kökenli streslere karşı yaygın olarak kullanılan Cucurbita (balkabağı) ve Lagenaria hibrit anaçları, aşı uyuşmazlığına yol açabilmekte, kabuk kalınlığını aşırı artırmakta, meyve içi aroma ve lezzet profilini olumsuz etkileyerek tüketici memnuniyetsizliğine ve 'kabak tadı' şikayetlerine yol açmaktadır. Citrullus genetik kaynaklarıyla poliploidi ıslahı alternatif olarak denenmekte ancak poliploidleşme başarı oranları (%3 - %11) oldukça düşük kalmaktadır.",
+    "existing": "Ticari Cucurbita hibrit anaçları (RS841, Ferro, Nun9075 vb.) ve Citrullus amarus/citroides yabani karpuz genotiplerinin anaç olarak kullanımı.",
+    "shortcoming": "Yabani Citrullus anaçları Cucurbita'ya kıyasla bitki gücü bakımından daha zayıf kalmakta, poliploidi geliştirmede ise doku düzeyinde başarı oranları %3 ile %11 seviyesinde tıkanmaktadır.",
+    "doubt": "Kabak anacı kullanımı verimi ve toprak kökenli hastalık direncini artırsa da meyve içi lezzet ve kabuk kalınlığında tüketici talebini düşüren kalite bozulmalarına sebep olmaktadır.",
+    "impact": "Araştırmalarda Cucurbita aşılarının kabuk kalınlığını belirgin biçimde artırdığı ve glukoz/malik asit dengesini değiştirerek geleneksel karpuz aromasını bozduğu belirlenmiştir."
+   },
+   "en": {
+    "title": "Fruit quality, rind thickness, and flavor degradation caused by Cucurbita and Lagenaria grafting rootstocks",
+    "statement": "Commercial grafting onto Cucurbita and Lagenaria rootstocks, widely deployed to resist soil-borne stresses, frequently induces graft incompatibilities, increases rind thickness, and disrupts internal flavor and aroma profiles, triggering consumer backlash over squash-like off-flavors. Polyploidy breeding using Citrullus germplasm has been explored as an alternative, but polyploidization efficiency remains very low (3% to 11%).",
+    "existing": "Grafting scions onto commercial Cucurbita hybrids (e.g., RS841, Ferro, Nun9075) or testing wild citron melon (Citrullus amarus/citroides) lines.",
+    "shortcoming": "Citrullus rootstocks display lower plant vigor than Cucurbita hybrids, while induced allopolyploid breeding exhibits poor conversion rates (3% by flow cytometry, 11% by stomatal observation).",
+    "doubt": "While Cucurbita rootstocks solve vigor and soil pathogen problems, they frequently undermine internal organoleptic quality and produce excessively thick rinds.",
+    "impact": "Controlled trials indicate significant alteration of sugars, increase in rind thickness, and loss of distinct volatile aroma profiles compared to non-grafted melons."
+   },
+   "strength": "strong",
+   "id": "c05-P3"
+  },
+  {
+   "category": "harvest_mech",
+   "machine": true,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "researcher",
+    "media"
+   ],
+   "sources": [
+    "S18",
+    "S30",
+    "S58",
+    "S78"
+   ],
+   "tr": {
+    "title": "Kalın kabuklu karpuzda dalında iç olgunluk ve şeker oranının tahribatsız belirlenememesi",
+    "statement": "Karpuzun kalın ve sert dış kabuğu, meyvenin iç olgunluk derecesinin, şeker miktarının (suda çözünür kuru madde - SÇKM) ve lezzetinin dışarıdan bakılarak veya elle vurularak doğru tespit edilmesini imkansız kılmaktadır. Tarlada hasat zamanının yanlış seçilmesi olgunlaşmamış veya geçmiş meyvelerin toplanmasına yol açmakta; yeni nesil taşınabilir NIR spektrofotometreleri tarlada tahribatsız ölçüm için test edilmektedir.",
+    "existing": "Kabuğa vurarak ses dinleme gibi geleneksel yöntemler; araştırma ölçeğinde taşınabilir NIR (yakın kızılötesi) spektrofotometreleri ile kalibrasyon modelleri geliştirme.",
+    "shortcoming": "Vurma ve görsel yöntemler standart ve güvenilir değildir; açık yeşil çizgili ve koyu yeşil kabuk varyasyonları için NIR kalibrasyon modelleri karmaşıktır ve yaygın saha donanımı haline gelmemiştir.",
+    "doubt": "Tüketicilerin ve toplayıcıların yalnızca meyveye vurarak olgunluk anlama yöntemi uzmanlarca yetersiz ve yanıltıcı olarak değerlendirilmektedir.",
+    "impact": "Doğru hasat kriteri sağlanamadığında pazar değerini yitiren ürünler tarlada bırakılmakta veya tüketici tarafından reddedilmektedir."
+   },
+   "en": {
+    "title": "Inability to non-destructively determine internal maturity and sugar content on the vine due to thick rinds",
+    "statement": "Watermelon's thick, rigid rind prevents growers and consumers from assessing internal quality, ripeness, and soluble solid content (SSC) from external visual inspection or acoustic tapping. Mistimed field harvesting results in unripe or overripe fruit reaching distribution chains. While portable NIR spectrophotometers are being tested for in-field, non-destructive screening, operational field equipment remains unavailable to mainstream farmers.",
+    "existing": "Traditional acoustic tapping/thumping methods; experimental use of handheld NIR spectrophotometers running PLS regression algorithms.",
+    "shortcoming": "Manual tapping is subjective and inaccurate; optical NIR screening requires distinct calibration models for striped versus solid dark green rinds and lacks rugged commercial hardware integration.",
+    "doubt": "Agronomic experts emphasize that acoustic tapping alone is insufficient and frequently leads to harvest errors.",
+    "impact": "Unripe or poorly matured watermelons suffer high market rejection rates or are culled during picking."
+   },
+   "strength": "strong",
+   "id": "c05-P4"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "ES",
+    "EU"
+   ],
+   "voices": [
+    "farmer",
+    "federation",
+    "media"
+   ],
+   "sources": [
+    "S31",
+    "S33",
+    "S34",
+    "S35",
+    "S36",
+    "S38",
+    "S40",
+    "S44",
+    "S45"
+   ],
+   "tr": {
+    "title": "İspanya'da üretim maliyetinin altında kalan fiyatlar ve üçüncü ülke ithalatı rekabeti",
+    "statement": "İspanya'da (Castilla-La Mancha, Córdoba, Ciudad Real) karpuz fiyatları tüm sezon boyunca üretim maliyetlerinin altında seyretmiştir. Üreticiler yetiştirme (0,25 €), depolama (0,30 €) ve perakende payları hesaba katıldığında kilo başına 0,80 €'nun altında para kaybettiklerini; ayrıca Fas, Türkiye ve Mısır gibi aynı kurallara tabi olmayan ülkelerden gelen ithalat baskısıyla pazarın tıkandığını belirtmektedir.",
+    "existing": "Üreticilerin ve kooperatiflerin (örn. Tomelloso'daki Santiago Apóstol) ekim alanlarını daraltması ve pazar arzını kısmaya çalışması.",
+    "shortcoming": "Castilla-La Mancha'da ekim alanları %5 azalmış, kooperatifler %25'e varan ekim kısıtlamalarına gitmek zorunda kalmış, bu da tarımsal hacim kaybına yol açmıştır.",
+    "doubt": "",
+    "impact": "Castilla-La Mancha'da ekim alanlarında %5 düşüş gerçekleşmiş, Tomelloso kooperatifi zararları önlemek için ekimi %25 azaltma kararı almıştır."
+   },
+   "en": {
+    "title": "Sub-cost farm-gate prices and non-EU import competition causing systemic grower losses in Spain",
+    "statement": "In Spain (Castilla-La Mancha, Córdoba, Ciudad Real), watermelon quotations stayed below production costs throughout the season. Growers report losing money when prices fall below 0.80 €/kg (production costs 0.25 €, storage 0.30 €, plus supermarket margins), exacerbated by market displacement from non-EU imports (Morocco, Turkey, Egypt) operating under different regulatory conditions.",
+    "existing": "Cooperatives (such as Santiago Apóstol in Tomelloso) and individual farmers actively reducing cultivated acreage to curb oversupply.",
+    "shortcoming": "Acreage cuts in Castilla-La Mancha reached 5%, and cooperatives slashed sowings by up to 25%, shrinking total agricultural economic activity without guaranteeing price recovery.",
+    "doubt": "",
+    "impact": "Watermelon surface area dropped by 5% in Castilla-La Mancha, while regional cooperatives planned 25% sowing reductions to avoid persistent losses."
+   },
+   "strength": "medium",
+   "id": "c05-P5"
+  },
+  {
+   "category": "quality_safety",
+   "machine": false,
+   "region": [
+    "ES",
+    "EU"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S58",
+    "S62"
+   ],
+   "tr": {
+    "title": "Taze dilimlenmiş (hazır kesilmiş) karpuzda soğuk zincir kırılmaları sonucu gıda kaynaklı patojen üremesi",
+    "statement": "Tüketicilerin bütün karpuz seçme zorluğu ve porsiyon talebi nedeniyle hazır dilimlenmiş (dördüncü gama) karpuz pazarı büyümektedir. Ancak meyvenin kesilmesiyle doğal kabuk koruyucu bariyeri ortadan kalkmakta; işleme sırasındaki hijyen eksiklikleri veya soğuk zincirin kırılması durumunda Salmonella spp., Escherichia coli, Listeria monocytogenes ve Staphylococcus aureus gibi ölümcül patojenlerin hızla çoğalması ciddi mikrobiyolojik halk sağlığı riskleri doğurmaktadır.",
+    "existing": "Taze kesilmiş ürünlerin buzdolabı koşullarında saklanması ve Risk Ranger gibi yarı kantitatif risk değerlendirme araçlarıyla izlenmesi.",
+    "shortcoming": "Lojistikte ve perakende reyonlarında soğuk zincir kesintileri ile zayıf hijyen bariyerleri patojen kontaminasyonunu engelleyememektedir.",
+    "doubt": "",
+    "impact": "Risk Ranger modellemelerine göre, taze kesilmiş karpuzda soğuk zincir kaybı patojen kaynaklı gıda güvenliği risk indeksini kritik seviyelere yükseltmektedir."
+   },
+   "en": {
+    "title": "Microbiological pathogen proliferation in fresh-cut watermelon under broken cold-chain conditions",
+    "statement": "The commercial expansion of fresh pre-cut watermelon—driven by consumer reluctance to buy large, hard-to-assess whole fruits—removes the rind's natural antimicrobial barrier. Under compromised processing hygiene or cold-chain disruptions, opportunistic pathogens including Salmonella spp., Escherichia coli, Listeria monocytogenes, and Staphylococcus aureus proliferate rapidly, creating serious food safety hazards.",
+    "existing": "Chilled distribution chains and semiquantitative microbiological risk evaluation models (such as Risk Ranger).",
+    "shortcoming": "Minor temperature abuses along retail distribution easily negate preservative refrigeration, allowing exponential bacterial growth on the exposed moist flesh.",
+    "doubt": "",
+    "impact": "Risk Ranger assessments indicate that cold-chain disruption exponentially increases consumer foodborne illness risks associated with minimally processed watermelon."
+   },
+   "strength": "medium",
+   "id": "c05-P6"
+  },
+  {
+   "category": "other",
+   "machine": false,
+   "region": [
+    "ES",
+    "TR",
+    "global"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S46",
+    "S89"
+   ],
+   "tr": {
+    "title": "Örtüaltı ve sera yetiştiriciliğinde arı tozlaşmasının yetersiz kalması ve alternatif polinatör gereksinimi",
+    "statement": "Karpuz monoik ve andromonoik çiçek yapısına sahip olduğundan meyve tutumu için mutlak surette böcek tozlayıcılara bağımlıdır. Ancak örtüaltı tünel ve seralarda hakim olan aşırı mikroklima ve kapalı alan koşulları nedeniyle ticari bal arıları (Apis) ve bombus arıları (Bombus) yönelim ve davranış bozuklukları yaşamakta, bu durum yetersiz tozlaşmaya ve şekilsiz/düşük verimli meyve oluşumuna neden olmaktadır.",
+    "existing": "Seraya bal arısı veya bombus kolonileri salınması; çiçek sineği (Eristalinus aeneus) gibi alternatif dipter türlerinin farklı salım yoğunluklarında (15, 30, 45 birey/m²) denenmesi.",
+    "shortcoming": "Himenopter arılar aşırı sıcak ve kapalı tünellerde kovan terkine veya pasif kalmaya meyillidir; alternatif polinatör türlerin ticari yetiştiriciliği ve yaygın salım protokolleri henüz saha pratiğinde yerleşmemiştir.",
+    "doubt": "",
+    "impact": "Yetersiz tozlaşma, triploid (çekirdeksiz) ve diploid karpuzlarda meyve tutum oranını ve kalitesini doğrudan düşürmektedir."
+   },
+   "en": {
+    "title": "Suboptimal bee pollination efficacy under covered greenhouse structures requiring alternative pollinators",
+    "statement": "Because watermelon exhibits monoecious and andromonoecious flowering, fruit set strictly requires insect pollination. However, extreme microclimates inside enclosed greenhouses and low tunnels cause severe disorientation and behavioral failure in standard commercial pollinators (Apis and Bombus bees), resulting in poor pollination and inferior fruit sets.",
+    "existing": "Introducing honeybee or bumblebee hives; evaluating alternative hoverfly species (Eristalinus aeneus) at varying release densities (15, 30, 45 individuals/m²).",
+    "shortcoming": "Hymenopteran bees suffer heat stress and confinement issues within enclosed plastic tunnels; alternative dipteran pollinators lack standardized commercial mass-rearing and release systems.",
+    "doubt": "",
+    "impact": "Incomplete pollen transfer directly reduces fruit set and marketable quality in both diploid and triploid watermelon cultivation."
+   },
+   "strength": "medium",
+   "id": "c05-P7"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "Karpuzun tarladan toplanmasını ve kamyonlara yüklenmesini otomatikleştirecek hasat makineleri veya hasat işgücü kıtlığına dair mekanik çözümler kaynak paketinde yer almamaktadır.",
+  "en": "Mechanical harvesting systems or automated field loading machinery addressing field labor shortages for heavy watermelon crops were not found in the source packet."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

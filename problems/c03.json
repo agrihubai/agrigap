@@ -1,0 +1,1374 @@
+{
+ "crop": "c03",
+ "tr": "Patlıcan",
+ "en": "Eggplant",
+ "date": "2026-12-18",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kayseri'nin coğrafi işaretli Yamula patlıcanında hasat başladı",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-08-08",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPemNQenFKUy00YzJiLVRpZnpoWTh1T0JHaTVndmpESnBwY0oxTlE0RENKbHZZUkp4NXNzcnN0UW93enFDcG81bXR1SlFiSW91OUtKMmZaZnVCbS1LdGVORnFiU05SN2pGcnJodXRmQURaR2Z4ZWdleDVmMTRXY0JYRzhpdFhpNUJsZ0d4MnBSWVgxOHdTLTZOWkJYTnpBbGRTVFVSb1FiWQ?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Oğuzeli'nde dolmalık patlıcan hasadı başladı, kilosu 18 TL'den satılıyor",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-09-04",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNnZfUTN2RDZqZV9NNDZOakN5ZGRKdHk1bUJiS3RrNXZKSmQ3bWRoV1lHUnVYUGlnYlhwcXA2WGxFOWFHV2hWSDR4bUxLeE5CTHBicDdsYWhCejZQdHN1VEhvall4RHhndG5iOE5MSEN5cE9Eall6bWlSMjVYX1JGMUxoUjhVWWl6ajV4b1lqZy1CNmJNMEdmMFBEQ255NnJhQWfSAZwBQVVfeXFMTWljYm9FOEE4OHk0ejBPNVIxcXpPWjhDdnR2eE9lY1dkbkNuWTBCV3hpYVZOR0lLYjZfS0lFeUFCWm1sUlN6NVR0TDVfR29OSnhUUTlRVEJncTBlU2lSdGFndzVjVVY2NTZxU0pIem4zSDV3SGFLcXd5MVhrRHdfbTUyblY3dmV0YlpXTlkwaWdhZXFpY0hTeUowWkxk?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Patlıcan alırken iki kez düşünün! Meğer böyle pişirince zararlı olabiliyormuş",
+   "text": "",
+   "outlet": "Posta",
+   "date": "2026-05-12",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUNwNlZRSnZmRFpjNHlVZlhxaThzd2VfektjMXdIWHlUNkJhMzBXcWI2eUVGOWVyY0RrRzRaajZfekV1dUszNWZYTFdqalpDXzRmMW9rT0o5WE12RjNwUXZkYkVPbXR6Q1BMb01KRXp5Yk1KcldKTXdvWjA4ejBZX3BDdFJIQ2daQU9rWkpNZG02MXp6TlAzM1R2WWdHd1J5UGtYTm00SGtCSVVqQ2NVbXROa2JpeG8?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Diyarbakır Kadın Komün Kent Bostanı’nda hasat zamanı",
+   "text": "",
+   "outlet": "Amida Haber",
+   "date": "2026-08-19",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQnBtQVBNTWYzRkUtZHhHc1c5ZUg2U25pMjVLalBBeEtzYnlUNG1SUDUtdjNPaTdBYmphbWhtczJHaGx0T0podGhJZmV6RWdvME1yNjYxOXBWamR2RzdXRTE3Ujd6T0ticW1zd2FSTFU3WFJhcFpHa25mS3BoeVAtcldNM0FrdTJEd0U4TVpQdDNLalA5Y2Voaw?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kayseri'nin coğrafi işaretli Yamula patlıcanında hasat başladı: Lezzetiyle biliniyor, 50 farklı çeşitte değerlendiriliyor",
+   "text": "",
+   "outlet": "Yeni Şafak",
+   "date": "2026-08-08",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOaGd5bmxGaTZFc05vYkJPV2N0aWUyNkxPMVNBbnl2ZmFzSmREZ2hEeG1mQkU3ZVBHSnFSRHZkcE1QdEdjZjduaGNwa1FhLTFWWlJXTU1FcmVfdUtUZVhtaU9uODRvVGJYZVpkT01JenFSM2VpRHlDbUYwbC1WRmhSdEVMRGV6VGo3cUVUVkZfY1A3TXhJZ2F0cGd4ZWI1Z015RC1SWFd0VmVITGpad05ITE0wd2FYTXFkUWRhOHBLcDNsa3pVUV8wMDhELWxOWk84R2VwU2xVMkJDcFhYMzV3S1c3UmtScUxPZHN4czRRTTN3bnk5VXZrX1NvTQ?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şanlıurfa Haberleri - Tescilli Birecik Patlıcanında hasat zamanı - Yerel Haberler",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-08-17",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVjg5eWtUZHYxaTBNbVRlVzY4OXlZdl93RXN0d1piQ2RBZmx4RzFNX3VVeDZhS0poSzJCZTg3TDBudkt4MmRjVkpUZTJ0SDFKcE9jV3JsMWVZSEZtQjdfYkJYcVppdTlELXZ3Q3dBSlFOa3FUTFF5NmlmdWpGMWE3MjU0N1JRb29XVXhmR0V1TklqeVFOck0wSW5PaW5aMGxVVzdNNGNRaw?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tescilli Birecik Patlıcanı’nda hasat başladı!",
+   "text": "",
+   "outlet": "Haber 7",
+   "date": "2026-08-17",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORDdrcTB5NVdvX0ZGRlhUT0g3aVhjNjJoT0VfQjZXa3RIejJSeGdjZzhzOFV5R1Uydk5MZF93SnVxaTFjYmJGTlVNWEZTNFhXYkJwUGpzOTJmV0Z1amw4dURrdnRMYzg2S0FPRlhzSmRaenFDRUppLUowTzNCVENDbXF0ZV9WcC05QVZHeU1MUHc3NWx6aDBj0gGaAUFVX3lxTE12M09VeUNJd2tRTE1hQVdaYXc0c0hJN3dFell5OFhqaWZNQkp2RTN1OTRwaTQ4Q290M1Y2RGFGWTlOUXZwaXBGYXZKRDdSZmVlNnFoTnU4Rms4V1pvdmdUdHk3WnR6R1hwLVk1U3VZWTBJQXJfMzVCN0pPM1FveUZSUE9SN3NGVE5IYVFlSmFZMHRnYkFjQ2Uzanc?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hasat Başladı! Sadece Kayseri’de Yetişiyor, Lezzetiyle Herkesi Şaşırtıyor",
+   "text": "",
+   "outlet": "Onedio",
+   "date": "2026-08-09",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSmVjYnI0eUdoT0gzbGNWS2xyQ01OZ1psWmlJYkliLThxaGZFNkZPZ2YtUkREa1VqS01rVFFjako4QlZRM0xPUWdMbDNBMVZnUlRBNlEzdzlrNHVKcnRUVnNtbEwzNmtPQ3kwVDRVeG5JVXJUREtMaFJ1X1NEX1h5dW5fNUhLUVlaSGxtWU1WWnkyMlNPTmtoTHl1QjNwNW9tRFF0ejFQRQ?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkmenistanlı girişimci, 3-4 günde yaklaşık 1 ton patlıcan hasat ediyor",
+   "text": "",
+   "outlet": "business.com.tm",
+   "date": "2023-12-21",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa09XZElfYkFkR3B6Vlp6Qm1UT3J4U2lNZjVJa01yY045NG53Ul9scFdzSTVkblM3TGJVSmtJLTdnSENPbjJFc1FjYnZYZGJvY0tNZUZFVzFBbjFObVlJbTNlWS1EdlE4anh0aEIxREJXellLZlM4ZjJPZ1l2cm45aHdmVkRoTTMzbUJlQnNwMEpmX3dOQlNPMl9LbXJJTmdvY09tVTBSUnV1Tk5mSzdCaEZJTElpcWVuNmhneERoUEZpcjQ?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Dünyanın dört bir yanına gönderiliyor: Taze kilosu 18 TL, kurutulmuş bin adet 4 bin TL - Son Dakika Yaşam Haberleri",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-09-05",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUFgwVndMUlNOVHN6WG9GUWFQdHBNcUNjN2hCRU5KTUJta2JaOEJtT3JST1FfOGtDZW5fWnRGRGp3R2NpQ2lqV1BlQWtwclpKR3VEWlZEQkZ0a1Y5R191dWVfMGMxa1dnT2tmTnQ3NUVnNHo4VmpMSWpjN0xuaGlCcVlJTjh6a1RXTzczMFJxUlEteTIwSHZGZ190TGd6Ml80NGJzWFJaRUpwUVkzNUp5WXFhVFZoWTRBLWtn?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çekirdekiz \"Yamula\"da hasat başladı! Coğrafi işaretli sebze, 50 farklı çeşitte kullanılıyor",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2024-08-16",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeWZxTFdTSTB5cDZ2eHhsZjczREVPSk1HUkM3d0V0ZjhEekJzdjNLNmpKUGJqTzVpZWlpTy1PelhYVktGbUlMLWlsZTV0VzNpUjNvYWtXT3p5MG45VXVBZzlyVFZBMGRsNUtESkwtdjFtRUdobzVqdXFZUDdYTXNfV0ZHNXBzZFhZMXRldHU2amFlV3hac1QyNm9YQk5tUnRMQkIyZ1lMNGVEenVpckZjemFKMHBsdmlBQzdudHBYbU1BUUYwc1dEZWllOUJnblI3SWZhZEdMTnBINFlCQnpPakl30gHnAUFVX3lxTE9XN2w5TkhuU2RRVENqcW54WEJoeXBmR2htUkxrUmlLWU1OYUxkWmYxRHVPVURYLXRXUEZoVTk5bHBxRXkxR0hzZG4zR2Q3T3pZN3NQUEMtVTN2R0dIMUp5ZG4xa0RjWVU4djVFU00xanJRTDI5MUYyY0FfTEx3T1V4SE51SzVGTWh3RmRuRzhQNFRDMnktS05NVmM1OVdqeXE2MmRwZ3BCMldBbGR0bE8yZVM1T0ZteFpZZk5ZWFpKZ1ZmTjhCUGU2RUl1ZHV0MjI0Y3hKUEdsckw1NDExTlVUdUkzeGpKcw?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mor Patlıcan İncirinde Hasat",
+   "text": "",
+   "outlet": "Niksar Danişmend",
+   "date": "2024-08-30",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JamdFa3psM2ticHZDLUJzemlLZXRzUlRCQm40endVazZrckNseHlKOTVVanZlckRyTGtwU1o5dkgwZXROZlR2TE1wNE02bUE0R1U4ZDhUM05jWEtFUnoyNlhVMFFQcXZaY1N0ZEMxbEhTRHZMZmc?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Manisa’da selde ürünleri zarar gören çiftçiye destek",
+   "text": "",
+   "outlet": "Manisa Haberleri",
+   "date": "2026-08-23",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMTZPMkJaeFN5bV9kTDhhRXhnMXJPVHNLRzhOX0dnTUR2RVpFVHNBMnZ0SkEweFNQb2lRNklKd0ZSN2RMY3c3WURSQkFHUXZBX1UycTZyQmRDdzd0SmVpeDFVSTg2cFhhMnNtRE93MWVsbHNaWkV1OG9Xd2V3cHgxaG9xX1lUUTkxZ2xB0gGQAUFVX3lxTE95MklMd1J5akFuLUtOQjBSX3RXYUdCRzlLbnVQbF9nRjZ3cGJ4T1laa3gxaVNEakhPbHNOQVl5VXJZMzlEenpBTXllalBqdkJsQkRRbDFtN2VEdDRrb3MzQ3lreVVmc0xpQ05mcTVaQTEzSm4zbEVXTnNDMXJ3WW9BeEtIeHItaHhYS09IYmxoUg?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Samsun'da mor patlıcan incirinde hasat",
+   "text": "",
+   "outlet": "Samsun Son Haber",
+   "date": "2024-08-29",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMlRLSjJuRnN0ZE9nMkMzc0s4NkFwNFVMREh2V1NUNm5vUkRIeEwwTDc3bEtiX1BhUERsMWpiWjgxaHZGX1NPMVpxUE1saHl6ZHJPZEQyNlZ4bFF4a1NOZVdWMWJrb213Z3d4TG5aZFhzYWRtenAtdkpmd3hiSGlUOGczUm43YlpUb1E?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tescilli Birecik patlıcanında hasat başladı İhlas Haber Ajansı",
+   "text": "",
+   "outlet": "İhlas Haber Ajansı",
+   "date": "2026-08-17",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa1hRVE5TQWpDRlNlYnV3RnRfSXZvMUk4MXByUi1WQTVhQXhIYVBiTXlubmF1Wk5FX1kzMVpUNl9rSnFXOVh3enFNTXlZcHJIclRIYmJadzZNU3p0QkpvbmxFWm05MXliTnlaZ0FzNmF6T29UazZIXzkyOUFMempYOWl0Sk42UHBIYzM0VDVVblc4WmNIblNXbTVEUVg?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Samsun'da mor patlıcan incirinde hasat başladı",
+   "text": "",
+   "outlet": "Bölgenin Sesi Gazetesi",
+   "date": "2024-08-30",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZjAybFRhNXFvTWFSWlo1NzRycFJQVjBNRExTdkpHOGxiSWwzbjRuQWczSm10aGNUSGdqWG1pYlJybVpMemFMelk2aGdBMkxqZ2FSNy1TN2xBS3NpSTBic2pVcWFFNkhQb2NzaDdRanI2Z0ZtNVEzOTZ5YVRvTWRrSm13QVo?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kilis'in tescilli Zabaran patlıcanında hasat başladı",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-08-05",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmI3Q09CMW1Mb0FIZENFRWxTNlBoS0FpYWN5X2ViUElvM1RjRE5ZNnZBdndXQ1JaZFJlNF9OVUpXTUJYSzhGd241amN6YmZiUHR3cFU0amRycnQwTzh0U05veHl0SlJvQzk5cEs2Sm10RFZiYmRQWTVZR29xTGpFam8tTXAwS1VLU2FsS1IyMVJJcE14eGF0M25SbnMzYlBQQXhLY0dIbmJQUTVTZDRhZVdybw?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Manisa Büyükşehir Belediyesi afetzede çiftçinin yüzünü güldürdü",
+   "text": "",
+   "outlet": "Ege'de Sonsöz",
+   "date": "2026-08-21",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbHVIMlNPRlA4Si00NU0yOHFaSkdaZzhFWldGLW90akhjZ2V1SzZNdWkzWDdIVlBtWHFmN0hiU3ZHbFAyQVRBYXNlNG1SUERBRjVndzMxeU9qUklGbW5CWUk2RGFhakRJRnV1ZVF1RHY4OEE3blhRTkFLYnROYlU0aklKV3p6ZWZObGR2cGNMMVJ5LXNVWnc?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tescilli \"Birecik Patlıcanı\"nda hasat zamanı",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-08-17",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWlphR0RVYndoZkNqb2txOVptSGx1eWg0c0xrQlJva0VSUUsxV2N5VHI4emkxYlN4M2VaMEJENW1fZzhGbDVldnNhbE5CSFQyRjRaUmFEZ20tUXJCbFVscXhPNGp6ZVItSDNIZlM3aFpUemxybEkxX0NobERKc09YTFFDaUxla2dHTXVsSFBNVWZBSzN2WVRoS0JvdjhiRVc5SE5Qcjc3NVMxcW1Z?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'de sadece burada yetişiyor! Hasat dönemi 3 ay sürüyor",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2024-08-15",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONUdSYmtES19CZFVWeElhU1k3NEhKWVVnOFN4MF9ZakV4UG9ZWVV1SkVGNnZ6RzVMLXF4Q1A3dHVVaHNrN2kySmwySWZZRFBMX0g3Rk9iOFNHTktEVVliUUs1dnFrZG5yU2dmZGNhRU1RMnFHU1NWSzQtQjBHV0laRXE1aXZDRC1PTW0weDJjQ1FqYnNTM0x0ME5qMjZ6eUNKQy1tdjVzekVGRS01dWQxek5QUkNxRjBGNkJUTdIBwgFBVV95cUxOVXpZQ1RBWGxEMm9Ia25lZnpURzZReVdEX1JUTE1tZHE1eVVfbGNJNGNsZHZ0YTYzZ3V2WlhRWTBYaWtCbGE2YXdoRFNGWXl6T1R6QVZNTzZkNFpRbF8zaDluem1DNlRrYW9FY1VPbDRzTDN5VDE4RERIZ2tKTHJ3YUpVbTVtTU1jY3FxZ0ZmVkJIUjlZMU1udHNIMjllTGpTZEhxYjYyeE9qMUlRQTFCX1Z3bFQ0ZmZIT2JEMnJFdEZCQQ?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İmamoğlu'ndan hemşehrilerine mesaj: 'Genel Başkanıma kara yemiş, patlıcan inciri ikram edin'",
+   "text": "",
+   "outlet": "Evrensel",
+   "date": "2026-08-21",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOFlzQ3NZVHdhSE5iemRBNFhlS2RLZXlqTDgxRnlMMU5CVGhRSkhlejVDUXVYNzVXbDV0REhRSXBON29SU1p0ZUJ6T1pCMUJpb0R2WXJEVUUxMUtlVmJRUjZ5cURmYUlraWgtRnRQUTZxX05Oa3Nldk1rcnZjUUZRMlpsQjZUbVVxZXgwVjQ4VTA0R3ZubkJjTVBjMG5qTGIyT1lkRUNXU2lLNFFoVTFkTHZnUGVKM1RlR3pFRlE2V1hyaHNf?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa patlıcanında hasat şenliği",
+   "text": "",
+   "outlet": "Kütahya'nın Sesi Gazetesi",
+   "date": "2024-07-26",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYTl5XzlNdkVXeWVybUJybnBWWG9NZ0ZXRUh2dFd6WmJ1S1gwTjhqTkdtQWM2ZjNZemxVc2t6LUtIN3RmVHpfdXJJOTBuS19lYzNMenEwSW1ob19jUmZFVFRqRWtVeGlCYXQ4RzVvX0JyazJNOE93UEZ0aXN6ZFRyZXR2TWTSAYoBQVVfeXFMTXBwOXBNcHpYRVZtMlE4SlFTVW90QTRFQXhLVHJHeFJfMVQ5UklTLXZFRk1XLVJxT3FiT25qNFJOMTVhYlZOLUtWdGVjcmFQTnM4RVZXdHp1T1NaUGdSWE5LaXVRblY4b3RWRDV3YmhvVjlVSTBDWk16R0oxNldNUUU2aUpiMThUcWJR?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "\"Patlıcan inciri\" Karadenizlilerin ağzını tatlandırıyor",
+   "text": "",
+   "outlet": "Giresun Öncü Gazetesi",
+   "date": "2024-09-03",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcDRsT1ltZ2czYzlrcXEzeFBIdUlhUEVrZGFjMnVqNkhHNWFHcTJ2WkxwTnNSZEoxYnBOQ2FvNXd0WHNLLWhMcWRVWGRRd0IwZGFDeWc5WXJSRWJYeXJ3cHVkSjh5bUg4akJVR3kwbWVHZDR0VWJIUHFFR0RFOTg3Z285N3NtdGFxZ2FSNGpUZjh2cnJUbGFj0gGcAUFVX3lxTE9WTU92c1RJTVF1Z240WVBQQzBubXFRUXpybHVxUVU2Vm5kQTNQSXV1bmlzaUxxQUtTak1ERjFPdE1uR2I2V3hkTHJKaUo2b0ZCeUlxMHd5VzdyRUdLSUdRQ0I4SEprTTlqTU41VHVnbk43dFVuQXFkck1UemNiNGhQZUZES2ViQXExalV3anFZckdwV2ZtaWs3R2xWaw?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Közleyince tadı da faydası da katlanıyor! Mideniz kuş gibi hafifleyecek, kansızlığa birebir",
+   "text": "",
+   "outlet": "Milliyet",
+   "date": "2024-09-18",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc1lHbkFidnVQUENYRUptcFNMQWdVQ2JHeE9zaXZ6NC1oUV8yeG9Oc3VfSGJiVWVGS2daRmtrcnM4R3NhOE9uRkE1OUV4bDRRZEl3dHdtZE9JNy1xQjNraHlsSlVRakZNcmtGblJWQlpOazhPOVhicF9ydV9Jdi1zYkp2VTROdmJkcEFaVDVubFh3Ql83TmdjREQ2UlhNTnUyT3gyQmFpN2FSMXU4cnIwZF9nZmYyVGNJRHh3OEFvR3lZMkU4UzFUdHhWLVdLSTdWRkxCYVkzbGI?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şanlıurfa'da patlıcan krizi! Kebapçılar el koydu",
+   "text": "",
+   "outlet": "Gazete İpekyol",
+   "date": "2024-07-25",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaHlOalNPMjdCWlFEN0wyYXJIQ2kteFp5clo1aGs2M1B4bm91ZVlmbDlGTF94UTFJaVhxV2FzVElsdV9NYzBWb2FQVFR5emM2RE9yWnFfYzFYVHdPQ0JGeWdITnFRMENfekxGSU9oOXByMWNub1ZMMnNqVEZhYkdqZG5qVTlZWFUxemh5RzNB?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Patlıcanın Kötü Olduğu Nasıl Anlaşılır?",
+   "text": "",
+   "outlet": "Lezzet.com.tr",
+   "date": "2025-11-28",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZWc0Ukk4SktYeGxoNFFDdVdQM3NKVDZ2SUFlY3lROUkwT2hDRmQwSWN1Y3JqSWpxaEZHS1RaMHVSMGdmc1JldnlNaEZxNU9MRjZyREtlLUtnVEplaXNWYUJTaTVRMkdJamJPWDY3Vm1UMjhzU3d2bUdkeEdqZzJMcjZ0S0NTZlpwMmRJ0gGQAUFVX3lxTE5fQ3MzejBtNHJIUzhhc3dlMmhlUTB5eDBWY2VHU1RsaGRtLVduclY5Z2NDUE5HRWRiTWJKaTlHdnUzSGk3T0Itb1hQZ3J6amY4WTFDZnVibE9jQ3JVdzB2eUFUWWN1SWQxU1g2cnIxS1oxSkU4U0l2UW0xeVU1b1FlUHJ5SzU3aDRFZ0hWeGFjeA?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şanlıurfa’da patlıcan tarlasında hasat mesaisi",
+   "text": "",
+   "outlet": "Şanlıurfa Gazetesi",
+   "date": "2026-09-26",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZzhzTmZkZFNFZGJzRlNXV2NZOVR5SGZaeXJhUnhqS1l0NDRhU0VsdkNyckNLYTR2NDdWeVV2dUhIbXpGckdtaGNscEc0bXkwQUllelY5TVpKWjVOVFlOR1drSjJXcTlCYjZhWTcwQnBNeUlHR3ZJMnd6VXBYTS1qbDRBbmI2QQ?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Iğdır'ın Coğrafi İşaretli Lezzeti Patlıcan Reçelinde Hasat ve Üretim Mesaisi Başladı",
+   "text": "",
+   "outlet": "igdirhaber.net",
+   "date": "2026-11-17",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUXN4U1pJWEc4UkJhcC1lQ0lHUFJBZFB2a1dkZ2RxVW8zUzVRaVVicmVJeFFDa0w2WmNBTzJCTFRqaWs4SmZobTZwc01hRmI3VUdhcmIyNTFMM3BaNFhNZ3pvckZNQU1hRVg3cHNZLTEzLTk4NWFLV2NaaWJjUWVodmxTOHNoYm5QRDFHYUY2UEQ1WnR3SHJNeUFTWEZNR3l2d3ZqaGpVX1RqcDUyREpaOHlwYjNRcVU?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Andalucía activa la alerta roja y ordena retirar del mercado la berenjena negra de segunda categoría",
+   "text": "",
+   "outlet": "Portal de Cádiz",
+   "date": "2026-11-21",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZEhHZ0tnY1Rlc18xVHZYbTdmOUcyWWY1TW1GTlVpMllqelhUSFM0NHVnQVhFaEJvSnNpMmhqUF9adk1OWE1lajdHQk8tdTNVSDBhaXd4S1NYcVlEeGwxZmdzSS01MFQxdVBFc2hYRUxERWVPd2tZRUdSdzBfeEVuWkduMmdsRWE0S29pWjRXaTR4S0V1M2F1VllZZ2JNd2twNUtuYlc2UFdfNjVrbTNuNXd5NkxyTHBUTExiUDBiWW84Z3NSajhjeUlRSWtCa19EcTZrRjVjLWp3bTdUcUNiaEZBMnQycGs?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Adra respalda las reivindicaciones de agricultores y pescadores ante el aumento de los costes de producción",
+   "text": "",
+   "outlet": "Fhalmeria",
+   "date": "2026-10-13",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOak41UXRDTE9naUZlMTJmRzNQODVfempNVE5KUTFoSWNRc3hGS2ZPUjZwZy1ReVNNU1Q4QzhCZ1Axakt3YjIzQXhsRkZIWmFNUEljUl9pOWdlYUNlS3B2YUhvWGV0MmxvOHViTXRBU18ycWptWFBwWGxBdWw0czl4dUtBelQ1VEJjaExWdTl6c3NBVEN1aWVGWTN6aWpKZHFqSS0zR2JCLWF4X0lab1BvRG53dnRSeTgwZmppQlBqNUpTaTdwUzlqY2cwWFFUcTI5bUdnQlRHOGEwM1ptU3B5Q1NwUUE?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La agonía de la berenjena de Almagro: un tesoro milenario sin manos en el campo",
+   "text": "",
+   "outlet": "La Razón",
+   "date": "2026-07-21",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcXJCQ2UxUnE2RmtRS2VfRUR0VjFBNlVrQ1NrOXhyOF9QcVZwYkJ0VmlRU1pNdHFaVExfaU5BUnBUOXBaSExsYUc4WWhweUhORFNRdUtHcXNXeTlZR1dtUFRGdElHbW1rYi1MZEVpTkRXS1BST3p4WXpCNF9GQXpra01STmhjREJWek1Xbjl6bDd0dlpOc19yU1oyMDBVbnlLQnVwRks2RVI2YzdMZ0g4QlpvUDZpSFlqWXN0YnVTTlQ4WU5mVmdISUhhVUZNeVQ4OUNNStIB6AFBVV95cUxQR1lUZXhuWTIyWTFNcjJKeTdtc0x6dko2OGs4WGpaMUZYZHIySl9XbnlLandobGZQSEZJOEhsYzZGYzNablI0NFphMVB2dlJnS0hKaGdodWxHZk0ycndvaFRwQzR4a2hyU1VBSnZ3c1N0eENtb3lzVjRad19ieUhyY0plcXM0ZkJKZjlQLTFKTlU3VVZndVZ1VzVxa0lLaFFRcmJmeng2VTRsRjRUZTF0NlViNjl5SmJ3ZC03MWlsM1dXTktMOC1fQURuU0VTaDJnbkpnakV5LWZFeFVtV3ktMXgxU2JvU3Bl?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La Junta declara una plaga de Thrips parvispinus que obliga a agricultores de Almería a arrancar cultivos",
+   "text": "",
+   "outlet": "Ideal",
+   "date": "2026-04-17",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONmtGLXRWdV9rbTU5TlpwMmRtS3lScGFvZmtWQ0swRVhPVjk4WGZuNU0tdkRxSkJkczFnVlNKeHZhT1AxTzk4VG91dmI4RGZZRjNQUTJ0MklrMXl0bU5tSDBkSXZONGRGWHNrU0h1bW0taWV3eDV3d1otRm5jVkZUM3NRSzdlZWpFckNkTUdmcWd3S2NjaFBFeG8wd3V5YXY5U3EzMVBrVzF3VEpYeDVQek5YcG9lRkJ5dUNzemE3NNIBxAFBVV95cUxNdFphbGNtUlhudk1vMUdNcUpqNy02WXh6WVE0Y1BvNGEtUGJRZ2hkbUk2RjJfLTU3NG1ITW5hdlJGLTE4eDFQcGVZUU9hRlZVZmcyR0s4RkNlUjg2RG4tTUw0QnY2MkJQbWdOQjRiWmc3c0MzWG56T1lWRWRNMXQ5TE05ekhvYWdRM2toektOZ3ZLSEhSblc4d2UtYTBlOHFFWFNHZnRTMDRZUW5VR3JUaGFXTGVNR0hGQUlvVFJiVVFRNmxq?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Berenjena: un consumo que empieza a crecer",
+   "text": "",
+   "outlet": "Los Noticieristas",
+   "date": "2026-10-22",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMTIzTVpVczNmWUwyZHNyN0NOYm0yUWZmNTFVcFVTb0lBNXdNcURaMFhzWjRWbS1SbkJjREd1X210Nkd6YVBpZXN5MzFUSV9yb004ZzdRcmMzQWtTOXdNU2FaM2ZCZ2lWMEVaaFlBUEpVQ0ljdzNRVWswTW1VYVhrYTlVVkdudnZJR1ctWlozMXVjVGxGT3hoVTdZZk1KRmdfNkNN?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La berenjena de Almagro no tiene quién la recoja",
+   "text": "",
+   "outlet": "Antena 3 Noticias",
+   "date": "2025-07-27",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOXzFNUms2YS1YYzVaVFp6d0xGd2lIRUVNckNpZmNDbWRGYW9ZRFFpRjR5WXNoeFkzdHUySUhMakdsSjZHUDJfSEY0YXRkZHJUbnlhUUNNRDlrdkN4UkFCR2lDYmVadWF6OWJ6NTYzUWlOUEVFWTlqeXdjQkR4eGRqMjF3Vk9ROG5mWmFGMXZPV2tmUno4WkdVamZOaExGQXFNSmNBV2pmY29kZk5MTHc0emVyYWxKVFHSAbcBQVVfeXFMTm5WSVpSaWE0YnU2VFdXQTZ3NkpDa0FnMVp3OVBvYUxrTkM4X1d1UkF4a3Y3N3UtOTRpMldhTUt6Wjg4NHlHTENVRTBpV3AyV0ZrdmdZRjFraE1VdUs5Uk9wVmI5YlB6enBGcnJLREdNWWR4WlZDLXVOZ1dtMy1UTFFXVmFKMS1hMXlSYldIcmNZbzVBOHFSc3VLRmx0WUc0b2QtVU9HUmJUcEhpT2kwU180SE80SUp3?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Presencia de la Polilla del tomate, Tuta absoluta, en cultivos de tomate y berenjena en la provincia de Almería.",
+   "text": "",
+   "outlet": "Junta de Andalucía",
+   "date": "2024-01-31",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPbDdwUFotNXVGSG9XMS1XbkZadFZDajdQU0xGanRnNEtSOGVlcVZpQ241T0RHazd5VHpNVHhQUEF1VlBKYW9qLXQxelNOTGRGaGtidG5ueXdQV2llRGRST0lINi1BVThoWUp1ckVmdXlENjFQRlhTTTlhcXFBSEg5QlB1cTRnNWNKOTZqRW1xcHUyMHRVam1GU05nZlpFa1JxcExvX3Axc0NPajBwQWhFNnhsWjhfSTVyR1lHWWtLd1ZfNGVMWGZqc0VrT0VNTUtUNy0zRDBfNWJrZXo2d3B2V3hUVVRNNmx5NTZfYXJWSDNIUlgzWk8yeENiQ1A2MUxLamI4OFlOejNxMzZpWHUzeld3?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Rijk Zwaan presenta Katya, su berenjena negra sin vellosidades – A en verde – Medio de información de agricultura",
+   "text": "",
+   "outlet": "A en verde",
+   "date": "2025-03-12",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaUdYMWZfVzZUcWZPUVAyOXNOQTc5cUFTZEhtVWJXNXYwdFZ2am44bTZXV0FkRVlsQzQ2VHpKVjlyT3F6QWRyNTd4MzNkblRaUV9ZazMwZGVxLWZYaUdYa1FOb01kWFc0VWZqQmtZMmRJVzRnS2J6NW1jNGp4eUdyZTNGSDd4ZHFrSEJxbDl6NA?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un agricultor cosecha la berenjena más grande de la historia: pesa más de 4 kilos y no cabe en una mano",
+   "text": "",
+   "outlet": "OkDiario",
+   "date": "2025-10-08",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQanFYRktwZjVwc0dIMmpJU2IwbVFZNkdjZW9BaV9WMDFYc2pLdHhHSWZsbE9qYUtxbmNCdnQ2VG5aY2pxelNTbFVMb2xwNjJqdS12ckU5bndjWlg5cWdOenEycHBvX2lzTlk4NUFvLWJFYmkzdGVBSjJDcVprWDlIRXZBVU10N0xDSThWYmFqQXdPSHA3cFpRNU5NNURwV3daeUN2UjZKelB6MUFtdUtqLVEzN1I4TldkdjhJ0gHAAUFVX3lxTE5CNmJIS29JVVZ4cjlZYldSWFprYUM3WGc3cUdPa1VVRHVBYkxKUzZucHRkNlRLRUY2eWxvR2NIWm52dS1YTmtLSmZxN1JXR0p5Z3NESnhRdURKc21jY0JwSjlvUmdISFNyRU5YTl9kUmQ2NVpiNXRocW8xblYtSG1TU1pVaTVtbGkzTFdScHY3MmtrVmw0WFgzNzA4WjBDTDdMMUFXb3hUcklvTWZVUDVUdVpjYWh0a2c5YlU1cFNlaA?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El caso de la berenjena de Almagro o cómo estar a punto de morir en pleno éxito",
+   "text": "",
+   "outlet": "elDiario.es",
+   "date": "2024-07-07",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUWJjNDRVT1pYSzNtWWNrZzJ4bFRIc2Nfdzlic2lsRnhkVnlwZF9yOHdvOHFKc1VCdGVMMHdRdGdQa1VfRUJHejhEQXlDY196UHJPdXpXRU5lVThJdldfWnRkNnFrYnlISDhObUs4Q3FvUl9CNnVNNWV0dHZ1NUg4RHE0dENTWjU2QVp1WTRiNkNMVlpzTGRYdVBIdXZIaFVrbjlqUjcwU0hOU2hvQkhpMkY4Yk9wV3JRdWh5VFBn0gHDAUFVX3lxTE1JY1JKSFZObERmTVFxdTdBbEc4YlktTW5HUUdVLTN6bURBRUxGWUo1N2hLcnBVN0JPd29EQkFIblVfNExZeWJqUjRaNjNnZWhITnZUYnhlY0FTZjNsRXBmV0F0eWtuR0FUamswMWZURWxzUnBvSnZXQ2JTNU93cWNZVHgtVi1JZjQtbXdoVUpJZHR4WDJIcUFKcWxpVU5yYU0wcmcxdmhTeGlQRElhanRJNjMyR3dUYXBRYldWdmRuWEdNSQ?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La berenjena de Almagro no encuentra españoles para recogerla: \"Todos los trabajadores que tengo son migrantes\"",
+   "text": "",
+   "outlet": "Cadena SER",
+   "date": "2025-08-03",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUlFtdm1oNldFdFUtYVB6TGRJcHRlQTdKM1oya08wMTVqTURJdG1lc21NeF8tRUktR0kzY01wR2VLbjI1R0hQSWpqbnJCb3FXS1RLT3hUei1mZ1JFVkRGalZkbEtDQUgybXllNE5sSFg3NC15ZlduYmwzb1BrSDZuTW5LWmM2dm5jWUVvNlhKdlBrWlNXX3pRSnIwamcxT1hrX19TTk0zRERzQUo3TTl2NXFsN3Bob25UYjhDVU8wOWEtc2lfQThvN3daVHlDbmt6WWw2dkRxM1RWZVJxYlJTSDJvdk8xNXBHbVVNc2lDUlRJdUVBVXFrSjdlMUpNejEwT1ZWcEp30gGaAkFVX3lxTE9uQ0xhMTlyVjdaNDBRUXZOWmhDRE1nZWFoWGdLcUFLX0VMYmt4YU1FYktGNk82aU1fanQ3NXN3WU1YeklzY3FKS3NyTlJDUWJoZ3RlYmJjYTNkSEpseVk1R2FGOEs3eVdaUS1GRHdwdDM0b09UZVdCQXBjTENQeHNfNWZTU3ZHd3dGVlVSY0hnNEIwYVJ0U05kdlhZdkh1UU1RZFZfaVgyZlh1VFJJRmhqQ1YxeDhlSkNBbjVnX1hsN0p0MERtWHcwM3BkNnk0amVmQVd6X1JPM3ZiNnUybTB4ZHBvUmRQOVFIcTlOY3RUVGc5UTR1ckZaRWhSQmhhNEpBNjg5VFZvazREVkxlNExWRkR2Zjl2SDBxdw?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Falta relevo generacional en el cultivo de la berenjena de Almagro",
+   "text": "",
+   "outlet": "cmmedia.es",
+   "date": "2024-05-27",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcldjVFBOT2g3R0k4S1MxbmJkTXp1dURkVTc5OGRCNmNlMjZlcXhaR2d6MVNjRVIwOW1MbGhjMjU1YlROY1Axa3BnZkNQLW8xdEhfSVkxRkJINmp1UGJyUDFrcWFMeTVxOHBQOE1PVXU1WXJONmVhTU9NYmQtQ3pqcXhwRkFLanNaNi1WQTd6NWdrcDJfVnpyZU5fcWtER3pidHFmRWtoWWhvWVZlbzhKSk9kSThVVE5VdmY4?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La agricultura se pone el kimono: \"Kon’nichiwa, berenjena japonesa\"",
+   "text": "",
+   "outlet": "Diario de Almería",
+   "date": "2025-03-15",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUjVoOVBNMHlkaGNUSnJNNmh4cUxuMnNkOUNwZHpOZmJqc09hWFlJdmlCSHBIZm9aczZkQ1hzelhhM2p1MXRJSk81dlVWTGdwNjBieFBRY283UHZaY3RRMTlEcUE2ZDcwWFFBcUlBY1JaZHBEemJUUWVFTTNXRm5Ra19BbmQ2NDNTdlQxQWJUR2ZNRUhWUDdiY3F1YTlyMVdaSVdNZHJZRzNtbk1JVzFFb2tzMHDSAboBQVVfeXFMT2MyeWNyMGtQN29NcnBZOVFWNGRHaTNYZlRBQmNrbUFjZ09RM3lEZ0k0SUpKaFF4aVNRYU9NNnJDaWtxOC1YbWRyQXRRVlA5a2NncmdISU4xRkh6TmxQcmlGNWQ1M2ZuTFM5NXpWa3JESlJWYjZyMmt3eTZ3YWhNbU9rUDIyZzYxZ3U4QzBVOFNCekV6YUhQZkxQNFZfYW5ZN01XTVViTDVJLUN0dXlVLVh4TXUtM3puY0VR?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Análisis de la campaña hortofrutícola de Almería. Campaña 2023/2024",
+   "text": "",
+   "outlet": "Plataforma Tierra",
+   "date": "2025-02-14",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWFZMaktjNjNEejNqVXdINERrU0ZJOHg1WTZYOGRKdjdNalRVRUNpSGJWMDFJamZOYU9PLUVTeF81ZTZhOTVlVWRWMDdYd2RJZUtaN01TOF94VzFxcURFTmg1cTk3YjY1dFdRWVBpSHU0cGhGNEh5RWtGTi1IMk5PS3NxdGgyUlgzYk0tdFQycUFMa0djdVBmSg?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Nueva Italia acelera con huertas que superan 1.000 cajas de berenjena al año",
+   "text": "",
+   "outlet": "InfoNegocios Paraguay",
+   "date": "2026-04-29",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWHljUTM3b1MydkIzZ0pNQlNEZTg2YXFRRm5CY19Fc1loSGFxZzBvLTNSZ1NxSE43eDVMMTkweTUyR2xVYmdmVFN3U2VsSEtnLVowSjNNdVVraVgtZkJkOUF3ZFEzaW8yaXhwVGdZXzMyRW5VaGlMc05VQV9mcXFTWWw1a1BIbGNsYzNSanp1RDl6Zm90eFlLUm5PbnRXbTljZXhtRDJ4RW5XczBXc0FodnBla9IBtwFBVV95cUxQQnFMQWk3Slp5ckNmZUJQaXVjSHBJektZQzJTXzFNMzJoSnRBY2FobVFadTZ2TzVaeTM3VlZLVDZJdUpmeVZISUU1c0RrRjgwOEFJY3dUM21SN1daRVhoY09fczJ3dHk1Qk5wRG5UdUtzcXpZS09kMzE4eVVtckJ0ZWFMZUppYWp2eUhBblhOVkdJNkMxVzJFTWZfS3FiWnYzMkhONV92aExzQ1NqODdBbHFKc3hadEk?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El calor y otros factores afectan a la producción de berenjena de Almagro",
+   "text": "",
+   "outlet": "cmmedia.es",
+   "date": "2026-07-23",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY3NVZUtmN2VwenhvRE85YzU1N004VEVOUzlCLU13ZUlIaUI4a1RwSXBTOGZkNFZtcjFBOEg3Rjk1VkU1eHhNMGZEdGJzOGNReElnakpwSkdHSEJHaW4yZzlXaklUWkFXWm5nZ0VDTDlSOXpicGl3ejRBQmhUVkVjS21RLU1lc0FZUlRXRnZzdkQ5VTdEdzBxc2VUM2pqbjl1SjlxdGNfclZGNTQxRGNQdXE4aF8tV0c3WXFscGtySENPZDA?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La berenjena de Almagro ¿en peligro de extinción?",
+   "text": "",
+   "outlet": "Cadena SER",
+   "date": "2025-08-06",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSlFwM0YteDJzZHFiS0tPMW5oVTl5Q3MteW5sbzlQNVJ3ZnVrckNpdEpPOVk4d3F2clV0MjBGUFJFNXBaeTdocjYxQjk1UUhFY0o3QmR1Zm1kNkNDSnlwUF9rWjFJWXE0SnZTQkdrb3M0RTlZUlhNTVZZM3IyX3A2VEIzaElXX2NIRUwyNExOTUhNVHlCbEVSYUJPOWczcHRDM2NBV2RiOG5CRUNjZmQ0MnBNcEjSAcgBQVVfeXFMTTVPRFhud050WTlLZXhsYVlzVTlYYWdSNTR1cmgtTGpQa1lEOXNEdkpTM0UxNXZRNWN0anlNS1NPNkxqV1NDZkw4RzBGbG5xc2gzUklQdjhfNVE4elByT0Y0bVNGVWdnejFORW1pb2hKVG94LXUyN0VodkJVa3lLdVZ3LVdvaldScmhHSnJGc0hGT25MTHVraVZEdHlUM3ZHU3FJb25wOGl2ZjdiaGxQM2VEbmZvSExYUWV5Zl9UdThHeEdaMElzMVY?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Antalya İlinde Örtü Altı Yetiştiriciliğinde Karşılaşılan Bitki Koruma Sorunları ve Üretici Bilinç Düzeyi",
+   "text": "Bu çalışma, Antalya’nın modern sera alanları bakımından önemli bir konumda olan Serik ilçesinde yürütülmüştür. İlçede örtü altı yetiştiriciliği yapan üreticilerin, üretim sorunları ve bu sorunlara yönelik çözüm üretme sürecindeki bilgi düzeyleri ile ürünlerdeki hastalık ve zararlılarla mücadele yöntemleri incelenmiştir. Araştırma Serik merkez ilçe ve merkez ilçeye bağlı 10 köyde bulunan toplam 100 örtü altı üretici ile yüz yüze yapılan anketlerden elde edilen bilgilere dayanmaktadır. Çalışmada ayrıca, Antalya ilinde örtü altı sebze üretiminde öne çıkan domates, biber, patlıcan ve hıyar ürünlerinde sorun olan hastalık ve zararlılar ile mücadele yöntemleri hakkında bilgiler sunulmuştur. Araştırma bulgularından bazılarına göre, üreticilerin dörtte biri entegre mücadele yöntemlerinden yararlandıklarını belirtirken dörtte üçü ise kimyasal mücadele yaptıklarını ifade etmişlerdir. Diğer yandan ",
+   "outlet": "Gaziosmanpaşa Bilimsel Araştırma Dergisi",
+   "date": "2018",
+   "url": "https://openalex.org/W2902203701",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Antalya ili patlıcan (Solanum melongena) yetiştiriciliğinde sorun olan virüs hastalıkları",
+   "text": "Türkiye’de patlıcan üretiminde lider olan Akdeniz bölgesinin Antalya ilinde patlıcan üretim alanlarında sorun olan virüs hastalıklarının tespiti ile ilgili bir araştırma yapılmamış olması sebebiyle bu çalışma yapılmıştır. 2016-2018 yılları arasında Antalya ilinin ilçelerinde sörveyler yapılmış, üretim miktarlarına göre toplam 243 örnek toplanmıştır. Örnekler PCR (Polymerase Chain Reaction) metoduyla Tomato yellow leaf curl virus (TYLCV)’e; RT-PCR (Reverse Transcription Polymerase Chain Reaction) metoduyla Alfalfa mosaic virus (AMV), Cucumber mosaic virus (CMV), Eggplant mosaic virus (EMV), Eggplant mottled crinkle virus (EMCV), Eggplant mottled dwarf virus (EMDV), Potato Y virus (PVY), Tomato bushy stunt virus (TBSV), Tobacco mosaic virus (TMV), Tomato mosaic virus (ToMV), Tomato chlorosis virus (ToCV) ve Tomato spotted wilt virus (TSWV)’e karşı testlenmiştir. Moleküler çalışmalar sonucu",
+   "outlet": "Mediterranean Agricultural Sciences",
+   "date": "2020",
+   "url": "https://doi.org/10.29136/mediterranean.642226",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Antalya İli Patlıcan Yetiştiriciliğinde Sorun Olan Virüs Hastalıklarının Belirlenmesi ve En Yaygın Virüsün Moleküler Karakterizasyonu",
+   "text": "Thisstudy was carried out because of the fact that there was no interest searchinthe detection of the virus diseases in the eggplant lands in Antalya provinceof Mediterranean region, which is the leader in eggplant production in Turkey. Between 2016-2018, surveys were conducted in the districts of Antalya provinceand samples were collected according to the production quantities. The sampleswere tested against Eggplant mottleddwarf virus (EMDV) and Tomato spottedwilt virus (tswv) using DAS-ELISA method. The PCR method is tested against Tomato yellow leaf curl virus as well asAlfalfa mosaic virus (AMV), Cucumber mosaic virus (CMV), Eggplant mosaic virus (EMV) (=Andeanpotato latent virus) (APLV), Eggplantmottled crinkle virus (EMCV), Eggplantmottled dwarf virus (EMDV), Potato Yvirus (PVY), Tomato bushy stunt virus(TBSV), Tobacco mosaic virus (TMV), Tomato mosaic virus (ToMV), Tomato chloros",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7241153801",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Patlıcan Üretim Alanlarında Sorun Olan Mavi Çiçekli Canavar Otu (Phelipanche ramosa (L.) Pomel.)’na Karşı Bazı Mücadele Yöntemlerinin Araştırılması",
+   "text": "",
+   "outlet": "Turkish Journal of Weed Science",
+   "date": "2020",
+   "url": "https://openalex.org/W3095728237",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Muğla İli Örtü Altı Domates Yetiştiriciliğinde Fitopatolojik Uygulamalar ve Üretici Bilincinin Değerlendirilmesi",
+   "text": "Bu çalışmada domates üretiminin yoğun olarak yapıldığı Muğla ili Seydikemer, Fethiye ve Ortaca ilçelerinde örtü altı domates yetiştiriciliği yapan üreticilerin yetiştiricilik deneyimleri, karşılaştıkları fitopatolojik sorunlar, bitki koruma uygulamaları konusunda bilgi düzeylerinin ve tarımsal ilaç kullanımındaki eğilimlerinin belirlenmesi amaçlanmıştır. Bu amaçla, 2019 yılında basit tesadüfi örnekleme yöntemine göre örtü altı domates yetiştiriciliği yapan ve rastgele seçilen 100 üreticiyle birebir görüşülerek, 55 soruluk anket çalışması yürütülmüş ve verilen cevaplar değerlendirilmiştir. Elde edilen sonuçlara göre, üreticilerin %85’inin ilkokul mezunu olduğu, daha çok polietilen (%61) örtülü seraları tercih ettikleri, genellikle 1-2 dekar arasında değişen küçük ölçekli aile işletmelerinde uzun yıllar yetiştiricilik yaptıkları belirlenmiştir. Bu seralarda başta domates (%51) olmak üzere ",
+   "outlet": "Adnan Menderes Üniversitesi Ziraat Fakültesi Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.25308/aduziraat.1021823",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye'de kayıtlı anaçlık patlıcan tiplerinde morfolojik karakterizasyon ve anaç-kalem performanslarının karşılaştırılması",
+   "text": "Son yıllarda tarım arazilerinin yoğun kullanımı sebebiyle toprakkaynaklı hastalık ve zararlılarla daha fazla karşılaşılmaktadır. Buna bağlıolarak aşılı fide kullanımı giderek artmaktadır. Aşılı patlıcanyetiştiriciliğinde farklı botanik sınıftaki anaçlar kullanılabilmektedir. Ancakpatlıcan anaçların tanınmaması, UPOV’da test rehberi bulunmayan nadir türlerdenbiri olması ve hergeçen gün piyasaya giren anaç sayısının artması sebebiyleanaç/kalem kombinasyonları seçiminde zorluklar yaşanmakta ve kombinasyonlardakiuyumsuzluk sebebiyle bitki ve meyve morfolojisinde olumsuzluklar meydanagelmekte, kalite ve verim kayıpları ortaya çıkabilmektedir. Ayrıca anaçların kalemçeşitlere etkisi ile ilgili olarak farklı görüşler bulunmaktadır. Çalışmadafarklı botanik sınıftaki anaçların kalem çeşitte meydana getirdiğideğişikliklerin belirlenmesi, aşılı patlıcan yetiştiriciliğinde kullanılanpatlıcan anaçları",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7132207389",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Markır yardımlı geriye melezlme ile fusarıum solgunluğuna (Fusarıum oxysporum Schlecht. f. Sp. melongenae) karşı dayanıklı patlıcan geliştirilmesi",
+   "text": "Patlıcan hem açık tarlada hem serada yetiştirilmekte ve hastalıklar önemli verim kaybına sebep olmaktadır. Fusarium oxysporum Schlecht. f. sp. melongenae, FOM) toprak kökenli bir patojen olup, fusarium solgunluğu hastalığına sebep olur. Markır yardımlı seleksiyonda kullanılmak üzere tek dominant genle kontrol edilen Fusarium solgunluğuna dayanıklılık veren gene bağlı moleküler markır daha önce geliştirilmiştir. Bu çalışmanın amacı markır yardımlı geriye melezleme yöntemi ile Fusarium solgunluğuna dayanıklı patlıcan hatlarının geliştirilmesidir. Donör ebeveynler \"LS2436\" (Solanum melongenae) hattından geliştirilen ve ilgili moleküler markırı taşıyan Fusarium solgunluğuna karşı dayanıklı olduğu belirtilen ileri seviye patlıcan hatlarıdır. Patlıcan ıslah materyalleri ilk önce ilgili moleküler markırlar ile taranmış ve ardından FOM izolatı ile klasik testlemeye tabi tutulmuştur. 533 adet gen",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7241009181",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Sera yetiştiriciliğinde sorun olan zararlıların örneklenmesi ve mücadelesinde ışık destekli (LED) renkli yapışkan tuzakların kullanım olanakları",
+   "text": "Bu çalışmada, yeşil ve mor ışık yayan UV diyot (Light Emitting Diodes-LED) ile desteklenmiş Beyaz, Sarı, Mavi renkli ve Şeffaf yapışkan tuzakların önemli sera zararlıları Bemisia tabaci Genn., Frankliniella occidentalis (Pergande) ve Liriomyza trifolii Burgess'yi çekme ve bu zararlılara karşı mücadele kullanım olanaklarının belirlenmesi amaçlanmıştır. Denemeler, Mersin ilinde domates, biber ve patlıcan yetiştirilen üç ayrı serada, 2009 ve 2010 yıllarında yürütülmüştür. Ayrıca, laboratuvar koşullarında da aynı tuzak tipleri ve LED ışıklarla sera çalışmalarını desteklemek amacıyla denemeler yürütülmüştür. Sera koşullarında, domates ve biber bitkilerinde gerçekleştirilen denemelerden elde edilen verilere bağlı olarak, renkli yapışkan tuzaklara yapılan LED desteğinin L. trifolii'yi yakalamada pozitif bir etkisinin olmadığı, B. tabaci için ise Mor LED destekli Sarı yapışkan tuzakların diğer t",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7132704123",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yayla koşullarında örtüaltı yetiştiriciliği yapan işletmelerin maliyet ve karlılığının analizi: Antalya ili Elmalı ilçesi örneği",
+   "text": "Türkiye örtüaltı sektörü son yılarda hızlı bir gelişme göstermiş, alan ve üretim miktarı açısından önemli düzeylere ulaşmıştır. Antalya bölgesi başta olmak üzere, yoğun bir şekilde yapılan örtüaltı yetiştiriciliğinden elde edilen ürünler, Türkiye yaş sebze ve meyve ihracatında oldukça önemlidir. Son yıllarda Türkiye'nin ihracat yaptığı ülkelerdeki talebin şekli değişmekte olup sadece kış aylarında değil yılın on iki ayına uzanan bir talep oluşmuştur. Türkiye oluşan bu talebi karşılamak bakımından örtüaltı üretimini yayla bölgelerine kaydırmak durumundadır. Bu çalışmada Antalya ili Elmalı ilçesi örnekleminde örtüaltı üretim faaliyeti yapan işletmelerinin ekonomik yapısı irdelenerek, yayla örtüaltı üretiminin bölge ekonomik kalkınmasına katkısı araştırmak yayla şartlarında örtüaltı tarımına yatırım yapacak olan işletmelere, yatırımcılara yol gösterici veriler sağlamaktır. Buna göre çalışma",
+   "outlet": "Süleyman Demirel Üniversitesi - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7240572037",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Arbusküler Mikorhizal Funguslar (AMF), Trichoderma harzianum ve Rizobakteriler (PGPR)'in Domates (Solanum lycopersicum L.)'in Gelişimi ve Domateste Sorun Olan Mavi Çiçekli Canavar Otu [Phelipanche ramosa (L.) Pomel] Mücadelesi Üzerine Etkileri",
+   "text": "Solanaceae familyası içerisinde bulunan domates (Solanum lycopersicum L.) dünyada en çok üretilen sebzelerden biridir. Domatesin de konukçusu olduğu mavi çiçekli canavar otu [Phelipanche ramosa (L.) Pomel; Syn: Orobanche ramosa L.] patates, patlıcan, mercimek, tütün ve ayçiçeği gibi birçok önemli kültür bitkisini parazitlemekte ve ciddi verim kayıplarına neden olmaktadır. Şu ana kadar etkili bir mücadele yöntemi bulunmayan canavar otları sadece konukçusu olduğu bitkilerin köklerinden salınan kimyasalların etkisiyle çimlenmekte ve yaşamını devam ettirmek için gerekli su ve besin maddelerini konukçusu olduğu bitkilerden temin etmektedir. Çalışmada bitkisel materyal olarak Rio Grande standart domates çeşidi kullanılmıştır. Domateste iki farklı mikorhiza (AMF) türü [Funneliformis mosseae ve Endo Roots Soluble (ERS)], Trichoderma harzianum T22, iki farklı bitki gelişimini teşvik eden rizobakt",
+   "outlet": "Van Yüzüncü Yıl University Academic Data Management System",
+   "date": "2023",
+   "url": "https://openalex.org/W7132775667",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mersin İlinde Bazı Önemli Sebzelerin Karlılığı",
+   "text": "Bu çalışmada, Mersin İlinde örtü altında yetiştirilen domates, biber, patlıcan, hıyar, kabak ve fasulye üretiminin maliyet ve karlılık göstergeleri hesaplanmıştır. Araştırma verileri 2019 yılına aittir. Yapılan hesaplama sonucunda 2019 yılında domates, biber, patlıcan, hıyar, kabak ve fasulye maliyetleri sırasıyla 0,81 TL/kg, 3,06 TL/kg, 1,79 TL/kg, 0,88 TL/kg, 2,07 TL/kg ve 1,06 TL/kg olarak hesaplanmıştır. İncelenen ürünlerin karlılıklarının karşılaştırılması, brüt kâr, net kâr ve nispi kâr hesaplanarak yapılmıştır. Araştırma sonuçlarına göre, Mersin İlinde üretimi yapılan domates, biber, patlıcan, hıyar, kabak ve fasulyenin çiftçiye sağladıkları net gelir ve diğer karlılık göstergeleri bakımından tercih edilebilir ürünler olduğu belirlenmiştir.",
+   "outlet": "Ziraat Mühendisliği",
+   "date": "2020",
+   "url": "https://doi.org/10.33724/zm.708295",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Başlıca Sebze Ürünlerinde Üretim Maliyetlerini Etkileyen Faktörlerin Belirlenmesi",
+   "text": "Çalışmanın temel amacı Antalya ilinde yoğun olarak yetiştirilen başlıca sebzelerin (domates, biber, patlıcan, kabak ve hıyar) üretim maliyetlerini ve ekonomik sonuçlarını hesaplayarak üretim maliyetlerine etki eden faktörleri belirlemektir. Bu amaca yönelik olarak Antalya ilinde sebze üretimi yapan ve tabakalı tesadüfi örnekleme yöntemine göre belirlenen 232 adet işletmeyle anket çalışması gerçekleştirilmiştir. Anket sonucunda biber, domates, kabak, patlıcan ve hıyar ürünlerinin 1 kg maliyetleri sırasıyla 2.41 TL, 2.37 TL, 2.69 TL, 3.07 TL ve 2.46 TL olarak hesaplanmıştır. Çalışma kapsamında ürünlerin maliyetlerine ek olarak brüt ve net kârları hesaplanmıştır. Biber üretiminin 1 kg brüt kârı 0.39 TL, 1 kg net kârı -0.24 TL, domates üretiminin 1 kg brüt kârı 0.35 TL, 1 kg net kârı -0.26 TL, kabak üretiminin 1 kg brüt kârı 0.23 TL, 1 kg net kârı -0,56 TL, patlıcan üretiminin 1 kg brüt kârı",
+   "outlet": "Kahramanmaraş Sütçü İmam Üniversitesi Tarım ve Doğa Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.18016/ksutarimdoga.vi.764181",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Taze meyve sebzeler için talebe dayalı bütünleşik tedarik zinciri modeli tasarımı",
+   "text": "Bu kapsamında; yaş meyve sebze tedarik zinciri boyunca meydana gelen sorunlar tespit edilmiş ve iki çözüm yaklaşımı geliştirilmiştir. İlk olarak, bir talep tahmin modeli yapılandırılmıştır. Migros Ticaret A.Ş.'nin satış noktası verilerinden, TÜİK'ten toplanan verilerden ve Ticaret Bakanlığı'ndan alınan verilerden yararlanılmıştır. Bu analizlerde, modelin prototipi için kuru soğan ve patlıcan seçilmiştir. İstatistiksel analizler, hane tüketiminin tahmin edilebileceğini ve böylece üretimin yaş meyve ve sebze için kolaylıkla planlanabileceğini göstermiştir. İkinci olarak, taze meyve ve sebzeler için finansal ve veri akış modeli önerilmiştir. Bu tezin özgün çıktısı olan bu modele Üretici Finansman Modeli adı verilmiştir. Bu modelin pilot uygulaması da yapılmıştır. Bu pilot uygulama kapsamında, Migros Ticaret A.Ş. ve Ziraat Bankası ortak bir çalışma sergilemiştir. Daha sonra çiftçiler bu mode",
+   "outlet": "Marmara University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7132339883",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Patlıcanda (solanum melongena L.) vertıcıllıum solgunluğuna dayanıklılığın kalıtımı üzerine araştırmalar",
+   "text": "Patlıcan, dünyada ve Türkiye'de tarımsal üretim içerisinde önemli bir paya sahiptir. Türkiye, dünya patlıcan üretiminde dördüncü sırada yer almaktadır. Örtüaltı patlıcan yetiştiriciliğini sınırlandıran pek çok biyotik stres faktörü bulunmaktadır. Toprak kökenli solgunluk patojeni Verticillium dahliae Kleb.'in neden olduğu meydana getirilen Verticillium solgunluğu, ülkemiz patlıcan üretim alanlarında üretimi sınırlayan en önemli bitki hastalıklarından biridir. Patojen, uzun yıllar boyunca toprakta canlı olarak kalabilmekte ve çevre koşulları hastalık için uygun olduğunda sonraki yıl ekilen yeni bitkide de solgunluk gözlenebilmektedir. Patojen ile mücadeleye yönelik olarak, kültürel ve kimyasal mücadele yöntemleri kullanılmaktadır. Ancak bu yöntemler, hastalık etmenine karşı etkisiz olduğu gibi ekonomik de değildir. Yetiştiricilik esnasında üreticiler tarafından uygulanan kültürel mücadele",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7241316113",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Patlıcanda Polifenol Oksidaz (PPO) Enzim Aktivitesini Azaltmak için Crıspr Cas9 Teknolojisinin Kullanımı",
+   "text": "Patlıcan (Solanum melongena), Solanaceae ailesinin önemli bir üyesidir ve ekonomik potansiyeli ve zengin besin değeriyle öne çıkmaktadır. Patlıcan, dünyada en fazla üretimi yapılan sebzelerden biridir. Ayrıca, patlıcanın benzersiz genetik yapısı ve zorlu çevre koşullarına uyum sağlayabilme potansiyeli, ürün dayanıklılığı, verim ve besin içeriğini yükseltmeyi amaçlayan çalışmalar için önemli bir hedef haline getirmektedir. Genom düzenleme teknolojilerindeki son gelişmeler, özellikle CRISPR/Cas9 teknolojisi, patlıcanda spesifik genlerin düzenlemesi için umut vadetmektedir. Patlıcanın hasat edildikten sonra işlenmesinde önemli bir sorun olan enzimatik kararma, fenolik bileşiklerin oksidasyon reaksiyonundan kaynaklanmaktadır. Polifenol oksidazlar, kısaca PPO'lar bu reaksiyonu katalize etmektedir. Patlıcanda enzimatik esmerleşme yalnızca görünümde olumsuz etkilere neden olmamakla birlikte, ra",
+   "outlet": "IYTE GCRIS Database (Izmir Institute of Technology)",
+   "date": "2024",
+   "url": "https://openalex.org/W7150383910",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Van sebze ekim alanlarında mor çiçekli canavar otu (Phelipanche ramosa (L.) Pomel) bulaşıklığı",
+   "text": "Çalışmanın yürütüldüğü Van ve ilçelerinde son yıllarda artan sebze yetiştiriciliği beraberinde bazı bitki koruma sorunlarının ortaya çıkmasına neden olmuştur. Parazit ve oldukça istilacı olan canavar otları bu sorunların en önemlileridir. Van’da sebze (domates, hıyar, biber, patlıcan, sakız kabağı) yetiştirilen alanlarda canavarotu sorununu belirlemek amacıyla 2019 yılı Ağustos-Ekim aylarında bir sürvey yürütülmüş ve sorun olan canavar otlarının tür ve yoğunlukları saptanmıştır. Van’da toplam 12 bin dekar alanda hıyar, domates, biber, patlıcan ve sakız kabağı yetiştirilmektedir. Sürvey alanları, bu alanın yaklaşık %8’ini oluşturmuştur. Çalışmada öncelikle sebze bahçelerinde rastlanan canavar otunun türü teşhis edilmiş, ardından bulaşıklık oranları (%) ve her bir bitkideki ortalama sürgün sayıları belirlenmiştir. Elde edilen sonuçlara göre, tüm alanlarda tek tür olarak mor çiçekli canavar",
+   "outlet": "Van Yüzüncü Yıl University Academic Data Management System",
+   "date": "2021",
+   "url": "https://openalex.org/W7131978720",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Modern Dünyanın Eşiğinde Osmanlı Mutfağında Turşunun Yeri",
+   "text": "Hükümdar sofralarından sıradan halkın masasına turşu, eski zamanlardan itibaren insanların vazgeçilmez gıdalarından biri olmuştur. Bu özelliği ile tüketim gıdaları arasında hep ön sıralarda yer almıştır. Tarihte, Türk mutfak kültürü içerisinde de turşunun oldukça müstesna bir yeri vardır. Osmanlı Devleti’nin zengin kültürel ve coğrafi yapısının çeşitliliği pek çok ürünün turşusunun yapılmasını sağlamış, böylece Türk toplumunda geniş bir turşu kültürü oluşmuştur. Toplumumuzda turşunun fazla tüketilmesinin sebebi sadece lezzeti değildir. Bu gıdanın tüketilmesinin ana sebeplerinden birisi de vücuda sağladığı faydalardır. Osmanlı toplumunda, soğan, kebere, kavata, hıyar, patlıcan, nane, çiçek, limon, sarmısak, üzüm ve daha birçok sebzenin turşusu yapılıyordu. Bu çalışma, Osmanlı mutfak kültürünün bir parçası olan turşuya odaklanmakta, özellikle 18. yüzyıla kadar turşunun hem saray hem de hal",
+   "outlet": "Vankulu Sosyal Araştırmalar Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.55089/yyuvasad.1132597",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Patlıcanda yeni nesil dizileme verileri kullanılarak indel markörlerin geliştirilmesi",
+   "text": "Islah programlarının sürdürülebilir olması ve yeni özelliklerin kültür çeşitlerine aktarılabilmesi için genetik çeşitlilik oldukça önem arz etmektedir. Genetik çeşitliliğin belirlenmesinde,morfolojik markörlerin yetersiz kalması nedeniyle moleküler markörler tercih edilmektedir. Moleküler markör sistemlerinden, SSR (Simple Sequence Repeat/Basit Tekrarlı Diziler veya Mikrosatelitler), AFLP (Amplified Fragment Length Polymorphism/Çoğaltılmış Parça Uzunluğu Polimorfizmi), ISSR (Inter Simple Sequence Repeat/Basit Tekrarlı Diziler Arası Polimorfizm) ve SNP (Single Nucleotide Polymorphism) gibi markörler birçok bitki türünde genetik çeşitliliğin belirlenmesi, genetik bağlantı haritalarının oluşturulması ve genom yapısını incelemek için kullanılmaktadır. SSR, AFLP gibi markörler Poliakrilamid Jel Elektroforezi ile ayrıştırılabilmektedir. Ancak SNP (Single Nucleotide Polymorphism) markörler, yen",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7241140847",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mersin ili Tarsus ilçesinde hazır fide kullanarak sebze yetiştiren işletmelerin incelenmesi",
+   "text": "Yaş sebze yetiştiriciliği tarım sektörünün önemli alt sektörlerinden biridir. Sebzecilik sektöründe küçük tarım alanlarından yüksek verim ve kaliteli ürün elde etmek, sebze yetiştiriciliğinde kaliteli sebze fidesi kullanılarak üretime başlamak önemli bir yere sahiptir. Bu çalışmanın amacı, Mersin ili Tarsus ilçesinde sebze yetiştiriciliği yapan işletmelerin hazır fide kullanımının önemi ve avantajlarının araştırılması amaçlanmıştır. Çalışmanın ana materyalini Mersin ili Tarsus ilçesinde sebze yetiştiriciliği yapan işletme sahipleri verileri oluşturmaktadır. Araştırmada kullanılan veriler sebze yetiştiriciliği yapan 47 tarım işletmesiyle anket yöntemi kullanılarak elde edilmiştir. Araştırma kapsamında Basit Tesadüfi Örnekleme yöntemi ve hazır fide kullanarak sebze yetiştiriciliği yapan işletmelerin bulundukları durumları ortaya çıkarılabilmesi amacıyla GZFT(güçlü yönler, zayıf yönler, fır",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7240459624",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Patlıcanda Kurşuni Küf (Botrytis cinerea Pers.: Fr.) Hastalığına Karşı Bitki Büyüme Düzenleyici Rizobakterilerin Tohum Uygulamalarının Etkinliğinin Belirlenmesi",
+   "text": "Ülkemiz açık alan ve örtü altı patlıcan (Solanum melongena L.,) yetiştiriciliğinde sorun oluşturan ve polifag bir fungus olan Botrytis cinerea kurşuni küf hastalık etmeni, patlıcanın üretim alanlarında önemli verim kayıplarına neden olmaktadır. Bu tez çalışması kapsamında bazı bitki gelişme düzenleyici rhizobakterilerin \"Bacillus subtilis subsp. subtilis (B379c), B. cereus (B10a), B. amyloliquefaciens (76A-1), Pseudomonas aeruginosa (P07-1, P07-4 ve 85A-2), Pseudomonas putida (P11-4)\" patlıcanda kurşuni küf hastalığına karşı etkileri araştırılmıştır. Değerlendirmeye alınan PGPR izolatlarının B. cinerea (Bc-TR07)'nın miseliyal gelişimini inhibe etmediği ya da çok sınırlı inhibe ettiği tespit edilmiştir (%21,11-33,33). P. aeruginosa (P07-1) izolatı %36,11 hastalık şiddeti (pozitif kontrole göre %58,07 etki) ile hem hastalığı engelleme hem de bitki gelişimini teşvik edebilme yeteneği ile en",
+   "outlet": "Erciyes University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7239498902",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Trichoderma spp. biocontrolador de marchitez vascular (Fusarium spp.) de la berenjena en el Caribe colombiano",
+   "text": "La berenjena es una solanacea afectada por la Marchitez Vascular (MV) asociada a Fusarium oxysporum f. sp. melongena que destruye el tejido vascular, causando clorosis y finalmente muerte de la planta, generando pérdidas entre 70 y 90 % de la producción en cultivos establecidos del departamento de Córdoba, Colombia. El objetivo fue identificar cepas nativas de Trichoderma spp. para el biocontrol de Fusarium spp., en berenjena. Fueron aisladas de campo cinco cepas de Trichoderma spp: TC05, TM04, TS03, TC02, TM01 y cinco cepas de Fusarium spp: FM01, FS02, FC03, FC04, FS05, en laboratorio mediante cultivos duales bajo un diseño completamente al azar (DCA) con cinco repeticiones en arreglo factorial 5x6, donde el primer factor correspondió a las cepas de Fusarium spp., y el segundo a las cepas de Trichoderma spp. y un testigo, fue medido a las cepas de Fusarium spp. el diámetro de la colonia",
+   "outlet": "Biotecnología en el Sector Agropecuario y Agroindustrial",
+   "date": "2021",
+   "url": "https://doi.org/10.18684/bsaa.v19.n2.2021.1847",
+   "countries": [
+    "CO",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Development and exploitation of MAGIC experimental populations in eggplant and tomato genetics and breeding",
+   "text": "La familia Solanaceae incluye cultivos de gran importancia económica mundial como la berenjena (Solanum melongena L.) y el tomate (S. lycopersicum L.). Estos cultivos desempeñan un papel importante en la dieta de la mayoría de la población mundial y se caracterizan por sus propiedades nutracéuticas gracias a su rica composición de compuestos bioactivos. Aunque ambos cultivos muestran tendencias positivas en producción, rendimiento y consumo, actualmente se encuentran bajo la amenaza constante de múltiples estreses abióticos y bióticos, debido al estrechamiento y uniformidad genética de las variedades comerciales modernas de alto rendimiento. Como consecuencia de los procesos de domesticación y de los programas de mejora, habitualmente se ha producido una importante pérdida de variabilidad genética en las especies cultivadas, lo que conlleva un aumento del riesgo de pérdidas de rendimient",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2024",
+   "url": "https://doi.org/10.4995/thesis/10251/207347",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estrategia de gestión del virus del mosaico del pepino y sus vectores en cultivos hortícolas por medio de productos naturales.",
+   "text": "[ES] Los virus vegetales causan considerables daños y pérdidas económicas en los cultivos de todo el mundo. El virus del mosaico del pepino (Cucumber mosaic virus, CMV) es el miembro tipo del género Cucumovirus, de la familia Bromoviridae. El CMV es el virus con mayor rango de huéspedes y uno de los virus de plantas con distribución geográfica más amplia, siendo el primer causante de pérdidas económicas en hortícolas y ornamentales al aire libre. En España ha sido citado prácticamente en todas las provincias. Los pulgones son una de las principales plagas de los cultivos hortícolas, produciendo daños directos en la planta debido a su alimentación y además son vectores de importantes virosis. La mayoría de virus vegetales transmitidos por pulgones, incluido el CMV, se inoculan de forma no persistente. El control directo de las enfermedades virales no es posible y los insecticidas sintétic",
+   "outlet": "Hispana",
+   "date": "2019",
+   "url": "https://openalex.org/W2909520541",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Un nuevo virus emergente, ToLCNDV : transmisión, sintomatología y diagnóstico",
+   "text": "Actualmente el gran factor limitante de los cultivos hortícolas y ornamentales a nivel mundial, son las enfermedades causadas por virus, y más aun las virosis emergentes, como es el caso del virus del rizado de la hoja del tomate de Nueva Delhi (Tomato Leaf Curl New Delhi Virus, ToLCNDV). Este virus causa importantes pérdidas en los países donde se encuentra, en los cultivos de cucurbitáceas que son calabacín, pepino, melón, sandía, calabaza y luffa y en solanáceas en tomate, pimiento, patata y berenjena. Este virus apareció en la región en el año 2013 y ha causado numerosas pérdidas económicas en el cultivo del calabacín en Almería y Murcia. Es transmitido por Bemisia tabaci (Gennadius, 1889), la mosca blanca del tabaco, es una de las plagas más importantes a nivel mundial por ser vector de numerosas virosis, en donde se encuentra el nuevo virus emergente ToLCNDV. Hoy en día, no hay des",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2015",
+   "url": "https://openalex.org/W965413659",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Durability of resistance to Meloidogyne mediated by R-genes in solanaceous and cucurbitaceous crops",
+   "text": "Watermelon, Citrullus lanatus var. lanatus, and eggplant, Solanum melongena, are two major crops commonly grafted onto resistant rootstocks for controlling soilborne diseases. However, there are currently no commercially available rootstocks resistant to Meloidogyne for cucurbit crops, and also a narrow diversity for fruiting solanaceous crops. Then, the main aim of this thesis was to determine the durability of resistance to Meloidogyne of Citrullus amarus and Solanum torvum as potential rootstocks for watermelon and eggplant, respectively. The response of two C. amarus accessions, BGV0005164 (Cl64) and BGV0005167 (Cl67), and of S. torvum rootstock cultivars Brutus (TB), Espina, Salutamiu and Torpedo against Meloidogyne isolates from Spain, including some Mi1 .2 (a)virulent M. javanica (MJAV), and a N-virulent isolate of MINC was assessed in pot experiments, and against M. incognita (MI",
+   "outlet": "UPCommons institutional repository (Universitat Politècnica de Catalunya)",
+   "date": "2019",
+   "url": "https://doi.org/10.5821/dissertation-2117-172048",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Impacte de la densitat de marcadors en la precisió de la predicció genòmica del pes del fruit en una població MAGIC d albergínia",
+   "text": "[ES] El peso del fruto es un carácter cuantitativo complejo de gran importancia en la mejora de la berenjena (Solanum melongena L.), cuya naturaleza poligénica limita la eficiencia de los métodos de mejora basados exclusivamente en la selección tradicional. Para superar estas limitaciones, la predicción genómica (PG) ha emergido como una herramienta eficaz, permitiendo estimar valores genéticos de individuos no fenotipados mediante el uso de marcadores moleculares. Sin embargo, su precisión depende de diversos factores, como la densidad y la selección de marcadores. En el presente trabajo, se ha evaluado la precisión de la predicción genómica del peso del fruto en una población MAGIC (Multiparent Advanced Generation Inter-Cross) de berenjena utilizando diferentes densidades de marcadores. Para ello, se utilizaron datos fenotípicos de las 325 líneas MAGIC evaluadas en dos ambientes difere",
+   "outlet": "Hispana",
+   "date": "2026",
+   "url": "https://openalex.org/W7225435986",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Heterologous expression of circular RNAs in Escherichia coli for analyzing the ligation process of chloroplastic viroids and producing double-stranded RNAs with insecticidal activity",
+   "text": "[ES] Los viroides, genomas mínimos de RNA circular no codificante, monocatenarios y muy estructurados, parasitan factores celulares de las plantas para replicarse autónomamente, establecer infecciones sistémicas y usualmente causar enfermedades. Los de la familia Avsunviroidae se replican y acumulan en cloroplastos por un mecanismo de círculo rodante simétrico. Una RNA polimerasa cloroplástica produce concatémeros lineales de polaridad complementaria que son reducidos a monómeros por las ribozimas de cabeza de martillo (HHR) del concatémero. Producen extremos 5'-hidroxilo y 2',3'-fosfodiéster cíclico, que la isoforma cloroplástica de la tRNA ligasa convierte en enlaces 5',3'-fosfodiéster intramoleculares, generando viroides circulares de polaridad complementaria que pueden entrar en otra ronda de transcripción, simétrica a ésta. En esta Tesis se han analizado las secuencias y estructuras",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2023",
+   "url": "https://doi.org/10.4995/thesis/10251/192635",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación del impacto odorífero en el tratamiento de residuos orgánicos",
+   "text": "El aumento progresivo de la población, la industrialización y el consumismo son los factores principales por los que ha incrementado la generación de residuos en los últimos años, requiriendo de una gestión integral para proteger la salud pública y el medio ambiente. La gestión y tratamiento adecuado de los residuos sólidos urbanos constituye, actualmente, un problema clave en materia de sostenibilidad, ya que es necesario dar solución a un problema ambiental, económico, social y sanitario, evitando la clásica deposición en vertederos. Sin embargo, el tratamiento de residuos orgánicos incrementa la contaminación por olores desagradables. Dichas emisiones han de ser evaluadas, cualitativa y cuantitativamente, con el propósito de minimizarlas. Actualmente se utilizan diversas herramientas y dispositivos de muestreo que permiten, según las normativas aplicables en el seguimiento de olores (",
+   "outlet": "Universidad de Córdoba Insitutional Repository (Universidad de Córdoba)",
+   "date": "2018",
+   "url": "https://openalex.org/W2913215551",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Economía circular y cadena de suministro agroalimentaria",
+   "text": "El uso de envases para alimentos se ha convertido en un problema complejo, con impacto creciente en el medio ambiente. Es por ello, que está acaparando la atención pública y política en muchos países. En la UE, se ha diseñado una política para hacer los envases más sostenibles y reducir los residuos de envases, a la vez que se impulsa la economía circular. El objetivo es reducir los residuos de envases en general y en particular la reducción de los residuos de envases de plástico. Una medida importante es la prohibición de los envases de un solo uso en frutas y hortalizas frescas, y la limitación del uso de determinadas sustancias químicas, y que muchos de los envases deberán ser reciclables cumpliendo unos criterios estrictos. La norma va a requerir de importantes esfuerzos en la Cadena de Suministro Agroalimentaria (AFSC, en adelante, por sus siglas en inglés) para resolver los desafío",
+   "outlet": "",
+   "date": "2025",
+   "url": "https://doi.org/10.4995/ciedeac2025.2025.19362",
+   "countries": [
+    "EC",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Current bottlenecks and future perspectives in eggplant transformation and genome editing",
+   "text": "Eggplant (Solanum melongena L.) is a major horticultural crop for which genetic transformation and genome editing could accelerate functional genomics and precision breeding, but their routine use remains constrained by regeneration recalcitrance, strong genotype dependence, and fragmented methodological reporting. This review critically assesses Agrobacterium-mediated transformation protocols, genome-editing studies, and emerging in planta virus-based approaches across the complete workflow, from explant preparation and nucleic-acid delivery to regeneration, selection, plant recovery, and outcome assessment. The major variables shaping transformation success are examined, including explant type and age, pre-culture, bacterial strain, infection and co-culture conditions, acetosyringone, regeneration medium, selection pressure, shoot recovery, rooting, and efficiency assessment. The evide",
+   "outlet": "Horticulture Research",
+   "date": "2026",
+   "url": "https://doi.org/10.1093/hr/uhag527",
+   "countries": [
+    "ES",
+    "IT",
+    "PH",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Nutritional Content and Health Benefits of Eggplant",
+   "text": "Vegetables supply various minerals, vitamins, dietary fibers along with important phytochemicals that plays a major contribution in our balance diets and nutrition. Each vegetable contain a unique amount of various nutrients that are strongly linked with the protection of different health diseases. Eggplant (Solanum melongena L.) is a nonwoody annual plant with purple to white flowers along with enlarged lobed leaves with bushy foliage that grows with maximum height of 120cm. Eggplant is mainly grown for vegetables and medicinal purposes. The phytochemical analysis of eggplant shows that it is the rich source of various essential compounds aspartic acid, tropane, flavonoids, lanosterol, gramisterol, steroid alkaloids, glycoalkaloids, histidine, nasunin, oxalic acid, solasodine, ascorbic acid and tryptophan that are present in fruits and leaves. It also contains low calories and high mois",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2019",
+   "url": "https://doi.org/10.24925/turjaf.v7isp3.31-36.3146",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Pepper and Eggplant Genetic Resources",
+   "text": "",
+   "outlet": "Compendium of plant genomes",
+   "date": "2021",
+   "url": "https://doi.org/10.1007/978-3-030-30343-3_6",
+   "countries": [
+    "AR",
+    "ES",
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Conventional and new genetic resources for an eggplant breeding revolution",
+   "text": "Eggplant (Solanum melongena) is a major vegetable crop with great potential for genetic improvement owing to its large and mostly untapped genetic diversity. It is closely related to over 500 species of Solanum subgenus Leptostemonum that belong to its primary, secondary, and tertiary genepools and exhibit a wide range of characteristics useful for eggplant breeding, including traits adaptive to climate change. Germplasm banks worldwide hold more than 19 000 accessions of eggplant and related species, most of which have yet to be evaluated. Nonetheless, eggplant breeding using the cultivated S. melongena genepool has yielded significantly improved varieties. To overcome current breeding challenges and for adaptation to climate change, a qualitative leap forward in eggplant breeding is necessary. The initial findings from introgression breeding in eggplant indicate that unleashing the div",
+   "outlet": "Journal of Experimental Botany",
+   "date": "2023",
+   "url": "https://doi.org/10.1093/jxb/erad260",
+   "countries": [
+    "ES",
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Genomic Resources in the Eggplant Wild Genepool",
+   "text": "",
+   "outlet": "Compendium of plant genomes",
+   "date": "2021",
+   "url": "https://doi.org/10.1007/978-3-030-30343-3_10",
+   "countries": [
+    "ES",
+    "JP"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Prohexadione calcium on the growth and quality of eggplant seedlings",
+   "text": "The objective of this work was to evaluate the effects of prohexadione calcium concentrations on the growth and quality of eggplant (Solanum melongena) seedlings. The effects of prohexadione calcium concentrations of 0, 50, 100, or 150 mg L-1 on seedling growth parameters were evaluated in a greenhouse experiment. After the greenhouse experiment, the seedlings were transplanted to the field. During the field experiment, the number of days to flowering, plant height, number of fruits per plant, average fruit weight and yield were evaluated. Both experiments were carried out in a completely randomized design with four replicates. All prohexadione calcium concentrations significantly reduced shoot height and internode length, when compared to the control. The concentrations of 50, 100, and 150 mg L-1 prohexadione calcium reduced shoot height by 27, 32, and 38%, respectively. Prohexadione ca",
+   "outlet": "Pesquisa Agropecuária Brasileira",
+   "date": "2015",
+   "url": "https://doi.org/10.1590/s0100-204x2015001000009",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Research on the Methods for Controlling Broomrape (Phelipanche ramosa (L.) Pomel.), Problem in Eggplant Production Areas in Turkey",
+   "text": "This study was carried out in the grower’s fields in İzmir and Denizli provinces of Turkey in 2018. The effect of some control methods were evalated againts broomrape, that became problem in eggplant,. Polyethylene mulch, olive oil waste water, prina, brassicacea wastes (radish + cauliflower + broccoli), fertilizer mixture (nitrogen fertilizer + chicken manure + sulfur) and sulfosulfuron active substance herbicide (75%) were being tasted in eggplant fields infested with broomrapes. The field trials were set up with 4 replicants, at randomized block experimental design. Countings were done at four times with 7-10 days intervals, starting at fifteenth day after broomrape and their dry weights were measured. As a result, the mulch application had the highest efficacy with the rate of 95.5-98.9 %; followed herbicide (sulfosulfuron) treatment with 85.0-85.4 %; fertilizer mixture, olive prina ",
+   "outlet": "Turkish Journal of Weed Science",
+   "date": "2019",
+   "url": "https://openalex.org/W4287749541",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Genomic Tools for the Enhancement of Vegetable Crops: A Case in Eggplant",
+   "text": "Dramatic advances in genomics during the last decades have led to a revolution in the field of vegetable crops breeding. Some vegetables, like tomato, have served as model crops in the application of genomic tools to plant breeding but other important crops, like eggplant (Solanum melongena), lagged behind. The advent of next generation sequencing (NGS) technologies and the continuous decrease of the sequencing costs have allowed to develop genomic tools with a greatly benefit for no-model plants such as eggplant. In this review we present the currently available genomic resources in eggplant and discuss their interest for breeding. The first draft of eggplant genome sequence and the new upcoming improved assembly, as well as, the transcriptomes and RNA-based studies represent important genomic tools. The transcriptomes of cultivated eggplant and several wild relatives of eggplant are al",
+   "outlet": "Notulae Botanicae Horti Agrobotanici Cluj-Napoca",
+   "date": "2018",
+   "url": "https://doi.org/10.15835/nbha46110936",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Four bottlenecks restrict colonization and invasion by the pathogen Ralstonia solanacearum in resistant tomato",
+   "text": "Ralstonia solanacearum is a bacterial vascular pathogen causing devastating bacterial wilt. In the field, resistance against this pathogen is quantitative and is available for breeders only in tomato and eggplant. To understand the basis of resistance to R. solanacearum in tomato, we investigated the spatio-temporal dynamics of bacterial colonization using non-invasive live monitoring techniques coupled to grafting of susceptible and resistant varieties. We found four 'bottlenecks' that limit the bacterium in resistant tomato: root colonization, vertical movement from roots to shoots, circular vascular bundle invasion, and radial apoplastic spread in the cortex. Radial invasion of cortical extracellular spaces occurred mostly at late disease stages but was observed throughout plant infection. This study shows that resistance is expressed in both root and shoot tissues, and highlights the",
+   "outlet": "Journal of Experimental Botany",
+   "date": "2019",
+   "url": "https://doi.org/10.1093/jxb/erz562",
+   "countries": [
+    "ES",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Breeding and Genome Mapping for Resistance to Biotic Stress in Eggplant",
+   "text": "",
+   "outlet": "Springer eBooks",
+   "date": "2022",
+   "url": "https://doi.org/10.1007/978-3-030-97785-6_4",
+   "countries": [
+    "EG",
+    "ES",
+    "NO"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Determination of genetic diversity and population structure in eggplant",
+   "text": "Eggplant (Solanum melongena), an economically important crop in the genus Solanum, is known by different names in different countries. The diversity of some eggplant germplasm has studied using morphological, biochemical and molecular techniques by different scientists. Here, we studied the genetic diversity of 79 eggplant accessions collected from 28 countries in a molecular level and the efficiency of Sequence related amplified polymorphism also evaluated in comparison with other studies. The genetic diversity of 73 S. melongena accessions and six outgroups were assessed using ten sequence related amplified polymorphisms (SRAP) marker combinations. All the primer tested showed polymorphism and the average alleles registered per locus was 4.7. The primers included in the study showed moderate polymorphic information content. Genetic similarity was analyzed using Dice coefficient and the",
+   "outlet": "IYTE GCRIS Database (Izmir Institute of Technology)",
+   "date": "2015",
+   "url": "https://openalex.org/W2261351253",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Yield and quality response of surface and subsurface drip-irrigated eggplant and comparison of net returns",
+   "text": "",
+   "outlet": "Agricultural Water Management",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.agwat.2018.05.010",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of antioxidants and pH on browning and firmness of minimally processed eggplant",
+   "text": "Minimal processing of eggplant (Solanum melongena L.) generates loss of firmness and polyphenol oxidase catalyzes the oxidation of phenolic compounds producing enzymatic browning. The aim of this study was to evaluate the effect of 1% ascorbic acid and 2% calcium ascorbate in aqueous solution at natural pH of the antioxidant (pH 2.6 and 7.8, respectively), or adjusted to pH 5 with generally recognized as safe substances, mantaining the quality of minimally processed eggplant stored at 5 °C for 6 d. Water was used as a control. The color, firmness, polyphenol oxidase activity, and visual quality was evaluated in the freshly cut fruit at 3 and 6 d of storage. No effect of the treatments on firmness or polyphenol oxidase activity was observed. At 3 d of storage, a correlation was observed between polyphenol oxidase activity and the visual evaluation of the cut product. Samples treated with ",
+   "outlet": "Notulae Botanicae Horti Agrobotanici Cluj-Napoca",
+   "date": "2020",
+   "url": "https://doi.org/10.15835/nbha48111700",
+   "countries": [
+    "ES",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development of liposomal formulations of the eggplant glycoalkaloids solasonine and solamargine",
+   "text": "",
+   "outlet": "Journal of Drug Delivery Science and Technology",
+   "date": "2022",
+   "url": "https://doi.org/10.1016/j.jddst.2022.103194",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Determination of drying characteristics and quality properties of eggplant in different drying conditions",
+   "text": "Drying is the most traditional process used for preserving eggplant a long time. The aim of this study was to determining drying characteristics and quality properties of eggplant dried by sun drying, hot air convective drying and infrared assisted convective drying. Convective drying and infrared assisted convective were carried out in a convective dryer at three different temperatures (40°, 50°, 60°C) and air velocity at 5 m/s. The increasing of temperatures during the drying of eggplant led to a significant reduction of the drying time. However loss of nutrition was observed in eggplant samples dried at higher temperature. The biggest change in colour parameters was observed in samples dried with sun drying. So it was thought that sun drying had a negative effect on quality properties of eggplant samples.",
+   "outlet": "Italian Journal of Food Science",
+   "date": "2015",
+   "url": "https://doi.org/10.14674/1120-1770/ijfs.v378",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Integrating grafting and vermicompost for the sustainable management of drought in eggplant cultivation",
+   "text": "In the context of climate change, drought increasingly threatens global food security. Developing sustainable and environmentally friendly practices to mitigate yield and quality losses has become imperative. This study evaluates the combined effects of vermicompost (VC) and grafted rootstocks on eggplant (Solanum melongena L.) performance under water stress in both greenhouse and field conditions. In the greenhouse experiment, grafted (G) and non-grafted plants were grown in pots amended with 0, 1, 2, and 3% VC and subjected to three irrigation regimes (100%, 70%, and 30% of field capacity). The field trial involved the application of 2% VC under control (1.00 Epan), mild (0.70 Epan), and severe drought stress (0.30 Epan) conditions. The ‘G x VC’ combination improved yield under drought in both greenhouse and field, especially under severe stress. Grafted plants treated with VC showed e",
+   "outlet": "Scientific Reports",
+   "date": "2026",
+   "url": "https://doi.org/10.1038/s41598-026-37509-8",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "labour",
+   "machine": true,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S31",
+    "S34",
+    "S38",
+    "S39",
+    "S40",
+    "S45"
+   ],
+   "tr": {
+    "title": "Almagro Patlıcanı Üretiminde İş Gücü Yokluğu ve Nesil Değişimi Krizi",
+    "statement": "İspanya'da geleneksel ve tescilli Almagro patlıcanı üreticileri, hasat döneminde tarlada çalışacak yerli işçi bulamamakta ve genç kuşakların sektöre girmemesi nedeniyle nesil değişimi sorunu yaşamaktadır; üreticiler neredeyse tamamen göçmen iş gücüne bağımlı hale geldiklerini ve hasat yapılamaması yüzünden üretimin yok olma tehlikesiyle karşı karşıya olduğunu belirtmektedir.",
+    "existing": "Göçmen işçi istihdamı ile hasat yapılmaya çalışılmaktadır.",
+    "shortcoming": "İş gücü arzındaki dalgalanmalar ve tarlada fiziksel olarak çalışacak işçi eksikliği giderilememekte, genç çiftçi yetişmemektedir.",
+    "doubt": "",
+    "impact": "Tarihi ve ticari öneme sahip Almagro patlıcanı tarlada toplanacak işçi bulunamadığı için yok olma tehlikesiyle karşı karşıyadır."
+   },
+   "en": {
+    "title": "Labor Shortage and Lack of Generational Renewal in Almagro Eggplant Cultivation",
+    "statement": "In Spain, traditional and designated Almagro eggplant growers cannot find domestic field laborers for harvest and face a lack of generational succession; growers state that they rely almost entirely on migrant labor and that production is on the verge of disappearing due to harvesting bottlenecks.",
+    "existing": "Hiring migrant agricultural workers to carry out manual harvesting.",
+    "shortcoming": "Labor shortages persist due to supply fluctuations and harsh field conditions, with no influx of younger farmers.",
+    "doubt": "",
+    "impact": "Traditional Almagro eggplant cultivation faces severe decline and potential abandonment due to the inability to collect crops."
+   },
+   "strength": "medium",
+   "id": "c03-P1"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S49",
+    "S55",
+    "S61",
+    "S81"
+   ],
+   "tr": {
+    "title": "Patlıcan Tarlalarında Mavi Çiçekli Canavar Otu (Phelipanche ramosa) Parazit Baskısı",
+    "statement": "Türkiye'de (İzmir, Denizli, Van gibi bölgelerde) patlıcan üretim alanlarında kök paraziti olan mavi çiçekli canavar otu (Phelipanche ramosa) bitkinin su ve besinine ortak olarak ciddi verim kayıplarına yol açmakta; tohumların konukçu kök salgısıyla çimlenmesi doğrudan ve kalıcı mücadeleyi son derece zorlaştırmaktadır.",
+    "existing": "Polietilen malç örtü uygulaması, sulfosulfuron etkili herbisit kullanımı, prinaya dayalı organik atıklar ve gübre karışımları denenmektedir.",
+    "shortcoming": "Polietilen malç %95,5-98,9, sulfosulfuron ise %85,0-85,4 etkinlik sağlasa da kimyasal ve mekanik yöntemlerin tarla ölçeğinde tek başına kalıcı ve kesin çözüm sunamaması.",
+    "doubt": "",
+    "impact": "Van'da sürvey yapılan sebze alanlarında tek parazit türü olarak saptanmış ve bulaşık patlıcan tarlalarında ciddi fizyolojik zayıflama ile ürün kaybına neden olmaktadır."
+   },
+   "en": {
+    "title": "Broomrape (Phelipanche ramosa) Parasitic Infestation in Eggplant Fields",
+    "statement": "In Turkish eggplant production areas (such as İzmir, Denizli, and Van), the parasitic weed Phelipanche ramosa attaches to host root systems to extract water and nutrients, causing severe yield suppression, while host root exudate-dependent germination makes control difficult.",
+    "existing": "Polyethylene mulching, sulfosulfuron herbicide applications, olive pomace (prina), and fertilizer mixtures have been tested.",
+    "shortcoming": "Although mulching achieves 95.5-98.9% and sulfosulfuron achieves 85.0-85.4% efficacy, parasitic seed persistence in soil prevents complete, long-term elimination across large field settings.",
+    "doubt": "",
+    "impact": "Identified as a major weed problem across survey areas, causing direct yield losses in infested commercial eggplant plots."
+   },
+   "strength": "medium",
+   "id": "c03-P2"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "TR",
+    "global"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S60",
+    "S87",
+    "S89"
+   ],
+   "tr": {
+    "title": "Patlıcanın İşlenmesi ve Kurutulmasında Polifenol Oksidaz Kaynaklı Enzimatik Kararma",
+    "statement": "Patlıcan hasat edildikten sonra taze kesilerek veya kurutularak işlendiğinde, içerisindeki polifenol oksidaz (PPO) enzim aktivitesi fenolik bileşiklerin hızla oksitlenmesine neden olmakta; bu durum üründe esmerleşmeye/kararmaya, görsel kalite kaybına, doku yumuşamasına ve raf ömrünün kısalmasına yol açmaktadır.",
+    "existing": "Askorbik asit ve kalsiyum askorbat çözeltileri, pH ayarlamaları veya geleneksel güneşte kurutma uygulamaları.",
+    "shortcoming": "Antioksidan uygulamaları sertlik kaybını ve PPO aktivitesini her zaman durduramamakta; güneşte kurutma ise renk parametrelerinde en yüksek bozulmaya yol açarak ürün kalitesini düşürmektedir.",
+    "doubt": "",
+    "impact": "Taze kesilmiş, kurutulmuş ve sanayi tipi işlenmiş patlıcan ürünlerinde raf ömrü ve pazar değerinde ciddi düşüşlere neden olmaktadır."
+   },
+   "en": {
+    "title": "Enzymatic Browning Driven by Polyphenol Oxidase (PPO) During Eggplant Processing and Drying",
+    "statement": "When eggplants are minimally processed, sliced, or dried after harvest, polyphenol oxidase (PPO) enzyme activity rapidly oxidizes phenolic compounds, causing severe enzymatic browning, visual degradation, textural softening, and reduced shelf life.",
+    "existing": "Applications of ascorbic acid or calcium ascorbate, pH buffer adjustments, and traditional open-air sun drying.",
+    "shortcoming": "Antioxidant treatments do not reliably stop firmness loss or inhibit PPO activity under short-term storage; traditional sun drying causes severe color degradation compared to convective methods.",
+    "doubt": "",
+    "impact": "Reduces commercial shelf life, appearance, and market value of fresh-cut and dried eggplant products."
+   },
+   "strength": "medium",
+   "id": "c03-P3"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S52",
+    "S59"
+   ],
+   "tr": {
+    "title": "Toprak Kaynaklı Verticillium Dahliae Solgunluğuna Karşı Kimyasal ve Kültürel Önlemlerin Yetersizliği",
+    "statement": "Türkiye'de örtü altı ve açık alan patlıcan yetiştiriciliğinde üretimi sınırlayan en kritik fungal etmenlerden olan Verticillium dahliae, toprakta yıllarca canlı kalabilmekte ve ekilen yeni bitkilerde solgunluk meydana getirmektedir; üreticilerin başvurduğu kültürel ve kimyasal önlemler patojene karşı etkisiz kalmaktadır.",
+    "existing": "Geleneksel kültürel önlemler ve kimyasal fungisit uygulamaları.",
+    "shortcoming": "Patojen toprakta uzun süre canlılığını koruduğu için kültürel ve kimyasal yöntemler hem etkisiz kalmakta hem de ekonomik maliyeti karşılamamaktadır.",
+    "doubt": "Mevcut kimyasal ve kültürel mücadele pratiklerinin hastalığı baskılamada etkisiz ve ekonomik açıdan verimsiz olduğu açıkça vurgulanmaktadır.",
+    "impact": "Türkiye'deki örtü altı patlıcan alanlarında üretimi doğrudan sınırlamakta ve kalıcı verim kaybı oluşturmaktadır."
+   },
+   "en": {
+    "title": "Inadequacy of Chemical and Cultural Controls Against Soilborne Verticillium dahliae Wilt",
+    "statement": "In Turkish greenhouse and open-field eggplant production, Verticillium dahliae persists in the soil for years and causes severe vascular wilt in consecutive plantings; conventional cultural and chemical treatments are ineffective against the pathogen.",
+    "existing": "Standard cultural practices and chemical fungicide applications.",
+    "shortcoming": "Because the pathogen survives long-term in soils, conventional cultural and chemical methods are neither biologically effective nor economically viable.",
+    "doubt": "Standard chemical and cultural management practices have been proven ineffective and uneconomic in controlling the disease.",
+    "impact": "Acts as one of the primary limiting biological factors in Turkish eggplant fields, leading to chronic plant losses."
+   },
+   "strength": "medium",
+   "id": "c03-P4"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "government",
+    "media",
+    "farmer"
+   ],
+   "sources": [
+    "S32"
+   ],
+   "tr": {
+    "title": "Almería Seralarında Thrips Parvispinus İstilası ve Ürün Sökümü Zorunluluğu",
+    "statement": "İspanya'nın Almería bölgesindeki sera üreticileri, resmi olarak salgın ilan edilen Thrips parvispinus zararlısının oluşturduğu ciddi tahribat nedeniyle patlıcan ve biber ekili seralarını erken dönemde sökmek zorunda kalmaktadır.",
+    "existing": "Zararlı tespiti sonrası Junta de Andalucía tarafından resmi salgın ilanı ve enfekteli seralarda söküm yapılması.",
+    "shortcoming": "Mevcut mücadele yöntemleri popülasyonu zamanında kontrol altına alamamakta ve çiftçiyi tüm ekimi sökmeye mecbur bırakmaktadır.",
+    "doubt": "",
+    "impact": "Almería'daki seralarda çiftçiler ürünlerini tamamen sökmek zorunda kalarak doğrudan hasat ve gelir kaybı yaşamıştır."
+   },
+   "en": {
+    "title": "Thrips Parvispinus Infestation Forcing Crop Eradication in Almería Greenhouses",
+    "statement": "Greenhouse producers in Almería, Spain, are being forced by agricultural authorities to uproot and destroy their crops due to a declared severe outbreak of Thrips parvispinus causing widespread damage.",
+    "existing": "Official pest declaration by Junta de Andalucía and mandatory eradication of infested plants.",
+    "shortcoming": "Available control measures fail to suppress pest populations in time, compelling farmers to pull up entire greenhouse crops prematurely.",
+    "doubt": "",
+    "impact": "Farmers in Almería suffer complete harvest loss in affected greenhouses due to forced crop eradication."
+   },
+   "strength": "weak",
+   "id": "c03-P5"
+  },
+  {
+   "category": "quality_safety",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S51"
+   ],
+   "tr": {
+    "title": "Aşılı Patlıcan Yetiştiriciliğinde Anaç-Kalem Uyumsuzluğu ve Standart Rehber Eksikliği",
+    "statement": "Toprak kaynaklı hastalıklarla mücadele için aşılı patlıcan fidesi kullanımı yaygınlaşırken, patlıcan anaçlarının UPOV'da test rehberinin bulunmaması ve piyasaya giren anaçların tam tanınmaması nedeniyle yanlış anaç-kalem kombinasyonları seçilmekte, bu uyumsuzluk da bitki/meyve morfolojisinde bozulmalara, kalite ve verim düşüşüne yol açmaktadır.",
+    "existing": "Farklı botanik sınıflardan ticari anaçlar üzerine aşılama yapılması.",
+    "shortcoming": "UPOV test kılavuzunun olmaması ve anaçların kalem üzerindeki spesifik morfolojik etkilerinin önceden standardize edilememesi sonucu kombinasyon hataları önlenememektedir.",
+    "doubt": "",
+    "impact": "Uyumsuz anaç-kalem kombinasyonları üreticilerde doğrudan ürün morfolojisi bozukluğuna, kalite kaybına ve verim düşüşüne neden olmaktadır."
+   },
+   "en": {
+    "title": "Rootstock-Scion Incompatibility and Lack of Standardized Guidelines in Grafted Eggplant",
+    "statement": "While grafted eggplant seedlings are increasingly adopted to counter soilborne pests, the lack of UPOV testing guidelines for eggplant rootstocks and the surge of uncharacterized commercial rootstocks lead to improper rootstock-scion combinations, resulting in morphological deformities, quality losses, and yield drops.",
+    "existing": "Grafting commercial scions onto various botanical rootstocks.",
+    "shortcoming": "Without formal UPOV test guidelines and standardized morphological impact assessments, rootstock-scion incompatibilities cannot be reliably avoided.",
+    "doubt": "",
+    "impact": "Incompatible pairings lead directly to defective plant and fruit morphology, inferior produce quality, and economic losses."
+   },
+   "strength": "weak",
+   "id": "c03-P6"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "ES",
+    "EU"
+   ],
+   "voices": [
+    "government",
+    "media"
+   ],
+   "sources": [
+    "S29"
+   ],
+   "tr": {
+    "title": "Endülüs'te Fiyat Çöküşü Nedeniyle İkinci Sınıf Siyah Patlıcanın Piyasadan Çekilmesi",
+    "statement": "İspanya'nın Endülüs bölgesinde patlıcan piyasasında yaşanan aşırı arz ve fiyat çöküşü nedeniyle tarım idaresi kırmızı alarm ilan ederek ikinci kategori siyah patlıcanların satışını yasaklamış ve piyasadan zorunlu olarak çekilmesini emretmiştir.",
+    "existing": "Piyasa regülasyonu kapsamında kırmızı alarm verilerek ikinci sınıf ürünlerin ticari dolaşımdan men edilmesi.",
+    "shortcoming": "Bu önlem çiftçilerin ürettiği ikinci kategori patlıcanları pazarlayamamasına, doğrudan gelir kaybına ve ürün israfına neden olmaktadır.",
+    "doubt": "",
+    "impact": "İkinci sınıf siyah patlıcan hasat eden çiftçiler ürünlerini satamayarak doğrudan ekonomik kayba uğramıştır."
+   },
+   "en": {
+    "title": "Mandatory Market Withdrawal of Second-Category Black Eggplant in Andalusia Due to Price Collapse",
+    "statement": "In Andalusia, Spain, severe market saturation and price drops prompted authorities to activate a red alert and order the mandatory withdrawal of second-category black eggplants from the commercial market.",
+    "existing": "Activating market crisis mechanisms and ordering the withdrawal of lower-grade produce from trade channels.",
+    "shortcoming": "The measure forces growers to destroy or withhold harvested second-grade eggplants without guaranteed compensation, resulting in direct revenue loss and food waste.",
+    "doubt": "",
+    "impact": "Eggplant growers in Andalusia face direct loss of marketable yield and revenue on all second-category produce."
+   },
+   "strength": "weak",
+   "id": "c03-P7"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "Kaynak paketinde açık tarla patlıcan hasadında mekanik biçerdöver/robotik toplama teknolojilerinin saha performansı veya Türkiye geneli net hektar başına parasal zarar verisi bulunamamıştır.",
+  "en": "The source bundle lacks field performance data on mechanical/robotic harvesters for open-field eggplant and comprehensive monetary crop loss per hectare across Turkey."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

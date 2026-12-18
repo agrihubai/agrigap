@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:18:38+00:00",
+ "generated": "2026-12-18T12:25:07+00:00",
  "order": [
   "c40",
   "c43",
@@ -86,6 +86,45 @@
    "problems": 7,
    "rejected": 1,
    "machine": 0,
+   "news": 45,
+   "papers": 45,
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "crop": "c03",
+   "tr": "Patlıcan",
+   "en": "Eggplant",
+   "date": "2026-12-18",
+   "status": "ok",
+   "problems": 7,
+   "rejected": 0,
+   "machine": 1,
+   "news": 45,
+   "papers": 45,
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "crop": "c04",
+   "tr": "Kabak",
+   "en": "Zucchini & squash",
+   "date": "2026-12-18",
+   "status": "ok",
+   "problems": 8,
+   "rejected": 0,
+   "machine": 0,
+   "news": 45,
+   "papers": 45,
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "crop": "c05",
+   "tr": "Karpuz",
+   "en": "Watermelon",
+   "date": "2026-12-18",
+   "status": "ok",
+   "problems": 7,
+   "rejected": 0,
+   "machine": 1,
    "news": 45,
    "papers": 45,
    "model": "gemini-3.8-flash"

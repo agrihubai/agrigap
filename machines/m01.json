@@ -1,0 +1,1331 @@
+{
+ "machine": "m01",
+ "group": "tillage",
+ "tr": "pulluk",
+ "en": "plough",
+ "es": "arado",
+ "date": "2026-12-18",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Edirne'nin Havsa ilçesinde traktör ile pulluk arasında sıkışan kişi yaralandı. Söğütlüdere köyünde A.E. idaresindeki traktör, geri manevra yaptığı sırada pulluğun yanında bulunan E.E'yi traktör ile tarım aleti arasında sıkıştırdı. İhbar üzerine olay yerine itfaiye, sağ",
+   "text": "",
+   "outlet": "Instagram",
+   "date": "2026-07-25",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wUC1wOUI2bEdybWJHRi03c1EwMVlDM2wycmtySGJ3VHE2bkR2Uk8wdk5DSXRCQ3I4NDRRNVFSQ1pRYVlEZ2Vjdmp4a0trZUMzUnc?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Korkutan Kaza: Traktörün Pulluğu Aracın İçine Saplandı",
+   "text": "",
+   "outlet": "Bitlis Haber",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQenhvOFBHektrS25GQW1BamRwSXRaUk5jZnF2Z2pXVHhNTXNJaVJtTl9NNHdNQ0cxOFF4X19WQjJ3SFlHOEpzNjBPSEZtdG1oWENqQXUtRE5oYzhGS2tvZTdyS3NkQi1WUVhQOWtkY0lpUVAyNkxFbGJQeGFWOFpQMy1paUk0S2FON3hV?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Adıyaman Kahta'da hafif ticari araç, arkasında pulluk bulunan traktöre çarptı",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTXFNeDJRaEt5ejA5MzJnWG1YRFBiVnoxNjZocWlkMEFiVldBdXYxWlZpUDZ4cXl5a1dQb2RSYVdPUWFMdE1vYXgySWJCWUpwMjNQNzJRNm90ZDZQLUdKY0lTUDEtdV9zZ211RXJyY2FtZlpmSm9BaTJfN1B1U3dmM0FLQ1FpaUxSY0VsZkVXc09rOVFRNHNiUXh3?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Havsa'da traktör kazası: 1 yaralı",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-07-24",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVFJTOXBET2F0WU1hNUl3UU1ibloycWxYZDlwZU9aUkNWMzhXeEZCX3lweWVvWXFoOHR1dTB1RWs1LUdGbE5SYmM2V0stdGh3NDZDcS1qVHFaME5OcUt2VEZ4dFV4QUxqb3Bmc25fcUU1Q21KWlhIaTdVeDRXazJxSU1SY3o0dkNsdUFVMFZVeGI3blVad2tNVElUUUh6R0cx0gGcAUFVX3lxTE9nb1dEUWdLNlhwVmlZZnRfUG1pQ3F6SWdzcFZhVGY3ZVAzOU5XY3ItSUhWTm0tQnE1VWwtbmtOeUc5dl9HdW1LS3hYSU1fWnJ3UW5qTWI4Z2FfeW5rUEJXWWJWWHBSY1dNNUFZM3lIVk5QNGFoUHBxUW0yU0VjbEs0SEkwX2lGck9JMmtKbi1KZ3FVcG1tU0FXRDVpSg?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "OTOMOBİL PULLUK TAKILI TRAKTÖRE ÇARPTI",
+   "text": "",
+   "outlet": "Denizli Yeni Olay Haber",
+   "date": "2025-04-21",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMkVYNUFiX0FIbmM0X2VUZGh2LWtnVlZhOWp5bHlUeUlNd2ZGWjVnSnBBV3N2eHpYOGxMNVcySFBtOUdkdGlpWk1mRVdBc3IwNUFmLXdTUnd5d3lybHM1alN1dHU5MTdrVjVhMVJjWGxSNzdtMUJ2TGpFbG1LQjJNSVZETkU2YnM?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Traktörün pulluğu, hafif ticari araca saplandı",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOXVMQV9rZ3dlTER6ZF9wbXFMTWxkUjVXWkpJb1JaVC04VEFCZWN3dXViQXRteURELUZfdzdfMUxGWkVCb0RxYkE1U3FiTG93cno4SHU2dDhjckZsWHUwQkxqWDFYSDd5Nk9teGtGZl9sN3BhUkpsTkpKbU9JY2F1ZTY3N3BMYmNhRGUtTVM5NEV4Vjc0MnlDbkdHUG5reG9tX2pmeTVYUU9mZw?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Niğde’de traktörün altında kalan çocuk, hayatını kaybetti",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2025-11-20",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUlUaldBdWRiTldfX1FKY0VjMnVCRGpkTUpkRXFQLTFGT1lIRVNGVFNOUmVxNHA0bmhVM2hFZ21SSFhLUC15NkFtWGl0SmdSWlFGQWI1eDF6N3J4X2o2LXVYNk5tc0lqTWxPU2NVSDJleGFoWFRpRmZMdV9lUVg3STlUM3R6Z2kxaGdnM1kyQmpzbzRpZmtUaQ?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hassa’da traktörün arkasındaki pulluk faciaya davetiye çıkardı",
+   "text": "",
+   "outlet": "Antakya Gazetesi",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZk5meEVsZktHQWFsaS1MZzNMRG1Cc2thUEZjRXFjQ1NqTkk0a28ydzVUeXpZTEpvT2JiaS1zblM1TjBzdExscDhPdWdDdDRkMzhHQlVnRGRtY2tfOEN0eDlLMlFBZTBCUGJpVkdUbXJtbF9oSFN1RjhDblM5eTZfc2dXS1JHblJEOC1BSGw5clF1V21j0gGcAUFVX3lxTE9rTk5NZlJuQlZIV0liRFQ1N2tVcGdXdU51bnBuUkNneld1ckhfRUZ5TVdnd3F5dkRPN0dwc1V0eXRhMmw4TE1rNjQ4emloUHN0RDhxcm5FbU1wX0xJX2RFTXc3NHVuYmlWWmpHYV83dW5Oem1HRC03RzIyMGJHaEtITkd0ZWp2TGFEcV83NDVab0dETkh3cE1ESVV4cw?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Traktöre Çarpan Hafif Ticari Araca Pulluk Saplandı, Facianın Eşiğinden Dönüldü",
+   "text": "",
+   "outlet": "Bismil Haber",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcDFnVE5TdTBFNXp6S2FIekNNSEFuYkVzRnVQZVZZQ2c2eURrLUxNY3VGSTdjcTVvcElCT0hQcTE3ZkhBWFhyVlpRSXBfd3QxSDhPMzkwTEV1SFoyampnRllvMV8yT1JkSWNKWFhjWGJtM21vNEdPcXZKR19pNlFLR3hKWUg4X2wybkZiY1ozVjBjNG51NXRBeHY5eGJ5N3FVeGtnZC1LT0swbXZq?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Traktörün pulluğu, hafif ticari araca saplandı - Asayiş - Adana Haber",
+   "text": "",
+   "outlet": "Adana Masası",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT2ZUT0xhdkgtcWlDbC0xSHpibFA4UTZnYzBMWkFtbTRFS3RuQzlMWlFFSTV3V0sxVGVkQTRhcEVOODF1aUZYS3lBSkpTekNpUWZPYmZVTnhzQkhlMk5NR1F5Vm5FYzcxV1UyMVBXOEZWcnZDMzFNVC1kek92UnhKRmNGX2J0Wmc5?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "¿Quién ha arado una carretera recién asfaltada? Parecía un accidente, pero fue un campesino que ahora puede ir a la cárcel",
+   "text": "",
+   "outlet": "Motorpasión",
+   "date": "2026-08-13",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWkpnUzE4bjNUS05sWkVoalFqVzdILUZsX2pYLUw5dUhFRExEWjdPWlZIaGI3TWV4WEJud3ZHTFBDUk1xekhuVHFhVTRIcUpGSVdFZ3RSbGpUSmY5alZiOElrbTNwRjJsbzlDWm9NVjBUQkpoM0NLY3dZMWNQdmlfYklNUUhnTnZlaHQycEJoc0ZqRFk2bWlJSmx5QzM4ZjF4eEo0cy1NTXhrU3ZJYkQtWXhtV09GS3FDLTFaNE1Jamd1N0lxU0MybWJ2dTgzSDVFenVxeWR5SDg5b2NZaTdv0gHkAUFVX3lxTE55MFBiOEpieUR6R2JUZVdKX2puVXdlY2tLUW9QZkJVVHJ0eU9MdjM3VndTa3ZnUFRyd3Q1THg5RlcxTkRrUno0MV9BbElkUEVhblBrVEthdG5jS0VxbldWN0F5VXYtYVNqc1VvV0dvZ1FzZlQwZzdVT1o3cFliXzBlc2M2WGM0ank1MkpzTzM3ZnpMTVpNbGJyYzhpTnJqeGM5eWpfV1ZsSWF1NzR2bXVldkZKOF9ueF9xNVFPN0pQMERQSllYMUhlNmVQYUlnTTMtektoYThBa25kVEtPV0c2aGVYVQ?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Detienen a un conductor tras colisionar con dos vehículos",
+   "text": "",
+   "outlet": "La Tribuna de Albacete",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUHFvallnZWhVS1I5NUVoNkI3VTN5TVZwQUw0czc0RWdJX3BmTEJWTDl2ZURwUHdFNXF3R0FiQVdaX0E1TjNaNlJWNllVRFk1Zm5UYUFIdWZJSXFsVWc0cVhaYnVfa09OQXBpVkI4V0w3VlRNVWtPbElvM1VZSzNWQjN3cUgxdVd3NHItTzgyb2Z1X2hoc3ZlcnhMbTlzTFNjbnVrX2dTY3NsOGR1RWhDS0xGZ1F3Z0R5Q2FVbl9CQ1BjTG91VzlyZ2E3Y0dHOUF1MUkwNUsyREFUQ1Ew?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Herido al ser golpeado por su tractor contra el arado en una finca de Palencia",
+   "text": "",
+   "outlet": "El Norte de Castilla",
+   "date": "2026-10-13",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbXg2UTMxWUtQcEFzYmt1VzNpQ0VxSVJFTDRTWmxsSHF5N3FhVm1NSG8tU25qZzhWWUFqbmxzc0pNTGxZWkpsOEtMNFNHc0o5MlZWVnFfUGhwUk40RmVGWk9WcW5TQkhMd2U2VjV2Q0NzX2NxS0dJYWQ5X3p2ZFg1RVZTSXRYS1NCaTBXTmo4TU5OcnN0Yy10OXJSTm1mWTFZb1pHb2ZTTlpKNDlDclHSAbMBQVVfeXFMUHI4TTh5NGZUSDc0OURYNUtqeGE3Q0JtTjBjeDBENkRMY0FYWTJnZWZwWmRZVzl3R0lfSWVyS25MOUpSUG1LWHFadEl5ZlU0VXQwdktyWTlwN1N5VlZQbG9aRnNrWFpqS1ZqWUg2QnB1Y1Yyam44TUFJNTQ2ZDd0QzhyNzcxbXVHdGF0WVE2NWFnWlJtVm1WdmxxX1BJSlRwYjl5MENLdnhZa1hNWGtocWtxSU0?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un hombre de unos 65 años herido tras ser golpeado por su propio tractor en una finca de Bustillo del Páramo de Carrión",
+   "text": "",
+   "outlet": "Palencia en la Red",
+   "date": "2026-10-13",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTUJWLVV1UjFWaS14Q1laTXRTMFE0b3RLMzBTMkJabndhUkozXzM1UVdSMF8zTzNaWklsSHBHcmpEX1NpODl2cUlZTVRQX1lzbkRiemJNWFAyaVZzMTBQQ1BYaTJROWlnYU0zWTZmTUI3cldLRF9SM0V2b185X1BDeGZjZGpYMDdjUnZWTTNUcWhRZnJHN2U2LUt5Tmt1UFZHQWh0R2xsZE9SLVh1dzJBckk3dHpUOGJaanVYcTZXRHhPTzI5QUw0MlF0WFZjUGdLWGxIMTJTcnBWazFzLWVaV2Y2TVRhQQ?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un chico de 17 años manejaba una camioneta, perdió el control y volcó: una adolescente de 15 murió en el accidente",
+   "text": "",
+   "outlet": "TN",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa01WQktUMllSTHFxU0lDQ0RYX015Vm1TVFVwZngzNm1Zdm5GM3FleU05Vm11RkV2dkphb3M0T1NITk0xZVJOR24xVW1RcWdzcktvV3ExLVhyTkNRU2FTT0g2S2JfaVZTZDUxb29GLUwyU0RBeUpaeFFONzVMUUNuRFQ5YXZ4cW1VRzhMLXhYc3QzTDNIaFlHZmItajN1el9QdWdnNnkwZUlnYUpRRmZRMDRnT3JodW9YXzhKdnk1MkNnaU53d2RvdkRKOEVOd2dXa1BHdGNZSWhtTFRwT2dNWnNiVjRlejl20gH8AUFVX3lxTFBveUZjMEUzQUJNanJBZHVfckxLcU1LdDA2YVNfU0VxV1pWUmc0amdZOGhTaGlKOVBUc1NabmJibEpqc0VqWjE3aUkyeXVOcHk3SGN0cnZ6ZkZLdWlZQVZfcm4yc3d0T0xTamZ4SXlhWlpTSjRqRWljSnk0X1dMMEhjSU1DbmhwSDZxWmVjeVU2TnIzc0VpWjFsM2tLVW1fUk5IQ3Y3MHpYc1kzYnZBVXhrRUNhUDRHeWwyU2lBRURic2w1YWNoS1kzeHFpSWhFdTZJOHl1RG42dGZzZW1xRDRnUnRXQzBwa3ptSHBBRXFWTkdFSXcxd0JmU3VkNA?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Habitantes del barrio Arado, parte alta, denuncian deterioro vial y colapso del alcantarillado",
+   "text": "",
+   "outlet": "Ecos del Combeima",
+   "date": "2026-11-23",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkhCVHN1TTlDWnZLN3lZeDB3OHU1cmItQWozMlJQQjBOLXZoVnBRNkNkU01lOUVPZTNLV1VqZ1JheDlDcWdxSXktR0hMYndDeXhpWnY5NG16MVdWOUIzOFJNcGZEVTF4UnhiaEtXTDF2LVpfU21hQV83bW9KRFN2Z0hfSEVfWW5jeTdQa3JISGZXOW9nUGdGcUlUbW85cVphMzZNT2JGdjBNWV94dGJyWjN3VFVneS1ld3NHWlFJaGFJeTM3SWFj?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Muere un trabajador de 49 años atropellado por el arado de un tractor en Osuna",
+   "text": "",
+   "outlet": "elDiario.es",
+   "date": "2025-05-08",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQUsyRGNnQnVWYnFqQ0dHOUdtV2swTGlMNnI0U3ROMjhzZUFSV2kyU0tHZlJ0VkdkamdPd1hvUWpZMjZrRHhyUHVoU3o0YWVPSk9ySDFRUnM3UVpFN25uUXhYUk1GcnptdkpwVm5KejhzdEpUYXdPTGx6TjlDX3cxQVh0NnBEZVJQNVV4cVNZNnpsUjNhY01NMHN5NTB1UjlQSUNwVXFCZ9IBrAFBVV95cUxNMlg5YjBsU2VsbGdmdHl2N2RHOXBIQjdNZHAwNkNwZVZrclNMSFBWcEtDdlRob1p3NHlDbVRUcnZUUUNMS2psdzduN1JrMWdBM2xZUDVlLXhBbmk3WXNJZHdGT1dFX0dKd3A5YjZFMUFyVFdvQWpPNTZXUEZnY0RwdXVjcEZCc0xkT3BJc0lSZFd5ZTJtMkEyc3VhRnIwczZjMEdLZWd6VGRsVUpF?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Muere un hombre de 49 años en un accidente laboral al ser atropellado por el arado de un tractor",
+   "text": "",
+   "outlet": "El Español",
+   "date": "2025-05-08",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQklqQWFHZWs4TjdMYVE1M213QUlIeFZRcHJ5Qm1CcWZFeE9rSG50dk4xS3pNVTJrNXFaOVJtSXNQblFnbVZ2VU1TNHVZX1NTNmpRNUR1Y1Y2dlRmOVd1MldyTmtsbmxpazRVd2w2TUZaN28xbS11dXNoYmpza2U3cGlOV1VSRFR0TEZJVmE2TTVLdlRTaVN4UHgtMFo4ZVRJanYxMG1jTjl5eWVUMVF2X1k5a0dWbDN1cVducFk4TUZyNXfSAcgBQVVfeXFMUElydmJkSXB0UG5tYlNKTlBGQVdIcGcwb0R5UnVfMFUta0NSTmNmdDZCalpwMlFMdjJDSEZQMXcwMVNDc0NFUzRvbG9HSjBFSWo2UDVlWnUyUnV0X09wcUFGTzhtZnRibDRYMVhzVU4xSTlGbzBrT3pPOUlLdmtnUXo3WHp4bllNLXduZkJKUnhZajUyZWplT0UzWURqTjlKWUs3MkIwdE56RGxxcGZVamU5cm1xMlVoand1NFFRYWx0Zjlyc0xsdjQ?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "tragedia en el mercado central: una adolescente de 15 años murió tras el vuelco de una camioneta",
+   "text": "",
+   "outlet": "Oeste Noticias",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcVFUUkJxelJseWNpVlJRbGg2SUdGdW9SdWNJMVllU1cyQU9BSnZMTTFydnN0QTdiVTY1RVRtZWxZWnRxNTI2S285aUhLT1BIdEVJX0l3U1NjRFV2M1VwMEl4UDNIZ2JxV3ZDSGZ6eXFoaFZoekFaVUNSYkJtaWxvTHNhbHdaU28wOUVqa3piUFFOVDRWSW1heFFIX1g1R3puOFNudVhDU0toVHpkaE1JMWtkdmxvbmVUWHp4bTRoVVMta09ZQ2UyM1lkTEgtN2VPdE9Dc19lc2hoNlFB?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Fallece un trabajador al ser atropellado por el arado de un tractor en un cortijo de Osuna",
+   "text": "",
+   "outlet": "Diario de Sevilla",
+   "date": "2025-05-08",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLUZwbloyc2FjQW16Z0pIMl9INDFZTFVIWGlKcmZaOGktY2p3SUtfbjc4YTE2aDlGQWh4NGh0Um9SZjItN21VUXc5YWhtSndLQ2hjTjBMcUJTODZxYjc5SnJydmp6TG83REp2RWZOaEx1eGo3SEpSblRNWVNtRDdESTExWkVRUlRBY1BQakpMVDhhajMzNlhLNUxXcHphZFBhRjV2ZExQMTVHVFnSAbABQVVfeXFMTlh0enRCZWJMN2QzZHdkRXcyNE1hVzN3a1JqUGJmQkk5WWpqVWVRMFRtUEdzcE14UjEzcUpUWF91ZDFnMGVNcDZRRk13eV84Q0FuVFVMVWF3cF9oQWoxYmFES3hsTVBRZmlXX0tBREQySUFMVGNnd3hLWi0tOC1aZjJKRHkzNmNXY0VieXI0SngzSEc5YlRFc2JvXzJiOE5qbTRqTDUxWmFHRUh2cjNXRWU?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"En 2007 gané mi primer campeonato nacional de Arada y desde entonces no me han quitado el título\"",
+   "text": "",
+   "outlet": "Heraldo de León",
+   "date": "2026-05-21",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM0ZUVjVZLUtUTm85R0txeHVMdGNmeHBIY242ZWs3WnBOMEFkbll0WDBxcVp2dzR1a0pibkNnQ1JXb1FDMDVHZ3FNMHlSZlFUYVZiM01kOFZtT1d2N2hsM3lCVkF1S3JRLUFTSmF4U3BmYzAzcUYxa2ZDV3dEQVZpUHdrNkt1RERkWDk4Slk5YzBhM0t5UG5qeEswY2dPeTNDRUs0TEF5blFEV1VyUXhFeHlBOTZ0bXRQeU1VN2VHNG9EbXlqNW1GenhmOXjSAcYBQVVfeXFMTkZfSlpCcW40aXlPc1J5ZFNhNnJBazNxRThRdUJxTkFMbnNGaVcxa04tMU03dWpQVlA1eGtOazJVSEZGREV5UHJ0MVBwbzBCYy1HZVJfSllkcWNndXdkZFpaMURMQUp6WTM5QU5meWdROG4wQWZBdzRMRG1QcUdLNmpYTHBta3hVV0RZRVNENnpaZ3FZUHRydU80dzBHUmJjckVSSmtncDJJWDRsZlI4RW1lVHp0ZEJoeG96cmxodzlzcjBYZmF3?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Jeff Bezos tiene la metáfora más vaga del mundo sobre la IA: \"alguien inventó el arado y todos nos enriquecimos\"",
+   "text": "",
+   "outlet": "Xataka",
+   "date": "2025-10-17",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZDlPTVB6NzBRTnJwNGJUa01wdnF4YWROZDNoLTFuazByaWhVRkhxWnhIUEVsTmxhRTFWNXJtUzlvWDZRTG8yWXB6emNPYUFNZEl6RmhuN1VYbGRBZEhVbUhNdjVDX2drTVcySlVIbDZZUlY3UXQ1TjhvQUh1eC1HV0pVV09mczRzcFBYb1VFcFdCaTl6ZlkxYWl4SHk0ZndXUUVGMkx4RTNYQUxVN2JlUlFDd0FwQXBDUEFvSWVR0gHDAUFVX3lxTE9Jdmlfb0M1XzhwMmN5bzFtSzY4bnFMQ3VZSU8wVmdaNVV3RFNIMWRVV1NLazhtVk5BSGtOSGhhSl96enNNNkV3NFpUTWR1d1c5Si12UUs1RDJNRUJ5VlpDU0hTOVJyZTZ4SFAwbnJTTmo2Q05YaHF1YUEyOFpTd3kzdmN1UmlWalpEM1pTX2RaSHVXUFFBbnNhMnkwTU1hSmtCSG5NT2lqRmJIaXhHdnFoaWlhY3ZZX0JoeUFSdkV0NU9MSQ?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Tragedia rural en Chaco: una mujer murió aplastada por un arado tras caer de un tractor",
+   "text": "",
+   "outlet": "Infobae",
+   "date": "2025-07-10",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWEVQOTY0Rk9kVlVGVGx2MVFDRnpsQVF1NEowZy1teGt1QlU4MWdkRWZzbWgyWmhaLVMyQzBucUE5SEtzZWpsRC1XVlc5bk53M1ozVy1VNDUzRTVSYkdrYnVnSG5GSVc5emh4VzRscHVUOTZHU2JMRE9OYVc1djFhcFZfN0lmUUdkbm5lZnQ2V2ZHRVg1WWZxdmpUbFpNRVNMY2o2RGtvZjVrOUQ3YzhSbm1oUXpxSDZtRjJPOE1pS2YxMjRFNzY4SThOUdIB5gFBVV95cUxOTzV4Uk5vSC12dWppWlBpY05Cc04tbUhZZG5DdlRuVDFkVmVuWGl6X09WT2dyTUlFZ2YyM21fdkNlLXUyVm5EQkhsUmJLXzkyZkR6SUZydFNROHZoSVVzM0ZlVk5QZnZQZzRFU3hqMmF6RllOUXRXeUUzbEhtNUtJZjZESzlCRzk3VGtKN3BhTVhJd2dvUWZpTEU1WlVMTURoZFo1NUFxV2xKVnVCN0hOZDZrSTVKU1gxeWU2YjFQRTdfVjNHV1lleHBSUlFWRmxBU3pBdWR6ZWdhWEhQdXktaks5d01LQQ?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "ASAJA Palencia reconoce la trayectoria de José Antonio González Alonso con el Arado de Plata",
+   "text": "",
+   "outlet": "Palencia en la Red",
+   "date": "2024-12-11",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcjFURTRxN3ZZb0REZ0FLQkoxaERvWlBiS3R5VFdKSHZHMUhzTi1YaktJby1GWTZoVUVRa3I1TzV3WG41ZFg5azZxU1dJYkFQUFJTMGdRTE90TUExZHZLVmRHOTV3MUVqOGJvT1d2ZzBlcm9pSHN0RTB5am80dHhtZlY1T2xCNFRRa1BPc1RYN3B0aWJkU2FYRTA0cnphU2piTXN3R1dJaVBzbWoxaVRKZXFmOWNhZmM4MFRqV0RlT3V0QQ?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Muere un hombre de 54 años tras chocar con su tractor contra un árbol en una finca de un pueblo de Sevilla",
+   "text": "",
+   "outlet": "El Español",
+   "date": "2026-06-25",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY0thM185YkJWbWU4aC0xQ1BpWUZOcnowZ1ExMHRRcW00bVdYMU03ZXFxWS1GN1FweWlaNzVaM2Q2Z1BONV95VnViRXFqSHppZ0JGZWE4U0FRMU85RFpNYVU4QWh3bjJTWXRHb2h0S1JhUm0xeVg1eE50TllTbXBrSkRsY0pqV2trQk9kVG5qeFdoUldySUdDZ1hydEtCbW1nSlZXQmxjeTZBMkkwTklYUFJJSXo5VFJua1o4Y3JEQVRRLVhyb2x2QXVmS3Vqd9IB0wFBVV95cUxQOXhLLVE5MFc4NllvZGlyVU00TElaeXB4b2tKYUlxZjVtQ0s1T1ZXazQweVlpaVd5dmxfTFplOTZaWm8xMWl4NU81cVBKV3QyMkFXY1lMMjV0enFrY1JsUFVsc3paWFJESDRsRGY2VmtlZEtYVi0wbm5EdWFzTFROMjlrQno1aXd4QXR4bTRvY2tRNU5YamdHbGdRZkhfN1RfT3VLRkg3N2tOSUhmenJHWVlsVmJ6allJRGMtaEpYR1FzUnA5ejYtMW5tNWQzdklQLXNr?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Nueva era: fabrican tractores hace 80 años, venden 1500 al año y mudan producción a Asia",
+   "text": "",
+   "outlet": "Agrofy News",
+   "date": "2026-07-13",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYjhBMmY5eTUzSDlGaFFRQ1NpUUNLeFBZSUNrNnBMRVV2QlFVRGIxYlNOYmFRNVk1VngzdzJDS3JRM3VBdXlhbFMzX1Y5MTU2WnFrTGtsenUtNGg0SnNTX0l1eWVOOG44Y3RjQXhUSnNfcUtqbXZTWG1YOTlyQ0ZfWmQzM0ZSQW9HcTVLRUhTSVcyNk54RU9aajkzVmlyWWhzQUFEM1ltQmlTZTJ4bHdRenhGVFpXaEg2MFhhVUpn?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Tragedia en Chaco: una mujer murió aplastada por un tractor",
+   "text": "",
+   "outlet": "Border Periodismo",
+   "date": "2025-07-10",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbHZjQU5KMXI2bFJ4c2Z4TjRYbmJNZFdXUzVaZFpqSUE4WVoweUpOazdMalE4NmYxVHpmSUR5QVpBUVJSTVA5aWdzWUNKY3hEQ3E5ckdNZGYwWFhRZnowenlBejBYcmNicU5zSE5DVGNuVEpkU3FwdV9lT3lrVEJXZWFMZlJGa0lDRzk3Y1IzNnl0Q1RiYnU1Vi1IcXZLU0xU?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Calamuchita. La Fiesta Nacional de la Comida al Disco de Arado se quedará en Villa Yacanto",
+   "text": "",
+   "outlet": "La Voz del Interior",
+   "date": "2025-02-10",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS0JhRk1pQWE4WlhscEthbmlETFRwekhZOEFqTU04cEdZa2NxdUlfWTN0dG5ZUDZIenB2Z1B6VjRnYXZVTFdlZnp0YTlEU2tZREtlaUFja1pXdFpkX1JxQTM2bUZkd3dISVZMM25ZYWtHSTV0OVctMkxlU2Z5TGUtUXlBWFJ2bHl3TWRub0s1SEdLeC0yVmozMGJEdEthdE8wU0tsSzg3TzlhbllFbXFZaVZDcVNJaG1hMWt1MWJVOFFuU1lvaVlxOFNzUQ?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Tragedia en Chaco: un hombre murió aplastado por su tractor mientras realizaba tareas agrícolas",
+   "text": "",
+   "outlet": "Infobae",
+   "date": "2025-08-16",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdUhKaGpxVk5fZUhXVkxOLUVxRVQ0MEtWZkRscURhMkJzbzNBemNVNlhSSVhkdjd0eGNUaDBGbkxiWFd4NHE4ODJXQUtpRjRGSi1Tc1dqOGNhUnM1eE9GaGs1czMxN2FVWU1NUGQxd1BGZ1Z0S1RNczZJQjVyU1h4ZW9iR1FpWDNER1BZbHVzSmdxOTBNaFZCdzIzVWtWUnQ2eFhPcDAzUVZDS2puRTFobjVILUFrU3hYaW96SGFPWS1lNE1sNEpXekxvQzFab2laVnAyUlRR0gHwAUFVX3lxTE9wYU41UDk4MWF0V3dES3lCbEtIbVMycy1VOE1EbXVWcDNmU3liMlVHYzJrRzNDQ0FFZzNEcW9HMDZTWFhqc3BEa0ttX254RWtSYWFrYUUwWWJmWU9ubHp4bmZVcHg0RkpKLUt1MkRteEtrdnpFT1Y2NG1ZN0RWM1NRREllbmlZRjROZ0ZISXctZWlOaEdFMDQxTmtYSjk4a2pReWx2cm1neE9oMU5FZXpfX3p3bUVNdm9RMjgzVVN4RVdHN0E2dXhOOHFwVEZaZW5yNkJncUwtMW5jNG5yckptWWs5SXY3aFZNS05hOFBnOA?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La llave maestra: la siembra directa",
+   "text": "",
+   "outlet": "Clarin.com",
+   "date": "2025-12-02",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOekwtbkR6a0JKQjZOZmFCQ1ctSHcyR3RobW9CYUY3NG9wR0xsVHpQVERSMkNlMXpZb2RVSVJ2Unh3QndZaVRSOGJlMS1aWG1ySjI0QVRHV0VBWUxaZ1ItVHdVTklqc2UzN3lySWw5WTJMeTZIQlZfZm9FUTgybnpfdjZNSkQwX0p4dDhKMmY5aDJlVDZJU0E?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cuesta del barrio Arado, una trampa mortal",
+   "text": "",
+   "outlet": "CambioIn",
+   "date": "2024-11-05",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOXpEd0dkdEpzWHYwVHJRbXdZTDF5YzZwV0x1NjB6VUI0NWtmVkxNVXg5Y3NiN1pQMHBuaWUxZVJSSVV1WmZiOW9aLV9OLWdZQlRBNFJxUVNlVlppZC1aTVBkci0zQjRzeGJKeFA4T0tvS0o0WGtmbkdzTmNpZkI0MWZJX0t6QWc?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Adolescente manejaba una camioneta, volcó y una chica de 15 años murió",
+   "text": "",
+   "outlet": "Lmneuquen.com",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd29fZHh0RFRPUnR0QVZtak5tS0ZDM3Z2RktwSThnajlzR0QtamtxNmxqZ2FEMW9UOFZ4Nkg0cmt3d3M3NVR3X0YxVG5GT3dhS3ZQdElrbFN1TzE4ZWZrYnhwUGJENkkxX1o3ZTRwSzltZTFuQm81M3dEQkJnaWdncnpGMW1WdW5WR294Nk5KdGhlWVRYTURtcHlzSXN5elkzMjc5RVFjV1FpQdIBrwFBVV95cUxOVFlBeTJPbnFqY0lYMUw5SkdSV2tsWkRxcG94bmh2eVhfd2V2YlVsNzZMZnI4YWtiNWN3SXFDVzBPUEU5OE5uSk4xS01fQklsMzg1UzBJcDhCd3BSNmdYM3BsdGlSQ1JwSEhPVk1FcW1BYnpuUmRieThuT05ZZlZkeUczRmxZRlR1WmhZOFBOSXZBUV8yM1Zjc0VQRUhJOE1JbnlzMW9xMnpsY2JkbjhZ?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Tragedia: un adolescente de 17 años volcó con una camioneta y murió una chica de 15",
+   "text": "",
+   "outlet": "eldoce",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMENaazBNSm55T1hTY1FqYl9HTkN0TDB5eHcwU0ZWZm43aE1GcjVXeW9sTTBBVDZKdzRhYzYwaFQ0SmJtbTI0OFNjTjlxTXpHb1pyMndMMEVMZG9WX3F1YjFVYU5rWTRJdWRWZU5KS2lJLUhHS0RWMEpFU3RmcTNMckVqRmUwUnFINndyUVk0aDFjd0tfeG1XN013aFFFd3E3Rko3Q0tId1NNeTgwYWNsSlhMbFNrSHhqRTdocE9pOEXSAdQBQVVfeXFMT1hUVl9iMTk4NzFVb1JQampHV21Mb3VDbDFFWGJLZHJtZWROeERuYUhyUnctTXNuRlVTcnh1d2V6TE5aLUZKV1d5cWxtZVBrcXRTV0t3UkFTQndUeHNHbmtFNGtIcnppVUl1el9BdDZ4dDgzaVExODAzbmlpeUlJYUdLdkV6OXFLakNtNkwyUzdoWmNaaENyX25YaGNvWjdPYm5CYll2dmJSODc2ZjE5b05rVTVvYUZUVDVVQld6Yl94Y3NMRTYzWHR0c292X0FWYmpzS3M?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cuesta del barrio Arado en Ibagué quedará en un solo sentido",
+   "text": "",
+   "outlet": "El Olfato",
+   "date": "2024-11-25",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeWcySE5Ldm9fM1Y3MVg2cUFiVHBiSFhLR25zclVteEc5SEZDSUNKRUMtUWNGWlRzcHpqT2FkX21vUGxVdThHRV80T0RLLWNadEVkMjA2a0VzTVpoY0RfT3gtRks5Wk9QTHFrWDJzZ1ZKLUxxQlVUUHVCRXhqQnhIUTF6ZHI0VTlsZmhOWFc5SThVR1ZQVkE?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Registran fuerte colisión en El Arado de La Chorrera; hubo tres heridos",
+   "text": "",
+   "outlet": "Día a Día",
+   "date": "2024-01-05",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkVhMlFfRWZwZzIyM1dyYmpWc2g1ZU4td21PZmdqbHRyUkJrNlRmQ0xyVmMwbkVHejdacTlmNkFkcWp3dHhFTG9VVGJEOGFTS1h0R251Q255WDgxbkJzV21xV1hFRERYWTFvZVBRSm1GcU9TZmlCSkZWR2hfN2xvYThWVDRnNnJfYzRFNGQyblJUS1BERnhlRi1wS0E1eHBxb0s4MTdOMzBZbUtxUVI5YtIBtgFBVV95cUxNTENSNXlxd1FzX3RZQlJZUDlMZU9Eb3U4Q3h4eUVmV1cxUFRPMlNURWp1UXlFNU5NZTFYQl80dGxVeGZ1ODNBVzA3bDdNMzgxVklySzR4eFVqb3EzUzU5R0JzSV9zX21FZG1vV2R4TDdhM0phNnNldVNvZHZZbW81RDB4R0pxSGxNaXJPS3FQV0p5dXJwRHhzWjF1RlFvTGprZzdWekZsYy1tUm1MM1ZNb1luaDByZw?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Colisión en El Arado de La Chorrera deja varios heridos",
+   "text": "",
+   "outlet": "Panamá América",
+   "date": "2024-01-05",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd3hTQTQyTHBEVktFTWFBTUI1RjJETE9pQV9FQ1BJNkdsVVA1SDVpN1VfemlvUHQwZ2FmcnRVMnp5MDNFS25xTEZwZkJUbWdCMnpkRExySWhVUUJvTVdUSUk2Zml2bWJ0aTZQTkNTb1Z3ckpZaEZVazFPX3NpNHZqa2JfUmdUX1ZhdDhSYVg3VkQ4NC1Hd1JsNTRKcEg1U0lVS0xyUGl5dFhzSEE?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Murió una mujer tras caer de un tractor y ser arrollada por un arado en Chaco",
+   "text": "",
+   "outlet": "Aire de Santa Fe",
+   "date": "2025-07-10",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV1RmRzJ4SzdLNjJDS0lPLVBrZXVqcFRqTWZxWE00UkM0MV9RT0hjZW1LTnJZekMxSjVKemtncjA4MjdpUXkyOTJOWHRsLTBlSmxFUFhVMWtJMVJxeFYta1B4U190QmExaGFuc2dfMjRGYkNwSEo5SjRQbHZOUzZVUDFickg4ZnlBcllVOXB4LTBkWHNBd21aTWVma2J4UVBwaTlCSVdEaDlWZk9DMXFCV3I0MUXSAboBQVVfeXFMUHh2RkUyWmI1YTQ2WDhQYmNLcHExcXd1YWVMTXFYN1ZlY29leTAwTUJpV1ZWSldjbEQxLXhiaXR2Q0E1Vm5yYUxSTUczZ21ncEl5NE9jREJ2djhieENELUxuQ0RIOExQVWFYVXlwSUhRdXBNQU01MlRFMGdTU2g0NlhIaks4bm1EdWpfS0FXM096cndOa19UMXRVeDF4bUJNclEta1VKNGJiRmpfeF9PTGM3bERFN1hKd2tn?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Nuevas inversiones en paneles solares para el corregimiento de El Arado, La Chorrera",
+   "text": "",
+   "outlet": "Panamá América",
+   "date": "2025-09-08",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTzk3b2VHWFRqMzBXVlF5UXo1VXlJVklKNWhHRWhqN1doR0FwSnBNN25ubTZ1WGRxQ19kTVBZTGViTmc5UHBhZmNFbVA3SF8yeU05cUkzNzQ2bnZ0bWVFNDl6Ykt0UXUyc05UVEMzWl95Y19kcWl0Sk1yWVpWZGlrUXJRRXpXemdabGREalJVT2dQOVZmU0pwZVBUSEtVSVY4Ul9nM0tFVEJkY2YxNk9kdzFaYVdFdkd5YjdNVVNKRnVmbUNjV0Z1ZjYzLWJqa0dy?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Choque frontal entre motorizados deja dos lesionados en El Jícaro-Nueva Segovia",
+   "text": "",
+   "outlet": "TN8",
+   "date": "2024-12-11",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeHVSdlhqMEJhdFJ0TEZxUXdjbkNyMjBiMWlud21ZT0RTdTBRc3M0QVMxVkVhRm5WZVN3SHJuOUR3SDkwZXZMYWV4REJkVEFVMWtINi1nTDlySEVYQjE0d1Y3V2VfSDRsQllUbWQwS0xuXzZyY3Z6dlUzbEFRMm9VdGFkU2oyakpVcmNDZ1ZreS11eG9JSWhVYlRtV2lQREJfX0ZraDVrVFh4MGM?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Motorizado fallece tras atropellar a peatón en Yalagüina, Madriz",
+   "text": "",
+   "outlet": "La Nueva Radio YA",
+   "date": "2026-07-24",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONVhaSGhrZjc0Q05FSXJ6SHJ5bjNRamExSDFsMnViZjhZam5BaFUyREJOc3A5QmphUktxd0FzMTAtRk83bjUzdjlLeC1IdzFXNHZuUG1GNEJseFp1MG1xZHc0c2pLR1RycDVWdnBCX3VTdGVkQTNtM0dzYXVaUkZjWURNMXkwQVJqUzdyekg1Z1U4ZUV2VUFleGZtMA?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "The Problem of Empathy",
+   "text": "",
+   "outlet": "www.plough.com",
+   "date": "2026-09-05",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BaU5KS2JxS0hGT2ROTGc0UGVnVHVieXVONDBEUUFXakZmWWVoQldIdUdLZE9naG5RUmpSN2FqeGxieTFGT2NmdGlOTTd0cmw4S2lreG1KMWQyX3ZRS2I1ZEJadW0?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "‘Risk of harm’: Province imposes admissions ban at new Golden Plough Lodge just weeks after opening its doors",
+   "text": "",
+   "outlet": "Northumberland News",
+   "date": "2026-11-11",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQ1ZvWEZDQXpLUVd3SXJLZXNHaE5OSWZhUG13SzRjb3FWTWxRbmd1SFFxMmFHWlEwN05RS1ExZkktd3cxd2RjUVF4ZEFmNjVCQ2RTeUNIcDY0bXdvdFV0d3VRSE5UQjBwT3pfdW5DbE41anh5Tjc2aG1HdzNLaDFuZk5IbTZPVkhuQ3M2QllVRGRzNC04aXBTSndpZGRWcXU2Smd3bWJkRU1nUTNQN2hETU8xNzlWZUJobTAxM0l1ckIxdm85cXl2UmJpd1BBWXNrbjVVV0JPUzdRMHRtOTkzay1R?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Edith Stein on Empathy",
+   "text": "",
+   "outlet": "www.plough.com",
+   "date": "2026-11-13",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05OExtVUo5US12TFdyTlhDNFRveGtPdEJQVm16T0lFdmpYOHN4aW10Z1BkOVBEbFpNYmIzNkJiU1FZbjc0a2VrMVlWd0NCNmJvVy1uck1fcHR0ZzVINWo3RF84MTg?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Jeremy Renner: Marvel star 'has a lot to fight for' a year after snow plough accident",
+   "text": "",
+   "outlet": "BBC",
+   "date": "2024-01-01",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iSUt4cGMxdzVrMFozZnk1djBod2xqc3djVHExVENMOUNxZE5HcFBXUUFUSDB1TWxqMi1pMm54RG5oNkN1bHhjSjRXQ3lxV1RjUVUzV1F1b3lwQmVpOXJITUZMeUo?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Mechanisation cost: More farmers return to ox-drawn plough",
+   "text": "",
+   "outlet": "Daily Trust",
+   "date": "2026-06-27",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc3hSSkJDVjhNYnpaUm1IMFpJekZrMzhBRkMwNjV6SHU5TzBoM1A0Zzd1dnVCck5YdzBGV3k5S1BycG9pWC1XRlZrSmF2NUh4c3IwT1FDcXJzc2JwRnBnY1FPTU5hUEUyNzZrUUFHdVBiYVNDQmliZndWeWhZS1Q2REJ1VXE0X2Ey?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bazı toprak işleme makinalarındaki yapısal değişikliklerin makina iş başarısına etkilerinin belirlenmesi üzerinde araştırma: Sabit ve döner kulaklı pulluk örneği",
+   "text": "Tarım sektörü, insanlığın temel besin ihtiyacını karşılaması ve geniş bir kesime istihdam olanağı sunması bakımından hem ulusal hem de küresel ölçekte stratejik öneme sahip bir alan olarak öne çıkmaktadır. Gıda arz güvenliğinin sağlanması, kırsal kalkınmanın desteklenmesi ve ekonomik istikrarın korunması gibi çok yönlü işlevleriyle tarım, sürdürülebilir kalkınma hedeflerinin gerçekleştirilmesinde kritik bir rol üstlenmektedir. Bu bağlamda, tarımsal üretimdeki temel amaç, mevcut tarım arazilerinden hem kalite hem de miktar bakımından en yüksek verimin elde edilmesidir. Tarımsal verimliliği artırmaya yönelik çabalar; modern üretim tekniklerinin uygulanması, girdi kullanımının optimize edilmesi ve çevresel koşullara duyarlı üretim modellerinin geliştirilmesi gibi çok boyutlu stratejilerle desteklenmektedir. Bu araştırma, Batı Akdeniz Tarımsal Araştırma Enstitüsü Müdürlüğü (BATEM)'e ait tarı",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7241258444",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Orta Karadeniz Geçit İklim Kuşağında Silaj Mısır Üretiminde Toprak İşlemenin Enerji Kullanım Etkinliğine Etkisi",
+   "text": "Bu çalışmada, Orta Karadeniz Geçit İklim Kuşağında ikinci ürün silajlık mısır tarımında geleneksel toprak işleme sistemi (kulaklı pulluk + kültivatör + dişli tırmık) (G) ve koruyucu toprak işleme sistemi (çizel + dişli tırmık) (K) ile ekim sistemleri olarak düze ekim (D) ve sırta ekim (S) sistemlerinin enerji kullanım etkinliği incelenmiştir. Denemelerde tohumluk olarak TTM-183 silajlık mısır çeşidi kullanılmıştır. Araştırma sonuçlarına göre en yüksek özgül enerji değeri toprak işleme sistemlerine göre geleneksel toprak işlemeli sırta ekim sisteminde (GS, 0.382 MJ kg -1 ) bulunurken, en yüksek enerji oranı ise korumalı toprak işlemeli düze ekim sisteminde (KD, 15.61) belirlenmiştir. Silajlık mısır üretiminde toplam girdi enerjileri içerisinde en yüksek payı kimyasal gübre enerjisi alırken, bunu yakıt enerjisi ve tohum enerjisi takip etmiştir. Bulgulara göre, Orta Karadeniz Geçit İklim Ku",
+   "outlet": "Selcuk Journal of Agricultural and Food Sciences",
+   "date": "2018",
+   "url": "https://doi.org/10.15316/sjafs.2018.90",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tarımsal işletmecilik kararları için konum belirleme esaslı veri toplama sistemi geliştirilmesi ve CBS ile haritalama",
+   "text": "Traktör, tarımsal işletmelerde güç kaynağı görevi görmekte ve çoğu alet ekipman traktör ile çalıştırılmaktadır. Temel işletmecilik verilerinin elde edilebilmesi için traktör-makina işleyişi üzerinde etkili faktörlerin ölçülmesi önemlidir. Bu faktörler sayesinde traktör-makina ikilisinin tarla performansı hakkında karar vermemiz kolaylaşır. Bu çalışmada; konum belirlemek için bir GNSS alıcısı kullanılmış, başlıca işletmecilik verilerinden çeki kuvveti, patinaj, yakıt tüketimi ve kuyruk mili torkunun belirlenmesinde kullanılan sensörler traktöre bağlanmış ve bu sensörlerden gelen sinyalleri algılayan verileri hafıza kartına kayıteden bir veri toplama cihazı oluşturulmuştur. Veri toplama sisteminin denemelerini yapmak amacıyla bölünmüş parseller deneme deseni seçilmiş ve arazi homojenliğini sağlamak amacıyla sırasıyla dipkazan, dikli tırmık ve tesviye küreği ile toprak işlemeler yapılmıştır",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7241778164",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yerli Yapım Çift Çeker Bir Traktörün Güç İletim ve Hidrolik Sisteminin Performansının Belirlenmesi",
+   "text": "Bu çalışma ile yerli bir traktör firması tarafından geliştirilen powershift mekanizmasına sahip traktörün tarla testleri yapılarak sistemin performansının ortaya koyulması amaçlanmıştır. Denemelerde kullanılan traktör 140 BG’ne sahiptir. Denemeler çizel, dipkazan, diskaro, pulluk, rotovatör ve pülverizatör ile yapılarak; tork metre, manyetik sensör, load pin, basınç sensörleri, yakıt sayacı kullanılarak kuyruk mili torku, patinaj, çeki kuvveti, yakıt sarfiyatı ölçüm düzenekleri oluşturulmuştur. Testlerden önce bu ölçüm düzeneklerinin kalibrasyonları yapılmıştır. Ölçüm sonuçlarının ortalaması, maksimum ve minimum değerler, varyasyon katsayısı, standart sapma ve tek yönlü varyans analizi gibi parametreler ile sonuçlar istatistiksel olarak değerlendirilmiştir. Çalışmalar traktörün 1000 rpm devrinde ve M3 viteste gerçekleştirilmiştir Çalışma kumlu-tın bünyeli, %19.2 nem içeriğine sahip ve 2.",
+   "outlet": "ANADOLU JOURNAL OF AGRICULTURAL SCIENCES",
+   "date": "2026",
+   "url": "https://doi.org/10.7161/omuanajas.1698040",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Farklı Arazi Örtüsünün Arazi Degradasyonu Üzerine Etkileri: Çanakkale Çıplak Köyü Örneği",
+   "text": "Bu çalışma, Çanakkale-Karamenderes ovasının fluviyal taşkın düzlüğü üzerinde oluşmuş ve benzer özelliklere sahip fakat farklı arazi örtüsünün bulunduğu üç farklı parselde gerçekleştirilmiştir. Çalışmada arazi örtüsündeki değişimin toprakların fiziko-kimyasal özellikleri ve ağır metal içerikleri üzerine olan etkileri incelenmiştir. Amaç doğrultusunda 15 yıldır mısır tarımı yapılan arazi (P1), 7 yıldır mısır tarımı yapılan arazi (P2) ve münavebeli tarımın yapıldığı arazi (P3) olmak üzere üç farklı parsel seçilmiştir. Taksonomik incelemeler neticesinde (P1)’de önemli düzeyde sıkışma ve pulluk altı katmanının oluştuğu belirlenmiştir. Analiz sonuçlarına göre (P1) profilinde hacim ağırlığında %12’lik artış yaşanırken, diğer parsellerde bu artışın %7,5 (P2) ve %8,6 (P3) olduğu görülmüştür. Çalışma sonuçları ağır metallerin önemli derecede litolojiden etkilendiği fakat Cd ve kısmen Pb’nin antrop",
+   "outlet": "Anadolu Ege Tarımsal Araştırma Enstitüsü Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.18615/anadolu.1030058",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Ağır bünyeli topraklarda çapa bitkileri için tohum yatağı hazırlama üniteli ekim makinası geliştirilmesi",
+   "text": "Bu çalışmada, ağır bünyeli topraklarda tohum yatağını hazırlayan ve aynı zamanda sırt oluşturabilen kombine bir makinanın tasarımı ve prototip imalatı amaçlanmıştır. Makina, lister, toprak frezesi ve pnömatik ekim makinasının tasarlanan şasiye montajlanmasıyla oluşturulmuştur. Denemeler, sonbaharda pullukla sürülmüş ve sürülmemiş parsellerde yürütülmüştür. Aynı zamanda geleneksel yöntemle ekim (pulluk+diskaro+ekim makinası) yapılmış ve her bir yöntemde elde edilen filiz çıkış oranları kıyaslanmıştır. Denemeler iki farkı zamanda yapılmıştır. Tarla filiz çıkış oranı sonbahar toprak işleme yapılan parsellerde prototip makina ile ekimde %73.04 ve toprak işleme yapılmayan parsellerde prototip makina ile ekimde %76.05 olduğu belirlenmiştir. Bu değer geleneksel ekimde ise %31.43 de kalmıştır. Geleneksel ekimde prototip makinalı ekime göre 2.51 kat daha fazla yakıt tüketilmiştir. Prototip makina",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7241873906",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Toprak özellikleri ile doygun hidrolik iletkenlik arasındaki ilişkilerin pedotransfer fonksiyonlarla değerlendirilmesi",
+   "text": "Tarım, ekoloji ve çevre bileşenleri kapsamında toprak hidrolik özellikleri, toprak ve su yönetiminde önemlidir. Bu araştırmada, toprağın hidrolik özelliklerinin tayin edilerek, doygun hidrolik iletkenliğin dolaylı olarak belirlenmesi ve sonuçların literatür de mevcut pedotransfer modellerle karşılaştırması amaçlanmıştır. Araştırma, Erzurum Sakalıkesik ovasında Özbek ve Yukarı Yenice köyleri arasındaki alandan pulluk tabakasını temsil eden derinlikten alınan 20 toprak örneği üzerinde yürütülmüştür. Örneklerin bazı fiziksel, mekaniksel ve kimyasal özellikleri belirlenmiştir. Doygun hidrolik iletkenlik tayini, toprak örneklerinden hazırlanan <2 mm, 2-1 mm ve <1 mm franksiyonlar üzerinde yapılmıştır. Hazırlanan bu franksiyonlar üzerinden kütle yoğunluğu, porozite ve doygun hidrolik iletkenlik değerleri belirlenmiştir. Araştırmada <2 mm franksiyonu üzerinde belirlenen doygun hidrolik iletkenl",
+   "outlet": "Ataturk University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7239542643",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Diagnóstico de la compactación en suelos cultivados con maíz en la Región Fraylesca, Chiapas",
+   "text": "La compactación del suelo es un problema identificado recientemente como una de las principales limitantes en la superficie maicera del municipio de Villaflores en la región de la Frailesca, Chiapas, debido a ello, requiere ser estudiado con mayor precisión. El objetivo de este estudio fue caracterizar el problema de compactación en la superficie mecanizada cultivada con maíz en el ejido Nuevo México. Se estudiaron 177 predios, en los cuales se determinó la densidad aparente, materia orgánica y textura a las profundidades de 0-20 y de 20-40 cm. Se entrevistaron a los dueños de los predios para obtener información sobre sus prácticas de cultivo y niveles de productividad del maíz. Los resultados muestran que 83.3% del área estudiada presentó compactación superficial y 94.6% compactación en el subsuelo (piso de arado). Los productores señalaron que en años con períodos críticos de sequía l",
+   "outlet": "Revista Mexicana de Ciencias Agrícolas",
+   "date": "2018",
+   "url": "https://doi.org/10.29312/remexca.v9i1.848",
+   "countries": [
+    "MX",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Torto Arado and the plurality of knowledge",
+   "text": "A obra literária de Itamar Vieira (2019) teve grande impacto não apenas na literatura, mas também nas ciências sociais, já que a ficção reflete sobre os principais problemas sociais brasileiros que são classicamente tratados e que foram maravilhosamente reatualizados para a contemporaneidade pelo autor. A ficção tem como principal temática a condição de trabalho de uma comunidade quilombola no interior da Bahia, porém é necessário ir além dessa abordagem geral e relacionar com outras temáticas que estão presentes tanto na literatura como na antropologia. Diante disso, dialogo com autores da antropologia contemporânea para pensar sobre as desconstruções e construções de saberes, refletindo sobre o aniquilamento de epistemologias: epistemicídio; e também sobre a emergência de novas epistemologias; incluindo a transmissão de saberes em comunidades tradicionais. Além disso, reflito sobre o t",
+   "outlet": "Anthesis",
+   "date": "2022",
+   "url": "https://openalex.org/W7217679825",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Torto Arado: constitucionalismo e quilombos:",
+   "text": "The novel Torto Arado, by Itamar Vieira Junior, set in Chapada Diamantina, northwest region of Bahia, tells the story of Belonísia and Bibiana, sisters of very close ages who, due to an accident with a knife belonging to Donana, the girls' grandmother, even more united. The struggle for land, racial relations and maroon identity are addressed by the author. It is possible to identify in the work the reference to ADCT n.º 68; Based on this mention, this article aims to explain the points of contact between the work of Itamar Vieira Júnior and Constitutional Law from subaltern subjects marked by the “zona do Não-Ser” (CARNEIRO, 2005), favoring the understanding of identities and flow of power for the construction of constitutional identities.",
+   "outlet": "Revista do Tribunal Regional Federal da Primeira Região",
+   "date": "2023",
+   "url": "https://openalex.org/W7217176638",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "TORTO ARADO: A MULHER NEGRA NO CENÁRIO RURAL",
+   "text": "Descrição do problema investigado: O presente resumo visa promover uma análise acerca da naturalização da violência contra a mulher e a comunidade LGBTQIAPN+ na sociedade brasileira e como esta naturalização impacta a sociedade. Foram analisados a violência de gênero como fator internalizado na sociedade, a violência doméstica e, por consequência, a naturalização desta. Desta forma, o trabalho possui o objetivo de estudar a realidade das mulheres e a comunidade LGBTQIAPN+, os seus direitos e os impactos ocorridos frutos desta violência. Objetivos: Este projeto tem como objetivo analisar a violência em suas diversas formas, contextualizando a sua prevalência no Brasil e sua naturalização cultural, em relação a mulheres e pessoas LGBTQIAPN+, os impactos dessa violência na vida das vítimas, nas dinâmicas sociais e nas políticas públicas, além de destacar o papel dos movimentos sociais na lu",
+   "outlet": "Seminário do Núcleo de Direitos Humanos do UNIFESO",
+   "date": "2025",
+   "url": "https://doi.org/10.29327/1718592.1-11",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Itamar Vieira Junior. Tortuoso arado. Traducción de Felipe Cammaert",
+   "text": "La novela Torto arado (2018) de Itamar Vieira Junior (Salvador de Bahía, 1979) se convirtió en el mayor fenómeno literario de las últimas décadas en Brasil, lo que explica, en parte, que haya sido traducida tan prontamente al español, en dos ediciones: por Textofilia, como Torcido arado (México), y la que aquí se reseña, por Tusquets Colombia, que opta por el título Tortuoso arado, ambas de 2021. Los premios se suceden: se dio a conocer ganando el concurso de la editorial portuguesa LeYa en 2018, para luego ganar en 2019 el premio Jabuti y en 2020 el premio Océanos, los premios más prestigiosos en lengua portuguesa (de Brasil y Portugal, respectivamente). Es la primera novela de su autor -ha publicado además dos libros de cuentos, A Oração do Carrasco (2017) y Doramar ou a odisseia (2021)-.Cabe señalar que el mundo representado en la novela es el resultado de un profundo conocimiento de ",
+   "outlet": "Revista chilena de literatura",
+   "date": "2023",
+   "url": "https://doi.org/10.4067/s0718-22952023000200523",
+   "countries": [
+    "CL"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "The Female Suffering in Torto Arado: An Analysis of the Relationship Between Belonisia and Tobias",
+   "text": "In the novel Torto Arado, various aspects of the daily life of a family living in the poverty of the Bahia backlands are addressed. They survive through work akin to slavery, and their social roles are strongly tied to race, class, and gender. This study provides an observational literary analysis of the female figure and her constant submission and suffering, based on the relationship between Belonisia and Tobias. In the narrative, each of the sisters assumes an identity: while Bibiana represents resistance and social transformation, Belonia represents female submission in a patriarchal society, in discriminatory and unromantic gender relationships, as was the case with their ancestors. The analysis results showed that the marriage between Belonisia and Tobias does not consider the woman's wishes from the beginning, when she is arranged to marry her husband by her father. Furthermore, t",
+   "outlet": "SocArXiv (OSF Preprints)",
+   "date": "2025",
+   "url": "https://doi.org/10.31235/osf.io/eywgv",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Compactación por el tráfico de la maquinaria agrícola: su efecto sobre el esfuerzo cortante del suelo y el rendimiento del cultivo de maíz (Zea mayz L.)",
+   "text": "Se evaluó la compactación del suelo y los efectos de los residuos de la cosecha del maíz (Zea mays L.) sobre la emergencia de las plántulas y los rendimientos en tres diferentes métodos de labranza. El estudio se realizó durante cuatro estaciones de crecimiento sobre un suelo Argiudol típico. Se midieron: índice de cono, materia seca de la raíz por planta, materia seca por planta, emergencia de plántulas, y rendimiento. Los resultados mostraron que bajo siembra directa hubo menores rendimientos (entre el 10,7 y el 15,2%) en comparación con el cincel y arado de reja y vertedera. En un principio, la emergencia fue más lenta para los tratamientos de suelo labrado, pero no se encontraron diferencias entre los tratamientos 18 días después de la siembra. Los valores más altos de materia seca de raíz se observaron en los suelos labrados con arado de cincel y de reja y vertedera (42,3 y 46,1 g p",
+   "outlet": "Siembra",
+   "date": "2016",
+   "url": "https://doi.org/10.29166/siembra.v3i1.256",
+   "countries": [
+    "AR",
+    "EC"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Torto Arado : o sinuoso caminho entre o político e o literário.",
+   "text": "Com o estudo do modo de composição realista e seu caráter histórico-dialético, investigamos a relação entre um modo de representação da conjuntura social brasileira, sua formulação estética e a recepção em uma celebrada obra de literatura contemporânea, Torto Arado (2019). Apresentando três narradoras que contam suas vidas, o romance aborda o relato pessoal de mulheres negras em um Brasil rural. A partir de uma discussão sobre aspectos do modo de composição e representação realista como movimentos de uma aproximação à realidade, a análise focaliza a construção formal das narradoras do romance, bem como a elaboração do seu enredo e a maneira como a obra parece sobrepor, na transposição de fatos e questões sociais em tema e motivo, estes últimos à própria construção estética. Investiga- se, a partir dessa obra de literatura contemporânea, as possibilidades e limites da literatura enquanto ",
+   "outlet": "Repositório Institucional da UFOP (Universidade Federal de Ouro Preto)",
+   "date": "2023",
+   "url": "https://openalex.org/W7120560455",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Desempenho operacional e econômico do terraceamento de pequenas propriedades com arados de discos",
+   "text": "O terraceamento com arados de discos ainda é prática comum em pequenas propriedades rurais, munidas de implementos e tratores de menor porte. O objetivo do trabalho foi avaliar o desempenho operacional e econômico de diferentes modelos de arados de discos comumente usados na construção de terraços em pequenas propriedades rurais. O experimento foi realizado com arados de discos e tratores em três pequenas propriedades rurais nos municípios de Botucatu-SP e Avaré-SP. O delineamento experimental utilizado foi o inteiramente casualizado (DIC) com quatro repetições, sendo os tratamentos: arado fixo de três discos (AF3D), arado fixo de dois discos (AF2D), arado reversível de três discos (AR3D), e arado reversível de dois discos (AR2D). Os terraços foram construídos com base estreita em áreas com declive entre 13 e 16% e utilizadas como pastagem. As variáveis avaliadas foram: eficiência operac",
+   "outlet": "Agropecuária Técnica",
+   "date": "2018",
+   "url": "https://doi.org/10.25066/agrotec.v39i1.37088",
+   "countries": [
+    "BR",
+    "CA",
+    "ID"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "A REPRESENTAÇÃO DO ROMANCE TORTO ARADO POR MEIO DE UM ESCAPE ROOM",
+   "text": "O Escape Room trata-se de uma experiência de jogo que incita os participantes a tentarem sair de uma sala onde se encontram fechados e, para isso, devem superar um conjunto variado de desafios para conseguirem escapar em um tempo determinado. Tal estratégia vem sendo adaptada ao contexto educacional, em diferentes áreas de ensino, para fomentar uma aprendizagem lúdica e instigante. Nesse sentido, visando realizar uma experiência de leitura literária significativa com o romance Torto arado (2019), de Itamar Vieira Júnior, foi desenvolvido um Escape Room Literário pelos alunos do 3º ano do curso técnico em Informática Integrado ao Ensino Médio. Assim, os desafios propostos no jogo compreenderam representações das leituras feitas pelos discentes sobre a prosa lida a partir de aspectos importantes destacados no texto. Diante disso, o objetivo desta escrita é analisar o diálogo entre a metodo",
+   "outlet": "Editora Realize eBooks",
+   "date": "2025",
+   "url": "https://doi.org/10.46943/x.conedu.2024.gt08.012",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of Ploughing Depth, Tractor Forward Speed, and Plough Types on the Fuel Consumption and Tractor Performance",
+   "text": "Cost of fuel has a significant impact on the input costs of agricultural production, especially during primary tillage. It is affected by several parameters including tractor forward speed, depths of ploughing, and plough types. The experiment was performed in a Soil Hall at Harper Adams University, United Kingdom, in April 2015. A Massey Ferguson 8480 4WD tractor was used for investigating objectives of this study. The experiment was performed in a sandy loam soil texture at 11.73% soil moisture content and 1.35 (g/cm3) dry bulk density to study the amount of fuel consumption (l/ha) and the performance of tractor with effect of moldboard and disc ploughs as ploughs type, 15 and 20 cm as ploughing depth and 5 and 7 km/h as tractor forward speeds. The results showed that fuel consumption with a disc plough 5% was higher compared to the moldboard. Fuel consumption decreased approximately 8",
+   "outlet": "Polytechnic Journal",
+   "date": "2019",
+   "url": "https://doi.org/10.25156/ptj.v9n1y2019.pp43-49",
+   "countries": [
+    "GB",
+    "IQ"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Effect of Plough Modernization on Fuel Consumption During Ploughing and Subsoil Bulk Density",
+   "text": "This study attempts to address the problem of excessive soil compaction in the subsoil layer caused by the movement and operation of agricultural machinery by modernizing the plough design to combine two operations with high energy requirements, ploughing and subsoiling. The aim of this study was to modernize and develop the design of the share plough by adding an additional frame (heavy-duty tines) on which the mounted working elements (straight type chisel spike, two-heart type chisel spike, duck foot type chisel spike). The effect of the plough modernization was to destroy the plough pan, leading to a decrease in the bulk density of the soil in the subsoil layer. However, when tines with a duck foot (sweep) type chisel spike were used, an increase in soil bulk density was observed in the layer below the working depth of the tool. The modernization of the plough resulted in the increas",
+   "outlet": "Agricultural Engineering/Inżynieria Rolnicza",
+   "date": "2026",
+   "url": "https://doi.org/10.2478/agriceng-2026-0012",
+   "countries": [
+    "PL"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Validation of Criteria for Predicting Tractor Fuel Consumption and CO2 Emissions When Ploughing Fields of Different Shapes and Dimensions",
+   "text": "Climate change is linked to CO2 emissions, the reduction of which has become a top priority. In response to these circumstances, scientists must constantly develop new technologies that increase fuel efficiency and reduce emissions. Agriculture today is dominated by arable fields of various sizes, shapes, and dimensions, and to achieve fuel economy and environmental impact requirements, it is not enough to know only the principles of optimization of tillage processes; it is also necessary to understand the influence of field size and its shape and dimensions on tillage performance. The purpose of this research is to present a methodology that allows predicting tractor fuel demand and CO2 emissions per unit of ploughed area when ploughing field plots with different shapes and dimensions and to confirm a suitable variable for such a prediction. Theoretical calculations and experimental tes",
+   "outlet": "AgriEngineering",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/agriengineering5040148",
+   "countries": [
+    "LT"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Ploughing/Accident/Hurricane...",
+   "text": "",
+   "outlet": "Mwanaka Media and Publishing Pvt Ltd eBooks",
+   "date": "2018",
+   "url": "https://doi.org/10.2307/jj.8217343.60",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Fuel Consumption Pattern for Disc Plough and Cultivator Tillage Implement",
+   "text": "This study evaluated the effects of different (Disc plough and Cultivator) tillage implements on soil physical properties and operational cost under loam soil. Different (Disc plough and Cultivator) tillage implements were used in a field under separate plots. The fuel consumed by the tractor during the Disc plough and Cultivator tillage operations was measured by the field to determine the cost of both tillage operations. Results showed that the soil moisture content (MC) was 25.31%, while soil bulk density (BD) 1.3 under the plot (field) tilled with cultivator followed by disc plough compared to that tilled with cultivator only. The fuel consumed by the tractor during different tillage operations was 16.08 and 7.53 lit/ha for Disc plough and cultivator respectively. It is concluded that Cultivator can prepare better seedbed under loam soil as compared to Disc Plough only at almost same",
+   "outlet": "Journal of Experimental Agriculture International",
+   "date": "2024",
+   "url": "https://doi.org/10.9734/jeai/2024/v46i72643",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of Tractor Fuel Consumption Using Different Types of Paraploughs and Mouldboard Plough",
+   "text": "Most of tillage research focuses on designing more efficient tools to operate with low energy consumption. Also, developing tools to preserve conservation tillage is a priority for researchers. The aim of the study was to compare a paraplough with and without wings with conventional mouldboard plough in terms of loosened area, fuel consumption, and specific fuel consumption. Field trials were conducted using an MF 285 tractor at three working depths of 10, 20, and 30 cm and at three forward speeds of 2, 5, and 7 km·h −1 for conventional mouldboard plough, paraplough without wings, paraplough with backward-bent wings, and paraplough with forward-bent wings. Two flow sensors made by Oval Company in Japan were used to measure the fuel consumption of the tractor. The highest fuel consumption of 14.58 L·h −1 occurred when using the mouldboard plough and the least fuel consumption of 5.849 L·h",
+   "outlet": "Acta Technologica Agriculturae",
+   "date": "2026",
+   "url": "https://doi.org/10.2478/ata-2026-0013",
+   "countries": [
+    "IR",
+    "PL"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of grassland ploughing and reseeding on CO2 emissions and soil carbon stocks",
+   "text": "",
+   "outlet": "Agriculture Ecosystems & Environment",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.agee.2018.06.020",
+   "countries": [
+    "DE"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Artificial Neural Network Model for Predicting Specific Draft Force and Fuel Consumption Requirement of a Mouldboard Plough",
+   "text": "A 2-(5-8)-2 artificial neural network (ANN) model, with a back propagation learning algorithm, was developed to predict specific draft force and fuel consumption requirements of mouldboard plough in a clay loam soil under varying operating conditions. The input parameters of the network were tillage depth and forward speed of operation. The output from the network were the specific draft force and fuel consumption requirement of the mouldboard plough. The developed model predicted the specific draft force and fuel consumption requirement of mouldboard plough with an error <1 % when compared to the measured draft force and fuel consumption values. Such encouraging results indicate that the developed ANN model for specific draft force and fuel consumption requirement prediction could be considered as an alternative and practical tool for predicting draft force and fuel consumption requirem",
+   "outlet": "Selcuk Journal of Agricultural and Food Sciences",
+   "date": "2019",
+   "url": "https://doi.org/10.15316/sjafs.2019.183",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of functional solutions applied in machinery on fuel consumption and emissions",
+   "text": "Because stricter norms of emission of hazardous substances are being introduced every few years, machinery manufacturers are also forced to introduce various modifications to reduce emissions. To this end, systems aimed at optimising the process of fuel combustion and reducing the amount of hazardous compounds are being applied. Three tractors used in agriculture, with various functional solutions, were examined in this study. The effect of various systems on reduction of hazardous emissions and fuel consumption was determined. The tests were conducted during the ploughing with a 4-bottom swivel plough. The effect of the selective reduction (SCR) system with AdBlue liquid, the exhaust gas recirculation (EGR) system, the particulate filter, the number of valves per cylinder and the type of a turbocharger in the engine’s inlet system were determined. It was observed during the tests that t",
+   "outlet": "MATEC Web of Conferences",
+   "date": "2018",
+   "url": "https://doi.org/10.1051/matecconf/201818201012",
+   "countries": [
+    "PL"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "MODELING AND OPTIMIZATION OF SPECIFIC FUEL CONSUMPTION OF THE MTZ-82 TRACTOR DURING PLOUGHING IN THE KURSK REGION",
+   "text": "Rational use of fuel and energy resources is an important task of modern agriculture. Increasing the efficiency of tractor operation allows to reduce the cost of agricultural products and increase the economic efficiency of production. The article considers the issue of modeling and optimization of the specific fuel consumption of the MTZ-82 tractor when performing agricultural work in the Kursk region. The methods of statistical analysis and experimental observations were used for the study. The factors influencing the tractor fuel consumption were analyzed. It was revealed that the most significant factors are: tractor speed and tillage depth. It was found that the minimum specific fuel consumption is achieved at a unit speed of 7.5 km/h and a tillage depth of 22.2 cm. In this area, specific fuel consumption is 218-221 g/kW∙h. It was found that optimization of tractor operating paramet",
+   "outlet": "SCIENCE IN THE CENTRAL RUSSIA",
+   "date": "2026",
+   "url": "https://doi.org/10.35887/2305-2538-2026-3-53-59",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The problem of determining the ploughing forces",
+   "text": "Currently, two methods are most often used to determine the ploughing forces: the extrapolation on zero uncut chip thickness and the comparison of total forces at different flank wears. These methods assume that the processes occurring on the front surface of the tool cause no effect on the processes transpiring on the rear surface. This study attempted to prove the connection between these processes, and both methods cannot be used to find the ploughing forces. The results showed that the increase in the uncut chip thickness causes the increase in the ploughing forces. This finding proves the connection between the processes occurring on the front and rear surfaces. To reveal the ploughing forces, we suggest using the third method, the comparison method of the total forces for different contact areas, which is based on the dependence of the processes on the rear surface on the processes",
+   "outlet": "International Journal of Machining and Machinability of Materials",
+   "date": "2021",
+   "url": "https://doi.org/10.1504/ijmmm.2021.112718",
+   "countries": [
+    "CZ"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Fuel consumption and exhaust emissions during on-field tractor activity: A possible improving strategy for the environmental load of agricultural mechanisation",
+   "text": "",
+   "outlet": "Computers and Electronics in Agriculture",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.compag.2018.06.018",
+   "countries": [
+    "IT",
+    "SE"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Ploughing timing shapes N₂O emissions from peatlands",
+   "text": "Drained peat grasslands emit high nitrous oxide (N2O), and soil disturbance during renewal makes them a major climate challenge. Summer ploughing as an intervention Grassland renewal through ploughing is essential for maintaining forage yield and quality, but the timing strongly influences soil processes and N₂O emissions. The traditional boreal practice, autumn ploughing (AP) followed by spring reseeding leaves soil bare over winter, a period with no plant nutrient uptake. In contrast, summer ploughing (SP) with immediate reseeding maintains continuous plant cover during the growing season, improving nutrient uptake and reducing microbial N₂O production. AP can also degrade soil structure, reduce nutrient availability, increase soil moisture, and remove vegetation cover, all of which enhance N₂O emissions. Therefore, performing tillage in summer is a more effective management option to ",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2026",
+   "url": "https://doi.org/10.5281/zenodo.19352295",
+   "countries": [
+    "FI"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Modern problems of ploughing as special method of soil cultivation",
+   "text": "The purpose. To formulate on the basis of consideration of different systems of soil cultivation their basic criteria of reasonable and effective use in modern conditions of management of hi-tech agriculture and to determine in them the place and role of ploughing. Methods. The methodical approaches of analytical probe based on consideration, comparison and analysis of the basic agrophysical and mechanical methods and techniques of soil cultivation which are used in the field of pedology and farm mechanization. At deriving experimental data modern methods of strain-gauging and subsequent statistical analysis on PC are used. Results. Modern definitions of such concepts, as system, methods and techniques of soil cultivation are considered. The exclusive role of plowing during restructuration of soil as one of the major factors of preserving its fertility is underlined. Condition at which i",
+   "outlet": "Visnyk agrarnoi nauky",
+   "date": "2016",
+   "url": "https://doi.org/10.31073/agrovisnyk201601-01",
+   "countries": [
+    "UA"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Infiltration and Soil Loss Changes during the Growing Season under Ploughing and Conservation Tillage",
+   "text": "Decreased water retention and increased runoff and soil loss are of special importance concerning soil degradation of hilly crop fields. In this study, plots under ploughing (conventional) tillage (PT) and conservation tillage (CT; 15 years) were compared. Rainfall simulation on 6 m2 plots was applied to determine infiltration and soil loss during the growing season. Results were compared with those measured from 1200 m2 plots exposed to natural rainfalls in 2016. Infiltration was always higher under CT than PT, whereas the highest infiltration was measured under the cover crop condition. Infiltration under seedbed and stubble resulted in uncertainties, which suggests that natural pore formation can be more effective at improving soil drainage potential than can temporary improvements created by soil tillage operations. Soil erodibility was higher under PT for each soil status; however, ",
+   "outlet": "Sustainability",
+   "date": "2017",
+   "url": "https://doi.org/10.3390/su9101726",
+   "countries": [
+    "CH",
+    "HU"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Tending Gardens, Ploughing Fields, and the Unexamined Drift to Constructive Takings at Common Law",
+   "text": "Expropriation law in Canada has operated on the basis of two presumptions at common law: that compensation is owing for the compulsory acquisition of property unless specifically indicated otherwise by statute; and, that no compensation is owing for land use regulation unless specifically provided for by statute. In its decision in Annapolis Group Inc. v Halifax Regional Municipality, the Supreme Court of Canada abandoned the second presumption that compensation for land use regulation required a statutory foundation. The majority and dissent proceed on the unexamined foundation that there is a common law basis for compensation in claims for constructive takings or de facto takings. This article sets out the earlier consensus, documents the drift to constructive takings at common law, and presents the implications.",
+   "outlet": "Alberta Law Review",
+   "date": "2023",
+   "url": "https://doi.org/10.29173/alr2753",
+   "countries": [
+    "CA"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Influence of the Plough with Tekrone Mouldboards and Landsides on Ploughing Parameters",
+   "text": "This paper is dedicated to Tekrone composite material utilization in agricultural machinery. In terms of its technical properties, tekrone is very similar to steel 60 that is used for production of plough mouldboards and landsides. However, Tekrone shows more preferable characteristics, because its friction coefficient (k f) is 2.6 times lower in contrast to steel 60. This fact indicates that the draft resistance can be decreased by replacing the plough mouldboards and landsides made of steel 60 with their counterparts made of Tekrone. This science hypothesis was confirmed by experimental investigation results. Analyses showed that utilization of plough with Tekrone mouldboards and landsides instead of steel ones significantly reduces their sticking to the wet soil. This results in a “soil moves over plough mouldboard surface” process instead of a “soil moves over soil” process. The plou",
+   "outlet": "Acta Technologica Agriculturae",
+   "date": "2020",
+   "url": "https://doi.org/10.2478/ata-2020-0007",
+   "countries": [
+    "SK",
+    "UA"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "DETERMINATION OF ENERGY CONSUMPTION AND CARBON DIOXIDE EMISSIONS RELATED TO FUEL CONSUMPTION FOR AGRICULTURAL MECHANIZATION APPLICATIONS",
+   "text": "In this study, it is examined that the specific measures for energy saving in soil tillage applications. The fuel consumption can be reduced by 39% for stubble processing, basic and secondary processing and also sowing, if the method is changed from conventional cultivation with a plough to mulching including soil loosening. By combining single working operations the number of operations can be reduced. The requirement for energy and therefore also the fuel consumption are fluctuating by about 30% depending on the working intensity. An increasing driving speed for reaching a higher power output is definitely responsible for higher fuel consumption.",
+   "outlet": "Çanakkale Onsekiz Mart University AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7239673096",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "EVALUATION OF TRACTOR’S ENGINE PERFORMANCE, EXHAUST EMISSIONS AND FUEL CONSUMPTION IN VARIOUS RAPESEED CULTIVATION TECHNOLOGIES",
+   "text": "",
+   "outlet": "SSRN Electronic Journal",
+   "date": "2026",
+   "url": "https://doi.org/10.2139/ssrn.7161214",
+   "countries": [
+    "PL"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Exhaust emission from agricultural farm tractor in the course of ploughing",
+   "text": "",
+   "outlet": "Journal of Research and Applications in Agricultural Engineering",
+   "date": "2017",
+   "url": "https://openalex.org/W2981627346",
+   "countries": [
+    "PL"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Glyphosate and AMPA losses from no-tilled and autumn ploughed fields",
+   "text": "Workshop on pesticide fate in soil and water …",
+   "outlet": "Jukuri (Natural Resources Institute Finland (Luke))",
+   "date": "2016",
+   "url": "https://openalex.org/W2572933738",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of ploughing and mulching on soil and organic matter losses after a wildfire in Central Portugal",
+   "text": "Forest wildfires typically increase runoff and associated soil and organic matter losses. Both ploughing and mulching with forest residues have been applied in recently burnt areas in Portugal to mitigate these effects in soil erosion, but their effectiveness has never been compared directly. To this end, soil and organic matter losses by water after a wildfire were studied in two eucalypt plantations in central Portugal that had been affected by the same wildfire (August 2015). One of the sites was instrumented with six erosion plots (2 m by 8 m), divided over two blocks with one treatment per block: control (doing nothing) and ploughing to 0.2 m depth with a tracked excavator. The other site was instrumented with nine erosion plots, divided over three blocks with three treatments in each block: control (doing nothing) and mulching with forest logging residues at reduced (2.6 Mg ha-1) a",
+   "outlet": "Cuadernos de Investigación Geográfica",
+   "date": "2020",
+   "url": "https://doi.org/10.18172/cig.3768",
+   "countries": [
+    "PT"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Energy-saving ploughing with variable width ploughs",
+   "text": "Ploughs are difficult to operate profitably. There are a number of methods to decrease fuel consumption required for ploughing, one of which is to match the tractor and the plough. The optimum utilisation of the tractor’s engine capacity, that would imply the minimalization of fuel consumption, is difficult and costly to achieve under variable operating conditions using traditional methods. In Hungary, the American idea to change the working width of the plough bodies has been tested on three types of soil /sandy, clay loam and clay/ with three types of ploughs /JD-2800, Kverneland-CC, Raba-IH-10–735-6TJ/. Both the laboratory and the fields tests have shown that the working width can be changed within a certain range /300–500 mm/ without any major difference in the quality of work done. Since the increasing of the working width involves concurrent reduction in the energy requirement, the",
+   "outlet": "CRC Press eBooks",
+   "date": "2026",
+   "url": "https://doi.org/10.1201/9781003763512-11",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Estimation of engine CO2 and NOx emissions and their correlation with the not-to-exceed zone for a tractor ploughing fields of various sizes",
+   "text": "",
+   "outlet": "Journal of Cleaner Production",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.jclepro.2018.07.078",
+   "countries": [
+    "LT"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Unusual but Perhaps Not Unexpected: The Lonely Furrow Ploughed by the CJEU in Respect of an Article 17 ‘Accident’",
+   "text": "This article considers the interpretation given to the meaning of ‘accident’ in Article 17(1) of the Montreal Convention by Advocate Generals and the Court of Justice of the European Union (CJEU). It explains that whilst the former have given opinions consistent with the established jurisprudence of other signatory states (in particular the US Supreme Court’s decision in Air France v. Saks), the latter has not followed suit, but rather has alighted on its own erroneous interpretation of ‘accident’ in this context; which is one inimical to the advancement of international uniformity. Passenger Liability, Article 17, Accident, interpretation, uniformity, Saks, CJEU",
+   "outlet": "Air and Space Law",
+   "date": "2023",
+   "url": "https://doi.org/10.54648/aila2023002",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "KKR to plough $300 million into private credit fund as losses mount",
+   "text": "",
+   "outlet": "Reuters",
+   "date": "2026-05-11",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYkx6WDFSbWFnSFNnaVg2ODdIbTNOSDA2ZHZWTEcwR3JRMWNlWF9wQzR1VjBXTDN0QUJHTk80ZTk0Z09XWjdZUEljbzQ1TnMxT3k4M0ZLcDlsVDljTkQweENsOFFvZlp3YWFCR3pDbFhDVnNvWF9oMnNRVlo3Ym5xNlFtMXBmM1RfTDJYQ1gtNmVSR2taWXhyWGx5ZW04MzdnUG0xanduOGN2aDdta25xZktaTXYwQms?oc=5",
+   "via": "Google News",
+   "id": "S88"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Jeremy Renner opens up about near-death snow plough accident: “I was brought back and I was so pissed off”",
+   "text": "",
+   "outlet": "NME",
+   "date": "2025-05-25",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeURJY3RZVlU2alRCbDFtb0pvZm9ZbHlHOGVvN0dJajhHaUdET3U4SHZpSWViaE9JcDdtdkFIcGFnTlByb1NhRDE2cVFXaUpObkQyREVhNGN5aURZVEtBVFJQMk4wTUVnUGMtcEF1cnlCV3g4cHRXdlZLTElHSE5GWG1fN2NBMVc3YWJJLWdzaEdFNDV1TGZjR0Y5R3g0WXNLZlZiRU13ZUZ3TkI4a0lERHljTTVjQVU0bnhlOW1JUmFlSWZuVWRCV1BFQmhkRUdpV3ZoTVhxQ0c?oc=5",
+   "via": "Google News",
+   "id": "S89"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Jeremy Renner says \"poor\" nephew \"can never unsee\" snow plough accident",
+   "text": "",
+   "outlet": "NME",
+   "date": "2024-01-02",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY0p2b3dUcS1rQ1EzY3E0OVZKR0lxcUhNWkhjbHc5UGNjYVFFb3lDNFdVb3NySzNVcFNqc1doaGNhNWROZ0NlNVF1RHhUajBubGUybU9XRDNOejcyd015a3ZoVU5vQ1pEWVRFQzVkUll6QnNCYjBRbjF1OGZYOEpyNkZ2dHZMWU5LenFxVmNiTEFFaW1DWEwzeHNXa05ZNGV2UFFWQVNEdzI?oc=5",
+   "via": "Google News",
+   "id": "S90"
+  }
+ ],
+ "needs": [
+  {
+   "type": "inadequate",
+   "driver": "safety",
+   "crops": [],
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S5",
+    "S6",
+    "S8",
+    "S9",
+    "S10",
+    "S13",
+    "S14",
+    "S17",
+    "S18",
+    "S20"
+   ],
+   "tr": {
+    "title": "Karayolu nakliyesinde ve dar alanda manevrada sivri gövde yapısının yarattığı ölümcül kaza riski",
+    "statement": "Traktör arkasında taşınan pulluklar, karayolu intikallerinde arkadan çarpan hafif ticari ve binek araçların kabinine doğrudan saplanarak ağır ve ölümcül kazalara yol açmakta; ayrıca tarla içi manevralarda veya traktör-ekipman arasında çalışanların ezilmesine veya sıkışmasına neden olmaktadır.",
+    "shortfall": "Mevcut pulluk tasarımlarında arkaya doğru uzanan sivri uç demirleri ve kulak gövdeleri açıkta korumasız durmakta; karayolu seyrinde arkadan gelen araçlar için darbe emici/koruyucu bir kalkan veya çarpışma bariyeri ile dar alanlarda çalışanları sıkışmaktan koruyacak entegre fiziksel güvenlik mekanizmaları bulunmamaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Yol nakliyesi sırasında sivri organları izole eden koruyucu/darbe önleyici arka ve yan bariyer mekanizması veya manevra sırasında traktör ile pulluk arasında sıkışmayı önleyici emniyet geometrisi."
+   },
+   "en": {
+    "title": "Fatal accident hazard caused by exposed pointed bodies during road transport and close-quarter maneuvers",
+    "statement": "Tractor-mounted ploughs pierce directly into the cabins of passenger and light commercial vehicles during rear-end road collisions, causing fatal accidents, and pose severe crushing and entrapment risks to operators and workers between the tractor and the implement during field maneuvers.",
+    "shortfall": "Current plough designs leave pointed shares and bodies exposed toward the rear and sides without protective crash dampening/barriers for road transport, and lack physical safety mechanisms to prevent personnel entrapment during tight tractor maneuvers.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Protective/impact-mitigating rear and side guarding enclosing sharp working parts during road transport, and safety clearances preventing crush entrapment between tractor and implement."
+   },
+   "strength": "medium",
+   "id": "m01-N1"
+  },
+  {
+   "type": "inadequate",
+   "driver": "energy_cost",
+   "crops": [
+    "mısır"
+   ],
+   "region": [
+    "TR",
+    "global"
+   ],
+   "sources": [
+    "S47",
+    "S51",
+    "S68",
+    "S80"
+   ],
+   "tr": {
+    "title": "Geleneksel kulaklı pulluk sisteminde aşırı yakıt ve enerji sarfiyatı",
+    "statement": "Kulaklı pullukla toprak işleme aşırı yüksek yakıt ve özgül enerji tüketmektedir. Silajlık mısırda en yüksek özgül enerji geleneksel sırta ekimde 0.382 MJ kg-1 ölçülmüş; bir başka çalışmada geleneksel pulluklu sistem prototip kombine sisteme göre 2.51 kat daha fazla yakıt tüketmiş ve çıkış oranı %31.43'te kalmıştır. Karşılaştırmalı denemelerde kulaklı pulluk 14.58 L/h yakıt tüketirken paraplough 5.849 L/h tüketmiş, koruyucu sisteme geçişin yakıtı %39 azaltabileceği bildirilmiştir.",
+    "shortfall": "Toprağı devirerek işleyen kulaklı pullukların yüksek çeki direnci oluşturması ve tohum yatağı için ikincil/üçüncül alet geçişlerini zorunlu kılması nedeniyle toplam işlem enerjisi ve yakıt tüketimi çok yüksektir.",
+    "better_versions": "Paraplough (özellikle kanatsız modeller), tohum yatağı hazırlayan kombine ekim sistemleri ve malçlı gevşetme aletleri.",
+    "why_not_adopted": "Geleneksel sürüm alışkanlıkları, kombine yeni makinelerin ilk yatırım maliyetleri ve yabancı ot/anız yönetimindeki operasyonel zorluklar.",
+    "requirement": "Geleneksel kulaklı pulluğun saatlik yakıt tüketimini (ör. 14.58 L/h düzeyinden) ve çeki yükünü düşürecek veya tek geçişte tohum yatağını hazırlayabilecek enerji etkin işleme mekanizması."
+   },
+   "en": {
+    "title": "Excessive fuel and specific energy consumption of conventional mouldboard ploughing systems",
+    "statement": "Tillage with mouldboard ploughs demands extreme fuel and energy inputs; silage maize showed the highest specific energy in conventional ridging at 0.382 MJ kg-1, while conventional plough systems consumed 2.51 times more fuel than a combined prototype with only 31.43% seedling emergence. Field tests recorded 14.58 L/h fuel consumption for mouldboard ploughs versus 5.849 L/h for wingedless paraploughs, with reduced tillage cutting fuel by 39%.",
+    "shortfall": "Mouldboard ploughs create massive draft resistance by completely inverting soil profiles and require multiple secondary passes to prepare seedbeds, driving up fuel use.",
+    "better_versions": "Wingless paraploughs, combined seedbed preparation seeders, and mulch/loosening conservation equipment.",
+    "why_not_adopted": "Persistence of traditional deep inversion practices, high capital cost of combined machines, and residue management concerns.",
+    "requirement": "Energy-efficient tillage action capable of drastically lowering draft force and hourly fuel consumption (below conventional 14.58 L/h levels) or completing bed preparation in fewer passes."
+   },
+   "strength": "medium",
+   "id": "m01-N2"
+  },
+  {
+   "type": "inadequate",
+   "driver": "soil",
+   "crops": [
+    "mısır"
+   ],
+   "region": [
+    "TR",
+    "global",
+    "EU"
+   ],
+   "sources": [
+    "S50",
+    "S53",
+    "S64"
+   ],
+   "tr": {
+    "title": "Sürekli pullukla işleme sonucu oluşan pulluk tabanı (hardpan) ve alt toprak sıkışması",
+    "statement": "Kulaklı pullukların sürekli aynı derinlikte çalışması sonucu tabanda geçirimsiz pulluk tabanı (piso de arado) oluşmakta; Çanakkale'de yapılan incelemede parsel toprak hacim ağırlığında %12 artış görülmüş, Meksika Chiapas'ta incelenen arazilerin %94.6'sında pulluk tabanı sıkışması belirlenmiş ve bu durum kuraklık dönemlerinde kök gelişimini ve verimi sınırlandırmaktadır.",
+    "shortfall": "Geleneksel kulaklı pulluklar çalışma derinliği altındaki tabana bası uygulayarak sert geçirimsiz katman oluşturmakta, alt toprak sıkışmasını kırmayı tek başına başaramamaktadır.",
+    "better_versions": "Pulluk şasisine entegre edilen ağır hizmet tipi yırtıcı bacaklar (düz keski uçlu veya çift yürekli keski uçlu riper/subsoiler ayakları)",
+    "why_not_adopted": "Eklenen ayakların çeki direncini ve yakıt sarfiyatını belirgin şekilde artırması, şasi ağırlığı ve tasarım karmaşıklığı.",
+    "requirement": "İşleme tabanını sıkıştırmayan veya pulluk sürümüyle eşzamanlı olarak alt katmandaki pulluk tabanını traktör çeki direncini aşırı artırmadan parçalayan gövde yapısı."
+   },
+   "en": {
+    "title": "Subsoil compaction and plough pan formation resulting from repeated ploughing",
+    "statement": "Repeated ploughing at uniform depths creates an impermeable plough pan (piso de arado); field evaluations showed a 12% increase in bulk density in Çanakkale and 94.6% subsoil compaction in Chiapas maize fields, restricting root development and crop yields during drought periods.",
+    "shortfall": "Conventional mouldboard ploughs exert downward pressure beneath their working depth, consolidating an impermeable hardpan layer without loosening the underlying subsoil.",
+    "better_versions": "Share ploughs modernized with an integrated subsoiling frame carrying heavy-duty tines (straight or two-heart chisel spikes)",
+    "why_not_adopted": "Added subsoiler tines increase overall draft force and fuel consumption, alongside adding structural weight and complexity.",
+    "requirement": "Plough body geometry that avoids downward soil compaction or destroys subsoil plough pan simultaneously without excessive draft resistance spikes."
+   },
+   "strength": "medium",
+   "id": "m01-N3"
+  },
+  {
+   "type": "better_exists",
+   "driver": "energy_cost",
+   "crops": [],
+   "region": [
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S79"
+   ],
+   "tr": {
+    "title": "Geleneksel çelik kulaklarda ıslak toprak yapışması ve yüksek sürtünme direnci",
+    "statement": "Standart Steel 60 çeliğinden üretilen pulluk kulak ve taban demirlerine ıslak toprağın yapışması, toprağın toprak üzerinde kaymasına yol açarak sürtünmeyi ve çeki direncini artırmaktadır.",
+    "shortfall": "Geleneksel çelik gövdelerin yüksek sürtünme katsayısı nemli/ağır topraklarda yüzey yapışmasını engelleyememekte, bu da traktörün çeki gücü ihtiyacını ve yakıt sarfiyatını yükseltmektedir.",
+    "better_versions": "Sürtünme katsayısı Steel 60 çeliğine göre 2.6 kat daha düşük olan ve ıslak toprağın yapışmasını önleyerek toprağın kulak üzerinde doğrudan akmasını sağlayan Tekrone kompozit kulak ve taban demirleri.",
+    "why_not_adopted": "Kompozit kulak parçalarının tarım makinesi yedek parça ve üretim standartlarında henüz çelik kadar yerleşik olmaması ve aşınma/maliyet algısı.",
+    "requirement": "Çeliğe kıyasla sürtünme katsayısını en az 2.6 kat azaltan ve ıslak toprakta yapışmayı engelleyen sürtünme yüzeyi kaplaması veya kompozit malzeme kullanımı."
+   },
+   "en": {
+    "title": "Wet soil adhesion and excessive friction resistance on standard steel mouldboards",
+    "statement": "Standard Steel 60 mouldboards and landsides suffer from severe wet soil adhesion, causing a draft-increasing 'soil moves over soil' dynamic rather than smooth soil flow.",
+    "shortfall": "High friction coefficients of conventional steel bodies cannot prevent wet soil sticking, escalating tractor draft requirements and fuel burn.",
+    "better_versions": "Plough mouldboards and landsides manufactured from Tekrone composite material, which possess a friction coefficient 2.6 times lower than Steel 60 and eliminate wet soil adhesion.",
+    "why_not_adopted": "Composite components are not yet standardized across mainstream farm implement manufacturing chains, along with farmer concerns over abrasive wear life and initial price.",
+    "requirement": "Plough body working surfaces with friction coefficients at least 2.6 times lower than standard steel to prevent wet soil adhesion and reduce draft resistance."
+   },
+   "strength": "weak",
+   "id": "m01-N4"
+  },
+  {
+   "type": "better_exists",
+   "driver": "energy_cost",
+   "crops": [],
+   "region": [
+    "EU"
+   ],
+   "sources": [
+    "S85"
+   ],
+   "tr": {
+    "title": "Değişen tarla ve toprak koşullarında sabit iş genişliği nedeniyle motor kapasitesinin verimsiz kullanımı",
+    "statement": "Farklı bünyeli topraklarda (kumlu, killi-tınlı, killi) sabit iş genişlikli standart pulluklarla çalışmak, traktör motor gücünün optimum kullanılmasını ve yakıt tüketiminin en aza indirilmesini zorlaştırmaktadır.",
+    "shortfall": "Geleneksel pullukların iş genişliğinin çalışma anındaki toprak direncine ve traktör kapasitesine göre dinamik olarak ayarlanamaması birim alandaki enerji ihtiyacını optimize etmeyi engellemektedir.",
+    "better_versions": "İş kalitesini bozmadan gövde iş genişliği 300 ile 500 mm aralığında değiştirilebilen ve genişlik arttıkça birim alandaki enerji gereksinimini düşüren değişken iş genişlikli pulluklar (JD-2800, Kverneland-CC, Raba-IH).",
+    "why_not_adopted": "Mekanik ve hidrolik ayar mekanizmalarının getirdiği ek maliyet, parça karmaşıklığı ve bakım zorlukları.",
+    "requirement": "Toprak yapısına göre gövde iş genişliğini (örneğin 300–500 mm aralığında) kolayca veya sürüş esnasında ayarlayarak motor verimini ve birim alan enerji tüketimini optimize eden konstrüksiyon."
+   },
+   "en": {
+    "title": "Suboptimal tractor capacity utilization under varying soils due to fixed working width",
+    "statement": "Operating fixed-width ploughs across diverse soil types (sandy, clay loam, clay) prevents optimal tractor engine capacity matching and fuel minimization under shifting field resistances.",
+    "shortfall": "Conventional fixed-body ploughs cannot adapt their working width to instantaneous soil resistance and available tractor power, preventing energy optimization per unit area.",
+    "better_versions": "Variable working width ploughs (e.g. JD-2800, Kverneland-CC, Raba-IH) permitting working width adjustment between 300 and 500 mm without sacrificing tillage quality.",
+    "why_not_adopted": "Higher purchase cost of dynamic adjustment linkages, mechanical complexity, and maintenance demands.",
+    "requirement": "Adjustable working width mechanisms (capable of operating within 300–500 mm per body) to adapt dynamically to soil conditions and maximize tractor engine efficiency."
+   },
+   "strength": "weak",
+   "id": "m01-N5"
+  },
+  {
+   "type": "inadequate",
+   "driver": "environment",
+   "crops": [],
+   "region": [
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S77"
+   ],
+   "tr": {
+    "title": "Eğimli arazilerde pullukla sürümün su infiltrasyonunu azaltması ve toprak erozyonunu artırması",
+    "statement": "Eğimli tarla arazilerinde geleneksel pullukla yapılan toprak işleme, koruyucu toprak işlemeye kıyasla suyun toprağa sızma (infiltrasyon) oranını düşürmekte, yüzey akışını ve toprak kaybı ile erozyon riskini belirgin biçimde artırmaktadır.",
+    "shortfall": "Pulluğun yüzeydeki bitki artıklarını tamamen gömerek toprağı çıplak bırakması ve doğal gözenek yapısını bozması yağış altında yüzey akışını ve toprak erodibilitesini hızlandırmaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Eğimli arazilerde yağış suyunun sızmasını engellemeyen ve yüzey akışı ile toprak kaybını hızlandırmayacak toprak işleme yapısı."
+   },
+   "en": {
+    "title": "Reduced water infiltration and accelerated soil erosion under mouldboard ploughing on sloping land",
+    "statement": "Conventional ploughing on sloping crop fields consistently yields lower water infiltration rates and significantly higher soil erodibility and runoff losses compared to conservation tillage.",
+    "shortfall": "By fully inverting residues and disrupting natural biopores, mouldboard ploughing leaves bare, loose surface soil vulnerable to surface sealing, accelerated runoff, and sediment loss.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Tillage characteristics that preserve water infiltration capacity and prevent elevated soil detachment and surface runoff on sloped terrains."
+   },
+   "strength": "weak",
+   "id": "m01-N6"
+  }
+ ],
+ "rejected": [],
+ "born_for": {
+  "tr": "",
+  "en": ""
+ },
+ "not_found": {
+  "tr": "Pullukların aşınma ömrü, otonom traktörlere entegrasyonu ve elektrikli tahrikli ekipman uyumluluğu hakkında pakette veri bulunmamaktadır.",
+  "en": "No specific data was provided in the packet regarding wear part lifespan, autonomous tractor integration, or electric powertrain compatibility."
+ },
+ "counts": {
+  "news": 48,
+  "paper": 42
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "linked": []
+}

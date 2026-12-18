@@ -1,0 +1,1019 @@
+{
+ "machine": "m11",
+ "group": "fertilising",
+ "tr": "gübre dağıtıcı",
+ "en": "fertiliser spreader",
+ "es": "abonadora",
+ "date": "2026-12-18",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un comercial se subió a una abonadora para colocar un cartel y sufrió un accidente: la empresa ha sido sancionada",
+   "text": "",
+   "outlet": "La Opinión de Zamora",
+   "date": "2026-05-27",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORHctZ25UdHhHWGRDZWRVNEtwNGI1eFBVZUJnclJEX2RhQTFxWXhBNDVsV1dMeXFpRTQ0eXpMWE9rYUFtVVk2Y1RqS2pMWEtwMjMweTJDYUdGdkZyNGhRWkI3el9wWUZOWjJKUzFBdnJVYmlRQnF1azRIR0N2SnBVOEloSGNlSTM5OXYxall0T0RVNEhrVHc2cWRGMmE1bnliajQ3emhkekF0WFJjV1HSAbMBQVVfeXFMTU5WTXBEU1U1RjR3SmRTd2NRREJrbjhqTlJjdHc4SVZNaXFhc3VCOWgyR1NpNks3NEFhMUJYQ2wzd2djdVgtb1pvRmVENi04OHVxV0xJZ1djV0laaFRPZ3JpQkZSRjlsRnAtUENPTnVWOEFSSUQ0bXFBY0NaSVdBcGdfdDRLNTlNazJiWE9JUVRBWnJDRktKVS1sWkJjemJSbXhfaFFGRzNWOWMzaTd1YWRNR3c?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La tecnología conquista el campo de Castilla y León y reduce costes a la mitad",
+   "text": "",
+   "outlet": "Castilla y León Televisión",
+   "date": "2026-11-17",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQ3l0Y1FUSmFQR2I2SXpLcFVQcGp4Umk4SGxubHRhQ1V0N0I5RVN1R0w0R1J0ZThHd0hmSUhfS2tydTB6dTFyX0lQVnJIcExDWVA1RWpjVzJaTE9WeloxWFhEcy15UEFBTXJyZjMydE9RamNZVUN3cjhXX3d0WTNuaF9DdTJIOUdYSlc4NndTR2pMYWFxV1FKakMtR1NDdVdkVXM5d3FUcklYQlZ0WVFWVXV4dzExLVpCSDlVMFRyTDZ6bXZWblVWaUhDT21oTW5nY1hUZWtMZTh0T3FUVlVFd1hvSjdxRjA?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Abonadoras y sulfatadoras Amazone: eficiencia en las aplicaciones con ahorro de costes",
+   "text": "",
+   "outlet": "Campo Galego",
+   "date": "2025-05-28",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWWkxZGdpQ1UwOXdOdXR1OVY0M092NWhsems0UUduczJNUUJ4ZGw0M1FIU0lJVnNVSkpQcGxCNWF0cWRWemFTLUJvazQ2cGtuZUdCS1VFbXMzN3hDbDRjN2haWkxUcWt2R0lOLXdEU2lqMm1udWUyQ3hKcXNqZ0ttVER2c3dZUGJuRlZjSkRHcENiVGpsMnRtVHRHYjBGNjItV0F1RVgxalZNOGUtUGNEblNGaw?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Abonadora arrastrada KUHN AXENT 90.1, preparada para los más exigentes",
+   "text": "",
+   "outlet": "Profesional AGRO",
+   "date": "2025-06-19",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZnU2U0M0ZGtpVkxoWkJfVTJ3M3MwY3pRMTNqYlp2UlJ0aGZKUkdnUlNRV0E3SHFEakN4UXZHQ3F2OFpfazFOUGtDRVAybUs0UnBzVjZRaURCWjhEUnRzc29QTzhKMFFxbVZuUkRBQ3pzOGFvQlZHXzN1MWJ1YnhVUkVjSWFXbUM3d3I1ejF0Y3N4T25HMzVoVUlXNE9TRnlTY3VfS25hWklTaXFYOVMyVQ?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La llegada de las lluvias da un impulso a una sementera «muy desigual»",
+   "text": "",
+   "outlet": "El Norte de Castilla",
+   "date": "2026-11-12",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORjFVX3pKZGVqQTBFaXpNai1iLURIeDZodGxvVVZsRTBtcm15R2NlaEVyUnhteTJkWDJxbjNiSnAwQUdOZjN1VHJxSWNFai1YSmoxZkJXazJvQURVRGs4UFI4Ulhsd09YMGtSRV9KUERNbHMzaXN4WGtsaW50anFpWHdFQjRHeGQ2RHljNjl3bklnSFpMS1ZuS09HWk1fVkNLSnhabm90MW01ZGNJdUHSAbMBQVVfeXFMT1VHU3NkODhHeDZsd3hZMXFycV82ZjVGR0Fia0lCV1VsWW1WNTB5YUhrS2lDMEl6SS14WVdjRmVsaTI4ZllrV1NONXFPdXpwN0tuTzNXdlhxRzFYZlFKR09sZFRqbVV3djNvbl9QTlFRa3lnb19iS0ZKQUx3WW9uMTNQMmdQYVJnb3ZDRVVNanZ1Vk5YTmY4dEI0QU04NkFONUJjdmlXSHdpclpxVXVFRGdTcm8?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "HORSCH comienza la producción en serie de la abonadora neumática Leeb Xeric 14 FS",
+   "text": "",
+   "outlet": "Profesional AGRO",
+   "date": "2025-08-06",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOXzdvSW5VRHhyZ2s4d1J3T1czZWNsczZIczVnV3puS2FXVHNVNlV4cklNWXVDYk9EbEtaZURNVTNvN0dlOWkyN0N4UHM0Ykl3OHgtbHpfRFdvRzdGRDVxeVFOb3NuQ0wxbkxVS1lqNDFpUGpaN1ZjLVZFbFMxeUN0V0d2bDhaM3cyWTFlbDZuNDFSOGxtZ0pvR0dSUjMzQl9hSk5Eb3ZaOFEzTHF4ZTRuRk5fMGRRdmhaNmhRR09EeHg?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Akron presentó la abonadora EE2018 con descarga por cadenas",
+   "text": "",
+   "outlet": "Maquinac",
+   "date": "2025-03-28",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV29JREg5QlZDUVFtSzVoVkVGVVYzNllKOTZ4dGUweFB6U015MVAwMEkwZFQ3WXF5RlFtZFIzN21wMjJzMFRpcUpIdmVoZ1MzeU5qV2lOVk95NUlVZDNKeWMtVkRGOXd5Sk4xVGZjWnB3akpUTjhScjdPYndKTmVUV2dQRklrcjd2RGVmWlM5LXcxN3c?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Maschio Gaspardo explica las características de la abonadora Primo EWH 432 en una jornada en Alfarrás",
+   "text": "",
+   "outlet": "Interempresas Media",
+   "date": "2024-04-24",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc0tOMzFFQkU3bkU2TTIxWW5BaXB4YW1Eek9ySDZVeURJODVoczFFbWYwLWRmZGxQYURsdjRuYXQtanQ0NDNMNjJZX0RRcnFReXdzcnN4NGxLR2FHTWMzRnMzLWdSYWlDWm1fNEEySXZ5Y3ktbGdKdUJ6dTB0c3o0azBGN1RUalRlMzFsamJTTjV3akNDVlFLVGY0ajFTQ3JXX0h4eloxcUR2Q3V2MG5lSGVzbkZQeUkwWlJQME5NYTRHcFExY2g2VUJpY1I?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Akron difunde las ventajas de la nueva abonadora a cadenas",
+   "text": "",
+   "outlet": "Maquinac",
+   "date": "2025-05-24",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOejFwekZscXdvVW5fd1FQUkZQWjdMVlNRWTlLSjQxNmI3cVBNQjlYNW9hVDNrcGFnOFNIbVdaQURqRTBHRWJSQ1pRS1kwc3B4c21RUzJTVHVlY3BkOTZudE1Bc2tPRWQ2SlBaRHZ5dWdxWW5hUlNZb2tUQmxSdk05SFdhYjlHQmJLaVZ5QThXSkdvZw?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "USDA Wants Farmers to Help With Fertilizer Probe as Prices Soar",
+   "text": "",
+   "outlet": "Bloomberg.com",
+   "date": "2026-04-14",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWVdsdGhwSVR6NzN0N2lpOGJYa0tIM1FJejdrTFhPS2FfakpkMW9hblB6cm5MVTI3YkdGdDlvWTRsZ2haMEVZSjlfMWtNRGJ0RTZxRjV1NERvVVY4d1JFNUxReTZUUGlrSzI3Y3hqaDMwV0sxbDhBdmxkNWhaUHpCRTNQaXJwVEdaYWVxY21VU1I2QUs5ZEVuV24xWDNuUV9oRXNmQ3BhYWZ6eUQ5cFQ4eEkwWl8?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Kverneland claims greater spreading performance with new spreader",
+   "text": "",
+   "outlet": "Agriland",
+   "date": "2026-06-09",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd1R2eS04dExSQXNEdkgzU0pUR2VVOHJ2T19GazJrTmZtakt6Z3NpU041NG02UEpQT0ZUa3czMFloUUdjZGt2Y3RRZ2huWGoyT2FnYjFOR2RMYkJxYU5CRHlEQzFWZy1WQlhucmR2SFBfaVQwQnBaU2hsYmQ0UGhBUzBBNDFSNGk4X2w2bnh0dGR2cnpMdG9UWGRxZVVVY1Y0cG93VDZB?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Make Every Pound of Fertilizer Work Harder",
+   "text": "",
+   "outlet": "AgWeb",
+   "date": "2026-10-29",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM0Q0YjMwY2ZxOXQyZHNsekxaLTJOb0VGQUk1dWtEZDlkWjV6OFQwR0dVTE1DNDEyb2R1b0RBUVZ3dk00VFA0dnBFMXB3dlFqYXRLVjJZYXYwb24wU3pOMHF3eml4S1BweVhUejVUOXFqc28walgwVFlSZDJGQ3dPdlh2TUtFMVNMUC0zcnpnakhPdw?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Meadow Grove resident injured in crash involving SUV and fertilizer spreader",
+   "text": "",
+   "outlet": "The Norfolk Daily News",
+   "date": "2026-07-06",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORDg0T1BTRnBXVTUwekYxUzBmV1FNX28zczdUS09sbmhuZ2FaOXRVdXd4Ui14UFp2VnJPZjRWYjRUZTZXR1ZsS21TVHA0NWZnalNUT244ZVJUM0duWkJxOHFqU09YLTJSdWp6SG4yZE9GT1VBSzdIdlJ0VTRsd0M1TUswRU5uMHVCN0lIWFNOQzdscWlZTDFDMEJFUGo5eUhLUDF0YVlIbGtsTHlIaWRtTzBBSUVyTHpQOElTM2k5dUNWZkUwLVdQeVZTZHlQNXppTEEtV1JFczVQelgyRlRhR3NjX0VrLUxZQXIwV2MwYzV4dw?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Farm prices hit 2-year high on Hormuz closure, drought",
+   "text": "",
+   "outlet": "Farm Progress",
+   "date": "2026-04-29",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcmNBZDd5cUNPTkhIeEhZQWd5THpBSEJuWFEzWG40eDF6NkxGSjBnOE5UcnI5OGpZc2RYVVZFeG5LRE5fcDl2VWcxNDBkek9qZllBV0pUYmJKN0pvZF9EeGktcTI3SjNuRWVqSVYyQ1NmOWFNY0hvWVZ1WWlUbzlkeFRsSkkySHZQVDEyeFJ4amtaTU9oTHRDS3M4SQ?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "KUHN Advance.1 Series Precision Fertilizer Spreader",
+   "text": "",
+   "outlet": "No-Till Farmer",
+   "date": "2026-05-02",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPazRRR3YwN3FLbkhnZWVzXzRTOTRZcEg0enVIT2YwSnNVT200VnhiSl9WOEpJLVdSWjNCRGVJVGtPX21weGJ3MHk1dVAzNnlPUWU0TDJ4cTVvbUdUcGcwdkptc0QwVHU0VGpvQnd3QnFWSE1SQldvYktXa1p0VE5kaF9ONWFwY2dRTlZHY1BseU00QjdITW5QbEpHQQ?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Using a Fertilizer Spreader for Ice Melt Could Ruin It. These Salt Spreaders Are More Durable.",
+   "text": "",
+   "outlet": "AOL.ca",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVHRWT1lZWjQ4UGZ6bXc2eUhYQk9ESkJzWUFpSExUS3k1NkptdFBiT0huUE9yX00taW9pQThCcW85M3VlcERXUEpVRjRwRWpCZVlSLVFuZnVlRWZ5QmFTVlVFc3JzYVFrY1kwMHBZaEtVM21MR19rSlpHSThIUHh1ZDdmTQ?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Kuhn launches new Axis 25 fertiliser spreader range",
+   "text": "",
+   "outlet": "Farmers Guide",
+   "date": "2026-10-26",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0EwWXk0akpReVdrQXJPRXpIMC1rUVJqQnZmSEg4Z2tEeHBkd2VsTGdDdnVudXNxRnFIekZJMEU0dHQybFh3NUh3MDVkQTZlU0lrelh0ek9qZGsyblJlcWxNS1dfZHdyQ1RiUXdUM3pmVnZyN3VhX1pCdXhrNVpTcTdUTENEZkFCNlA3T3hvLVNqOVBuTEJmYQ?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Person seriously injured after van and fertiliser spreader crash on highway",
+   "text": "",
+   "outlet": "Stuff",
+   "date": "2026-04-07",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVzVEcHlSbkplX3U0c1FRbk1XSGdfUUZaRjBBSF9ScXBoaF94bUdTUkhkblJBaHpHZ2Fubi1vM25kdFp6WEo4T2Nob2M4eU1QQTVuUlFhNFNJemlWM1RqcFFWSGczcGJTTmpScGxwdnFjeVA3Y3dLelpZbzEyZUhDQ01fMU1DOVpTajE5YjVId01CQmtRZld0bHJMUTBYTUw5UUtST0RFeU9sWmVrdnZpay1tRnc?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Diesel price surge amid Iran conflict squeezes farmers' margins",
+   "text": "",
+   "outlet": "Farm Progress",
+   "date": "2026-06-03",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRl92ODM2MjR1T2xmMUFJc0VESXhoTkFaNnc4cjBPNlI5OFp6b1N3dTZSTVBQTzlSUVJubVFIeVlDU2kxeWhJbURVdnZwNUY3YXNoZmt4SkZXcXR3TjdzRXd4dU9JalFzMWI0VUxERG5xRjZPalNxalFkbGxuTlRjUEJNUTRHcG82WXU0MzJYWmx5Qm9MYUVOejhJUmYyZk1oZXM5WA?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "High-capacity fertiliser spreader yields rewards for Lancashire potato grower | Farm News",
+   "text": "",
+   "outlet": "Farmers Guardian",
+   "date": "2025-04-15",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX29lMzU1aDljTmtoMTVnS1lIbnBfb2VTNmhzYVI1dUNxaGZpU2JkTzRXYkdrTUdERnFzcG5Ub3l0ZXJ2aXdvRmNRa0N1N054blFlVXk3Zl9fTnJyOVpRcVc0bi03ZjFVNDlSTlpHbTZVVWg4b0F6UzVqMGhfcEJNUWR6Vmg3TXppZS15WVBxbnFkbHMzc3Fkam1vbFNJeXVEOEpfZ09oSXJXVkI2M0FlY2xxZ3hFTVk?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Boom spreader improves application windows and accuracy",
+   "text": "",
+   "outlet": "Farmers Weekly",
+   "date": "2025-05-09",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbDdEN0tZLTc4Z1lsVWt4OWZjbnhEbWhJYVJIN3h5SDB4RF9hMDE1VV9lRVdJM19Hc2poMW41c2JCVGFVMUQyQ0o0aktXcW9fZ3FRbTd5RkJ6amQ3S1d5YnVlTU1ERjREOXhneklaa1k2ajBXc3RmMGRKb2FIN3h3bGxKNHRqUHViX2pWQ2dIQWhreFRUZ1JsNjc3aWNOVEQ3SzVhYThQNklpaDk4ZFlGWF95Ql9xNHZRRUlxV3psV0wzYnM5NVBWN29EMnZRZw?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Amazone ZA-TS spreader: complete, accurate, and pricey",
+   "text": "",
+   "outlet": "Future Farming",
+   "date": "2025-04-11",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcWtIeEpYcnh5WEVHOU5uNExKQnY0VmlnRlAyZFlTam9ST2Z6TmdjcndZaDk2ZmJIdW9JNS1raDlxUmpWaVhjazBPNVUzejhQT0dvemh2emdxdGE5QWVVVGZBQWEwRmVMXzAxaTl0dGxtZGYtWGJidWNFRkZCN3VqX1BaVlVDWjY3V0hRT2ZmRXk5Sm1rbTVwOFhvanc2dw?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Valtra introduces smart top link for fertiliser spreader self-levelling",
+   "text": "",
+   "outlet": "Farmers Guardian",
+   "date": "2024-07-02",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUmJEN1FPaVdPTFlZNV9OTThENE1xOG9GclFieEhLOWMyb2tVakhZZEVyX0RrUzhkNEozMDBnc3AyVmhaRDd5VnotaUFQVEFtQXFXVzhqb043N1BKcFM3enJCeHpEWllNcmlVTUxwWnBLS2pyZnRYRUVqV09ad1BBaHZRMExrYTJIQzBkc09Jdk0xQXlyX241RXhiRVdqaU80YTVNck9sSFpJMDFkLXNvRQ?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Getting the calibration of your fertiliser spreader right",
+   "text": "",
+   "outlet": "Agriland",
+   "date": "2025-02-06",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYjRGNWI5LTNvMnZNcHJSYnpCX3JjYS1yamg1ZVE0QkF0VFV6enZKbGVZcmlpdGlWNVhXZVpIT3NqMHFiaFVzVWhIenJ2QnE1NHZZcVpXVzktYW9XR2lMRkpaNVNOVlJqOFZmVVVWcXVfSEwtSThnWF9UdFdfRWhKR0d1VlJIaWNYOVpMY1BlcERXb1BZd256Z3FkU2c?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "New Amazone fertiliser spreader adjusts itself",
+   "text": "",
+   "outlet": "Future Farming",
+   "date": "2025-09-08",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGlHU25vTnF5czNmZVNoZ3JSXzVuelFQY2lUVllySlp4SlNXV1BUU1ZXYk8wNHRXUXBINnA4d2t6MFY0SHZjVXR5U0ExRFZqRVFYYkFVM1JXeDUzWjVTWUplVkZXd2RqRW11aDQzNXJyVXBzNWtkMTduWklfc2dHc2V5bjllYmpCRG9OZkM5RWg4MmFfMmxtY2E4ZmF4bGZYd3FrZEpBRQ?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "What Tariff Announcements Mean for Farmers and Fertilizer Costs",
+   "text": "",
+   "outlet": "AgWeb",
+   "date": "2025-12-23",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbmNKczltYkhGck90LUNvcFVmZnkyRk5xak0tYmlzWi0wd0RURmxRaU5ETXpCdmQ2Znd1VDhfZnZXM2gwcnFocUFOZndXQ0RicFFsTUdwXzZuMmU2bmxiOHc1bVN1eGx2WkRfSUVkU1BNdzZmdU5CaUo1UEVJWE5GcTMxbi1jdUZ2eHBoNzExSFVIWWxkWHZ4SS1PRQ?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "JPMorgan Sees Crop Prices Rising in 2027 on Weather, War Risks",
+   "text": "",
+   "outlet": "Bloomberg",
+   "date": "2026-12-02",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMEVIOS1fb2tfcDRsT0RMaFdSMllTa2RkSjJIN05wN0puZ2wwRkdpR2txc0UyazBEb1FfS0tfOUpUMXNSdGozSWtZd2Y1dUlNQTBzRjV3UEFfT2xWTV9Ub2tIY3paQVVNQ2wxM0tOZXdLTnJXcG4zNGZaRWdWN2daZnBNeXlRNktzZEZTdE4tUTBwLXp0bkk0TWtGYi1zWnlzWWJYaTVob25sdmdYdm5fTEVB?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Diesel Falls Below $6 a Gallon, Easing Inflationary Pressure",
+   "text": "",
+   "outlet": "Bloomberg",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTXVZTFNXYWhOWE1yWF9QVjBNMUlCU3ZTNTVqUjUzaXNYTVh2TnFrQUN2MXk1UHZReDFTa3lfSTlseXJNNTNfV2NCSjlRVXpKTDY5NDFXZjhvbTB0OHBtajhQSDdhY3dSSW1kdzJvcG85ZTdUWFhQRDU2c0IyLVQ3NmtFMUFONVRVanF1dTVJWmJIb3dlaUY2dm4zSkd1NDVCaGxnaUNBM1k1dUlLVUdYR2NEQQ?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Smart pneumatic spreader with automation for more precise fertilizer application",
+   "text": "",
+   "outlet": "Future Farming",
+   "date": "2025-08-20",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOXdBWEkwRFFDR3ZBSlQyY0NQXzc5UGJRaEQxdTVGZUw2LUJsOWxyemFJOTZidWhqXzNkd0F2T0U5WWtGRzI4YWtfOFptQ2VsVnp4TWdLRjRTbU82TjQ2WTkzYThRUWVEWjk4NmpBUEkxYkdCRThJNjYzc0h2R09ZTEppc3c5QkN0eGRIaEtuVlBxdjg4UktPcXdyZGlGMmlTQ1lMTy1IUFpXV3o0a2tYZE5xOWNmZVpVcnlrWTZrWG16S0FK?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Protecting farm fertiliser nitrogen for farm productivity",
+   "text": "",
+   "outlet": "Teagasc | Agriculture and Food Development Authority",
+   "date": "2025-06-05",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUE55djU4aThKU2lXRTl5ODQ2THBnVGVub3JTcmlkeHktODdFZk9CYjFPWlhZX1FvZEtWZ3ItRGg0dFhab2xOc2tTb0w0X29XeUFXOFJYb193UzJwcFZGekNrWEE4SFU1NV9XZU56NV84X1hsM2c4VEY4aEtpNS1pUkFMU21ELTVVZVhwcHBCSkctQUhLTG5PNUJka0w?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "War with Iran disrupts fertilizer exports as U.S. farmers prepare for planting season",
+   "text": "",
+   "outlet": "NPR",
+   "date": "2026-03-26",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORngzMmoxRy1tXzJrRU9kcjRZVnZ4cmFLSTQ1alF2U01rQUlLVnQxcGF6WllFOUFEMHFTdWpLb05mRzEwWHhXcmQtOU9qanl1RUsxRkNMbWxtZjhEeGJhY3N6NWJHTzRVZEtMNVpBMGNqVjJ5aV9KaWZrcW9Pd1RWR2wxVElQM1lOMEZFb09kb04yUWNEcmN1azUzUGZFeE1RTjdrZVg1NUVTVjBL?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Cork agricultural contractor firm fined €65k after farmer had hand amputated",
+   "text": "",
+   "outlet": "echo live",
+   "date": "2024-04-26",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wZmNIbnJQQ2RvUzFvV3RweWZ2TmVFUWFPVE96cXFFWndmQW9rel9ybFhvdUU1UmJOUnJmNTVyeHNqVDcycEVfVzlNZW9fb0dCZFdzWHM3Qm1POUVKNEtfbA?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "TAMS III grant aid for greater GPS accuracy",
+   "text": "",
+   "outlet": "Irish Farmers Journal",
+   "date": "2025-02-05",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ0JFNlRTVmxmVWdUTExhOGpxamNEQlRadmdXLUl6QllxNW03X241a21KYUFsN29pTWVhclFWZng1ZTdhU091WG12NmlzZ3ZLQ2RmdHFkdjZyRXNTbkd5T20tbUV2M01haFU2U1FvUFhnNnpZcVdzUWhUMnVlZ2JLem1qajNVTFFPYzVnakVPc3VhbjkxTVo1R1B6THRiWThZY3J1allQcnQ?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Missouri Files Antitrust Suit Against Top Fertilizer Makers",
+   "text": "",
+   "outlet": "Bloomberg",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWG9aaDE2d3hHTkhmSTZ6YzVoUzVsdUVKWkVLRU9pdGd0VWhRNU9UTW4tclRnU3NMa05iV2FzUDFONzRMQk9hQ01ZMXhwTVc2YS05cXlBWDRXT1B6TmVfWkJfOUNhX0drc3M3ajY4MWlRVlo1clA4ekl1TTNtdnpuMmdiaHB2VVBHX0E3cWwyLVpKR3BNRXhZN2tsUjVlOHN4Tkt1aXBzZUZwQ01adlVNY3ZDamlOd0paaDJwY2hHUQ?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Farmers should 'mentally' prepare for high fertilizer prices to last into spring 2027, economist says",
+   "text": "",
+   "outlet": "Agweek",
+   "date": "2026-05-27",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOakVqcU1Xc1dtOTBYSlcwSy1KeWxwbUdiNXJDbGxXVklHTXNreDBRRTgxYWtOU2xoUVBjYnJ4cEtIYWhwSGtBNkVMd2w0NW9CaFNKR2hGaGRaN1YtcTFXdGV0ZTZOOFI2Q0d6OWR5UkotemdNRnE4SUZ4bTVCRzJTVUtaTjItS2kyNlFwemp5b2N2MWEybW04czhHWjFZcWdIcFg0S2pZRXpNU2ZULUE3NnFCWjhTVjJmaEh2LVY4OERZbm1kdWcwX0ZnSWUtQm1DeVlHTQ?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Australian firm plans $3b fertiliser plant in Southland",
+   "text": "",
+   "outlet": "The Press",
+   "date": "2026-04-21",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTU5EcW4yYXN4eGxGOHZzR25aTGdEX1BYYXV5VDZ4X25lNmJheGJQNWdYZ1lyeWxZLUtyYjN2ajNyREZiQ3RRRHRJaDRXMTFTUWQ1V2k2R1VnYjcweUxLdkZDOXdXelhvYnM5VDQ0djU2ZWpmTW9EaTBNeHNwclg5VXRsNWtBcEZ4OVhBaTN3QWc5MGlMdXlZZzNtNFA?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Krishi Mela 2024 to empower farmers with climate-resilient crops, cutting-edge tech in Bengaluru",
+   "text": "",
+   "outlet": "Deccan Herald",
+   "date": "2024-11-13",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRTJMUU9jUDFIc19fQ2tVX2Jhb0dUZThoMG5MeEJxdm5FVDFXOXBDaF96ZVNPUDZHdlAydFNtd0l4SFBGeUZudF9kenNVV0JuVHNjS2JWVi1VNzVtNkFKM1VmcnJKU0hBcFowYkNuRkpFcW9oWnZ5RnZ5X2dEMlpBVVdiSU1IRkM0bVJvQWpZTml1UDVHdlE4ZHRSc09GUndkb3NHcmNUWGZ6d21XYXFBZ3NLVEFZM0tncFotdG1WSk80eEpHVUx3Wkh2TWVjZHlxc09xOHhMMmtGWUN1cWc?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Carrying Place bridge closed after tractor mishap",
+   "text": "",
+   "outlet": "The Picton Gazette",
+   "date": "2024-01-17",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT1dnRjQycWJBMGNJUl95blVLXzVJZUxqb3RBcjE5UzJJcmVrQWpPajZJMFJ0V1pQUmhGcHBETkdPOURRUndsSkxBQXVJeHhWVkkzQ3lHZzRhYlpTZE9wb2J2aE1aVjNNRzVOYXgyb2JXWldiR2dOa3VoRXFqT2dZQVBwRklaQQ?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Gübre serpme makinesi imalatında zaman ve enerji analizi",
+   "text": "",
+   "outlet": "",
+   "date": "2019",
+   "url": "https://openalex.org/W3039215804",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S39"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Efecto de Cuatro Purines de Origen Botánico, en la Descomposición de Abonadoras Orgánicas Mediante Sistema de Aboneras Mejoradas",
+   "text": "La elaboracion de abonos organicos ocupa un lugar muy importante en la agricultura, ya que contribuye al mejoramiento de las estructuras y fertilizacion del suelo a traves de la incorporacion de nutrimentos, microorganismos, y tambien a la regulacion del pH del suelo. Con la utilizacion de los abonos organicos los agricultores puede reducir el uso de insumos externos y aumentar la eficiencia de los recursos de la comunidad, protegiendo al mismo tiempo la salud humana y el ambiente. El objetivo de esta investigacion fue evaluar el efecto de cuatro purines de origen botanico, en la descomposicion de abonaduras organicas mediante sistema de aboneras mejoradas, adicionalmente se realizo un analisis economico. El trabajo se realizo en los terrenos de la granja experimental de la Facultad de Ciencias Agropecuarias de la Universidad Tecnica de Babahoyo, ubicada en Km. 7.5 de la via Babahoyo-Mon",
+   "outlet": "",
+   "date": "2017",
+   "url": "https://openalex.org/W2308806488",
+   "countries": [
+    "EC"
+   ],
+   "via": "OpenAlex",
+   "id": "S40"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "A (in)validade técnico-jurídica de normas de processo judicial editadas por tribunais em seus regimentos internos e sua validação social, na ordem de 1988, a partir do modelo estabelecido no STF",
+   "text": "Na ordem jurídica do Brasil inaugurada desde o advento da Constituição da República Federativa do Brasil de 1988, o Poder Judiciário, por meio de seus tribunais representativos, assim como o Poder Legislativo, por meio do Congresso Nacional (Câmara dos Deputados e Senado), pode criar normas de direito processual judicial. Porém, essa legiferação judiciária, como pode ser pressuposto, não é indiscriminada e irrestrita — exatamente para que não exsurjam conflitos entre aquilo que pode ser criado em uma e em outra função estatal. Há, em outras linhas, e em suma, possibilidades ou limites de legiferação para o Legislativo e para o Judiciário. O Poder Judiciário, diferentemente do Poder Legislativo, é uno e indivisível — não havendo, em razão disso, entes federados com diferentes poderes judiciários. A unidade e a indivisibilidade do Poder Judiciário fazem com que todos os tribunais, em maior",
+   "outlet": "CEUB (University Center of Brasília)",
+   "date": "2026",
+   "url": "https://openalex.org/W7221265074",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S41"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Study on Fertilizer Spreading Performance of a Sieve Bucket-Type Fertilizer Spreader for Orchards",
+   "text": "Orchard fertilization, as a key link in fruit tree planting, plays an important role in improving the cultivation quality, fruit yield, and fruit quality of trees. At present, manual and mechanical furrowing (hole) fertilization methods are dominant for orchard fertilization, leading to high labor intensity of fruit farmers, low production efficiency, and poor fertilization quality. Meanwhile, these methods fail to solve the quality problem of orchard fertilization due to root burning induced by non-uniform drill seeding and spreading. In this study, a sieve bucket-type fertilizer spreader was proposed, the influencing factors of the key mechanisms in this sieve bucket-type fertilizer spreader were analyzed, and the prototype was built. The correlation models of the coefficient of variation (CV) of fertilizer spreading with influencing factors, such as the shape and quantity of sieve por",
+   "outlet": "Journal of Engineering Science and Technology Review",
+   "date": "2023",
+   "url": "https://doi.org/10.25103/jestr.163.20",
+   "countries": [
+    "CN",
+    "NO"
+   ],
+   "via": "OpenAlex",
+   "id": "S42"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and manufacturing of fertilizer spreader machine",
+   "text": "",
+   "outlet": "Materials Today: Proceedings",
+   "date": "2023",
+   "url": "https://doi.org/10.1016/j.matpr.2023.05.506",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S43"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Semi Automatic Urea Fertilizer Spreader",
+   "text": "India is agriculture-based country. This project is based on automatic fertilization process. Our aim was to improve the performance of fertilizer distribution in sustainable fertilizer spreader. The project design divided into three stages. First stage consist hopper. Middle stage consist impeller. Last stage consist motor. The whole design is supported by frame. For small-scale uses, it not possible to use costly tractor mounted spreaders. This project solves the problem of manually spreading of fertilizer. It also reduces waste of fertilizer due to overlapping.",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2026",
+   "url": "https://doi.org/10.5281/zenodo.22658387",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S44"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and Fabrication of Self-Propelled Fertilizer Spreader",
+   "text": "In the Agriculture Sector, Precision farming techniques are undergoing a revolutionary change with the goal of maximizing resource efficiency and reducing environmental impact. This Research Paper examines about the viability and advantages of incorporating battery-operated systems into fertilizer spreaders for the further development of effective and sustainable farming methods. The study begins by reviewing the current state of fertilizer spreading technologies, emphasizing the importance of precision and uniformity in nutrient application. It then introduces the concept of battery-operated fertilizer spreaders as a potential solution to address the limitations of traditional, fossil fuel-dependent counter parts. Field tests are used in the study technique to compare traditional models versus battery-operated fertilizer spreaders in a range of crop and soil situations. Carefully examin",
+   "outlet": "IEEE International Conference on Intelligent Techniques in Control, Optimization and Signal Processing (INCOS)",
+   "date": "2024",
+   "url": "https://doi.org/10.1109/incos59338.2024.10527623",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Solid Fertilizer Spreading Machine: A Review",
+   "text": "In India most of the people are farmer. They are doing not use any machine for spreading fertilizers in farm. They speared the fertilizer by hands. Due to this the farmer requires the extra efforts to fertilizer spreading. To reduce this effort, we produce the solid fertilizer spreading machine. The objective of this invention is to provide a simple and inexpensive fertilizer spreader, in a form of a ‘walk-behind’ device which may be easily and quickly pushed by the farmers for spreading solid fertilizers like urea. Solid fertilizer spreading machine is one of the simplest machine which spreads the fertilizer in required quantity. The traditional type of fertilizer spreading which causes improper spreading of the fertilizer. So we are made the fertilizer spreading machine which eliminates this drawback. The main peculiarity of machine is its automatic working, reduced man power, required",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2020",
+   "url": "https://doi.org/10.5281/zenodo.3782358",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Applicability of the dynamic chamber-capture system (DCS) for estimating the flux of ammonia emission during liquid fertilizer spreading",
+   "text": "",
+   "outlet": "Atmospheric Pollution Research",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.apr.2020.01.001",
+   "countries": [
+    "KR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mechanisation of organic fertiliser spreading, choice of fertiliser and crop residue management as solutions for maize environmental impact mitigation",
+   "text": "",
+   "outlet": "European Journal of Agronomy",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.eja.2016.05.015",
+   "countries": [
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and Manufacturing of Solar Operated Fertilizer Spreader",
+   "text": "India is agricultural based country. Our economy is also depending on agricultural related product. In the recent days, it has been found that farmers are unable to grain more crop production by use of conventional agricultural methods. The objective of this invention is to provide a simple and inexpensive fertilizer spreader, in a form of a ‘walk-behind’ device which may be easily and quickly pushed by the farmers for spreading solid fertilizers like urea. This is a type of spreader which can be operated manually for spreading granular materials in farms especially for solid fertilizers like urea. It will save time of fertilization and labor cost. A method is generated to spread the fertilizer over a fallow land by dropping the fertilizer over the impeller disc which spread fertilizer with centrifugal force. The project design divided into three level, top level, middle level and bottom",
+   "outlet": "Journal of Emerging Technologies and Innovative Research",
+   "date": "2021",
+   "url": "https://openalex.org/W3203004483",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Structure optimization design of traction fertilizer spreader",
+   "text": "In order to solve the problem of self weight, the lightweight design of the frame of the tractor manure spreader is carried out. Firstly, the SolidWorks software is used to create a model of the frame, and the three-dimensional model of the frame is loaded in ANSYS software. On this basis, the stiffness and strength of the frame of the tractor manure spreader under full load condition are analyzed through statics, and the weak and redundant parts of the structure are obtained, Thus, the frame structure of the tractor manure spreader is optimized. On the principle of meeting the original function, the total mass of the optimized frame is reduced by 12.743%. Then the modal analysis of the optimized frame is carried out, and the optimal design result is ideal. Structural lightweight design is of great significance to the structural improvement of the frame of the tractor manure spreader.",
+   "outlet": "International Conference on Intelligent Equipment and Special Robots (ICIESR)",
+   "date": "2021",
+   "url": "https://doi.org/10.1117/12.2625292",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Effects of PTO Options on Operational Characteristics of Disc Fertilizer Spreader",
+   "text": "The objective of this research was to determine the effects of different tractor power take-off (PTO) options on working characteristics of single disc fertilizer spreader. The experiments were carried out for three PTO options, three gears and disc fertilizer spreader's three orifice position. In the study, the fertilizer spread patterns and evaluation parameters (fuel consumption, work width, effective field capacity and application rate) were determined. The experiments were conducted according to factorial experimental designs with 3 replications and examined effects of factors and their interactions on measurement parameters. In conclusion, the 540E PTO option provided the definite advantages in terms of fuel consumptions compared to the other PTO options. However, it was determined that 750 PTO option has some advantages on machine's work width and effective field capacity. In all ",
+   "outlet": "Çanakkale Onsekiz Mart University AVESIS",
+   "date": "2018",
+   "url": "https://openalex.org/W7132188500",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Inspection of solid fertilizer spreaders in south-central region of Paraná",
+   "text": "ABSTRACT Rotary spreaders, are indispensable in modern agriculture due to several functions that can perform. But regulation and maintenance of such equipment most often is unsatisfactory, causing losses through lost productivity due to overlapping of past problems caused by fertilizer deficit. Based on these assumptions, the aim of the present work inspect and raise critical points of the distributors of fertilizers to haul in the South Central region of Paraná state. A checklist has been developed, in which through field visits, were inspected. The machines had various problems of maintenance and regulation, especially regulation of the angle of the vanes in 59% of inspections. All inspected spreaders are deprecated, because they presented the coefficient of variation above 20%. The fertilizer spreaders inspection program is of great value and should be mandatory in the states of incre",
+   "outlet": "Figshare",
+   "date": "2022",
+   "url": "https://doi.org/10.6084/m9.figshare.19929081",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Patent Analysis of Design Solutions for Mineral Fertilizer Spreading Devices",
+   "text": "This article provides information on patents related to mineral fertilizers used in agriculture and mineral fertilizer spreading devices that ensure their uniform distribution across the field. It is emphasized that the application of mineral fertilizers and their mixtures in accordance with agrotechnical requirements is one of the important issues that still requires further improvement. The reasons for reducing fertilizer losses during application through uniform distribution across the field are presented.",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2026",
+   "url": "https://doi.org/10.5281/zenodo.24627834",
+   "countries": [
+    "UZ"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Performance Analysis and Optimization of Centrifugal Variable-Rate Fertilizer Spreaders",
+   "text": "",
+   "outlet": "Smart agriculture",
+   "date": "2026",
+   "url": "https://doi.org/10.1007/978-981-95-4330-4_5",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "WORKING PROCESS OF TECHNICAL FEEDERS FOR SOLID ORGANIC FERTILIZERS SPREADING",
+   "text": "Agricultural science contributes to the functioning of agricultural production at competitive level. Key importance is given to technical support for agro-industrial complex. At the same time, technical means and technologies for agricultural production are important, as well as for new high-yielding crop varieties, including potted crops. Effectiveness of plant breeding work largely depends on its volume and intensity. The best way to obtain new crop varieties is to promote formation of plant breeding and seed-growing greenhouse complexes. The unsatisfactory level of mechanization of production processes is a significant limiting factor. The task of preparing soil and filling pots with it is especially acute. The problem of creating an installation for dispensing bulk material has been solved at the level of patentability and is reflected in the publication. To justify its design parame",
+   "outlet": "Вестник ВСГУТУ",
+   "date": "2024",
+   "url": "https://doi.org/10.53980/24131997_2024_4_52",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "DESIGN AND EXPERIMENT OF A MULTI-FERTILIZER SPREADER FOR PROTECTED CANTALOUPE CULTIVATION",
+   "text": "To meet the requirements for applying multiple fertilizer types during basal fertilization in protected cantaloupe cultivation, a multi-fertilizer spreader was designed based on typical greenhouse dimensions and cultivation practices in Hainan Province. The machine is suitable for narrow greenhouses measuring 3.7 m in width and 2.5 m in height. The machine is equipped with three hoppers and three fertilizer discharge systems, namely a scraper‑chain plate organic fertilizer application system, an external grooved‑wheel granular fertilizer application system, and a spiral‑screw discharge with centrifugal disc powdered fertilizer application system, enabling simultaneous mixing and spreading of organic, granular, and powdered fertilizers in one operation. According to the cultivation mode and fertilizer application rate requirements of protected cantaloupe, the key parameters of each system",
+   "outlet": "INMATEH Agricultural Engineering",
+   "date": "2026",
+   "url": "https://doi.org/10.35633/inmateh-80-26",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Centrifugal fertilizer spreader: control of working width and fertilization quality",
+   "text": "This research deals with the control of working width and fertilization quality when using centrifugal fertilizer spreader. From such spinning disc spreader, the stationary spatial distribution of fertilizers is described, in the cylindrical coordinate system, by radius and angle (average and standard deviation). Because of the variability of fertilizer's physical characteristics, the landing position and drop angle of particles typically exhibit a strong variation. Indeed, the latter has been demonstrated by both experimental investigations, such as using the Cemib device at Irstea, and numerical modeling. In this work, we address the construction and identification of a prediction model for controlling the spatial distribution of fertilizers from spinning disc spreader. The proposed model is based on (i) the operating parameters of machine and (ii) the physical characteristics of ferti",
+   "outlet": "HAL",
+   "date": "2017",
+   "url": "https://openalex.org/W4300453100",
+   "countries": [
+    "FR"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development of a Stereovision-Based Technique to Measure the Spread Patterns of Granular Fertilizer Spreaders",
+   "text": "Centrifugal fertilizer spreaders are by far the most commonly used granular fertilizer spreader type in Europe. Their spread pattern however is error-prone, potentially leading to an undesired distribution of particles in the field and losses out of the field, which is often caused by poor calibration of the spreader for the specific fertilizer used. Due to the large environmental impact of fertilizer use, it is important to optimize the spreading process and minimize these errors. Spreader calibrations can be performed by using collection trays to determine the (field) spread pattern, but this is very time-consuming and expensive for the farmer and hence not common practice. Therefore, we developed an innovative multi-camera system to predict the spread pattern in a fast and accurate way, independent of the spreader configuration. Using high-speed stereovision, ejection parameters of pa",
+   "outlet": "Sensors",
+   "date": "2017",
+   "url": "https://doi.org/10.3390/s17061396",
+   "countries": [
+    "BE",
+    "DE"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Simulation-based study of the influence of particle physical properties on fertilizer spreading ability",
+   "text": "Despite spreader performance, different fertilizers are known to have inherent limitations that prevent them from achieving the same working width at a targeted spreading quality. Nevertheless, there is currently no mathematical relationship to express the maximum working width achievable by a fertilizer as a function of its physical properties. The aim of this paper is to develop a numerical method to provide such a mathematical relationship. Since the maximum working width W WCV10 ensuring a satisfying uniformity (CV≤10%) is a complex parameter (resulting from different stages of the spreading process), the issue has been decomposed into two steps. First, a dataset is computed by numerical simulations. 3800 virtual fertilizers are designed and feed into numerical simulations based on a Monte Carlo process. For each fertilizer, twin disk spread patterns are computed for a set of virtual",
+   "outlet": "Computers and Electronics in Agriculture",
+   "date": "2024",
+   "url": "https://doi.org/10.1016/j.compag.2024.109753",
+   "countries": [
+    "FR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "DESIGN AND EXPERIMENTAL STUDY OF A SHAFTLESS DOUBLE-SCREW FERTILIZER SPREADER FOR RICE",
+   "text": "To address the problems of poor fertilizer distribution uniformity and low application accuracy during the operation of rice fertilizer spreaders, this paper designs a shaftless double-screw fertilizer spreader for rice. Combining dynamic methods to analyze the filling stage and discharge stage of the fertilizer spreader, and investigating the impact of its structural parameters on the uniformity of fertilizer discharge. The fertilizer distribution process was simulated using EDEM software, and single-factor experiments were conducted to analyze the effects of spiral blade outer diameter, pitch, and rotational speed on fertilizer distribution uniformity. Furthermore, a two-factor orthogonal rotational combination experiment was carried out under different structural parameter conditions to analyze the interactions between influencing factors and determine the optimal parameter combinatio",
+   "outlet": "INMATEH Agricultural Engineering",
+   "date": "2025",
+   "url": "https://doi.org/10.35633/inmateh-76-99",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Motion analysis and system response of fertilizer feed apparatus for paddy Variable-Rate fertilizer spreader",
+   "text": "",
+   "outlet": "Computers and Electronics in Agriculture",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.compag.2018.08.021",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development of a Multi-Fertilizer Spreader Machine and Variable Rate Controller for Olive Orchards",
+   "text": "",
+   "outlet": "Erwerbs-Obstbau",
+   "date": "2022",
+   "url": "https://doi.org/10.1007/s10341-022-00800-9",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Modernization of «PRT-10» organic fertilizer spreader for the use in mechanized composting technology",
+   "text": "The purpose of the work is to present the results of testing mock-up samples of technical devices and equipment for the «PRT-10» organic fertilizer spreader to ensure that they fulfill the functional capabilities of mechanized composting and meet the requirements of the technological regulations. Methods and materials. To form a shoulder width of 2.5-3.5 m, a modernized spreader of organic fertilizers of the «PRT-10» type with replaceable drum-milling working bodies was used. Mock-up samples of the working bodies proposed by the author were installed at the places of installation of the existing drums, the main structural difference of which is the presence of right and left spiral lines. The blade installations are directed toward each other, which ensures the movement of raw materials from the side walls to the middle of the container. At the same time, the design of the drive of the w",
+   "outlet": "Technical and technological aspects of development and testing of new machinery and technologies for agriculture of Ukraine",
+   "date": "2023",
+   "url": "https://doi.org/10.31473/2305-5987-2023-2-33(47)-9",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Experimental research into uniformity in spreading mineral fertilizers with fertilizer spreader disc with tilted axis",
+   "text": "Improving the efficiency in the work process of mineral fertilizer dressing is a topical problem in today’s agricultural industry. The authors have developed a design of the fertilizer spreading tool with a tilted axis and carried out field experiment investigations on it. It has been established by the results of the investigations that the non-uniformity in the spreading of mineral fertilizers along the line of their departure from the fertilizer spreading tool with a tilted axis is most strongly affected by the disc rotation frequency. The obtained results provide for selecting the optimum parameters and modes of operation for the tool under consideration in the situation, when it is installed in fertilizer placing machines. Also, it has been established that increasing the spreading disc rotation frequency in such a tool from 600 to 800 rpm results in the growth of the effective rang",
+   "outlet": "Agronomy Research",
+   "date": "2021",
+   "url": "https://doi.org/10.15159/ar.21.025",
+   "countries": [
+    "EE",
+    "IT",
+    "UA"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Influence of granule properties and spreader configuration on the uniformity of organic granular fertilizer spreading",
+   "text": "Granular fertilizers derived from organic residues offer an opportunity to recycle agricultural by-products, but their suitability for centrifugal application depends on both material characteristics and spreader design. The aim of this study investigated the mechanical properties and transverse field distribution of grain husk granules and poultry manure pellets applied with a centrifugal spreader. Granule dimensions, density, moisture content, and compressive strength were determined. Field experiments compared the spreader’s original discs with discs fitted with newly designed vanes under controlled operating conditions. Given results showed that spreading performance was governed by the combined effects of fertilizer characteristics and vane configuration. Grain husk granules were dispersed more evenly across the working width, whereas poultry manure pellets showed greater deposition",
+   "outlet": "Vytautas Magnus University",
+   "date": "2026",
+   "url": "https://openalex.org/W7223078075",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and experiment of centrifugal fertilizer spreading mechanism with double drop point feeding",
+   "text": "Objective In order to address the problems of low uniformity of variable rate fertilization in rice，a centrifugal fertilizer spreader with double falling points was developed by leveraging the advantages of simple structure，wide spreading range and high operation efficiency of disc fertilizer spreader. Method Based on the EDEM discrete element simulation model，the single-trip fertilizer simulation test was analyzed. Taking the radius of the blanking point，the angle of the blanking point，the amount of fertilizer and the speed of the centrifugal disc as the influencing factors，the influence of single factor on the distribution of fertilizer particles was determined by single factor simulation test. The orthogonal rotation simulation test was conducted under the condition of screening out the angle factor of the blanking point，and the influence of the interaction of the above factors on the",
+   "outlet": "ACTA AGRICULTURAE UNIVERSITATIS JIANGXIENSIS",
+   "date": "2025",
+   "url": "https://doi.org/10.3724/aauj.2025045",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S66"
+  }
+ ],
+ "needs": [
+  {
+   "type": "inadequate",
+   "driver": "input_cost",
+   "crops": [],
+   "region": [
+    "global",
+    "EU",
+    "ES"
+   ],
+   "sources": [
+    "S10",
+    "S12",
+    "S24",
+    "S52",
+    "S58",
+    "S59"
+   ],
+   "tr": {
+    "title": "Gübre fiyat artışları karşısında kalibrasyon zorluğu ve dağılım homojensizliği",
+    "statement": "Küresel ölçekte gübre fiyatlarının ve girdi maliyetlerinin sert yükseldiği koşullarda, santrifüj serpme makinelerinin hatalı dağıtımı ve ayar zorluğu ürün kaybına ve girdi israfına yol açmaktadır.",
+    "shortfall": "Mevcut döner diskli makinelerde kanat açısı ayarsızlıkları (%59 oranında) ve gübre granül özelliklerinin değişkenliği nedeniyle varyasyon katsayısı (CV) %20'nin üzerine çıkmaktadır; tava testleriyle kalibrasyon ise çiftçiler için aşırı zaman alıcı ve masraflıdır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Zahmetli tepsi testlerine ihtiyaç bırakmadan gübre partikül özelliklerine adapte olabilen ve tarlada varyasyon katsayısını (CV) %10 veya altına indirebilen dağıtım ve kalibrasyon kontrolü."
+   },
+   "en": {
+    "title": "Calibration difficulty and poor spread uniformity amid soaring fertilizer costs",
+    "statement": "With global fertilizer prices and farm input costs surging, inaccurate distribution and complex calibration of centrifugal spreaders result in nutrient waste and yield loss.",
+    "shortfall": "In current rotary spreaders, vane angle misadjustments (observed in 59% of cases) and variable granule physical properties push the coefficient of variation (CV) above 20%, while field tray calibrations remain too time-consuming and costly for regular farm use.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Dispensing and calibration control capable of maintaining a coefficient of variation (CV) of 10% or less across varied particle properties without requiring laborious collection tray tests."
+   },
+   "strength": "strong",
+   "id": "m11-N1"
+  },
+  {
+   "type": "better_exists",
+   "driver": "precision_data",
+   "crops": [],
+   "region": [
+    "EU",
+    "ES"
+   ],
+   "sources": [
+    "S6",
+    "S21",
+    "S22",
+    "S29"
+   ],
+   "tr": {
+    "title": "Hassas pnömatik ve kollu dağıtıcıların yüksek edinim maliyeti engeli",
+    "statement": "Rüzgarlı havalarda bile geniş iş genişliklerinde homojen ve sınırlandırılmış atım sağlayan pnömatik kollu dağıtıcılar bulunmasına rağmen yüksek makine fiyatları nedeniyle yaygınlaşamamaktadır.",
+    "shortfall": "Geleneksel santrifüj diskli serpme makineleri rüzgarlı hava koşullarında ve geniş çalışma genişliklerinde gübre desenini koruyamazken, hassas pnömatik çözümler pazar için fazla pahalı kalmaktadır.",
+    "better_versions": "Horsch Leeb Xeric 14 FS gibi pnömatik kollu gübre dağıtıcılar (boom spreaders) ve Amazone ZA-TS gibi tam otomatik sensörlü hassas serpme makineleri.",
+    "why_not_adopted": "Makinelerin aşırı yüksek satın alma maliyeti (pricey) ve karmaşık teknolojik altyapısı.",
+    "requirement": "Rüzgar etkisini bertaraf eden kollu ve hassas dağıtım geometrisini daha düşük yatırım maliyetiyle sunabilen konstrüksiyon."
+   },
+   "en": {
+    "title": "High acquisition cost barrier for precise pneumatic and boom spreaders",
+    "statement": "Although pneumatic boom spreaders provide precise, wind-resistant fertilizer application across wide widths, high machine purchase prices prevent widespread adoption.",
+    "shortfall": "Conventional centrifugal disc spreaders fail to maintain an accurate spread pattern under windy conditions and wide working widths, whereas precise pneumatic solutions remain cost-prohibitive.",
+    "better_versions": "Pneumatic boom spreaders such as Horsch Leeb Xeric 14 FS and fully automated sensor-based disc spreaders like Amazone ZA-TS.",
+    "why_not_adopted": "Excessively high machine purchase costs and complex electronic architecture.",
+    "requirement": "Boom-type or guided precision distribution geometry that neutralizes wind disturbance at an accessible capital cost level."
+   },
+   "strength": "medium",
+   "id": "m11-N2"
+  },
+  {
+   "type": "inadequate",
+   "driver": "crop_quality",
+   "crops": [
+    "zeytin"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S42",
+    "S62"
+   ],
+   "tr": {
+    "title": "Meyve ve zeytin bahçelerinde kök yanması ve dar sıra içi dağıtım yetersizliği",
+    "statement": "Meyve bahçeleri ve zeytinliklerde uygulanan mekanik karık veya geleneksel serpme gübreleme yöntemleri homojenlik sağlayamamakta ve bitki köklerinde zarara yol açmaktadır.",
+    "shortfall": "Mevcut sistemler gübreyi sıra boyunca veya ocaklara homojen yayamamakta, düzensiz yığılmalar nedeniyle kök yanması (root burning) meydana gelmekte ve yoğun el işçiliği gerekmektedir.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Bahçe sıra arası dar alanlarda ağaç taç izdüşümüne kök yanması oluşturmayacak üniformlukta ve değişken oranlı uygulama yapabilen mekanizma."
+   },
+   "en": {
+    "title": "Root burning and restricted inter-row spreading deficiency in orchards and olive groves",
+    "statement": "Mechanical furrowing and conventional broadcasting methods in fruit orchards and olive groves fail to distribute fertilizer uniformly, causing tree damage.",
+    "shortfall": "Current machinery cannot evenly distribute fertilizer within narrow tree rows, leading to localized concentration, root burning from uneven seeding/spreading, and excessive manual labor requirements.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Spreading mechanisms tailored for narrow orchard row clearance that apply nutrients beneath tree canopies uniformly without inducing root scorch, supporting variable-rate dosing."
+   },
+   "strength": "medium",
+   "id": "m11-N3"
+  },
+  {
+   "type": "new_need",
+   "driver": "environment",
+   "crops": [
+    "kavun"
+   ],
+   "region": [
+    "global",
+    "EU"
+   ],
+   "sources": [
+    "S56",
+    "S65"
+   ],
+   "tr": {
+    "title": "Organik pelet ve çoklu gübre formülasyonlarının diskli makinelerde homojensizliği",
+    "statement": "Tarımda kimyasal gübrelerin yanında peletlenmiş tavuk gübresi, bitkisel atık granülleri ve toz gübrelerin birlikte kullanımı zorunlu hale gelirken, mevcut diskli serpme makineleri bu materyalleri düzgün dağıtamamaktadır.",
+    "shortfall": "Mineral gübre için optimize edilmiş kanat ve diskler, farklı kütle ve mukavemete sahip organik peletlerde dengesiz yığılma yapmakta; granül, toz ve organik gübreyi aynı geçişte uygulayabilecek çok hazneli kompakt makineler bulunmamaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Yoğunluğu, nemi ve sertliği farklı organik pelet ve granül materyalleri kırmadan, tıkanmadan ve enine dağılımı bozmadan kombine şekilde dağıtabilme kabiliyeti."
+   },
+   "en": {
+    "title": "Spread non-uniformity of organic pellets and multi-fertilizer formulations on disc spreaders",
+    "statement": "As regulatory and soil demands drive the adoption of pelleted poultry manure, crop residue granules, and multi-formulation fertilizers alongside mineral inputs, existing disc systems fail to spread them evenly.",
+    "shortfall": "Spreader discs and vanes engineered for mineral granules produce severe transversal deposition imbalances when applying low-density or fragile organic pellets, and machines lack capability to meter powder, granular, and organic inputs in a single pass.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Handling and spreading architecture capable of dispensing varying densities, pellet strengths, and moisture levels without clogging, crushing pellets, or compromising transversal spread symmetry."
+   },
+   "strength": "medium",
+   "id": "m11-N4"
+  },
+  {
+   "type": "inadequate",
+   "driver": "safety",
+   "crops": [],
+   "region": [
+    "EU",
+    "ES"
+   ],
+   "sources": [
+    "S1",
+    "S32"
+   ],
+   "tr": {
+    "title": "Dönen iç mekanizmalar ve yüksek bunker yapısında yetersiz operatör koruması",
+    "statement": "Gübre serpme makinelerinde karıştırıcı, şaft veya boşaltma organlarının açıkta olması ve yüksek bunker yapıları ağır iş kazalarına ve yasal cezalara yol açmaktadır.",
+    "shortfall": "Makinelerin hareketli parçalarına erişimi önleyen fiziksel veya kilitli koruyucuların yetersizliği el amputasyonlarına neden olmakta; bunker üstü müdahaleler için güvenli çalışma ve basamak platformu bulunmamaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Operatörün hareketli tahrik ve karıştırıcı parçalarla fiziksel temasını önleyen kilitli bariyerler ile bunker üstüne tırmanmayı güvenli kılan entegre erişim standartları."
+   },
+   "en": {
+    "title": "Inadequate operator shielding around moving internal parts and elevated hoppers",
+    "statement": "Exposed agitators, driveshafts, and elevated hopper structures on fertilizer spreaders lead to severe workplace accidents and regulatory penalties.",
+    "shortfall": "Lack of interlocked safety guards or protective barriers around intake and spreading mechanisms has resulted in limb amputations, while lacking safe climbing access platforms for hopper maintenance.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Physical interlocking shields preventing operator contact with rotating/agitating mechanisms alongside standardized safe boarding platforms for hopper inspection."
+   },
+   "strength": "medium",
+   "id": "m11-N5"
+  },
+  {
+   "type": "inadequate",
+   "driver": "energy_cost",
+   "crops": [],
+   "region": [
+    "TR",
+    "global"
+   ],
+   "sources": [
+    "S19",
+    "S51"
+   ],
+   "tr": {
+    "title": "Traktör kuyruk mili (PTO) ekonomi modları ile atım kalitesi arasındaki uyumsuzluk",
+    "statement": "Artan motorin maliyetleri karşısında çiftçiler yakıt tasarrufu sağlayan PTO modlarına yönelirken, tek diskli serpme makinelerinin bu devirlerde atım performansı bozulmaktadır.",
+    "shortfall": "Diskli serpme makinelerinde 540E PTO seçeneği belirgin yakıt tasarrufu sağlarken iş genişliği ve kapasite düşmekte; iş genişliğini artıran 750 PTO devrinde ise yakıt tüketimi yükselmekte, her iki hedefi aynı anda karşılayacak aktarma mekanizması sunulmamaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Düşük motor devrinde (540E PTO) çalışırken bile atım genişliğini ve efektif iş kapasitesini düşürmeden yakıt tasarrufunu koruyan disk tahrik geometrisi veya dişli optimizasyonu."
+   },
+   "en": {
+    "title": "Mismatch between tractor PTO economy modes and spread quality",
+    "statement": "Amid surging diesel costs, farmers rely on fuel-saving PTO modes, yet single-disc fertilizer spreaders suffer compromised performance at these operational speeds.",
+    "shortfall": "Using the 540E PTO option delivers verified fuel consumption benefits but reduces operational work width and field capacity, whereas 750 PTO increases width at the cost of higher fuel burn.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Disc drive transmission or rotational gearing optimized to preserve target working width and field capacity while operating at fuel-efficient tractor engine speeds (540E PTO)."
+   },
+   "strength": "medium",
+   "id": "m11-N6"
+  }
+ ],
+ "rejected": [],
+ "born_for": {
+  "tr": "Elle yapılan gübrelemenin gerektirdiği yüksek iş gücü zahmetini azaltmak ve elle atmadan kaynaklanan düzensiz gübre dağılımını ortadan kaldırmak.",
+  "en": "To eliminate the high labour effort required by manual hand-spreading and avoid uneven fertilizer distribution."
+ },
+ "not_found": {
+  "tr": "Kaynak paketinde gübre serpme makinelerinde eğimli arazilerde devrilme risk limitlerine ve AB/Türkiye genelindeki yasal zorunlu muayene standartlarına dair veri bulunamamıştır.",
+  "en": "The source package lacks empirical data on rollover stability thresholds on sloped ground and mandatory technical inspection frameworks across the EU and Turkey."
+ },
+ "counts": {
+  "news": 38,
+  "paper": 28
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "linked": []
+}

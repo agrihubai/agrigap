@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T12:16:04+00:00",
+ "generated": "2026-12-18T12:25:38+00:00",
  "groups": {
   "tillage": {
    "tr": "Toprak işleme",
@@ -85,13 +85,13 @@
    "group": "fertilising",
    "tr": "gübre dağıtıcı",
    "en": "fertiliser spreader",
-   "date": "",
-   "status": "queued",
-   "needs": 0,
+   "date": "2026-12-18",
+   "status": "ok",
+   "needs": 6,
    "types": {
-    "inadequate": 0,
-    "better_exists": 0,
-    "new_need": 0
+    "inadequate": 4,
+    "better_exists": 1,
+    "new_need": 1
    },
    "linked": 0
   },
@@ -100,12 +100,12 @@
    "group": "transport",
    "tr": "traktör kepçesi",
    "en": "front loader tractor",
-   "date": "",
-   "status": "queued",
-   "needs": 0,
+   "date": "2026-12-18",
+   "status": "ok",
+   "needs": 6,
    "types": {
-    "inadequate": 0,
-    "better_exists": 0,
+    "inadequate": 3,
+    "better_exists": 3,
     "new_need": 0
    },
    "linked": 0
@@ -115,12 +115,12 @@
    "group": "tillage",
    "tr": "pulluk",
    "en": "plough",
-   "date": "",
-   "status": "queued",
-   "needs": 0,
+   "date": "2026-12-18",
+   "status": "ok",
+   "needs": 6,
    "types": {
-    "inadequate": 0,
-    "better_exists": 0,
+    "inadequate": 4,
+    "better_exists": 2,
     "new_need": 0
    },
    "linked": 0

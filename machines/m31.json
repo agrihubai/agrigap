@@ -1,0 +1,814 @@
+{
+ "machine": "m31",
+ "group": "transport",
+ "tr": "traktör kepçesi",
+ "en": "front loader tractor",
+ "es": "pala cargadora frontal",
+ "date": "2026-12-18",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Emirgazi'de Traktör Kepçesi Kazası Sürücünün Ölümüyle Sonuçlandı",
+   "text": "",
+   "outlet": "Hürgün Gazetesi",
+   "date": "2026-11-01",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbXk5a3g2QmxKNGlhSDE3RWdJMTRyVXN6dXJSVWFpYkpXdTVmNy1telZBVHN1emRoLWtydXRNNUZfd3VrYVlkdkVER2lZcXZ3djU3LWMxTHhoR05LSUZOU2t2d3hqbE5WaGFLYkRqTktBdUU5VmE2bkd2SVBaell0aXVZU1lWQ1hlNGU0U2FBR002V3VQQWpieWQ2a9IBoAFBVV95cUxPVXdzTmpudkxuV1hCRk1xRnY4cWhITGxaZXphekNObDFJa1VGRGJLUklad2llWFhxN1R4azZpZVJSNWJHZkV2WFVQeU1KcV9tOEEteEFxTUEwbWdtOXhmZFU0ek1FX2taZksxR05YYkhJbm92WS1ndUNIeUY3djZxNUZYUjV3WEpab2xPXzNyS3pKRmQ0TUJ0QlExblRoTUJK?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya'da acı olay! Traktör kepçesi ölümüne neden oldu",
+   "text": "",
+   "outlet": "Saray Medya",
+   "date": "2026-11-01",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN2YyRzZZRFVaWVhmWkRjOVc1Zy1nTkxtTTlqV2RGcVh5S0xpMk55SUVjVHBUZGdWUV9IMFdCTVpPaW9xeURodHo3OXB1M3NEcDNEcFpqMUZmTWFDT1lHWUlCc3hNRVdEQTJwM2tEaEdscnZ0OGRLU0gwa01DekhneFhXNDhTOEZibzQ5NGw3NVE2OVhxNjhsUQ?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Front end loader accident leads to evacuation in Deadwood",
+   "text": "",
+   "outlet": "KBHB Radio",
+   "date": "2026-06-02",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLU1fNllKZkZ2V0Q2dVZyc3JkX1dRcS0xMUJmakk2QVhITndnRTNUa1MtRndZS2cxU0hPb3BzX2pXOE1xcjJxcEZXNXpsWm1YQ0RnQVNXX2RHX2NhTjFQQ0taUEE4a1BvWURYQzVPaGlpTDFNcS0zWlZkLUdqaGQtUXNKWnF1WDg?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Man dies after being run over by equipment in industrial accident at asphalt plant on New Berlin Road: JSO",
+   "text": "",
+   "outlet": "News4JAX",
+   "date": "2026-05-26",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWUhPTGkwcEFzQTB1TnRkVlJ2akd2dEp3NFE4YTl1N2g1OHpzbl9rVHNlVVRQLXc1aU1sY0Z4VnRHQVdoeHlKdVZsLUdoMXJpbk5SWVpMWkQwbzdwdklBUVctN29ITUF4NGdXVW01NzRLWklXVm0xREJzLWNJNlpreEVCZlF0b1RZTXp1a2lTN0RKUGl1RnlpRGxzVnh0N1VmYTE0YnBnWHc2blBMQ1NKOGRKTnkwckhQX1FaaTcwVDk?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Millwick Waste Recyling fined after worker killed by front-end loader",
+   "text": "",
+   "outlet": "Canadian Occupational Safety",
+   "date": "2025-06-03",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONWVZUnYxNFNhTWcteGFfdUNxUklxVFZ5RlVYZlZxTDFySWswWEQwZnZGanROU21FSnVYeG8xMVNsOXlCc2NsSWFhQk1uVjZMaXI5NllOWkNpbnZGYzRqSnhxaFU5My1ONUdDbkt4RkFuQ0gxM2R5dlNQUTNtbkpmXzM3c2xSRzFOUnNPblRqQmNVaG10R1l4dV8wa1V6WVFSbnl1SmxOLXZmUDc1TVhsYngzbko1UWJyTnpwcVA1VFcxTjhrXzNMR2dR?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Police ID man struck and killed by front-end loader at Stamford business",
+   "text": "",
+   "outlet": "NBC Connecticut",
+   "date": "2024-10-30",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMUNvT2ViY25YNk5qSktZc2lVVHRWRjRhSHhxNWRDS1I0azloTExTdGVOLWtlaURhM1A5ZjBjTDg5R2pVcFpfUS02WUItd0FFTkxsNmF3dkdFWWt4d05fZzNYN3RIek1ROUcxUkhXTVBrLWVxVlkxa2tqTmNTRGs2Vk5PMkx5UzNiTk9N0gGTAUFVX3lxTE1PQm80bkVvQUdHWDN1LXpaNkNPeEluQU11S25ValVSaG54ZUxkUmk2WGJhenppOHlNdllibXlKUTJDWWlBa3hIQXpkV3E3RTRSUnRjSEdkZml2aVhRMXFkeEpHSDhtYmo1MDBNVU1INnlRb1N6ejV6a1ZuVGFBaUxxRmhpSTk5UEdXQVBLNTQwaWc5WQ?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Man dead after accident involving front-end loader in Rockcastle County",
+   "text": "",
+   "outlet": "LEX 18 News",
+   "date": "2024-10-24",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVW94a1dfUzQ2MnRuZFhJZkhuRWs1RW1fRzhDcWl3NUNvVkZVbHRtMXJOS0tlRGl6cWJUOFB5NFZIcjhFR1ZJcWpXOUg4UGZOZHNKeHcwMUdPaHd5M3BPaWxWajFVZm5MRVF2cHNzQnN6U3BzMy1FUmlLb0xGNkdaUVRpVUJra2hMVlljNkE2V29Ib2kyNmhydDJDWFFVWkV1dEt5Y0hGR2h2WU1qakNvYnVxZ0Y1TDRFUXJMWEVZVzF3T1N3?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Contractor rescued after loader accident at Raleigh Water Plant; OSHA investigates",
+   "text": "",
+   "outlet": "WRAL",
+   "date": "2025-04-22",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWGJQOW5VUEk3cGVpXzcyV3J4Sk9FbFo0R3U0MDVvUnVxUnZORlJTbzlTTXRTaXpicXlQalVka1BlUWJ0VUVPTUxPeEpzU3U1YXoxTFRwcF9Fa0RiQTRYT0RtWHVTbnhGOW5RNGhRYmxsRXB5LTJzN05hYUJiV2Z0TDFqWlFQek9RckFQZk9vOVd2ZlFVQmxfTEdzZ3ZrOGpHdndjQw?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "PSP: Boy, 12, killed after dirt bike collides with front-end loader in Somerset County",
+   "text": "",
+   "outlet": "WJAC",
+   "date": "2024-07-30",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbFE4d0ViS0lNV21KTDd2NFVadFJtb3V1ZnhkOVR1NjZsRUhoMnEwYmhEZ3lscjJFZkZ2NmlsV3dFMlFJZ0JJVzlpNHBUTTFCS2VzUm13b3JSNzZSbjdjaHo5LUJkTjJ5b2F4Z3dGRlYzN3VGVmwtakdzNU92RzBrNFY4ZWdTRkVoVlNNSnBPRTRSamhHbHpCWFdmUHN1WjlsdzRPSWRrRFVxZWEwUmZvYU9ubVNZdXpFNHlrWFpTUVpyN2RVLVJoNUYzRk45eUhPZ25MS01EOHpKYzhRbUswMHE2b3FWSlZFSkVUN1UwQmxsTVQ2bC0wbUowcGFnWFdtc1EwYlVkNVg?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Man rampaging in front-end loader near Airdrie draws police gunfire, injures two officers",
+   "text": "",
+   "outlet": "Calgary Herald",
+   "date": "2026-11-19",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaVpOaTFST3dCZ2QxNktNNnFfb004OUNlTS1fV1pobDV0X0x4YTlvRDV5WDN4ZENEUHZROTNpZndXUE8xRVZFVy15R21oRjVyeDk4NFFDQXl3MUxqemFtWnhfVC1vVWRIR1hqX2M3MlVqZmh4RFRXMUM1TVhaeUFGTTRKTUFQeTkxaG1yd3liWlNpVy11X21ERmdTcl9Qams0VE44Tl95VHZGek1ZQXpjYktB?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Loader purchase follows Town of Innisfail's replacement policy",
+   "text": "",
+   "outlet": "The Albertan",
+   "date": "2026-07-25",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZFZZQ3lBR1VtRXZjYUhzU3FiX29sSzgxaW10VXRmdHVsZnM4UWExSW1YUm02a1g1ZTJnWmtwX0xIZ2xIZ3VtZm14ZldVRDVWMFlxQjFyZVV1d042ZUFRNFE3UmExd2xGQlR2aE91Nm4wV3BhSzU4UVZhR3FvdVlHalBsX2NMWXk3X0hLQ0h1Q2pVWnBFbzI0TFdiNnVJLVVDbFhSZDZqYlg2YnFkNWw3blk4OA?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Man dead after being run over by front-end loader, Jacksonville police say",
+   "text": "",
+   "outlet": "Action News Jax",
+   "date": "2026-05-26",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1BIa1lINXhvUk5yVlVobzQ3NWNFWEdkZlFYaHJBRWo0bmwxSUo4V3lRVzE2SWNHQnZIYzBCZ0tUWm9mNl9EQ3hwcjhLUTdRQUFIX0ZNdWoyYnhvQXk2SW1pSlFBLUIzS0RJa3Y4a1VxV0xFZ19rVTNrODk4MXQzaTdGdkswR3pIdk5waFVZZ1VjN2dQSXNBbzk0RU8wM29XVW5KTEd6Z0R2MkY3UVdWWWRMUk4tTFFjbWxXNV9kQXVVRW9lbXQ1a2tzQnAzcDZDaTdXT0lSWVFPZ9IB7gFBVV95cUxNa2Y2RDQwQ3o4YkI2ZWF0SnVEMkhMa19GTHBHbnQxVFlHQk1tWF8zUDEwSkN5YUEzZFh6ZFR0Q2RJdXE0d0tDU3NfMEJsYWdmYUFfYVNOQUZ4VU5neFVEMFhDNXNlTVFaT1VyN1VOTXlrcFhWaE5wRUJ3ZnlXaVl4SVdCcWJEVXhVSkhZUFVSbHVQWmZtYjBza1BMeWh0dWFGRldBaDlBMFVQU1hPM2hlaGRPU1J3YnBBQk9WZ05ubU9aeEVlUWNHYm9rSjRwVmhfNGNQbU9OdXRaWFNOYnZjOTBfS3JFY0VEc05OWmdn?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Davie auto parts yard worker struck and killed by front-end loader, police say",
+   "text": "",
+   "outlet": "Miami Herald",
+   "date": "2025-02-19",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdmtxTFdZdmFFdUp1VWpTcjRtS1pWYTJlMEtOcjI0aDV2TGlWamtmZXl1SGVQTDU3X3JUU1J5b3lkSm1lUXBCb1p5eXFmbVFPT0Q3aDN3RERDNEhBTUxwMjRWand1Q25iTGpUaktKd1dWdkhRTVEtekU0Mkt0TThBNUNoZWvSAYQBQVVfeXFMT0F0SnR1QnE2dVlvb2pnWXJjNTVHWDRLNlFRMHdXTEE5YmtBQjd1NHE4dzZJWjZwbm44UnZGNnJaVTFJU054VjA4eF9IbWh5NnNnX3RYRWJjdTE2UGQ2U3NlVWFDRENhVlJPbHdOU3VEMTZHOEM0Y2ZGTUtadXdxMVdvcFBT?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "'Miracle no one was killed': Watch a front-end loader with no brakes loose in Milford",
+   "text": "",
+   "outlet": "Milford Daily News",
+   "date": "2025-08-20",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVWpQZnIwXzVsOEQza3B0RmY3VTVRWTZqSlNZamtpT0huZG84NWlOWGxXU01MNkQwdUpCOXoyWGljM3BFbkFqM2JSZWw4THp3SVltNHJxcm5WU1hGa0dqUTBwWWJ3ejlaR001WU91VmRuLVVMVW1yUFRaWXEtbHVuRzVLVWNEMU5VN054NHpCMEkxTGExeGtxTjRDaDB6YUdpRVR0cHh6N1VGU1M1ZWM4UGlydFk4ZW5YNzFtVUhnaTdEZkRoNDI4eGh0eHJjRmo4TFVsak5lOGVlQQ?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Tractor-trailer collides with a front-end loader on Route 295 in Johnston",
+   "text": "",
+   "outlet": "WJAR",
+   "date": "2026-02-25",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaUQ2NkpXSXFWZGpVNFRTNWlzY2xJWm9LMlQ3eDBpcV9McG92RlNrSkpNeGw0NG0yRHpCVjlFVGlfQ21seXVkQUhudjF0VEpiOHlGUmFUakF6dE1acmNreGVYdmhfckkzMHFqaW5IeHE1VnAwM2RIV2R1ZmgwbXZaa0pjNHRDSWMxV2xfa1VCQW9BV1VvLVExM1FJZDBrUS1lUVRqcDEyOWZpaVA2UWJPQTZDTWRfWlhQ?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Bossier Parish man killed in Shreveport work site incident",
+   "text": "",
+   "outlet": "KSLA",
+   "date": "2026-10-06",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeHBiZ19TZ1JSRXJwWnFuajlWYmQ0TkRuQVUxSmFMRmFTUTRhOUNXSDBsX3BYMTMtQkVibXZaYXV6LWpLUVFVem5KQU4xdGxLaWZGM3BnUzNycDE0TGNjakhYSWxsOXBQandxOE1BQks1ZjF6bkJsQ0RQUDlqdWVhMV84NkI2S29Eb1FXOHpmbVpsZ9IBpgFBVV95cUxPOVU1NlFVUEdtOVAtTGNEUHlIVGNMOHJlNThZMHBfWXZyTXhUTnNtN1daU2xCdXgzeXpUU1pVRzY1MVl1bzJ2ajdWNzBaMk4yYlNfTENiRVV6X0hJODR4ZkIyaWtWTWVoYkpNdF9JY0w0UEtwNUFzRGxkalpvM3pmNUJJdTExT1h1ejRKaFFKOTZXVlhzYUd2X00tbnRkNTg1MDVmNzh3?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Worker is killed by front-end loader in Florida Keys, sheriff’s office says",
+   "text": "",
+   "outlet": "Miami Herald",
+   "date": "2026-07-15",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQy03Y3RHNVhCXzM3WHlUYnRzdHhfU29YZnNkLVlOVVc0ME1jc2dLOVlYT0w0UjlaQ0lBc05LRE5CVDhMV0J3MGx6SUMxRS1teWMzVkY2dmpISFg1MkU1dEVOQzJGaUk4SnRJa0lFRzdqajM3dFBQeWV0NVZfckRtaTdEa2pjbFBMLU800gGLAUFVX3lxTE12SUhodlUwbDh6cW9DbEp6WG1PcUZ2MFE3SmhuYloxdFhENF9kYk5TZ0hZMHBrSzFyNzBmV2U1cUk4cHNac1QxdVBOWHZjc2ZHZE9VMEdrX1dkd2QzcGEyR0VwZjJzYldzemhPOHpYS1NSVUthaXAtS1VGdlNxd0JaZDdjVmQwZkI5TTg?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Florida Keys worker killed in gruesome accident that 'severed' body, sheriff says",
+   "text": "",
+   "outlet": "WGXA",
+   "date": "2026-07-16",
+   "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOZlM1cGMyRVRtaHdFWmN6MS1VMHpVVHIwU2loa0hDbW5abmlHbG9hOXdQOTNiLW9veEVWcG93NjdqS1Y1a1RnYnEyVkdEUTBNemFnZVlHakJmRjhGTmtUbFpqeDRHeS12bXR0dkRXTGQ2c2JkSzJaLVFyeGM1YlA5NDJWbHVjeTRKSk9Xb0dYNVBlWG16ZU5uTExBT1FQanpOTG1qbngwNFVZSmg4T25mZm9xeGV1aDFEaFRzanFaWndnNHVuc0JEQ09QeWtZdTU0Tml3VC1UZ2lsV04xTG4xNVE2MVZtXzItV0RRUkVRaDZxalM2d0FyRmcxMHItN3RiMEtIcmFIN2dxVXNZTmhSc21pSVlZbHJOWGYtMktMZ2hFZDA5dlpTeG5ZTXZ6eF80eU9DT2dTMzBWQ0hLQlFTUGVlTHBkcTZodGxwVm1fcmI5aUVLUWRoc2xwM1M3STN2LWk1Z0xjNjc4c1RMSDFpUjlHN3A5NnhwajRwb0JnV2JIalNpQmRvUG5uQmVLODRkcktNSUo4ajM?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Suspects use front-end loader in attempted Kitchener ATM theft",
+   "text": "",
+   "outlet": "CTV News",
+   "date": "2026-08-30",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWE5yRnJRdHJnQ0RTSm1hYkxzUWQ2N2VTNGxJSVdPNC1RSGd1dW15eEdzeWpaR1F3RXVpZFh0a2NDSE1iUnFKUlJZaHdMUno4NTdtUjdSMVF1MFRXb0xmaDdiUjlwdzlURVRHQ21fc1FVdGIxSXJKYlBCcWZJYVFaRi1vSnMyc3Q0cEQzQm1BS3QzRFJYLWc4N3lZR3h2V1l3RzU3NERLVQ?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Man struck, killed by front-end loader at Dayton workplace, police say",
+   "text": "",
+   "outlet": "WMTW",
+   "date": "2024-09-25",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQW9YdDRNOFlwcmh0XzdLVk9ETTNBZlR4LWxhUG1qdUVOaEJvOUFqR0lzNzdfdWFfeG02WlhhX2tNY3YtTDduQjdWa1hGamJiZHBrSGtOMzcxc2I5NFVaamRvaU5lbC1Qb1liZUM0aGdxTzRCemFaUmlZaGpXc2kwM1Q4cXlrUW4wMmpIakwxbnRaWFA2cXdMVmFB?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Worker killed by front-end loader at Dayton Sand and Gravel",
+   "text": "",
+   "outlet": "Newport Dispatch",
+   "date": "2024-09-25",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTnZ1dkpEa3Awel8tSFhnUFZzWklidXZQd0I2dHp5anprRUJjamNuNVVmYllEd0FJdVhoNEVPUVJPWWluZkhoR1BvMGF5VkdOYl9PeVlzSHl0STNMTjl1anFfRlRMbFd6V0ZWUmpqU3E1REFHSHBlMExlRzBJX0JlSjdCb1dWNlI5YnM4YXBKcy0xdUlpdXNuaTV6Y2x5OVNCTTVSeTZB?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tarım Traktörlerinde Kullanılan Ön Yükleyicinin Hidrolik Sisteminin Modellenmesi ve Simülasyonu",
+   "text": "ZET Bu çalışmada, tarım traktörlerinde kullanılan bir ön yükleyicinin hidrolik tahrik sistemi Matlab/Simulink platformunda SimHydraulics modülü kullanılarak modellenmiştir. Model sistemin tüm hidrolik komponentlerini içermektedir. Ön yükleyicinin mekanik kısmı da SimMechanics modülü kullanılarak modellendikten sonra, hidrolik ve mekanik alt sistemler birleştirilmiştir. Bu bildiride hidrolik sistemin, özel bir monoblok kontrol birimini de kapsayan, modelleme süreci anlatılmaktadır. Model hidrolik sistemin işleyişinin, sistem gereksinimlerinin, enerji kayıplarının ve tasarım hedeflerine ulaşmak için gerekli değişiklik ve eklerin simülasyonlarla incelenmesine olanak sağlamaktadır. Model kullanılarak, çeşitli ön yükleyici operasyonları görsel ve sayısal olarak incelenmiş ve her komponentin davranışı ayrıntılı olarak belirlenmiştir. Simülasyonlardan elde edilen sonuçlarla, traktör üzerinde ya",
+   "outlet": "Middle East Technical University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W3209728986",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S22"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Disseny D'Un Pla De Manteniment Centrat en Confiabilitat RCM II Per a Carregadors Frontals",
+   "text": "[ES] El Servicio Departamental de Caminos, SEDACAM, es una empresa dependiente del gobierno departamental de Chuquisaca, creada con la finalidad de mantener o abrir carreteras interprovinciales e interdepartamentales en el área. Para cumplir su trabajo cuenta con un parque de equipo propio de construcción, como tractores de oruga, retroexcavadoras, palas cargadoras, volquetes, y otros utilitarios y accesorios para el cumplimiento de su misión. El departamento de mantenimiento con que cuenta, detecta a las palas cargadoras frontales como los equipos más críticos, por la pérdida económica que llegan a causar, debido al alto índice de fallas que presentan. Con el relevamiento e investigación, a este equipo, se realiza una descripción general de los mismos, y su codificación correspondiente, por zonas donde se encuentran ubicadas. Los cuadros de fallas y causas de estas, muestran el costo en",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2026",
+   "url": "https://openalex.org/W7164473078",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S23"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Establecimiento del primer ensayo de larga duración de tecnosuelos en la provincia de Buenos Aires",
+   "text": "En el marco del proyecto “Plataforma de elaboración de tecnosoles derivados de residuos: una estrategia de valorización de residuos con producción de biomasa” (PICTA ANPCYT) de la Cátedra de Conservación y Manejo de Suelos de FAUBA, el Instituto de Investigaciones en Ingeniería genética y biología molecular “Dr. Héctor N. Torres” (INGEBI CONICET) y TECSAN S.A se estableció el primer ensayo de evaluación de tecnosuelos de larga duración a campo en un cantera en la provincia de Buenos Aires. El objetivo general es el desarrollo de una plataforma para ensayos de tecnosuelos a escalas ambientalmente relevante. En esta primera etapa se está evaluando un tecnosuelo (suelo descarte: horizonte A, Bt y C + biosólidos de clase B) y material de horizonte A con dos niveles de compactación y dos niveles de riego. Se utilizó un diseño de 3 bloques aleatorizados (n:18). Cada unidad experimental posee u",
+   "outlet": "Conicet",
+   "date": "2024",
+   "url": "https://openalex.org/W7113026586",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S24"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Reducing fuel consumption of Front End Loader using regenerative hydro-static drive configuration-an experimental study",
+   "text": "",
+   "outlet": "Energy",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.energy.2018.08.006",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S25"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Front End Loading 3",
+   "text": "Front End Loading (FEL-3) is sometimes known as Define, Definition, Detailed Scope or Front End Engineering Design (FEED), which involves improving the technical definition and project execution plan. The ultimate goal of the project management team (PMT) is to confirm the business case to the client and achieve financial approval for project execution. Design Hazard Management (DHM) is a process to identify and evaluate major accident hazards (MAH), and continuously reduce risk through design safety measures. Some companies commence a quantitative risk analysis (QRA) of the selected option in FEL-3 that is finalized during the detailed design phase. A human factors analysis (HFA) should be conducted to review risks, issues, and opportunities associated with human factors. By the end of FEL-3, the project should have contract management and administration practices and procedures in plac",
+   "outlet": "Wiley eBooks",
+   "date": "2018",
+   "url": "https://doi.org/10.1002/9781118795125.ch5",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S26"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Front End Loading 2",
+   "text": "The Front End Loading (FEL-2) is sometimes known as Select, Selection, or Concept, which involves refining and evaluating the options to maximize opportunities, while reducing threats and uncertainties to an acceptable level. A primary objective during the FEL-2 stage is to select the process technology that will be used. The process safety studies performed for each development option will be dependent upon the project scope. During FEL-2, the hazard identification (HAZID) studies are high-level, systematic reviews of potential major accident hazards that are identified to assist selection of the single optimum concept for the project. Project teams should seek to drive residual risk to as low as reasonably practicable (ALARP). A core challenge is how to drive risk to ALARP while keeping the project on schedule and budget. When nearing the completion of FEL-2, a stage gate review should",
+   "outlet": "Wiley eBooks",
+   "date": "2018",
+   "url": "https://doi.org/10.1002/9781118795125.ch4",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S27"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Front end loader with automatic levelling for farm tractors",
+   "text": "",
+   "outlet": "Biosystems Engineering",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.biosystemseng.2016.05.011",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S28"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "An analysis of injuries to front-end loader operators during ingress and egress",
+   "text": "",
+   "outlet": "International Journal of Industrial Ergonomics",
+   "date": "2017",
+   "url": "https://doi.org/10.1016/j.ergon.2017.07.006",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S29"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Asset Integrity Management - Implementation Plan During Front End Loading Phases",
+   "text": "Capitalization of lessons learned on Asset Integrity Management during Front End Loading phases of a green field Project Development, by defining plan for implementation of a diagnostic digital tool for reducing downtime and introduce predictive maintenance during Operation. Eni developed a platform of Digital applications for enhanced Operations management by implementing an Integrated Asset Management (IAM) system. Advanced Analytics tool is part of it and is designed for monitoring, foreseeing and preventing production upsets and anomalies; the tool is set up by verification of areas of interest and criticalities, with identification of main equipment data sets and by the implementation and validation of predictive models. Starting from historical data, data scientists supported by experts develop algorithms capable of finding interdependencies between a set of input variables and an ",
+   "outlet": "Abu Dhabi International Petroleum Exhibition & Conference (ADIPEC)",
+   "date": "2021",
+   "url": "https://doi.org/10.2118/207756-ms",
+   "countries": [
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S30"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Project X: Realizing the World's Largest Offshore CCS Project through Effective Front-End Loading",
+   "text": "Project X will be the first Carbon Capture and Storage (CCS) project in Company Y, amongst organization's anchor to achieve net zero emissions by 2050. This project will be the largest offshore CCS project in the world with the ability to capture up to 3.3 MTPA of CO2e from new CCS facilities and reinjected to the identified Field B via 138km new pipelines by early 2026. As this project is complex in technology and capital intensive, it is always a great challenge to ensure that the project is carefully planned and successfully implemented within agreed schedule and budget. This paper elaborates key best practices and lessons learnt based on Front End Loading (FEL) pre-development decisions workflow throughout Framing, Feasibility, Scope Selection and Scope Definition phases that achieved Final Investment Decision (FID) ahead of schedule. It is acknowledged that 2020-2030 is a cornerston",
+   "outlet": "Offshore Technology Conference Asia",
+   "date": "2024",
+   "url": "https://doi.org/10.4043/34718-ms",
+   "countries": [
+    "MY"
+   ],
+   "via": "OpenAlex",
+   "id": "S31"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Lightweight research on front-end load-bearing structures for passenger vehicle range-extended powertrains: A review",
+   "text": "The introduction of a range extender in extended-range electric vehicles (EREVs) significantly increases the overall vehicle mass. As the primary mounting carrier for the range-extender system, the front-end load-bearing structure plays a critical role, and its lightweight design directly influences the vehicle’s energy consumption, dynamic performance, and safety. Focusing on the key technical issues of lightweight design for this structure, this paper systematically reviews recent research progress. Firstly, based on the packaging characteristics of the range-extender system, the mechanical performance boundaries and design constraints of the front-end structure are defined. Subsequently, the technical pathways for lightweighting are summarized across three dimensions: materials, manufacturing processes, and optimization algorithms. The applicability of high-strength steel, aluminum al",
+   "outlet": "Proceedings of the Institution of Mechanical Engineers, Part D: Journal of Automobile Engineering",
+   "date": "2026",
+   "url": "https://doi.org/10.1177/09544070261460781",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S32"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Energy-efficient control of hydrostatic transmission of a front-end loader machine using machine learning algorithm and its sensitivity analysis",
+   "text": "This paper highlights development of 2-DOF and 3-DOF energy management controllers using a Machine Learning (ML) algorithm for closed-circuit hydrostatic transmission of Front-End Loader (FEL) machine. Objective of energy management controller, is to keep prime-mover, pump and hydro-motor in its efficient zone irrespective of variation of load-speed at drive end. Based on duty cycles of the transmission and sensitivity analysis of drive components, GPR algorithm shows better prediction (within 3%) of optimized commands of hydro-motor and pump displacements and their operating speeds, which results in its efficient operation. Validated model of hydraulic transmission components is integrated with verified model of IC engine to investigate saving in fuel consumption through designed controllers. Comparative study between 2-DOF and 3-DOF controlled transmission systems infers that fuel cons",
+   "outlet": "Proceedings of the Institution of Mechanical Engineers, Part D: Journal of Automobile Engineering",
+   "date": "2022",
+   "url": "https://doi.org/10.1177/09544070221133154",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S33"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Utilizing LNG Stochastic Model for Better Cost Predictability and Faster Decision Making During Front End Loading Stage",
+   "text": "In the race towards greener energy, Liquified Natural Gas (LNG) stands out as an excellent alternative to reduce greenhouse gas emissions and help combat global warming. Over the years, the LNG cost has become increasingly competitive. With the proposed aspirational liquefaction capacity of 892.4 Million Ton per Annum (MTPA) against existing capacity of 452.9 MTPA, as February 2021 in International Gas Union (IGU) 2021 World LNG Report, the future of LNG market is becoming more and more robust, and cost competitiveness with faster decision-making process, is the key success factor to realize it. This paper will focus more about the process in developing this stochastic cost model encompassing various technologies to assist the project in front end loading stage to evaluate the proposed concept of the LNG plant and provide the sensitivity to the overall plant investment cost. This model u",
+   "outlet": "Abu Dhabi International Petroleum Exhibition & Conference (ADIPEC)",
+   "date": "2022",
+   "url": "https://doi.org/10.2118/210923-ms",
+   "countries": [
+    "MY"
+   ],
+   "via": "OpenAlex",
+   "id": "S34"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "CO 2 Emission Accounting and Energy-saving Potential Analysis for Mobile Sources in Coastal Ports",
+   "text": "In order to address the key issues of insufficient specificity and poor data adaptability in CO 2 emission accounting for mobile sources at ports, and to support the upgrading of port energy-saving technologies and renewable energy substitution projects, this paper constructs a standardized CO? emission accounting system tailored to the coastal port scenario. Through a systematic comparison of five mainstream accounting methods (Direct Measurement Method, Mass Balance Method, Life Cycle Assessment (LCA) Method, Input-Output Method, and Fuel Consumption Method)in terms of their adaptability to port scenarios, we identify the significant advantages of the Fuel Consumption Method in data availability, accounting efficiency,and suitability for energy-saving technology evaluation. This method is established as the core accounting method. Furthermore, the paper defines the physical accounting ",
+   "outlet": "E3S Web of Conferences",
+   "date": "2026",
+   "url": "https://doi.org/10.1051/e3sconf/202671101011",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S35"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Time and cost characterisation of emissions from non-road diesel equipment for infrastructure projects",
+   "text": "The construction process contributes to pollutant emissions, particularly through the operation of diesel- and gasoline-powered equipment. In the past decade, a series of investigations were undertaken to quantify these emissions for a variety of non-road construction equipment performing different activities and undergoing different duty cycles, and a model to estimate quantities of six types of pollutant was developed. This paper uses that model to estimate emissions for four street and utility construction projects which no one has done previously. We combined information from company records with standard construction industry manuals to estimate total emissions for the projects and to examine the pollution patterns and magnitudes. The street construction projects all had similar emission profiles with a large peak at the beginning and a steady output of emissions throughout the dura",
+   "outlet": "International Journal of Sustainable Engineering",
+   "date": "2016",
+   "url": "https://doi.org/10.1080/19397038.2016.1218569",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S36"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Comparative Assessment Of Productivity And Greenhouse Gas Emissions In Mechanized Vs. Manual Beach Sand Mining And Sand Drying Methods",
+   "text": "The present study provides a comparative assessment of greenhouse gas (GHG) emissions and productivity between conventional (mechanized) and green mining (manual and solar-powered) methods of beach sand mining and drying in southern India. Three front-end loaders – JCB 433-4, Caterpillar 966H and JCB 407 were examined for their fuel consumption, productivity and associated GHGs emissions. Similarly, the productivity and GHGs emissions from the manual mining and solar drying methods were examined. The findings indicate that Caterpillar 966H had the highest productivity (262.07 tons/hr) but with a higher emission intensity of 0.158 kg CO2e/ton, whereas JCB 433-4 demonstrated greater fuel efficiency with the lowest GHG emission intensity of 0.064 kgCO2e/ton. On the other hand manual mining although having lower productivity (25 tons/hr), resulted in no direct emission of GHGs, highlighting ",
+   "outlet": "International Journal of Environmental Sciences",
+   "date": "2025",
+   "url": "https://openalex.org/W7216363652",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S37"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Realizing Net Zero Carbon Emissions for Sustainability of Existing and Aging Offshore Facilities",
+   "text": "Amidst global push towards sustainable future, efforts to drive down greenhouse gas (GHG) emissions towards net zero across all upstream assets and new developments are expected to intensify. This task has proven to be far more challenging for existing, aging offshore facilities both technically and commercially. This paper will share various fit-for-purpose options identified through rigorous front-end loading (FEL) processes which can be implemented on existing, aging facilities to accelerate and realize sustainable GHG emissions reduction efforts across all business value chain. Essence of decarbonization is in the reduction of major hydrocarbon emissions. Apart from carbon tax inclusion, proactive directives in zero continuous hydrocarbon venting and flaring in upstream facilities while maximizing renewable energy applications has already set the momentum. Existing, aging facilities ",
+   "outlet": "Offshore Technology Conference",
+   "date": "2023",
+   "url": "https://doi.org/10.4043/32335-ms",
+   "countries": [
+    "MY"
+   ],
+   "via": "OpenAlex",
+   "id": "S38"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Towards Realizing Net Zero Carbon Emissions for Sustainability of Existing and Aging Offshore Facilities",
+   "text": "Amidst global push towards sustainable energy, efforts to drive down greenhouse gas (GHG) emissions towards net zero across all upstream assets and new developments are expected to intensify. This task has proven to be far more challenging for existing, aging offshore facilities both technically and commercially. This paper will share various fit-for-purpose options identified through rigorous front-end loading (FEL) processes which can be implemented on existing, aging facilities to accelerate and realize sustainable GHG emission reduction efforts across all business value chain. Essence of decarbonization is in the reduction of carbon dioxide (CO2) and hydrocarbon emissions. Apart from carbon tax inclusion in decision making, proactive directives in zero continuous hydrocarbon venting and flaring in upstream facilities while maximizing renewable energy applications has already set the ",
+   "outlet": "International Petroleum Technology Conference",
+   "date": "2022",
+   "url": "https://doi.org/10.2523/iptc-22559-ms",
+   "countries": [
+    "MY"
+   ],
+   "via": "OpenAlex",
+   "id": "S39"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Towards Realising Net Zero Carbon Emissions for Sustainability of Existing and Aging Offshore Facilities",
+   "text": "Amidst global push towards sustainable energy, efforts to drive down greenhouse gas (GHG) emissions towards net zero across all upstream assets and new developments are expected to intensify. This task has proven to be far more challenging for existing, aging offshore facilities both technically and commercially. This paper will share various fit-for-purpose options identified through rigorous front-end loading (FEL) processes which can be implemented on existing, aging facilities to accelerate and realize sustainable GHG emission reduction efforts across all business value chain. Now an indispensable part of social and environmental responsibility, essence of decarbonization is in the reduction of carbon dioxide (CO2) and hydrocarbon emissions. Apart from carbon tax inclusion in decision making, proactive directives in zero continuous hydrocarbon venting and flaring in upstream faciliti",
+   "outlet": "Offshore Technology Conference Asia",
+   "date": "2022",
+   "url": "https://doi.org/10.4043/31408-ms",
+   "countries": [
+    "MY"
+   ],
+   "via": "OpenAlex",
+   "id": "S40"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "JUSTIFICATION OF TRANSPORT WORKS IN THE CONDITIONS OF A BLOCK QUARRY",
+   "text": "The increase in oil prices, consumables and tools is necessitate the re–equipment of mining enterprises in Ukraine. The share of automobile transport reaches 35–50 % in the dimension blocks production costs. The purpose of the work is to determine transportation costs (TC) of 1 m3 of blocks depending on the volume and transportation distance within the quarry; improving the transportation plan by solving transportation problems of linear programming. Fuel consumption and dimension block TC for three models of front–end loaders (FEL) were newly calculated on the basis of a comprehensive study. A comparison of the economic feasibility of FEL and dump truck (DT) use in certain mining conditions have been made. The rationalization plan (RP) of dimension blocks transportation within the quarry was newly proposed. The research was performed at the dimension gabbro quarry, blocks transportation",
+   "outlet": "Geoengineering",
+   "date": "2021",
+   "url": "https://doi.org/10.20535/2707-2096.5.2021.230667",
+   "countries": [
+    "UA"
+   ],
+   "via": "OpenAlex",
+   "id": "S41"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A multibody model of a wheel loader with pneumatic boom suspension and proving ground testing",
+   "text": "In this paper a multibody dynamic model of a wheeled tractor-front-end loader system with pneumatic boom suspension is created. A front-end loader was designed and manufactured to validate the dynamic model and to conduct proving ground tests. Comparisons of some simulation results with the measured data revealed that the proposed dynamics model can well describe the vibrations of the tested compact wheel loader. In addition, the results of tests for RMS acceleration and spectral densities at different speeds are presented.",
+   "outlet": "IOP Conference Series: Materials Science and Engineering",
+   "date": "2021",
+   "url": "https://doi.org/10.1088/1757-899x/1031/1/012009",
+   "countries": [
+    "BG"
+   ],
+   "via": "OpenAlex",
+   "id": "S42"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "การประเมินสมรรถนะการทำงานของรถคีบอ้อย Performance Evaluation of Sugarcane Grab Loader",
+   "text": "Research project entitled performance evaluation of sugarcane grab loader was aimed to study the working capacity and economic analysis of the machine. Three types of sugar cane grab loader were used in this study namely, front end loader, rear end loader and three wheels self-propelled grab loader, respectively. The key performance indicator were working capacity, fuel consumption, percent of the contaminants, break-even point and payback period. Based on the test results the working capacity of the three type of machine was 30, 32 and 39 ton/hr, respectively and the fuel consumption was 14.8, 10 and 11 l/hr, respectively. The percent contaminants was found to be 4, 3 and 3, respectively. The economic analysis showed that the break-even point of the machine was 1959, 2005 and 9425 tons/year, respectively. The operation cost of the machine was 36, 29 and 32 Baht/ton, respectively. Consid",
+   "outlet": "Frontiers in Engineering Innovation Research",
+   "date": "2018",
+   "url": "https://openalex.org/W2920307863",
+   "countries": [
+    "TH"
+   ],
+   "via": "OpenAlex",
+   "id": "S43"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Field test of neural-network based automatic bucket-filling algorithm for wheel-loaders",
+   "text": "Automation of earth-moving industries (construction, mining and quarry) require automatic bucket-filling algorithms for efficient operation of front-end loaders. Autonomous bucket-filling is an open problem since three decades due to difficulties in developing useful earth models (soil, gravel and rock) for automatic control. Operators make use of vision, sound and vestibular feedback to perform the bucket-filling operation with high productivity and fuel efficiency. In this paper, field experiments with a small time-delayed neural network (TDNN) implemented in the bucket control-loop of a Volvo L180H front-end loader filling medium coarse gravel are presented. The total delay time parameter of the TDNN is found to be an important hyperparameter due to the variable delay present in the hydraulics of the wheel-loader. The TDNN network successfully performs the bucket-filling operation aft",
+   "outlet": "Automation in Construction",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.autcon.2018.10.013",
+   "countries": [
+    "SE"
+   ],
+   "via": "OpenAlex",
+   "id": "S44"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "FROM CONCEPTION TO EXECUTION: How the FEL Methodology and the Multidisciplinary Team Prevent the Collapse of Structures During Assembly",
+   "text": "This article proposes a technical basis for transmission line projects, using the FEL — Front-End Loading methodology, from FEL 1 to FEL 5, taking as a reference a real accident involving the collapse of a tower during assembly. It demonstrates that the failure does not lie in a single standard, but in the absence of integration between disciplines, normative criteria, procedures, normative instructions and risk analysis at each phase of the project. No names, no companies, just technique.",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2026",
+   "url": "https://doi.org/10.5281/zenodo.25136468",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Simulation of the impact of mine face geometry on the energy efficiency of short-distance haulage mining operations",
+   "text": "In most surface mining, overburden removal operations require haulage over short distances. This is a key operation for companies using the strip mining method, because of the large amounts of waste to be removed. Other methods and operations also adopt this type of transport, using dozers, excavators, front-end loaders and haul trucks. A comparison of different haulage options for short distances with respect to energy efficiency in open-pit mining is needed, but only a limited number of recent studies have considered energy efficiency as a key variable in mining projects. This study therefore seeks to develop a mine design that is able to achieve greater energy efficiency without affecting the performance of mining operations. For this purpose, simulation tools and comparative analysis among several equipment options are used. After implementation, a 14% reduction in specific fuel cons",
+   "outlet": "Mining Technology Transactions of the Institutions of Mining and Metallurgy",
+   "date": "2016",
+   "url": "https://doi.org/10.1080/14749009.2016.1170990",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Sanitary Landfill Planning, Design and Operation",
+   "text": "Sanitary landfilling is the most common method of ultimate disposal of solid wastes. It is an engineered method of disposing solid wastes on land in a manner that minimizes environmental hazards and nuisances. This chapter discusses the basic factors for a sanitary landfill site selection, facility design, and operation. The site selection of a sanitary landfill is perhaps the most difficult and controversial issue of the planning process. The type of soil available at the site will be an important factor in the design and operation of a sanitary landfill. The equipment most commonly used in landfilling is crawler tractor, front-end loader, rubber-tired front-end loader, grader, scrapper, dragline and compactor. There are two basic methods of landfilling: area method, and trench method. Leachate control and treatment is considered a major requirement of sanitary landfill design and opera",
+   "outlet": "Routledge eBooks",
+   "date": "2017",
+   "url": "https://doi.org/10.1201/9780203740217-3",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Energy Saving on a Full-Size Wheel Loader Through Variable Load Sense Margin Control",
+   "text": "This paper presents the formulation of a variable load sense control strategy suitable to achieve power savings in hydraulic systems using postcompensated load sensing (LS) hydraulic control architectures. Such architecture is typical in off-road construction machinery. The paper also describes the application of the proposed control strategy referred to as variable load sensing margin (VLM) on a full-size wheel loader. The paper first presents the rationale for the proposed strategy, showing how the state-of-the-art LS architecture present in commercial machines has a margin for lowering the throttling losses present at the control valves. A feedforward controller, derived from an empirical study on a reference vehicle, is used to control the flow to the front-end loader functions. Test results show improvements of the hydraulic power consumption up to 45%, based on the commanded speed ",
+   "outlet": "Journal of Dynamic Systems Measurement and Control",
+   "date": "2021",
+   "url": "https://doi.org/10.1115/1.4052821",
+   "countries": [
+    "IT",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  }
+ ],
+ "needs": [
+  {
+   "type": "inadequate",
+   "driver": "safety",
+   "crops": [],
+   "region": [
+    "TR",
+    "global"
+   ],
+   "sources": [
+    "S1",
+    "S2",
+    "S4",
+    "S6",
+    "S12",
+    "S13",
+    "S17",
+    "S20",
+    "S29"
+   ],
+   "tr": {
+    "title": "Kabin iniş-binişinde operatör yaralanmaları ve çevredekilerin ezilme/çarpılma riski",
+    "statement": "Ön yükleyicili traktör ve yükleyicilerde operatörlerin kabine iniş-biniş (ingress/egress) sırasında yaralanması ve bom/kova kaynaklı görüş kısıtları nedeniyle çalışma sahasındaki yayaların çarpılması veya ezilmesi sonucu ölümcül kazalar yaşanmaktadır.",
+    "shortfall": "Mevcut yükleyici montajları ve kabin erişim tasarımları operatör iniş-biniş güvenliğini sağlayamamakta; görüş kör noktaları çalışma alanında bulunan yayaların fark edilmesini engelleyerek ölümcül kazalara yol açmaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Operatörün kabine güvenli iniş-binişini sağlayacak ergonomik erişim basamak/tutamak geometrisi ve çalışma alanındaki kör noktaları ortadan kaldıran çevre algılama sistemleri entegre edilmelidir."
+   },
+   "en": {
+    "title": "Operator injuries during ingress/egress and pedestrian strike/run-over hazards",
+    "statement": "Front-end loaders and tractor front loaders are frequently involved in fatal accidents due to operator injuries during cab ingress/egress and blind spots that lead to pedestrians being struck or run over in work zones.",
+    "shortfall": "Current loader mount geometries and access points fail to prevent falls during ingress/egress, and blind spots around the boom and bucket obscure nearby workers, resulting in fatal impacts.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Machinery must incorporate ergonomic cab access geometry to prevent falls during ingress/egress and integrated blind-spot detection to protect surrounding personnel."
+   },
+   "strength": "strong",
+   "id": "m31-N1"
+  },
+  {
+   "type": "better_exists",
+   "driver": "energy_cost",
+   "crops": [],
+   "region": [
+    "TR",
+    "global"
+   ],
+   "sources": [
+    "S22",
+    "S25",
+    "S48"
+   ],
+   "tr": {
+    "title": "Kontrol valflerindeki kısılma kayıpları ve yüksek hidrolik enerji tüketimi",
+    "statement": "Tarım traktörü ön yükleyicilerinde kullanılan geleneksel hidrolik ve yük algılama (load-sensing) kontrol mimarilerindeki kontrol valflerinde yüksek kısılma kayıpları (throttling losses) meydana gelmekte, bu durum yakıt tüketimini artırmaktadır.",
+    "shortfall": "Mevcut monoblok ve geleneksel yük duyarlı hidrolik sistemler, çalışma çevrimindeki değişken yük taleplerine uyum sağlayamayarak pompadan üretilen hidrolik enerjinin önemli bir kısmını ısı ve kısılma kaybı olarak tüketmektedir.",
+    "better_versions": "Rejeneratif hidrostatik tahrik konfigürasyonları ve hidrolik güç tüketiminde %45'e varan tasarruf sağlayan değişken yük algılama marjı kontrolü (variable load sense margin - VLM).",
+    "why_not_adopted": "Gelişmiş ileri beslemeli kontrol algoritmaları, ek sensörler ve değişken marjlı valf mimarilerinin getirdiği ilk yatırım ve entegrasyon maliyetleri.",
+    "requirement": "Ön yükleyici hidrolik sisteminde kontrol valfi kısılma kayıplarını minimize edecek ve değişken yük taleplerine göre pompa marjını uyarlayarak hidrolik güç tüketimini azaltacak mimari kurulmalıdır."
+   },
+   "en": {
+    "title": "Throttling losses in control valves and excessive hydraulic power consumption",
+    "statement": "Conventional hydraulic and load-sensing architectures on tractor front loaders suffer from high throttling losses at control valves, driving up fuel consumption.",
+    "shortfall": "Standard monoblock and conventional LS hydraulic systems cannot adapt operating pressure margins dynamically to cycle demands, wasting hydraulic power through valve throttling.",
+    "better_versions": "Regenerative hydrostatic drive configurations and variable load sensing margin (VLM) control achieving up to 45% hydraulic power consumption improvements.",
+    "why_not_adopted": "High integration costs, extra sensor requirements, and complex feedforward control architectures.",
+    "requirement": "Hydraulic control architectures must minimize valve throttling losses and dynamically adjust load-sensing margins to reduce hydraulic energy consumption."
+   },
+   "strength": "medium",
+   "id": "m31-N2"
+  },
+  {
+   "type": "better_exists",
+   "driver": "safety",
+   "crops": [],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S28"
+   ],
+   "tr": {
+    "title": "Kaldırma sırasında kova seviyesinin korunamaması ve malzeme dökülmesi",
+    "statement": "Tarım traktörlerinde ön yükleyici bomu kaldırılıp indirilirken kova açısının elle sürekli düzeltilmesi gerekmekte; aksi takdirde yük dökülmekte veya traktör dengesi bozulmaktadır.",
+    "shortfall": "Standart mekanik veya hidrolik ön yükleyiciler bom hareketi boyunca kova paralelliğini otomatik olarak hassas biçimde koruyamamakta, operatörün sürekli manuel müdahalesini gerektirmektedir.",
+    "better_versions": "Tarım traktörleri için otomatik seviyelemeli (automatic levelling) ön yükleyici mekanizmaları.",
+    "why_not_adopted": "Ek mekanik bağlantılar veya elektro-hidrolik valf maliyeti ve sistem karmaşıklığı nedeniyle standart tarım traktörü ön yükleyicilerinde fabrika çıkışı evrenselleşmemiştir.",
+    "requirement": "Bomun kaldırma ve indirme çevrimleri boyunca yükün dökülmesini engelleyecek şekilde kova açısını otonom/otomatik olarak sabit tutan seviyeleme sistemi sağlanmalıdır."
+   },
+   "en": {
+    "title": "Inability to maintain bucket levelling during lift and material spillage",
+    "statement": "When lifting and lowering tractor front-end loaders, continuous manual correction of the bucket angle is required to prevent material spillage and vehicle instability.",
+    "shortfall": "Conventional tractor front loaders lack precise automatic parallel levelling across the boom stroke, requiring continuous manual operator intervention.",
+    "better_versions": "Front end loaders with automatic levelling for farm tractors.",
+    "why_not_adopted": "Additional mechanical linkage or electro-hydraulic valve costs and system complexity limit their universal adoption on standard farm tractor loaders.",
+    "requirement": "The front loader must automatically maintain bucket angle throughout boom lifting and lowering cycles without requiring manual operator correction."
+   },
+   "strength": "weak",
+   "id": "m31-N3"
+  },
+  {
+   "type": "better_exists",
+   "driver": "safety",
+   "crops": [],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S42"
+   ],
+   "tr": {
+    "title": "Yüklü veya yüksüz seyirde şasi titreşimleri ve boyuna salınım (pitching)",
+    "statement": "Tekerlekli traktör-ön yükleyici sistemlerinde taşıma ve seyir esnasında engebeli arazide bom kütlesinin yarattığı dinamik salınımlar ve titreşimler operatör konforunu bozmakta, çekişi düşürmekte ve stabiliteyi tehdit etmektedir.",
+    "shortfall": "Rijit bom bağlantısına sahip standart yükleyiciler zemin kaynaklı ivmelenmeleri doğrudan traktör gövdesine ve akslara iletmektedir.",
+    "better_versions": "Pnömatik bom süspansiyon sistemleri (pneumatic boom suspension).",
+    "why_not_adopted": "Süspansiyon akümülatörleri ve kilitleme valflerinin sistem karmaşıklığını ve bakım gereksinimini artırması.",
+    "requirement": "Farklı seyir hızlarında ölçülen RMS ivmelenmeyi ve gövde titreşimlerini sönümleyecek bom süspansiyon altyapısı entegre edilmelidir."
+   },
+   "en": {
+    "title": "Chassis vibration and pitching during laden/unladen road and field travel",
+    "statement": "In wheeled tractor-front loader combinations, dynamic boom oscillations over uneven terrain cause severe vibrations, operator fatigue, and reduced vehicle stability.",
+    "shortfall": "Standard rigid-arm front loaders transmit terrain shocks and boom bounce directly to the tractor chassis and axles.",
+    "better_versions": "Pneumatic boom suspension systems.",
+    "why_not_adopted": "Increased component complexity, requirement for lock-out valves, and extra accumulator maintenance.",
+    "requirement": "The loader assembly must integrate boom suspension capable of damping dynamic bounce and reducing RMS acceleration at varied travel speeds."
+   },
+   "strength": "weak",
+   "id": "m31-N4"
+  },
+  {
+   "type": "inadequate",
+   "driver": "crop_quality",
+   "crops": [
+    "şeker kamışı"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S43"
+   ],
+   "tr": {
+    "title": "Ön kepçeli kıskanç yükleyicilerde yüksek yakıt tüketimi ve yabancı madde oranı",
+    "statement": "Şeker kamışı yükleme operasyonlarında kullanılan ön kepçeli yükleyiciler (front end grab loader), arka yükleyici ve kendinden yürür 3 tekerlekli alternatiflere kıyasla daha yüksek yakıt tüketmekte ve ürüne daha fazla yabancı madde karıştırmaktadır.",
+    "shortfall": "Ön kepçeli yükleyicinin yakıt tüketimi 14,8 l/saat (arka yükleyicide 10 l/saat), yabancı madde oranı %4 (alternatiflerde %3), çalışma kapasitesi 30 ton/saat ve işletme maliyeti 36 Baht/ton ile rakiplerinin gerisinde kalmaktadır.",
+    "better_versions": "Arka yükleyici (10 l/saat yakıt, 32 ton/saat kapasite) ve 3 tekerlekli kendinden yürür kıskanç yükleyici (11 l/saat yakıt, 39 ton/saat kapasite).",
+    "why_not_adopted": "Ön yükleyicilerin çiftliklerde genel amaçlı traktör ataşmanı olarak hazır bulunması ve çok amaçlı kullanılabilmesi nedeniyle verimsizliğe rağmen tercih edilmesi.",
+    "requirement": "Ön yükleyici kıskanç geometrisi ve hidrolik kontrolü, yabancı madde oranını %3 veya altına, yakıt sarfiyatını ise 10 l/saat seviyesine düşürecek şekilde optimize edilmelidir."
+   },
+   "en": {
+    "title": "High fuel consumption and crop contaminant rate in front grab loaders",
+    "statement": "Front-end grab loaders in sugarcane handling exhibit higher fuel consumption, higher impurity contamination, and lower throughput compared to rear-end or three-wheeled self-propelled grab loaders.",
+    "shortfall": "The front-end loader consumes 14.8 l/hr of fuel (versus 10 l/hr for rear-end loader), results in 4% contaminants (versus 3%), yields a lower capacity of 30 ton/hr, and costs 36 Baht/ton to operate.",
+    "better_versions": "Rear-end grab loaders (10 l/hr fuel, 32 ton/hr capacity) and 3-wheel self-propelled grab loaders (11 l/hr fuel, 39 ton/hr capacity).",
+    "why_not_adopted": "Front-end loaders are widely available as multi-purpose tractor attachments on farms, leading owners to use them despite operational inefficiencies.",
+    "requirement": "The grab loader attachment and hydraulic cycle must be re-engineered to lower fuel consumption to 10 l/hr and keep crop contaminants at or below 3%."
+   },
+   "strength": "weak",
+   "id": "m31-N5"
+  },
+  {
+   "type": "inadequate",
+   "driver": "other",
+   "crops": [],
+   "region": [
+    "ES",
+    "global"
+   ],
+   "sources": [
+    "S23"
+   ],
+   "tr": {
+    "title": "Ön yükleyicilerde yüksek arıza oranı ve beklenmeyen duruş maliyetleri",
+    "statement": "Ön yükleyiciler (palas cargadoras frontales), zorlu çalışma koşullarında yüksek arıza oranı (alto índice de fallas) göstererek en kritik ekipman haline gelmekte ve yüksek ekonomik kayıplara yol açmaktadır.",
+    "shortfall": "Geleneksel ön yükleyici tasarımları ve mevcut plansız bakım yaklaşımları, ağır çalışma şartlarında sık mekanik ve hidrolik arızalanmaları engelleyememektedir.",
+    "better_versions": "Güvenilirlik merkezli bakım (RCM II - Confiabilidad RCM II) planlaması ve bileşen arıza takibi.",
+    "why_not_adopted": "Önleyici ve durum bazlı kestirimci bakım altyapılarının standart yükleyici filolarında kurulu olmaması.",
+    "requirement": "Ağır yük döngülerinde bileşen ömrünü uzatan, kritik arıza noktalarını izleyen ve güvenilirlik merkezli bakım standartlarına uygun tasarım mimarisi uygulanmalıdır."
+   },
+   "en": {
+    "title": "High failure rate and downtime costs in front loader operations",
+    "statement": "Front-end loaders operating under demanding conditions exhibit high failure rates, causing significant downtime and economic losses as critical fleet equipment.",
+    "shortfall": "Standard front-end loaders lack structural resilience and diagnostic feedback, resulting in frequent mechanical/hydraulic failures and unpredicted stoppages.",
+    "better_versions": "Reliability-Centered Maintenance (RCM II) frameworks and structured fault tracking.",
+    "why_not_adopted": "Lack of integrated condition-monitoring hardware and structured maintenance management on standard loader platforms.",
+    "requirement": "Load-bearing and hydraulic components must be designed for higher mean-time-between-failures under cyclical loads, supporting reliability-centered maintenance."
+   },
+   "strength": "weak",
+   "id": "m31-N6"
+  }
+ ],
+ "rejected": [],
+ "born_for": {
+  "tr": "",
+  "en": ""
+ },
+ "not_found": {
+  "tr": "İspanya ve Türkiye özelinde tarım traktörü ön yükleyicilerinin toprak sıkışmasına etkisi, elektro-hidrolik joystick kullanım oranları ve yerel regülasyon uyum maliyetlerine dair saha verisi paket içinde yer almamaktadır.",
+  "en": "The source packet lacks empirical field data on soil compaction effects, electro-hydraulic joystick adoption rates, and specific local regulatory compliance costs for tractor front loaders in Spain and Turkey."
+ },
+ "counts": {
+  "news": 21,
+  "paper": 27
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "linked": []
+}

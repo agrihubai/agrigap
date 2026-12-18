@@ -1,0 +1,75 @@
+{
+ "started": "2026-12-18T12:17:39+00:00",
+ "machines": [
+  "m11",
+  "m31",
+  "m01"
+ ],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.7-flash",
+  "gemini-3.6-flash",
+  "gemini-3.5-flash",
+  "gemini-2.5-flash"
+ ],
+ "results": {
+  "m11": {
+   "status": "ok",
+   "sources": 66,
+   "needs": 6,
+   "rejected": 0,
+   "log": [
+    "google_news/tr: 0",
+    "google_news/es: 9",
+    "google_news/en: 29",
+    "google_news 4s",
+    "gdelt: HTTPError",
+    "gdelt 12s",
+    "openalex/tr: 1",
+    "openalex/es: 2",
+    "openalex/en: 25",
+    "openalex 2s",
+    "gemini 135s"
+   ]
+  },
+  "m31": {
+   "status": "ok",
+   "sources": 48,
+   "needs": 6,
+   "rejected": 0,
+   "log": [
+    "google_news/tr: 2",
+    "google_news/es: 0",
+    "google_news/en: 19",
+    "google_news 4s",
+    "gdelt: HTTPError",
+    "gdelt 15s",
+    "openalex/tr: 1",
+    "openalex/es: 2",
+    "openalex/en: 25",
+    "openalex 2s",
+    "gemini 52s"
+   ]
+  },
+  "m01": {
+   "status": "ok",
+   "sources": 90,
+   "needs": 6,
+   "rejected": 0,
+   "log": [
+    "google_news/tr: 10",
+    "google_news/es: 30",
+    "google_news/en: 22",
+    "google_news 5s",
+    "gdelt: HTTPError",
+    "gdelt 11s",
+    "openalex/tr: 7",
+    "openalex/es: 10",
+    "openalex/en: 25",
+    "openalex 2s",
+    "gemini 175s"
+   ]
+  }
+ },
+ "finished": "2026-12-18T12:25:38+00:00"
+}

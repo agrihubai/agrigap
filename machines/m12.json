@@ -1,0 +1,636 @@
+{
+ "machine": "m12",
+ "group": "fertilising",
+ "tr": "sıvı gübre tankeri",
+ "en": "slurry tanker",
+ "es": "cisterna de purín",
+ "date": "2026-12-19",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Dos hospitalizados tras caer en una cisterna de purín en Guitiriz",
+   "text": "",
+   "outlet": "El Progreso de Lugo",
+   "date": "2024-09-06",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRW1jTFl0dUFvempIeExLd3pKRFlUeVQ1OFYzcl9BaS10dnpYbU5mZ3pESGs2czNMcUp5azBiUDI4dm83ZS0tdTEyX3JkSURsLWd0YXh5eXVsRDNCeEM5LXJFR0VUTEFFU3VjVXlTblpVQU5LODBzWU5yNXdpbGZndjdEUTM0VzM2X1JCcjJrTXRncWxmSm10UGc0cXp1eU1kV3NteGxoSmjSAa4BQVVfeXFMTnlmTldna0lkSVVDLVBUVktlZWNtVDlBR0FpT3g2Zi1wLXVpMzRQbi1LYzQ4TURkU0lxZ2dUSG5sa1FJcGREYkpQaXdjUlNHOHJya2JfRU1ld2ZTSlludjcyTS1CLWVtNVZhQWxHZFN4T3dZdVVTaUppcHZLdXZjTDh1OUNXakFlWGNVN2JtU3R1WG5rZVJDbF8xbk92NmpXN1RwOWRLUjZGX2ZTbVd3?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Dos heridos graves tras caer en una cisterna de purín en Guitiriz",
+   "text": "",
+   "outlet": "La Voz de Galicia",
+   "date": "2024-09-06",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOenJMaFdhck9jVHAtSFZzRThJa2xRMU9fZXpXVkJuQ3lYd280ZFZrVjRCYU5keTVjSmp0MEpwTFAxMHpZYkYwVlJlTzhGb1dIeGRVaHN2LVdrdUl6V3JnZXNNVEs0TWloWlRENmRfQUh6YTVveVVEQXNIOTlCVllMcktCVDR2cnJfdC1WZE9UVUVYSEVubHNXUjRLQnJoU0dJQUZ5WU1GQzJJME10MjlHSXBrVTRrRDE1cEpOZVFQQ1ZxUW9rVERqY1FqU294VmpTaEdF0gHvAUFVX3lxTE9neUhmMUs0cEwtdkN0cWUtWTVmUkJrMUZrVXJTR1c1MG9QcnhWS3BYNlpjbU16V1VzbXFjNEpnZkMtbFI4RHpuNnhVak5CUGl6dXVCV2RPeEhSMlhVd0Y2aHdhTVRBV2RuRS1uNDBHRmZKdXpJeXc3VmZmOEJUM1IzUWdKOUt2aDBoTklTTXptUUNqZ255ai0yTXB6MkUzdi11OXBMOGZqMVRhbFFQY2U0WjRYVDN2YThwcXVfQzJmMGtmN3hNWVBmTURXaGlCSXJOVGxnMkJFNW9xX215OEo2bGtkdVZWTEMzbGRlQWZ3?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Distribución de purín, un aliado natural",
+   "text": "",
+   "outlet": "Profesional AGRO",
+   "date": "2024-03-21",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcmtqOHJOejlDUlMwSUg2aXFEYzdjTjg4bkNWRGxaa19iYTdpS1dJbTdIUFEtVG8wS2MyZ0tMTTNfVDcxRlVKQ3RsaGoxNzFTdjNUMXFTeVNFLWhpbXhtNUg3OFpaLWVKQW5qdHF4eXFoZUdzdzFycTBDOV9mX0ZYamY5UldrWFlP?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Muere un motorista tras chocar con un tractor en el Alto de San Martiño, en Dozón",
+   "text": "",
+   "outlet": "Faro de Vigo",
+   "date": "2026-10-10",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSUhwWGplMGNMd2VmMnFTMW9QSEQtX2EwcThUdGJfLWw3S0lhTUJ1VlBQanNBTm5kWHRVNldFcG1CVFR6M1pHVU4yQWJtellYZkFnajJiSWxCZzIxWS1JQ0lOQ2tnaXAxX2huUWVkWGRxQmFvTlZSdTA0bngySUROYUEtcE1mak1rOUJTQkRhdGRJdlVOak1NMnlWMUZiODlLSC1NZUFHZEcwdWPSAbABQVVfeXFMTWp4b2NBUjdpR3VtbmtQUTBTLW9WTkVaZVQxV0tZVGtlNm9GXzljTEtxbnZZTVl1MmxPNVFpdXJ4cWpEVFJka09zOTVVeGJ5MWhsOXREZzBlV3dCYWdpaW1JYU5aZmFvVkhZQ21SclZFMlAtUndsS3BDWmRyal9DMXJ4aVk5alBqVjhSOC1wdDgyWE5IWjJmb2FLSHoyLXJEWk1IcFhFRGFNdXdyTDVveEg?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Cuba grande, ¿ande o no ande? Las dudas sobre la gestión de purines en Galicia",
+   "text": "",
+   "outlet": "El Progreso de Lugo",
+   "date": "2025-05-28",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLVFqSlJ1VGhhcFVlZ1V4NkJaVUlRYjV5WDFEaEFWMU5JZGVMUDBnQXFrS05FUlV4d2RScGNUNWpRSGEyeGpFQmN1c1R0MlJkNUtQYk1WNFZlRzhyZ1hXVHUxbTE1RkZ0dTR4MFdvNlV4N3RlREJQMHl3UldneWVRdmRxZV9icWFmUGRsRnk3dFlmS0t6eTNZRNIBngFBVV95cUxNY1UzQ2VNMFNxZ1M3NmVaa2ZrZmNqTUJ6bWJHLTdDcXpvdGJrbWw4QVVsLWRSLVdEcmxLOGh3WGktcFBPb1dldUcwWnJPejR1a3kxZ2IzRFVOak14R3BuTWhaRWVidDZlemt1V2tTZnVsYUNZbllVXzl4dmp0MHlXRWtZU1VocWZpMEQwQ3Z1OXk5czBpSGtEUDhORTlKQQ?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Sigue en la Uci el hombre que auxilió a otro que cayó en una cisterna de purín en Guitiriz",
+   "text": "",
+   "outlet": "El Progreso de Lugo",
+   "date": "2024-09-07",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUTExdFF6MkxxWU05U0ZFWW1Tb2JOdHBGemtoUTJlNm1NUTJ1TTYwUmwxOW43bC1zeGJaM3g1ZWR4WlB2eGpacTh2S0Y2TkI5b1lBT1Q2RVlMWl9fTG9qNUhSY1RKSWFBZEJPQloxQ2N5dWdGLTRrT0lLWUpEUE1GckdQcHVZQzVJQ2dYcjBZV25YZE5ackZmZkJvWUp2QzYxWXVhUTlLNnnSAa4BQVVfeXFMTWZtSmd3aXh6MTNmQWttRzFmS2RNcVVfWldvYzlnZUp0SlFhTk5STmREdXJwODFQWHE4ZkNMWlEySzN4NWl3TTZ6bE4wNjBFekx2X1V1YUNTcHdPNTVLck4xZjVOcDkxT0N3UjB3bTUzZ29PTnpFYUhGYnFwcTZkUGM0MUs3amlHUTNLbXdlbWJJMVJ4Q1pWQ3FuUi1BaEo1eDhST3ZlRkd5T28tdFVB?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Farming company fined after 19-year-old suffers broken back in tractor overturn",
+   "text": "",
+   "outlet": "HSE Media Centre",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZnVCcVZyUkg2SkhSbjhXUFI3aFBhNjVueWotU182d3VVbW5qWkRmZHliUTF0d0RNaTJJRXBCYWplTFh3azZWN3llTTEwbnRsNmpzVmZJcmw3eHRHbUxZSFdBYjB2MHRiaUo5aXdSWlB4VXhfSXEtUU5ULTlYMW10MUp3LTRmcXk3VHQtTmdnMWxHRmxVZmhUcDFsdThNRnMxS0xuN0dZR1BtejZBOWxJRkR3TGZrWEE?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Slurry tanker overturns on roundabout after collision in Co. Armagh",
+   "text": "",
+   "outlet": "Agriland UK",
+   "date": "2026-05-14",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQmdteFV6X1hHWHM0alpuY0JzbUFKREdCR3RuTlpwczNMYVNCakJXWkhjZEV2emFId09BbFZzamN5Z0JuRm9NeE1tVjBVZm1vYWdpY2xmS2FIbGg1dmg1SW5abldRWGlkNTVzWTd0Vi1QRnNCeVpsQlFqSXpVTVNjdHZGNWNUbGQySFMyYmJrMmtPdVVxT2dHY1ljZm1mUk1XR1JFN1VqcG9DUXc?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Busy Portrush road blocked due to an overturned slurry tanker - avoid the area",
+   "text": "",
+   "outlet": "Farming Life",
+   "date": "2026-04-21",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaEVrd3NCR0VQUjYxZVF4YkhPQkR4LTRPdkdjTlJqOVFZc08xYTZIbzgwR2VoeUdJSE9TTC1rRnhnYWpoS3Z2dTB6eDA4UmxCZ3NEdmdmaEROT0NEUFlyLXlRbEZXM0lBYWJDbkFudDFKMlNSUE1xT3JFa3pPWDdPdU52SWxtVnU5QXNqZ0QzenJLc0dtbFMyb0NtblpiZmpEYzl0ZVRZQlJkUkhjNE96M2lQS2RpanAxbFAtNmZOaWRYMGNMd2VHSlYwbkhKNkhhYUE?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Crossland Tankers launches new slurry tank - News",
+   "text": "",
+   "outlet": "Commercial Motor",
+   "date": "2024-04-09",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNEtkMDFaTEhSclhXQWotdzZmMkZERmZLUzFWMUx0Tl9JQmlKQ2gtZUJqb2syMjBNYmFFN2pOaWNNTUtwRTNxdUpCMUsxNHl5My1GTUs1STdDbmRiSU94V01wbm05c25Cb1F6Q0lhVHNIWG9XeVY5aElDQ2xhWjZVSURIT2g2RGRtQjBBQmJncTI?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Dairypower aeration system improves nutrient value and reduces fodder costs | Farm News",
+   "text": "",
+   "outlet": "Farmers Guardian",
+   "date": "2025-12-12",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQlU5TWVsMDJOU2dLQU10eVpkTmUyYlZlZmQydjR2ZTNPX0JCYndIN0l4UFF5VlpFOEh0N2ZHa1Fld0Q4S3dZbXZWRTFNNUVibS1XU1h6eVd0NGpUcGFuQjFSNE45cDFSTklaci1wbDJfTzdxMm1GS2EwU2dPMGtZRk1fcWl0T0tWeGZPSjBSMk5DMm56R3FIUm1JUmxyVDhJdUw5Z3FsSVhLbU9UOUp4cGZR?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "NAAC contractor price guide 2026-27",
+   "text": "",
+   "outlet": "Farmers Weekly",
+   "date": "2026-05-11",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GOG9wZXJsWkpLanBKdHpaWmp0NF9BRUx3YzBMeGtLbks5elpHTXRoOVlKM1NlakhhRnhkZExsNU41SElzSmxwdm14S1ZjZ2dhLWJMV2JubTVLVjBMTVVBUnBsT0JmNFhNa0JvRkFFa2thN2tqdVE?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "One dead and dozens injured as Danish train hits tanker and derails",
+   "text": "",
+   "outlet": "BBC",
+   "date": "2025-08-16",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pSTl6SjFuTzRyX3FFSEtwd1lRRUo2enM0b2xVaFpUMjNNME5VbDh3V1U2aW40akJGV3FiQ1Jfd0hsM1FOSks2SkF3WTBnaUQxU2RVSndHT0U5UQ?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Investigation into train and tractor crash clears farmer of wrongdoing",
+   "text": "",
+   "outlet": "Agriland UK",
+   "date": "2026-05-21",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWlJRZjlOVjRhODg4TnlJNmJWRTFHVHNJUGdUVVZIWGRDUko4Y0ozekJTNVRhd1R2akV0UWI4YjI3VjVBWTJHRUh3ZEhETEpINzhhWGMxdEpTM2xvbDZucVJpYVFGdFU3S1owQ2plUkFmNVNYQkNScjdHLWlPSDRRaWJLQXd0NGF3cHk5X25xb0lSY0M4SnhJbXk5Z0s4UHdCMF9oMXpkUWdTSHdHRmlYTg?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "NAAC contractor price guide 2025-26",
+   "text": "",
+   "outlet": "Farmers Weekly",
+   "date": "2025-04-30",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OMWVBc1hvMEpZRUhlcGprRHNPanJEdkhEUWt2LTdSWW9rOFp3Wl9DSzk4eG9zSWYyMW05OU5tanRubEhYSmF5T1lQcUYwTkg5UVhfV3N1VjNFcUNWOV9LTUdxUDRRZG9VWS1wN2R0NmNZWGlHNHc?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Mastek to unveil new remote slurry pump and 4000-gallon tandem tanker",
+   "text": "",
+   "outlet": "Irish Farmers Journal",
+   "date": "2026-11-19",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQUR2YTdwQTVuTGFaOTZIYUlGeXIzbU1wRDd1UDh4bkpJaFNZMmVpczNRWTd3QWNSOC15NWNhT05uRTh4SFJPb3RuMFBhd0F0d04zOVFZcFE0ekQ5RmZjN1lMR1BiT1FaWXdDRFJodlZjbkdWaG5NbG9iVzQtQzAxSkpYWmRBR3lhdlI5MXhUaFBRMkptVFdaOHZLQS0wQm5HWTB4bXdJTmxfSHE5eWptVm5MQlVyc2N5SkpEb2M1cm9kRS16SGo3Q1JnTQ?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Should farmers empty slurry tanks straight away?",
+   "text": "",
+   "outlet": "Agriland",
+   "date": "2025-01-16",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeGFQOEd3Y1hFSEhqaU1JX1BWbFlzb1hvRzB0dU1TN0g2MWpMVGlzMGhELW1mejdwVWNTMGx0M1BWay00ZTN2dU5JY2pZdlVqWElNQWtWN3Q2UHM1NFNhZzRUNlV4ejVPS0JRMWxlWTA4ZkZFcTZZckl1UWwxc0FERkhZdlBySmI2Z2haT1NubDBlbGl3RHpMZmgzSQ?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Dairy farmers say updated TAMS reference costs a ‘lost opportunity’",
+   "text": "",
+   "outlet": "Agriland",
+   "date": "2025-09-26",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaXhZUUlYQ3V6WUplcENGZnNtUXA1OWN4amVtbnBJUkJaUnRWZWE3UlByYTFRRmphU3UyN2FmQVNDX09qTkplbm9KM3p2WjdtdlQtYlNrQlotREJQd0YwVGEyeFlZLVg2eEwxbHdab0htUWdVNFBBSkhPb0lXaml5Y2VmSVg3OEUxcDR6WUVCbFY5Nk42MkZhNXRkWnkwNGJKUThScExR?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Trailing and flexi shoes - what are the options on the Irish market?",
+   "text": "",
+   "outlet": "Irish Farmers Journal",
+   "date": "2025-01-08",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQXB4TUQ1Vm45XzhqOTljb1NhbWtQVkJxRWRRY0YzWVFQejVIRXdydWE2T1lNaVU5UC1pVGJKeVpLcWNWdUV3UU5zazBBVnVnRlVyRkUxVzRsQjlsNU92LXVWcWw4d21FSTNDc2tOM3FFZE9FZF9pbmtrWGMwNUU1aHFJMEE0QURmRng5OWpOcGlmS3V0LVlYNzlMWHJvWE5RaGtGQnYzNU11Y0NLRGRqVXFYZXd2LWtGd3h4aTBOQzNWbGlDamc?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Bus and slurry tanker damaged in Raphoe collision",
+   "text": "",
+   "outlet": "Donegal Daily",
+   "date": "2026-09-08",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUDgxVlRTaG9YdlNzWkZNVExueHN6eVVmdWJJLUF4aTBsQ2JEU2VaSnBfRG9MSDlIZ0QzblJlUXJET1NxUE1LUGlGY3FRV0VBOGRTbHVaX2ViWkdodDkyRlI4QzUtN1ZIYkZSWXltTXB1bEtQeTBRTzNWb1Fzam5lclRMR3g4UlM3eE0xQ2JQRF9SRTdj?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Hill farmers facing massive sheep dip disposal costs",
+   "text": "",
+   "outlet": "Irish Farmers Journal",
+   "date": "2026-02-25",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSTMwSHh0b25CRFM3U1hpRWQ5WnlvYXNCV3gwVDhlMVMzNHoxeHdTMDYtSG53b1FBSjJ0ckx4MnFKdU95bnFFMmxMS0J4SlhUSGRvR1duSF80RkVFSzY2S2RaSTZIU0pIVHZFdnpoUm5PdmJmSmg1SUt0aWF4Xzg2M0NrSTlaenBJVENLOU8wTUNrQ3BYaFRvcGdGMFNQRGtK?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Truck driver jailed after careless driving seriously injured father of Conor Murray",
+   "text": "",
+   "outlet": "BreakingNews.ie",
+   "date": "2025-05-02",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNEVabWFMWHl2VkpSRHRLUURtZzBUM0FYNDJoeDg1ZnhDeWk0X2E0cGV2blJOMkwtZVZ6QkRBNm5SVENxcE5kTXF5MDVWUmZmMWdNWGRRdzFYekp3QzI5UV8yZ2Q4amxraUJZSEozeWcyNUh4RlJ1MXl4V2hPcU96c2hsUnZISnZpWHhlMHJ3cmZxQjZNTlNiNC1GcE5ESkFEajhhNzdaWkFWOFVpanBjY1loSU1ZSE1BNlB1VEg5am5scjI0YTFUbUxNbk4?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Man (60) killed on farm in Kilkenny",
+   "text": "",
+   "outlet": "Irish Farmers Journal",
+   "date": "2024-06-14",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdEYxX2E4aVpnOTBOVzdJY3pBemxGaG9raTlySXZhR1Z6UE9Jb0FXYkNZRkl3STQ0MTY5VEVSUi1aRGpGS0Q2STFIRFlnZjAzaFo1c0wxX0R1dnN0Z3BKX0kwcTN5bUZBTkJMTHJtUk15clM0Y3U2N28wVld0bVJ6ZFhNZGZMVHBfN2pfLWhR?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Comparison of Slurry Tanker Spreader and Drag-Hose Application Systems",
+   "text": "Comparison Of Slurry Tanker Spreader And Drag-Hose Application Systems Abstract Slurry consists of a mixture of solid and liquid faeces of cattle and small ruminants, barn cleaning water and straw. It is a mud consistency and a valuable organic fertilizer. It reduces the cost of chemical fertilizers and prevents environmental pollution. Tanker spreader or drag-hose application systems are used to distribute liquid manure. It is surface applied directly on the soil or injected or mixed below the soil at a certain depth. In this article, slurry tanker spreader or drag-hose application systems were compared in terms of soil compaction, bad odor potential, nitrogen conservation and time loss. Keywords: Slurry, tanker spreader, drag-hose application systems, soil compaction, bad odor, nitrogen conservation, time loss",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7241395180",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S24"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Detecting soil compaction through multispectral UAV images – A spatial analysis of traffic effects and compaction patterns in arable land",
+   "text": "Soil compaction induced by mechanical stress of heavy machinery and intensive field traffic can reduce crop yields and is one of the main threats to soil functions. Even though soil compaction is one of the most serious types of soil degradation worldwide, its detection on a large scale remains challenging. Current methods of soil compaction detection are limited to selective samplings and laboratory analyses, which are both labor-intensive. This study examines whether field traffic effects and soil compaction can be detected non-invasively on field scale using multispectral UAV (unmanned aerial vehicle) images. The objective of the study is to establish a link between soil properties, crop yields and multispectral images in order to determine the spatial extent of soil compaction. Two fields in Northern Germany cultivated with winter wheat and winter barley served as study area during t",
+   "outlet": "EGU General Assembly Conference Abstracts",
+   "date": "2025",
+   "url": "https://doi.org/10.5194/egusphere-egu25-11093",
+   "countries": [
+    "DE",
+    "DK"
+   ],
+   "via": "OpenAlex",
+   "id": "S25"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Subsoil compaction impacts soil quality indicators in a Calcaric Chernozem",
+   "text": "Soil compaction caused by modern mechanized agriculture has severe impacts on soil functioning and negative consequences on crop production. In the subsoil, these effects are persistent and difficult to ameliorate. To further clarify the compaction effect on the subsoil, we imposed compaction on 21st April 2022 on a moist Calcaric Chernozem (silty clay loam) by pulling a full 2-axle slurry tanker (10 m3, pendulum tandem axle, max. wheel load 3 Mg) with a tractor (19.5 Mg total load) through the field. Six months after the compaction event (in autumn (18th October 2022)), we evaluated the effects on field-measured soil structural quality indicators (SubVESS, bulk density, penetration resistance) and saturated hydraulic conductivity, then compared them to laboratory-measured gas flow-related parameters on intact 100 cm3 soil cores at -100 hPa (air-filled porosity, gas diffusion, and air pe",
+   "outlet": "EGU General Assembly Conference Abstracts",
+   "date": "2023",
+   "url": "https://doi.org/10.5194/egusphere-egu23-9118",
+   "countries": [
+    "AT",
+    "DK"
+   ],
+   "via": "OpenAlex",
+   "id": "S26"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Traffic induced compaction and physical quality of grassland soil under different soil moisture deficits",
+   "text": "Soil compaction is widely recognised as one of the key contributors to soil degradation in Europe. Information is needed for farmers and land managers to guide management decisions and prevent traffic-induced soil compaction. Predicted soil moisture deficit (SMD) from the hybrid SMD model may provide information on when soil conditions are suitable for machinery trafficking. The objective of this study was to investigate the relationship between soil water content and traffic induced soil compaction and if a predicted SMD threshold level could be identified, above which soils can be trafficked without significant soil compaction occurring. The study also evaluated the capacity of selected soil physical indicators such as soil bulk density and water stable aggregates to indicate soil physical degradation across a range of soil water contents. The experiment was carried out on grassland wi",
+   "outlet": "Soil and Tillage Research",
+   "date": "2024",
+   "url": "https://doi.org/10.1016/j.still.2024.106205",
+   "countries": [
+    "IE"
+   ],
+   "via": "OpenAlex",
+   "id": "S27"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Field Traffic-Induced Compaction Effects on Physical Soil Properties, Plant Vegetation Index and Crop Yield on a Chernozem Soil",
+   "text": "",
+   "outlet": "Lecture notes in civil engineering",
+   "date": "2024",
+   "url": "https://doi.org/10.1007/978-3-031-70955-5_35",
+   "countries": [
+    "AT"
+   ],
+   "via": "OpenAlex",
+   "id": "S28"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Experiences With 7 Years of Acidification in Denmark-Syren System, a Commercial Method to Fertilize with Sulphate while Reducing Animal Slurry Ammonia Emission",
+   "text": "In 2009 a group of companies were assembled (Aarhus University, SEGES, BioCover A/S and Grundfos ) and committed to a joint development project “SyreN” - technology for field acidification of slurry, with support from the Danish ministry for development and innovation. The group defined and created a demand specification for using sulfuric acid together with a slurry tanker during application with the purpose of reducing ammonia emission, later called “field acidification”. Another effect of the sulfuric acid was the addition of sulphate to slurry. Following a successful research evaluation, the system was developed by BioCover to a pilot scale system for tests and following used in commercial slurry application. The commercial product was named SyreN. Today 120 SyreN units are operative in Denmark, acidifying approx. 5.350.000 m3 slurry/year, and do so with an acid amount that often cor",
+   "outlet": "International journal of food science and agriculture",
+   "date": "2019",
+   "url": "https://doi.org/10.26855/ijfsa.2019.09.007",
+   "countries": [
+    "DK"
+   ],
+   "via": "OpenAlex",
+   "id": "S29"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Performance of a Towed Implement with Electrically Driven Traction-Assist System",
+   "text": "Highlights An electrically driven traction-assist powered axle was integrated into a triple-axle large-capacity slurry tanker. The traction-assist system reduced tractor drawbar pull, wheel slip, and drawbar power requirements. Specific fuel consumption showed no significant reduction with the implementation of the traction-assist system. Abstract. Hybrid diesel engine-generator systems represent a near-term application that precedes the widespread adoption of fully electric tractors. One such application is a traction-assist system on one or more of the axles of a towed implement. Given the scarcity of published evaluations on such applications, we investigated the effectiveness of this system on a large slurry tanker. The investigation involved testing a 36 m3 tanker with partial and full loads (42.4 and 52.9 Mg) in conditions where traction was favorable, and field slopes were minimal",
+   "outlet": "Applied Engineering in Agriculture",
+   "date": "2025",
+   "url": "https://doi.org/10.13031/aea.16285",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S30"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of Cover Crop, Slurry Application with Different Loads and Tire Inflation Pressures on Tire Track Depth, Soil Penetration Resistance and Maize Yield",
+   "text": "Agricultural soils can be affected in their ecological functions by in-field traffic of agricultural machinery. A three-factorial research design was carried out in a field experiment to test the effect of slurry tanker filling level (filled, half-filled, empty), tire inflation pressure of the slurry tanker (high: 300 kPa, low: 100 kPa), and ground covering (+cover crop, −cover crop) on tire track and soil penetration resistance (averaged, 0–20 cm, 21–40 cm) after application on the fields in spring. Additionally, the effect on grain yield of the subsequent culture was considered. The total weight of the tractor slurry tanker combination was 16,470 kg (empty), 25,940 kg (half-filled), and 34,620 kg (filled). The low tire inflation pressure of the slurry tanker increased the mean tire–soil contact area by 75% (filled), 38% (half-filled), and 16% (empty tanker). The results obtained show a",
+   "outlet": "Agriculture",
+   "date": "2021",
+   "url": "https://doi.org/10.3390/agriculture11070641",
+   "countries": [
+    "AT"
+   ],
+   "via": "OpenAlex",
+   "id": "S31"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Moisture limits for grassland soil to avoid structural damage due to machine trafficking",
+   "text": "Soil compaction is one of the primary threats to soil degradation in Europe; however, data to guide grassland farmers on how to avoid traffic induced soil compaction is limited. In grassland systems, soil moisture regimes are measured by daily soil moisture deficit (SMD) values and, when coupled with soil physical indicators could help safeguard the soil physical quality (SPQ). The objective of this study is to investigate how soil physical quality changes across different induced traffic compaction events at targeted SMD. A field study at Johnstown Castle Beef Farm (Wexford, Ireland) investigated the severity of soil physical changes caused by machine trafficking across different targeted soil moisture regimes. A tractor and a fully loaded slurry tanker trafficked moderately drained soil plots at SMD targets of 10 (dry (D)), 0 (moist (M)) and – 10 (wet (W)) mm. Compaction events simulat",
+   "outlet": "EGU General Assembly Conference Abstracts",
+   "date": "2023",
+   "url": "https://doi.org/10.5194/egusphere-egu23-3137",
+   "countries": [
+    "IE"
+   ],
+   "via": "OpenAlex",
+   "id": "S32"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Conceptual framework of a digital farming system for a decentral and resilient data management",
+   "text": "Digitization in agriculture is evolving rapidly. Almost all processes in farming are increasingly digitized, are at least partly supported by digital applications or programs, or even depend on the operation with digital devices and internet connection. Agriculture is classified as critical infrastructure which necessitates special attention to its security and reliability. Yet an increasing dependency on especially central and online administered applications puts the resilience of agriculture at risk. Furthermore, digitization challenges farmers in terms of interoperability, where digital applications, systems, or devices cannot be used in combination due to proprietary solutions, lacking import/export functionalities, or different formats and interfaces. In the context of digitization, farmers are also worried about the security of their farm data which is more the case in central onl",
+   "outlet": "University writing server of the University of Hohenheim (Universität Hohenheim)",
+   "date": "2024",
+   "url": "https://doi.org/10.60848/13934",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S33"
+  }
+ ],
+ "needs": [
+  {
+   "type": "inadequate",
+   "driver": "safety",
+   "crops": [],
+   "region": [
+    "EU"
+   ],
+   "sources": [
+    "S8",
+    "S9",
+    "S13",
+    "S14",
+    "S20"
+   ],
+   "tr": {
+    "title": "Karayolu ve kavşak geçişlerinde tanker devrilme ve çarpışma riski",
+    "statement": "Sıvı gübre tankerleri yollarda, döner kavşaklarda ve demiryolu geçitlerinde yüksek kütleli sıvı çalkantısı ve yüksek ağırlık merkezi nedeniyle devrilmekte ve ölümcül kazalara yol açmaktadır.",
+    "shortfall": "Mevcut tanker tasarımları, yol intikali sırasında sıvı salınımını ve ani manevralarda devrilme eğilimini engelleyecek dinamik dengeyi sağlayamamaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Sıvı kütlesinin yol intikalindeki dalgalanmasını sönümleyerek döner kavşak ve virajlarda devrilme riskini engelleyen gövde ve şasi stabilitesi sunmak."
+   },
+   "en": {
+    "title": "Tanker rollover and collision risk during road transit and roundabouts",
+    "statement": "Slurry tankers frequently overturn on roundabouts, roads, and level crossings due to massive liquid surge, high center of gravity, and momentum, leading to severe accidents.",
+    "shortfall": "Current tanker chassis and tank configurations fail to suppress dynamic liquid sloshing and prevent rollover during road turns and evasive maneuvers.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Provide chassis and baffled vessel stability capable of mitigating liquid surge and preventing rollovers during transit maneuvers and roundabouts."
+   },
+   "strength": "medium",
+   "id": "m12-N1"
+  },
+  {
+   "type": "inadequate",
+   "driver": "soil",
+   "crops": [
+    "mısır"
+   ],
+   "region": [
+    "EU",
+    "TR"
+   ],
+   "sources": [
+    "S24",
+    "S26",
+    "S31"
+   ],
+   "tr": {
+    "title": "Yüksek dingil yüklerinin neden olduğu derin alt toprak sıkışması",
+    "statement": "Sıvı gübre tankerleri doluyken toplam ağırlığın 19,5 Mg ile 34.620 kg seviyelerine çıkması, özellikle nemli topraklarda alt toprak yapısını bozmakta ve penetrasyon direncini artırmaktadır.",
+    "shortfall": "Düşük lastik basıncı (100 kPa) temas alanını dolu tankerde %75 artırsa da, ağır tankerlerin yarattığı mekanik stres alt toprakta kalıcı sıkışmaya ve hidrolik iletkenlik kaybına yol açmaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Toplam taşıt ağırlığı 34.620 kg'a varan uygulamalarda alt toprak katmanında kalıcı sıkışma ve penetrasyon direnci artışı yaratmayacak yük dağıtımı sağlamak."
+   },
+   "en": {
+    "title": "Subsoil compaction induced by heavy axle loads",
+    "statement": "Slurry tankers reaching total combination weights of 19.5 Mg to 34,620 kg cause severe mechanical stress on moist soils, deteriorating subsoil structure and increasing penetration resistance.",
+    "shortfall": "Although low tire pressure (100 kPa) increases contact area by 75% under full load, heavy tanker axle loads still induce persistent subsoil compaction and decrease saturated hydraulic conductivity.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Provide weight distribution that prevents permanent subsoil compaction and penetration resistance increase in applications with total vehicle combinations up to 34,620 kg."
+   },
+   "strength": "medium",
+   "id": "m12-N2"
+  },
+  {
+   "type": "inadequate",
+   "driver": "safety",
+   "crops": [],
+   "region": [
+    "ES",
+    "EU"
+   ],
+   "sources": [
+    "S1",
+    "S2",
+    "S6"
+   ],
+   "tr": {
+    "title": "Tank içine düşme ve kapalı alan zehirli gaz zehirlenmesi tehlikesi",
+    "statement": "Sıvı gübre tankerlerinin bakım, muayene veya müdahale süreçlerinde operatörler tank içine düşerek ağır yaralanmakta veya zehirli gazlar nedeniyle yoğun bakımlık olmaktadır.",
+    "shortfall": "Tankerlerin menhol ve kapak tasarımları, operatörlerin kazaen içeri düşmesini engelleyen veya içeride biriken boğucu/zehirli gaz ortamına maruz kalmadan müdahaleyi sağlayan fiziksel güvenlik bariyerlerine sahip değildir.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Operatörün tank haznesine fiziksel olarak girmesini gerektirmeyecek ve tank ağzından içeri düşmeyi kesin olarak önleyecek emniyet mekanizmaları içermek."
+   },
+   "en": {
+    "title": "Fall hazards and toxic confined-space asphyxiation inside slurry tanks",
+    "statement": "Operators inspecting, maintaining, or attempting rescues on slurry tankers fall inside the vessel, resulting in severe physical trauma and critical toxic gas poisoning.",
+    "shortfall": "Current tanker manholes and openings lack fail-safe anti-fall barriers and remote inspection mechanisms to prevent accidental entry into hazardous internal atmospheres.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Incorporate safety mechanisms that prevent accidental falls through tanker hatches and eliminate the need for human entry into the vessel for maintenance."
+   },
+   "strength": "medium",
+   "id": "m12-N3"
+  },
+  {
+   "type": "new_need",
+   "driver": "soil",
+   "crops": [],
+   "region": [
+    "EU"
+   ],
+   "sources": [
+    "S27",
+    "S32"
+   ],
+   "tr": {
+    "title": "Toprak nem açığı (SMD) eşiklerine göre trafik yönetim eksikliği",
+    "statement": "Çayır ve meralarda sıvı gübre dağıtımı yapılırken toprak nem açığının (SMD) kritik eşiklerin (0 mm ve -10 mm ıslak koşullar) altına indiği durumlarda makine trafiği toprağın fiziksel yapısını geri dönülmez şekilde bozmaktadır.",
+    "shortfall": "Sıvı gübre tankerleri, arazinin anlık toprak nem durumunu ve taşıma kapasitesini dikkate alan bir karar destek veya çalışma kısıtlama mekanizmasına sahip olmadan sahaya girmektedir.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Toprak nem açığı eşik değerlerini (örneğin 0 mm ve -10 mm) baz alarak yapısal toprak hasarını önleyecek trafik edilebilirlik sınırlarına uyumlu uygulama yönetimi sağlamak."
+   },
+   "en": {
+    "title": "Lack of trafficking management based on soil moisture deficit (SMD) thresholds",
+    "statement": "Applying slurry on grasslands when soil moisture deficit (SMD) falls to or below critical thresholds (0 mm and -10 mm wet conditions) causes severe structural soil damage.",
+    "shortfall": "Slurry tankers operate without integration into real-time soil moisture deficit thresholds or trafficability indices, leading to severe compaction during excessively wet periods.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Integrate application management with soil moisture deficit (SMD) thresholds (such as 0 mm and -10 mm limits) to prevent machine trafficking when soil physical quality is at risk."
+   },
+   "strength": "medium",
+   "id": "m12-N4"
+  },
+  {
+   "type": "better_exists",
+   "driver": "soil",
+   "crops": [],
+   "region": [
+    "TR",
+    "EU"
+   ],
+   "sources": [
+    "S24"
+   ],
+   "tr": {
+    "title": "Tankerli dağıtıma kıyasla çekme hortumlu sistemlerin yaygınlaşamaması",
+    "statement": "Sıvı gübre dağıtımında tankerli dağıtıcılar, çekme hortumlu (drag-hose) sistemlere kıyasla daha fazla toprak sıkışmasına, kötü kokuya, azot kaybına ve zaman kaybına neden olmaktadır.",
+    "shortfall": "Mevcut tankerli dağıtıcılar, sıvı yükü tarla içinde sürekli taşıyarak tekrar eden tekerlek geçişleriyle toprağı sıkıştırmakta ve yüzeye yayım sırasında azot korunumunu sağlayamamaktadır.",
+    "better_versions": "Çekme hortumlu (drag-hose) sıvı gübre uygulama sistemleri.",
+    "why_not_adopted": "Kurulum altyapısı, tarla geometrisi kısıtları ve sistem yatırım gereksinimleri nedeniyle tanker kadar evrensel olarak uygulanamamaktadır.",
+    "requirement": "Sıvı gübreyi tarla içine ağır tank taşımadan ve açık hava temasıyla azot ve koku kaybı oluşturmadan toprağa iletebilmek."
+   },
+   "en": {
+    "title": "Limited adoption of drag-hose application systems over tanker spreaders",
+    "statement": "Tanker spreaders cause higher soil compaction, bad odor, nitrogen loss, and time loss compared to drag-hose application systems.",
+    "shortfall": "Conventional slurry tanker spreaders repeatedly traffic the field with heavy liquid loads, compacting the soil and failing to conserve nitrogen during spreading.",
+    "better_versions": "Drag-hose slurry application systems.",
+    "why_not_adopted": "Higher infrastructure requirements, field layout limitations, and initial capital needs compared to standalone tankers.",
+    "requirement": "Apply liquid slurry into the soil without hauling heavy tanks across fields and without atmospheric nitrogen and odor losses."
+   },
+   "strength": "weak",
+   "id": "m12-N5"
+  },
+  {
+   "type": "better_exists",
+   "driver": "environment",
+   "crops": [],
+   "region": [
+    "EU"
+   ],
+   "sources": [
+    "S29"
+   ],
+   "tr": {
+    "title": "Tarla dağıtımı sırasında amonyak emisyonunun önlenememesi",
+    "statement": "Konvansiyonel sıvı gübre tankerleriyle yapılan dağıtımlarda yüksek amonyak emisyonu oluşmakta, bu da hava kirliliğine ve gübredeki azotun yitirilmesine yol açmaktadır.",
+    "shortfall": "Standart tankerler, dağıtım esnasında sülfürik asit ekleyerek amonyak emisyonunu baskılayacak ve kükürt katkısı sağlayacak entegre asitleştirme altyapısına sahip değildir.",
+    "better_versions": "SyreN tarla tipi sıvı gübre asitleştirme sistemi (yılda yaklaşık 5.350.000 m3 gübre işleyen 120 ünite).",
+    "why_not_adopted": "Sülfürik asit kullanımı için özel kimyasal dozajlama ve güvenlik donanımı gerektirmesi, ek ekipman maliyeti doğurması.",
+    "requirement": "Sıvı gübre tankeriyle dağıtım anında amonyak emisyonunu sınırlandıran ve sülfat takviyesi sağlayan kimyasal şartlandırmayı sahada gerçekleştirebilmek."
+   },
+   "en": {
+    "title": "Inability to mitigate ammonia emissions during field application",
+    "statement": "Slurry application with conventional tankers results in significant ammonia emissions, causing air pollution and loss of fertilizer nitrogen value.",
+    "shortfall": "Standard tankers lack integrated field acidification infrastructure to dose sulfuric acid during spreading to suppress ammonia emissions and add sulphate.",
+    "better_versions": "SyreN field acidification system (120 units operating in Denmark treating approx. 5,350,000 m3 slurry/year).",
+    "why_not_adopted": "Requires specialized chemical handling and safety equipment for concentrated sulfuric acid, adding capital cost.",
+    "requirement": "Incorporate in-field slurry conditioning during tanker distribution to suppress ammonia emissions and conserve nitrogen."
+   },
+   "strength": "weak",
+   "id": "m12-N6"
+  },
+  {
+   "type": "better_exists",
+   "driver": "energy_cost",
+   "crops": [],
+   "region": [
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S30"
+   ],
+   "tr": {
+    "title": "Büyük hacimli tankerlerde aşırı çeki gücü gereksinimi ve tekerlek kayması",
+    "statement": "36 m3 hacme ve dolu halde 52,9 Mg ağırlığa ulaşan üç dingilli büyük sıvı gübre tankerleri, traktörde çok yüksek çeki kuvveti ve aşırı tekerlek patinajı yaratmaktadır.",
+    "shortfall": "Pasif çekilen tanker dingilleri, çekişin zor olduğu zeminlerde traktöre aşırı yük bindirmekte ve zemin kaymasına neden olmaktadır.",
+    "better_versions": "Elektrik tahrikli çekiş yardımcısı (traction-assist) dingil sistemi.",
+    "why_not_adopted": "Traktör-ekipman arası hibrit jeneratör altyapısının henüz yeni olması ve sistemin özgül yakıt tüketiminde belirgin bir düşüş sağlamaması.",
+    "requirement": "Dolu ağırlığı 52,9 Mg'a varan tankerlerde traktör çeki kuvveti ve tekerlek patinajını azaltacak tahrik destekli yürür aksam sağlamak."
+   },
+   "en": {
+    "title": "Excessive drawbar pull and wheel slip on large-capacity tankers",
+    "statement": "Triple-axle large slurry tankers reaching 36 m3 capacity and 52.9 Mg gross loaded weight demand extreme tractor drawbar pull and cause severe wheel slip.",
+    "shortfall": "Passively towed tanker running gears place severe draft load on the tractor, triggering high wheel slip and soil shear.",
+    "better_versions": "Electrically driven traction-assist powered axle system.",
+    "why_not_adopted": "Emerging nature of hybrid tractor-implement electrical interfaces and the lack of significant specific fuel consumption reduction.",
+    "requirement": "Provide powered traction support on tanker axles to reduce tractor drawbar pull and wheel slip under gross loads up to 52.9 Mg."
+   },
+   "strength": "weak",
+   "id": "m12-N7"
+  }
+ ],
+ "rejected": [],
+ "born_for": {
+  "tr": "Çiftlik hayvanlarının katı ve sıvı dışkı, ahır yıkama suyu ve saman karışımından oluşan çamur kıvamındaki organik sıvı gübreyi tarlalara dağıtarak kimyasal gübre maliyetini düşürmek ve çevre kirliliğini önlemek.",
+  "en": "To distribute valuable organic slurry consisting of solid and liquid animal feces, wash water, and straw onto fields, reducing chemical fertilizer costs and preventing environmental pollution."
+ },
+ "not_found": {
+  "tr": "Türkiye ve İspanya özelinde sıvı gübre tankerlerinin yerel parsel eğimi, yol regülasyonları veya çiftlik ölçeği kısıtlarına dair ayrıntılı teknik veriler kaynaklarda yer almamaktadır.",
+  "en": "Detailed technical data on the adaptation of slurry tankers to local slope, road regulations, or farm scale constraints specifically in Turkey and Spain are not provided in the sources."
+ },
+ "counts": {
+  "news": 23,
+  "paper": 10
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "linked": []
+}

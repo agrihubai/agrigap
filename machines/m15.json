@@ -1,0 +1,1038 @@
+{
+ "machine": "m15",
+ "group": "spraying",
+ "tr": "tarla pülverizatörü",
+ "en": "boom sprayer",
+ "es": "pulverizador hidráulico",
+ "date": "2026-12-19",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tekirdağ'da balya bağlamak yasaklandı",
+   "text": "",
+   "outlet": "Diken",
+   "date": "2026-06-24",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rUGx4anZZWmtyWXk2QjdibVMtMGlDSmhzM0FXa3ItWVJJSGlFLW9WSkFPMEJGZWNaN3dUeFM0aWdpVS1sWVRyMldkWG9IWHc4MUpTck1LSDBoXy04aW9jV2xDUHZHT2ZLQzFXS3lBTQ?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Denizli Çivril'de Park Halindeki Traktörde Yangın Çıktı, İki Araç Zarar Gördü",
+   "text": "",
+   "outlet": "Mersin Haber",
+   "date": "2026-10-11",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUjRyVElZOFNhRkk0ZF9ZOUxuTnRLX1ZZVjFKa09NVkNsWmwtSE1sU0UyRGRiMzBGTzQ3OEMxaXQ3NklKMXREQ1RGSmxsNzU1bDJHaFdYVm5oQXAwRWIwdmRUVThFbkV6c1d3TGVnTmlDaUd6eEhYSk13bHJFMU1RR2ZoUGRHU3A3ODJIZnYxblBudVhaTVd4YU1pUUNjTUhWNFVrZGxGMnJsVFdkNVJBNUtVS01OV2fSAVdBVV95cUxQZGxObmx2b3JaeGxRWjA1dFVSNWE0M1VNZXBYT2diUlRKYklaNHQ5OTEwWWNmX0ZPS1J3bDJKVTl1WEhCOVNkWW5La3p0VXJDRkFnT1NQZFk?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Manisalı şirkete Bakanlık'tan yasak... O ürün toplatılacak",
+   "text": "",
+   "outlet": "Tek Referans",
+   "date": "2026-04-27",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV0hQMm9SRnVIZnhQRmREbXlYcTZIWVBSSlJqS2hyMWQwUzJhb1B2OENzWXFhaFFaTnBxSGV3XzByRnZLNy1hYklNREtuVW9rM283QVRYV3ZVRHBDTEoteDdxSk52bEx1MjBvWlpGWjVWM0p4cnFiQ3JuNXZMakx1em1UWjNpY28ydmh6NVhHRDQwc2Z1THZIWDl0ak5pS0xaYXZuUg?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Giresun'un O İlçesinde, Fındık İlaçlama Makinesi Dağıtıldı",
+   "text": "",
+   "outlet": "Yeşilgiresun Gazetesi",
+   "date": "2024-11-01",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSWJRU0FIM29ybkJRV1ZfV25TTDF6ZndZeWhOcmYtaWlUS0x2aFliQld5c09ibjl1d3N3dzRGOGdsZ2g2MGFjTEJqY0QtelZ5Rnl2T2lzbDRaOWRfSkZLVmVQc1h0OHVzVVpNQXNQS0JPb2pRTERQYnk5NVp5Q2ExX3FkVFJGYmlrcURqdzBsLVpGYU1pTGtYaEpzS1o5N1pUMVhnWGpB0gGrAUFVX3lxTE93NUJNaE1VMEZxMDg2dFBNNXBzTm9xLUM0UlNacDIxc1ZVMkk5aXltN0ROYmZ0U3d3OEFnS095WlA0VHJXLXVxSDl1Q1RlR05KcFZHNTV3UWxIZFZqd2NmdHhOWThhV254MnRMUXhBYWNMT1lydDJXeVZ6cUlPa2QzQUt3S0t2WmtVSGhuejVYRUlVdFBfQ3JOWlNBT2FJcnNOOWlqeTdjWWNjNA?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Koyun ve keçiler artık teknolojiyle yıkanıp ilaçlanıyor",
+   "text": "",
+   "outlet": "Ege Postası",
+   "date": "2026-07-24",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZHc1dXZnUVJUYlQwZkt0S3JMSXZJc0hyY19FUTNyNkVicHo4UzV3czVOZVNObmJ1U2lHbW1UYllkVnJxWWRiVnBMTkxDZVFKOXpEVzhHRXoteXdPYU54eDJUVnoyOUgyVlVIU1pXTVd5Z0JEWlpMaUt2U3E3Y2s3bUlpTVE1dVZmaTU2cHNsNXVDWWwwX1M3NHRvMA?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "MOTOSİKLET SÜRÜCÜSÜ HAYATINI KAYBETTİ",
+   "text": "",
+   "outlet": "yesilcivrilgazetesi.com",
+   "date": "2024-05-20",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxd0RZWklCYlJHZ3BsMjBJQVJSS0QyT3QxbjBTTUFxb0w5TlREaTA3TnlQaXZTeTY3TzM2eC1OdmNjc25CcmlYMU5TMnlyaFROZV96RzJmYWQ3TWo1b1Nkd3RCMkJKZlBMWG9YRHM1WFhJV3UtS01tTU9tVDlIV00?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Giresun'da kokarca ilaçlama makineleri dağıtıldı!",
+   "text": "",
+   "outlet": "Yeni Giresun Gazetesi",
+   "date": "2024-11-01",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLWx1Ri1VYjU3dndMeHhKbUNuWldnbl9EMlh6U0o0TkFRRVdEUGFzek9ROVlNTHFiaTRwcURBazUxOFlhVmI2djgzckNNSW5VazVHN1JvOWQtNU44aVE1Zm9hZ2MxLWtNVTRtVlU2MWZZTjdEcl9TWUtDMkcyRHphNkdSZDY0bGlubVN1QVZvdjVRN3F50gGaAUFVX3lxTFBXRGJYd0MxcWQySlhQeXRMbzh1RUd6TUFDR1JocEtBRllOQ3l5TEpZNGpWcTg4Wi02MG1HaXlTRGJEU29tdUpYUy1WQTZuOFpmd1lwZ2JucVJyUTJfVXFBUnMzNzZFTjFqbGdJTlN6V3hkdFBEX2ZMRW42d0x2TFVJbWt3VS1MZDVKMVdlNVphYjJUTjl5Y0xzNGc?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un pulverizador agrícola ‘caza’ un enorme jabalí",
+   "text": "",
+   "outlet": "Club de Caza",
+   "date": "2025-03-25",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00YU9WTVZGN3A5aHgtV1pPQ1hZSDVCV0RGNjY0Qk9hQWJIODhfMURBSlN3OU16c2lnVGpid3pFbld1N0Y5N0FGYmg3MzUyeG1vbEtEa3B30gFaQVVfeXFMUFVYVWx6RVRtblVaNzNNdGJtSUV5V01FTUN5eGNjUXhiTk43QjFRbjhsNXVaYVo0T3RucnptWmNmSGVCdUVLNTFIS2M5ZUhISGs1VWJqYjJaMVpn?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "New Water-Based Adjuvant Targets Ultra-Low-Volume Aerial and Drone Applications",
+   "text": "",
+   "outlet": "thedailyscoop.com",
+   "date": "2026-11-20",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdHFNLWRXNDJFT2xEMGVvSDBNV0NheE5RbVg0VEFXUDlGZGR2QzEwclVXa3FyMHctcENzaWdKbUFDU2VFMGc0OUxyUGZ3M1ZES2NxaTJjbkNJSTd4SE50RXBMV2hYSGEzblJCcm1xSFUyV0tLMi1IZDFsZHNCTnJJeUx1VVpzRHZsakRnd3NDMThqNjJmZ1h1aGt1NFU0WlJNWWVaYUxKMDVXSERDNGNfY1FTTDFwd1JiNjVEMFBhUDZpQmZTQVE?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Stop Bleeding Dollars at the Sprayer: 4 Critical Application Items to Check",
+   "text": "",
+   "outlet": "AgWeb",
+   "date": "2026-07-23",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmlOdE1MNUdKY2tONmNqLWVvVmdxcWdiQ3FGT0o3dkhtc3RKY0ZLTXBtTWdEenZfSy05S2JhSDZZWExaLVkzZDlPeFZSTkVzWk1RYS14ZGNPQ0ZtMEFqMlpkQlo3MWdWbmRtbGlWX015WnF5azM1NFR3MGR5SXlUekVCcEhSc0REc3g2dEh5anVaSmkwWXM2NV9SYlIzOG0tUTJ6UFlHVzNpWkNabVBxZUpFOA?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Field sprayer and horse trailer crash results in chemical spill and many injuries in Appanoose County",
+   "text": "",
+   "outlet": "KTVO",
+   "date": "2026-07-06",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOUW5IcXdWYXZfRXQ5YW1hZ0JIUWQ2YnZNVEd6VUdrd1B5bE8yRThCa1lwMFFnZ0o1clRIOW9JWVVOTzVhX09NN3NNbGFRVzhfM0FqRy0weU9iSk1jMFFXaTJQa1Bud1p5bTJmT0VQREVWODFocEdoTlRwMnhjU01HZVcxX3VBbkhINFRyaThGeW5fV3FlS1prWUpTckwzWFlodEpmazk4MmRDSk5EYS1JdndXZk1lbFpPSlowUHRZXzljN0NrWWJNRXRSMGlWRElWZVBuVFRoOTNWdm03a3VIcUVmWWhLdWJZU0E3ZHFVcGU5UXRETzRRNEhGX0xwZmZ0NWJxRW80UQ?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "If it isn’t broken, break it and make it better",
+   "text": "",
+   "outlet": "nurserymag.com",
+   "date": "2026-06-29",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR3NIODRINUItUmFjRGdiVTh0c1gtNmhseEZ5T25VcTNYN0d3UWdENGgzMWhLc3JISFBQaG81a3R6anVWZ2I0UnNKaGlHczZoaE5vVWNlR2tMNzJjR2JDVEk1dVVjVnBWLW80RklpaVNNM2lYNTN1aWFfWFVYVzhBNngzb1NLTDQ3aGlsdHZNc3YzUUxVU3JZT00tSnJSZVpTQUZuOGQ2ZTFuTHlVZDgyeHNB?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Brazilian ag giant SLC Agricola scales use of unmanned crop sprayers with Pyka",
+   "text": "",
+   "outlet": "AgFunderNews",
+   "date": "2026-01-22",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHdmdi1FOE9DMm5uazRobkVzb3pwSWhBNnhaZG15eW04UlZZT1JZYXBjeFNBXzFWZm1xTTBnRFNaQ2IzTjMxOW1nNHpnTmg5Rkx4aW5EYko2OFRHWHIydExQekcxaEZ3QXJ2ZzR5Vi1NS2xsMGRwczVZc2VfT1c0MlhfMDZ3bUREREZaSnV3c2Z1SU9fWWVWbkc4ckNOQnRoUU9HSGlR?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Amazone and Claas jointly combat dock weeds in grassland",
+   "text": "",
+   "outlet": "Future Farming",
+   "date": "2025-09-29",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMjN2YjA5NUdQaFgzLUdSMnBFbDR4NFhMc2hSSXlVeUtZbmUwUi02SGdVaVhncDdZX1MxOVhBYUdzaEpwQXpDQzJDS1duMWxIQTgtZzFlbWlrYWRhcDNlbWdKQUNyZ2drMlhibldOeE1CcVR0NjY1MkdNcl83WGlGTEZ4LWEzWlZvd1B3bDNLNGVUalQ0cHFnc2U1anFQYVpxVDVvbQ?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Field sprayer and horse trailer crash in Appanoose County",
+   "text": "",
+   "outlet": "KTVO",
+   "date": "2026-07-04",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQREVnZTFYeTFseXhDUVV1dzA4T3JLZUlWbzlQQ2tZOV9VdERLTG5CeXlKWXg2THZlR21MTTZpbEszYXNlbWNoMkp2ZFZXSUdyOFFlUGp1Vlg2LVBtVmd5SEpra3UzVnlaZGZQUko0MXZKdHgyZlZLS3Z2aVJfN3NVRzlkaTdORWkxM3RHaEQzMW1NM2p5VFJqRHRUMDA3cnFVUHRrVHdCLUNaUVFEZ1N0Y1JyWjRyQ2tqdmY1cndxX0daVzFBRUtkVXpKNA?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Silicon Sensing IMU Powering BBLeap’s ‘Farming on Plant Level’ LeapBox Technology",
+   "text": "",
+   "outlet": "Inside GNSS",
+   "date": "2024-10-14",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMGo0UHRTV1lPeWxqcW1DX0d6SmRzZmktalI4Rm94S2lFM0FjUlJCR2wzM2tTVm5lZmhTVTFWXzRBYmJ1NEZYdWZ4TlRtTmpacFhfX1FieWh6NUZzTDV2SG16WXRUNm5tSjMyQ1dNUlp2YXc4RDBLd2RqeXBGbEM0Y3VzNS1vVlpwX1hCOVQ4bGlOWXZsSGRhN1BzbExaRHIzdkNJTQ?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Turn your boom sprayer into a spot sprayer",
+   "text": "",
+   "outlet": "Future Farming",
+   "date": "2025-03-24",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVk0xaloyRUktUDJnOUZyVmk2eTJ3emRtUDViSG9hb2NvZjZ2cXR5eXpIZTZ2Z0p2UDdmSkdadktzRTFuOWRzQ2tOR01JWDJMN1VMR21WbUpFUV9XUnpFajF2bjNGaUE2WHBVaDR6UWU1WnphWi14Y0kzZVJPdmFZYjFTTjcyT2NKeVhrSTl2QlpTcWJlUDNXbTRTOG5aUGNNQTlJWEs3dDhPQQ?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "APPARATUS CRASH IN IOWA INJURES FIREFIGHTER",
+   "text": "",
+   "outlet": "Firefighter Close Calls",
+   "date": "2026-05-04",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRWJoN01SMV83ejlRY2hyTmI5c0hMcm9iWkVFSWxaODltdWw4Sjd1cHFKTVNZWkUzaW5RZUZ0Zk9ubXQ0a2MxOUwtVnk4bGg4ZXkteU5DWDdWbHc4OHZucUpSYW1uT2diMVFZVnNwXzd1NkZWbTZpME9ENXFKNWhRWVJnZmJiZk1LUEE?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "10 Sprayer Technology Retrofit Kits That Will Save You Money",
+   "text": "",
+   "outlet": "AgWeb",
+   "date": "2025-03-14",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT0dCNlZ2RC15S0tSUVN3bjNGWlBWeDhfR2dQczZzRWpsdlJYSUxTNWszQmhmdFhjbGI5MTEyMjg1RDEzaExaOG9iZWtJck55NlV3YzdVb291dWVwWVhWcUNsNVBtaUwwSm9rb0tMTUxsSEplVzdhM0Vac3dreEMweUFWOXlIcU9qdERQcmZIZGY2NjBWOWc?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Horsch enters into partnership with application map specialist",
+   "text": "",
+   "outlet": "Future Farming",
+   "date": "2026-06-24",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeUlDTHJtbTBWZ1lfaG5qNUdGNGlMNVEtdDRWNDhxMXNBbFdKaFR6S0toSFBydHlqRGthOUFMNWtqN0llekVtTHU2TmZBMFh6TU1hZDF6VG00TUpNRHoxNXZvY012SnUtNnpnSEFiZjc3NUV4d2xBdUpZUkJXWU5WRzQ0OW53S2RLR1VpZXJzXzZzSm1Pc1J0NG9CMzZTZnQ2RGZnTVNTelFFZDg?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "As climate change causes problems for cricket, players are batting for a safer game",
+   "text": "",
+   "outlet": "Beaumont Enterprise",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUhRYnp1ZHFUOE9RWFo0SGhkRTdmOGlYX2g0YUt5NUpmMkRXMW1kYUloekRqQkZqTWpzSmRTWlNsQ01GN3lid2lVdExaMHpNQTVjQkUxdEtPU1ZVekFrYjJ3MGNWUEJEMVVqbUJuOXI5LTg5akp5bkFWTVNwdVgwbHV6QTZINl9UalVCNW9zMl90MXpJUzdQR1B3VUtWN2NGT09PbUNWNmE5NWIy?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Feds Issue Warning on Chinese-Manufactured Drones as Farmer Adoption Soars",
+   "text": "",
+   "outlet": "AgWeb",
+   "date": "2024-04-11",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNUVKZ1l6RWVSd3E4Rl9WeUR1S2JQRDUtdGlqVlBHY1J0b08tTTZGZmxYbW8yUWJYTk9RLWtmcHcyRUJPWHVuV0Z5RlRZd0FaQnlPXzRXUF8wcUVhVTZNSlQycHRKc18xRnVfU3p5YXNtblg3SllGWHQ3UV9PWVRLSFFVV1Y4OGZOd2pvQndvdW5NQ2EtbHBWYTVqX1ZWRWdCMy12R0hlR1Vwdi1FSDIxeVJTdDZ6ZTd3?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "US Bars Imports of New Models of DJI, All Other Foreign Drones",
+   "text": "",
+   "outlet": "AgWeb",
+   "date": "2025-12-23",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNG10TjdZd0ZJTGlFZmloTzJqZ3NyZlRvTDBqWS1icllMV1NNZmFFZWNVbUFublNmMEhXZGtJQUdGaWZDRHlIWmFHczBmY1JJbFZHbFFELVFJMDhjNURoZ2I4MXZlMXFnczRSd1hXa0c3MVo3Y2VKNktIYUd0ZnBvV05lME9zSjEwQklJQnRxRlZmSkQ0WGUzMUlmbVBia0pYZTZaeg?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Helpful Tips For Using Adjuvants In Spray Drones",
+   "text": "",
+   "outlet": "AgWeb",
+   "date": "2024-01-16",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTDhfN2xicFN5UmtKVE9TaVZYN1d4QVFmYkpuR0VlaXpuOE85bkhJUWJuZkxGSTQtbWxpQVlSX3Rhd0VfaXAtTXExZ2RvTEJGZ3o4X0R5cDRjRVBvVXpzWHctZ1NJWDVSM21Sa3BoQ3d3XzB3UDhubVBSV3FrWjBlNExhNUZlamM1c1NyNlRMYWdXOFcy?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Foam Marker for Sprayer: Setup, Costs and 7 Benefits",
+   "text": "",
+   "outlet": "Farmonaut",
+   "date": "2026-02-15",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMkJ5eE5BZHhlSm9fa1dVLXU1b0RlTXZyWTF2S0lSMnVaemRFd1d4Ul9rbjFvdVF1SWd3c25INmNTYnN6ZjVKcnlCOTB3aDE2c3RQQmQtbGFVaTRqam94Vm00dG1xTk1aMFI2VjM3VnJpRXU5U004OG9LbVJmd3ZuTnFPaTJSUFFTUTQxUl9abnZSSklpUXJn?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Wave Industries inaugurates Protektor 600 Boom Sprayer for sugarcane crop",
+   "text": "",
+   "outlet": "ChiniMandi",
+   "date": "2025-05-16",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd1BRWlo2SExjcF9UMVYyalMyOGdRQ0NmZENHYUdpQWpkU1RoM1lVVWFSV2F2eFdYYXJabk9xeWhHWDB6RU5zU3JjcUVIUFRqcWlkTG5ZbjRYVm52dmM5R2hQakVsRFJsY3FvN193VmRHZnVZQkY0eGxRc1FoMWNMMWxnWEdHc3JXYTZ6ZkdwZFAwV21uVHRQYmVhRi05LWNseldv?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Northeast farmers bubbling with hope despite challenges",
+   "text": "",
+   "outlet": "PressReader",
+   "date": "2024-02-02",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYTmMyOHhjcXZLTEtjUlhrc0hNbHFrSFVzTmRmN2ZkR2c4WEdYLXdfcTBuTmp2NUljS1J6MU5QQlFzM092VGtDdkZQUmNaUGY4NlNxeXBmcWVaU1VYQkhQMzFUcFFYTHppVjJKb2t6RWItOHI0a3c?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "American Dominance: Trump Issues Executive Order Making Ag Drones More Efficient",
+   "text": "",
+   "outlet": "AgWeb",
+   "date": "2025-06-11",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTXRwRU10dkEwMVpXMjZoaDJmeXliamRVQTk5WTZOakNhTWs1RkRTaDZBYm03UDM1MjkzcUlkTDBvR3hCS2hMNFBYaXJ5STdwbk5LS294Vk4yQy1MYnhwRzkzQkU5RGozaXFXV1ZxQWtwRE8yMGN5dFk5cXlMcG1tLWVZeF9uTkkzVmF1N3pKWlpZRVpVdVlqdHAweEZZZjVnRlhOV3MtQXVKM0ZOdXBDRmh3VUtWYXpmZ20w?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Japanese Sprayer Manufacturer 'Maruyama' Enters Indian Market; Launches Self-Propelled Boom Sprayer Phoenix 600",
+   "text": "",
+   "outlet": "Global Agriculture",
+   "date": "2024-05-11",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOOEF5T3NqRHpkSW1MTXBHN2ZzRkpDR0pDX25ud283NjdLZHVjamJQQ3A1WUtTM3BDNjRFdVlkOE50Y0xlRFlhYVc5a1lmeVRlZTRtVXg2aVI5WjU1YlQ4OW90V0hheV94d0FnVHdPRVQ0UWs1eFBqaGFDREpIVjVNWDNKNC1UZGJvSDR6VDRfakpPOGNBN0RaOHZtNGpENkNWb3M4SUJ2SGw3enFocndsMEE0UEVoV056Qnl4RnhwMFB5S2xzU19xaVI3NVFfa0NEMEZGd2puQ0tZRENhVGNVX1R0ZS1KWlh5UjJNODB4ckIxT0tFQnRxTzFVTUhpdw?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Amid Iran war squeeze, unraveling the real cost of India’s fertiliser imports",
+   "text": "",
+   "outlet": "The Indian Express",
+   "date": "2026-05-26",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2hBU0liSktKZ1JoajBIUVpJX1JVaU9tZjNEV3JBNmhkVGlXbDZsV1VOTTJoU2tZc3MwaGl1SzFsNWRvUFNhR3A1emhQcUpPcC1rc3phVGpNLVNzMExpQ2VkdzlnU1I4NzVxS0w0Tlp2enMwRnhwVlVrOVpqal91Mm5TM0tVVVN2blNGUGFvakFRT0MwR1dLQ3llcEZ6WjdCWHVwUFJ4bUIzeWN6UkVSVHh3WkZ5czdqd0k0aEt3ZUFvam9mS1HSAcwBQVVfeXFMT3ZVaU9lZDZQSWlrMGhyQTNEbEdDMjBOX3U3TkxFQmRnYVpFeVMyZ1JqYzhlS2ZCdHRNUVNuMm5IWlIxbDY4bU5WQmZTRG5mVHIyNlJ3ZHBuN3JqanRQaHBZYndXQlBHR2ozZVd5TTNIV0F2QUY5MEx5dURYeFBZRXducnB3NVFjZWRqUmV5Z1RlZVVPT1UyWUdwMFAtSUlacEIxZGMxcERKTHR1YzF2MU1GUFc5MFlPWjk5TVhHM0ZlUktsSXlKMHFaZ0s1?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Crystal Crop launches Verdino herbicide and Kanak 600 Boom Sprayer",
+   "text": "",
+   "outlet": "BusinessLine",
+   "date": "2024-10-07",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcWdLLWd4Z2VuWE94OUdQektkOWZGVjdzOEdLajVGcnlUN25Rck96bENiQnBYNTMwdXg5VDVMdzNGb3liOXFmc2VZREEydmpNOG1CdF82VnBCOVBEckEzcURVQ19KY042LXUwdFJhM0ptd2JaMGFlWGl5Z3N6TW51NXY3d1lrYWJ4djl1eVFSSmJoOHc1U05XbG1UTm9qTUV5TjZ1WGpaUkNWYXVZby1uSFdZM2hKSmN2OVJqSWVXODQyVFhFQXBTZjdxZjFjRVlURTl2ZFA0TDh6Y0F2QWfSAeQBQVVfeXFMT3hENTJlak1NVGNzLUlvMGZYMk9xN1hiSUswX2ZQVGQyVzFSTzg2UW9ibjlMc2ZZZmlUMWlBU1dNc3otcUYtMmNlZVRmQXhXdjlIcDVkQ1FCZ3VmTXgwbHpkTVduOXVHV3lwY0JrWW5ZQ3R0RnVlc3VaZEtkZzRSWmdDN19RQnRpTHFOR18tTjdYUVhyeF9jcURUWXMtR1hTSTJTWWZxQkxyNklfaE5PSWx0NFFNbGFYZGNqa3JCamNSd2l1R2RzSkRyUXJiQkNPUFF6d3ltUVdvVnZ6Njdxblh5bzNN?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "GENESEE COUNTY/Le Roy man dies in Elba accident",
+   "text": "",
+   "outlet": "Video News Service",
+   "date": "2025-06-11",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQmV0UHlQai1WMWhUdFBXbGxtaDlwQUx2YnJKZ3RNWnBLNDhvY1RKYUtRYjZBMzEzWVRsaHhRVmlKUlZ2RnUwbmJRRlEta0JiSHFqaHl3Y1A0a3VuNnVCbDRiLVNuNTNaQXRsSDNvSXFvWURwOG5SbG5OMmx2RXAtaEw3NDc1dVpLMWc0OG9qVUJlVjlkY3lyYUxFOU1tZHM?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Crystal Crop Protection launches Verdino herbicide and Kanak 600 Boom Sprayer",
+   "text": "",
+   "outlet": "Indian Chemical News",
+   "date": "2024-10-08",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS2JOVWJuR1dtbkN6Ty1oVnBGTk5CemdlZFBscWc1ZU1neEt0NXhoYjhSQldiVVBBelFrZGUta0Uwd01lU3dNNzE0WHJocnFzSUpuTG9Iazl1STZpNi1ENklfTWxUVG1IaDNoUWM1RVFrUVNmbk5lSUFhYUpUVjl5cnd4NW05cy01UWMwSjRuX0JRVi1IOTgyREE0X21QR01yb1BibEJyZnBQLXZiaTBIam1BSEFHekI1cjVuTnFlT3lLM2RISHfSAcwBQVVfeXFMUGZtTEx6d1JVZFhzWTh6VXJRT2lsTm44VFdpLWZBelROSG1CWk1NS0RWb3FFVkZfTlI4bllZeTRTNXVPTGowOU9haENtMHR2WFdwOGFJU0N0YllQV3JqRWRXeDVReXJxQllJaVo4WW96OXVRZHFweVd6dDRIUG1pU3ZQeTg5Yy1pbWJIaklaY3N1ZE0zcExPSWxfdnhfSnpldjFLNWVSRWtpQXNYdnItOVY0QW5xR1hReFZWQjZwOE0tQWd2dlFqMEJleEZo?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Ankara İli Tarım İşletmelerinde İlaçlama Makinelerinin Seçimi ve Kullanımına Yönelik Üretici Değerlendirmeleri",
+   "text": "Bu araştırmada, Ankara ilinde faaliyet gösteren tarım işletmelerinde kullanılan ilaçlama makinelerinin kullanımına yönelik üreticilerin görüşleri ve bilinç düzeylerinin belirlenmesi amaçlanmıştır. Çalışmada kullanılan veriler Ankara ilinde 19 ilçede 381 tarım işletmesi ile yüz yüze anket çalışması yapılarak elde edilmiştir. İşletmelerin gruplara ayrılarak incelenmesinin daha doğru olacağına karar verilmiş ve grupların belirlenmesi için kümeleme analizi yapılmıştır. Yapılan analiz sonucunda birinci grupta 149 işletme ve ikinci grupta 232 işletme olmak üzere iki grup oluşmuştur. Araştırmada tanımlayıcı istatistiklerden yararlanılmış ve gruplar arasındaki farkların belirlenmesinde ki kare analizi uygulanmıştır. İşletme yöneticilerinin ilaçlama makinesi seçiminde en fazla dikkate aldıkları kriterin mevcut traktör özellikleri olduğu ve ilaçlama esnasında sürüklenmeyi azaltmak için çoğunlukla ",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2023",
+   "url": "https://doi.org/10.5281/zenodo.8034702",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S34"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "El difusor del ventilador y el flujo de aire de un pulverizador agrícola",
+   "text": "El flujo de aire del pulverizador agrícola es una de las causas de la pérdida por deriva en los equipos para el control de plagas, en los estudios se busca lograr la mayor eficacia en el flujo de aire y así disminuir la contaminación del medio ambiente. En la formación del flujo de aire intervienen los parámetros geométricos y cinemáticos del ventilador, los cuales modifican la aerodinámica del mismo. El ancho del difusor a la salida del ventilador es un parámetro de diseño importante en la aerodinámica del flujo, ya que decide directamente en la formación de este y su alcance. En el trabajo se analizará mediante el uso de la simulación por computadora (CFD), el efecto de la variación del ancho del difusor de salida del ventilador en la aerodinámica del flujo de aire durante el proceso de trabajo a distintas velocidades de movimiento del pulverizador. Se realizaran evaluaciones de anchos",
+   "outlet": "DOAJ (DOAJ: Directory of Open Access Journals)",
+   "date": "2016",
+   "url": "https://openalex.org/W2416247813",
+   "countries": [
+    "BR",
+    "CU"
+   ],
+   "via": "OpenAlex",
+   "id": "S35"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Introduciendo la dinámica de fluidos computacional en el análisis de flujos en medio poroso",
+   "text": "Este trabajo presenta una introducción a la modelización con Dinámica de Fluidos Computacional (CFD) de un fluido atravesando un medio poroso. Para ello, se propone un caso práctico mediante la simulación de un flujo de aire producido por el ventilador de un pulverizador hidráulico asistido por aire que atraviesa un medio poroso (la vegetación). El trabajo consiste en dotar de las herramientas necesarias para configurar un modelo CFD para, posteriormente, ajustar la resistencia de la porosidad al paso de la corriente usando datos experimentales. El ajuste contempla tres escenarios: uno, considerando sólo pérdidas inerciales iguales entre los diferentes cuerpos porosos, dos, considerando dichas pérdidas inerciales más las pérdidas viscosas y, tres, considerando sólo pérdidas inerciales diferentes entre los diferentes cuerpos porosos. Finalmente, se comparan las velocidades obtenidas en ca",
+   "outlet": "Modelling in Science Education and Learning",
+   "date": "2017",
+   "url": "https://doi.org/10.4995/msel.2017.6700",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S36"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evolução do pulverizador de pomares do tipo torre: desafios na pulverização agrícola",
+   "text": "A aplicação de agrotóxicos é uma operação agrícola que nem sempre gera uma boa eficiência, podendo ainda provocar danos ao ambiente e à produção, além de altos riscos ao operador do equipamento. Por isso, há uma grande demanda por alternativas que reduzam impactos ambientais causados pela pulverização agrícola. A tecnologia baseia-se no emprego de todos os conhecimentos científicos que proporcionem atingir o alvo, em quantidade necessária, de forma econômica, com o mínimo de contaminação de outras áreas. O objetivo deste estudo é revisar aspectos relacionados à evolução e à eficiência do pulverizador de pomares tipo torre, destacando métodos que auxiliem no controle químico de pragas. Foram incluídos estudos mais importantes, considerando principalmente o período dos últimos 20 anos, através de buscas em portais internacionais, repositórios institucionais e eventos científicos. Os result",
+   "outlet": "Revista Científica Multidisciplinar Núcleo do Conhecimento",
+   "date": "2024",
+   "url": "https://doi.org/10.32749/nucleodoconhecimento.com.br/engenharia-de-producao/evolucao-do-pulverizador",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S37"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Atividade de ensino e extensão em inspeção e calibração de pulverizadores",
+   "text": "As atividades de extensão universitária representam uma ferramenta essencial para a integração entre teoria e prática, permitindo que o estudante de Engenharia Agronômica vivencie situações reais de campo e desenvolva competências técnicas e sociais. Este trabalho descreve uma ação de ensino e extensão voltada à inspeção e calibração de pulverizador agrícola em uma propriedade familiar do município de Trombudo Central – SC, orientada por docentes e com a participação de acadêmicos do curso. Foram avaliadas as condições do equipamento, o funcionamento do sistema hidráulico e a uniformidade de aplicação, além de realizadas recomendações técnicas para melhoria da eficiência operacional. A atividade proporcionou aprendizado prático aos alunos, contribuindo para a formação profissional e para a conscientização sobre a importância da correta calibração de pulverizadores agrícolas, evitando des",
+   "outlet": "CONTRAPONTO: Discussões científicas e pedagógicas em Ciências, Matemática e Educação",
+   "date": "2026",
+   "url": "https://doi.org/10.21166/ctp.v7i11.6747",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S38"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "CONTROLADOR PREDITIVO COM RESTRIÇÕES EMBARCADO",
+   "text": "Neste trabalho e apresentado o projeto de um controlador preditivo generalizado com restricoesutilizando o algoritmo de Gauss-Seidel projetado (PGS, da sigla em ingles) com restricao na variavel de controle. O algoritmo PGS originalmente resolve o problema de otimizacao para restricoes no incremento de controle. Neste trabalho, a operacao de projecao do PGS e modificada para acrescentar as restricoes na variavel de controle. O controlador preditivo foi embarcado em um microcontrolador ARM Cortex-M4F com comunicacao via rede CAN. O controlador embarcado foi testado e avaliado em um pulverizador agricola com injecao direta. O projeto de controle do sistema de injecao, bem como a sua calibracao, tem impacto direto na precisao da aplicacao de insumos. Resultados experimentais mostram o desempenho do controlador embarcado para o tempo de acomodacao, sobressinal, seguimento de trajetorias e er",
+   "outlet": "Congresso Brasileiro de Automática",
+   "date": "2018",
+   "url": "https://doi.org/10.20906/cps/cba2018-1021",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S39"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Signal processing techniques for agro-industrial machinery monitoring",
+   "text": "En los últimos tiempos, las técnicas de procesado de señal han ido ganando importancia dentro de numerosas aplicaciones industriales. Estos enfoques orientados al procesado de señal están abriendo nuevas perspectivas en muchas áreas del ámbito agro-industrial, destacando entre ellas la monitorización de maquinaria. El principal objetivo de esta tesis es el diseño, implementación y evaluación de esquemas de procesado de señal específicos que permitan la monitorización de equipamiento agro-industrial en tres sentidos: mantenimiento predictivo, seguimiento de vehículos y equipos de medida. Las técnicas propuestas en esta tesis contribuyen al estado del arte, expandiendo o extendiendo técnicas existentes, e incluso proponiendo esquemas completamente novedosos. La metodología seguida a lo largo de esta tesis, con objeto de alcanzar los objetivos marcados, se puede dividir en cinco etapas: rev",
+   "outlet": "UVaDOC UVaDOC University of Valladolid Documentary Repository (University of Valladolid)",
+   "date": "2019",
+   "url": "https://doi.org/10.35376/10324/40265",
+   "countries": [
+    "ES",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S40"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Methods and Practises to Reduce Spray Drift for Boom Sprayers.",
+   "text": "Spray drift is defined as the movement of spray droplets to a site other than the intended target area. The spray droplets can be moved during or after spray application. Spray drift is a serious concern because the pesticides are more active and non-selective and a small amount of pesticides can cause damage to nontarget plants and animals that are susceptible to the pesticide. Spray drift results in a waste of pesticide, reduces the effectiveness of spray application, and contaminates water supplies. There are several factors affecting the amount of spray drift. They include: spray droplet size, droplet release height, droplet release velocity, climatic conditions at the time of application (wind speed and direction, air temperature, relative humidity, and atmospheric stability), volatility and viscosity of pesticide formulation, equipment and application techniques, and operator care ",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7241831565",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S41"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Methods and Practices to Reduce Spray Drift for Boom Sprayers",
+   "text": "Spray drift is defined as the movement of spray droplets to a site other than the intended target area. The spray droplets can be moved during or after spray application. Spray drift is a serious concern because the pesticides are more active and non-selective and a small amount of pesticides can cause damage to nontarget plants and animals that are susceptible to the pesticide. Spray drift results in a waste of pesticide, reduces the effectiveness of spray application, and contaminates water supplies. There are several factors affecting the amount of spray drift. They include: spray droplet size, droplet release height, droplet release velocity, climatic conditions at the time of application (wind speed and direction, air temperature, relative humidity, and atmospheric stability), volatility and viscosity of pesticide formulation, equipment and application techniques, and operator care ",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7241811847",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S42"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of edge of field shields on spray drift of a boom sprayer",
+   "text": "Spray drift experiments were performed under practical circumstances to quantify the effect of a field edge barrier on airborne spray drift and spray drift ground deposit in front and behind the barrier. A bare soil surface was sprayed using a conventional boom sprayer operating at 0.50 m spray boom height, and standard flat fan nozzles (XR11004). Screens covered with 30% wind-closed windbreak shield was used to model a hedgerow and screens covered with anti-root growth cloth as a closed fence. The use of screens at the field edge reduces spray drift ground deposit as well as airborne spray drift behind the screens. Spray drift reduction was 73%-78% for ground deposition at 4-5 m distance behind the screens. Airborne spray drift at 5 m distance behind the screens over 0-3 m height was 68%-83% when measured with passive collectors. Using active sampling techniques measuring airborne spray",
+   "outlet": "",
+   "date": "2022",
+   "url": "https://doi.org/10.18174/581994",
+   "countries": [
+    "NL"
+   ],
+   "via": "OpenAlex",
+   "id": "S43"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Drift Reduction by Orienting Boom Sprayers’ Nozzles Against the Wind Direction",
+   "text": "Wind drift is a very critical issue in pesticide applications. In recent experiments, the application of pesticides is focus on precision farming. In this study, a spraying system that could manipulate trajectories of droplets to decrease drift was tested in a wind tunnel. Three nozzles (XR11002, AIXR11002 and TTJ6011002) were used at three operating pressures (200 kPa, 300 kPa, 400 kPa), with four orientation angles of nozzles against wind direction (0°, 5°, 10°, 15°), and three wind velocities (1.5 m s-1, 2 m s-1 and 2.5 m s-1) with three repetitions. A statistical factorial CRD was used with Tukey Post Hoc Test to determine the significance of the differences between treatment means. The results from the experiment showed that the downwind drift as spray pattern displacements were significantly reduced in the angled position of the nozzles compared to the non-angled position. The high",
+   "outlet": "The Philippine Agricultural Scientist",
+   "date": "2021",
+   "url": "https://doi.org/10.62550/lr14127020",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S44"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of Spray Drift from an Electric Boom Sprayer: Impact of Boom Height and Nozzle Type",
+   "text": "In the Huang-Huai-Hai region of China, the instability of electric boom sprayers has prompted many farmers to raise the boom height to improve clearance. However, the drift risks associated with these conditions remain poorly assessed. This study investigated two key factors influencing drift: boom height and nozzle type. The standard LI CHENG VP11003 nozzle was compared to the Teejet XR11003 nozzle, and droplet size and velocity were measured at various boom heights. The results showed that, at the same boom height, the LI CHENG nozzle produced droplets with an average D[V, 0.5] 14.6 µm larger (8.13%), an average velocity 0.53 m/s lower (29.26%), and a relative span (RS) value 0.05 higher (4.52%) compared to the Teejet nozzle. Drift tests were performed under field conditions using a spray drift test bench. The results showed that the total drift amount per unit area (TDA) for the LI CH",
+   "outlet": "Agronomy",
+   "date": "2025",
+   "url": "https://doi.org/10.3390/agronomy15010160",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Quantification of Spray Drift of Wheel Operated Boom Sprayer for Assessing Environmental Risk",
+   "text": "In the present study a wheel operated boom sprayer was evaluated on the basis of spray drift. The study involved the use of water sensitive paper (WSP) to capture the off-target spray laid on ground at a distance of 50 cm from the edge of the boom carrying nozzle. The results indicated that the spray drift was maximum for a hollow cone nozzle at 9.1% and minimum for flood jet nozzle at 0.2%. The spray drift increased with an increase in the height of spraying because of more time span for water droplets to remain suspended in air. The spray drift also decreased with an increase in the number of nozzles carried on the boom of the sprayer. The decrease in the spray drift with an increase in number of nozzles was due to the decrease in the atomization of liquid thus producing large droplets which are comparably less prone to the drift as compared to the smaller droplets.",
+   "outlet": "Indian Journal of Ecology",
+   "date": "2022",
+   "url": "https://doi.org/10.55362/ije/2022/3774",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A hybrid Lagrangian-dispersion model for spray drift prediction applied to horizontal boom sprayers",
+   "text": "",
+   "outlet": "Journal of Aerosol Science",
+   "date": "2023",
+   "url": "https://doi.org/10.1016/j.jaerosci.2023.106210",
+   "countries": [
+    "AR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "COMPUTER SIMULATION OF SPRAY DRIFT FROM FIELD SPRAYER",
+   "text": "A computer program was used to determine the effects of several variables on drift distances of spray droplets. Variables were initial droplet size, velocity and height of discharge, wind velocity and turbulence intensity, relative humidity, and volatility of the liquid. For relative humidity and wind velocity ranges of 20-80 % and 0.5-4.0 m/s, all 50 µm diameter water droplets directed downward with initial velocity of 20 m/s completely evaporated before depositing 0.5 m below point of discharge. With 20 m/s initial droplet velocity, 2.0 m/s wind velocity (20 % turbulence intensity) and 60 % relative humidity, 100 and 200 µm diameter droplets deposited 0.5 m below point of discharge at mean downwind distances of 2.6 and 0.13 m respectively. Drift distances of water droplets as large as 200 µm diameter were influenced by initial droplet velocity and height of discharge. Experimental data",
+   "outlet": "International Conference on Liquid Atomization and Spray Systems (ICLASS)",
+   "date": "2023",
+   "url": "https://doi.org/10.1615/iclass-94.1070",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Testing of Boom Sprayers <3m",
+   "text": "Teagasc, the state agency for research, training and advice, and the Department of Agriculture, Food and the Marine (DAFM) have collaborated on the development of a testing protocol for <3m boom sprayers in Ireland. An informal survey indicated that there was an array of <3m boom sprayers on the Irish markket with varying specifications. From that survey and examination of sprayers with varying specifications, this paper presents the range of equipment and some of the problems encountered. The issues varied from basic like no basket filter, but some were more complex like the layout of the plumbing systems, the type and size of pumps, the lack of control, pressure adjustment, relief valves etc. A challenging factor for testing is that frequently these sprayers when sold for mounting on a Quad type ATV are sold as two seperate parts. The units are not that expensive so the test cost needs",
+   "outlet": "OpenAgrar",
+   "date": "2024",
+   "url": "https://openalex.org/W7132348662",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Performance of a Prototype Boom Sprayer for Bed-Grown Carrots Based on Canopy Deposition Optimization, Ground Losses and Spray Drift Potential Mitigation in Semi-Field Conditions",
+   "text": "The H2020-project OPTIMA concept of smart sprayer relies on several functionalities, including variable nozzle spacing for bed-grown carrots, based on an air-assisted boom sprayer. A prototype boom was designed and evaluated though canopy deposition, ground losses, and spray drift potential. Four bed spray configurations, including various nozzle types, angles, and sizes (XR8004, combination of AIUB8504/AI11004, AI8004, and XR8002) at the most appropriate nozzle spacing and height, were tested and compared to a broadcast application (XR11004). Deposition measurements were performed on carrots in bins at early and full-grown stages with respective target zone width of 1.4 m and 2.2 m. Spray drift potential measurements were performed following ISO 22401, 2015. The spray boom was equipped with an air sleeve providing different air speeds (0, 4, 8 m s−1). The relative depositions at both gr",
+   "outlet": "Applied Sciences",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/app12094462",
+   "countries": [
+    "BE",
+    "FR",
+    "GR",
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Influence of the nozzle type, air-assisted velocity, and wind velocity on the measurements of spray drift potential of boom sprayers",
+   "text": "Spraying is a major operation to control the bio-elements that are harmful to farming products. Reduction in nozzle drift can be considered as one of the main factors in preventing the risk of environmental pollution because of using pesticides. For this aim, three types of air-assisted nozzles, namely, air-liquid-air(ALA), liquid-air(LA), liquid-air-liquid(LAL), and at four levels of air-assisted velocity (0, 2, 4, and 7.5 m/s-1)were used; They were also examined at four levels of wind velocity (0, 2, 3, and 4 m/s-1).A spectrophotometry device, MATLAB, SAS 9.1, and IBM SPSS statistical software were used for measurement. The results showed that the effects of the nozzle type, air-assisted velocity, and wind velocity on the drift, deposition, unified spraying, volume median Diameters of 50% and 90%, and spraying quality indicators were significant (a<=0.01 ). Also in regression studies, ",
+   "outlet": "Agricultural Engineering International: CIGR Journal",
+   "date": "2022",
+   "url": "https://openalex.org/W7215666795",
+   "countries": [
+    "IR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "DETERMINATION OF SPRAY DRIFT CHARACTERISTICS OF A RONNIE BAUGH TRACTOR-TRAILED BOOM SPRAYER USING COMPUTATIONAL FLUID DYNAMICS",
+   "text": "Spray drift leads to wastage of spraying material and poses a threat to non-targeted crops and the environment. Therefore, the spray drift characteristics of a Ronnie Baugh (RB) tractor-trailed boom sprayer were determined through computational fluid dynamics to assist in designing the tractor for boom spraying with minimized spray drift. The wake region of the RB tractor was characterized by investigating its velocity profile, turbulent kinetic energy, and drag coefficient at different forward speeds. Additionally, spray droplet sizes and drift distances from the boom sprayer were measured at forward speeds of 4, 6, and 8 km/h, along with different wind directions. The RB tractor exhibits an estimated drag coefficient of 0.7. The results further demonstrate that, at varying forward speeds, the wake experiences low turbulent kinetic energy and minimal velocity profile variations. No spra",
+   "outlet": "Engenharia Agrícola",
+   "date": "2023",
+   "url": "https://doi.org/10.1590/1809-4430-eng.agric.v43n5e20230122/2023",
+   "countries": [
+    "PH"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Study on spray droplet drift and deposition characteristics under different nozzles and environmental conditions for knapsack and boom sprayers",
+   "text": "Spray drift during pesticide application remains a critical environmental concern, particularly under natural wind conditions. This study presents a field evaluation of drift behavior of knapsack and boom sprayers based on 15 standardized field trials conducted in accordance with ISO 22866:2005. Experiments were performed under three wind speed categories: low (0–3.3 m s−1), moderate (3.4–5.4 m s−1), and high (≥5.5 m s−1). Drift deposition, droplet density, and spray coverage were evaluated using two hollow-cone nozzles on knapsack sprayers (Li Cheng KZ 80–06 and KZ 80–20) and two flat-fan nozzles on boom sprayers (Li Cheng VP110015 and VP11005). Results showed that boom sprayers were more susceptible to wind effects, with drift increasing significantly under moderate and high wind conditions. The boom sprayer with the VP11005 nozzle generated the highest near-field drift, reaching 108% ",
+   "outlet": "Archives of Agronomy and Soil Science",
+   "date": "2026",
+   "url": "https://doi.org/10.1080/03650340.2026.2646369",
+   "countries": [
+    "CA",
+    "CN",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Comparing Quality of a Telescopic Boom Sprayer with Conventional Orchard Sprayers in Iran",
+   "text": "In small orchards, gardeners face several problems such as irregular tree planting, hard trafficability for tractors, economic problems for buying tractors, high drift in high height sprayers, low height of spraying, and difficulty of working with conventional sprayers. In this study, in order to solve some of these problems, a telescoping boom sprayer was designed and fabricated. The sprayer equipped with This Boom (TS) was evaluated in comparison with the conventional sprayers [Wheel Barrow (WBS), Electrostatic (ES), Side Pump (SPS) Sprayers] in terms of drift, spraying quality, solution consumption, fuel consumption, spray height, spraying time, and spray loss. Results showed that the spraying quality coefficient of ES was better than that of SPS; WBS and TS could not be evaluated because the surface of sensitive papers was wetted completely, but distribution of droplets on each card ",
+   "outlet": "",
+   "date": "2016",
+   "url": "https://openalex.org/W2345622594",
+   "countries": [
+    "IR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Performance evaluation of spraying drones compared to boom sprayers for spray applications",
+   "text": "Spraying drones represent a recent advancement in agricultural mechanization, particularly in the domain of pesticide application. Their adoption has steadily increased due to their operational flexibility and their potential to address labor shortages and limited field accessibility. This study evaluates and compares the technical performance of spraying drones and conventional boom sprayers under varying operational conditions. A comprehensive performance assessment of both systems is crucial for informed decision-making regarding their application, development, and investment potential. Field experiments were conducted at three forward speeds (low, medium, and high) for both sprayer types. Drone speeds were 21.6, 26.2, and 27.0 km·h⁻¹, while boom sprayer speeds were 4.39, 6.00, and 8.57 km·h⁻¹. Spray deposition and drift were assessed using a water-tartrazine dye solution, quantified ",
+   "outlet": "Scientific Reports",
+   "date": "2025",
+   "url": "https://doi.org/10.1038/s41598-025-25353-1",
+   "countries": [
+    "IR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Field Evaluation of a Tractor Operated Trailed type Boom Sprayer",
+   "text": "A tractor operated trailed type boom prayer was selected to evaluate its performance under local agro-climatic conditions. The sprayer was operated in the cotton field at three forward speeds (2.5, 3.5 and 4 km/h) and at five fluid flow pressures (3.5, 4.0, 5.0, 6.0 and 7.0 kg/cm2) for its performance evaluation. The volume median diameter (VMD) were in the range of 300–452 μm. Smaller size droplets were obtained at higher pressure. The droplet density on leaves varied from 26 to 177 drops/cm2. Area covered by droplet spots on upper side of the top leaves, middle leaves and bottom leaves varied from 14.18 to 24.70 mm2/cm2, 11.01 to 23.07 mm2/cm2 and 8.74 to 17.22 mm2/cm2 respectively. Volume of spray deposition on upper side of the top leaves, middle leaves and bottom leaves varied from 330.19 to 677.87 × 10−6 cc/cm2, 293.27 to 633.99 × 10−6 cc/cm2 and 202.71 to 685.57 × 10−6 cc/cm2 resp",
+   "outlet": "Agricultural Engineering Today",
+   "date": "2016",
+   "url": "https://openalex.org/W2565675921",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and Experiment of a Breakpoint Continuous Spraying System for Automatic-Guidance Boom Sprayers",
+   "text": "Repeated and missed spraying are common problems during the working of boom sprayers, especially in the breakpoint continuous process. Therefore, the present study investigated a breakpoint continuous spraying system for automatic-guidance boom sprayers based on a hysteresis compensation algorithm for spraying. An operational breakpoint identification algorithm, which combines a real-time kinematic global navigation satellite system (RTK-GNSS) and wheel odometer, was proposed; a pre-adjusted proportional-integral-derivative (PID) control algorithm for the opening degree of the proportional control valve was designed in thus study. Tests were conducted to establish equations correlating the opening degree of the proportional control valve, pump output flow rate, and main pipeline flow rate, with an R2 ≥ 0.9525. The time to adjust to the target flow rate was experimentally tested. The brea",
+   "outlet": "Agriculture",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/agriculture13122203",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Algorithm for Calculating the Parameters of a Garden Boom Sprayer for Pesticide Application",
+   "text": "It is noted that for the rational use of pesticides in industrial horticulture, it is necessary to reduce their consumption practicing the local treatment of each plant, uniform distribution of the working fluid at a set rate while treating a tree’s or a shrub’s crown. The analysis of the technical equipment of modern industrial horticulture in Russia reveals an insufficient level of mechanization in terms of managing the parameters of both the technological process and machinery. (Research purpose) To develop an algorithm for calculating the parameters of a boom garden sprayer when treating fruit plants with pesticides, to ensure their high-quality application, reduce losses and eliminate the risks of environmental pollution. (Materials and methods) The research is based on analytical methods of optimization offered by applied mathematics, the theory of choosing the parameters of agricu",
+   "outlet": "Agricultural machinery and technologies",
+   "date": "2022",
+   "url": "https://doi.org/10.22314/2073-7599-2022-16-4-26-33",
+   "countries": [
+    "RU"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Technical and Economic Assessment of a Tractor Operated Boom Sprayer on Tomato Crop",
+   "text": "Efficient pesticide application is essential for sustainable agriculture, especially in large-scale farms where manual spraying is labor-intensive and inconsistent. This study evaluates the performance of a tractor-operated boom sprayer under laboratory and field conditions. Key operational parameters such as nozzle discharge rate, spray uniformity, field capacity, efficiency, and fuel consumption were analyzed. Laboratory tests indicated nozzle discharge increased with pressure, with uniform spray coverage achieved at 3-4 kg/cm2. Field evaluations on tomato crops revealed an effective field capacity of 1.27 – 1.84 ha/hr, field efficiency between 78–85%, and a fuel consumption rate of 2.24–2.4 l/hr. The estimated operational cost ranged between INR 265 – 384 per hectare, significantly lower than manual spraying costs. Results demonstrate that the boom sprayer ensures uniform pesticide ap",
+   "outlet": "Journal of Scientific Research and Reports",
+   "date": "2025",
+   "url": "https://doi.org/10.9734/jsrr/2025/v31i103585",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Vertical and horizontal oscillation of three models of self-propelled boom sprayers",
+   "text": "The spray boom is one of the sprayer components that most affect the application quality and may cause phytotoxicity and overlay application problems. Therefore, this study aimed to evaluate the displacement in the vertical and horizontal movements of the spray booms in three models of self-propelled boom sprayers. The vibrations of the spray boom in the vertical direction was measured using three receivers (GNSS) with RTK differential correction. The vibration measurements in the horizontal direction were determined using a high resolution camera. At the end, the processed data were entered into a spreadsheet for the descriptive statistics. The smallest spray boom movement in the horizontal direction was obtained by the specimen 2. No statistical differences were observed between the different speeds for the spray boom vibration in the horizontal and vertical directions, in the evaluate",
+   "outlet": "Revista Brasileira de Engenharia Agrícola e Ambiental",
+   "date": "2016",
+   "url": "https://doi.org/10.1590/1807-1929/agriambi.v20n10p941-945",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Spray drift evaluation of a narrow boom sprayer for row weed control in vineyard: first field experiences and new test method proposal.",
+   "text": "",
+   "outlet": "",
+   "date": "2018",
+   "url": "https://openalex.org/W2997423629",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design of the key components and optimization of the operating parameters for shielded boom sprayers",
+   "text": "To address the limitations of traditional squid freshness assessment, which relies on destructive physicochemical indicators and neglects anatomical spatial heterogeneity—thereby compromising on-site accuracy—this study developed an integrated handheld visible and near-infrared (Vis-NIR) spectroscopy system combined with intelligent algorithms. A multi-scale decomposition of spectral signals (450-950 nm) was innovatively performed using Discrete Wavelet Transform (DWT) to extract energy spectrum features. By integrating Isolation Forest for outlier rejection and a Stacked Ensemble Learning framework (Stacking: base=Ridge/RF/HGBR, meta=GBR), a robust prediction model for storage time was constructed. The experimental results demonstrated that the proposed model achieved an excellent coefficient of determination (R2=0.9528), a Root Mean Square Error (RMSE=0.6566 d), and a Residual Predicti",
+   "outlet": "International journal of agricultural and biological engineering",
+   "date": "2026",
+   "url": "https://doi.org/10.25165/j.ijabe.20261904.10378",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development of small tractor operated boom sprayer for effective control of weeds in maize",
+   "text": "The application of pesticides is one of the important aspects of a crop production system. The development of a single spraying system for all types of pesticide application is a solution for a cost-effective and efficient crop production system. Standardizing the droplet sizes at different operating pressure of hollow cone nozzle will be a solution for controlling the weeds as well as the other pests. A small tractor-operated hollow cone-based boom sprayer was developed to overcome said problems. The developed sprayer can be mounted on three-point linkage and can be operated by tractor PTO. The developed system was evaluated for 0.1, 0.2 and 0.3 MPa of operating pressure through water-sensitive papers and ImageJ software. Under this pressure, the selected hollow cone nozzle produced medium to coarser droplet size. The highest VMD of 346.4 urn was obtained under operating pressure of 0.1",
+   "outlet": "Indian Journal of Weed Science",
+   "date": "2021",
+   "url": "https://doi.org/10.5958/0974-8164.2021.00032.0",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Laboratory Performance Evaluation of Tractor Mounted Boom Sprayer on Brinjal Crop",
+   "text": "Brinjal is one of the most popular and principal vegetable crops grown in India. The most common method of applying pesticides to the field crops in the more developed and relatively wealthy agricultural regions of the world is with hydraulic boom sprayers. The working principal of the tractor mounted boom sprayer is to move the spray liquid to the individual nozzle along the boom. Due to inefficient spraying machine lot of pesticide was loss. The proposed sprayer was therefore tested using the pressure gauge and droplet analyzer in the laboratory for brinjal crop. The developed control valve assembly of boom sprayer was tested in a laboratory in terms variables viz., of droplet size, droplet density, uniformity coefficient, nozzle pressure and nozzle discharge for four level of operating pressure (278, 413, 551 and 689 kPa) and number of active openings of on-off valves (all valves open",
+   "outlet": "Journal of Agriculture Research and Technology",
+   "date": "2022",
+   "url": "https://doi.org/10.56228/jart.2022.47112",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The perspective of the logarithmic field sprayer technology",
+   "text": "A logarithmic sprayer was suggested about 70 years ago, but it has not yet been seriously used in research and development, and subsequent registration of plant protection products. Logarithmic sprayers have resorted to mere demonstration experiments to show end users and others how plant protection products work. Fitting dose-response curves in field experiments, however, generates much essential information, e.g., extraction of various effective field rate levels (e.g., ED20, ED50, and ED80). One of the reasons for it rarely being used in the registration of plant protection products is that the dose-response curve regression was hitherto difficult to fit; the registration requirement solely focuses on analyses of variance. Another alleged obstacle is that the logarithmic plots have systematically, not randomly distributed field rates. This paper goes through some of the problems of ho",
+   "outlet": "Pest Management Science",
+   "date": "2024",
+   "url": "https://doi.org/10.1002/ps.8187",
+   "countries": [
+    "DK"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  }
+ ],
+ "needs": [
+  {
+   "type": "inadequate",
+   "driver": "climate_water",
+   "crops": [],
+   "region": [
+    "TR",
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S41",
+    "S42",
+    "S45",
+    "S48",
+    "S53"
+   ],
+   "tr": {
+    "title": "Doğal rüzgar koşullarında ve artan bom yüksekliklerinde damlacık sürüklenmesi ve buharlaşma kayıpları",
+    "statement": "Tarla pülverizatörleri, rüzgarlı ve değişken hava koşullarında ilacın hedefe ulaşamadan sürüklenmesi ve buharlaşması nedeniyle kimyasal israfına ve çevre kirliliğine yol açmaktadır.",
+    "shortfall": "Rüzgar hızı orta (3.4–5.4 m/s) ve yüksek (≥5.5 m/s) seviyelere çıktığında bomlu pülverizatörler sürüklenmeye aşırı duyarlı hale gelmekte; Li Cheng VP11005 nozul ile yakın alan sürüklenmesi %108'e ulaşabilmekte, 50 µm çapındaki damlacıklar ise 20 m/s çıkış hızı ve 0.5–4.0 m/s rüzgarda 0.5 m mesafeye ulaşamadan tamamen buharlaşmaktadır. Zemin engellerini aşmak için bom yüksekliğinin artırılması sürüklenme miktarını ve mesafesini daha da katlamaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Bom yüksekliğine ve anlık rüzgar hızına göre damlacık spektrumunu ve püskürtme açısını ayarlayabilen veya rüzgar sürüklenmesini önleyici koruyucu tertibata sahip sistemler."
+   },
+   "en": {
+    "title": "Droplet drift and evaporation losses under natural wind conditions and elevated boom heights",
+    "statement": "Boom sprayers cause chemical waste and off-target environmental contamination due to droplet drift and evaporation under windy and variable ambient conditions.",
+    "shortfall": "When wind speed reaches moderate (3.4–5.4 m/s) and high (≥5.5 m/s) levels, boom sprayers become highly susceptible to wind effects; near-field drift reaches up to 108% with VP11005 nozzles, while 50 µm droplets at 20 m/s initial velocity completely evaporate before depositing 0.5 m below the discharge point under 0.5–4.0 m/s wind. Raising boom height to clear obstacles substantially worsens drift distance and volume.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Systems capable of adapting droplet spectrum and spray trajectory relative to real-time wind speed and boom height, or integrating drift-reducing protective barriers."
+   },
+   "strength": "medium",
+   "id": "m15-N1"
+  },
+  {
+   "type": "better_exists",
+   "driver": "precision_data",
+   "crops": [],
+   "region": [
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S14",
+    "S16",
+    "S17",
+    "S19",
+    "S20"
+   ],
+   "tr": {
+    "title": "Mevcut bomlu pülverizatörlerin bitki seviyesinde noktasal ilaçlama sistemlerine dönüştürülmesi",
+    "statement": "Tüm tarlaya yeknesak püskürtme yapmak yerine yalnızca yabancı ot veya hedef bitkiyi algılayıp ilaçlayan sensörlü noktasal ilaçlama (spot spraying) ve retrofit dönüştürme kitleri mevcuttur.",
+    "shortfall": "Geleneksel bomlu pülverizatörler bom boyunca sabit debili ve kesintisiz püskürtme yaparak hedef olmayan boş alanlara da kimyasal atmakta, kimyasal girdi maliyetini ve çevre yükünü artırmaktadır.",
+    "better_versions": "BBLeap LeapBox tek bitki seviyesinde uygulama sistemi, Amazone ve Claas ortaklığındaki çayır otu algılama ve noktasal pülverizasyon çözümleri ile mevcut bomlara takılan kamera/sensör tabanlı retrofit kitleri.",
+    "why_not_adopted": "Mevcut pülverizatörlerin tek hatlı hidrolik/sıvı tesisatlarının bireysel nozul kontrolüne uyarlanmasındaki yüksek maliyet, karmaşık entegrasyon ve yazılım/donanım uyumluluk zorlukları.",
+    "requirement": "Konvansiyonel bom tesisatlarına kolayca entegre edilebilen, nozul bazlı hızlı anahtarlama ve harita/sensör tabanlı bölgesel tetikleme imkanı sunan modüler donanım mimarisi."
+   },
+   "en": {
+    "title": "Retrofitting conventional boom sprayers into plant-level spot sprayers",
+    "statement": "Sensor-based spot spraying and retrofit conversion kits that detect and spray only specific weeds or target plants exist instead of applying uniform broadcast spray across the entire field.",
+    "shortfall": "Standard boom sprayers apply a continuous, uniform spray volume across the entire swath, spraying bare ground and non-target areas, thereby inflating input costs and environmental load.",
+    "better_versions": "BBLeap LeapBox individual plant-level application system, Amazone and Claas dock weed spot-spraying partnership, and camera/sensor-based retrofit kits for existing booms.",
+    "why_not_adopted": "High initial costs, complex mechanical and electronic retrofitting of single-line plumbing for individual nozzle pulsing, and software/hardware integration challenges.",
+    "requirement": "Modular hardware architecture allowing straightforward retrofit onto conventional spray lines with individual nozzle control and real-time mapping/sensor-triggered activation."
+   },
+   "strength": "medium",
+   "id": "m15-N2"
+  },
+  {
+   "type": "better_exists",
+   "driver": "environment",
+   "crops": [
+    "havuç"
+   ],
+   "region": [
+    "EU"
+   ],
+   "sources": [
+    "S36",
+    "S50",
+    "S51"
+   ],
+   "tr": {
+    "title": "Hava destekli bom kılıfları ve değişken nozul yerleşimleri ile kanopi penetrasyonu",
+    "statement": "Hava kılıflı hava destekli bom sistemleri, hava akımı hızıyla damlacıkları bitki kanopisine yönlendirerek sürüklenmeyi azaltmakta ve kanopi içi birikimi artırmaktadır.",
+    "shortfall": "Standart hidrolik bomlar yoğun yaprak kanopisine sahip sıra bitkilerinde (örneğin havuç) yaprak altına ve alt katmanlara yeterli nüfuz sağlayamamakta, üst yapraklarda birikip rüzgarla kolayca sürüklenmektedir.",
+    "better_versions": "OPTIMA H2020 projesi kapsamında geliştirilen, 0, 4 ve 8 m/s hava hızları üreten hava kılıfı (air sleeve) destekli ve değişken nozul aralıklı akıllı pülverizatör bomu.",
+    "why_not_adopted": "Hava fanı ve dağıtım kılıfının boma getirdiği ilave ağırlık, traktörden talep edilen yüksek güç tüketimi ve karmaşık aerodinamik ayar ihtiyacı.",
+    "requirement": "Ekstra enerji tüketimini ve bom ağırlığını asgari düzeyde tutarak damlacıkları kanopi içine yönlendirecek optimize edilmiş hava yönlendirme geometrisi."
+   },
+   "en": {
+    "title": "Air-assisted boom sleeves and variable nozzle spacing for canopy penetration",
+    "statement": "Air-assisted boom sprayers with air sleeves channel spray droplets into the crop canopy using controlled airflow, cutting drift and boosting sub-canopy deposition.",
+    "shortfall": "Standard hydraulic boom sprayers fail to penetrate deep into dense foliage in row crops (such as bed-grown carrots), leading to surface accumulation and excessive drift loss.",
+    "better_versions": "H2020 OPTIMA air-assisted smart boom sprayer prototype featuring variable nozzle spacing and an air sleeve operating at 0, 4, and 8 m/s air speeds.",
+    "why_not_adopted": "Added weight of fans and air sleeves on the boom structure, significant additional PTO/power requirements from the tractor, and aerodynamic calibration complexity.",
+    "requirement": "Optimized air-delivery geometry that directs droplets effectively into dense crop canopies while minimizing boom structural weight and parasitic power demand."
+   },
+   "strength": "medium",
+   "id": "m15-N3"
+  },
+  {
+   "type": "inadequate",
+   "driver": "precision_data",
+   "crops": [],
+   "region": [
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S60"
+   ],
+   "tr": {
+    "title": "Bomun dikey ve yatay salınımı kaynaklı dozaj dalgalanması ve fitotoksisite riski",
+    "statement": "Kendi yürür ve çekilir tarla pülverizatörlerinde engebeli arazi ve ilerleme hızı nedeniyle bom kanatlarında meydana gelen yatay ve dikey salınımlar püskürtme homojenliğini bozmaktadır.",
+    "shortfall": "Bomun kontrolsüz dikey ve yatay mekanik titreşimleri, püskürtme nozullarının hedefe olan mesafesini ve hızını anlık olarak değiştirerek yer yer aşırı dozlamaya (fitotoksisiteye) veya yetersiz kaplamaya yol açmaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Yüksek ilerleme hızlarında ve engebeli zeminlerde bom kanatlarının yatay ve dikey yöndeki dinamik deplasmanlarını sönümleyen stabilizasyon altyapısı."
+   },
+   "en": {
+    "title": "Dosage variations and phytotoxicity risk caused by vertical and horizontal boom oscillations",
+    "statement": "Horizontal and vertical oscillations of the spray boom in self-propelled and trailed field sprayers due to ground unevenness disrupt application uniformity across the swath.",
+    "shortfall": "Uncontrolled horizontal and vertical vibrations constantly shift nozzle-to-target height and speed relative to the ground, triggering localized over-application (phytotoxicity) and coverage gaps.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Boom stabilization systems capable of continuously damping dynamic horizontal and vertical boom displacements under uneven field terrain and varied ground speeds."
+   },
+   "strength": "weak",
+   "id": "m15-N4"
+  },
+  {
+   "type": "inadequate",
+   "driver": "precision_data",
+   "crops": [],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S57"
+   ],
+   "tr": {
+    "title": "Otomatik dümenlemeli pülverizatörlerde kesinti ve duraklama sonrası yeniden ilaçlamaya başlama gecikmesi",
+    "statement": "Otomatik yönlendirmeli bomlu pülverizatörlerde kesinti noktalarından (ör. dolum veya dönüş sonrası) devam ederken akış kontrol sisteminin tepki gecikmesi aşırı veya eksik dozlamaya yol açmaktadır.",
+    "shortfall": "Oransal kontrol valfi ve boru hattı akış hızlarındaki histerezis (gecikme) nedeniyle, sistem hedef debiye anında ulaşamamakta; bu da çalışma kesinti noktalarında tekrarlanan (bindirme) veya kaçırılan püskürtme bölgelerine neden olmaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "RTK-GNSS ve tekerlek odometresi verilerini kullanarak oransal kontrol valfindeki açılma gecikmesini telafi eden ve R² ≥ 0.9525 hassasiyetle hedef debiye hızla ulaşabilen histerezis kompanzasyonlu sıvı yönetim sistemi."
+   },
+   "en": {
+    "title": "Flow latency and missed/repeated spray zones at breakpoints in auto-guidance boom sprayers",
+    "statement": "In automatic-guidance boom sprayers, control valve latency when resuming spraying from operational breakpoints (e.g., after refilling or headland turns) causes chemical overlap or misses.",
+    "shortfall": "Due to response hysteresis in proportional control valves and main delivery pipelines, the system cannot reach target flow rate instantaneously, causing repeated spraying or untreated gaps around breakpoints.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Liquid control system incorporating hysteresis compensation using RTK-GNSS and wheel odometry that correlates valve opening to target flow rate with an R² ≥ 0.9525 to eliminate lag."
+   },
+   "strength": "weak",
+   "id": "m15-N5"
+  },
+  {
+   "type": "inadequate",
+   "driver": "regulation",
+   "crops": [],
+   "region": [
+    "EU"
+   ],
+   "sources": [
+    "S49"
+   ],
+   "tr": {
+    "title": "Küçük ölçekli (<3 m) bomlu pülverizatörlerde filtreleme ve basınç kontrol donanımı eksiklikleri",
+    "statement": "ATV veya küçük traktörlere takılan 3 metreden dar bomlu pülverizatörler, AB muayene ve teknik test protokollerini karşılamayan yapısal eksikliklerle piyasaya sunulmaktadır.",
+    "shortfall": "İrlanda'da yapılan pülverizatör denetimlerinde <3m bomlu ünitelerin sepet filtresi barındırmadığı, boru tesisatı düzenlerinin bozuk olduğu, kontrolsüz ve uygunsuz pompa boyutları kullanıldığı, basınç ayar ve emniyet valflerinin bulunmadığı tespit edilmiştir.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Düşük maliyetli ve kompakt makinelerde bile standartlara uygun sepet filtre, nizami basınç ayar ve emniyet valfi içeren entegre sıvı tesisat mimarisi."
+   },
+   "en": {
+    "title": "Plumbing, filtration, and pressure regulation deficiencies in small-scale (<3m) boom sprayers",
+    "statement": "Boom sprayers narrower than 3 meters designed for ATVs or compact vehicles frequently suffer from critical design omissions that fail regulatory inspection standards.",
+    "shortfall": "Technical evaluations in Ireland revealed that many <3m boom sprayers lack basic basket filters, have flawed plumbing layouts, mismatched pump types/sizes, and lack essential pressure regulation and relief valves.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Standardized, low-cost plumbing architecture incorporating integrated basket filtration, pressure regulation, and pressure-relief valves for compact boom units."
+   },
+   "strength": "weak",
+   "id": "m15-N6"
+  }
+ ],
+ "rejected": [],
+ "born_for": {
+  "tr": "Geniş tarla alanlarında ve sıra bitkilerinde kimyasal zirai mücadele ilaçlarını homojen bir hat boyunca taşınan nozullarla dağıtarak elle ilaçlamaya kıyasla iş gücünü azaltmak ve iş başarısını artırmak.",
+  "en": "Distributing chemical plant protection products uniformly across open-field crops via nozzles arranged along a wide horizontal boom, increasing field capacity and reducing labor compared to manual spraying."
+ },
+ "not_found": {
+  "tr": "Türkiye ve İspanya'daki tarla pülverizatörlerinin ortalama yaş dağılımı ve zorunlu periyodik muayene (kalibrasyon) oranlarına dair net istatistikler pakette bulunmamaktadır.",
+  "en": "Definitive statistics regarding the average machine age distribution and periodic mandatory inspection/calibration compliance rates for field sprayers in Turkey and Spain were not available in the provided package."
+ },
+ "counts": {
+  "news": 33,
+  "paper": 32
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "linked": [
+  {
+   "id": "c01-P6",
+   "crop": "c01",
+   "crop_tr": "Biber",
+   "crop_en": "Pepper",
+   "strength": "weak",
+   "machine": true,
+   "tr": "Sera Biberinde El Pülverizatörlerinin Yetersizliği ve İşçi Maruziyeti",
+   "en": "Inefficiency of Hand-Held Sprayers and Worker Exposure in Greenhouse Peppers"
+  }
+ ]
+}

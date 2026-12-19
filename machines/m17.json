@@ -1,0 +1,727 @@
+{
+ "machine": "m17",
+ "group": "spraying",
+ "tr": "sırt pülverizatörü",
+ "en": "knapsack sprayer",
+ "es": "mochila pulverizadora",
+ "date": "2026-12-19",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Rebelión contra los pesticidas en Europa: más de 300 organizaciones denuncian retroceso ambiental de Bruselas",
+   "text": "",
+   "outlet": "ECOticias.com",
+   "date": "2026-11-24",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQUphTDJJdGRGVXlCdzczZVVNTGxEOTRtNzlvVENNQWNYZVcyQjNsVnNkNWFPVFE5NnFNVl9kTTEzckk1OF9fUk11TndVX0hyUXdxUk1NdTVOZzBjWjh5dVBpYzNQcEN3SWJDei1JeDVyYnQ2ZHJ0Q1Z1cGpsSGFLM2JxaURVdk1meUdpY0VpNA?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Estas son las regiones con mayor incidencia de cáncer asociada a pesticidas, de acuerdo con una investigación del INEN",
+   "text": "",
+   "outlet": "Infobae",
+   "date": "2026-07-14",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNa25YbkQ2bXZxRmo4R3B1enR3ckRIZmFVak53U1lIbElMZlhNMkVnTFBVOU5iU1hVclFXaFZILS1WN1R0YTQyOUhRektkSVF1bU9tSkxTZGZ1cm5QcmtOVWRWVzhfdWowRDhVM0Y3ODktdm9FRG0zZlFqYmhUc1JGOWp0dkg5bWRFeXBEVlg2U0JmWENSckRKNHNUUXZLOVJZRkYxNWl6bUNoYUNGTVBCN0txMW1YT0xpS1o2WmpQb08tWk1FeEdLOU9GVWJsU18zcFFRTk8xVzQxNndJWUtMUzY1VWhUZmtZNHRUV2U5QdIBigJBVV95cUxOTXFKRmxwdmZHQVJIZGkzLW44eW5RSExXRFRrWm43QkZjN3hUNmJBZnIydk1oOW52Z1pjXzM2T1p6Q2tTT0lSd1pOa05yVEkzSDZlNW9aRjBtNDNtLTF2U1FoMURBN1BZMVA0UHRjV2YxVmVpUU93R3J4cFFKYUpUbGhzOVBBdEFRWHlrR0d3aVgydXIzUDNBcF90RFlaaVhXMnc1bk9NdDhWOWV3bVd4MHhSa0ZPTkRsb0k1bDl3c2FXbTVnU29IeUpCVUUwWHhsVFpqRDg5SnBNM1RVVTFOZ2lGNERKVk9yMXQxQ09uNkYyM1h6Yl9XTzNLNjFxN2xhYnhjcjRlempJQQ?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Hosepipe ban support for garden retailers",
+   "text": "",
+   "outlet": "Horticulture Week",
+   "date": "2026-07-13",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa3R1dG5xRGs4UENHUXpWUHNGTkV3ZU1QQmhsbi1PRG5uZ1dtUHp1UFZOWFFZaGxjVjV0YzRGa2FvUEFOOGIyVnlySzRFdWJTcXlQblRxSlNfaXY3VDdNWUlxRTkyR05fMU1BVTRrQndkdzdmOFVqLWxONHNtc1djUFdVUU1GVmxxQ1FlYkdR?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Farm chemicals banned in EU still widely used on Ghana's farms, investigation finds",
+   "text": "",
+   "outlet": "3News",
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMTFkdm01OUtnV05PV0xabHVETlBwU3Y4cHAxYk5qNk56QzJWc05oX2ZULWhnelRGaTY2MFZFajRpdC1yMmRBcm9sZUIwVm0zeDhlUkxTQXBEZmxZMFZ6UDRDNEFnSW9pYm41NHR1UGZUc1pfLTY0el9qeE1OLUg4dkV1ci1BR1RadW1ySUhpYXdrVWFZ?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Asanko Gold supports 80 farmers under Phase II of agric programme",
+   "text": "",
+   "outlet": "BusinessGhana",
+   "date": "2026-09-23",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb192RUhLTno3MFVuaUNuaENTZjlIYUx1Zko1eXdaSEpIUzkwYVRienJuMWN1MXplVlA2UVZMMmFmM1VGNDYySE85TTE3empCeHloa0lOMEtIX1RyZEU3SXF1ZGZoMVF4V05mdUlJVGJMZXRpdFFKX3RNdTNTR3ZFRjZWWFoxYWhYSGM2OXJHbDVVVDJKVndyLTFzc3ZWci1hZThRMk1CYnhBdHM2bGN3WWtna2xGQTVDTzliMFRn?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Innovative air assisted electrostatic sprayer for managing jassids ( Amrasca biguttula biguttula Ishida) and aphids ( Aphis gossypii Glover) in cotton",
+   "text": "",
+   "outlet": "Nature",
+   "date": "2026-06-26",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IY2x4Q3drNlpLejR4NGV2YzlCRU5JdGxQTFhnRXVKYV8tZUg4Rld3MnBVV25fVDZ1VWJ1VTRGQlJSR3dyd01heldIME54NmZWUFFSLXhPUm1yMkl5UkZv?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Asanko Gold expands agric support programme to 80 farmers in Ashanti Region",
+   "text": "",
+   "outlet": "MyJoyOnline",
+   "date": "2026-09-25",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHdHbVBGN1R3ZUZMZ3B3RXlQbjlReUxoOThhM1B2ZE5HSC1hT1VaTFlNOEdFV21DUFR0aE1MUDJsM1VSdFFmQ3lCU3BMRXhYcU9CZ0hPQ1Q1ZWhMelp1enhtU2RLTGJ4RWJYbVhhMEllSkxlOHJ2azFRdDVjMjIyRHpocmRsQVFQVEROV3czU1diQjZLT20yeEk1RUp5Vm04MmlNdFRiZw?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Farmers’ Empowerment: Dangote Cement Boosts Food Security In Host Communities",
+   "text": "",
+   "outlet": "LEADERSHIP Newspapers",
+   "date": "2026-06-17",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTRYbFQzdlFvQWZQQllpVkJSbGp1bEFMTWJjazlQbnR5Wk5yd0NCQ3JjN0dBUzFzRTJXbFJrMkdPY1FJTHMwNVFCRDFTRi0tUkNka3ptQ2tBUk8xTV9sMUpnTmRwWkJLSUhpMXdMY3EyamkyOW1adElvaEdDVm5UZWZfU0ZwZFJCeUUzcGNiM1VUeE11Rjc1X0hvWFRVWXc?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Best Knapsack Sprayer for Crop Protection: 6 Types Ranked",
+   "text": "",
+   "outlet": "Farmonaut",
+   "date": "2025-11-11",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSTVpR2pHTG4yaXJsbEZBT0x6clU2MWFaU2g5NWI5TXpjOFo0S1RvZFFwVXpNdFp2YzhhZWRCeTZCZC01QU02YTdKSlNaT0EyN0dHTkVmRTN1Z3laNHY1Y1NEQU9kOXBNQWR3TC1JN1BlcGx5SElEd2F3Q2FMMFdtdXd6b0o3VHFM?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Asanko Gold launches phase two of community agricultural support program",
+   "text": "",
+   "outlet": "Modern Ghana",
+   "date": "2026-09-17",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZC1NQ2p0UTVRUkNnd29fbmFTTlJOd29INVdfNnBqdmFXN2x5RDdEQ3prYnNyNTZBZlB5VWQyX1FkWnIxa3k3Z3o3MEpoeU9HMEUzZGctM2RrT2NaSUtBYW5qZmpjZG1SVWhKakt3YllwZDI5NjhHV0QyUW85TjJFUnZWYU9pTVJrbDQzaDRYUHNuRUQ5cC1BUWZBcHXSAZsBQVVfeXFMTXJYRVVweXBqWGlXU1lTdmRyTXh5Tjc1UGhSblcydFYzZ2FTTjZmb25PcTJZVXFyaXgwUGt4YS13T1NhX2dCNExUeG83T1dMWmtXX2JORXBmLW9FWjNTcnBqandwdDBSLVNDaDg0eTFiNjNMdDVuY0NGYWlmT0pWRlNrOU9CM1JjSjlhM3FMc1h0cEdsOS1aemhSQzQ?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "2026 Green Action Week",
+   "text": "",
+   "outlet": "Davao Today",
+   "date": "2026-07-23",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQTm1rUTV3N210MXdXVno3Y3FtWnlxZTNleERRbGlScXdCMDN4cWluU015STFTYVB0QTkwV1RCUVl2bkVyeWVXdFVfQTR2b2tJM2REYXVoNWRBS0EzS1BXbm90V0laM18yTjRN?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Partnership to promote commercial grain production – starting at 1 ha…",
+   "text": "",
+   "outlet": "Grain SA",
+   "date": "2026-10-18",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZVhoTDFBNGpmRmh5T1MzMl9hZ1pQcWJlYzA1UHdGSXFZSjFjTjhTUTF3bDJDNlVOVXB6WURNNXNzd1ZjeV9aWVJLc0VFVks0LU9CVjExbTI2WjU1NFJ1aWs4d1otb2NlMjBZemJjdm1wYVo5TEU2NTctdU5OdnNtX3dCZUhrVy1vblhYTzhaMENhb0w5UDRNQVhRMElrQTRwanFqQQ?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Manipur CM visits Churachandpur amid protests over separate administration demand",
+   "text": "",
+   "outlet": "The Economic Times",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPN0tCN1hSM1hwTGxsRmNZRnRjTy1VWHhrWWpPbHA4Tk8xZ0cyR3ppZ0Y2OW9sbUMxa2tKN1lfeXA0MkRzc05ERWx6UDE1ci01VWM5d0ExUFJNMWxHVlV0c1V0Y0lyalhidmJtM1FYX2FmT281d0h3LUVkRkl5Q2xiaVdxbGVNcXRFRkhQMW90dXExSFFaU0lEXzduWDNvakx3U0owNTNqT19UNUxKOUZXZVlTRmpBc1FqX0hMdVFCUlBxajlmU1dJTG1QWlYxd0RIbEZWTm5HNFJKTG1ObU5Ia0NKVndMdVQtY0FyZ1p3TdIB9AFBVV95cUxNQVp5V3ctMDhSaGh0bmtOOERGeFhUeUlFWjR4YVU0bzRWX3lYejBCemtSbWZFMTFocWJ6eGdQT2kwb3VzTk4wXzQ3UEc5LV9TVjFoU2VSM3JZZUZJdll5VVdXcVktMzZRUzYyUGxDc19ycFBjTGs3Sld2YXQyYy01eXFOZ0p4TzdIQU1KbHFKRzc5VzIyZXlkdWYwb29zb0J6akViNG1XQ3g3MENSVDlCWGY2b3kyV2JpWFFiNHYtSFFZcnBDMUJBNjJZeDhnTld1ekszWlVnQklEaHVZZWRjYWtwS1FoY3lnNlBGQWVnY25sVHFL?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Best Battery Operated Backpack Sprayers for Farm Use",
+   "text": "",
+   "outlet": "Farmonaut",
+   "date": "2025-11-09",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWnpwR1hnOVN6dDRmZkpxMnk4SnVXWktmUzFsLXdmZENqTDF6V3cwUVpXTFNUb3B5UE5peVY2d1FNc0kyQXpYSXJTSUkwU2IxbjJyZnlHWmxiZUtuV2JEWDA5aGdQMVUxbnJnOVJwVXNscmt1eFVwV21GeXNGWFdvNkdCbl9FRnNWZGttMTByN3I3SkE?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "20 Farm Tools and Their Uses with Pictures and Prices",
+   "text": "",
+   "outlet": "Farmonaut",
+   "date": "2026-01-02",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdjZ0Q3Y1OHFhM3FDTFJhZ05JQS1nemRyUDNwdEdnV3hTTVFoU1RkUzVNeVc0OE1oTmRmTjFfMFhvZms5QWk4bUx1X19DamFtTFhOcDJiYkctWWJNTnV0eERYbERUSmxjaEc5MWdvNV9wQ0JDMG1rYmRPOHVEaVhzelFFNTZKZmM?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Uba Sani begins distribution of farm inputs, equipment to 40,000 farmers",
+   "text": "",
+   "outlet": "Blueprint Newspapers",
+   "date": "2024-05-27",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDF3ZDZhN1F6bUMwd1JMQ1FIRVlsNDBndUZUMXNhTG1BSGtQMXB3LWZVQkYtbUI1MUhVVGdrb3Jncl9nRVZVeWtlakdXUWRubkdGUS0wc3Nrb3pNSmVZOS1MbTFtOFplOF92RTRYcC12NnQyUmdKbHJhTWZZOEVlb3hDN21JcnEwRzlwbm5VOXlCV3JDeWZv?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Lovella Guarin, spokesperson for the Department of Agriculture in Bicol, says on Friday (Feb. 13, 2026) that agricultural losses, mostly high-value crops and fisheries, reached a total of PHP14.4 million due to the ongoing unrest of #MayonVolcano. Guarin said at least 314 farmers and fishers, and 11",
+   "text": "",
+   "outlet": "Facebook",
+   "date": "2026-02-13",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM09JazM1b01iTTlEY251OVNLbXpRYV9YenpNelZOMDVoelVMNnNURDdjWlRZV19kQnBtMUtMS1JySkN0azhBRUlmaVBQQmFEb0R4WXFHRHRUaEhsY083c29tVmUwdnE2UDZfdmgzckk5eGdQbVBkMWc3ZnVUVkplVG4tSF9GQ0ZobkZxeFFqTjg5X1l3Yk45ZFJtT09pa2FVeFViOW96SG41eVQ2bDlSLUR4OHE4MEhkRGVfSWpQcWhOc3loazdtTXN1RjEzT3FQV3dHSg?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "HOPE FOR ONION FARMERS: Nanopesticide from CLSU 100 percent effective vs. Armyworms",
+   "text": "",
+   "outlet": "Manila Bulletin",
+   "date": "2024-07-26",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeS1qbTlZbzd1azBPUDFoeGZ0bzhkWGtCNUx0NkMybVA0UFY5dlpJRy0zN24tRFlQbmhWbUFfa1loUkEtZUYzWEQzRk9zaUdJbzY2X3J4YjFTS01WWFdNTHRwcVY4ZHI0elVOSlpmRlJZekNidEJ1N0N2NDhhS0xsTEFzSmlpcXZrR3NZYlhKQzUxNFM0eVRHR1E4QVF2UVlVWk1UVFoxQnl5eEdLc1E?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "How to predict pesticide drift from hand-held knapsack sprayers on soils",
+   "text": "",
+   "outlet": "",
+   "date": "2017",
+   "url": "https://openalex.org/W2892316267",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S19"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Spatial interpolation methods to predict airborne pesticide drift deposits on soils using knapsack sprayers",
+   "text": "",
+   "outlet": "Chemosphere",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.chemosphere.2020.127231",
+   "countries": [
+    "AT"
+   ],
+   "via": "OpenAlex",
+   "id": "S20"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development of a solar powered knapsack sprayer",
+   "text": "The use of pesticides is an integrant part of the modern agriculture and contributes to productivity and quality of crop grown. For this purpose of pesticide application, a solar operated knapsack sprayer was developed to avoid problems like electricity shortage, fatigue due to continuous operating of a manual knapsack sprayer and other difficulties in engine operated sprayer. This device is developed to reduce the constant application of energy to throttle to regulate air pressure a problem in conventional knapsack sprayers. Laboratory and field tests were conducted to determine the flow rate, application rate of the sprayer and charging time of the battery used in the developed sprayer. The results showed that the sprayer has a flow rate of 2 to 3 L/min by using different nozzles, application rate of 850 l/ha to 1280 l/ha. The sprayer is capable of spraying 850 l/ha to 1280 l/ha in 7.1",
+   "outlet": "Journal of Pharmacognosy and Phytochemistry",
+   "date": "2018",
+   "url": "https://openalex.org/W3088497148",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S21"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Spatial interpolation of pesticide drift from hand-held knapsack sprayers used in potato production",
+   "text": "",
+   "outlet": "EGU General Assembly Conference Abstracts",
+   "date": "2017",
+   "url": "https://openalex.org/W2989606186",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S22"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Ergonomic evaluation of battery operated knapsack sprayer",
+   "text": "Spraying is one of the most important operations in crop production to protect the crops from attack of various pest and diseases. Ergonomic intervention in spraying operation can provide a reasonable basis for recommendation on operating methods and improvement in operation for more output and safety. The ergonomic evaluation of the commercially available sprayers such as battery operated, power operated and lever operated knapsack sprayer was carried out on the basis of heart rate, oxygen consumption rate, and energy expenditure rate. The rest pause, work load, musculoskeletal problems and overall discomfort rating in operators was determined. The average heart rate (HR), oxygen consumption rate (VO2) and energy expenditure rate (EER) of the subjects was 97.44 beats min-1, 0.43 lit min-1, 9.02 kJ min-1; 102.66 beats min-1, 0.49 lit min-1, 10.26 kJ min-1 and 111.67 beats min-1, 59 lit m",
+   "outlet": "Agricultural Engineering International: CIGR Journal",
+   "date": "2021",
+   "url": "https://openalex.org/W3203299417",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S23"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and Fabrication of an Agricultural Spraying Machine Using a Knapsack Sprayer",
+   "text": "Plant protection equipment is essential in the agricultural field for increasing crop productivity and minimizing the losses caused. Specialized machinery for mechanically applying chemicals is crucial for maximizing crop yields in farming. Farmers use a wide range of pesticides to counteract the effects of insects, diseases, and fungi on their crops. The backpack sprayers do the spraying with staffing, which requires more human effort, covers a small area, is time-consuming, and has a low storage capacity. The market introduced many products to address these limitations, but they cannot work simultaneously. Solar, electrical, and chemical energy is now being used to spray pesticides, but these methods are expensive and require a trained operator. To address the issues above, a product designed with adaptable spraying equipment is proposed to benefit medium-and small-scale farmers. This ",
+   "outlet": "IUBAT Review",
+   "date": "2023",
+   "url": "https://doi.org/10.3329/iubatr.v6i1.67234",
+   "countries": [
+    "BD"
+   ],
+   "via": "OpenAlex",
+   "id": "S24"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "OPERATOR EFFORT ON THE OPERATION OF THE KNAPSACK SPRAYER PUMPING LEVER",
+   "text": "Several equipments are used in the application of agrochemicals by small scale farmers, with emphasis on the knapsack hand sprayer due to the low cost of acquisition and viability of use in different operating conditions. Although it is an equipment widely used, few studies have been developed in order to ascertain its functional characteristics. This study has the objective of presenting a methodology to measure the effort to which the operator is subjected in the activation of the pumping lever of knapsack hand sprayer verifying if these machines fit within the limitations foreseen by the Brazilian laws and international regulations. The methodology used was adequate to measure the operator's required efforts for the activation of knapsack hand sprayer. All sprayers tested with water have achieved satisfactory results by national standards, but only two by international regulations.",
+   "outlet": "Engenharia Agrícola",
+   "date": "2018",
+   "url": "https://doi.org/10.1590/1809-4430-eng.agric.v38n2p238-243/2018",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S25"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development of Knapsack Sprayer Engine Operated Paddy Weeder",
+   "text": "Farming comprises of land preparation, sowing, plant protection, harvesting and post harvesting. The power source of farm machinery in every aspect is an engine, which is the costliest one in relation with the remaining parts of that machinery. If we could use the same source of power for different aspects, investment could be benefitted with multipurpose operations. Most of the farmers own some frequently required equipment like sprayer for fertigation. The engine of the common sprayer is 1hp 2-stroke or 4-stroke with an RPM of 3000 to 9000. If we could use this engine for weeding and harvesting of the crop, that could be an economical practice. Various types of mechanical weeders have been developed by researchers. In human operated weeders, muscular power is required and so it cannot be operated for long time. The traditional weeding is time consuming and demands high man power. To ec",
+   "outlet": "International Journal of Current Microbiology and Applied Sciences",
+   "date": "2018",
+   "url": "https://doi.org/10.20546/ijcmas.2018.704.410",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S26"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Improved Ergonomic Design of a Portable Electric Knapsack Sprayer",
+   "text": "In modern-day agriculture, the application of pesticides is an important factor for crop health and to get quality yield. The traditional manual sprayers and electric sprayers used by the farmers have many disadvantages, including being heavy, having limited hours of usage, having no long life, and also causing discomfort after long hours of usage in the field. In this research we design and fabricate the ergonomic knapsack-type electric sprayer to overcome the problem of the old sprayer, provide a padded shoulder strap with a waist belt to ensure comfort, and create a unique backrest design with even weight distribution, and also increase the life span of the product by using a better electrical system. The system integrates a 12 V, 30 W brushed DC motor powered by a 12V, 12Ah LiFePO4battery, which drives a diaphragm pump to maintain uniform pressure and flow rate. MATLAB/Simulink simul",
+   "outlet": "International Conference on Circuit, Power and Computing Technologies",
+   "date": "2026",
+   "url": "https://doi.org/10.1109/iccpct70290.2026.11654745",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S27"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Pesticide spray drift and risk assessment using unmanned aerial vehicle (UAV) sprayer and traditional electric knapsack sprayer (EKS)",
+   "text": "",
+   "outlet": "The Science of The Total Environment",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/j.scitotenv.2025.180866",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S28"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of spraying direction on the exposure to handlers with hand-pumped knapsack sprayer in maize field",
+   "text": "",
+   "outlet": "Ecotoxicology and Environmental Safety",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.ecoenv.2018.11.121",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S29"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluate the performance of multiple powered knapsack sprayer in the field and laboratory",
+   "text": "The proposed devise is design and developed for Chhattisgarh state, where the people of remote areas faces problems of electricity shortage, fatigue due to continuous operating to a manual knapsack sprayer is to need to purchase the fuel which increase the running cost of sprayer. In order to overcome these difficulties we have purposed a multiple powered knapsack sprayer of 16 litters capacity was developed using locally available materials and its performance evaluated. This device is developed to reduce the constant application of energy to throttle to regulate air pressure a problem in conventional knapsack sprayers. The major component include : tank, 12 volt electric water pump, 12 volt dry led battery, strap (belt), 10 watt solar panel, extention, 2 switches, rectifier, battery case, delivery pipe and a sprayer handle together with lance and nozzle. Electric water pump powered by ",
+   "outlet": "International Journal of Fauna and Biological Studies",
+   "date": "2018",
+   "url": "https://openalex.org/W3093397153",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S30"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Improvement of spray distribution pattern for a knapsack sprayer using boom spray nozzles",
+   "text": "Knapsack sprayers of various types are commonly used in Egypt, especially in small farms, but; performance of most of these sprayers and their ability to be used pesticides accurately and efficiently is poor. Therefore, this research was carried out to overcome some problems of knapsack sprayers, uneven spraying and low field capacity. The research aims to develop and evaluate performance of a boom for a knapsack sprayer to improve spray quality and distribution pattern and increasing the field capacity. The developed boom was tested at different spray pressures, nozzles spacing and height of spray boom. The results showed that; The average values of spray liquid discharge rates for the developed sprayer were 1.29, 1.56 and 1.86 L/min at spray pressures 1.5, 2.0 and 2.5 bar, respectively. For the uniformity of spray volume distribution, the ratio of nozzle spacing to spray height 1:1 was",
+   "outlet": "Al-Azhar Journal of Agricultural Engineering",
+   "date": "2021",
+   "url": "https://doi.org/10.21608/azeng.2021.209944",
+   "countries": [
+    "EG"
+   ],
+   "via": "OpenAlex",
+   "id": "S31"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Field and Laboratory Studies of Solarcum Hand Operated Hybrid Knapsack Sprayer",
+   "text": "Traditionally the hand lever operated knapsack sprayer was used by the Indian farmers for spraying of pesticide, weedicide, fungicides, liquid chemicals etc. however it involves fatigue due to continuous hand lever operation results in the low efficiency. Now a days the power operated knapsack sprayers available in the market are being used for spraying operation in production agriculture but it is associated with more vibrations, noise levels causes the high level of fatigue during the operation hence labors are reluctant to use this types of sprayer. Also in the remote area due to unavailability of fuel and electricity there were lot of problems occurred in the agricultural operation. In order to overcome these problems solar cum hand operated Knapsack Sprayer was designed by using modern development techniques. Under this study performance evaluation was carried out in laboratory as p",
+   "outlet": "International Journal of Current Microbiology and Applied Sciences",
+   "date": "2018",
+   "url": "https://doi.org/10.20546/ijcmas.2018.703.339",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S32"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development of Battery Operated Knapsack Sprayer for Effective Weed Control in Nigeria",
+   "text": "Abstract: Small-scale farmers and other applicators employ the lever-operated knapsack because of its versatility, cost and design. Apart from drudgery, lack of pressure control is the single biggest limitation in the use of these sprayers as it leads to variable flow rates (dosages) of chemical preparations, inconsistent spray pattern and spray droplet size, all of which affects spray coverage and chemical performance. A steady pumping rate cannot be maintained by the human hand. The result is misapplication of chemicals and ineffective control of the target pest. This study has evolved a novel innovation that operates at constant pressure thereby offering uniform deposition of herbicide leading to better weed control and improved agricultural productivity in Nigeria. It is conceived to reduce drudgery encountered in using the conventional lever operated knapsack sprayer, through discar",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2023",
+   "url": "https://doi.org/10.5281/zenodo.7615530",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S33"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A Developed Solar Knapsack Sprayer for Sustainable Smallholder Farms: Performance, Biomechanics and Ergonomics Analyses",
+   "text": "The present study proposes a configuration of a solar PV-battery-powered knapsack sprayer (SPKS) equipped with a rear-mounted multi-nozzle boom to serve as a sustainable, reliable and decentralized spraying system for smallholder farmers. This design aims to significantly reduce the physiological strain and inconsistent performance associated with conventional manual lever sprayers (MLSs). The SPKS was evaluated against the MLS during onion crop spraying in terms of hydraulic performance, field capacity, spray deposit uniformity, and operator ergonomics and biomechanics, alongside an economic and environmental sustainability assessment. Results of hydraulic tests revealed that the SPKS achieved the optimal spray distribution uniformity of C.V = 16.67% at an operating pressure of 350 kPa and a boom height of 40 cm. Field experiments demonstrated that the SPKS more than doubled the effecti",
+   "outlet": "Sustainability",
+   "date": "2026",
+   "url": "https://doi.org/10.3390/su18178699",
+   "countries": [
+    "EG"
+   ],
+   "via": "OpenAlex",
+   "id": "S34"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Comparison of the physical spray efficacy between unmanned helicopter and motorized knapsack sprayer in Thai paddy field",
+   "text": "The physical spray efficacy was compared between unmanned helicopter and motorized knapsack sprayer for the application of pesticide in rice paddy field in Thailand. The unmanned helicopter treatment resulted in a significantly higher number of droplet density than that of the motorized knapsack sprayer treatment. In addition, droplet deposition did not differ between the two spraying techniques on the top and panicle positions. However, droplet deposition on the bottom position from the unmanned helicopter was higher than that from the motorized knapsack sprayer. The unmanned helicopter effectively reduced droplet losses to the ground compared with that of the motorized knapsack sprayer. With respect to droplet drift from sprayed area, the distance achieved by the unmanned helicopter was 3 m greater than that by the motorized knapsack sprayer. These results suggest that the efficacy of ",
+   "outlet": "Asian Journal of Agriculture and Biology",
+   "date": "2021",
+   "url": "https://doi.org/10.35495/ajab.2021.02.104",
+   "countries": [
+    "JP",
+    "TH"
+   ],
+   "via": "OpenAlex",
+   "id": "S35"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Chemical control of wheat sunn pest, Eurygaster integriceps, by UAV sprayer and very low volume knapsack sprayer",
+   "text": "The sunn pest is one of the most important pests of wheat crops in Iran and the Middle East. Chemical control by spraying is the most common method of controlling this pest. In general, ground sprayers that are currently used are not equipped with advanced spraying technologies and have low efficiency. This study aimed to investigate the efficacy of using an Unmanned Aerial Vehicles (UAV) sprayer for the chemical control of wheat sunn pest. The effectiveness, field capacity, and costs of chemical insecticide application were compared by the drone sprayer and the knapsack Micronair sprayer. We found that the chemical control effectiveness of the two spraying methods was not significantly different. Both drone sprayer and knapsack Micronair sprayer had an effectiveness percentage of more than 95%. The drone sprayer was better than the knapsack Micronair in terms of field capacity, insectic",
+   "outlet": "Phytoparasitica",
+   "date": "2024",
+   "url": "https://doi.org/10.1007/s12600-024-01166-2",
+   "countries": [
+    "IR"
+   ],
+   "via": "OpenAlex",
+   "id": "S36"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Comparative assessment of drone and knapsack sprayers for pod borer (Helicoverpa armigera) management in chickpea (Cicer arietinum)",
+   "text": "Chickpea (Cicer arietinum L.) is an important pulse crop and its productivity is severely constrained by the gram pod borer [Helicoverpa armigera (Hübner)], one of the most destructive insect pests causing substantial yield losses. A field experiment was conducted during winter (rabi) season of 2022–23 at Main Agricultural Research Station, University of Agricultural Sciences, Dharwad, Karnataka using chlorantraniliprole 9.3% + lambda-cyhalothrin 4.6% zc (200 mL/ha) and emamectin benzoate 5% + lufenuron 40% wg (60 g/ha) applied through a drone (20 L/ha spray volume) and a knapsack sprayer (500 L/ha). The study evaluated the bioefficacy of drone-based ultra-low-volume (ULV) insecticide application in comparison with conventional knapsack spraying for the management of H. armigera and its effects on pod damage, grain yield, phytotoxicity and the larval parasitoid Campoletis chlorideae. Dro",
+   "outlet": "The Indian Journal of Agricultural Sciences",
+   "date": "2026",
+   "url": "https://doi.org/10.56093/ijas.v96i8.168231",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S37"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Comparative Study of Lever Operated Knapsack Sprayer and Controlled Droplet Application Sprayer for Hill Agriculture in the North Eastern India",
+   "text": "High rainfall and humidity of the north eastern region of India creates a favourable environment for the prevalence Of wide variety of insects, pests, diseases and weeds. For increasing the productivity of the crops there is a need to use an effective sprayer for spraying of pesticides. Therefore, a traditional lever operated knapsack (LOK) sprayer and battery operated hand held controlled droplet application (CDA) sprayer was tested to compare their suitability in the north eastern region. Both the sprayers were operated in the laboratory to study the droplet spectrum. The drift of the CDA sprayer was calculated from the standard data. Feasibility of the sprayers was also tested in the farmer's field. It was found that the CDA sprayer provided higher number of fine droplets which occupy considerable volume of spray and hence cover the target better than LOK sprayer. Further, it was foun",
+   "outlet": "Journal of Agricultural Engineering (India)",
+   "date": "2025",
+   "url": "https://doi.org/10.52151/jae2006433.1202",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S38"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Analysis of droplet deposition and maize (Zea mays L.) growth control: Application of ethephon by small unmanned aerial vehicle and electric knapsack sprayer",
+   "text": "",
+   "outlet": "Field Crops Research",
+   "date": "2023",
+   "url": "https://doi.org/10.1016/j.fcr.2023.108822",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S39"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Analyzing the synergistic impact of UAV-based technology and knapsack sprayer on weed management, yield-contributing traits, and yield in wheat (Triticum aestivum L.) for enhanced agricultural operations",
+   "text": "Modern agriculture uses agrochemicals to boost crop yield and quality. Using knapsack sprayers, Indian farmers apply herbicides, insecticides, and other chemicals. Herbicides are applied by manually operated knapsack sprayers, which are laborious, uneven, and prone to human mistakes. Unmanned aerial vehicles (UAVs) are a promising agricultural spraying alternative to manual operations. Future agricultural and field scouting technology aids weed management, pest control, and automated irrigation systems. Drone herbicide spraying was compared to traditional and mechanical knapsack sprayers in this study. The study also tested knapsack (manual) and UAV herbicide pre- and post-emergence and spraying on wheat crops. Herbicide application by knapsack and drones was examined for weed control, yield-contributing characters, and wheat yield. The experiments were performed at Vasantrao Naik Marath",
+   "outlet": "Computers and Electronics in Agriculture",
+   "date": "2024",
+   "url": "https://doi.org/10.1016/j.compag.2024.108796",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S40"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Accuracy assessment of Drone and Knapsack sprayers for droplet characters, herbicide efficacy, weed control efficiency and crop productivity in transplanted rice",
+   "text": "Weed infestation is a major constraint in transplanted rice, causing significant yield losses when not effectively managed. Conventional weed control methods, such as manual weeding and knapsack sprayer application, are labour intensive, inconsistent, and often inefficient. Drone-mounted spraying has recently emerged as a precision weed-management tool, offering improved spray coverage, uniformity, and reduced chemical use. A field experiment was conducted during the rainy ( Kharif ) seasons of 2023 and 2024 at Gangavati in the semi-arid tropics of India to compare the efficacy of a drone-mounted sprayer with that of a conventional battery-operated knapsack sprayer. The study evaluated spray characteristics, weed dynamics, crop yield, and economic returns under the sequential application of pre-emergence (PE) pendimethalin followed by post-emergence (PoE) Bispyribac sodium. The drone-mou",
+   "outlet": "Smart Agricultural Technology",
+   "date": "2026",
+   "url": "https://doi.org/10.1016/j.atech.2026.102315",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S41"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Analysis of design features of mini sprayers for small farms",
+   "text": "The purpose of the study is to perform an analysis of the design characteristics and efficiency of various types of mini-sprayers in small areas of row crops and to form criteria by which a new self-propelled mini-sprayer with a rod stabilization system should be designed. An analysis of the efficiency of various types of mini-sprayers in small areas used for planting various crops in small farms was carried out. For the outlined areas of treatment of field crops (within 0.2 hectares), it was established that knapsack sprayers require a significant amount of physical labor of the operator: to move the mass of the sprayer with the working fluid, pumping with a manual pump (for the option without an electric pump), frequent refueling. In addition, manual movement of the rod cannot guarantee the uniformity of application of the working preparation over the entire area, especially with conti",
+   "outlet": "Central Ukrainian Scientific Bulletin Technical Sciences",
+   "date": "2023",
+   "url": "https://doi.org/10.32515/2664-262x.2023.8(39).2.116-125",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S42"
+  }
+ ],
+ "needs": [
+  {
+   "type": "inadequate",
+   "driver": "labour",
+   "crops": [],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S23",
+    "S25",
+    "S32",
+    "S42"
+   ],
+   "tr": {
+    "title": "Manuel kollu sırt pülverizatörlerinde yüksek fiziksel iş yükü ve ergonomik standart yetersizliği",
+    "statement": "Küçük alanlarda ve sıra bitkilerinde yaygın kullanılan manuel kollu sırt pülverizatörleri, operatörde yüksek seviyede yorgunluk, kas-iskelet rahatsızlıkları ve fizyolojik yüke neden olmaktadır.",
+    "shortfall": "Operatörün hem sıvı yükünü taşıması hem de sürekli elle pompalama yapması gerekmektedir; yapılan testlerde manuel kullanımda ortalama kalp atım hızının 111,67 atım/dk'ya ulaştığı ve test edilen pülverizatörlerin ulusal standartları karşılamasına rağmen uluslararası efor düzenlemelerini yalnızca 2 tanesinin karşılayabildiği belirlenmiştir.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Operatörün sürekli manuel kol pompalamasına ihtiyaç bırakmayan, uluslararası operatör efor regülasyonlarına uyumlu ve kardiyovasküler yükü düşüren ergonomik taşıma ve basınçlandırma yapısı."
+   },
+   "en": {
+    "title": "High physical workload and non-compliance with ergonomic standards in manual lever knapsack sprayers",
+    "statement": "Manual lever-operated knapsack sprayers widely used on small plots cause severe operator fatigue, musculoskeletal disorders, and excessive physiological strain.",
+    "shortfall": "Operators must simultaneously carry fluid weight and maintain continuous hand pumping; tests show average heart rate reaches 111.67 beats min-1 and, while all tested sprayers met national standards, only two complied with international operator effort regulations.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "An ergonomic harness and pressurization structure that eliminates continuous manual hand lever actuation, complies with international effort regulations, and reduces cardiovascular strain."
+   },
+   "strength": "medium",
+   "id": "m17-N1"
+  },
+  {
+   "type": "inadequate",
+   "driver": "precision_data",
+   "crops": [
+    "buğday"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S30",
+    "S33",
+    "S40",
+    "S42"
+   ],
+   "tr": {
+    "title": "Kaldıraçlı sırt pülverizatörlerinde basınç kontrolü eksikliği ve düzensiz kimyasal dağılımı",
+    "statement": "Kaldıraçlı sırt pülverizatörlerinde sabit bir basınca ulaşılamaması kimyasal dozajının ve damlacık boyutunun dalgalanmasına neden olmaktadır.",
+    "shortfall": "İnsan eliyle sabit bir pompalama hızı sürdürülemediği için basınç kontrolü sağlanamamakta; bu durum değişken akış hızlarına, tutarsız püskürtme paternine, damlacık boyutu sapmalarına ve hedef zararlı/yabancı ot kontrolünde yetersizliğe yol açmaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Püskürtme boyunca insan pompalama hızından bağımsız olarak sabit çalışma basıncını ve tekdüze debiyi garanti eden regülasyon mekanizması."
+   },
+   "en": {
+    "title": "Lack of pressure control and uneven chemical deposition in lever-operated knapsack sprayers",
+    "statement": "The inability to maintain constant pressure in lever-operated knapsack sprayers results in fluctuating chemical dosages and inconsistent droplet sizes.",
+    "shortfall": "Human hands cannot maintain a constant pumping rate, leading to lack of pressure control, variable flow rates, erratic spray patterns, altered droplet spectra, and ineffective target pest or weed control.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "A regulation mechanism guaranteeing constant operating pressure and uniform discharge rate independent of manual pumping speed."
+   },
+   "strength": "medium",
+   "id": "m17-N2"
+  },
+  {
+   "type": "better_exists",
+   "driver": "climate_water",
+   "crops": [
+    "nohut",
+    "buğday",
+    "çeltik"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S24",
+    "S36",
+    "S37",
+    "S41"
+   ],
+   "tr": {
+    "title": "Geniş alanlarda aşırı su tüketimi, yüksek işgücü ve düşük tarla kapasitesi",
+    "statement": "Konvansiyonel sırt pülverizatörleri aşırı miktarda su taşıma gereksinimi ve sınırlı depo kapasitesi nedeniyle yüksek işgücü ve zaman kaybına yol açmaktadır.",
+    "shortfall": "Nohut gibi ürünlerde zararlı mücadelesinde konvansiyonel sırt pülverizatörü 500 L/ha su hacmi gerektirirken, alternatif teknolojiler 20 L/ha ultra düşük hacimle (ULV) benzer biyolojik etkinlik sağlamaktadır; sırt pülverizatörü küçük alanı kapsamakta ve sık dolum gerektirmektedir.",
+    "better_versions": "İnsansız hava aracı (İHA / drone) pülverizatörleri ve kontrollü damlacık uygulamalı (CDA/ULV) mikronair pülverizatörler.",
+    "why_not_adopted": "Gelişmiş alternatif püskürtme sistemlerinin pahalı olması ve eğitimli operatör gerektirmesi küçük ve orta ölçekli üreticilerin erişimini kısıtlamaktadır.",
+    "requirement": "Küçük işletmelerin satın alabileceği maliyette kalan, hektar başına yüzlerce litre su taşıma zorunluluğunu ortadan kaldıran düşük hacimli püskürtme yeteneği."
+   },
+   "en": {
+    "title": "Excessive water volume requirements, high labor, and low field capacity in field operations",
+    "statement": "Conventional knapsack sprayers require massive carrier water volumes and frequent refilling due to small tank capacity, resulting in low field capacity and high labor demands.",
+    "shortfall": "In crops like chickpea, conventional knapsack spraying requires 500 L/ha spray volume whereas alternatives achieve comparable efficacy with 20 L/ha ultra-low-volume; knapsack equipment covers small areas and demands intensive staffing.",
+    "better_versions": "Unmanned aerial vehicle (UAV / drone) sprayers and controlled droplet application (CDA / Micronair) systems.",
+    "why_not_adopted": "Advanced spraying technologies are expensive and demand trained operators, limiting adoption among small- and medium-scale farmers.",
+    "requirement": "Low-volume spraying capability affordable for smallholders that eliminates the need to transport hundreds of liters of water per hectare."
+   },
+   "strength": "medium",
+   "id": "m17-N3"
+  },
+  {
+   "type": "better_exists",
+   "driver": "crop_quality",
+   "crops": [
+    "soğan"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S24",
+    "S31",
+    "S34",
+    "S42"
+   ],
+   "tr": {
+    "title": "Tek lanslı sırttan uygulamada heterojen dağılım ve arka bom eksikliği",
+    "statement": "Sırt pülverizatörlerinde elle yönlendirilen tek nozullu püskürtme boruları tüm alana homojen ilaçlama sağlayamamakta ve iş kapasitesini sınırlamaktadır.",
+    "shortfall": "Püskürtme borusunun operatör tarafından elle rastgele sallanması üniform dağılımı engellemektedir; arka bomlu çoklu nozul düzeninde 350 kPa basınç ve 40 cm bom yüksekliğinde dağılım homojenliği %16,67 varyasyon katsayısına (CV) ulaşabilmekte ve tarla kapasitesi iki katından fazla artabilmektedir.",
+    "better_versions": "Arka monteli çok nozullu bom sistemleri (rear-mounted multi-nozzle boom).",
+    "why_not_adopted": "Mevcut ticari pülverizatörlerin bu tip adapte edilebilir bom sistemleriyle entegre üretilmemesi ve ek sistemlerin maliyet yaratması.",
+    "requirement": "Nozul aralığı ile püskürtme yüksekliği oranı 1:1 olacak şekilde stabilize edilmiş, %16,67 veya daha düşük varyasyon katsayısı (CV) sağlayan çok nozullu bom entegrasyonu."
+   },
+   "en": {
+    "title": "Heterogeneous deposition and absence of spray booms in single-lance knapsack spraying",
+    "statement": "Hand-directed single-lance knapsack spraying fails to guarantee uniform chemical application across the target area and limits operational capacity.",
+    "shortfall": "Manual movement of the spray lance cannot ensure uniform coverage; conversely, multi-nozzle rear booms achieve distribution uniformity with a coefficient of variation (C.V) of 16.67% at 350 kPa and 40 cm height while more than doubling field capacity.",
+    "better_versions": "Rear-mounted multi-nozzle boom systems.",
+    "why_not_adopted": "Most commercially available knapsack units lack standardized adaptable boom attachments, and retrofits entail added cost.",
+    "requirement": "Integration of a multi-nozzle boom maintaining a 1:1 nozzle spacing to height ratio, achieving a distribution coefficient of variation of 16.67% or lower."
+   },
+   "strength": "medium",
+   "id": "m17-N4"
+  },
+  {
+   "type": "inadequate",
+   "driver": "energy_cost",
+   "crops": [],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S21",
+    "S27",
+    "S30",
+    "S32"
+   ],
+   "tr": {
+    "title": "Motorlu ve elektrikli sırt ünitelerinde yakıt maliyeti, gürültü ve şebeke elektriği bağımlılığı",
+    "statement": "Mekanik sırt pülverizatörlerinde içten yanmalı motorlar yakıt masrafı, titreşim ve gürültü yaratırken, standart akülü tipler şebekeden bağımsız şarj imkanından yoksundur.",
+    "shortfall": "Motorlu pülverizatörlerde 1 bg'lik 2 veya 4 zamanlı motorların yakıt tüketimi işletme maliyetini artırmakta, yüksek titreşim ve gürültü işçileri uzaklaştırmaktadır; elektrikli modeller ise elektrik kesintisi yaşanan uzak kırsal bölgelerde şarj edilememekte, geleneksel aküler ise ağır ve kısa ömürlü kalmaktadır.",
+    "better_versions": "Güneş paneli destekli (hibrit) ve LiFePO4 bataryalı ergonomik sırt pülverizatörleri.",
+    "why_not_adopted": "Yerel pazarlarda hazır ticari ürün çeşitliliğinin azlığı ve ilk yatırım maliyetleri.",
+    "requirement": "Şebeke elektriği gerektirmeden yerinde şarj olabilen, titreşim ve yakıt masrafı yaratmayan, hafif batarya kimyasına (LiFePO4 vb.) sahip güç ünitesi."
+   },
+   "en": {
+    "title": "Fuel expense, vibration, and grid dependence in motorized and electric knapsack units",
+    "statement": "Combustion engine knapsack sprayers impose recurring fuel costs, noise, and vibration, while conventional electric units depend strictly on grid power for recharging.",
+    "shortfall": "Engine-driven sprayers (1 hp, 2- or 4-stroke) increase running costs and cause operator fatigue from vibration and noise; standard electric sprayers cannot operate reliably in remote off-grid areas and often utilize heavy batteries with limited life.",
+    "better_versions": "Solar-assisted hybrid knapsack sprayers and LiFePO4 battery-powered ergonomic units.",
+    "why_not_adopted": "Limited commercial availability in local markets and higher initial purchase costs.",
+    "requirement": "A power pack capable of off-grid replenishment without recurring fuel expenditure or vibration, utilizing lightweight, durable battery chemistry (such as LiFePO4)."
+   },
+   "strength": "medium",
+   "id": "m17-N5"
+  }
+ ],
+ "rejected": [],
+ "born_for": {
+  "tr": "Küçük ölçekli tarım işletmelerinde bitki koruma kimyasallarının düşük satın alma maliyetiyle, taşınabilir ve farklı arazi koşullarına uyumlu şekilde uygulanması.",
+  "en": "Applying crop protection chemicals on smallholder farms with low acquisition cost, portability, and adaptability to varied operating conditions."
+ },
+ "not_found": {
+  "tr": "Pakette Türkiye ve İspanya/AB pazarlarına özgü sırt pülverizatörü muayene zorunlulukları, drift tampon bölge regülasyonları veya CE ergonomi direktiflerine dair doğrudan veri bulunmamaktadır.",
+  "en": "The source package lacks direct data on knapsack sprayer mandatory inspection requirements, drift buffer regulations, or CE ergonomic directives specific to Turkey and Spain/EU."
+ },
+ "counts": {
+  "news": 18,
+  "paper": 24
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "linked": [
+  {
+   "id": "c01-P6",
+   "crop": "c01",
+   "crop_tr": "Biber",
+   "crop_en": "Pepper",
+   "strength": "weak",
+   "machine": true,
+   "tr": "Sera Biberinde El Pülverizatörlerinin Yetersizliği ve İşçi Maruziyeti",
+   "en": "Inefficiency of Hand-Held Sprayers and Worker Exposure in Greenhouse Peppers"
+  }
+ ]
+}

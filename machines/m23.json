@@ -1,0 +1,1396 @@
+{
+ "machine": "m23",
+ "group": "harvest",
+ "tr": "biçerdöver",
+ "en": "combine harvester",
+ "es": "cosechadora de cereal",
+ "date": "2026-12-19",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bu hasat klasiklerin dışına çıkıyor: Biçerdöver yasak, kano ve çubuk serbest!",
+   "text": "",
+   "outlet": "KARAR",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWJXVlJQNFhnTVg4X0ZnNHRnZVZmdDVKVk15UGVxQS1zRGNlRjMtV0lHbUpjc2U5WWtOUnU0d0RnYU5uc3d5ME5uUWtZZ1p4WEFON1JOd0FRNmo5VzlKTjYtMlQ5YzhhNHo2SnNfQmRsaTlkZ3RxN0Q3Q09QaVh0Q3hfd25BbnJqREFpaDA2YzE2UV9YWWJQOGU3MWRoV250Z2lTQmhOcHAyZjZNUEVleUtB?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şanlıurfa'da korkutan kaza: Biçerdöver ile otomobil çarpıştı",
+   "text": "",
+   "outlet": "Gazete İpekyol",
+   "date": "2026-11-26",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQml4c2t6VElaYTZSMXZCZlpWRXUtR0M5Nkd1N3M1SjlZRDVRVTYzZVdKQmdhSUpsZHBsSVdFWkxfXzdtOVI5eEFRdDRYckpvUjd4NXF0QVctb0liM0RLUEt5UzFyVHpqcHJHVk5BQ1lfT3BMNkJVelkzTWxhLUdwRmZici1HVV9YZ3kyaFRn?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sivas’ta Feci Kaza! Traktör İle Biçerdöver Arasında Kalan Kişi Hayatını Kaybetti!",
+   "text": "",
+   "outlet": "Büyük Sivas Haber",
+   "date": "2026-09-06",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbXdEcV9vNjRYZlRRem5GY3JqUmF0dGRwUWZkZTRXQVdJYUp1WEdzYjJJTFpGWVQ4Nnk0cUFBOEVWd0R2bWlza2xBakVmV1RkVjUxMnMwY1lkU0gzS2VBay1PSGdYdGM2Q2lKcVdrWDZITGl5cFdYbWN2cVdMNnlKdVZyVTFiN0QwN3JVdmxEVGJoSGc1b19DcWRtYVRqdGV1SmUxNGxONEI1QQ?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İzmir Haberleri - Çanakkale’de biçerdöver ve balya makinesi yasak - Yerel Haberler",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-07-29",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHowbHZROENOXy1sNG9UYUJZUzVhVHJSMy1pdmhnSUl2dWEzMWpDSUYtN2MtQU1FaDB4ODV2Yk5mQmNtMEQwbjFGTGxRZ05uVHpTZzBUZDZQSFllQ0ZEbmdSaUlSN2doSkVJSk5pZXlHcHJ2bXV2cmd6Nzd3Q2g2c2pFLTVxMHRfd1BPdExlalVzNHRfUEZXUVFlQ1Q2c05WNS02SW8wWQ?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ayçiçeğinde biçerdöverin arkasında kaç kilo ürün kalıyor? 100 dekarda binlerce liralık kayıp olabilir",
+   "text": "",
+   "outlet": "TarımTR",
+   "date": "2026-08-19",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZG9Ha1hPM0VxZ1g1aXh0WTVHSFBXMjY1UzlDa3hhT1dQcUZtd056MTA2TTRlV0JXbzBscDlEWE1XUTlCX0EtOGdTamtIQlFFT3NwcWVockVybmlSY3pJbkxBbXlzSUYxaU52aHlsSllEdm1YUGx6Z1BfNkdJeUtvZnNnMm1DTHU0TkdMMHdHMmxOYXUxS1Q3aWk0dVgyclhTSUlMRnRpWjk4STBHem5uaEx3dFdYUG1WMGJmckxTU1l2QQ?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya'da otomobil ile biçerdöver çarpıştı: 1 yaralı",
+   "text": "",
+   "outlet": "Konhaber",
+   "date": "2026-07-09",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVlJjLXh6UGMwcUxmTVo1RF9YdGRHbk1rcDlJWDlweE8wTmNGTmhJV1phYjFycnVCeG5HR1llZjQtQ3EwZ0I0WGcybURncm1yWTdEaU9DYmJ5eFhDSjF3bG94S0Y5ZFVUbHdDemRkYUt5aHJvbXhRNVpQNmFVamtJYTVKeFFFWk5zTTRmaXIxQ3ZpU25BRHow?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sakarya'da Nadir Gorülen Kaza! Biçerdöverle Çarpışan Tır Yan Yattı",
+   "text": "",
+   "outlet": "Akyazı Haber",
+   "date": "2026-07-25",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOanZrXzdzSEtibUpOb2lwTDlpNS1YY2MtN2dndHBMcGp3S1pNSFVKUGwwRXVxRDR3OXZaUmRGRmpUY0MtQzNWN0hLWUgzUzJQbFE3Q1lTNXhhZlExdVlLMXU0UVZseWFZci13RDV4STQwRVZMek03SlRDMFNYZmNSNDJ6X2l6bGxTQ0FNeU92d1gtNWdCSUhNRThBZGlFU25GcmJR?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şanlıurfa Suruç'ta Feci Kaza; Biçerdöverin Altında Can Verdi",
+   "text": "",
+   "outlet": "Urfadasın",
+   "date": "2026-06-07",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZkN2Z1hJa2k5T2EwRVdDbWNRMWNmTnRTMzRFXzREdFZSdTZqelNKT1RmZ3BfVnB6TS1kOEthaVRyb3BPS1BwR0w4bExGb2ZJcXBHSmxVNTBiUjd0NDk4X185T1FxLXQxcmRMcVhZalQ4MEZtYUg0aEJPbXpUUlZxSldYa19Zcnkwb0ZILQ?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "D100'De Feci Kaza! Konteyner Yüklü Tır Biçerdöverle Çarpışıp Devrildi",
+   "text": "",
+   "outlet": "sakaryahaber.com",
+   "date": "2026-07-25",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYlgzRWVROXMwdmlSTFJ2dkJFSWM0WGFBcnFqQ2QwWGw5czRXSmpySHI4Q252WndOMFAta1BLVVhpUlpHUTZhd2R2bXhFbFpqdHdROGw3aWVjcnVEdVh4Q3ZUSmt1R1kzOFNiME9HdGNJLWVydzNZcGRFUHRqNEJOYUtuMVA2SXRCbjZFc09NOS1ZUFJkQm93Ulk3cW04bl93dHg0V2VKaw?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çanakkale Valiliği'nden Yangın Alarmı: Biçerdöver ve Balya Makinesi Kullanımına 4 Günlük Yasak",
+   "text": "",
+   "outlet": "Çanakkale Kalem Gazetesi",
+   "date": "2026-07-28",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX0lpbVg4TC1qQzI4Q0FDN0pSZ0pvZXNQc3JIU04zN1FMX1kzeXBtcFZXdFN1X3d6dERFc05YSnQzUm1kcFlsTnY4YmFjSVhZSGpDckRHVlpyT3VRLWIwLU9hdkhJRXhhc2djWFo4dFpoSnptQzM5U0pqcXFITjF2a01OUFFoYTM1RE9qUmllVDBBbklGZk41YWZ6bGhHUDh6aFBSakZILVBxUHl2N2dwdTFmNnFYcWlPMmxqRlB6c213TnFCSDJmeFFFSTZrMmRCR3NYNA?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "O ilde biçerdöver ve balya makinası kullanımı yasaklandı",
+   "text": "",
+   "outlet": "Sözcü Gazetesi",
+   "date": "2026-06-26",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2wteDNTRDVDc2FxVU8tbjhkdndSa3h3MERlWVlRYWE3UGtOZDN3T2NhY0pOdXpDYmx3eC1QZDNRM1lfajhNTmZjZzYyMDBiSmNzRVFhcGhQdV96Qzg0QlhQR0tLVnloT1dmcW1uWER2cGJqMGVCMlNzRDZuekxfTXVQYUNXQzdfOXF1c01uLW85Q1E?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya’da biçerdöver faciası! Furkan Özkan hayatını kaybetti",
+   "text": "",
+   "outlet": "Haber Dairesi",
+   "date": "2025-10-18",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZXoyNHJ2SThBSVFiUy1lYVZPaXU5ZUduYVVldFlDYkxPaXBLZEtTZkgyNTFVcTBpR1dFX0x6SUZDYkZoWDM3UmZCSURudFRtYzZIRzlrVl9ucVdDUndydWRjQ2hIcnVLSUxIOHlWeE1WV0tnUmFuLU1XeEQ1aXAydy1XSzZqQzFVVkJ1UzJMU1MwZkhwOEJDN2NlRC0?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Buğday ve arpa hasadında kayıp uyarısı",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2024-06-19",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVFNUQURuRWxaYTk4NGlvUVNIMncyOHNkTXBpSG9vSTR2S1RIZVJ5azRuODEzbDFXOGp1bTc3eDRHOWRYSGYwQlU2UE9LSlNBRGpfZ2I1ZUk4dVlSbWJLTzV1R2thck56TnAwR05nWThiUURhbEZ4dVNCejNnYmlPSmlnTWI2bTVmSFQ2OA?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kastamonu’da biçerdöver faciası: Otomobil altında ezildi! 1 ölü",
+   "text": "",
+   "outlet": "Takvim",
+   "date": "2025-07-27",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbUMxM3lFMEV1Sm9VSDdON3VGdkVnUkE4UVlRT2FKUTZhVFEwQlJSQ01NYm9hMHZaVDFDWHU5S196U3lzbFczZXMwMjlpcHVsSUFLTlExd08zS1QtVldTNmpMeklZQ3lkSUp6Y3lNcTNQOUtBcDV3eXJGaEJJOV9xV2I0enhGb2JRclpyZDZodU51Tm1pNEZGdy1WZFBlNk0?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Suruç'ta Biçerdöver Kazası: Çiftçi Hayatını Kaybetti",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-06-08",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWURZdmRBMTVkZ0FvWlh2OGFQWEphZWotZ0phSThYcm1DSEZmejhMekVtN2xST3hsR253Rk1wQ1E4Tks5cDNhWjJGZERyenV4cGVRS2IwSzJkM1VMQXA4dUJwRXdYXzJ0X3psUncyYmpaZXZoN2kxVXpHUmh3QTNmUzdNNXgtRWMxd2RtLUJLQmxITW9rSDRBQVpHUzI4Ti1Qc2fSAZwBQVVfeXFMTU5DTXBzXzJWTW1ORmZyT2ZXR0JQQ2JSREVzeDlmbXBuQXNMUHFzUVFpMllyLXZLZmFWeF9VUTF6YXN4MVBCYVl5cTl4MkdSNDdHbWFnU0xCTEFPOWpXemJFRnZudjBRSlIxdkR6NGhZWUVWcTZXeWpwSHBJUU1SRzRNSGYwSTBDMWFCczFBTFNOVDZSSndSQ2huNVdl?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "TIR ile biçerdöver çarpıştı, 1 ölü, 1 yaralı!",
+   "text": "",
+   "outlet": "Gazete Duvar",
+   "date": "2025-07-15",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUkZQS0NUTUpIZ0NOYk0yR3ZtSmZUS1ljNmZ1bS1pMkFvaXY0empFNThHdWtQYmxCa2FkNjV4Zi1VNVJaa2RPaUQzT2R2MVpsSXk5WEtNeWd1aUZadHd4Q1lFWXBldG85RHZIaWtIWTlpOUxuVWlvZkt1TkRZM2VmaDBCZEdqTjBnZ2Vfbnc0LVo?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "URFA - Pamuk tarlasında yürek yakan ölüm",
+   "text": "",
+   "outlet": "Rudaw",
+   "date": "2026-05-27",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5LVJ4Wkdrb04yb2hhMmkwU3hIb1VRVzBBamlON1JsdnlzOEhHSG1qY0VDV21jWXplekhtWHNIRTlRZXRjcm05bUluVkl2aG5oaHVTSUx2cDJmUmlmS1NSVzExUFZJT0lXSkE?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Havza'da devrilen biçerdöverin sürücüsü yaralandı",
+   "text": "",
+   "outlet": "Samsun Gazetesi",
+   "date": "2026-07-09",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWXJHOGRWaDd5LS1reWo5aVo4YmdteW5YdkN6Q2h3SnJkVEJzT1RtSUlFMFNIcENYZ3pZUC1jdlV5Y1dIbGhmRk5XMWRkRFNaNklJdjZCU09sY0pYTkFHaXRjck0zMTFDMlNnVEZ2akYyYkFsNW5ZTjU0TzBCZXF2akVUZ05nb19wNlE?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Adana'da devrilen biçerdöverin sürücüsü yaralandı - Adana Kozan Haberleri",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-06-22",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWTlIRmdrQ0szUGlXLVFVeEV2T1BWUHZhUUNiLURjRW05cGJldFpXdlVXTzR4YUlHODBfU1prbHA2QTFablVyRjRUZ0sxbzRsd1M5djh1eV9uM1R1a2FGWlQ0WWFFUC15RmJRSWZfZUlJUzhsT2Z1TmdhTEJWa1NzUUNMME1QQmwtMDRyU0hlMEhYbkFWeS1XMm5zeHNUUXFhS0VMRWlmOA?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Biçerdöver ücretleri netleşti: Alaca Ziraat Odası 2025 fiyatlarını duyurdu",
+   "text": "",
+   "outlet": "www.alacahaber.com",
+   "date": "2025-07-05",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeHAwcS1oM1JJVUk4Q1Nka1RXeDBWN1dhUFBMNS1qV3BtblluZ0RZdW5PYU1UaFBLYTNDYmFoa2ZMTERiWE42X3pYYU5zcjNFcDR1NVVFcFFydFRMZUNsZFVyRHVfU3RDWlZSSXZDcUpWRTFOemN4THBaT0k5bmRMbjlrT2lieTNvekhfdGNBSks2YXdfRXM5bFFkNjAxazdrUlJET2t0WTZMcFVCUU44?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "2026 buğday hasadı biçerdöver ücreti dekar başına 310 TL olarak belirlendi İhlas Haber Ajansı",
+   "text": "",
+   "outlet": "İhlas Haber Ajansı",
+   "date": "2026-06-05",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTTNZV3p4VEVCNExTcVE1Ym1pblJ2MjRFRTdyMTQzWFZvUkxna3BERlhleWxTS0I3ZTUyVkt1eENWRndxY19melZzQ0pNM28zUVBUak9HLUFDRDdSUVdTNkJXZ3lvU0xwTE83ZkNJSFp4UVp4TXdqTk5sTFBISE9nVTBWbWZwWjRVbHM0b2hXakdrYkQzQmN6clpIUVFHT0RsWjB4d2o1dS1hQXl4Y0pnTGZaWTJUREJCRi11SUpzTk8?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Adıyaman Samsat'ta Kaza! Biçerdöver ile otomobil çarpıştı: 1’i ağır, 3 yaralı",
+   "text": "",
+   "outlet": "Marmaris Manşet",
+   "date": "2024-06-12",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaXJjY1NMbXZsNHRWNGdBMzV1VGhQOUQ2cXZwNC1TSDNjN2JmWXBLd1BJZGlvWnJsYzVWOFJTVkxzLThQblZIYzh6MG5QbTh4eGRyUkNYOTF6ako1UlRWVVlkcnh4NDFGUDRMaEVTQVBvSkRLMFFKRkxRWlFITGV4eVdKNTlXa3A5STJTSHRZbFlQbmMxQjBIanNUTTdPc3RnbHZNcjRza05ONk1oeWpBMlVoakXSAboBQVVfeXFMTzVDSjkyUHZhaXpxLU50VS1rMjNMc0oycGxIR1lTWmFodTFQVkFCQ3dGZGYxdFRBRHlodmVuUldiM1ZXVWhXblRzc3FYYTg1TXRhUXZCY0VMN0VVNHNOaXczMWc4S0NBQzBPakUzSnVWbGtGZHFzLXRVMW9uejBQdEhwLXJnTGhvRDFTYXJSX1VSS3pIY191ZF9KUUEyZG5CUFcyQktMMldreXJKYXUyNVI1UmFFZ0dtMW1R?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya’da hasattan dönen biçerdöver devrildi, sürücü son anda canını kurtardı",
+   "text": "",
+   "outlet": "Haber Dairesi",
+   "date": "2024-08-01",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc2JsUzhmNTU4Y1dtV0ZZZlAwNERleTdGSXVlM29seERWNlZtU09rdWRUcm8wS0RWS0ZsekRERVozU1F3WmRiSEtValI3OVc3bjlYUE5XVURWdU12bzBqUlFIaVB0MTlUNlFfeEtPQ1RoUkdUT2pfelEya1VObWhqQmNjNXJPZV9ZdmNoQUxWODJ1NGxISHlWX3RkbFdYYy0tRnBidkIxYVg2TXQwd1hPVEpLTQ?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tırla, biçerdöver çarpıştı; biçerdöver sürücü hayatını kaybetti!",
+   "text": "",
+   "outlet": "Aksaray Yenigün Gazetesi",
+   "date": "2025-07-14",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZUg0ZHk1ZTJNUE5VQ05lcWF3WXVtR2pCcjAtQ25kbVRia1Q0ZFR0QlBZcWl4cWEwRFYtTlZ4MEZiellHUlZwOFZLem41aXh6VGxxNGNyaVFPUWs2emZVWkNLWndlbVBVWnV4NGpFdHFQX1Uyblk1VlJ4a3JOdG5qcmhvTUJWZWxTUWlCV1VRT0ZORzFaWWlPdVZn?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "8 kişinin hayatına mal olan biçerdöver İzmir’de tarlada bekliyor",
+   "text": "",
+   "outlet": "Düzce Damla Gazetesi",
+   "date": "2026-11-07",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXRzbmNCQnBYWWQ2YnloeGk3WkctOFBNZ1dkMXd1aTROMHdUNFZZZWtOS21jRTR5U0xiY3BEdjZrdHhIVHRBLVNfYWlBVU1PQ05rblVIbW5KSlFDVG1rWWtFSnpEcElRdU54N3RFLVBUMnRJZ2ZULVVlMzM2b1hHcjZBNHIyMWFzUjhnTU5FQTgwTlFfbTBZamw0RTZ0el9vbGN3WE9TZnnSAa4BQVVfeXFMTnBhaUxwT2tLZE1vNFRiNFNuV2ZuNXowMDh4WldEcTJhT25xbU1xcXozVWZIUTZlWHdhNVNhWVZVYVp5aHRmd2RRVEdTSHMtZndhR0sxd2h4dEpxLW51SnFsREY2ZHVDaWE5ek8zV1VaQkdhdmlWOVVoQldla0hmdzlheF9Qcm1IaElKaUdhT2E3Vllsb25VX3pKVExINnBsVkZQdFlHcE1VbTlROEVn?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Diyarbakır’da akaryakıt tankeri ile biçerdöver çarpıştı: 1 ölü, 1 yaralı İhlas Haber Ajansı",
+   "text": "",
+   "outlet": "İhlas Haber Ajansı",
+   "date": "2024-03-29",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc2pJd0t3WGdMSF9pYkl4cnJPLWtrQWZPMFZSeUw3T1dEeWxvWnhZUmtvdEdvWTVMY3Q0TUZ2eGNXTWZkbVBsdGtFdzBkYWcydTh0Skh2WlA0LTZhV2xhRGhlRktsdFBTcWFhc3ZLazZ2STRkV3MyRFdSS0VkYmN6NTF2UDRzTnJmTEpoTC1pc3lZVVFXbldSLURaaUVqa2plbkd5dk9IaGZJRk5wMUtPV1l6SVJXY1ZSanJCN3Zzdw?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ölümlü kazada biçerdöver sürücüsü tutuklandı",
+   "text": "",
+   "outlet": "Habercim19",
+   "date": "2025-07-28",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORkUxQWlfM3AxRjdPaV9oTXkwLThoNWYtNTBnTkl6ODc2RHpXbHZnN1ZmUWg4WG5tZDhKTHdIMDBpc2xkMmxkdWdPaFpUbF9UWFl5cjVwRzJyN0dzRmY2dVFqQ0VrUFRpek1JZGxjd3lIVVltYkVzckdHRDdidlJIQVZCb3dFMjY5a2dMYw?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çanakkale’de orman yangını alarmı: 3 gün boyunca ateş yakmak ve hasat yapmak yasaklandı",
+   "text": "",
+   "outlet": "Çanakkale Kalem Gazetesi",
+   "date": "2026-08-12",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeEZlclhUVm41aGRmV2hWVnNyUm8yTklIUXMtMHB5UWVIdTU3NHZkaU13aGh2djc5VGRJQW9sRmxaSVVZSzg0eFNuUmVaYThheFZCbDd2WUpMMTdCMF9JbE4zMTI4b2pMVm9obFFhaU5kTlNweEZjZlRKeVk2MVlxd0xOUGo3YUpmakpGOVhiRnJJaXNxN2hwN01NZnJPNXJZS2hRdkpSSW5rOFgzWW5zZDdwRC12U2xoLWRqNW1xYUdRcTVXdzctOXdESQ?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Diyarbakır'da Akaryakıt Tankeri ile Biçerdöver Çarpışması: 1 Ölü, 1 Yaralı",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2024-03-29",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSlpKOWxfN3hHaWxGVGNGMVVCTWFtZDN5ejN5MUhZRFpsd2xHM2pfaVBKSERZODIzZGtYVWUyckkxVXd0Y3BoRFpmUjQxZ2FKLTBkZTJEbUJSOEV0TXp1OXlXZlhTRVN1emtZazlxZm96aWNmOWQ1S1RreXBGdnFDdUhURVhlNC1YUW5sM0llUE9OZWg5b3RGWGZjTzI4b3Z5OFHSAZwBQVVfeXFMTU9EN2N2TFhPQlZTQ2FNVjJNMHJKWS1TVGNCNThaZUwtMmZtMGhLalhDWWprbU1YMVBzZk5VVms0dGN1WWpBTjluancyWXhJSUNGc2l1eGdJcFcxZGlybVBPcWU4SGFpam01dE8tanN2VzhiaWJVNVhnQ3BsVFVFYks3RjFlWkNRbFpldkRZU3VOenZIdmhuY2RoUUZM?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya’da TIR’la çarpışan biçerdöverin sürücüsü öldü",
+   "text": "",
+   "outlet": "Haber Dairesi",
+   "date": "2025-07-14",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNWtncVd2cnFrWG40SGdnZzUxdkpyaXNuU0pxb012MXhUd1czTm5zdTdvNGxvV3cxeHk4M3B3M2lQLUJYOHcyNnF6XzF1cWZxT2lsVS1taDRvekdQZHZGYldlOXI5TWtfZnBSYndsb0Y2MmRSYUNDYWNSZmNQdVg5cFRVcmZwVVNUUkg1ZEQ4ZWRhUQ?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un accidente de una cosechadora provoca varios cortes en la línea Zaragoza-Lleida",
+   "text": "",
+   "outlet": "diariodelaltoaragon.es",
+   "date": "2026-10-24",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTHlFUVdBYkFPSGd6UElwSnhNeWRjLUNVQzkwZ0tjTGZBZzlQS0sxMnZfWGpvbG10ZVgtTkI2dzZmdWtNaDVOSEVYZllkZHZ5bDdWN1BYdUs0eEhuQ2FKNEliSktLWGJ3WDlTbjZVNlA3S3B5THpnUG1KeXh3RlFVYTlDOFUzdmxZdWdDak5XSDJUcklWeVFoOTEtb0dtQzBKWlJYM3ZVVEh2cDlFNE5yZUh6UFdKTE0yUVl3RkNhdVNmaEZkTXc1YmM5bTFHQQ?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El accidente de una cosechadora interrumpe la circulación de trenes en la vía Zaragoza-Lérida",
+   "text": "",
+   "outlet": "Heraldo de Aragón",
+   "date": "2026-10-23",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaWZEVnVmckFNeFBHdGxjYndLUHhmeE0wOF9EdmNlRTZDbnFVemhuZEpJY1M3Z28tMjMtZXFZUjRRTHNnTHdMTkQ4WXVqd1dGRFJmQVR3ZzAwT294Q2pyT1hNVS1pRFFvOGktV0tKOV9Ndi1YWlNVemNFTmVaekNJc0Y5Z080ZXpZT0tGUlNtazNVSEpBSXFMS01DZ0R3ajg1WmpNMmRRZ1FmTi10NDVUUHJwNHFFR2U3NUs5Z3JuaGh3YTNGWVplTUcxejc4U09sZFVRbUstSnJMQnFWOFHSAeMBQVVfeXFMTXdYbVJuVzE1LTN6WmphaC1zUExnS3dCaUR0TFFhelFkOVdvSTFSaGF4ZnpBakNvOHFWVHNYZWVRUEJ0d1g4Q0tuSlFEQW5IOC1lREpGQV9DN2FYRHZsM3NEQnVhRl9EU3h1dWxYbkpfTVF4VzcwTEFhRnE4bUoyOTVldW9tV2FCMkxrRXFIWHJycnd2RG1jdXBxZVJnbzVsR0dIbldMOXZDaGpxRHNVdXRPSU9rYmZHTk14S1dPXzFGQlZlN0xmOG1XS2pkbnJsanR4V011aGRNaXRyQmwzRWVzeGs?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El accidente de una cosechadora provoca desprendimientos sobre la vía del tren en Sariñena",
+   "text": "",
+   "outlet": "Desdemonegros",
+   "date": "2026-10-23",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObEdzXzdxU0Jla2s4REJzR21rTGNGb2Jxdm4wVmhqTGk0eHNLMGxwbUp5VDIyRFB4ZWx6eXhDYzNDcjFGRzhnU09yUzBCQ2RkX1RmSldpMjNxYTZhUjZCMXAzU1dYVzcwUTVjNVlSdHdkdklGZFdnUEY5Z182UFAxS3dyVWliRkxHWE1kRFY4QkROU0F5WncwR1F4c0IwT0dpejlxTHE4bUIyaTRfQjN0WGtxTm1fUlZ3QmhhVUVB?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Una mujer herida en un accidente entre un turismo y una cosechadora en Zamora",
+   "text": "",
+   "outlet": "Zamora24horas",
+   "date": "2026-09-24",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQckhUZ2t2cjRzMElIMzd1LW9PcnEwaG52U0FNNnF6ZE9RWElTM18tNEc2N2ZUM1Zodmx2NWRzUmVCNU1zQVZ2dl9oVmY2SW5oSFZtOGJRekVvNXZPZnRTem16RDUwOS1XRWJfbXpQbXM5ZDVnTXNMMFl0bVJBdzZRVjJlYjJ1cVhiQVpXOHZMWU5BdGtDRnBacQ?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Inmenso despliegue para atender a un joven agricultor herido muy grave por una cosechadora en Zamora",
+   "text": "",
+   "outlet": "ILEON",
+   "date": "2026-07-17",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaHhRcEJIZzkzTTJmODNYbmY1OWpPZHBWMVRvc1hJYjR0WF9oQUROYkJlOVFRWjBiVThyS1dnYVU4aDJzeHZjNmNDTzRKak9uUk91VHRkWGpmVEVjQ2lEUnVMQkthS1FRQnNnVWFMSmVjdW9lTnhBeFBwTDEtZjRqeUI3VEpzeUxZQk12ajZndFBhc0JGUUxUR0IyUWNIWW9mRkprbzNONVR1TklpaXRpMkZKTkxRU2pYbHFzQkhSZFNvMk0yTTl3V3VrY2LSAdIBQVVfeXFMUHRfRGdzaEVETlQxZnVEalY1Q2RTRnc4SWxXUHdzbDRva2UzRzBPcWpCOHphZDg0MUVmU3YwTVBtRV9rTzRUcWpmM3N0SWRqYlhDbXloWUNvS0tUeUdQYnl4OV9DWENTMnRCRHFYUGJhS2h6UjNSLThMd2dUWllfM3E1OWdSY3BVYzhvbG9vcFdjQW5KQUNJSl94aHpCSHg3dFVMa0ZHcUpmR2QwR1BUdjBJOEMwMFA3bTlJNms1d3E0NWVuNTNXZlNaX19sdDhjamF3?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Una cosechadora provoca un incendio en Ejea en plena prohibición de la alerta roja plus: la denuncia de la DGA",
+   "text": "",
+   "outlet": "Hoy Aragón",
+   "date": "2026-06-27",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNenhqb3pNeFVxeGthMkxub0oxb2NDTzBZWm9SOUJtNGZsQjY5R3JXU1VhanFjWDJ5U0Q2SHJGZHRVQ3lMSElwSzBCZVc2VW5TSjVQczBkZG1wTjVUMlFaWjAzYTRUZ0VOM0d1ZE1PMVBkdi1rZXhpaDVOdnc5b2tyMjc2aldCV1Q3SXpieDN5blFGYU9BdDdZNHVCZjVzMC1lSlFkTm1mWks1Q1U?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "España ya no se puede permitir hacer vida normal en verano: los incendios de Riglos, Guadalajara y Almería son solo un aviso",
+   "text": "",
+   "outlet": "Xataka",
+   "date": "2026-08-12",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUmpxYk0tcDhJeFRJNnhQbXIyOXBncXJpQ1R4RWhGSmZPajZKYk1hZ0dFNnBVODYyLXd0dWdEd2NSSmFCSG8tcndGeVpwdFVkOHFkYTBDYm5NNW8tdjV3blduTDY1c2o3eFRPWHNXbjZEb0oxWTFBTE5OX1J6QkZxSk9jS3RoVG5DbmZGQ2M4RGVOOC1iQTA5MnJGT1BwT0JQVTMyd2FXcW9vVk45blc3Ml9fT25YSW5mU1U0R2VlbVBWNDNJVUNfcHdrdWpaaGRXdWJtelJkNXdOdVVTRDBVMVdxcmxMN0Y1dFJZR3doTktQNVVSYWfSAfsBQVVfeXFMT3dTWHNBWFlFMDRMU3o1UnA2VDJmOEFLWm9PUXBHVU9GZURYS25mb2RVSndkSUJFVmhncUpzeUxEazdhOW5NM3ZNWVRpRVgzNUUtRmlBSEI5RDNoMmZlTWlxWlgzUGxibHhqSVE1emEtLTNGZ09GczZDSWNMeGNLRlk4bUVHSjFnZnBDZWtqMEdpcUhJQTlRVWlvRmNhOGxPR3lKRDg3X01vTXh6LUFzNUJLa3BQdUVUT3NiZ3A2WG1MNDZSWGE5NjdMYzh2SEU2dFVpbERXNTlCOEc2THNEX0pIbWx3ZkdWZVVIXzIwaFJnWFctOFhMUGxPQWs?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Investigan a un alcalde de Vox como presunto responsable del fuego de La Mierla mientras cosechaba",
+   "text": "",
+   "outlet": "La Vanguardia",
+   "date": "2026-07-17",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORm4zdWFqNEM5ZEpxTWYwS2UzLWZfQUxSbXpmSVhrdWd1WDhTVVlCTFF5YThwRXQ5YVd3a0xoMVdjc043ZGtyNXJQWUIyY096ZmtpMWJDV3NBYXRjbXNhZ2c5emNWZDJDT1JGTjh0akxNbnBTdFZsbjFJUFVkbUJKRjR0eTBTN29wQmdYdzNPd1hKbi1wYzlfMmJnNlo5c3VMVjY2Y2NLaG8yRURpdjlncG9oNkpveXVrNjU0eEwwbmHSAcYBQVVfeXFMUElTUElXTFdsWmVUMmNtcTlfUHZieHR3aF9xQ1FhcTRBWUNPd2lFc3I4SERORlpxNDZiOEprd1BRaVNqMWVWc1lTVE1teExfdUVtUGtzanZ0ZEt0T1NvUmVPZW1PelhLcGxxNHdabGlBWnZ3RVBFMWF2dC1jNDctcVA4TFdvMHVRNVRvaFlnWlh1TnNPZ2RjSG04TEM0UjFSSzNmdDNsejRVdlJSbUZFR2EwUk1ZRjl5a0FZVDNSRi1xaFZmczln?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los accidentes con maquinaria agrícola causan 61 muertes en Extremadura en 14 años",
+   "text": "",
+   "outlet": "El Periódico Extremadura",
+   "date": "2026-06-22",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT2IySzhNd2FwR19jMzVoZjdpSkI2cnlVZGRxdHVmM2E4UU9vN1ZaTWRlNTkzYlVnNi1sYVZOM1lCLS1xOC1scC1MNEFpczJiZ2ZoWFk1bzNzbWN2cnJObnlldS1mWHdOZnBrZ3JUYVhNRkdTNTRmaEJoQVA3ZHdlaWxoXzRvYUYyNkMtNHBEUWJ0cGJpNGNQcmY2U1NoN2xJQlFGZDVIY2ZOYkthRnhmQ1V0RVpLekJQ0gG-AUFVX3lxTE9RSUE2OEtJLW5POXE3ZWpWQUlhYngzbGktRm9HNk9PazJDOWlNcGxDSG1TQXZhT05NTHFfbXVLNXlBLVFqNG02TTFDN280UkdsX1JieFFfVENTNWVMdzBQTmNzaGdLUUxtaFNmX2xyclhwYUJrMldlOGJmbm1jQkd1VHRYY0JCN3ZkUDVMd0FIMjgtS0JQZm9STVlYUjJ5OExHaEl1NlNCZERrVFJzc1djd1dlcVBNODc5WlhnVUE?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Trasladan en una UVI al hospital de Guadalajara a un hombre de 57 años tras caerse de la cosechadora en la que estaba trabajando en el paraje de Peña Hueva",
+   "text": "",
+   "outlet": "El Heraldo del Henares",
+   "date": "2026-07-07",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNMG1peEwwTHRzZ1J6bm5zbWV6VEVJT1pZZ3FKQ1VhSy1mQzB0LXNqOWoweExDMGZVR0pRRmZDWk5iczZVazVCQTRVdUNWRGlLMGRDOTVESzJKRUFfbW1ELS1WWm40Mm9YdkY0Y2gxcWI0djZIaEtBWFVFUVpHVHNyanpPM3NvMXlrQXB0Zm1GQ0pIdzVjSGlrQmpOUWJzRnFOMUVrWHRobnJWMEItakZCSUJtclJpWHBDQm8xWVo3eGpaUXRmR0Fyd0lsUVdfbWp1N3dBS2liam5wc2VtMkNNTldaYkN1ckJWd0JlanFERVpySzRsR2tEdGlZZ044ZnRZQ2FfNEIzV0d0a0xvQlc0aTQzanRidDlGbko1RVF0aHFrTFg4SDNmbXlUdlo?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El vuelco de una cosechadora provoca un incendio agrícola en Lerín",
+   "text": "",
+   "outlet": "NueveCuatroUno",
+   "date": "2026-06-25",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOUpsU2l3YnNuMW5laGVrN1daVmpiZm94U1RiQk9iQ2I0UXZqVlZORExacVhvRnhhNFBaTm1fQkpIbGtxMFlhbkh6TVJxc2hBaHRmaThDUkFybkdVWWl1bVZSX0lCdXU2SURtRFQ4VUhGcU5GYWQ0elgzTVk3UUtOeFBNZGcwbnNPc1dwYmI3Qm9MMms?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un incendio agrícola en Lerín calcina varias hectáreas tras el vuelco de una cosechadora",
+   "text": "",
+   "outlet": "Noticias de Navarra",
+   "date": "2026-06-25",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2FNbXJZOHhVZ1BYb0dvaUoyLS14TGV1U2ZNN1kwbnVOd0RRWnNnSTh6Q1dDWGE1WG9jeTlOTXFKYTFkOGRWVmczNFhIVm9GRVZ3cy1WZjcxSmtPeFdFbzJNX3BKNUQ5R1lsY0g2MkxONUVVYWlObnlsdnQ4QmZSUXRZeGY0VldIdTl0WGRKbDFQdkQ5dFlNaDNNQktBTXZzSC02SFQ0N3BNWlJJZVNmYjhGQzN4UTFwcm9lLWREV1VkWjMtbVHSAcsBQVVfeXFMTmdtTThwbDVYaElDUTZtd29PbGJPUUU0U3Rway1ERmtBX192aVF6bVV0RWNGSGpBTENsdXplalRmTmF5MXAwQjh3SHVVN2dQT2VaeHBUQ0tMdDJqS3hweWtoN0xRRllOcEdXRWtVRFhQRWcwQTBBcWo2MkstQzZvSkkxbjRwOUd2d3gwdzNOTVZ0NDJJMkpFNVFhRFp2YlYtaWxMZUdReWpTaWJGYmQ2RWF4R1VVdGZJRU5NU1pOUHUzZWxlb25tODNFRm8?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Herido un trabajador al caer de una cosechadora en Guadalajara",
+   "text": "",
+   "outlet": "CMMedia",
+   "date": "2026-07-07",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSVpzTUFSNzdscDhaeTh5eXdYQXRwSEZpUTRGemowcFEwbTdRcTNGQWZwUFJWV0RGMnFFRUp1SS1QQlowYmNUM21zNjV6UGJyQXl1aE45dHJBU2c0ZG1CazNnYmM4bXRFXzJzY0FzOHplSC1wbDZaWVlUT0lManFNc2dkSWhtS1daRml2ekZuR0xRTExUZEpNU1hDRGhJSVB2aEwtaDIxUmoxQVRyeXJQSEVVRjQ?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Una mujer de 60 años resulta herida en un accidente tras colisionar un turismo y una cosechadora en Abraveses de Tera",
+   "text": "",
+   "outlet": "ZA3.0",
+   "date": "2026-09-24",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVWczeXBiTHBlUTZHYkh0VHZDdmFtd3dlaDZld3RRSWRBdUlEbkdzRF9mRG4xWUJVSG40cXdaem9JY1BSNWE2S29IVF9yLTB5NHNHY3NhLTNHQTZTcHktaXpITlVGTEVuSjhabm5LSFBYOXB5UEw5VkNzRzNsaE81eENSbE9KTzZia3hlTERoTEZoVk5SLWdZNDZURXQ2YjlJR0steVZLQUJkT2E3bWdCX2xUb1RESjlDRHB3SWdxZlFYZTBVLVozZUdZOFNBemxSaW1EWTByam1HeGZw?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un puma que quedó ciego en un accidente con una cosechadora sorprendió al \"adoptar\" a dos zorritos huérfanos",
+   "text": "",
+   "outlet": "Meteored Argentina",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUVZkM1ZpZTJDVnB5Z3pfMzkyUUdodktNX2RkeUF5SlhKXy1YOGlENHJNTFdmZlI1YmpjcHF4enBGN2s3S25DZk1XLUtvOW1fal9PcWs0c1p1ajlNSzVQeng1aV9idVRSZzJzZklycDVzU3lkUGxLQXJyQzBkS3puaTROSTJmWW1fbHlNZnJqTHlFVllRYUp0a210MU5hdlE1dXF0dFAxbGJWVmxsb3hhakVsaF9zTm5lbHFCR3VmbFdNTUV3dHVQRkR2dm1yWGRfYS1Balo4MWZQa1dycXlRRl9DMWw2TWh0NDZidmMwM2k?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye'de biçerdöver müteahhitliğinde kullanılan mısır hasat başlıklarının teknik ve ekonomik açıdan incelenmesi",
+   "text": "Türkiye'de biçerdöver müteahhitliğinin kullanımı oldukça yaygın ve önemi büyüktür. Biçerdöver müteahhitliğinde yaygın olarak kullanılan tahıllar; arpa, buğday ve mısırdır. Dane mısır bitkisinin hasadında kullanılan biçerdöverin önüne takılan mısır hasat başlıklarıyla ilgili çalışma yapılmamıştır. Bu nedenle ülke düzeyinde veri tabanı oluşturulmasında mısır hasat başlıklarının teknik ve ekonomik açıdan incelenmesine yönelik araştırma yapılmıştır. Dane mısır üretiminde hasadın oldukça dikkatli ve zamanında yapılması gerekmektedir. Mısır hasadında mısır hasat başlığının performansı ve ekonomik girdiler önemlidir. Bu araştırmada Türkiye'de mısır hasat başlıklarının teknik ve ekonomik yönden araştırılması amaçlanmıştır. Araştırma kapsamında toplamda 73 adet biçerdöver müteahhitiyle anket çalışması yürütülmüştür. Anket çalışması yüz yüze, online ve birebir aramalar şeklinde yapılmıştır. Araştı",
+   "outlet": "Isparta University of Applied Sciences - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7238715329",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Arazi Toplulaştırma Projelerinin Kırsal Alanlarda Yakıt Giderlerine Ve Modern Tarıma Etkisi",
+   "text": "Arazi toplulastirma calismalari ile birlikte isletmelerin parsel sayisi azalmakta, belli parametreler dogrultusunda buyumekte, parsel sekilleri duzelmekte ve ekonomik uretime imkân vermektedir. Bu calisma, arazi toplulastirmasi calismasi 2016 yilinda tamamlanmis olan Bursa Yenisehir Ilcesi Subasi Koyu’nde yurutulmustur. Calismada arazi toplulastirmasi oncesi ve sonrasi aldiklari yol uzunlugu ve buna bagli olarak yakit tuketimleri karsilastirilmistir. Calisma alanindan tesadufi ornekleme yontemine gore 5 adet isletme secilmistir, alanlarindaki yol uzunluklarinda ve guzergâhlarinda olusan degisimler belirlenmistir. Calismada ayrica Haziran 2018 yili yakit tuketimi ve Ocak 2004 ve Ocak 2017 yillari arasi alet-ekipman edinimi incelenmistir. Motorin fiyati, Bursa ili Yenisehir ilcesi icin 5.52TL/lt olarak alinmistir. 2004 ve 2017 yillarindaki traktor sayisi 3845 ve 4671 adet, bicerdover sayis",
+   "outlet": "SDÜ Ziraat Fakültesi Dergisi",
+   "date": "2018",
+   "url": "https://openalex.org/W2906920935",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Farklı anız yönetim sistemlerinin yakıt, kapasite yönünden karşılaştırılması ve doğrudan anıza ekim",
+   "text": "Güneydoğu Anadolu Bölgesinde buğday hasadından sonra tarlada kalan anız çiftçiler tarafından genellikle yakılmaktadır. Bu çalışmada ülkemizde ve bölgemizde anız yakmanın neden olduğu problemlerin azaltılması ve üreticilere uygun bir buğday hasat yönteminin tavsiye edilebilmesi amaçlanmıştır. 2012 yılında yürütülen bu çalışma iki farklı anız biçme yüksekliği ve beş farklı anız yönetim sisteminde gerçekleştirilmiştir. Çalışmada yöntemlerin yakıt tüketimi, iş başarısı, tarla yüzeyinde kalan anız miktarı incelenmiştir. Ayrıca uygulanan bu yöntemlerden sonra hasat edilen alanlara mibzerle doğrudan anıza mercimek ekimi yapılmıştır. Yöntemlerin mercimek bitkisinin tarla filiz çıkışına (TFÇ) olan etkisi incelenmiştir. Sonuç olarak biçerdövere monte edilmiş sap parçalayıcı ile saman yapılarak samanın biçerdöver tarafından çekilen tarım arabası ile tarladan uzaklaştırıldığı uygulamada yakıt tüketi",
+   "outlet": "Derim",
+   "date": "2018",
+   "url": "https://doi.org/10.16882/derim.2018.371702",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Oleik ve linoleik asit zengini iki aspir hattından elde edilen biyodizelin traktör kuyruk mili performansına etkisi",
+   "text": "Bu tez çalışmasında, oleik ve linoleik asit zengini iki aspir hattından elde edilen biyodizelin traktör kuyruk mili performansına etkisi belirlenmiştir. BAY-ER 12 ve BAY-ER 14 aspir hatlarının üretimi, Süleyman Demirel Üniversitesi Ziraat Fakültesi Araştırma ve Uygulama Merkezi arazisinde yürütülmüştür. Her bir aspir hattı için 40x25 m boyutlarında 1'er dekarlık arazilerde üretim denemesi gerçekleştirilmiştir. Hasat olgunluğuna gelen aspirler biçerdöver yardımıyla hasat edilip istenilen nem aralığına gelinceye kadar kurutulmuştur. Kurutulan tohumların soğuk sıkım yardımıyla yağları çıkarılıp elde edilen yağlar filtrasyon işleminden geçirildikten sonra laboratuvar şartlarında biyodizelleri elde edilmiştir. Elde edilen biyodizelin parametreleri belirlenmiştir. BAY-ER 12 ve BAY-ER 14 aspir hatlarından elde edilen biyodizellerden B10 ve B25 formunda karışımları hazırlanmıştır. Biyodizeller t",
+   "outlet": "Süleyman Demirel Üniversitesi - AVESIS",
+   "date": "2018",
+   "url": "https://openalex.org/W7240694994",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tarımsal Mekanizasyon Düzeyinin Belirlenmesi; Kırşehir-Çiçekdağı Örneği",
+   "text": "Tarımsal mekanizasyon, tarım alanlarını geliştirmek, her türlü tarımsal üretimi yapmak ve ürünlerin işlenmesini de gerçekleştirmek amacıyla kullanılan tüm enerji kaynağı, mekanik araç ve gerecin tasarımı, yapımı, geliştirilmesi, pazarlanması, yayım ve eğitimi, işletilmesi ve kullanılması konularını içermektedir (Zeren ve ark., 1995). Tarımsal mekanizasyon göstergeleri kullanılarak tarımsal mekanizasyon düzeyinin belirlenmesi, yörelerin ve ülkelerin tarımsal mekanizasyon seviyelerinin ortaya konmasında önem arz etmektedir. Bu çalışmada Kırşehir ili Çiçekdağı ilçesinin tarımsal mekanizasyon özellikleri incelenmiştir. Çalışmada, Türkiye İstatistik Kurumu’nun (TUİK) 2023 ve 2024 yıllarına ait verileri ile Çiçekdağı İlçe Tarım Müdürlüğü’nden elde edilen veriler materyal olarak kullanılmıştır. Bu kapsamda Çiçekdağı ilçesinin tarım alet ve makine sayıları (traktör sayısı, biçerdöver sayısı, bir",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2025",
+   "url": "https://doi.org/10.24925/turjaf.v13i1.1-5.7384",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "ÇEVRE SORUNLARI AÇISINDAN DİYARBAKIR’DA ANIZ YANGINLARI",
+   "text": "Tarımsal ürünlerin, özellikle de başta buğday olmak üzere, tarla bitkilerinin biçerdöver ile hasat edilmesinden sonra tarlada kalan saplara genel olarak anız denmektedir. Toprağın daha kolay işlenmesi, zaman ve enerji tasarrufu sağlamak, zararlı canlıları yok etmek gibi amaçlar doğrultusunda anızlar yakılmaktadır. Anız yangınları sonucu erozyon, toprak altı ve üstü canlıların yok olması, hava kirlenmesi, küresel ısınma, gibi pek çok zarara neden olmaktadır. Diyarbakır'da yarı kurak ılıman karasal (bozkır) ikliminin varlığı, bozkır bitki örtüsü ile kuraklığa dayanıklı tahıl ürünleri yetiştirilmesinin ana nedenleri arasındadır. Bu ürünlerin üstten kesilerek hasadının yapılması anız yangınları için geniş bir alan ortaya çıkarmaktadır.2024 yılının ilk altı ayında 1196 anız yangını ve bu yangınlar sonucunda 19.577 dekar anız yanmıştır.2024 Haziran ayında Diyarbakır ili Çınar ilçesi ile Mardin",
+   "outlet": "the Journal of Academic Social Sciences",
+   "date": "2025",
+   "url": "https://doi.org/10.29228/asos.88200",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "EVALUACIÓN DE LAS PÉRDIDAS DE LA COSECHADORA DE MANÍ CON LABOR PREVIA",
+   "text": "",
+   "outlet": "",
+   "date": "2025",
+   "url": "https://doi.org/10.13140/rg.2.2.23836.14720",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Determinación de pérdidas de la cosechadora JUMIL-390 en el cultivo del frijol (Phaseolus vulgaris L)",
+   "text": "\"El rendimiento agrícola del cultivo de frijol (Phaseolus vulgaris L) común, depende de la incidencia de un conjunto de factores edafo-climáticos, que pueden influir en gran medida en las pérdidas de cosecha, en conjunto con las características de la cosechadora que se utilice. Desde el año 2018 en la provincia Sancti Spíritus se han realizado investigaciones con este fin, siendo la cosechadora JUMIL-390 una de las máquinas agrícolas que, durante su uso, pueden presentar problemas. El objetivo principal de esta investigación está encaminado a determinar pérdidas de cosecha en la cosechadora Jumil-390 en el cultivo del frijol en cuatro campos. En las metodologías utilizadas se incluyen: metodología paracaracterizar el área de prueba de la cosechadora objeto de estudio; para definir los factores que intervienen en las pérdidas de cosecha y para procesar los resultados estadísticos. De los ",
+   "outlet": "Redalyc (Universidad Autónoma del Estado de México)",
+   "date": "2021",
+   "url": "https://openalex.org/W2981757062",
+   "countries": [
+    "CU"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Compactación producida por el tráfico de las cosechadoras: efecto sobre el suelo y el rendimiento del cultivo de soja (glycine max l.) bajo siembra directa en La Pampa Argentina",
+   "text": "La compactacion del suelo es causada por la alta intensidad de trafico y la presion en el area de contacto rueda/suelo de los tractores y las cosechadoras, especialmente cuando las operaciones se lleven a cabo en suelo humedo o con elevadas presiones de contacto. Nuestro principal objetivo fue comparar el efecto de las intensidades de trafico de tres cosechadoras sobre la compactacion de un suelo Argiudol tipico y el rendimientos del cultivo de soja (Glycine max L.) cultivada bajo siembra directa (SD) en el este de la region Pampeana Argentina. Los tratamientos fueron: (1) con alto peso por eje y baja presion en el area de contacto rueda/suelo (C1TBPRS), cosechadora (2) con un peso por eje intermedio y presion media en el area de contacto rueda/suelo (C2TMPRS) y la cosechadora (3) con bajo peso por eje y alta presion en el area de contacto rueda/suelo (C3TAPRS). Las hipotesis fueron: a) ",
+   "outlet": "Dialnet (Universidad de la Rioja)",
+   "date": "2016",
+   "url": "https://openalex.org/W2949584162",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación de las pérdidas de arroz en la mini cosechadora LOVOL AF-100 (Serie 0) en la Granja Agrícola Arrocera “Bartolomé Masó Márquez”",
+   "text": "The investigation, refers to the Agricultural Farm of Rice \"Bartolome Maso Marquez\", located in the municipality of Yara, province of Granma, is dedicated to the production of rice, the objective is based on the total losses of the grains and the system of the machine, The quality of the harvested product is also evaluated, using the LOVOL-AF 100 (Series 0) mini harvester. The combined losses were 5.98%; I found above the parameters set by the manufacturer of 5%; There are significant differences between the losses in the different parts of the combination, with a better performance in the 1.62% sieve, followed by agitation with 2.03%, in the pre-harvest the losses were 3.5% much higher than those established, of 1 %. ; The content of impurities in the harvested mass reached 13%, higher than the established in 30%, the concept of losses of the combine in total reached 23 920 t of clean r",
+   "outlet": "European Scientific Journal ESJ",
+   "date": "2018",
+   "url": "https://doi.org/10.19044/esj.2018.v14n33p35",
+   "countries": [
+    "CU",
+    "EC"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "MONITORIZACIÓN Y ANÁLISIS COMPARATIVO DEL RIESGO DE INCENDIO EN COSECHADORAS CON DIFERENTES TECNOLOGÍAS DE TRILLA Y TRATAMIENTOS DE EMISIONES",
+   "text": "Los incendios durante la recolección de cereal constituyen un riesgo asociado al uso de cosechadoras, debido a la presencia de residuos vegetales secos y de componentes que alcanzan temperaturas elevadas. El objetivo de este trabajo es analizar el comportamiento térmico de tres cosechadoras con distintas tecnologías y estudiar su relación con las condiciones ambientales y el rendimiento del cultivo durante la campaña de 2025. Para ello, se implementa un sistema de monitorización continua en una Claas Lexion 8700, una John Deere W660 y una John Deere T6 700, registrando temperaturas en cuatro puntos críticos, temperatura exterior, humedad relativa y posición geográfica. Los datos se analizan mediante representaciones gráficas, mapas espaciales y correlaciones de Spearman. Los resultados muestran que las temperaturas en T1, situado en el tubo de escape a la salida del motor, superan los 25",
+   "outlet": "Zaguan (Universidad de Zaragoza)",
+   "date": "2026",
+   "url": "https://openalex.org/W7252649168",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Pérdidas de granos de soja durante la cosecha mecanizada en el distrito de Pedro Juan Caballero, Paraguay",
+   "text": "Este trabajo tuvo como objetivo evaluar las pérdidas de granos de soja en la plataforma de corte de diferentes modelos de cosechadoras. Seis propiedades distribuidas en el distrito de Pedro Juan Caballero, Paraguay fueron las muestras de estudios. Siete modelos diferentes de cosechadoras fueron evaluados, en total, 30 puntos de 2 m2 cada uno para cada modelo de cosechadoras, manualmente fueron recogidos los granos de soja inmediatamente después del paso de la cosechadora. Masa seca de los granos fue determinada y corregida para 13% de humedad para determinar las pérdidas de granos por tratamientos. Valor promedio de referencia del mercado en dólares fue utilizado para el cálculo económico. Los resultados fueron sometidos a análisis de variancia al 5% de probabilidad. Independientemente del año de fabricación, algunos modelos de cosechadoras presentaron pérdidas de granos muy por encima d",
+   "outlet": "Revista Facultad de Ciencias Agropecuarias -FAGROPEC",
+   "date": "2021",
+   "url": "https://doi.org/10.47847/fagropec.v13n1a2",
+   "countries": [
+    "PY"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Diseño y construcción de un prototipo semimecánico de cosechadora de zanahorias para el Valle del Mantaro",
+   "text": "El presente trabajo de investigación nace del problema que ocasiona los altos costos en el proceso de la cosecha manual de la zanahoria y los daños físicos que se causan en ella, con el objetivo diseñar, construir y evaluar un prototipo de cosechadora de zanahorias para el Valle del Mantaro, con la hipótesis planteada de mejorar y optimizar la gestión de cosechas de zanahorias, siendo una alternativa de solución a falta de un implemento agrícola adecuado para esta actividad; donde la metodología de la investigación utilizada fue experimental con tecnologías apropiadas en su diseño considerando los factores técnicos, económicos, ambientales y socioculturales de la zona en que se utilizará dicho implemento agrícola, así como su sostenibilidad en el tiempo, adecuando a las necesidades, recursos y características de los campos de cultivo y del productor. La prueba de campo del prototipo tira",
+   "outlet": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+   "date": "2022",
+   "url": "https://openalex.org/W7155283293",
+   "countries": [
+    "PE"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Factores que influyen en el rendimiento de cosechadoras de caña de azúcar, en Villa Clara",
+   "text": "\"La obtención de altos rendimientos en la operación de las cosechadoras cañeras es un índice que condiciona la obtención de menores gastos directos de explotación durante el desarrollo de la cosecha y transporte de la caña de azúcar. El presente trabajo se realizó con el objetivo de analizar los factores que determinan el rendimiento de cosechadoras KTP 2M y CASE IH 8000 en función de diferentes longitudes de frentes de corte. La investigación se llevó a cabo en la APA Panchito Gómez Toro de la Empresa Azucarera Villa Clara, durante la zafra 2020. Se obtuvieron mediante fotocronometraje los principales tiempos que componen el movimiento dentro de los campos de cosechadoras KTP-2M y CASE IH 8000. También se obtuvo el consumo de combustible durante la realización de los trabajos. Los resultados muestran que longitudes de frente de corte inferiores a 300 m representan mayores pérdidas de ti",
+   "outlet": "Revista Ingeniería Agrícola",
+   "date": "2021",
+   "url": "https://openalex.org/W3124358236",
+   "countries": [
+    "CU"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Análisis de la disponibilidad técnica de la cosechadora CaseAustoft 7000 en el Estado Trujillo, Venezuela",
+   "text": "\"En Venezuela, a través de los años, la agricultura ha llegado a depender cada vez más de la maquinaria agrícola para sostener su producción, y donde sus gastos generalmente constituyen el mayor renglón en los costos de producción de una empresa agropecuaria. El presente trabajo tuvo como objetivo analizar la disponibilidad de las combinadas CASE AUSTOFT 7000 durante la realización de la cose-cha de caña de azúcar en la zona del Cenizo, asociada al Complejo Agroindustrial “Dr. Antonio Nicolás Briceño”, en el Estado Trujillo, así como sus índices técnicos y de explotación. El trabajo se centra en un estudio de la disponibilidad técnica de la máquina y su incidencia en los rendimientos productivos del núcleo de corte mecanizado en dicha entidad, los principales resultados permitieron determinar que existe un bajo aprovechamiento de las potencialidades productivas de la combinada analizada,",
+   "outlet": "Revista Ingeniería Agrícola",
+   "date": "2017",
+   "url": "https://openalex.org/W3138927763",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación de los datos capturados por cosechadoras forestales para la caracterización de capacidades efectivas de trabajo",
+   "text": "En la actualidad las cosechadoras forestales estan equipadas con computadoras capaces de capturar y procesar una gran cantidad de informacion sobre las caracteristicas de cada uno de los arboles talados, la produccion de cada una de las parcelas, asi como los parametros operativos de la cosechadora. Por otro lado, los esfuerzos para optimizar la silvicultura estan aumentando, considerando no solo los aspectos relacionados con los costos operativos, sino tambien tratando de reducir la huella ambiental de las acciones emprendidas. En este contexto, un manejo adecuado de la informacion provista por las cosechadoras permitira caracterizar con un alto grado de detalle la produccion silvicola, permitiendo realizar comparaciones como modelos existentes, validando la informacion provista por ellos. Ademas, ayudara a identificar diferencias en el rendimiento de la maquina y, en consecuencia, en l",
+   "outlet": "",
+   "date": "2020",
+   "url": "https://openalex.org/W3136336615",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Combine Harvester Fuel Consumption and Air Pollution Reduction",
+   "text": "",
+   "outlet": "Water Air & Soil Pollution",
+   "date": "2020",
+   "url": "https://doi.org/10.1007/s11270-020-4466-5",
+   "countries": [
+    "LT"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "ABOUT FUEL CONSUMPTION FOR COMBINE HARVESTERS",
+   "text": "",
+   "outlet": "SCIENCE IN THE CENTRAL RUSSIA",
+   "date": "2021",
+   "url": "https://doi.org/10.35887/2305-2538-2021-5-35-41",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Analysis of fuel consumption of a combine harvester in different crops",
+   "text": "",
+   "outlet": "Padova Digital University Archive (Ateneo di Padova)",
+   "date": "2020",
+   "url": "https://openalex.org/W7250437744",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "MODELING OF FUEL CONSUMPTION BY COMBINE HARVESTERS FOR SOYBEAN HARVESTING",
+   "text": "The model for estimating the fuel consumption of a combine harvester for harvesting soybeans is considered in the article. The model is based on predicting fuel consumption during the periods of operating time of the combine, during which the engine is running. Such periods include the time spent on the main work, unloading soybean grains, moving to the place of unloading and idle moving. A general equation for the specific fuel consumption of a combine harvester in these periods of time is obtained. A distinctive feature of the model is that it takes into account the impact on fuel consumption of the combine thresher loading in terms of throughput. The model allows predicting the fuel consumption of each combine and for the whole agricultural enterprise. Approbation of the model was carried out in a specific agricultural enterprise of the Tambov region. Based on the model, the required ",
+   "outlet": "SCIENCE IN THE CENTRAL RUSSIA",
+   "date": "2023",
+   "url": "https://doi.org/10.35887/2305-2538-2023-3-109-117",
+   "countries": [
+    "RU"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Review of combine harvester losses for maize and influencing factors",
+   "text": "The high harvest losses associated with the mechanical harvesting of maize in China are currently a major barrier to the adoption of this technology. This paper summarizes works of literature regarding harvest losses from the combine harvesting of maize in China and abroad. The main findings are as follows: (1) In 2012-2019, 2987 samples data obtained from the major maize production areas of China showed that the average harvest loss was 345.2 kg/hm2 (3.5% of the average yield), with losses ranging from 0 to 9288.5 kg/hm2; (2) The harvest losses from combine harvesting are mainly caused by the dropping of ears. The ear losses include the pre-harvest loss caused by ear abscission, damage caused by maize borer, lodging, and the ear loss during combine harvesting, and the main pre-harvest loss is caused by lodging; (3) Harvest losses are affected by maize variety, planting mode, cultivation",
+   "outlet": "International journal of agricultural and biological engineering",
+   "date": "2021",
+   "url": "https://doi.org/10.25165/j.ijabe.20211401.6034",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Sensor for monitoring rice grain sieve losses in combine harvesters",
+   "text": "",
+   "outlet": "Biosystems Engineering",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.biosystemseng.2016.03.008",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Research on Fuel Consumption for Different Values of Capacity Factor of Engine of Combine Harvester",
+   "text": "In article the authors substantiate that fuel consumption of combine harvester is usually influenced by design features of combine harvester: productivity, engine capacity and fuel efficiency of engine, the size of silo and grain unloading speed, the transport speed of combine, and other design features. The authors found out that specific fuel consumption of combine harvester tends to decrease with increasing of crop yield. When the normative yield, which provides passport throughput of combine, is achieved, further reduction of specific fuel consumption becomes minimal. This reduction is greater for straw – 1:1.0. Therefore, when the ratio of grain to non-grain part of mass is 1:1.5 and yield is increased to 2.5 t/ha, we observe sharp decrease in specific fuel consumption. The straw index also significantly influences the formation of specific fuel consumption of combine harvester, wit",
+   "outlet": "IOP Conference Series: Earth and Environmental Science",
+   "date": "2021",
+   "url": "https://doi.org/10.1088/1755-1315/666/3/032093",
+   "countries": [
+    "RU",
+    "UA"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Research on fuel consumption in harvesting paddy rice plant with head-feeding combine harvesters",
+   "text": "",
+   "outlet": "Biosystems Engineering",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.biosystemseng.2020.11.011",
+   "countries": [
+    "JP"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development of rapeseed cleaning loss monitoring system and experiments in a combine harvester",
+   "text": "",
+   "outlet": "Biosystems Engineering",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.biosystemseng.2018.11.001",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Influence of the Combine Harvester Parameter Settings on Harvest Losses",
+   "text": "This paper deals with the relationship between grain yield and grain losses during harvest. Measurements were carried out on a combine harvester with axial harvesting device allowing various adjustments to combine harvester parameter settings, such as rotor speed, gap between separator and rotor, fan speed, holes of the upper and lower sieves. Values of harvest losses in combine harvester with custom settings for the given crops were compared with values of losses obtained by a harvester with manufacturer’s recommended settings. This paper observes the losses in grains of spring barley and winter wheat crops. All the measurements made showed lower grain losses when the combine harvester settings were customized. In general, custom settings provided quantitative losses lower by 0.198% than settings recommended by manufacturer.",
+   "outlet": "Acta Technologica Agriculturae",
+   "date": "2018",
+   "url": "https://doi.org/10.2478/ata-2018-0019",
+   "countries": [
+    "CZ"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Study of Combine Harvester Remote Monitoring Systems for Fuel Consumption and Environmental Impact Control",
+   "text": "The European Union’s Green Deal calls for action to promote climate change mitigation. European Commission adopted a set of proposals to make the EU’s climate, energy, transport and taxation policies fit for reducing net greenhouse gas emissions by at least 55% by 2030, compared to 1990 levels. The agriculture sector more widely offers the remote sensing systems in modern intelligent farming systems. With the development and complexity of information systems, there are problems with the analysis and use of telemetry data. With the development and complexity of information systems, there are opportunities for the analysis, use and application of telemetry data. For the research the sets of harvesting process data of three identical Lexion 770 TT (Terra Trac) combines, collected and stored in the Telemetry system, were taken. The analysis of the data of the Telemetry system showed that the",
+   "outlet": "International Online Conference on Agriculture (IOCAG)",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/iocag2022-12312",
+   "countries": [
+    "LT"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Predicting header wheat loss in a combine harvester, a new approach",
+   "text": "Header loss of wheat in a combine harvester was modelled and evaluated at Badjgah Research Station, Shiraz University, Shiraz, Iran. The main objective was to develop a characteristics dimensionless model to predict the header loss based on Buckingham pi theorem. A conventional New Holland TC5070 combine harvester was monitored in field studies. Parameters like rotational speed of reel (at 21, 25 and 35 rpm), forward speed (at 2, 3 and 4 km h−1) and cutter bar height (at 15, 25 and 35 cm) were considered for field evaluation. Results showed that optimum values for reel index (ratio of forward speed to rotational speed of reel), height of cutter bar, forward speed of combine harvester and rotational speed of reel were 1.38, 15 cm, 4 km h−1 and 21 rpm, respectively. Collected data were used to develop a model for predicting header loss as a function of parameters studied. Results from F-te",
+   "outlet": "Journal of the Saudi Society of Agricultural Sciences",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.jssas.2018.09.002",
+   "countries": [
+    "IR"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of the accompanying motion of combine harvester on soil compaction",
+   "text": "",
+   "outlet": "Computers and Electronics in Agriculture",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/j.compag.2025.110156",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The experimental research of combine harvesters",
+   "text": "The paper presents results of the experimental research of a middle-size combine harvester when used for harvest of winter wheat and spring barley in heavy harvest conditions. Based on the results obtained, it was possible to determine the effect of field conditions on the crop mass flow in combine harvester, grain losses, fuel consumption, and combine harvester field performance. It was found that grain moisture content and conditions of the crop stand have a significant effect on the work indicators of the combine harvester when compared with its technological parameters and crop mass flow.",
+   "outlet": "Research in Agricultural Engineering",
+   "date": "2016",
+   "url": "https://doi.org/10.17221/16/2015-rae",
+   "countries": [
+    "LT",
+    "SK",
+    "UA"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "STUDY ON THE LOSS CONTROL SYSTEM OF WHEAT COMBINE HARVESTER",
+   "text": "In order to reduce the harvest loss and optimize and improve the comprehensive performance of the combine harvester, the relationship between the feeding quantity, drum torque, drum speed, harvest loss, and other factors of the wheat combine harvester is studied, and the functional relationship between the loss, feeding quantity and speed is determined. According to the test data, the relationship model between the feeding quantity of the harvester and the drum torque is a quadratic function. For the land with uniform growth, the size of feeding quantity is mainly affected by the forward speed of the harvester. In this way, this paper indirectly achieves the purpose of controlling the feeding quantity by controlling the speed of the harvesting machinery. The control system designed in this paper uses the compensated fuzzy PID to control the walking speed of the vehicle through real-time ",
+   "outlet": "INMATEH Agricultural Engineering",
+   "date": "2023",
+   "url": "https://doi.org/10.35633/inmateh-69-44",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Analysis of the harvesting performance of a combine harvester using telematics data to reduce operating time and fuel consumption",
+   "text": "Harvesting operations are among the most resource-intensive stages in crop production, where inefficiencies in machine utilization, operator behaviour, and logistics can lead to increased operating time and excessive fuel consumption. The rapid development of telematics systems in agricultural machinery provides new opportunities to monitor, analyse, and optimize harvesting performance using real-time operational data. The aim of this study is to analyse combine harvester performance using telematics data to identify key factors influencing operating time and fuel consumption, and to evaluate differences in performance across machine groups with varying engine power. The study is based on 124 combine harvester operational observations obtained from telematics data collected in Lithuania during the 2015-2024 harvesting seasons. The dataset includes parameters such as fuel consumption, wor",
+   "outlet": "Journal of Agricultural Engineering",
+   "date": "2026",
+   "url": "https://doi.org/10.4081/jae.2026.2314",
+   "countries": [
+    "LT"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Modeling the optimal factors affecting combine harvester header losses",
+   "text": "Combine header loss comprises more than 50% of wheat harvesting losses. Therefore, decline in this part of the loss to the extent allowed amount is an important step in reducing of crop wastes. Combine header is a complex system in which several factors are involved in its work. And, if these factors can be adjusted and controlled to suit the working conditions, to a large extent of crop loss can be prevented during the harvest. In this study, reel index, cutting height of crop and horizontal and vertical distance of reel from cutter bar were selected as the effective factors in header loss. In response surface method, central composite design was used to modeling and finding optimal levels of mentioned factors. The results showed that power model was the best model to describe the dependence of the independent variables and the dependent variable. The optimum conditions for minimum comb",
+   "outlet": "Agricultural Engineering International: CIGR Journal",
+   "date": "2016",
+   "url": "https://openalex.org/W2467505099",
+   "countries": [
+    "IR"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "THE RELATIONSHIP BETWEEN THE AGE OF COMBINE HARVESTER AND GRAIN LOSSES FOR PADDY",
+   "text": "Rice harvesting became recently a problem due to shortage of labor and, consequently, the increase of wages in Turkey. The aim of the study was the determination of relationship of combine harvester age and the grain losses during on paddy harvest. This study was conducted at the paddy production field planted with Karacadag variety in Cinar District of Diyarbakir Province in 2013. The New Holland Combines which has same brand but different ages in series of 2002 model TC 56, 2006 model TC 56, 2007 model TC 56 and 2013 model TC 5070 were used in the field experiments. The header losses, which include shatter losses and cutter bar losses, threshing and separation losses, and cleaning losses were measured in the study. The total of these losses was evaluated as combine loss. According to the results, the harvest loss due to combine changed between 6.67% to 9.23%. The lowest harvesting loss",
+   "outlet": "Mechanization in agriculture & Conserving of the resources",
+   "date": "2016",
+   "url": "https://openalex.org/W2952580414",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Grain Sieve Loss Fuzzy Control System in Rice Combine Harvesters",
+   "text": "The main working parts of the cleaning device of a rice combine harvester can be controlled by an established control strategy in real time based on the monitored grain sieve loss. This is an efficient way to improve their cleaning adaptability, since as a consequence, the main working parameters of combine harvesters can automatically adapt to crop and environment changes, and the corresponding cleaning performance can be improved. To achieve the target of cleaning control based on the monitored grain sieve loss, a fuzzy control system was developed, which selected S7-1200 PLC as the main control unit to build the lower computer hardware system, utilized ladder language to complete the system compilation, and used LabVIEW 14.0 software to design the host–computer interface. The effects of fan speed, guide plate angle, and sieve opening on the grain sieve loss and grain impurity ratio ha",
+   "outlet": "Applied Sciences",
+   "date": "2018",
+   "url": "https://doi.org/10.3390/app9010114",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of Changes in Soil Compaction Due to the Passage of Combine Harvester",
+   "text": "This paper concerns the results of changes in soil compaction after the passages of combine harvester. The research was done on the maize-stubble; the soil was the mold formed in the sand. The measured parameter was a penetration of resistance in range of depth 0-60 cm. The measurements were done in the ruts after the passages the front and rear wheel of combine harvester. During the experiment two levels of vertical load of wheels were applied - these levels were dependent on filling of grain tank of harvester. Moreover, the influence of the lateral tilt of harvester on the soil compaction was analyzed (the harvester was equipped with the leveling system which allowed to obtain the tilt). The obtained results shows that the increase in vertical load caused greater compaction in ruts. Furthermore, it was found that the passage of tilted harvester caused lower compaction than the harveste",
+   "outlet": "Acta Universitatis Agriculturae et Silviculturae Mendelianae Brunensis",
+   "date": "2016",
+   "url": "https://doi.org/10.11118/actaun201664030877",
+   "countries": [
+    "CZ",
+    "PL"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Challenges of calibrating grain loss sensors of combine harvesters",
+   "text": "",
+   "outlet": "VDI Verlag eBooks",
+   "date": "2020",
+   "url": "https://doi.org/10.51202/9783181023747-203",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Cleaning loss sensors on combine harvesters: a literature review",
+   "text": "Precision agriculture is an important development direction of modern agriculture. Since the 20th century, the rapid development of sensor technology has had a great impact on the monitoring and evaluation methods of crop planting. The loss in the cleaning process is the main source of the losses in the combine harvesters during the harvesting process. Using sensors instead of manual methods in counting losses saves labor costs and time, and can be combined with developing algorithms and Internet of Things technology to further improve the accuracy of loss prediction. This review summarizes the methods of monitoring the cleaning losses in harvesters during the harvesting process, which introduces the latest research progress of the cleaning loss sensors. It focuses on the most commonly used cleaning sensors which are based on piezoelectric effect. As for the sensors using thin film struc",
+   "outlet": "International Conference on Mechanical Engineering and Automation Science (ICMEAS)",
+   "date": "2022",
+   "url": "https://doi.org/10.1109/icmeas57305.2022.00042",
+   "countries": [
+    "CN",
+    "GB"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "An interactive solution to calibrate loss sensors of a combine harvester",
+   "text": "",
+   "outlet": "VDI Verlag eBooks",
+   "date": "2022",
+   "url": "https://doi.org/10.51202/9783181024065-25",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Improving Design of a PVDF Grain Loss Sensor for Combine Harvester",
+   "text": "",
+   "outlet": "IFIP advances in information and communication technology",
+   "date": "2019",
+   "url": "https://doi.org/10.1007/978-3-030-06179-1_21",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Prediction of Cleaning Loss of Combine Harvester Based on Neural Network",
+   "text": "This paper explores the performance and obtains a reasonable cleaning effect of the cleaning system of combine harvester and studies the relationship between the cleaning effect of the combine harvester cleaning system and its influencing factors. We established a neural network model between the cleaning loss rate and the clean system parameters. First, we tested the results of the cleaning performance of each group under different combinations of conditions, and analyzed the direct or indirect relationship between the cleaning loss rate and the parameters in the experiment under each working condition. Then, according to the experimental data obtained in the experiment, we predict the clearance loss rate for several sets of conditions by this model. The experimental results show that the prediction results of the model can meet the experimental requirements under the condition that the",
+   "outlet": "International Journal of Pattern Recognition and Artificial Intelligence",
+   "date": "2019",
+   "url": "https://doi.org/10.1142/s0218001420590211",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Colisión entre un coche y una cosechadora en Abraveses de Tera",
+   "text": "",
+   "outlet": "Benavente Digital",
+   "date": "2026-09-24",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVFN1NDBDX1NpRkozZ1I2QWN3MkNnaW5pS0k0MkhhWlBNcG5VUzMyeVdBdm1SYmZxN0gzTklfZW5fd01ZSEdJdnA2NkpQMGttV1NWRFQ2cGVtd2RGRVBZRlNCZ0dmOHg3LWk5dUFTZnp5SG1VajFPeXkxM0xKQmpDYWllUVpYWGZtOWJuUUxNdjJyZlU?oc=5",
+   "via": "Google News",
+   "id": "S87"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "España (Álava): Garlan incorpora una cosechadora de papa con inteligencia artificial para reducir pérdidas y daños",
+   "text": "",
+   "outlet": "ARGENPAPA",
+   "date": "2026-10-07",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOWR2Vll6a0YwOXRtMGxxSWZYYUViY29id0tCYUNyTVNBcVhmLTlyMVdmVGFtZ1dWY0Z5cW4wUXlaYnNoclIwWXJQcEQxQUVCQmpWQlRUOXZwd19yNDJXZ3FpTTNzRDVKTUhweGhEWTFMRDlCd3RPQlJnMEJ5Ul93eV9fZmFWUWkxRFlIVHR6bmx6ZEgyWlJRYjdUenZOUUEzUDZ5TnJEUlZ4R1FsQkZJOHpHaVp4QUdfckxORzFkV2dJT01KMXBhRzN2LWd4cmRnOXdpQ0dZRlppWmRPcGZkU1JtVnlYRzFhLXc?oc=5",
+   "via": "Google News",
+   "id": "S88"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Accidente laboral: agricultor brasileño falleció tras quedar bajo una cosechadora",
+   "text": "",
+   "outlet": "La Nación",
+   "date": "2026-09-07",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeGlTTGNlS0FwdHFMVFp0V0RHWWtlWEgzY1FFLW5xOFg2c1huMy1uWFM4VVVaUWJSSTZYVnlQQVU2Y19JcHAtalNXUy1XR3FnZFpEQmp2cXdXR1dLdFZxdnFQeXZNMzRncUpsYkM3Nnltbm1ra19fT3ZxYnZ2UXFSdV90TGNGWUljeGhGMHhyS01WMnY2aUJJMGY5bHdNZVBrcDNZZEZVbmNQbHpXOWhTOXJEWm1tTVRnNTVYSk1DSHVLakU?oc=5",
+   "via": "Google News",
+   "id": "S89"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Tragedia en Córdoba: un hombre de 64 años murió tras quedar atrapado en una cosechadora",
+   "text": "",
+   "outlet": "Infobae",
+   "date": "2026-05-13",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa1FrUGEwX3NJN29tREJSUWZncmlqdVRibVdyRkNvYlkySGpxMDA3eHRGUXdlRHo3ZXIxQTMzU0Vlbzk0Z28zU1Vla2NIRnRIUXplMGZVT2VaSE1zNFFwbjh1c0dReXVSQm5feG85WVV2N2ZzTjg4TnBUWUE1WFkweEpZLVFXTEpZVkpZM3A5Z1BkLUpmVk04bVZ6RDhpOEh1NTkzdjdwd0h1dUItUkN5dWJhMU9iODVpeUpNWldJb2FQZ2w2WVZUWVY3d9IB5gFBVV95cUxOUVBKWHhmOVdkdFY1alFaVDZYNEVzdTVQWmRrbHFzUUZVR3pTVFQ3VmlfT21lY3U2Mm56aHUzSTlMVG1SRTh3ZUdrNnpVXzM4VmM3clJma0o1VXdqNTZVMEVYYXVXSm00VmJLWHpsVjNfVWhCdlROWHJCc3NYOUVzX2YwdDgxOHd3U2V1OV9Bck5fa1Q0Ri1kbF9zWk45RzYzYXJFZWNqYUh0cy1HQU5ucFQyR3Q4LVdLT3ZsdkFnUG0xREFnUjFvUGpSbkM2bkgxaUUxNXNPbXVhY0ktQk9qU3ROQUhvZw?oc=5",
+   "via": "Google News",
+   "id": "S90"
+  }
+ ],
+ "needs": [
+  {
+   "type": "better_exists",
+   "driver": "crop_quality",
+   "crops": [
+    "buğday",
+    "arpa",
+    "mısır",
+    "çeltik",
+    "soya",
+    "ayçiçeği"
+   ],
+   "region": [
+    "TR",
+    "ES",
+    "global"
+   ],
+   "sources": [
+    "S5",
+    "S13",
+    "S55",
+    "S66",
+    "S71",
+    "S73",
+    "S76",
+    "S78",
+    "S79",
+    "S80",
+    "S82",
+    "S83",
+    "S84",
+    "S86"
+   ],
+   "tr": {
+    "title": "Tabla ve Elek Kayıplarının Yüksekliği ve Dinamik Otomasyon Eksikliği",
+    "statement": "Hasat sırasında tabla ve elek kaynaklı dane kayıpları yüksek seyretmekte; fabrika ayarları ve statik mekanizmalar değişen ürün nemi ve yoğunluğuna göre yetersiz kalmaktadır.",
+    "shortfall": "Mısırda ortalama 345,2 kg/hm2 kayıp meydana gelmekte, buğdayda tabla kayıpları toplam hasat kaybının %50'sinden fazlasını oluşturabilmekte ve çeltikte makine yaşına bağlı olarak kayıplar %6,67 ile %9,23 arasında gerçekleşmektedir.",
+    "better_versions": "Özel parametre ayarları (%0,198 daha düşük kayıp sağlayan), piezoelektrik ve PVDF tabanlı elek kayıp sensörleri ile besleme miktarına göre hızı ayarlayan bulanık PID kontrol sistemleri.",
+    "why_not_adopted": "Kayıp sensörlerinin kalibrasyon zorluğu ve gerçek zamanlı dinamik kontrol algoritmalarının sahadaki değişken tarlada karmaşık bulunması.",
+    "requirement": "Biçerdöverin ilerleme hızını, tabla yüksekliğini ve elek parametrelerini dane akışına göre gerçek zamanlı ve kalibrasyon gerektirmeksizin otomatik uyarlayan kapalı döngü kontrol mimarisi."
+   },
+   "en": {
+    "title": "High Header and Sieve Grain Losses and Lack of Dynamic Automation",
+    "statement": "Grain losses at the header and cleaning sieves remain high because standard factory settings and static mechanisms do not adapt to fluctuating crop density and moisture.",
+    "shortfall": "Average losses reach 345.2 kg/hm2 in maize, header losses account for over 50% of wheat harvest losses, and paddy harvest losses range between 6.67% and 9.23% depending on machine age.",
+    "better_versions": "Custom machine adjustments (providing 0.198% lower losses than factory defaults), piezoelectric/PVDF loss monitoring sensors, and fuzzy PID travel-speed feed-rate control systems.",
+    "why_not_adopted": "Complexity in calibrating grain loss sensors interactively and integrating telemetry/sensor data into robust automatic machine adjustments across varying field conditions.",
+    "requirement": "A closed-loop dynamic control architecture that automatically adjusts forward speed, header height, and cleaning sieve settings based on real-time loss sensing without complex manual calibration."
+   },
+   "strength": "strong",
+   "id": "m23-N1"
+  },
+  {
+   "type": "inadequate",
+   "driver": "climate_water",
+   "crops": [
+    "buğday",
+    "arpa"
+   ],
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "sources": [
+    "S4",
+    "S10",
+    "S11",
+    "S28",
+    "S36",
+    "S37",
+    "S38",
+    "S41",
+    "S42",
+    "S56"
+   ],
+   "tr": {
+    "title": "Aşırı Sıcak ve Kuru Koşullarda Yangın Riski ve Hasat Yasakları",
+    "statement": "Yüksek yaz sıcaklıklarında ve kırmızı alarm dönemlerinde biçerdöverlerin sıcak aksamlarının kuru bitki örtüsüyle teması ve devrilmeleri yangın çıkarmakta, idari makamlarca hasat yasakları getirilmektedir.",
+    "shortfall": "Biçerdöver motor çıkışındaki egzoz borusunda sıcaklıkların yükselmesi ve sürtünmeli/dönen aksamların kuru ekin artıklarıyla teması kıvılcım ve yangınlara yol açmakta; bu nedenle Çanakkale, Aragon ve Navarra gibi bölgelerde günlerce hasat durdurulmaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Kritik motor çıkışı ve egzoz gibi sıcak noktalarda bitkisel artık temasını ve kıvılcım çıkışını engelleyen, aşırı kurak ve sıcak alarm koşullarında yangın riskini sıfıra indirecek termal izolasyon ve koruma tasarımı."
+   },
+   "en": {
+    "title": "Fire Risks and Harvesting Prohibitions Under Extreme Heat and Dry Conditions",
+    "statement": "During extreme summer heat and red-alert periods, the contact of hot combine harvester components with dry crop residue or machine rollovers cause wildfires, prompting regulatory harvesting bans.",
+    "shortfall": "High operating temperatures at the engine exhaust outlet and moving friction parts ignite dry residues, leading regional authorities in Çanakkale, Aragon, and Navarra to issue multi-day operational prohibitions.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Thermal shielding and spark prevention designs that prevent dry crop residue from contacting critical hot spots such as engine exhausts, eliminating wildfire ignition during extreme dry and hot alert conditions."
+   },
+   "strength": "strong",
+   "id": "m23-N2"
+  },
+  {
+   "type": "inadequate",
+   "driver": "safety",
+   "crops": [],
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "sources": [
+    "S2",
+    "S6",
+    "S7",
+    "S9",
+    "S14",
+    "S16",
+    "S18",
+    "S19",
+    "S22",
+    "S23",
+    "S24",
+    "S26",
+    "S29",
+    "S30",
+    "S31",
+    "S32",
+    "S33",
+    "S34",
+    "S44",
+    "S87"
+   ],
+   "tr": {
+    "title": "Karayolu İntikalinde Çarpışma ve Devrilme Riski",
+    "statement": "Biçerdöverlerin tarladan tarlaya veya işletmeye intikali sırasında diğer karayolu ve demiryolu taşıtlarıyla ölümcül kazalar yaşanmakta ve engebeli yollarda devrilmeler meydana gelmektedir.",
+    "shortfall": "Mevcut biçerdöver boyutları, manevra ve intikal dinamikleri; tır, tanker, otomobil ve tren hatlarıyla çarpışmaları engelleyememekte, kırsal yol geçişlerinde ve şarampollerde devrilmelere yol açmaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Karayolu intikalinde diğer sürücülerin ve makine operatörünün kör noktalarını bertaraf eden, dar ve eğimli tali yollarda devrilmeyi önleyici şasi/taşıma denge standartlarını sağlayan güvenlik mimarisi."
+   },
+   "en": {
+    "title": "Collision and Rollover Risks During Road Transit",
+    "statement": "Combine harvesters are frequently involved in fatal road and railway collisions with cars, trucks, tankers, and trains during transit, as well as rollovers on uneven rural roads.",
+    "shortfall": "The machine's large dimensions, maneuverability limits, and road transit characteristics fail to prevent catastrophic collisions and roll-over accidents on rural road verges and intersections.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "A road safety and chassis balance configuration that eliminates operator and surrounding vehicle blind spots during transit and prevents overturning on narrow, sloped rural roads."
+   },
+   "strength": "medium",
+   "id": "m23-N3"
+  },
+  {
+   "type": "inadequate",
+   "driver": "safety",
+   "crops": [],
+   "region": [
+    "TR",
+    "ES",
+    "global"
+   ],
+   "sources": [
+    "S3",
+    "S8",
+    "S12",
+    "S15",
+    "S17",
+    "S35",
+    "S39",
+    "S40",
+    "S43",
+    "S89",
+    "S90"
+   ],
+   "tr": {
+    "title": "Çiftçi ve Operatörlerin Mekanik Aksam Altında Kalması, Sıkışması ve Düşmesi",
+    "statement": "Tarla çalışması ve bakım süreçlerinde çiftçi ve operatörlerin biçerdöverin hareketli organlarına kapılması, makine altında ezilmesi veya platformdan düşmesi ağır yaralanma ve can kayıplarına yol açmaktadır.",
+    "shortfall": "Mevcut koruyucu donanımlar ve platformlar; tabla, helezon veya yürüyen aksam çevresindeki insan varlığını algılayıp sistemi acil durduramamakta ve yüksek platformlardan düşmeleri engelleyememektedir.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Bakım ve çalışma anında hareketli veya yürüyen mekanizmaların yakınına insan girdiğinde tahriki anında kesen aktif algılama ve güvenli çalışma platformu bariyerleri."
+   },
+   "en": {
+    "title": "Entanglement, Crushing, and Fall Hazards for Workers and Operators",
+    "statement": "During operation and field maintenance, workers and operators suffer fatal or severe injuries by being drawn into moving harvester components, crushed beneath the machine, or falling from platforms.",
+    "shortfall": "Current physical shielding and platform layouts fail to detect human proximity around dangerous moving parts, intake mechanisms, or tracks/wheels to trigger emergency shutdown, and do not adequately protect against platform falls.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Active proximity-sensing emergency interlocks that immediately disengage moving components when a person is detected in danger zones, coupled with fall-safe working platforms."
+   },
+   "strength": "medium",
+   "id": "m23-N4"
+  },
+  {
+   "type": "inadequate",
+   "driver": "soil",
+   "crops": [
+    "soya",
+    "mısır"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S54",
+    "S74",
+    "S81"
+   ],
+   "tr": {
+    "title": "Ağır Dingil Yükü ve Tane Deposu Doluluğunun Derin Toprak Sıkışması Yaratması",
+    "statement": "Biçerdöverlerin yüksek aks ağırlığı ve hasat ilerledikçe dolan dane deposu yükü, toprak yüzeyinde ve alt tabakalarda yüksek penetrasyon direncine yol açmaktadır.",
+    "shortfall": "Tekerlek/zemin temas alanı basıncı ve dane deposunun dolmasıyla artan dikey yük, tekerlek izlerinde 0-60 cm derinlik aralığında penetrasyon direncini ve toprak sıkışmasını artırmaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Depo doluluğu ve değişken arazi eğiminde zemin temas basıncını dağıtarak 0-60 cm profilindeki penetrasyon direnci artışını ve toprak sıkışmasını asgariye indiren yürüyüş ve yük dağıtım tasarımı."
+   },
+   "en": {
+    "title": "Deep Soil Compaction from Heavy Axle Loads and Grain Tank Filling",
+    "statement": "High axle weight and the increasing load of the grain tank during harvesting exert excessive contact pressure, causing severe soil compaction in surface and subsoil layers.",
+    "shortfall": "High vertical wheel loads as the grain tank fills significantly increase penetration resistance and rut compaction across the 0-60 cm soil depth profile.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Running gear and dynamic weight-distribution engineering that limits wheel-ground contact pressure as grain tank load peaks, minimizing soil penetration resistance increases across 0-60 cm depth."
+   },
+   "strength": "medium",
+   "id": "m23-N5"
+  }
+ ],
+ "rejected": [],
+ "born_for": {
+  "tr": "",
+  "en": ""
+ },
+ "not_found": {
+  "tr": "Paketteki kaynaklarda biçerdöverin ilk icadına (born_for) dair bilgi ve elektrikli/hibrit tahrik veya küçük/eğimli parsellere özgü biçerdöver şasi tasarımları hakkında teknik veri bulunmamaktadır.",
+  "en": "The source package lacks historical data on the combine harvester's original purpose (born_for) and technical data regarding electric/hybrid powertrains or specialized combine chassis designs for small and steep parcels."
+ },
+ "counts": {
+  "news": 49,
+  "paper": 41
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "linked": [
+  {
+   "id": "c33-P6",
+   "crop": "c33",
+   "crop_tr": "Buğday",
+   "crop_en": "Wheat",
+   "strength": "weak",
+   "machine": true,
+   "tr": "Biçerdöverle buğday hasadında sınır değerleri aşan dane kayıpları",
+   "en": "Grain losses exceeding permissible thresholds during combine harvester wheat operations"
+  },
+  {
+   "id": "c36-P5",
+   "crop": "c36",
+   "crop_tr": "Çeltik",
+   "crop_en": "Rice",
+   "strength": "medium",
+   "machine": true,
+   "tr": "Biçerdöverle Hasatta Ayar ve Donanım Yetersizliğine Bağlı Dane Kayıpları",
+   "en": "Grain Losses During Combine Harvesting Due to Improper Settings and Machinery"
+  },
+  {
+   "id": "c37-P5",
+   "crop": "c37",
+   "crop_tr": "Pamuk",
+   "crop_en": "Cotton",
+   "strength": "weak",
+   "machine": true,
+   "tr": "Eski model pamuk toplama makineleri ve operatör yetersizliğinden kaynaklanan yüksek hasat kayıpları",
+   "en": "High harvest losses caused by aged cotton pickers and operator inefficiency"
+  },
+  {
+   "id": "c40-P5",
+   "crop": "c40",
+   "crop_tr": "Nohut",
+   "crop_en": "Chickpea",
+   "strength": "medium",
+   "machine": true,
+   "tr": "Biçerdöver dolap ve tabla tasarım yetersizliğinden kaynaklanan mekanik hasat dökülme kayıpları",
+   "en": "Mechanical harvest shattering losses caused by inadequate harvester reel and header design"
+  },
+  {
+   "id": "c41-P3",
+   "crop": "c41",
+   "crop_tr": "Mercimek",
+   "crop_en": "Lentil",
+   "strength": "medium",
+   "machine": true,
+   "tr": "Hasat-harman mekanizasyonunda yüksek dane dökülme ve kayıp oranları",
+   "en": "High grain shattering and loss rates during mechanical harvesting and threshing"
+  }
+ ]
+}

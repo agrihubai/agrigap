@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T12:25:38+00:00",
+ "generated": "2026-12-19T14:49:10+00:00",
  "groups": {
   "tillage": {
    "tr": "Toprak işleme",
@@ -130,12 +130,12 @@
    "group": "harvest",
    "tr": "biçerdöver",
    "en": "combine harvester",
-   "date": "",
-   "status": "queued",
-   "needs": 0,
+   "date": "2026-12-19",
+   "status": "ok",
+   "needs": 5,
    "types": {
-    "inadequate": 0,
-    "better_exists": 0,
+    "inadequate": 4,
+    "better_exists": 1,
     "new_need": 0
    },
    "linked": 5
@@ -145,12 +145,12 @@
    "group": "spraying",
    "tr": "sırt pülverizatörü",
    "en": "knapsack sprayer",
-   "date": "",
-   "status": "queued",
-   "needs": 0,
+   "date": "2026-12-19",
+   "status": "ok",
+   "needs": 5,
    "types": {
-    "inadequate": 0,
-    "better_exists": 0,
+    "inadequate": 3,
+    "better_exists": 2,
     "new_need": 0
    },
    "linked": 1
@@ -160,8 +160,8 @@
    "group": "greenhouse_post",
    "tr": "sera arabası",
    "en": "greenhouse trolley",
-   "date": "",
-   "status": "queued",
+   "date": "2026-12-19",
+   "status": "too_few_sources",
    "needs": 0,
    "types": {
     "inadequate": 0,

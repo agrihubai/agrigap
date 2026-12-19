@@ -1,9 +1,9 @@
 {
- "started": "2026-12-18T12:17:39+00:00",
+ "started": "2026-12-19T14:39:05+00:00",
  "machines": [
-  "m11",
-  "m31",
-  "m01"
+  "m23",
+  "m17",
+  "m36"
  ],
  "models": [
   "gemini-3.8-flash",
@@ -13,63 +13,74 @@
   "gemini-2.5-flash"
  ],
  "results": {
-  "m11": {
-   "status": "ok",
-   "sources": 66,
-   "needs": 6,
-   "rejected": 0,
-   "log": [
-    "google_news/tr: 0",
-    "google_news/es: 9",
-    "google_news/en: 29",
-    "google_news 4s",
-    "gdelt: HTTPError",
-    "gdelt 12s",
-    "openalex/tr: 1",
-    "openalex/es: 2",
-    "openalex/en: 25",
-    "openalex 2s",
-    "gemini 135s"
-   ]
-  },
-  "m31": {
-   "status": "ok",
-   "sources": 48,
-   "needs": 6,
-   "rejected": 0,
-   "log": [
-    "google_news/tr: 2",
-    "google_news/es: 0",
-    "google_news/en: 19",
-    "google_news 4s",
-    "gdelt: HTTPError",
-    "gdelt 15s",
-    "openalex/tr: 1",
-    "openalex/es: 2",
-    "openalex/en: 25",
-    "openalex 2s",
-    "gemini 52s"
-   ]
-  },
-  "m01": {
+  "m23": {
    "status": "ok",
    "sources": 90,
-   "needs": 6,
+   "needs": 5,
    "rejected": 0,
    "log": [
-    "google_news/tr: 10",
+    "google_news/tr: 30",
     "google_news/es: 30",
-    "google_news/en: 22",
-    "google_news 5s",
-    "gdelt: HTTPError",
-    "gdelt 11s",
-    "openalex/tr: 7",
+    "google_news/en: 26",
+    "google_news 4s",
+    "gdelt/turkey: HTTP 429",
+    "gdelt/turkey: HTTP 429",
+    "gdelt/spain: HTTP 429",
+    "gdelt/spain: {}",
+    "gdelt: 0",
+    "gdelt 85s",
+    "openalex/tr: 6",
     "openalex/es: 10",
     "openalex/en: 25",
     "openalex 2s",
-    "gemini 175s"
+    "gemini 109s"
+   ]
+  },
+  "m17": {
+   "status": "ok",
+   "sources": 42,
+   "needs": 5,
+   "rejected": 0,
+   "log": [
+    "google_news/tr: 0",
+    "google_news/es: 2",
+    "google_news/en: 16",
+    "google_news 4s",
+    "gdelt/turkey: HTTP 429",
+    "gdelt/turkey: {}",
+    "gdelt/spain: HTTP 429",
+    "gdelt/spain: HTTP 429",
+    "gdelt: 0",
+    "gdelt 84s",
+    "openalex/tr: 0",
+    "openalex/es: 0",
+    "openalex/en: 25",
+    "openalex 2s",
+    "gemini 163s"
+   ]
+  },
+  "m36": {
+   "status": "too_few_sources",
+   "sources": 1,
+   "needs": 0,
+   "rejected": 0,
+   "log": [
+    "google_news/tr: 0",
+    "google_news/es: 0",
+    "google_news/en: 1",
+    "google_news 4s",
+    "gdelt/turkey: HTTP 429",
+    "gdelt/turkey: HTTP 429",
+    "gdelt/spain: HTTP 429",
+    "gdelt/spain: HTTP 429",
+    "gdelt: 0",
+    "gdelt 84s",
+    "openalex/tr: 0",
+    "openalex/es: 0",
+    "openalex/en: 0",
+    "openalex 2s"
    ]
   }
  },
- "finished": "2026-12-18T12:25:38+00:00"
+ "finished": "2026-12-19T14:49:09+00:00"
 }

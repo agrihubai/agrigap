@@ -1,0 +1,1390 @@
+{
+ "crop": "c06",
+ "tr": "Kavun",
+ "en": "Melon",
+ "date": "2026-12-21",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yozgatlı kavun üreticisi: \"Market bizden 10 liraya alıyor, 30 liraya satıyor, bizden fazla kazanıyor\"",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-09-02",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUThwWDFOMUVXVWs3VTNyNnVQWTc2NTFqYzJ5b1pmTzFGYmNOS3o3MlI2UVcxRlA4dzVwQmFSMFFIbUs3T1dtZkQ4UGF0ZVlJelk4VmdZbUoxTlVlX25zMGVRQjZDS21OVnhhTHRzN2JjOUE1RlFDTVBzelNzMDBaVVc4bmJnVklySFVMOS1DVXU5VzA4WTFIV2ttdUNDWks5TjhEX291M1VFaEZFR3pFSDhpc3ZuVDhtT3lsc2hBRGJ6dlZKQXRickd1aDcyUQ?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mazot, gübre, tohum… Diyarbakır’da kavun hasadı: \"Kâr edeceğimize zarar ediyoruz\"",
+   "text": "",
+   "outlet": "Medyascope",
+   "date": "2026-08-21",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX3BGM29pUDFtQWtwdXlZZVNyZ1JCNFBmclEyRGozOFczRE5ZWlhxSXZEUVoxUkZXNGkwSVZMRU1VdVlsT1BlcThSRjRwd1VXdGNsOGlSdXJ5VGFZMXp6ajdUTXVXZUhKalgxNm5BYy00cEpLRy1XbUpQY2JIRXBRbWhoMXQxQnFuek9qamJZT3IyTWR5MUlxSXF5STYzbnRXclJNWEwtMURCcnVn?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Malatya’da kavun bereketi! 3 ay hasat sürecek!",
+   "text": "",
+   "outlet": "Haber 7",
+   "date": "2026-08-24",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb2xESXBxZDUtdklNdnBzYm5mMzBuZnBNWVd0UjBmeXRvb25rNkQ3eXdWVjV2WGw5QzZxWmNjZFVuWXVLZEFxRV9VektBQXpzZVpZRXd1QzlFSVkxMENTRUFwUHRRRUFXSDhuUVl5dW5pOTVwWGpxbXJpNTlzcUFCbGhZYThOSVVIYzgxNHNIMlNqa2ZxVmt4LTlJYnNnT2RjbDJjcTVB0gGaAUFVX3lxTFBDa0F0T1V5a1VfbnFuN2pUOWRRQ19TSXBTM0VDTEZiSVU0d3V6clIzaTQyTHlFSElEdkdfaUlveUJVVWp6M0kxaXpxdm53dWdFTXJUa3hDQ05FNVgxTjVCVnU3QTItUnpFanRlT29xOF9RMU51emZkaFRrcDdGQkJ3NEhxVjZGM3d2RFRNN1J4dFJ0ZUVtcVl4bVE?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ankara’da ata tohumundan üretiliyor! Tonlarca rekolte beklentili hasat başladı",
+   "text": "",
+   "outlet": "KARAR",
+   "date": "2026-09-12",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQVh3czRERHhIRVdIUzMwWHhpMWhleWpxdUswcFN5b1ZweURoVHc2d21pWnZCclhBQ3VZMWU1NWJVWFhpX0NkaW5DV0pyNW1KUUhYbHRHbFhLT2FpWDBjQUE0aXRVYVZ2YWlFQXBWWmNVamZrRnpoUGl6aE8tX01PV3ZQeEZRcU5rc0RfQl9QeHRyd2lhNkNPVENTc0pBSy1neUd4N1hmN2FWOWk0aW10TXEtczg?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ağrı'da hasat başladı. Tonlarca verim bekleniyor",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-09-03",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0l5RHd4R2E1Uzh5bkRHa1BGYl9BYkhzWjczOTFibjNvanBsT0NtT2tPekRQcnEzN29jMTh3VkZwZnZ2OEFKUVVkNVYtbDBiTlZxWXdONGUwYzBXc19OX051dG0zOTZKd2FSdXUwRlB6OHBsaS1zZXRWRVFNNUxWd19BdnBFRVdINi1XZjNpRHlDelhZN1lsOS03ajZaeHVK?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Elazığ Kavununda Hasat Bereketi",
+   "text": "",
+   "outlet": "Kanal23",
+   "date": "2026-08-19",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tdHNja1ItOWhxWi1xcVJzcGtSaWhYeTJrSHE0Yi0teUFrLUk1WENaaHNidzFfQi1rTnp0V29IdTlVRzI4M01PbmRwR1gyM1BQRnBGNjJXYW82RzZaRml2bXBOWl9IbGhSeUJhUWJ5V1A2a0ZDMkRwWUxPUHBHQQ?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bafra Ovası'nda kavun-karpuz bereketi: Baldan tatlı hasat",
+   "text": "",
+   "outlet": "Samsun Haber",
+   "date": "2026-08-06",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ1ExMTZGZmJBSE9ya1ZiV2FDWGVnQTBXQTUtMm41NDVkQkFwNXBzbmhFLXVZSy1mNzF3Mkl4bUpPMUE4dklDaE9TcDVSZERJUGh4N1pUWDhSb2dBWk44R0ROS1NZUk9MMXNxYXhOUlpmVG1QQjFsbUlFdTBSYXBRUmpCcFBaNlQzbkxZ?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İpsala’da ‘Sultanköy kavunu’nda hasat başladı",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-09-03",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZU1xN2dYMm5CVENtTktlY0JySm10elJRMzcwcEQxZGd3Q2pJM2tEZXZSWmhGN25lMGxRUmlPR3pyV000T0phR1R1VkdVMGpjOGRhbWZmSDVWMmNZY05VTGJMQ0RjbWF5bDFqRG1mcHNzNllPVlFBaFA4emczaHBzZ21maVBFM0phTklyenRIWmIyMWRMRkUxaWVIQnJnY0dOM3RDeg?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yozgatlı üretici tepkili: Kavun tarlada 10 lira, markette 30",
+   "text": "",
+   "outlet": "Evrensel",
+   "date": "2026-09-01",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOay1JOGhXVDRrRXRrRTREZkxTdmxPMzF5aVRUemE2YlYyVjBFby1JWG5MOXI0UDZCejBHcDV3MHgtMVZPTUd5U295UF8tZTJCQzBubXh1eUc4STUyOVhibGJuQ01kejc1VEhLcnowbnJ2NXF2MFg5VldiU05tSkVQWWFVZGx2RGZYZ0hZNEdHRWJCV1J1cEFXWW5ldzlaZw?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mühürlü İpsala Kavunu’nda hasat başladı",
+   "text": "",
+   "outlet": "Manisa Denge",
+   "date": "2026-09-11",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Tb0VSVWsycXhWek5iTng0eVNndFBRczdEZXJPZ1I2bnJacGtzdGJ0UERSekZFOWd0dFlZcGJoOU04eGtqWXFBN3hRcGF3bmdYb184QjdoQ2lNZjZidjB4bUUzbTBIalhseGhjNVpId0UwXzJDZXQzZ01mN0pjOVU?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bafra Ovası'nda baldan tatlı hasat: Kavun-karpuz bereketi",
+   "text": "",
+   "outlet": "kizilirmakgazetesi.com",
+   "date": "2026-08-06",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLU5zQmlfa1BXZDNHbTVsckg2enZmRWtGU3JIODVnNFF6ZmRXNV9TUloxeWFtUmZsNVpMMy1jbjRGUVJEWjl1dzd2T1NsQjdjV3Bzc0pYcVdLYUMxUXdScHJmekIyeHJLMmxSQ1dwTHZjRlczVGJLQ19FWUxRaU80LVgwUDllbjVMNjFpbS1UNFRTZjhEb1NIekJUQkI?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Toprak, tıpkı yeni kavun mevsimi gibi yeşil.",
+   "text": "",
+   "outlet": "Vietnam.vn",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTdWN1bXI3cmhWVUpJcW9xQ2hTSmh4QUJxUlFQTWxCS1Vqd3ZqSnB0SWQ5cDBiVzZsSDNoa0doT0JNQVgyQkJ4eWF4MWpQOGw3RkpoaTRCQWVDS3pEWTBB?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "3 kuşaktır Ankaralılara özel yetişiyor: Sadece bilenler alıyor... - Son Dakika Yaşam Haberleri",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-09-12",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTBRd1g4WXZPSFFXYU1IaFRpNU8xV0JScWRqYnZTS2ZadjdxbWtCdHlROE5xcG1sdUlYTzVjU19sQnVKcXJDajV6Z0Fwc1R3MHFDVDJkWXQzeEJ1cUJyVWp5aWVtbUdUa084RThXa1VSaVU1aW15ejV3b05iZUxYTzhxa2V6ZHdWV1hoV3JRNU41eEVWOVd2YnYyTS1RVFZLcFQ1RTZURXAyM1ZXblVmRXBn?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Balıkesir’de Hasat Başladı: Ata Tohumundan Yetişen Beyaz Kavun Tarladan Sofraya İniyor",
+   "text": "",
+   "outlet": "Balıkesir Haberci Gazetesi",
+   "date": "2026-08-18",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbC1Ca2xET3FMQUdScEt2WDhOdWhMNG9BeEF1bldHRHNIaGRxTFlYWWdKa2dTblo5Z2ZQSmVyMzVYZ29YX1ROWVpBUEh6M2k4d0tSVm5yY3ZUQlhUQmVScFBhVVhfZ21XUW5KOGtvdU16YkpYZVVQbTZjSm5VU3E5NVh3Ri1JNUlEa1pVWDYtMFhYTTBGN1pFWk1VY3JjejZXVXNRV3dXbVpLMEZDQ2o1RnBlV2VEQk5uSTVZVExnUFNmZEQtUGZB?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hatay’da kavun hasadı | Türkiye Ekonomisi Haberleri",
+   "text": "",
+   "outlet": "Yeni Şafak",
+   "date": "2026-09-16",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GalpIbzhFR1ZRZkMxUFNLUzM2eVFJMWZKc1JaSlFqNDQzTm51QllsdVhFbzVmdXFSOHNEWHJkaXVMNE1Ec2l2LXFBLXhKeVVtdm9LQVU0cGFTQldoeHhBcVVsT1JUNHZ5UWY5MmJ6NXFzSThUdDhSYw?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarladan zincir marketlere gidiyor. Hasat 3 ay sürüyor, kilo fiyatı 15 TL",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-08-24",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYTd2VjlxTzRoSnF3RDRpMkRIRzg5WTkwVy1YbHdHNll0ZnNZd3drQXhQQTZoc09KTmZRcTlGeUJiU0hxWXpRaGFSRDJBa08tdnpZMVBGU2x0cXRWUXMyMTYtUF9GNk1saDhVaVkxbUs4MlQ5cmhnMW4zY01IR0RacUduZUxsUlRLbzlXQ1hveEkxLTBDTkZuckxKNVZHa3lkZGh6Z2x0QlY4bGRoYTRhZWlDVTU5MjRrUnh5eE5vSzliUQ?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kavun hasadı geçen seneyi geride bıraktı: Rekolte de kalite de yükseldi",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-08-20",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdkVGaUE4cFE2YlRwU2EyWTM0OEtoN3QzNUtjRjRKVy1fTEE2OElMVm1yRHQtVVgtVlE2UEpmZmFYTkhQQ0paZThzS3BkdDBUSG5HUU4wMDI5MkVUNlJTT0ctdjlhcUJmMjJyTTBncnpjTXYxR3V5N0NMT3A5WV9jV2hFaE9GbU5TQW5hUlVHRGh0MXEtZVBwa1F0ZzAtZlBENkRHenRscmh3anppa214TWpCaWg?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hatay’da Kavun Hasadı: Tarlada 10 TL",
+   "text": "",
+   "outlet": "Hatay Gazetesi",
+   "date": "2026-09-16",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS2I3WHFQZmRqby1Wbk9iOUxRRVEtcGgxUHNvX1M3cGU4ZTZPWVlHN2Vzb1R4dEpMT2F1YzAzenU4NWJtcXNPck9Ed3BXUi1WWTlodDNRRWdpWVp6UkU4MmlUd3lhSEJYQ2RNMmxJaDBCaHU4cm9PVElWR1hPVWhCOQ?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Dışı karpuz yeşili, içi kavun sarısı! Adana'da sarı karpuz hasat için gün sayıyor",
+   "text": "",
+   "outlet": "KARAR",
+   "date": "2026-06-27",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbnBobG5HYUtCZzhUelo1dTFiaXl0aXpNenZ3cGxXMWJCNUlvMHFZeVdWVXY2SjZCMVgzZ3Vmd2dVVDRhQWk4Tng1ZGFFS1UxZGUtVHVlbkstbFpYcDdOU25PVEptLXA4RVEzWE1iY1VhQi1vaVFhMGpSY1ZMajR1UEJlSU5pMWg4MHlMTHhTT3R3VVR6NlhNcllCVVloYlp5Vm03YmZyd3lhSUcwM3haOE5VeTd2dFE?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yıllar sonra tavan arasında bulup yeniden ürettiler: Tadını bilen hasat başlar başlamaz köye akın ediyor",
+   "text": "",
+   "outlet": "Yeni Şafak",
+   "date": "2026-08-07",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObGlnQWlhX2NwSklBc3RhbmxWQmhTZS1EWFJ0dWxDemZwT3FoZ2EzOThRbHhzd213SEVxZ0J0U283N1hHRXMtYjZaSkg1RFBpYTRjM1lKWS1jSW9QY3I0Q190aEprOHdmemw1dW5xbmFISjNmSG00azN1Wm8zLTZkeVJ0ZE5PZjBLa2JQZlc1bHN2YWxudTdlWEVnRFBMMy1VQWxzZ1ZHckFud2tWVDNpVHREQlFILXhxQ1FRSG1sWm9vTjZEbUJqeUNVcFgwWFgwRVVuRXZaMmZRSVYyLUFwUTFMTFhOQQ?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bafra Ovası'nda kavun ve karpuz bereketi",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-08-06",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaElncXJjRXMtT1NXRmw5WG9zS2NfN2kzQ0ljNm1uSWtUX0hpWC1rN0JvQURZdmsyVDVrN1pCbnhBNWdnY09jNDBwWm1IOUVoNHpuNThCbDZZR2ZWamVvcEE4Q0ZicnBqQ0NveEdybXFYWENmMlZDcWVyYUotR2k4Z1NZSjhyeFpsSXgw?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bölge halkına gelir kaynağı oluyor. Temmuz başında hasat başlayacak",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-04-30",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZDdqM01KZ29jckJ1V0lYOVM2Slo5VFF4Z05JcHhNeGljM3Y2UURmRkkzVDhkTVNjZEtrN1lIUmJjVENsYjFwZE5HX2FUeG9lSml0LTZNVmJPSlRXek8wOGZ6V280aDFtanQ5OVNtZXJqY3ZEQmREX2tWbFM0WTNFVGQ2WVdoeVVJRFl2OGJLaWJKQ09pQUkzTk03UXRqUlZpZ0dHTjBwTUdtRmFYYkRsQ2toWFQ0UTRXZFI0?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bor’da domates ve kavun hasadı başladı",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-09-09",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLVhleHJKaVFoQV85bllIcmZOb0FabUNjSmxiT0xfRmcwYlZ1RkExWHAzT3FYZkJpSTdhNTV2VXJwd2pzbGk4VUVFZ3hnNmFXWG5FdkpKcHYxeHhfeGV0cV9FZ1p3VFYtRDVzMWQtMTN6SmxjZnZTNFJjbHJNVDlRV0NiSWpCbDNRLUJocHoyVU5aT29STVBpag?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Pazarda kilosu 15 TL'den satışa çıktı: Malatya’nın Çukurovası’nda rekor hasat başladı!",
+   "text": "",
+   "outlet": "Posta",
+   "date": "2026-08-24",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzBzV3ZGbU9kYUY4THBwVVdYcUc0TDN3bnd2cXRldGRpZS12UHdlWDNaRUJONEFpQmRLdWprajB1ZE02U0Q4cmc1UXNXcnFKSkhZTnZzbmF4d1BULWZ3VVZKd24yaHFtMGMtNG45OUR2Y1plTDFPYmF4dFpWYTE1OVRiNTdLSWxsdG5UREV2NWRmU0V3SkJuQ05BVW11eUQtanQ0Q3pPSzdtR2FINm12UXgtb1NFcmpQWV9ocU1B?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ata tohumu susuz yetişti: Bandırma'nın beyaz kavununda hasat heyecanı!",
+   "text": "",
+   "outlet": "Gazete Vatan",
+   "date": "2026-08-18",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHpKcGFJaHYxMl9GYWxiMEFWTkpYcDdVZDRlcWY3LUtFVzlRSC1vUVJ1S19iZWlabUxkeHhJblJsRTZESHM1SUpHNk1lUnZhc0t3WjlJbW1ZQU43MTJRRGdtVGM4S2VaWkpjblFxQXZ3U3FVb1NaVXNfd3NQbmtReXhMQ0w1bGhaenFlNjNwem1neFFoSlRqOGc2T0dlWUlvakZyQVJidEI0NUNzcDFz?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kırıkkale’de 120 tonluk hasat başladı! Yağışlar 35 dönümde berekete döndü",
+   "text": "",
+   "outlet": "KARAR",
+   "date": "2026-08-24",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTnc5bmhiU3VBOUozX2VvQmoyTzgzMUJjX25VWDZxMmptbV9EYmNwcElDdnVvTHowWVdWbElUdDE0OGRkZU5XOE9tZDdDdUw3bHZESkRBZ3Z6MGlqb1BCRFdOdmduX2ZZMXRYQ09HdGZ6Rm9oMUM0SVJZZWQ0VjBUMnVBR19wOTRpektiTWo5T2tpa3VjT1M1bU1vZzBjcVdVOUhiQkZndFVNZTFSLVBsMUp0bFd1a2xl?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İzmir'de ata tohumuyla kavun hasadı sürüyor",
+   "text": "",
+   "outlet": "A Haber",
+   "date": "2026-08-12",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXAtdk96bmJCSXo0N3Q5aUY5ampiLU1JTTVIczZvTGs2YjBWVGszTmc3SlNQb1FMQV9zeDdfTUYwZzQxX1pVVTJ2ZjlWZngzTmxieTc2MW9XdVFyb1ZLOHY1R0RjRUJ2QnJDdm9ic1lNUk1yaUtSRUh2TVFKdFdmaFRyUXNkQXAyanBkS3FtNlFwSzdCTEVZbWppcjRxdW0xdnZaMjROTVZmUUxiZXc?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çankırı Kızılırmak'ta Kavun Bereketi Yüz Güldürüyor",
+   "text": "",
+   "outlet": "Çankırı Haber ❤️ 18",
+   "date": "2026-08-24",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPREhWaXMzaWtlM1BicGMwTFZZMnJpbmpMXzB2cjRWNnY2N2xjWlhnSEpLZzctdmluMG01Y0NpMXVSdzZOQjdac2NGYUZ2N19CNE5yY2JiWjhNZ1k5cDZHdUNaeHlGRTl2dXVnUFNkdWVNZ0pjN3ZsX0NiVnhpUU1PR3lSYl9UbEdRX0E?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "BOR’DA DOMATES VE KAVUN TARLALARINDA HASAT ZAMANI",
+   "text": "",
+   "outlet": "hamlegazetesi.com",
+   "date": "2026-09-09",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMnlEd1QyWjJ6QjVBRnlJOURKXzM3ZWR3WWZQWmFEbXJfREZZY0l5YkNUajFmcnYzYldkWC03TmQwUEczNTVOeDEyOUpJT0o2cXpnZm4zcVlEeFliTHQyYUladGhYSWJUNVMtVDQ3V1M2QXF6OXpaUG8wXy05LUZSMTI2UExvdHNhaHJqeENKeXdEZnhW0gGaAUFVX3lxTE83T25tZUxDelBxcGEyQ2ZycjFuZUhwSTF5ZU9jd1JOTDhfU2J4VTg1NExvOFRvZFpEa2FqMXNLeXpVQ1UwVTNVcElrZmtzbGZTNVBpd0lzeDlFS1M1RGE1a1lLQTVya1hwbnN0Zm16aWVwNzZNV3VTNEFsY0Q2cnU5ai1jNlFoRlp3cVRQQ09UVHlLeW9pTzYwb1E?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La campaña de melón y sandía en Castilla-La Mancha termina con precios que no cubren los costes de producción",
+   "text": "",
+   "outlet": "Asaja Ciudad Real",
+   "date": "2026-09-30",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaDN1N2tWU0MyYmQ5YVJnWVJacDdVRTlueWczT3NvWUhsUGFWWWVocUdySFFBbWNBUjhoYk9ndkg1NkN4QWRLQTRtVjh1R1Vkbk5RSWZReWdLV1ZYWlY3cDA0SXM2VzQ1Zm44TXo5aVM1UlBTU2E5VFhKcjgzV1pMajc3RFQzbkx0WVo5a2Ywb3lFWGc0Q290dE83bk03dWRZV2lmR3d1V29FeTlQVXVXcUpPX2xzd2ZPTjItTE8yVkI5d2g0RTRNcFJmTXc4WFQzZE5QQ09qR3NWeUE?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los agricultores alertan del precio del melón y la sandía: \"Llevamos todo el verano por debajo del coste de producción\"",
+   "text": "",
+   "outlet": "Antena 3 Noticias",
+   "date": "2026-09-07",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUy1GNDBNNTZSaUpPeHpJamNadnJucEkwT1dUR29DTDEwWlgxdzZHbDFJMG5OYWJLODdOdF9fc1h0MElibnRMeW9yemlRQ1MwSGg4NUJfYlVvUHRfak5pUXlnRWlpSVY3VkR2bkFwNHBZbllFTHJrLUZabC1rbG8tdXNOWmtEeGp6MktBdUZraTIyQWpkUDhnY3E2alpHQnM4QW5IYmpVdHdMVU0yNjMxM1QyRVNZUVJnOHlkdWhvT2dsSDdkRlFCWS1sb3I4OFRaUjNONy1HeXBPMzFfU1h2dThrWTFZRFBRbHhVbzE4dTVWTkVBMUxiVNIB-AFBVV95cUxNOWlMbWF1TVF0dS1iRXlEQlBZTXJBX0NZS1dSYkU3dHFOdXN6TUwzZzN6S2FiX1BXa2RlY1hNcF9LVFVnaWlDY1l3ZkFZNXRKZVgxT2ZiYVU3cGc5alJ4cVRWT1VKV0FCUVJ4d3BISjdBTURSd00zeUZ5WXFycTNib1lEZUJPdVVOVnRuOTk1OWtBdEs3R3FLbjlId0ZWZU5UMkZfWGh2TjZjRzMxeUR2cmlxdDIzdHc1TU5SM2x2bnFQVFNoa01wbFZnQnVnNjgzV2lRWTQ2VWZwZ0dlOTFpWEc3NHRQMWdiSGREYmNYMHYyQ0R0RzlrMQ?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Castilla La Mancha: Las últimas cotizaciones del melón y la sandía se sitúan por debajo de los costes de producción",
+   "text": "",
+   "outlet": "agropopular.com",
+   "date": "2026-10-01",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoQUdIQ1JvNHI4bEtEc0pfVUk0LU84VGJ5THB4cnZMNVBCOTdNZW9zU2V6ckJhMVZJbUJFdWZWZk5FVGh4UG1TdE5aYjZJVHF0c3FVZ1JnenRxak51OHpv?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La campaña de melón y sandía comienza en Córdoba con mejor cosecha e inestabilidad en los precios",
+   "text": "",
+   "outlet": "ABC",
+   "date": "2026-06-22",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSUk5UmdCbXhjckJQSmpSU0l3dS1Sa3IwVDl2VnF6SDhFTzgyUHRPQnRQNnNfeGJmbzNsU2p2eGY2WkdUcG5MQ3JRZkxqNWloVk5mcGtiNVFwSWowSVE5SDdOSGhsLUlYdVNROHhUNFZUcFlYb05CdTBZeXA5ZTJITDNLWGo5NDVlSEREVzk4YnBtbTdUU09Cd0U5TVZFZUNHV0VxT0t2S3BkckdJN3ZfZy1xRDJ0Wk51TWg40gHAAUFVX3lxTE5yNF84U3haU1p4UFdnWTlJb1VIeEFmQmQtVWt3MktZRHg1ZEt2dk5BYjJyTWhMRnlHZ1BPcHNWakpCYlF0bGV4WjRHTGRVQVFWa25sLW1vNHNoLVVmRFlzdGt5M1ljbkNPOGhwRnVDZXZGaGZhUVBxVno2V1FMRlpkWEJCUTlzQU04LXJJRU43MVA0dEJJVlBGOV9oejZMM0xGcXl6SjR3MnBTVmp1cHZEb1MyMUlpLVhWNmh2YmZpeA?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El cultivo de melón en invernadero, una vía hacia medios de vida sostenibles para los agricultores de Ha Tinh",
+   "text": "",
+   "outlet": "VOV5.VN",
+   "date": "2026-08-13",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTmZ0bVRORTZGZk9VN2dIZzVXQmxfU2NJNk9mRk50eUNSSklpa1NUZFpMa0gzemt2LVBEd1dDT25oXzlQYWpvT0pidGJGVFVYdXF5amRRX0xmVE00bllYem5CRFk3Zl9uTTVNcHVLb2RBVmowenN0bUpfVUF6Wm5Gd0dxOGVPSm5JREc4dER4Y1JKOUtiaW9aekJoRWNCaFRBUmFxSjhrZXNsTU9YR2dPa243QXZkek5FR3N3cWdEcDZPMU9rOW5kTmJBNXhwV2FJdWx1Yl8zRDQ2R3Z3RHRuWXh2RXd4MWZleDNTU1JfQ1g?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"Si el melón o la sandía cuestan menos de 80 céntimos el kilo, los agricultores perdemos dinero. Tenemos que sumar los 25 céntimos de criarlo, otros 30 de almacén y el porcentaje de las grandes superficies\"",
+   "text": "",
+   "outlet": "COPE",
+   "date": "2026-07-31",
+   "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPUWJqbWlaWEM1SFEtamlWX0hZdWoyMEZIZk1wY0RHdXRsTnVoVGNtRUFpdEtCbGxya1hDYmRfbWxxN3NBbEdxeXVNeTZUSm5TWHowMzNjUXVSU1VEdFdOcVBoVC1yLWgxdXJLQ2lKRUM5LXlKTnpJUlF3TkxRZE5OWmNaQ19TbndWYkZPMUpTSEtXX1JMZkQwZy1wcFVsd2NxOEdCcURiNkt0QThBVHZFeHJSTkMtQW9qU3JYdGloYllDcTZWYXZkZmI1U29Tam40d1JYU1lURHBFWkVwRHNNQWJKeXdfNmphTVNSZDAtV003bk16czNmTWdQZjFWZXA3NUpRVGhRTWxSdGZ1Vl9uODgtZTJGczllS2htbUZrdHJXWDhMV21WUmFYZjhCNlJaalVNQ2tCdTR2d3h1WUxBemRNVFpocnd1OUFwNzhDVU13eDktc0pWdDVRQ2ZVT2pkTnNRX1pMSEpsWmdEUnfSAfMCQVVfeXFMTkxxc1NOYUg3aUVwRGhmcjJtVWhQTElaTElkbUNtbEpfX3Q4ME02RmZoS2FlNl85YTVWNkh5Nk9EbkxLZnZld25tLWdmbVhSMUFFZThULVh0WWs5VDRzQW5BazNqUE9Hd1E0bkl4a0RVZFVodWpPc3lXcVlhbXdCVlQtYzJtcktQNzJBellPQW1JRTQtZGZ3aUdZSnQtc2s4WDVJU254NUNxZ0R4UEZDYVRzTjFQd2huRjJ5LU16M1UtQU1JWU1XTDN6VndTT3BibUJ0X2x5WDBoOVh6a0JEWG5NempPVGl3cVlmcU1NSkxyOXhaZkxiUnlYeTBQTDNJb3VVbzNCNHBRUXFLZ3h3OTRfT3dnV0JmZlZpZjRVV3lNbGVUdjZBTm9LN3ZGR0RUOEI3LXFYVThmRXlqM0tLTTg5U0tibnpLaXVCOHJCVXRIWGo1MUhlRWFPTi0zeHdKRklpdWg4ek10bWZLeTJVRmgtZ2s?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El campo español vende melón y sandía a pérdidas ante la competencia de Marruecos, Turquía o Egipto: “Deberíamos tener todos las mismas reglas de juego”",
+   "text": "",
+   "outlet": "Infobae",
+   "date": "2026-09-05",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPR1lyWHF0R3lTbDd0X1czRlRLNXNILXdqVmNvZlFJQzZMb1hDcFN2U282QkNibC1KSUlaWFNyR2t1c1FEa0x0ZFl0dGdCQzI3M0d0U2U5aXBLT1pQTlMzYVd3VzRVQ3RnaFdfVXhUZ3oxVnd0eTVfLVBXdFozUkMwSFBCSy1tanBaUU1FQWpsaTRkbFN0aFJVVFZnUElxdmUzNzdMUFBMVFpPV1M2SEx1UFhJRnNGMkZEY0FlVW8yNUZMZHdFa2lSbUt3cGxIb3B5QTVab2pEVjg5MEhaNTVwR1liaDdiRjBLbWU3d0FEQ1U4ZGdKSVlDbTVoOW1uT08yMGktV0lBejV3UE5FQW1lZ1VOa3NiQy15RzlZ0gG2AkFVX3lxTE01UnlvcDJmMnVKYnUxQVBlVzJ3alBYWHp0S1RRZXl5RDY0TkVUbDc1b0VZOU4tYkNwdDk2SnZMZjVTSXpBdVR4VTFkMmRVWmRfOTlKSXd4czh6MmJCNFJsU0dFaGJndG5YRjBLMXM3dEpTN2REeF9mQ2Rfdjd0dTh5bTMwRzMwNkNsX3R4WkhFTEV0eVBvTXFhMndjbHhLR3QwZmdPdGVWSHZ4cjMwdVB2Z1FBdVl5LW1HZktHWEZWSTdham53Nm9OMGxjblFOVkNxWGs1U3VLV2c0MXlaX2lFVVBuVGlLUVJabG1BeEdBNlN0UUxISVA3MFNXS2tDOERTaXhSZ2VDSXVrUHhLQ0Nnd1lNd2ZBR3F4VDRXN1hiM2hjRDUyaVFicm1hT2JERk1YbnhkMmc?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El calor extremo daña la cosecha de melón y sandía en Extremadura",
+   "text": "",
+   "outlet": "Canal Extremadura",
+   "date": "2026-07-13",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV3Jab3dCTkJXZ3VINUlXcUc4TmtKd2I1MGpobkIxZVhKWS03djZFclNZZEtreG90T2h0OEdGVjZteV9QeFJ1NmREV0d4MFV4NXlYd0xfZWNPZXItYjBpZDFzN25PMmd1V2lmVmdyaWljVlBEOTl6dWRrcTBpZ0J4Q0Z1cm5NcW9CbVN4YlRKUTJtWlY0UmdkQlgtV19xNnAxQWtZZTNvOUp3cHZqSW9kZFh0dG04SzZf?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El melón de Sarmiento encara la campaña de El Niño con una leve recuperación",
+   "text": "",
+   "outlet": "Diario de Cuyo",
+   "date": "2026-11-24",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRjUyMjlNZVRVZVloNTFRWUY4NTIxaHE1aEhueFdGRjltYkJMcDZkaUdnRWZEV19HZ3E2Nlpua3hfSFd3R25FLVR4cDItLWJZVXBkSFp2eE14QmxjaDgtdEhMUTAzZEZrTkU5V1FVWllTN1hqVmd2dF9ySXFLODRJQmd2bVZLcGtmcTFXU3NHbkdhOVZob3V5VFRxa2kzTkJEOG9YZFNHTklkUF94MlZWbDdDTTMyeWdRRnZsMFN1SkNXdw?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La Mesa de Precios de melón y sandía de Castilla-La Mancha llama a la planificación ante un mercado volátil y costes en aumento",
+   "text": "",
+   "outlet": "Asaja - Asociación Agraria Jóvenes Agricultores",
+   "date": "2026-04-09",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTWdtVEJscXFCSTA5WjRROHlJX1p1TXpTNm82TEcxbTNKdGRYdERRUTdXWWVyUHVLb0xvZEYwcFZFWTA1S05lOHQ0TnRoQXNoN1FxV0owWHNmSm9jTWd0TmYxc0FyUTJKTWs5TTdSX0I4am9fV0VsN24zOGwxSUp6WF9LNXU0TGpRUV92LTh1MDg2LUF3eUdiNHFFWDI2TXJESW1vbGZwSDZlbmtDQjg5WjU3eVNHS2x2a2VEazBaU0RzMG9SVkpVY2tXV3lGeHVydF9WZUt1ZGpqSmlFRnU5MU4tQTE?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El sector del melón y la sandía afronta el verano con un escenario favorable",
+   "text": "",
+   "outlet": "Valencia Fruits",
+   "date": "2026-07-14",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wcTlIaUdEWWcxV0RCV2tjR2tLNnBQTGdwM0xRdmZXOTJCQ0p5SWFjdElGVGRvNmNEdDBZVUlUZTRoTHBXMmZheVlMMk51Vk52VFRxUDMtNDUzaERrNTdCa1BxSkx6R2ZhdXA2ank2eElOTVp3UllnZQ?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los bajos precios del melón desploman el final de la campaña en Castilla-La Mancha",
+   "text": "",
+   "outlet": "cmmedia.es",
+   "date": "2026-09-13",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRS14ZEJseGMwSzIyeUc1aFJodVVIdG9tUE1VdVdFek9sek5xOGRnM0NmaHI5ZXFMeVV5YUxIU0NXNmJkQlpHWjJqbU1oemFGVm5udmljbzJkODk0cUFxd0FwTXlkY2VyR1dxcEo2dFh0NkxYR2hjZmNrd2RRQU1WR2ZiU3Zwd1c0MDd1UHRfdlRDeXdfTzZwTV9qRDdSTlY2RDJJTXdEQ0kxUm5yb09oeEpTeThadXlCMDYzY1BiNzduZUk2bUh3?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los bajos precios echan por tierra la campaña del melón",
+   "text": "",
+   "outlet": "La Tribuna de Toledo",
+   "date": "2026-09-12",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQTVaRFAyb3F0SU45T3otQjQtWHlmRnR4d3hBVmY4b19JS0VyXy1ZWjAxTmtRcXFOR1hWbVdLZDdTN3AzN0RPN3YzVFRma1J4Wld0MlF0dERpUzVOS0V1TmtKamRhUXVQX0doc0hkNVhqc3NiU1RwdG1lb1g1ZnBxNGFxenVoYU5qNUZsdVZyM1psTVd6dXVsYWpueVlsR29ZSEM2WGdtYXUzMF9OXzRhUEpJYTlqQ0dkOE5mM2N3SmNsTmFGTUpueHEtX3ROUUxmdEJNWHNIZw?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Santiago Apóstol de Tomelloso reducirá un 25% las siembras de melón y sandía para evitar más pérdidas",
+   "text": "",
+   "outlet": "La Voz de Tomelloso",
+   "date": "2026-11-17",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYkZ0RUR0cUtGM183ZENTTHJLY1ZobzhpcXhnVVdSNm9ndkREMi15cDVnSlNsRzZ1SHRiMklCM256bWpLOVZNajRxQ21ZemEyVl9maTRuc1I3eXpmR2RyeV9GNFptTTNoMTYycktWSHJaQkdCRm12MG0yZXpMSFF2ZUs3bUNKMzZvdG1tT2dzUzA5dGI3UTdTVWV6TkdjSURzSjhPX0NuZzdrZmNSNExXWHkyTQ?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cosecha de sandía y melón mejora a nivel nacional pero los bajos precios en origen siguen preocupando al sector",
+   "text": "",
+   "outlet": "Agroinformacion",
+   "date": "2024-08-12",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOakViUVVUYzF4ckZxSi1sS004Q3ZHN1JpNTdtZG5ya0hnMFBKSGJ1SW1IZ1FlekZ1dDNPbloyMkhHZUZWYlF4el9qZVFEWktOZDQ0SzhjNkg1UG9MdTdrbVI5bWVrckRTQTZqeWxVeXVYR2hqME1pUFhIRkVJZFA0WlljdGxtSmE3M1BONHg3T0NTbGh1bEhsZVhBbE9KcnBieFhIMTZXTURCVHIwNDNFVDR4MXFWTHRnazB1d0ZSbTRwekZkdWoxYjNuenlvZm1FNkMyZm5Gcm45Ukk?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "ASAJA denuncia los precios ruinosos del melón y la sandía que no cubren los costes de producción",
+   "text": "",
+   "outlet": "Asaja Ciudad Real",
+   "date": "2025-08-07",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRWpFZU5BMXpZWU9Id0Jibkh6LWtuckFiQmphV2pNN1FxT3lBWVpuRi1JcjY0ZGhoMVQ3WDR3RWxsOWFfY1d0WGNFamNhb0RyZ1I1N3llMWlQbE43Y1dwNU9wa1h5Z0VfVVI5Qlgxek9WOG0tWXR4ZnRvUUd4ZFJFUGRoMm1vbkRmcFRTVlBMd1l5a1NLekxoZExjXzdsSGE3VnU4Z3Y0WGx2MHdENkhKQVliSENib05HZ1FvNGdlTnVoTXRZaDFldVF3?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Arbusküler mikorhizal fungus (AMF) ve peynir altı suyu (PAS)'nun kavun (Cucumis melo L.) bitkisinin gelişimine ve Fusarium oxysporum f. sp. melonis (L&L) Synd. & Hansen'in neden olduğu solgunluk hastalığına etkileri",
+   "text": "Bu çalışmada Arbusküler Mikorhizal Fungus (AMF) ve Peynir Altı Suyu (PAS) uygulamalarının kavun yetiştiriciliğinde önemli sorun olan ve verim kayıplarına yol açan Fusarium oxysporium f.sp. melonis (L&C) Synd. & Hansen patojeninin yol açtığı solgunluk hastalığı ve kavun bitkisinin bazı gelişim parametreleri üzerine etkisi incelenmiştir. Çalışmanın birinci aşamasında, denemede kullanılacak uygun kavun çeşidi x AMF türü kombinasyonunu bulmak amacıyla iklim odasında kontrollü şartlarda üç farklı kavun çeşidi (Ananas, Akhisar ve Hasanbey) üç farklı AMF türü ile (Gigaspora margarita, Glomus intraradices ve ticari mikorhizal preparat Symbion vam plus) inokule edilmiştir. Her bir AMF türü üç kavun çeşidinde % 18.89 - 97.28 oranlarında kolonize olurken, mikorhizal bağımlık oranları ise %6.77-32.92 arasında değişmiştir. Gerek kolonizasyon ve gerekse mikorhizal bağımlılık açısından en iyi uyum Akhi",
+   "outlet": "Van Yüzüncü Yıl University Academic Data Management System",
+   "date": "2016",
+   "url": "https://openalex.org/W7239641856",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Farklı Sulama Koşullarda Hırsız Kaçıran Kavununda (Cucumis melo L.) Verim ve Verimi Etkileyen Morfolojik Özelliklerin Değişimi",
+   "text": "Modern kültür çeşitleri organik tarım gibi sınırlı girdi kullanılan tarım sistemlerinde, bu sisteme özgü koşullarda hüküm süren rekabetçi şartların yarattığı stres koşullarına ve zorluklara yeteri kadar dayanıklı değillerdir. Oysaki eski yerel genotipler sahip oldukları heterojen genetik yapı nedeni ile modern kültür çeşitlerine kıyasla verim, kimyasal içerik ve stres koşullarına dayanıklılık gibi birçok özellik bakımından çeşitlilik göstermektedirler. Diğer yandan organik koşullar altında yetiştiriciliği yapılan çeşitlerin, biyotik ve abiyotik koşullara daha dayanıklı ve yetiştirildiği ortamda daha rekabetçi olması beklenmektedir. Bu stres faktörlerinden en çok karşılaşılanlardan birisi su stresi olup, kısıtlı sulamalar ve düzensiz yağışlar nedeniyle verim ve kalite kayıpları yaşanabilmektedir. Bu nedenle, stres faktörlerine dirençli, ciddi verim kayıpları yaşamayan çeşitlere ihtiyaç du",
+   "outlet": "ÇOMÜ Ziraat Fakültesi Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.33202/comuagri.963927",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bağrıbütün kavunu (Cucumis melo L.)'nun morfolojik ve fenolojik özelliklerinin belirlenmesi",
+   "text": "Türkiye Dünya'nın ikinci en büyük kavun üretici ülkesi olup ikincil gen merkezi konumundadır. Farklı araştırıcılar tarafından; ülkemizin yerel kavun popülasyonları bakımından oldukça zengin olduğu değişik çalışmalarda belirtilmektedir. Bu yerel zenginliklerimizden birisi de Yozgat İli Aydıncık İlçesi'nde yaygın olarak yetiştirilen yerel ismiyle \"Bağrıbütün\" kavunudur. Yozgat İli Aydıncık İlçesi'nden toplanan Bağrıbütün kavununun morfolojik ve fenolojik özellikleri Akdeniz Üniversitesi Ziraat Fakültesi Araştırma ve Uygulama Arazisinde yürütülerek Yüksek Lisans Tez Araştırması kapsamında ortaya konulmaya çalışılmıştır. Araştırma kapsamında Yozgat İli Aydıncık İlçesi'nden toplanan Dingiltepe, Çataltepe, Kalealtı, Deveci, Otağçe, Ağtepe, Kermelik genotipleri ile ticari olarak satışı yapılan Çıtırex F1 (Galia tipi) ve Deniz F1 (Ananas tipi) çeşitleri bitkisel materyal olarak kullanılmıştır. B",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7241483626",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Farklı malç uygulamalarının kavunda bitki ve meyve gelişimi ile yabancı ot populasyonuna etkisi",
+   "text": "Tarıma uygun arazilerde, stres faktörlerinin olumsuz etkileri her gün artış göstermektedir. Dolayısıyla, bu olumsuz etkilerin üstesinden gelebilecek ve bitkileri destekleyebilecek nitelikteki uygulamaların önemi de giderek artmaktadır. Bu bağlamda malç uygulaması, kültür bitkilerin yabancı otlara karşı rekabetini arttıran çevre dostu bir uygulamadır. Bu çalışmada, farklı malç uygulamalarının kavunda sorun olan yabancı otların kontrolündeki etkileri ile kavunda bitki ve meyve gelişim üzerine olan etkileri araştırılmıştır. Çalışma Kırkağaç kavun çeşidinde 2020 yılında Bilecik Osmaneli Soğucakpınar Köyü arazisinde yürütülmüştür. Bu amaçla sıra üzerine; siyah polietilen örtü, şeffaf polietilen örtü, tekstil malç, ot malç, buğday samanı malçı uygulanmıştır. Üç herbisit uygulaması (Linuron, Pendimethalin, Bentazone) ve elle ot alımı da araştırmada değerlendirmeye alınmıştır. Araştırmadan elde ",
+   "outlet": "Erciyes University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7239449868",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kavunda (Cucumis melo L.) üstün nitelikli bitki ve meyve özelliklerine yönelik gen havuzu oluşturulması",
+   "text": "Birleşmiş Milletler nüfus verilerine göre 2022 yılında dünya nüfusu 8 milyara ulaşmıştır. Günümüzde artan dünya nüfusunun beslenme ihtiyacının karşılanması en önemli sorun olmaktadır. Kavun insan beslenmesi açısından temel gıda maddesi olmamakla beraber, tüm Dünyada ve Türkiye'de en fazla yetiştirilen sebze türleri içindedir. Türkiye Dünyada Çin'den sonra en fazla kavun üreten ülkedir. Tüm Dünyada olduğu gibi Türkiye'de de ilk etapta kavunda toplam verim artışı ve kaliteli ürün istenmektedir. Bunları sağlamak için de bitki ıslahı gereklidir. Islah ile daha yüksek verimli ve pazarın istediği kalite de ürünler elde edilebilir. Türkiye'de yetiştirilen en önemli 2 kavun tipi Galia ve Kırkağaç'tır. Bu çalışmanın amacı, her iki tip için ıslah amaçlı melezleme, geriye melezleme ve kendileme metotları ile gen havuzu (popülasyon) oluşturma ve bu oluşturulan popülasyonlardan kendileme ve seleksiyo",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7241273171",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tokat Kabakgil Üretim Alanlarında Enfeksiyon Oluşturan Virüslerin Belirlenmesi",
+   "text": "Karadeniz ve İç Anadolu bölgeleri arasında geçitkuşağında yer alan Tokat Türkiye sebze üretiminde önemli bir paya sahip olup,yörede üreticiler için sebzeler önemli bir gelir kaynağını oluşturmaktadır. Ancak son yıllarda yörede artan virüs enfeksiyonlarından dolayı sebzeüretiminde problemler yaşanmaktadır. Bu çalışmada Tokat ilinde yoğun olarakkabakgil (karpuz, kavun, kabak ve hıyar) yetiştirilen alanlarda sorun olanvirüslerin belirlenmesi amaçlanmıştır. Bu amaçla Tokat ilinin Merkez, Erbaa,Niksar, Pazar ve Turhal ilçelerindeki kabakgil alanlarında 2014 yılındagerçekleştirilen surveylerde; yapraklarda iplikleşme, kabarcıklaşma ve mozaik;bitkinin genelinde rozetleşme, gelişme geriliği ve bodurlaşma; meyvede şekilbozukluğu belirtisi gösteren bitkilerden toplam 571 yaprak örneği toplanmıştır. Alınan örnekler, Kabak sarı mozaik virüsü (Zucchini yellow mosaic virus;ZYMV), Hıyar mozaik virüsü (",
+   "outlet": "Gaziosmanpaşa Bilimsel Araştırma Dergisi",
+   "date": "2018",
+   "url": "https://openalex.org/W2915776778",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Batı Akdeniz Bölgesinde Tarımsal Ormancılık Üretim Sistemleri II: Agrisilvikültürel Üretim Sistemi ve Özellikleri",
+   "text": "Isparta’da İlinde iklimin, arazi yapısı ve koşullarına uygun olarak tarımsal üretimler yapılmaktadır. İl genelinde geleneksel tarımsal uğraşlariçinde tarımsal ormancılık çalışmaları da görülmektedir. Isparta İli bünyesindeki köylerde çok sayıda ağaç ve bitki türü tarımsal üretime katılmaktadır. Ev bahçelerinde en çok kavak türü dikilmiştir. Kavaklar rüzgârperdesi ve sınır belirtme amaçlı tesis edilmiştir. Kavak ağaçlarından gölge,yakacak ve yapacak odun ihtiyaçları da karşılanmaktadır. Köylerin tarımsal üretim yapılan bahçelerinde Kavak (Populus L.), Populus canadensis,Söğüt (Salix alba L.), akasya (Acacia L.) ve İğde (Elaegnus angustifoliavar. orientalis (L.) Ktze.) türleri dikilmiştir. Aksöğüt (Salix alba L. köyyollları boyunca yolunun her iki tarafında ve tarlaların sınırlarına tesisedilmiştir. Yalancı iğde türünden gölge amaçlı yararlanıldığı gibi zamanlaağaçlar budanarak dallarından",
+   "outlet": "Isparta University of Applied Sciences - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7238711039",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Novas estratexias de biorrefinerías para a valorización de subprodutos de melón",
+   "text": "Esta tese centrarase na valorización de subprodutos de melón para a produción de compostos de valor engadido con propiedades multifuncionais empregando tecnoloxías sostibles e innovadoras, en liña cos conceptos de economía circular e biorrefinería. A industria agro-alimentaria xera miles de toneladas de subprodutos que contan cun alto potencial para ser utilizados como materias primas para biorrefinerías multiproduto debido ás súas propiedades e composición, aumentando así o seu valor económico e reducindo os problemas medio-ambientais ocasionados pola súa eliminación.",
+   "outlet": "Investigo repository of University of Vigo (University of Vigo)",
+   "date": "2022",
+   "url": "https://doi.org/10.35869/11093/3943",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Calidad de melón cantaloupe (Cucumis melo) cubierto con una película comestible de alginato-hpmc-parafina",
+   "text": "El melón es un fruto que tiene un corto periodo de almacenamiento. Una alternativa para extender este periodo es el uso de películas comestibles. En el presente estudio se evaluó el efecto de la aplicación de una película comestible de alginato de sodio-hidroxipropilmetilcelulosa-parafina (ALG-HPMC-PAR), sobre la calidad de melón Cantaloupe durante dos tipos de almacenamiento. Método: Frutos de melón Cantaloupe se cubrieron con una película comestible de alginato-hidroxipropilmetil celulosa-parafina (ALG-HPMC-PAR), y no cubiertos (CONTROL). Los melones se almacenaron por 21 días a 5ºC y 95% de humedad relativa (Hr). Cada siete días, los frutos se sometieron a análisis de índice de daños por frío, pérdida de peso, textura, y concentración de CO2 y etileno de la atmósfera interna del fruto. Además, para simular manejo comercial, al término de cada periodo de siete días en refrigeración, un",
+   "outlet": "Nova Scientia",
+   "date": "2017",
+   "url": "https://doi.org/10.21640/ns.v9i18.797",
+   "countries": [
+    "ES",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "New Low-cost Agricultural Biosorbent from Algerian Melon “Cucumis melo” Peels for Remediation of Water Ni (II) Pollution",
+   "text": "",
+   "outlet": "Water, Air, & Soil Pollution",
+   "date": "2024",
+   "url": "https://doi.org/10.1007/s11270-024-07190-6",
+   "countries": [
+    "DZ",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluation of strategies for enhanced bioethanol production from melon peel waste",
+   "text": "• Juice rich in sugars and a solid rich in cellulose were recovered from melon peels. • The enzymatic hydrolysis of the solid was studied by response surface assessment. • 35.15 g of glucose/L were reached after 24 h at the selected conditions. • SSF and separate juice fermentation achieved the highest bioethanol yield: 17.84 g/100 g melon peels. • SSF using concentrated juice achieved the highest bioethanol concentration: 56.24 g/L. Melon peels can be a low-cost raw material for the production of bioethanol due to its high worldwide production and contents in cellulose, protein and minerals. In this work, several strategies were proposed for this purpose. Centrifugation of the raw material and autohydrolysis of the washed solid were used as pretreatment for the recovery of a sugar rich juice and a glucan rich solid, respectively. The enzymatic hydrolysis of the autohydrolysis spent soli",
+   "outlet": "Fuel",
+   "date": "2022",
+   "url": "https://doi.org/10.1016/j.fuel.2022.126710",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Effects of Managed and Unmanaged Floral Margins on Pollination Services and Production in Melon Crops",
+   "text": "Melon is among the most consumed fruits in the world, being a crop that depends almost entirely on insects for its reproduction, which is why it is especially sensitive to declining pollination services. Restoration and maintenance of hedgerows and agricultural borders around crops are generally carried out by sowing flowering herbaceous plants or establishing shrubby species; however, a cost-effective and lower-maintenance alternative for farmers could be as simple as allowing vegetation to regenerate naturally without any management actions. This work aimed to test the effects of three different types of margins (managed herbaceous, managed shrubby, and unmanaged herbaceous) on the overall abundance and richness of wild pollinators in melon crops. The work was performed in three localities in southern Spain over two years. Pollinators were monitored visually using 1 × 1 m sampling squa",
+   "outlet": "Insects",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/insects14030296",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Desarrollo de métodos de fenotipado de aroma en sandía y melón y su aplicación a la evaluación de líneas de mejora de portainjertos",
+   "text": "El melón (Cucumis melo L.) y la sandía (Citrullus lanatus Thunb.) son frutos muy consumidos en épocas de calor ya que son alimentos refrescantes por su alto contenido en agua y su bajo aporte calórico. Ambas especies tienen en común que es difícil intuir su calidad interna a partir del aspecto exterior. Debido a la dureza de ambos en estado maduro, ni siquiera es posible para un consumidor estándar apreciar el grado de maduración de la fruta. Por esta razón, el auge del consumo de ambos se ha conseguido a través de la oferta de fruta cortada y, en la actualidad, a través de productos de cuarta gama. En cualquier caso, la consolidación de su mercado pasa necesariamente por satisfacer las expectativas de calidad organoléptica demandadas por el consumidor. Por esta razón, los programas de mejora que pretenden abarcar mercados de calidad tratan de desarrollar nuevas variedades que maximicen ",
+   "outlet": "Repositori UJI (Universitat Jaume I)",
+   "date": "2017",
+   "url": "https://doi.org/10.6035/14002.2017.518484",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Methods of application and dosages of insecticides for Aphis gossypii(Glover) (Hemiptera: Aphididae) in the yellow melon",
+   "text": "Para aperfeiçoar o manejo fitossanitário de pragas na cultura do melão (Cucumis melo L.), objetivou-se avaliar os efeitos de formas de aplicação e doses de inseticidas sobre a eficiência de controle químico do pulgão A. gossypii. O experimento foi realizado em 2010, na cidade de Fortaleza, Ceará, com melão amarelo cultivado em condições de campo. O delineamento experimental foi em blocos ao acaso, arranjo fatorial 2 x 4, com quatro repetições e parcelas de seis plantas. Os tratamentos foram duas formas de aplicação (pulverização costal manual e insetigação por gotejamento) e quatro doses de inseticida (0; 50; 100; 200% da dose recomendada pelo fabricante). Os inseticidas acefato e tiametoxam, testados separadamente, foram aplicados em manejo de rotação de grupos químicos. A eficiência de controle foi avaliada sete dias após o uso de cada inseticida. O acefato não apresentou diferença sig",
+   "outlet": "Ciência Agronômica/Revista ciência agronômica",
+   "date": "2015",
+   "url": "https://doi.org/10.5935/1806-6690.20150030",
+   "countries": [
+    "BR",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Introgression of virus and fungal resistance into traditional genetic backgrounds of melon and Cucurbita spp.",
+   "text": "[ES] La familia de las cucurbitáceas representa uno de los grupos hortícolas más extensos y ampliamente cultivados. En ella se incluyen especies de gran relevancia económica a nivel mundial, como el melón y el calabacín, entre otras. Sin embargo, su producción se ve gravemente amenazada por numerosos estreses bióticos, entre ellos virus como el Tomato leaf curl New Delhi virus (ToLCNDV). Este virus ha emergido en los últimos años como uno de los principales problemas fitosanitarios que afectan a las cucurbitáceas en regiones mediterráneas y asiáticas. Este begomovirus, transmitido principalmente por la mosca blanca (Bemisia tabaci), causa amarilleo, mosaico y acucharado en las hojas y en algunas especies puede producir deformaciones en los frutos y detención en el crecimiento de la planta, reduciendo drásticamente el rendimiento y la calidad de los cultivos. En la presente tesis se ha ab",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2025",
+   "url": "https://doi.org/10.4995/thesis/10251/227937",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "New insights on plant-virus-aphid interactions on single and double-infected melon plants",
+   "text": "The presence of different viruses within the same host increases the complexity of virusvectorplant interactions influencing virus transmission dynamics and vector behaviour. However, the study of mixed infections and their impact on virus retention, aphid feeding behaviour and vector fitness remains limited. The objective of the Thesis was to investigate virus-aphid interactions and how different plant virus species (cucumber mosaic virus - CMV, Cucumovirus; zucchini yellow mosaic virus - ZYMV, Potyvirus; cucurbit aphid-borne yellows virus - CABYV, Polerovirus) influence the behaviour of their aphid vector Aphis gossypii Glover, and virus transmission to melon plants. A special focus was given to study whether two non-circulatively transmitted viruses such as CMV and ZYMV, with different binding strategies (capsid and helper strategies, respectively), can be co-acquired and co-inoculate",
+   "outlet": "",
+   "date": "2026",
+   "url": "https://doi.org/10.20868/upm.thesis.93014",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Determinism of virulence of cucumber vein yellowing virus (CVYV) in melon and insights into the durability of resistance",
+   "text": "Genetic resistance is a sustainable way of controlling plant viruses, but it requires the presence of resistance genes in the host germplasm. Besides, its durability can be reduced by resistancebreaking isolates, either pre-existing in the environment or emerging after the deployment of the resistance. In the case of cucumber vein yellowing virus (CVYV, genus Ipomovirus), an emerging virus on cucurbits in the Mediterranean Basin, few resistances are available in melon. The accession PI 164323 was found to display complete resistance to the strain CVYV-Esp, and accession HSD 2458 presented a tolerance, i.e. very mild symptoms in spite of virus accumulation in inoculated plants. The resistance is controlled by one dominant allele Cvy-1 1 , while the tolerance is controlled by a recessive allele cvy-2 independent from Cvy-1 1 . Upon inoculation with eight molecularly diverse CVYV isolates, ",
+   "outlet": "HAL",
+   "date": "2021",
+   "url": "https://openalex.org/W4286979343",
+   "countries": [
+    "ES",
+    "FR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Prácticas de riego y retornos a escala de cuenca: comunidad de regantes, agricultores e investigadores cooperando en un Fab-Lab",
+   "text": "Entender la hidrología del riego y la relación entre precipitaciones y escorrentía a escala de cuenca es crítico para poder evaluar el impacto de prácticas de conservación de agua, que pueden ser implementadas a escala de organización o de parcela. Este trabajo se centra en una experiencia Fab‐Lab en la Zona Regable del Genil‐Cabra, que reúne a comunidad de regantes, agricultores, e investigadores para explorar y evaluar medidas de mejora de conservación del agua. Durante 11 años (2011‐2022), el Fab‐Lab monitorizó una cuenca de 303 ha en riego, distribuida en 7 fincas de tamaño pequeño o medio, que usan riego por goteo y aspersión, y con diversos cultivos: olivar, cultivos herbáceos (algodón, girasol, trigo), y cultivos hortícolas (ajo, cebolla, melón). Esta cuenca está equipada con contadores de agua en los hidrantes de riego, tres pluviómetros, y una estación de aforo de escorrentía en",
+   "outlet": "Congreso Nacional de Riegos",
+   "date": "2024",
+   "url": "https://doi.org/10.17561/xxxix_cnr.f-04-2023",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Deciphering the intracellular dual targeting of the melon necrotic spot virus coat protein, its interaction with host factors and their roles in plant defense",
+   "text": "[ES] Los virus de plantas son los agentes causales de un gran número de enfermedades en plantas que ocasionan grandes pérdidas económicas. El virus de las manchas necróticas del melón (MNSV), es un pequeño virus de RNA monocatenario de polaridad positiva, perteneciente al género Gammacarmovirus, cuyo genoma codifica cinco proteínas. La proteína de cubierta (CP), está formada por tres dominios distintos. El descubrimiento de un péptido de transito dual en la región amino-terminal de la CP fue el punto de partida de esta tesis. Al inicio de una infección por MNSV, la CP nuevamente sintetizada es transportada al interior de cloroplastos y mitocondrias mientras que, una parte mucho menor se mantiene en el citoplasma aumentando a medida que avanza la infección. La inhibición de este transporte dual conlleva un aumento de la actividad supresora del silenciamiento del RNA de la CP. Sin embargo,",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2023",
+   "url": "https://doi.org/10.4995/thesis/10251/195836",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Applied Biotechnological Approaches for Reducing Yield Gap in Melon Grown Under Saline and Drought Stresses: an Overview",
+   "text": "",
+   "outlet": "Journal of soil science and plant nutrition",
+   "date": "2022",
+   "url": "https://doi.org/10.1007/s42729-022-01044-y",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Regulation of climacteric fruit ripening in melon: recent advances and future challenges",
+   "text": "Fruit ripening is a complex and highly regulated process where tomato and strawberry have been the model species classically used for studying climacteric and non-climacteric fleshy fruit ripening types, respectively. Melon has emerged as an alternative ripening model because climacteric and non-climacteric cultivars exist, which makes it possible to dissect the regulation of ripening using a genetic approach. Several quantitative trait loci that regulate climacteric fruit ripening have been identified to date, and their combination in both climacteric and non-climacteric genetic backgrounds resulted in lines with different ripening behaviors, demonstrating that the climacteric intensity can be genetically modulated. This review discusses our current knowledge of the physiological changes observed during melon climacteric fruit ripening such as ethylene production, fruit abscission, chlo",
+   "outlet": "Journal of Experimental Botany",
+   "date": "2023",
+   "url": "https://doi.org/10.1093/jxb/erad256",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Determination of The Loss Ratio on Some Melon Varieties From The Melon Fly, Myiopardalis pardalina (Bigot, 1891) (Diptera: Tephritidae)",
+   "text": "It is wel known that the homeland of the Melon (Cucumis melo), which is a one-year reptile body, belonging to the Cucurbitaceae family, is Asia. Iran, Caucasus, Turkey, Afghanistan and melon species that are encountered in the wild in Turkistan form and is believed that it was spread to the world from the regions concerned. Melon fly, Myiopardalis pardalina (Bigot, 1891) (Diptera:Tephrtidae) is one of the most important pests in melon grown areas in the Southeastern Anatolia Region. When the melon approximately reaches the size of a hazelnut, the larvae hatched from the eggs that have been left by the female in the fruit shell feed on the flesh and move towards the house of fruit seed with the tunnels they open, leading to various damages. Such damaged melons are not preferred by consumers. Moreover, invincible losses decrease the commercial market value of melon. In this research, data ",
+   "outlet": "Tekirdağ Ziraat Fakültesi Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.33462/jotaf.952977",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of SOD-rich melon on inflammation, oxidative status and performance of challenged piglets",
+   "text": "",
+   "outlet": "Wageningen Academic Publishers eBooks",
+   "date": "2015",
+   "url": "https://doi.org/10.3920/9789086868162_067",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Clove Essential Oil and Eugenol as Natural Antifungal Agents to Reduce Postharvest Losses in Melon (Cucumis melo)",
+   "text": "Melon is a global crop with a value of USD 31 billion. However, up to 30% of yield is lost due to phytopathogens. Essential oils are a sustainable approach to crop protection and storage, enhancing food security and reducing agricultural losses. We evaluated the antifungal potential of clove essential oil and pure eugenol against Alternaria alternata, Curvularia hawaiiensis, Fusarium oxysporum f. sp. lycopersici (FOL), Fusarium solani f. sp. cucurbitae (FSC), Rhizoctonia solani, and Verticillium dahliae in vitro. We also evaluated the resistance of melons, including eugenol-poor Cucumis melo cv. vedrantais (CMV) and eugenol-rich C. melo cv. makuwa (CMM), to infection caused by FOL and FSC. Chemical analysis of clove oil reveals that eugenol was the main compound, at 89.28%. Clove oil and eugenol at 300 μg/mL reduced the growth of all fungal species. Pure eugenol exhibited the strongest a",
+   "outlet": "International Journal of Molecular Sciences",
+   "date": "2025",
+   "url": "https://doi.org/10.3390/ijms26199603",
+   "countries": [
+    "AR",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Melon Nutraceutomics and Breeding",
+   "text": "",
+   "outlet": "Springer eBooks",
+   "date": "2023",
+   "url": "https://doi.org/10.1007/978-981-19-4169-6_41",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Advances in melon (Cucumis melo L.) breeding: An update",
+   "text": "",
+   "outlet": "Scientia Horticulturae",
+   "date": "2021",
+   "url": "https://doi.org/10.1016/j.scienta.2021.110045",
+   "countries": [
+    "ES",
+    "IN",
+    "JP"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Examining Crop Yield Losses in Iğdır Plain Irrigation Systems in Türkiye Amidst Water Constraints",
+   "text": "Water stands as a crucial component of agricultural production. This study aims to propose water efficiency measures in agriculture as an essential element for climate change adaptation. In this study, yield losses in staple crops in agricultural regions are analyzed by using the most suitable methodologies, particularly in agriculture-reliant developing nations. Furthermore, this study seeks to determine the financial consequences of such losses. The methodology applied for this purpose was implemented in Türkiye’s Iğdır Plain, selected as the study site. As the first step, the yields of the first three most cultivated products in each product group were assessed under normal climatic conditions in terms of their crop water requirements and irrigation water requirements. Subsequently, the irrigation water supply was reduced by 10%, and the resulting yield losses were calculated per hect",
+   "outlet": "Sustainability",
+   "date": "2024",
+   "url": "https://doi.org/10.3390/su16145859",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Fruit quality assessment of watermelons grafted onto citron melon rootstock",
+   "text": "BACKGROUND: The grafting of watermelons (Citrullus lanatus) is a common technique that increases yield under stressful soil conditions. The most common rootstocks for watermelons are Cucurbita hybrids. However, they often have a negative impact on fruit quality. Exploiting novel Citrullus germplasm such as citron melon (Citrullus lanatus var. citroides) is an alternative to avoid these quality problems. RESULTS: Citron melon has been validated as watermelon rootstock, comparing its effects on watermelon quality to those of Cucurbita hybrids. Larger fruits with thicker rinds were observed in fruits from plants grafted onto both citron and Cucurbita rootstocks. The citron melon had no significant effect on flesh sugars or acid profiles compared to non-grafted watermelons, except for an increase in glucose and malic acid content, which also occurred in the Cucurbita rootstocks. The aroma pr",
+   "outlet": "Journal of the Science of Food and Agriculture",
+   "date": "2016",
+   "url": "https://doi.org/10.1002/jsfa.7915",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A matter of smell: The complex regulation of aroma production in melon",
+   "text": "Melon fruit flavor is one of the most valuable traits for consumers. Aroma, formed by volatile organic compounds (VOCs), is a major component of flavor but has been neglected in breeding programs because of its complex regulation. Although the genetic regulation of VOCs biosynthesis is not fully understood, several advances have been recently achieved. VOCs originate from the degradation of fatty acids, aminoacids and terpenes, and the role of newly described enzymes, transcription factors and putative regulators is here discussed. Furthermore, ethylene plays a key role in fruit aroma production in melon, triggering the conversion of green-flavored aldehydes into fruity-flavored esters. A current challenge is to understand the ethylene-independent regulation of VOCs formation. Environmental conditions and human processing can also shape the melon volatile profile, and future research sho",
+   "outlet": "Food Chemistry",
+   "date": "2024",
+   "url": "https://doi.org/10.1016/j.foodchem.2024.140640",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Evolutionary Consequences of Transposon-Related Pericentromer Expansion in Melon",
+   "text": "Transposable elements (TEs) are a major driver of plant genome evolution. A part from being a rich source of new genes and regulatory sequences, TEs can also affect plant genome evolution by modifying genome size and shaping chromosome structure. TEs tend to concentrate in heterochromatic pericentromeric regions and their proliferation may expand these regions. Here, we show that after the split of melon and cucumber, TEs have expanded the pericentromeric regions of melon chromosomes that, probably as a consequence, show a very low recombination frequency. In contrast, TEs have not proliferated to a high extent in cucumber, which has small TE-dense pericentromeric regions and shows a relatively constant recombination rate along chromosomes. These differences in chromosome structure also translate in differences in gene nucleotide diversity. Although gene nucleotide diversity is essential",
+   "outlet": "Genome Biology and Evolution",
+   "date": "2018",
+   "url": "https://doi.org/10.1093/gbe/evy115",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Physicochemical and nutritional evaluation of Spanish melon landraces",
+   "text": "The study of unknown and therefore unexploited genetic material from landraces and wild relatives could be essential to help modern plant breeders to respond to ongoing requirements and new challenges in food production. The present study evaluates the most relevant physicochemical values and nutrient contents of a genetically unique array of traditional melon varieties, cultivated in Spain at least since the 19th century, and compares them with modern melon hybrids available on the market. This research is complemented with an assessment of variety, environment and repetition effects on each trait to determine their stability. Spanish melon landraces displayed extraordinary diversity with respect to juiciness (70.59–95.97 g/100 g water fresh weight), firmness (20.75–149.89 N), soluble solids content (9.57–16.53 °Brix), pH (5.04–6.38), total sugars (360.21–877.36 mg/g dry weight), carote",
+   "outlet": "Plant Genetic Resources",
+   "date": "2015",
+   "url": "https://doi.org/10.1017/s1479262115000507",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Resistance of Tunisian Melon Landraces to Podosphaera xanthii",
+   "text": "Powdery mildew caused by Podosphaera xanthii is among the most threatening fungal diseases affecting melons on the Mediterranean coast. Although the use of genetic resistance is a highly recommended alternative to control this pathogen, many races of this fungus have been described and, therefore, resistance is usually overcome; thus, breeding for resistance to this pathogen is a challenge. Several melon genotypes carrying resistance to powdery mildew have been described but their agronomical and fruit characters are usually far away from the required melon types in many commercial markets. Taking this into consideration, looking for novel sources of resistance in Tunisian landraces is a very convenient step to obtain new resistant melon varieties/hybrids suitable for Mediterranean markets. Several Tunisian melon landraces have been tested against three common races in Mediterranean regi",
+   "outlet": "Horticulturae",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/horticulturae8121172",
+   "countries": [
+    "DE",
+    "ES",
+    "TN"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Detection of Bacterial Infection in Melon Plants by Classification Methods Based on Imaging Data",
+   "text": "The bacterium Dickeya dadantii is responsible of important economic losses in crop yield worldwide. In melon leaves, D. dadantii produced multiple necrotic spots surrounded by a chlorotic halo, followed by necrosis of the whole infiltrated area and chlorosis in the surrounding tissues. The extent of these symptoms, as well as the day of appearance, was dose-dependent. Several imaging techniques (variable chlorophyll fluorescence, multicolor fluorescence, and thermography) provided spatial and temporal information about alterations in the primary and secondary metabolism, as well as the stomatal activity in the infected leaves. Detection of diseased leaves was carried out by using machine learning on the numerical data provided by these imaging techniques. Mathematical algorithms based on data from infiltrated areas offered 96.5 to 99.1% accuracy when classifying them as mock vs. bacteria",
+   "outlet": "Frontiers in Plant Science",
+   "date": "2018",
+   "url": "https://doi.org/10.3389/fpls.2018.00164",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Environmental and Qualitative Monitoring of a Transoceanic Intermodal Transport of Melons",
+   "text": "To supply the off-season melon market, Europe imports from distant markets in other countries, mainly Brazil. Cold transportation takes at least 15–20 days, thus increasing the risk of quality losses. Moreover, product deliveries, especially in international markets, can result in supply chain inefficiencies that negatively affect carbon footprint and expected freshness. Implementing quality sensors and advanced cold chain management could help to reduce these problems. The objective of this work was to monitor a real transoceanic intermodal transport of melons (Brazil to Spain), through the implementation of multi-distributed environmental sensors (15 ibuttons loggers) to evaluate the remaining shelf-life (RSHL) of melons at destination. The sensors’ location within the cargo reached a maximum variability range of 4 °C. Using digital sensors to track temperature variations, it was verif",
+   "outlet": "Agronomy",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/agronomy13010033",
+   "countries": [
+    "BR",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Fusarium annulatum causes Fusarium rot of cantaloupe melons in Spain",
+   "text": "During the summer of 2018, there was high incidence of fruit rots of cantaloupe melons (Cucumis melo var. cantalupensis) in Murcia province, south-eastern Spain. The fruits showed development of whitish mycelium and pulp softening. Morphological and molecular analysis of the internal transcribed spacer (ITS), translation elongation factor 1-α (TEF1-α) and the second largest subunit of RNA polymerase (RPB2) genes confirmed Fusarium annulatum as the causal agent of the disease. A phylogenetic study indicated that F. annulatum is in the Fusarium fujikuroi species complex (FFSC). Pathogenicity of the isolate was determined on healthy fruit verifying Koch’s postulates. The first symptoms of fruit rot were observed 3 d after inoculations at 28ºC. Fruit infections only occurred in artificially wounded melons, and F. annulatum was re-isolated from the wounds. This disease appeared after fruit ha",
+   "outlet": "Phytopathologia Mediterranea",
+   "date": "2022",
+   "url": "https://doi.org/10.36253/phyto-13454",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Repetitive Movements in Melon Cultivation Workers under Greenhouses",
+   "text": "Musculoskeletal disorders cause serious problems that affect workers in many sectors. The objective of this study is the ergonomic analysis of melon cultivation farmers in Almeria-type greenhouses. For this, the rapid upper limb assessment (RULA) method has been applied after carrying out a detailed process of observing the farmers’ tasks. The study shows that 65% of the postures have a very-high-risk level, 26% high, 9% average, and no posture is found with a low risk. They also show that in 69.57% of the postures, the upper limbs are less affected than the others such as the neck, trunk, and lower limbs. Measures are proposed to improve the working conditions for workers.",
+   "outlet": "Agriculture",
+   "date": "2019",
+   "url": "https://doi.org/10.3390/agriculture9110236",
+   "countries": [
+    "ES",
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Foliar Mineral Treatments for The Reduction of Melon (Cucumis melo L.) Fruit Cracking",
+   "text": "Fruit cracking affects many types of crops and is a major problem since the breakage of the surface of the fruit produces high economic losses. Numerous studies have looked at different ways to prevent this, mainly in melon, but with a low success rate. In this work, a standardisation of the induction of cracking is proposed that involves changes in the irrigation pattern (high conductivity or double irrigation). The prevention of the appearance of cracking was carried out through different foliar mineral treatments. The incidence of cracking was studied in relation to gas exchange variables and the concentrations of minerals in tissues. Our results show a more pronounced increase in cracking with double irrigation. Multiple elements were found to be associated with cracking such as B, Ca, K, Mg, Mn, Na, P, and Zn. Furthermore, foliar application of different microelements (B, Cu, Fe, Mn",
+   "outlet": "Agronomy",
+   "date": "2020",
+   "url": "https://doi.org/10.3390/agronomy10111815",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Textural properties of different melon (Cucumis melo L.) fruit types: Sensory and physical-chemical evaluation",
+   "text": "",
+   "outlet": "Scientia Horticulturae",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.scienta.2016.01.028",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Sustainability of Production in Melon Growing Farms: The Case of Hatay Province",
+   "text": "The aim of this study is to reveal the functioning and sustainability of melon producing farms in Hatay province. In the research, a face-to-face survey was conducted with 50 melon farmers in Hatay province. Additionally, the problems and disruptions encountered in melon production were identified in the study. Female labor is used extensively in melon production. In 2022, it was determined that women working in melon cultivation work for a daily wage of ₺150 (approximately $9). In 2021, 1 638 638 tons of melons were produced in an area of 668 753 ha in Türkiye. In Hatay, 32 537 tons of melons were produced from 13 230 decares of cultivation area. In addition, Kırıkhan melon received a geographical indication. Kırıkhan melon is a product that attracts attention in terms of taste and aroma. Melon prices follow a fluctuating trend during the production season. Input costs are also a seriou",
+   "outlet": "Türk Tarım ve Doğa Bilimleri Dergisi",
+   "date": "2024",
+   "url": "https://doi.org/10.30910/turkjans.1379797",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of Animal Fat Replacement by Emulsified Melon and Pumpkin Seed Oils in Deer Burgers",
+   "text": "Meat products such as burgers contain large amounts of saturated fat and are considered unhealthy foods by a society that is increasingly aware of the impact of food on their health, as there is a widespread idea that the consumption of large amounts of saturated fats is related to cardiovascular diseases, some types of cancer and obesity. The main goal of this study was to reformulate deer burgers by replacing the saturated fat from its composition with emulsions of oil extracted from melon and pumpkin seeds. Three emulsions were made with these oils (guar gum and inulin, sodium alginate and maltodextrin) to obtain a solid texture. Then, burgers were elaborated, using the vegetable oil emulsions to replace partially (50%) or totally (100%) the animal fat usually used in their elaboration. Physical parameters such as color and texture, consumer evaluation, proximate analysis and the fatt",
+   "outlet": "Foods",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/foods12061279",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Brazilian melon landraces resistant to Podosphaera xanthii are unique germplasm resources",
+   "text": "Podosphaera xanthii is the most important causal agent of powdery mildew in melon, a crop ranked within the most economically important species worldwide. The best strategy to face this fungus disease, which causes important production losses, is the development of genetically resistant cultivars. Genetic breeding programmes require sources of resistance, and a few ones have been reported in melon, mostly in Momordica and Acidulus horticultural groups. However, the existence of many races that reduces the durability of the resistance makes necessary to find new resistant genotypes with different genetic backgrounds. In this work, Brazilian germplasm, together with a set of Indian landraces, and the COMAV's (Institute for the Conservation and Breeding of Agricultural Biodiversity) melon core collection, representing the whole variability of the species, were assessed for resistance agains",
+   "outlet": "Annals of Applied Biology",
+   "date": "2017",
+   "url": "https://doi.org/10.1111/aab.12370",
+   "countries": [
+    "BR",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Melon Playlist Dataset: A Public Dataset for Audio-Based Playlist Generation and Music Tagging",
+   "text": "One of the main limitations in the field of audio signal processing is the lack of large public datasets with audio representations and high-quality annotations due to restrictions of copyrighted commercial music. We present Melon Playlist Dataset, a public dataset of mel-spectrograms for 649,091 tracks and 148,826 associated playlists annotated by 30,652 different tags. All the data is gathered from Melon, a popular Korean streaming service. The dataset is suitable for music information retrieval tasks, in particular, auto-tagging and automatic playlist continuation. Even though the latter can be addressed by collaborative filtering approaches, audio provides opportunities for research on track suggestions and building systems resistant to the cold-start problem, for which we provide a baseline. Moreover, the playlists and the annotations included in the Melon Playlist Dataset make it s",
+   "outlet": "IEEE International Conference on Acoustics Speech and Signal Processing",
+   "date": "2021",
+   "url": "https://doi.org/10.1109/icassp39728.2021.9413552",
+   "countries": [
+    "ES",
+    "KR"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Graphene oxide: a promising material for the germination of melon seeds under salinity stress",
+   "text": "It is well-known that salinity is an important adverse environmental factor (abiotic stresses) that limits plant growth, development, and productivity all over the world. Herein, we report for the first time the use of graphene oxide (GO) as a promising material against the salinity stress using melon (Cucumis melo L.) seeds as the model crop. GO as a priming material possesses various advantages such as being highly water-soluble, nontoxic, producible on a large scale from graphite, and low-cost over the existing materials. In this study, we identified the effect of different GO doses (0, 0.25, 0.50, 0.75, and 1.0 mg/mL) on seed germination of melon (Cucumis melo L. cvs. 'Hasanbey', 'Kırkağaç-589', and 'Kırkağaç-637') seeds under the salinity stress. The effect of GO as a priming material showed variance depending on the GO dose, melon cultivars, and level of salinity stress. It was det",
+   "outlet": "TURKISH JOURNAL OF AGRICULTURE AND FORESTRY",
+   "date": "2022",
+   "url": "https://doi.org/10.55730/1300-011x.3048",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Determination of tolerance to flooding stress in melon cultivars by agronomic and physio-biochemical responses",
+   "text": "",
+   "outlet": "Genetic Resources and Crop Evolution",
+   "date": "2023",
+   "url": "https://doi.org/10.1007/s10722-023-01728-z",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "BASF presenta en Fruit Attraction nuevas variedades de tomate, melón y sandía",
+   "text": "",
+   "outlet": "Valencia Fruits",
+   "date": "2026-10-07",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNenN3MVZzenduNHBPbFNVTTlzVUcxVklyby1PaWFPNHd0bnJXTTNSTDdJT0g3RVhqclZsVGJiNFAxTjNmWWpUZ1FqLWQ5Yjlta2hzeDZ2UWpYS0gxXzVad05KTHRnQThqaWx6dFRoel81QkYweWYwU2R2UFBPRTlqQ0FBSWNzQzJpZmZtOEZHVzhQaF9Na0Z3bERRWERGM2g1aFBMOUhFSQ?oc=5",
+   "via": "Google News",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "federation",
+    "media"
+   ],
+   "sources": [
+    "S1",
+    "S2",
+    "S9",
+    "S30",
+    "S31",
+    "S35",
+    "S36",
+    "S43",
+    "S45"
+   ],
+   "tr": {
+    "title": "Üretici maliyetlerinin altında kalan satış fiyatları ve pazar payı dengesizliği",
+    "statement": "Kavun üreticileri artan mazot, gübre ve tohum maliyetlerine rağmen ürünlerini üretim maliyetinin altında satmak zorunda kalmaktadır. İspanya'da (Castilla-La Mancha) üreticiler yetiştirme (25 sent) ve depo (30 sent) maliyetleri ile süpermarket payı hesaba katıldığında kâr edebilmek için asgari 80 sent/kg fiyata ihtiyaç duyarken, tüm yaz maliyetin altında fiyatlarla karşılaşmış; Türkiye'de ise tarlada 10 TL olan kavun marketlerde 30 TL'ye satılmaktadır. Ayrıca Fas, Türkiye ve Mısır'dan gelen ithalat rekabeti İspanyol üreticileri zorlamaktadır.",
+    "existing": "İspanya'da Tomelloso'daki kooperatifler zararı sınırlandırmak için ekim alanlarını %25 oranında azaltma yoluna gitmektedir; fiyat masaları planlama çağrısı yapmaktadır.",
+    "shortcoming": "Ekim azaltma üreticinin gelir hacmini küçültmekte, aracılar ve büyük zincir marketlerin yüksek kâr payları ve üçüncü ülke rekabeti karşısında fiyat istikrarı sağlanamamaktadır.",
+    "doubt": "",
+    "impact": "Castilla-La Mancha'da Santiago Apóstol kooperatifi ekimleri %25 azaltma kararı almıştır; üreticiler ürünlerini tarlada 10 TL veya maliyetinin altında satarak zarar etmektedir."
+   },
+   "en": {
+    "title": "Farm-gate prices below production costs and market margin imbalances",
+    "statement": "Melon growers are forced to sell below production costs despite rising expenditures on fuel, fertilizer, and seeds. In Spain (Castilla-La Mancha), farmers need at least 0.80 €/kg to cover growing (0.25 €), storage (0.30 €), and retail margins, yet prices remained below cost all summer, intensified by competition from Morocco, Turkey, and Egypt. In Turkey, melons bought from farmers at 10 TL are retailed at 30 TL.",
+    "existing": "Cooperatives in Tomelloso (Spain) are planning to reduce planting acreage by 25% to curb financial losses, while price boards call for production planning.",
+    "shortcoming": "Acreage reductions lower gross farm income without correcting supply chain intermediary margins or import competition.",
+    "doubt": "",
+    "impact": "Cooperative Santiago Apóstol in Tomelloso decided to cut melon and watermelon plantings by 25%; farmers sell below the required 0.80 €/kg or at 10 TL/kg in Turkey, operating at a net loss."
+   },
+   "strength": "medium",
+   "id": "c06-P1"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "ES",
+    "TR",
+    "EU"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S51",
+    "S60",
+    "S61",
+    "S62"
+   ],
+   "tr": {
+    "title": "ToLCNDV ve yaprak biti kaynaklı karma virüs enfeksiyonları",
+    "statement": "Akdeniz havzasında beyazsinek (Bemisia tabaci) ile taşınan ToLCNDV (Tomato leaf curl New Delhi virus) ve yaprak bitleri (Aphis gossypii) ile taşınan ZYMV, CMV, CABYV ve CVYV gibi virüsler kavun üretimini tehdit etmektedir. Bu virüsler yapraklarda kabarcıklaşma, sararma, bodurlaşma ve meyvelerde ciddi şekil bozukluklarına yol açarak verim ve kaliteyi düşürmektedir.",
+    "existing": "Dayanıklı yerel genotiplerden (PI 164323, HSD 2458 gibi) dayanıklılık genlerinin (Cvy-1 1, cvy-2) aktarılması ve kimyasal insektisit uygulamaları.",
+    "shortcoming": "Virüs izolatlarının genetik çeşitliliği mevcut dayanıklılıkları kırabilmekte, tarladaki karma enfeksiyonlar (ör. CMV ve ZYMV birlikte) vektör davranışını ve bulaşma dinamiklerini daha karmaşık hale getirmektedir.",
+    "doubt": "",
+    "impact": "Tokat'ta incelenen kabakgil alanlarında yaygın bodurlaşma ve şekil bozukluğu tespit edilmiş; Akdeniz havzasında ToLCNDV meyve verimi ve kalitesini ciddi şekilde çökertmektedir."
+   },
+   "en": {
+    "title": "Emerging begomovirus (ToLCNDV) and aphid-borne mixed viral complexes",
+    "statement": "Melon cultivation in the Mediterranean basin is severely threatened by whitefly-transmitted Tomato leaf curl New Delhi virus (ToLCNDV) and aphid-transmitted viruses (ZYMV, CMV, CABYV, CVYV). These pathogens trigger leaf curling, chlorosis, severe mosaic, stunting, and fruit deformities, sharply reducing marketable yields.",
+    "existing": "Introgression of genetic resistance from wild accessions (PI 164323, HSD 2458 with Cvy-1 1 and cvy-2) and vector-targeting insecticides.",
+    "shortcoming": "Resistance-breaking virus isolates emerge, and mixed viral infections (e.g. CMV combined with ZYMV) complicate aphid transmission dynamics and diminish resistance durability.",
+    "doubt": "",
+    "impact": "Extensive malformations, rosetting, and growth arrest recorded in field surveys, causing direct market rejection and yield collapse across Mediterranean cucurbit acreage."
+   },
+   "strength": "medium",
+   "id": "c06-P2"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES",
+    "global"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S46",
+    "S69",
+    "S80"
+   ],
+   "tr": {
+    "title": "Fusarium kökenli solgunluk ve hasat sonrası meyve çürüklükleri",
+    "statement": "Kavunda Fusarium oxysporum f. sp. melonis toprak kökenli solgunluğa ve tarla verim kayıplarına yol açarken; hasat sonrasında Fusarium annulatum ve ilişkili fungal patojenler meyve çürüklüğü, beyaz misel gelişimi ve pulpa yumuşaması yapmaktadır. Yaralanan kavunlarda semptomlar 28 °C'de 3 gün içinde hızla ortaya çıkmaktadır.",
+    "existing": "Arbusküler mikorhizal fungus (AMF), peynir altı suyu (PAS) uygulamaları ve karanfil uçucu yağı (öjenol).",
+    "shortcoming": "Hasat ve taşıma sırasında oluşan mekanik yaralanmalar enfeksiyonu tetiklemekte; laboratuvar düzeyindeki uçucu yağ veya mikorhiza çözümleri büyük ölçekli depolama hatlarında henüz standartlaşmamıştır.",
+    "doubt": "",
+    "impact": "Küresel ölçekte kavunda hasat sonrası fungal fitopatojenler nedeniyle verimin %30'a varan kısmı kaybedilmektedir (31 milyar dolarlık küresel pazar büyüklüğü içinde); Murcia'da 2018 yazında Cantaloupe kavunlarında yüksek oranda çürüklük kaydedilmiştir."
+   },
+   "en": {
+    "title": "Fusarium-induced vascular wilt and postharvest fruit rot",
+    "statement": "Fusarium oxysporum f. sp. melonis causes destructive field wilt, while wound-pathogen Fusarium annulatum and related fungal complexes cause postharvest fruit decay, whitish mycelium growth, and pulp softening. Symptoms develop within 3 days at 28 °C on wounded fruits.",
+    "existing": "Inoculation with arbuscular mycorrhizal fungi (AMF), whey applications, and clove essential oil/eugenol treatments.",
+    "shortcoming": "Mechanical injuries sustained during handling and harvest act as infection entry points; essential oil and biological inoculants remain difficult to scale commercially in packhouses.",
+    "doubt": "",
+    "impact": "Up to 30% of global melon yield is lost to phytopathogens across a USD 31 billion global market; severe fruit rot outbreaks documented in Murcia cantaloupes in 2018."
+   },
+   "strength": "medium",
+   "id": "c06-P3"
+  },
+  {
+   "category": "labour",
+   "machine": true,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S81"
+   ],
+   "tr": {
+    "title": "Sera kavun yetiştiriciliğinde tekrarlayan hareketler ve kas-iskelet sistemi riskleri",
+    "statement": "Almería tipi seralarda kavun üretimi yapan tarım işçileri, eğilme ve tekrarlayan hareketler nedeniyle ağır ergonomik risklere ve kas-iskelet sistemi rahatsızlıklarına maruz kalmaktadır. RULA ergonomi analizine göre işçilerin çalışma duruşlarının %65'i 'çok yüksek risk', %26'sı ise 'yüksek risk' seviyesindedir.",
+    "existing": "Çalışma koşullarını ve duruşları iyileştirmeye dönük ergonomik önlem ve izleme protokolleri.",
+    "shortcoming": "Geleneksel sera yapısında işlerin neredeyse tamamının el işçiliğine dayanması nedeniyle risk seviyesi düşürülememektedir.",
+    "doubt": "",
+    "impact": "İncelenen sera duruşlarının %65'i çok yüksek riskli, %26'sı yüksek riskli bulunmuştur; işçilerin boyun, gövde ve alt ekstremiteleri duruşların %69,57'sinde ciddi baskı altındadır."
+   },
+   "en": {
+    "title": "Repetitive movements and high musculoskeletal risk in greenhouse melon workers",
+    "statement": "Melon farmworkers in Almería-type greenhouses face severe ergonomic strain and risk of musculoskeletal disorders due to awkward postures and repetitive movements. Ergonomic assessment using the RULA method shows that 65% of recorded postures are at a very-high-risk level and 26% are at high risk.",
+    "existing": "Ergonomic monitoring protocols and proposed corrective postures.",
+    "shortcoming": "Tasks in standard greenhouse configurations remain manual and physically strenuous, limiting posture improvement.",
+    "doubt": "",
+    "impact": "65% of postures showed very-high-risk levels, 26% high-risk levels, with neck, trunk, and lower limbs severely affected in 69.57% of postures."
+   },
+   "strength": "weak",
+   "id": "c06-P4"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S67"
+   ],
+   "tr": {
+    "title": "Güneydoğu Anadolu'da kavun sineği (Myiopardalis pardalina) tahribatı",
+    "statement": "Güneydoğu Anadolu Bölgesi'ndeki kavun üretim alanlarında kavun sineği (Myiopardalis pardalina), meyveler fındık büyüklüğüne ulaştığında kabuğa yumurta bırakmakta; çıkan larvalar etli kısımda galeriler açarak çekirdek evine ilerlemekte ve meyvenin çürümesine yol açmaktadır. Bu zarar kavunun ticari pazar değerini yok etmektedir.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Larvaların açtığı galeriler meyveyi tüketilemez hale getirmekte ve hasat edilen ürünlerin ticari pazar değerini tamamen düşürmektedir."
+   },
+   "en": {
+    "title": "Melon fly (Myiopardalis pardalina) larval damage in Southeastern Anatolia",
+    "statement": "In the melon growing areas of Southeastern Anatolia, the melon fly (Myiopardalis pardalina) attacks young fruits as soon as they reach hazelnut size. Larvae hatching inside the rind bore tunnels toward the seed cavity, causing internal rot, unmarketable fruit, and severe economic losses.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Tunnels and decay destroy consumer appeal and reduce the commercial market value of infested melons to zero."
+   },
+   "strength": "weak",
+   "id": "c06-P5"
+  },
+  {
+   "category": "quality_safety",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S82"
+   ],
+   "tr": {
+    "title": "Düzensiz sulama ve mineral dengesizliğine bağlı kavun kabuğu çatlaması",
+    "statement": "Kavun meyvesi yüzeyinde meydana gelen kabuk çatlamaları (cracking), ürünün ticari değerini yok ederek yüksek ekonomik kayıplara sebep olmaktadır. Çatlama özellikle sulama rejimindeki dalgalanmalar (çift sulama uygulamaları) ve dokulardaki mineral dengesizlikleri (B, Ca, K, Mg, Mn, Na, P, Zn) nedeniyle şiddetlenmektedir.",
+    "existing": "Yapraktan mineral ve mikro element gübreleme uygulamaları.",
+    "shortcoming": "Uygulanan yaprak gübrelemelerinin çatlamayı önlemedeki başarı oranının düşük kaldığı bildirilmektedir.",
+    "doubt": "Yaprak mineral uygulamaları denenmiş olsa da başarı oranının düşük olduğu ve sulama yönetimindeki hataların çatlamayı tetiklemeye devam ettiği gösterilmiştir.",
+    "impact": "Yüzey yırtılması meyveyi doğrudan ıskartaya çıkarmakta ve ticari hasatta ağır ekonomik kayıplara yol açmaktadır."
+   },
+   "en": {
+    "title": "Melon fruit cracking induced by irrigation shifts and mineral imbalance",
+    "statement": "Fruit rind cracking in melons leads to heavy economic losses as surface ruptures destroy marketability. Cracking incidence is strongly accelerated by irrigation fluctuations (such as double irrigation regimes) and tissue mineral imbalances involving B, Ca, K, Mg, Mn, Na, P, and Zn.",
+    "existing": "Foliar mineral and microelement applications to strengthen fruit rind.",
+    "shortcoming": "Most foliar mineral treatments have shown a low success rate in consistently preventing rind cracking under field conditions.",
+    "doubt": "Despite multiple mineral foliar formulations, studies note a low success rate, with irrigation shocks persisting as the primary trigger.",
+    "impact": "Rind rupture causes direct product culling and major financial loss in commercial melon production."
+   },
+   "strength": "weak",
+   "id": "c06-P6"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "media"
+   ],
+   "sources": [
+    "S37"
+   ],
+   "tr": {
+    "title": "Aşırı yaz sıcaklarının kavun hasadında yarattığı ürün hasarı",
+    "statement": "Ekstrem yaz sıcak hava dalgaları Extremadura bölgesinde kavun ve karpuz tarlalarında meyve kalitesini ve rekoltesini doğrudan bozmakta, hasat döneminde ürün kayıplarına yol açmaktadır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Extremadura'da aşırı sıcaklar hasat döneminde kavun ve karpuz tarlalarında doğrudan hasara yol açmıştır."
+   },
+   "en": {
+    "title": "Extreme summer heat waves damaging melon harvests in Extremadura",
+    "statement": "Extreme summer heatwaves directly damage melon and watermelon crops in Extremadura, degrading fruit quality and causing harvest losses during critical picking periods.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Direct crop damage and quality loss reported in Extremadura melon fields due to intense heat spikes."
+   },
+   "strength": "weak",
+   "id": "c06-P7"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "Türkiye'de açık tarla kavun hasadında makineleşme oranları ve depolama zincirindeki net tonaj kayıplarına dair nicel veri kaynaklarda yer almamaktadır.",
+  "en": "Quantitative data regarding melon harvest mechanization rates and exact postharvest storage tonnage losses in Turkish open-field production are not found in the sources."
+ },
+ "counts": {
+  "news": 46,
+  "paper": 44
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

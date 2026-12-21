@@ -1,9 +1,9 @@
 {
- "started": "2026-12-18T12:17:36+00:00",
+ "started": "2026-12-21T18:12:59+00:00",
  "crops": [
-  "c03",
-  "c04",
-  "c05"
+  "c06",
+  "c07",
+  "c08"
  ],
  "models": [
   "gemini-3.8-flash",
@@ -13,7 +13,7 @@
   "gemini-2.5-flash"
  ],
  "results": {
-  "c03": {
+  "c06": {
    "status": "ok",
    "sources": 90,
    "problems": 7,
@@ -22,17 +22,43 @@
     "google_news/tr: 30",
     "google_news/es: 30",
     "google_news/en: 30",
-    "google_news 4s",
-    "gdelt: HTTPError",
-    "gdelt 12s",
-    "openalex/tr: 20",
-    "openalex/es: 9",
+    "google_news 5s",
+    "gdelt/turkey: {}",
+    "gdelt/spain: HTTP 429",
+    "gdelt/spain: HTTP 429",
+    "gdelt: 0",
+    "gdelt 66s",
+    "openalex/tr: 7",
+    "openalex/es: 12",
     "openalex/en: 25",
     "openalex 2s",
-    "gemini 128s"
+    "gemini 47s"
    ]
   },
-  "c04": {
+  "c07": {
+   "status": "ok",
+   "sources": 90,
+   "problems": 5,
+   "rejected": 0,
+   "log": [
+    "google_news/tr: 30",
+    "google_news/es: 14",
+    "google_news/en: 30",
+    "google_news 5s",
+    "gdelt/turkey: HTTP 429",
+    "gdelt/turkey: HTTP 429",
+    "gdelt/spain: HTTP 429",
+    "gdelt/spain: {}",
+    "gdelt: 0",
+    "gdelt 93s",
+    "openalex/tr: 20",
+    "openalex/es: 1",
+    "openalex/en: 18",
+    "openalex 2s",
+    "gemini 101s"
+   ]
+  },
+  "c08": {
    "status": "ok",
    "sources": 90,
    "problems": 8,
@@ -41,35 +67,19 @@
     "google_news/tr: 30",
     "google_news/es: 30",
     "google_news/en: 30",
-    "google_news 4s",
-    "gdelt: HTTPError",
-    "gdelt 15s",
+    "google_news 5s",
+    "gdelt/turkey: HTTP 429",
+    "gdelt/turkey: HTTP 429",
+    "gdelt/spain: {}",
+    "gdelt: 0",
+    "gdelt 76s",
     "openalex/tr: 20",
     "openalex/es: 12",
     "openalex/en: 25",
     "openalex 2s",
-    "gemini 89s"
-   ]
-  },
-  "c05": {
-   "status": "ok",
-   "sources": 90,
-   "problems": 7,
-   "rejected": 0,
-   "log": [
-    "google_news/tr: 30",
-    "google_news/es: 30",
-    "google_news/en: 30",
-    "google_news 4s",
-    "gdelt: HTTPError",
-    "gdelt 11s",
-    "openalex/tr: 11",
-    "openalex/es: 12",
-    "openalex/en: 25",
-    "openalex 2s",
-    "gemini 118s"
+    "gemini 91s"
    ]
   }
  },
- "finished": "2026-12-18T12:25:07+00:00"
+ "finished": "2026-12-21T18:22:13+00:00"
 }

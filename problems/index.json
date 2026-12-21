@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T12:25:07+00:00",
+ "generated": "2026-12-21T18:22:13+00:00",
  "order": [
   "c40",
   "c43",
@@ -123,6 +123,45 @@
    "date": "2026-12-18",
    "status": "ok",
    "problems": 7,
+   "rejected": 0,
+   "machine": 1,
+   "news": 45,
+   "papers": 45,
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "crop": "c06",
+   "tr": "Kavun",
+   "en": "Melon",
+   "date": "2026-12-21",
+   "status": "ok",
+   "problems": 7,
+   "rejected": 0,
+   "machine": 1,
+   "news": 46,
+   "papers": 44,
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "crop": "c07",
+   "tr": "Taze fasulye",
+   "en": "Green bean",
+   "date": "2026-12-21",
+   "status": "ok",
+   "problems": 5,
+   "rejected": 0,
+   "machine": 2,
+   "news": 51,
+   "papers": 39,
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "crop": "c08",
+   "tr": "Marul",
+   "en": "Lettuce",
+   "date": "2026-12-21",
+   "status": "ok",
+   "problems": 8,
    "rejected": 0,
    "machine": 1,
    "news": 45,

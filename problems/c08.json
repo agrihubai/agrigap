@@ -1,0 +1,1420 @@
+{
+ "crop": "c08",
+ "tr": "Marul",
+ "en": "Lettuce",
+ "date": "2026-12-21",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aydın Köşk'te hasat öncesi alınan marul numuneleri laboratuvara sevk edildi",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMkpFcGQxTk5za2hLcTRpcG1oc29UOUloOVNrSGNQWkZrV2ZQczhXVmVRZmhZbDlvNGFqZW1IZTB2MWo1ZUh6UnhSeG9SMFNyRW1ZcEcyQWdMc1lCTlpVSXpRUlNlWVVJYlExbVlrc19QZ1RXdjh1bGU3TUZhd3FERWlLWVBUMm1OUHRZTkx3VU9xLTZ3N0RuS0lBUVlOQTjSAZwBQVVfeXFMUFhQUTlWclpEbDRnZ1FiMi0yakJQei1vMlBZM3Z3WkNWM1lMOGRwOTFxaHZtejVVNmdzbG02R3RhTTVWcnJUb1NxbE83NDVXckU0NU93NmlQNUoyekVjRlhjSHNTdXR2NU9STmpYYU1ocEpQY2RmMGFheXNMcFFJNmF3VkRBWXQ2MmRZRHRLb0s5QXVRd2lSejVyTzBI?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Silifke’de öğrenciler sebze hasadının ardından marul fidesi dikti",
+   "text": "",
+   "outlet": "Yeşil Afşin Gazetesi",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS1hWbTZOS25NM2J2UGFOU2YzSWMzZFFKZVVsYjZtZWN2Q2xITVJDMThBV3dpWWxEQmVTUVVDUHZVbE41OGs0aU1CeDBkRzFYdW9aVHBWaVhKVkVBMXcyVWJ1ejJoZ083OHJjbmI0bkJ0dlI2TFBLSWd0c2I5cmlMelBhdjFyLS1BenM5VkZKeVhGVXBBcWYtVXZjYVdyTnNkSnc?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Marul ekili tarlalarda pestisit kontrolü",
+   "text": "",
+   "outlet": "İhlas Haber Ajansı",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb3RyazFMcHR5Q2ZhdGdzUUYzWks5WnpEamNrYUdoMjVqRkR2bGhrbTlFQ29UVkdaellEQ18xU1YtV3o0MDJlbUNmNnBXY0JhdzRwMU9aamJKcHZnNUJPQktnTnFkUTR3SWxkbk1CcHEzb2x4MnRWT3VKTkM4UE4tdHVzZTVJaU81dnY4RE02REcxVnNZ?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Iğdır’da Isıtmasız Seralarda Yetiştirilen 4 Bin Marul Hasat Edildi",
+   "text": "",
+   "outlet": "Doğubayazıt Gazetesi",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQckR2UEQ0ZlY2aWdLb25qOWJkNFZEckE5NHJXRjdaam1nVTJmbnlEbGFOdzV5eUNjQWtGS0gwN1lTc0daenJ0eERrVEpxMFpBRmQxSTgyT1dSb3pLVEpST0dzakdxTE5lenowaWZQMlFPVHl3cklfbEhqQWEzcVpEMlFWSzVfcUs4NnFwVDQ0MTM0N3E2R1ZHNmlKRk9pUQ?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Üreticiden don uyarısı: Maydanoz, roka ve marul etkilendi!",
+   "text": "",
+   "outlet": "Eskişehir Ekspres",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWUw3c2hHSDA2VFJ5clJQUTlwVElKNFpodUtmYm14UmEySzhRcUpGdE5UVW1KSHFTSjRVV0VKNEM4WjZyczZKTE5RYm12WUZ0MEdfSzltbHJBMFFZaEE5Y19jbkRPVW5GY1Y4N1ZRblU4TTFKS0xwX1lHdEhjX3NYUWhhZmxmSy1wd1RxT2I3Yy1mQQ?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Artvin’de ayılar seraları talan etti! 100’den fazla marul zarar gördü",
+   "text": "",
+   "outlet": "Karadeniz Gazetesi",
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMXFwUFAxR21YM2ZWaTNWT3RENVQzR29hel80TXMzQnpTaWhQdlRNZlY5UmlKbjlFWWYydHlQeEZ0eW4yd2dTcTJNMGZtd3h1dGFudXhnMG93TFdjZ0laSE1zd2c3TEFhcWZZdnNncndTemZWbURYUW5WYXhERmlCc2w5bjJvcHEwSlpJQVBBN005M1VqNk1vTkpUbVN5dG85UVpuc21vZzl6QklkblJkSUVNRjE2X0U4aXpqZERB?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Amerika'da \"şiddetli ishal\" salgınında ilk can kayıpları; iki kişi hayatını kaybetti",
+   "text": "",
+   "outlet": "Odatv",
+   "date": "2026-08-05",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeE1KLTR4ZlYwVl8wcWJ2aW40bDVLTzdBTnZrUEpnWWJHbGtOakk4VXBDZTY1bWUxaWJwdW92SmdSRWJyaFZhUUFvZkdEYlN5dVowTHoyY0NkNlN6cmNlVDhOSy14MUpxQjlLcGhfVFpvZEYyUEpjR0JoTzl2YzV4TXNRWkpiNEVH?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Marul kafanın babası : Antalyaspor’da bence bir sorun bir sıkıntı var",
+   "text": "",
+   "outlet": "Antalyam.com",
+   "date": "2026-10-12",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORWFGcEU5YnBCLXU5ZDNob1ZjRk9QbTl2YnN5clpmM25lX1NpSDhQa3NKNFdpX3AzSTZtOFR4OGZvNXlkYzRiSDlRaldOUXJlblBLclJEYXZpLWp4LUxYWjk4aTJMMk1aOXRqRzZ6dGNVVHhkLUNEb183Vy1neUJVZXBIelY1N1NJY25EYi00R2NKM3RVWGp2Yw?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bodrum Belediyesi'nden topraksız tarımda ikinci hasat",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-11-20",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZDQ4R2RCaG9Ldll0OENkUWJKdG5sbG5BSElVXzI1eWtqMVcwb1NEZTRvMEdkQ2RtWkk4M1AyT2R2eDdWUEstMkNYOFdXeDhBekdWMGo4Y3RfNlBvdnE5YzRlQWJCeFRhZlRNR1ZLWGQxSjQyaDk5S21uSDFWVG41bUw0YlhuOWNTU0cxcDdmSHlKMDd3OVNBUm95MWNHMS1Mdl9BZnNkdF8?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sakarya’da Sel Sonrası Marul Tarlalarında Zorlu Hasat",
+   "text": "",
+   "outlet": "NetGaste",
+   "date": "2026-10-02",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTnRxaXJOZ3dGZUtybGYwVktqSzVocTZOcjUtZ3NDWWJkaGkyRmJiUnZ1QkNWNTR2X0RzRkJ0UnNCeFNJNlBlU2VWMW1JSld5VE9iTXpqLXZtLXA0WlI5NFlIbzBRb01BcUFkaEJZTDlaZllKUHRESFJuMXlRTWphcldveHluaXhDbGFlZ1hLc084N0w0VzZn0gGcAUFVX3lxTE1RSVYtdmhMa0dyd3hQMUhNd0Y4UjFzRUZkQjJjTjJFR0NMbnBUakJmaGRxWjMzX2EtUktrcXczM3I0ZEUxeXRHZU9fWldVSGtUVFVsM2hHeHdCWlpHZGQ2eUZuLXJRWU5ldjZjSUlkeTN3UTd3S0xfQ21WSE1BMWs2N0tFVHRiY1poUG1SSjBydENGQkx4SUFpYi1xNA?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "35 liraya tarladan satılan marul yüzleri güldürdü",
+   "text": "",
+   "outlet": "Uzmanpara",
+   "date": "2026-04-18",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc3M1V2JlSV9lN3VGY2gtamhIb3NyYllfb3VFNEF2WWFLX3FDMXY4ZktmZWlSS04wWWxHN3dFSzdtaG9kVUJPQTdpX0FXbEQ5NFpvMXZSb0oxQ2dYODZ2SVBSSmlqbi11S3cxTG5CaEY1OTl0UTJQQWdIbWdpTVBwdjZUUDZ1dldGWGtDNmI5TnpHUlBMUVl4WUVmZ2J1TVpIUE5z?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Artvin Ardanuç'ta ayılar 10'a yakın serada marul ve hurma üreticisini zarara uğrattı",
+   "text": "",
+   "outlet": "Haberler",
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUU1YWkZOcE9ZMWhSb1lmUXpHbWVPaDIzeXdkVGRsS0lTcDBGTEJOOWJBSG03N05WMExMODVsLXRoY0ZGaEtxRmwxd1BIQ1l0MWVFd3FzVkhkREVVLWljY0RhRnVOdnJwS1BNNmRzU2ZRRWRlS3NZcWRwaFNLQmdsdHVtUW5QNGlqam1MamJNOURWMGtkcE5zTFBWSG_SAZoBQVVfeXFMTkVVd2Nad1c1SU1pcnlRS1ZEcmtFWmI0WkZPZElkSEtFd2VNWGJhQnVCeXNIT0pYXzVJVFdub1FKbldvU0JQYUJlZm1ZLTI3cWJwNTZPeEFNRmh6aXFXZEl4elZnNWhORDMxVzRpR0xHMlVlRHhhNjU5UUpKVUh5M0ZPN290c1g1WlhPSGxwU3RyTmFZRFhUSXF3QQ?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Serinlemek isterken hastalık kapmayın! Dışarıda tüketilen marul ve buza karşı kırmızı alarm...",
+   "text": "",
+   "outlet": "Posta",
+   "date": "2026-08-26",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRDNlTEhjZG52Zl9VbDJJSkRzQnpNNTA3VnhZTWN4TFRIZi1xSlVEcWVHbVI0Si03Qlp5WjNFX2gzVGRFd1IzOGlGV21PS2RYU2czcGc1MTJtZzBsT1NxdVUxNTU5TDlMX09Lb21VeVJyblQtZnFPU2VVREl0WlhUd2ZrLUlCMmVMQUJkOHhaU1RQaDRER094SjMxQmNFd3VFaHFKeFNocEtnRXJPX0JRR1RVU24ycHljVVRNVWRtMFpHRk8zcEVfVXFUYWhKNFZ2X0V1UkNJRld1MHdD?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Artvin Ardanuç'ta Ayılar Seralara Girdi, Üreticiler Zarar Gördü",
+   "text": "",
+   "outlet": "Mersin Haber",
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeHVhNy12ajBCaGE4YmVUemFDalRianoxN2dKSUg5TXpsQVRidHNvSVBWYkxNYmNTemlSUTFTSG11SXB0SDJRc21sLVNKeFVMOWhkSEZlbk44QXN3OENmeXVyODl6N3h6RFFzWmlUbzYxY1NEZVJiUEVIMG5jTHhfaGpScko4VVh4VDdGVzlxbU5PYzdGSXUxMDAyczlOMkxndG01TdIBV0FVX3lxTFAwVmhSTjItb0V5SEFsZURjZEZqQ1E1bkhTTlFoSVJhem03RUJQRGo3alkxT3I5TnJEV2NDMFllMEJpTk1pZVp0V01LTHo3MnRwOC1LdmNZUQ?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konyalı çiftçinin 50 milyon lira yatırdığı ürün tarlada kaldı",
+   "text": "",
+   "outlet": "Haber Dairesi",
+   "date": "2026-07-16",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVGIzUWVSbG1wTElaLV9BUE12ZWMyMk5feUU3bnduY3ItcE1qaEpiVERIZXBKWFdiOEY0YnVXbE1wS2NzTjRlRzE2aEpZOVRMUkFaU2Yya0h0MmRtNDVOenpGd1hnNVg4aVd1bEg4STRTN1RoNmtNeTFub1dnd1ZjQ1g0V2E4bGpyWWc1cW1vaXB5NTRLUlBfbmpJOHlBY1BNS2c?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ankara'yı Fırtına ve Dolu Vurdu: Marul Tarlaları Zarar Gördü",
+   "text": "",
+   "outlet": "Akdeniz Gazetesi",
+   "date": "2026-05-14",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWWxxX3hQVmhadmtoTUVFSnlQLVJHVXpWeFQyMkFZRTFINHlfT3pGSGJKWlhYV0I3SmRiTkJQc1Q1RzJ0bUZfSXdKcVRzZThJUk5pTW5nOHpJczZNSGRKczZBNGI3TU1vXzY1ejlKWURndC1SWmRyMHZqck5nb2hKSE9BY0hIMDFsODMxVXVWb2hGM1RH?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarladan satılan marul 35 TL'yi gördü!",
+   "text": "",
+   "outlet": "Haber 7",
+   "date": "2026-04-18",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc3U2eUtRV1NMWlNQaVZKM0VFODE2Mi1xWjBraHgwckJoRDdjZDRXck1sdjVRZ3ZXeUVlQ2Nzbk04UzREMW1LeW41SnZ0Ym5pdHhfSXlnSm1qYUQ0SUpvTkJoZ1FfSkZxMnRMa0dUWDBEaTBuNW9HYTlDNGFXTnJzbWROUnVxMjJnUXp2ak5B0gGQAUFVX3lxTE9pdVgxYWJEOFFLNENmblFEbkpYcy1GbktjVnAyNkdIZWhiWW1PTVB4SVBjbUV2VW1PenJldDlkWGNhSWM3QUl6SXl0c1hWV3lzT29aaWh5b3hka252UlhXWGxOczBxT0I1XzN0bXlKejV2SGRkVFlGbkpjREFEdHlRcWFFZ0I2WWxFUE5iazBKYw?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Marul salgını can alıyor! Hastaneler alarma geçti, vaka sayısı 20 bini aştı",
+   "text": "",
+   "outlet": "Milliyet",
+   "date": "2026-08-04",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYmZkUy1UdktUb1YzWnYtTnp0NEFUN0xmMWtGMkk0cGwtM293MzJBZWtHT2tBLWhUUHYyZzhiZUh0MWF0V1dqVkc0STZ6bnZ0X0JfZ25tZkNLd211R3k3NEppSlhwemExbWJ5dGZjNE5oT3pFbU5wQjEtOUJwMnhwbUQ4aVJ2eHdkZHFPZlg0c2JmUHNOUEduNXNKdWxhcV9tNFVPVkVVRW9SeTdaUV8wRUdfNGxIS01UVzVQeDg5SkNscDFf?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sakarya’da Sel Marul Tarlasını Vurdu: “Sağlık Olsun”",
+   "text": "",
+   "outlet": "NetGaste",
+   "date": "2026-10-07",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWFZnMjJTUDVCNUpSbndKUjlsWGpRSWFLakhoZ1h3XzVISmFkN3ZacE5vcXZ6UVg3bEg5bHZSd0dsdkM2dUFKMW5RZ1NDcGk3MWlfNWFFREM3b2Zfc2otTzZnMVZBaEFrWEh5NXFhX280NkxzQVRLYUxxV0U2ampUWHhFdk5BN2pfQkhXVlI1T0FUUdIBlwFBVV95cUxPY2xTcnRYZUkybXFLV1BFS3JsV0xVaXk2NzBEWDZVVVFHcXBPUGkyNDBaMXFuRE5fc3FlNUN2Y19MT3RKMEJ6X09URFVPd0owUE1PVnNudnRZbmJXZ1J0d3BCYzRKRURkZ3JxUXBidmNJQ0hrRTdnbjNmSEYyUU9kd19xWWR3aEJDYmtzdnNqS1FYc2VSb3hB?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Marul üreticisi: \"Geçen sene kasasını 250 liraya sattığımız marulu bu sene 50 liraya zor satıyoruz\"",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2025-12-19",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTVdpaFkzNFpmYzZpeVNOSl9OSVZoS1NCZ1BoUHNsem1iNHFNWkpHd1FVVEZVMU45d1UtV0EyQmw0R2FqU0N4MnVaMHNKc2ZYclM1WEp6MVNxNUZuelJQeUQwNTNZWW5yc3pMWWkxZEs2NUxUSVZ3TUdwSGFLaGpSYzduRUQtaU1hQlNUNlU4R1NISU54MmhscEdPRGJKOVBSdHJ1Z19uMW5mTEFDZ1ZpRTRqQlZsRHdpeThKV0s5aXJneDhCeUc4RE5vZG5kTE8xNlZj?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Zirai don endişesi: Marul ve lahanalar, karpuz fideleri zarar görecek",
+   "text": "",
+   "outlet": "Gazete Duvar",
+   "date": "2025-02-24",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYk1ZOTJRTU04OXFHQTMteVE2c1lMQllzWDZCN29aUGIxQTVYLV81bXNrbEpMVDJNbVVIaEl3VkdtRDFiNlFLZ0g1dHJIVDlCWlRHM1RuWF9XNVYzMzh2RnVrNVR4bjBRQzFadVc1dmZkbm9TRFNmWmZaQ182RDE3SzdUUU1tdDBjUnFSQjZqNWlid0dZbFNYblZOZ3pROWlRVXVHZEUtamdyQVVfdlgyMGdn?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Su baskını mağduru üreticilere marul fidesi verildi",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-11-05",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa2s4XzRZRVVWc19sREFnb21JbUxaU1NSZ2JoNUlEekJfdmhLb1dLZmhLZE8yazJFSm04aWFsaEZYMVp4QWZVczZRdi1RdjVoVFhzMFp2UURLOTRSTHpxT1pDLTdmNEhENkhYRXJYOVRDRkhQaHU0SUlibDlreWtRNE42OXNud1JFbUpJWEJNTFpZVnJXT2JTUXpHSGdveUw4?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "5 liraya düşünce zararıyla ağlatmıştı. Bu yıl üretici mutlu",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-04-05",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONldxY0s0WUItMENlOG9aakdTQU5SV2wxbHpCUXhPc3ctWHE3VFBTcnlDT1BBV014M2wyczlMbUhfUURnTmVER3FLcjBtVEtYdXFkY0M4aXoyeXlKTGxmbE9EN2tORm1YdnBSdG1QeTVMZHpCMGU0SW5MMkVqOEVqandWV1FiN3FpdzJJZHFTR3VYMWdxMC1UQk1IR2loc0ptSmZBaEJUVXRGNkFWS0hVRA?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hamile kadınlara hastalık bulaştıran parazit tehlikesi: 'Yemeğe hazır' marul yapraklarında tespit edildi",
+   "text": "",
+   "outlet": "Sözcü Gazetesi",
+   "date": "2025-06-21",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSlBMY254SnRzQ1NKRUNsaFkyQUpSeGxKNDI4WkFCbHh6QXpKRDZkaWd2M2EwMkNlbnBUcm94LXMtUjlCb1pxblBDSm5fNXZpNl9IdFFubDRnMi1KVWZHQ3dkaFlvaGhQT0xlUmZIbUNkUWdQUm55dzB3U2xxdjl2QkVjZGZZNW1EcndhZmVoSmtPQkRxQ0JyT0ZJUU9qZ2pEUUtUVVhBSTF3bGVyeHpUSWVJbzFkTmhVVE1uRnhGQnd6ZHZFblE?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya’da hasat öncesi pestisit denetimi: Sofraya güvenli gıda konulacak",
+   "text": "",
+   "outlet": "Saray Medya",
+   "date": "2026-10-01",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTzZRT2dJWFppRDdtZFlib2c5djZrTEpWMVFzOWRvOEdBUGo4dEc4LV9ieG5fbHBWTlh5NzhaRzcyaWtlYS1MWmVnVG5iek82d0xhMUo2VGQ3YzZiSGlfYWhYbGNDT19xR2FoTU1uVkZvaWg1a0RVWXFQUlR6eFlKQjFCMVRYRFBXcEM1OHZkcnZ5YlNEVzNmbzlRMU0zTkxGa3ZUUGVEVzRkMjF3N2lpRg?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Artvin’de seralara ayı saldırısı! 100’den fazla marul telef oldu",
+   "text": "",
+   "outlet": "Haber61",
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYm45ZEE0YngzUHBoeEFxaW9DVHlHSS05OHNBbTlIS1JTbURhQjZHOVAzZm5jR2E1MVNYR2pfbDlZYXFaX1BicTZqQ01Dak05ZU4yU1RBSUtkWkFzb05YZlpiRFJjUmZObUdFVlZJZE1aZlNSenFRYTlwcXdpdUZRN24tVmFhSmwtT1NkTlU1VHgzdGkxN3dmX2hBNnppbk1naTZB?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Erzincan seralarında hasat mesaisi başladı! Üretici verimden memnun",
+   "text": "",
+   "outlet": "Gazete Vatan",
+   "date": "2026-05-13",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeHVwQkJ3Z1VDZ0M0NVhaMUEzRDItX0ZXLWRjLUsxN3FJb0k1Tm1lcDlkQmJ1UUVzRmtxX2RadTczanpiVkNidVY4N041X1lHX2J6b1dJYzFzYktyWk9sSEVPN1BwWEJKeFU3bnMxZlBURkFadjI4OHgxN1phUHFIR3FRLTI4Nk5xZk5sa3pLXzVLUF9jMkdzcjBlMThUV211VTRJa29INHZyTEhQRmc?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şanlıurfa’da iştah kabartan üretim: Topraksız tarım! Sadece 45-50 günde yetiştiriliyor…",
+   "text": "",
+   "outlet": "Ajans Urfa",
+   "date": "2025-04-11",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0ttZHJiSXBLc244UnlzcTRiVmdqQVc4b2FXdDYzMVkwNU1LVnRPYWN6TUJ5d1NBbkstUl9TLVlqRmFXaF9MLWlRVENhdkE4b0VaLTNQVjJCNzYxNU1EMHJ0ZHh4WEpqZGpUT2tQTG5xall0Vm1BS19XOFJSeXJ4NHBTUWJVVDk2SldCWmxjb1VWNVhNOUloU0xwYXpUZVM5SXROdUV1SWR4a2NhSV9NTy1fTlA5cWtXVHhhUXpfQXY4QdIBxwFBVV95cUxOOXNkb2NjLVNCdGFsR2k2VVpOUkt4Z0p3MXh1eUYyZlBJX3ljSVJFdGdvazA3TURUTlVLbm5RWmJiQ3pnVmRRbkFtYjBEWnFtcjNlMml4Y0JCa0RyN0RqMDV5dTVoV2pHbFRmT3NjNklOM2ZCNXZRcHlNM3RhLXE3MzliUHo5U01ldHBvdnBfeGxNd0hBNEF1cVFkN29UOW9lMTVoYk9UbWRwYUhXTHQzYndJYlhiOWdDbGZxb3hsYTRvZlViUjZv?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Marul alarmı büyüyor! Salgında ilk can kayıpları yaşandı",
+   "text": "",
+   "outlet": "Bursada Bugün",
+   "date": "2026-08-04",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMjcyanc2aDl2bkE2cVVMWnNfYjd4M2VvamFQcndMT0VSbjBIWkRuQ3Uyend3RHFIbG1kRVVPdXBBSVZ3a09RNlQ2S1BCS1dnaVdhcUdjamtna05LM3FKX2JnVmpSZW1UNE9RUVQ0MUp3NkNFdUJ6N1o4ZzVJakllRHJZNWVjVmhqSy1XMEkzQ1R2VlZDUDF4bnVOTUMzeUtHSUIwaFJn0gGoAUFVX3lxTE5JYzcxZ2x5bWdiSVlUUHBrWFRHMzJYNF9Sa18xTl8tM29RYkVtOHBhM0ZMWjc1QmFQR1pKRHZUMkFtUnpfb1pvZEFSVE5zXzNfSHdWZWJud3V6b1UzNHNqMS1FcmNMbWQ4U0NhTnBIS01zMHRSSEx0VzNDYW9SdTRCTVBIRGY1M28zZVJ1RmJUeF92cC1PZ19iUEZhVWtkbnBMNmlsUXFoWA?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Giresunlu genç girişimci topraksız marul üretiyor",
+   "text": "",
+   "outlet": "Alucra Haber",
+   "date": "2025-11-16",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSlBIRjdVUGg0NXZTR083eXJHSzczS05Ea2xtaFFpd0FsZW0tMFBLSzlUYkZNNEhVMXI4ZEVQVENLSDdHdFhWTk5FeG1SeldJTGtYODY3ZUk2ZVRXeU0ya1RRWWxqMnJ2WnotSDRtZEZkdDZ6TXZIcXprVGMwODAtajJKTlY2NHRJalpudkhLQXAxTmZtV0Rr0gGcAUFVX3lxTE5yZHdMMXhIUjNfTWVkZjcxYkZOdmVvaGk1LWRhRmVXUVZJWWpvSzR0dUpPS20xX3dpQzBja0JzUzNjdlV1VkQ2dGR4dmpYVXFuX2VqOW5KU01GSkJsU0VSZjhQdS1SSnNheWgwUDBzU2Q3TWUyWHNwY0JJcGg5aFl5SUJqN2Z6NTBIeF9YUmxzMG1fQzhHTWc4VzhvRQ?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"La IV gama sigue prefiriendo la lechuga de campo abierto a la hidropónica\"",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYjRhbnNqMUF0VGZDNjV0YXQwWHcyb2pxdVNwejhiUE0zcmJ0dW5HTnZLSDRjUWlxRkFyTlEzSUlMNDZFWXZQcUR5RWlWNkZCR1dFVTlNaGY2SjhxSUpBYVI5dDFoY2tYUmswY2Q5WWlOcEI0OGFlc1R0Sk1fWUFNcW5vQjVfYUdJbkNXV3cxRDBDa2Z0a25kbWdENW5EUWhRTUxpQzItbi01Z0MzMGtWaE1pWEFCZWtCcHpocVVMNA?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "GrowDirector automatiza un invernadero NFT de lechuga en México en menos de 24 horas",
+   "text": "",
+   "outlet": "https://www.hortidaily.es/",
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTmE5MDAyNmZnVXRHb3ctYUNjYURoanR4Y0FKMWxUYUs3ZEl3QWRGNlJMNmtLREpsa3dvN3NDYzBwYVdCNmxGU3BUaDMtYWVFZ0d5bGw2ZkRiSU5VRzgxV195cE9LVWlNQ3V1bXBnR045eG5wLTIyS1JvVmppSk5zaGltY3VEWGdIaGhRaHFUc2Rua2IxYy0wUjZBbWFWUjhqbUFYdEEzSmRPN2kzcktkODBIdkdic0VOVXFabkJBcTZVeHJXcVE?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El precio de la lechuga se hunde: Murcia destruye el 30% de la cosecha para frenar la caída",
+   "text": "",
+   "outlet": "MONCLOA.COM",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT2doLTJ5UktXdTg0UmI2UFZLZXpCcVhQcFdDX0lSbXo4OFg0S3hSLWVfbUkxZzhZRjdMbW5wcGVBcTdwN2ZGZ01ueTUxTm9CZjJPNTNJNEwzTFU2RTJCSmtkNWxjaEdOVzltTlVWVzZiTmljZUh1ZGhDdUx0UkUxWVlxNUNYUFQ0V1YwMXR3?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"La presión sobre los precios de la lechuga es constante y no responde al incremento de los costes\"",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQ19mYkRaWWdNNEVxbWFQSXA2eDhlRTZQQVlzOEJsWWdrWEhId1Q0cDA1dlVOa1ltX2xHUFlKNXVTR0dyTUxYT2h1N0hRM25hMlZMeWs3NWpCWGdid3BBZ1lqVzlzcEZ6TlZPaVFfR0hTRHMxQkFGc0RyS2J6VTJxR0htd0syUUl0b292cm1hUzc5ZnpPZzJSYktWeng3b2pNQ3diWTk2LUJHY0xMZG56Ml9FRzRfWm9TbXBaNFFaSG9MVWhSV21qem5xZFhEQnJ2QWFIbnRYSnB0MTh6WlVv?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La agricultura hidropónica, al rescate",
+   "text": "",
+   "outlet": "Food and Agriculture Organization",
+   "date": "2026-11-10",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03RTNmSEhoNGwzT2RMOUlKczY4TDVYbWRFcmNfcHgzd1BwQlF3YkU1cnVtVXJveWdkWFN3TElZQ2w5cm9SNzBDR3JrSmxpRC1QM3pWZ2lVTVo4blc1RExTM2lEZjZSQlBUUmJZTm1xcEg?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Alertan por una enfermedad que afecta los cultivos de lechuga en el Valle de Lerma",
+   "text": "",
+   "outlet": "Aries On Line",
+   "date": "2026-10-20",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU1lpN3FBazNDNy1YUWdrZmlDUWJLb1JObkxoRzNJZ3c5OTBVRkl2THluVV9yM1NLMGxFMUpoajhINXJMVm10YjZoNlFRY01KdGUxTEN3NDl2WDl0Nk1RQjNGU3BJWG5ZVXZ3WHZmQU5teTR3aEhteGlRQWxMTk9CVjVQQTN4Q1U1NVpsbWVTNWhfY1Q3UmhJUjU1dXJJeU85N1VaV0tkM1JISzBzWWdGRWdJWHJxeHl4NVBmTlZ4RjdOZ9IBugFBVV95cUxPYVBCNW9uZkhaVFYyUzdJQ1dLVjNiVl9BakdJTlVzVWVKM3FJbnQ2Y2M3VGdKSWo1MjBZMzFGbkNLbC1Fa3JsWEJ0eGRGZDVPWWtvcjY5UnF5MW9fX1h0Z1B0ODA4MjlVVlU4YVJodEFSNnNyek12dF81amhHRGFPSHVObHc5VWdLMUZxX3JFWmpMLXBYM215QkJfeU5FZTBWOHRtSTM2REJoOWlubXdLbk5QRzJmSXowcnc?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Taylor Farms Guanajuato suspende recolección y proceso de lechuga para EU y Canadá",
+   "text": "",
+   "outlet": "La Silla Rota",
+   "date": "2026-10-08",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcjJRQnVnTTlZNG9qYVhsb0xjX2JoMHNmalNUR2hPZWxfcXlrMjhfOE01V1hwNjFybFFWOC1ZeVc0ZlFLcWJRczNkX2sxcWtuS2M2bVZrclhqVURhZmZzckhoOG5VcUhSYkhLX3d2UVh3dWRpTUZyVFZ6dFk3cFZ5UTVuRE1lTGs3LWdReXU5ZmZvUTZJQmFpRGRwOFE5aUE0cDJoZFY1U2ZOOWhhSHByQlAxbHlvVi1DRE1ONlBqbnBBUDh4TWtDOExGdTFMZXItdGVYYTFBSFhzY2hDdVlr?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Rijk Zwaan aporta soluciones frente a plagas, mano de obra y desperdicio",
+   "text": "",
+   "outlet": "A en verde",
+   "date": "2026-02-14",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX1hHR21HVnpYZ3hubUhfYmlTajZKaXAxNmlJTTZrMmtpa0s2NXhXQkRnTVl1WUd1R0hwdGZ1MGt0TDM4X05xUEJSemIwb0N2TkY4ZU9QcHp5N0NLMS1kZG9uY1RXUW1CUWpqS0NMb1ZrUDlpME94MFY4UFpjeGU1NV9iYUVOOVNoT1UyNmxHTlF0S1RIQXRXeDBXNzY?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Saltan las alarmas fitosanitarias en Galicia: los agricultores están en jaque por la brutal plaga del pulgó...",
+   "text": "",
+   "outlet": "OkDiario",
+   "date": "2026-05-22",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSmdEVnNicG1SajJJUHBTNnNRcEtHVUU0VEdSX0tjVElCNGIxMTl5c1J5b3Y3SFVwUlhGMHlNOWdSYVQwMHpkZnpKcUo3UGdycnh3S0RLVkoxVkVCX3FNODNGVURIdVZyVWIwTThDdVJqN0dTUmUxYVNYdzlwaXhSS0FmTUlGN3Y5VnFMR2otWGhVZTI3Z1ZSdGRPNkxicU43Zm4yTFBidnBjdkpTZTV5c2d4R0xnZWlZSGxYNVNrZXgwMS1QUVZRT2dLeHR5cnJ1cllJUFJPbmpiUdIB3wFBVV95cUxNd2VIa2FiSGhIdVR5TUUyYTgtQkdIZ3ozU3M3dGZBTzVKX1JzWmJwT2wtR3FtTlpaQjNObWJvNkxoUDBlX1ZLNTJVTEhXYUo5cHRndjdDYU5CaW80Nk1TSldTam1USnhKM2NhNGF2WUVMZFZCdTd5RWVNempXZVV5bDN4SUpHRW5XcndkdHhLZXBuNlUtSDR1YWd0RjZGbEdianRNU3RjLVl4ZkdYZXNQcU5JZEIyMUIyUnVna1hYMjRVWlhfZFcxY0RBUzAwWHJXN2pzbEx5anZuY2Fsd3BZ?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "VOX exige al gobierno de Sánchez que autorice el fitosanitario Movento para acabar con el pulgón que está arrasando las cosechas de lechuga del Levante almeriense",
+   "text": "",
+   "outlet": "VOX España",
+   "date": "2026-03-05",
+   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNQWtNc1FNSWZ2Vl9WNzRsYWFWcTRFaUFtZnNZbHRaVlRiWE9yMG9pcTJlMkI0SUFEOTZ3dHo0Z3pGVk1wS3Q4bHJHYTVVbEdWalV3cE1kLVlCRDNfY1dhX3U4VkRhRV8tNXJtdFlTQ2hoRlpPejRUSHZlQVZ6OWNtM1poajN3QnBjSGFUTmZORWNKbXN3cTlCZVZPbHJaLXJPTmRPajc0WGdIU0JtNXAtOWtMR21TY3V1ZTB3eWlRX0dSZ0xvRkFOYWFBLVYwYURCbEc3NG9kUWlvZG1rcm1uQlhWNTZGZGpQZTVacFdpaWpJVjI3aDlDZkp2SXUtaEt0T21CYlloMnhxMlcxYmVWcVR2aWdQNGZ0S0lBUEtyTFJUeWM2RkZVSWQ2VUtKeXpBM3VJTXlLTWVDcXg0Wks0WjRPZDBoQdIBywJBVV95cUxQdXA4RHRSVS1iVHB6M2gxdkVNMUVyV2JVZkszOVB0NnlnbEhRMlhTYkltVnlkdmlDUFRoRHJIZHM2ZndxTWQwQ0xmOWZfR3RFYU1jWll4Tl9VcnJCRVRKdk1wTUhZRzF4cnZuMHhLRHI0MXdJY1c5ZmlHdk5vRnF2WmQ2Z0xRYXdrc3VQVGRMMUx6anZsclVJMVk3ZEhaQUtoZ0VKemJmX243bXJLd1VxaFZXNzkxLUNMZ1NzdDA3aWlVRFBnOHJlNzZIbnF5OUVjM0J0WEYtRDh3WnVQX2NKaDJnQnpJelZMVHpkOUtZUkluYUVQTWdZSTRjNE1nUUxydk50OUJZZktqSzg2NkJtNklKQV9OMmpBY2RvaGVYQS02b0xPYjZlcHczVlBNcEhDa3hBRGdzcGkxMU8yc0tWb0trR3dLb1BESTNR?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los agricultores de Lorca dan por perdida parte de la cosecha tras una plaga de pulgón que afecta a más de 6.000 hectáreas",
+   "text": "",
+   "outlet": "Cadena SER",
+   "date": "2026-04-13",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRFNSLXMtUXhxNHZfcmNXOVBza3pBa3A4bzE4V1lGREk0Wm1xQmxpT0ZndlQxbHVrWDMycl9aekotTnI4blctQ0dFOEJ4X1l6ZmEzODI2MVd0RERTTFNydmVJQnBUa3ZqVXg5dXZaTXlCc2ZCbVZpTjNOWmlNaXJ6a1ozajl0SGhERHdONmkxeEVDNVBvWmRGalY2MjdNUkFxQTRjZS1aZ3VQdE12QzdRbXRISkdNR1luYm1TMmdmSVB4cmc3ZzN4RjVZSG9vaWN5YXRqbllXS3ZkNUsxeEMtLVcxZE5QSUZMd1BpelZ0SFhVdXg4Sl9B0gGLAkFVX3lxTE9RVF9tT2Nnd09jV3FydkgxdUl4RXVkNm5yTF9DZGxRY3ZPNUNPSEVmX3dXdWh5MkxheGxFRnhoYmRDWXhnbDJXcFhPRDNEbFlaTmxQSThqY2NuQTlnMDhTZGdlNjFhNmkySVQ5a2FCTmpwYWl1Y0JGUkdmek14NDR5bnk5ay02MzA1djVVWnQ0bGhYSTVvYjFVSjNDaVVwWERzWEpVVEFJc0RsbUNubmJKMC0zSTI2ZE4ySnI0bnJpQTZfc1NyQVlOZTFmWDNTbXEwdk9LOGhhZWozZHJCZzdEZ3VOblYwTG81WmZZUTkxaFUzVE4ySkFHU2ozTDRhV3p0RkV4clhMWW91SQ?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los agricultores piden ayuda para combatir una plaga de pulgón que ya afecta a 2.000 Has en la comarca",
+   "text": "",
+   "outlet": "Actualidad Almanzora",
+   "date": "2026-03-05",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2VmM0WXFyQlJwaTVNOC1yaWdZcndFbGhDUW4zRlhGcERMclBCbVlnR1dMWGp6ZnVEWU5FOVhpcmg3LXVSMTFtY1ZNMkw2UGxrTFppZ1lhVnVCRy16?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La plaga de pulgón en lechuga pone presión fitosanitaria en Galicia",
+   "text": "",
+   "outlet": "hortidaily.es",
+   "date": "2026-05-25",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMTI0cHdSNGo1YWktUnVfQlNsMW5aaG9OOGd5YWU1VE5fNkN6b1EwM3dFd0JDQXRVOGIzU2l2dl9zTkY2X3VINGZzUGk3WXFnVll4WVhneTN6V2NxTDhFTWQ0c2dydGdZOVFwbi03dEI2b1NrU2k5X1E0UVAyZ3ZFYUN3Y0I1TjlBMngyLUpSNGJKZEE5dDBFMHZIOXl3OUdiRXlGTldyYjhnbC01TjRJ?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Alarma en el campo murciano: el pulgón arrasa cultivos y el sector exige soluciones urgentes al Ministerio",
+   "text": "",
+   "outlet": "La Opinión de Murcia",
+   "date": "2026-03-04",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVZ4TG9CTm9LQmVUYnZYVEFGT0VUQ2YxTXdLTVE5TGtHMl9OMjlNeUU3eHFXdzZvUDVQblVFa0t6ZzVNSExDSDJuSE4za0tOSmhPQXo1MUE4ZUFZSkMwZE9xNFhfdVVJYmh6Z2wtVGtoSVRSZWFMdF9GM0UzaThJbWRvSjJEdmI4Nkk0NlVOcWljT3c1WnloQ1E1TlNvRDVpbDdwNHl2Y9IBrAFBVV95cUxOLUhHMmJCZEx6aG9kZkZqWjJVVnQ0VGw3LVV0U3N4aW83VE9MUjN4TDZ6a1VWeGJ1MlMzejV2T1ctaGZaOHdlWXJURzQ2SXRIdDN6R196QURjT3A2VkdidlRPcWk5WTN0X1VPa0lUdXJSczNiQzZTeF9lUnFwSUY1SjRoVTVfMzBJRG1Ha1luOGdxZTVpdjBBT2pvbXZ3N2JhSExUMTVrNUZabzB3?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los agricultores destruyen hasta un 30% de la lechuga en el campo para regular los precios",
+   "text": "",
+   "outlet": "El Nuevo Digital Murcia",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNWlGSnJVbzdsVTRvMC1ScWZud2hEWkJaS1JHWmhYQWxES19MMDJZQVhCdUtqNTFrczVzcTBxV3cyaVZDbWZlMVN6LXlQeVh4TGJVd2psenpveXVnZ0tRMG45OXlOVjRpUDY4bm82c3FaLXlDVDFaNkxoQzRNa3dCV21aVFFlN3JxMmhzdTNVUGYyOUZoRmxNM0RuRWY5SmRCb1BTYldsN2ZxNFJ3bHIxTDFLVV80WlNWUGo5X1Blck8wX0pzdVdocmd3?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’ de Marul Yetiştiriciliği, Sorunları ve Çözümönerileri",
+   "text": "",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7240728136",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Konya İli Marul Ekim Alanlarında Sorun Olan Virüs Hastalıklarının Belirlenmesi",
+   "text": "Lettuce (Lactuca sativa L.) is a member of the family Compositae (Asteraceae). This plant, which is grown for its leaves, is grown in open field and greenhouse conditions almost everywhere in the world and in Turkey. With the present study virus diseases of lettuce and their prevalence in Konya province was revealed for the first time. For this purpose, leaf samples were taken from lettuce plants showing virus diseases symptoms with surveys carried out in Konya province lettuce planting areas from May to August in 2020. Then the collected lettuce leaf samples were tested in laboratory conditions by Double Antibody Sandwich Enzyme-linked Immunosorbent Assay (DAS-ELISA) method to reveal infections of Cucumber mosaic virus (CMV), Miraflori lettuce big vein virus (MiLBVV), Lettuce mosaic virus (LMV), and Tomato spotted wilt virus (TSWV). According to the information obtained from the results",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2022",
+   "url": "https://doi.org/10.24925/turjaf.v9isp.2532-2536.4919",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Marul (Lactuca sativa) Bitkisinde Sorun Olan Verticillium dahliae’ ya Karşı Bazı Biyo Etmen ve Organik Maddelerin Etkisi",
+   "text": "Bu çalışmada, Verticillium dahliae’nın gelişimi üzerine bazı fungal (Trichoderma harzianum, Trichoderma virens, Trichoderma asperellum, Trichoderma viride) ve maya (Saccharomyces cerevisiae) biyolojik kontrol etmenleri ile vermikompost ve salisilik asit organik maddelerin etkisi araştırılmıştır. Çalışma in vitro ve in vivo koşullarda yürüyülmüş ve in vitro’da antagonizmin derecesi ve yüzde olarak engelleme oranı belirlenmiştir. In vitro’da inhibisyon oranı en yüksek olarak belirlenen T. asperellum ve S. cerevisiae ile vermikompost ve salisilik asit organik maddelerin, in vivo’da marul (Lactuca sativa) bitkisinde sorun teşkil eden V. dahliae’nın gelişimine etkisi incelenmiştir. Ayrıca organik maddelerden salisilik asitin V. dahliae’ nın gelişimini tamamen engellediği belirlenmiştir. S. cerevisiae ve salisilik asit, V. dahliae patojeninin olduğu uygulamalarda kontrol grubuna oranla bitkile",
+   "outlet": "Uluslararası Tarım ve Yaban Hayatı Bilimleri Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.24180/ijaws.1036227",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Farklı Azot Kaynakları ile Yapılan Yaprak Gübrelemesinin Marul (Lactuca sativa L.)‘da Verim, Nitrat Birikimi ve Maliyet Üzerine Etkisi",
+   "text": "Bu araştırma, farklı azot kaynakları ile yapılan ilave yaprak gübrelemesinin marul (Lactuca sativa L.)‘da verim ve nitrat birikimi üzerine etkisini belirlemek amacı ile tarla koşullarında yürütülmüştür. Bitkisel materyal olarak bir adet yaz sıcaklarına dayanıklı kıvırcık marul (cv. ‘Bohemia F1‘) çeşidi, yaprak uygulaması olarak da üre (CO(NH2)2), potasyum nitrat (KNO3) ve kalsiyum nitrat (Ca(NO3)2)‘ın %0,4, %0,6 ve %0,8‘lik dozları kullanılarak yaprak gübrelemesi yapılmıştır. Yaprakta toplam azot değerleri %2,20 (KNO3 %0.4) ile %3,00 (Üre %0,8) arasında değişmiştir. En yüksek nitrat birikimi 2610 mg kg-1 ile Ca(NO3)2‘ın %0,8‘lik uygulamasında belirlenirken, en düşük nitrat birikimi ise 2070 mg kg-1 ile sadece taban gübrelemesi (NH4NO3) yapılan parselde tespit edilmiştir. Farklı azot kaynakları ile yapılan ilave yaprak gübrelemesi sonucunda marulda en yüksek verim değerleri sırasıyla 4926",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2020",
+   "url": "https://doi.org/10.24925/turjaf.v8i4.971-976.3243",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Marul bahçelerinde görüntü işleme tekniği kullanılarak yabancı ot popülasyonlarının tespiti",
+   "text": "Kültür bitkilerinde önemli oranda verim kayıplarına neden olan yabancı otların kimyasal mücadelesi, insan ve çevre sağlığını olumsuz etkilemekte, üretim maliyetlerini artırmaktadır. Marul bitkisi gibi bazı kültür bitkilerinde ise yabancı ot mücadelesinde kullanılabilecek herhangi bir ruhsatlı bitki koruma ürünü bulunmamaktadır. Büyük üretim alanlarında bu durum önemli bir sorun arz etmektedir. Yabancı otlar ile mücadeleye karar vermeden önce yabancı otun tür teşhisinin ve yoğunluk hesaplamasının yapılması gerekmektedir. Geleneksel olarak çerçeve atma yöntemi ile tür ve yoğunluk tespiti yapılabildiği gibi son zamanlarda konvansiyonel çalışmalara ikame olarak inovatif yaklaşımlar da söz konusudur. Görüntü işleme tekniği ve yapay sinir ağları, yabancı otların tür teşhisini, yoğunluk hesaplamasını ve bulunduğu konumların koordinatlarının hesaplanmasını mümkün kılabilecek yaklaşımlar arasında",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7241820077",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Topraksız ıceberg marul yetiştiriciliğinde yetiştirme ortamının ve besin elementlerinin vejetatif gelişimi ve bitki kalitesi üzerindeki etkileri",
+   "text": "Son yıllarda küresel ısınmanın etkisiyle birlikte pek çok çevresel sorun ortaya çıkmıştır. Tarımsal kuraklık, tarım ürünlerinde verim düşüklüğü, daha sonraki zamanlarda oluşabilecek gıda kıtlığına işaret etmektedir. Küresel ısınmayla birlikte tüm canlılar için çok önemli olan suyun da bilinçsiz kullanılmasının önüne geçilmesi ve olası susuzluk sorunları için ciddi önlemler alınması tüm dünyanın gündemindedir. Suyun tüm canlılar için vazgeçilmez bir gereksinim olması, onu çok daha önemli hale getirmektedir. Su kaynaklarının tükenmeye başlamasıyla topraksız tarım, su ve gübre kullanım etkinliğini artırması sebebiyle giderek daha da ön plana çıkmaktadır. Su kıtlığı, tarımsal üretimde verim ve sürdürülebilirliği riske atan faktörlerden biridir. Bitki yaşamı için ihtiyacı olan su ve besin elementlerinin gereken miktarlarda köklerine verilmesi temeline dayalı üretim şekline 'topraksız tarım' d",
+   "outlet": "Sivas Cumhuriyet Üniversitesi - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7240744313",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Hatay ili marul (Lactuca sativa L.) ekim alanlarında görülen önemli hastalık etmenleri, zararlı ve yabancı ot türleri ve yaygınlık durumları",
+   "text": "Bu çalışmada 2015 ve 2016 yetiştirme sezonunda Hatay ilinin önemli marul ( Lactuca sativa L.) yetiştiriciliği yapılan alanlarında rastgele seçilmiş tarlalarda erken dönem fide ile hasat dönemlerinde sorun olan hastalık etmeni, zararlı ve yabancı ot türlerinin tanılanması ve yaygınlık durumları belirlenmiştir. Tipik hastalık belirtileri gösteren bitki örneklerinden yapılan izolasyonlar sonucunda Sclerotinia sclerotiorum, Botrytis cinerea, Golovinomyces cichoracearum ve Bremia lactucae en sık karşılaşılan fungal etmenler olarak belirlenmiştir. Pectobacterium carotovorum subsp . carotovorum ve Enterobacter cloacae, kök bölgesinde yumuşak çürüklük belirtilerine, Xanthomonas campestris pv. vitians ise yapraklarda lekelere neden olan bakteriyel hastalık etmenleri olarak belirlenmiştir. Viral etmenlerden marul iri damar virüsü ( Mirafiori lettuce big vein virüs ) sadece 1 tarlada gözlenmiştir. ",
+   "outlet": "DergiPark",
+   "date": "2017",
+   "url": "https://openalex.org/W2948557170",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kadmiyum toksisitesi ve arıtma çamurundan kaynaklanan ağır metal toksisitesini önlemek amacıyla demir uygulamasının marul (Lactuca sativa L.var. longifolia) bitkisinin gelişimi ve antioksidatif enzim aktivitesine etkisi",
+   "text": "Bu çalışmanın amacı, kadmiyum ve arıtma çamuru uygulamalarından kaynaklanan ağır metal toksisitesini önlemek için demir uygulamasının marul bitkisinin gelişimine, SOD, KAT ve APX enzim aktiviteleri ve MDA düzeyi ile bitki ve toprağın kadmiyum içeriklerine etkisini belirlemektir. Bu amaçla yürütülen tarla denemesinde kadmiyum 20 kg Cd/ha, arıtma çamuru 80 ton/ha, demir 50 kg ve 250 kg Fe/ha; saksı denemesinde, kadmiyum 100 mg/kg Cd, arıtma çamuru %10, demir 100 ve 500 mg/kg Fe düzeylerinde uygulanmıştır. Tarla denemesi sonuçlarına göre dekara 20 kg Cd/ha uygulaması verim ve verim kriterlerinde önemli bir kayıp oluşturmazken, saksı denemesinde 100 mg/kg Cd uygulaması bitki gelişimini önemli düzeyde azaltmıştır. Saksı denemesinde kadmiyum uygulaması ile görülen verim kaybını azaltmada demirin etkisi önemli bulunmazken, bitki boyundaki azalmayı gidermede Cd+100 mg/kg Fe uygulaması etkili olm",
+   "outlet": "Van Yüzüncü Yıl University Academic Data Management System",
+   "date": "2015",
+   "url": "https://openalex.org/W7131999685",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bitki Büyümesini Teşvik Eden Rizobakteri (PGPR) ve Artan Dozlarda Deniz Yosunu Uygulamalarının Marul (Lactuca Sativa L) Yetiştiriciliğinde Bitki Gelişimi, Verim ve Besin Elementi İçerikleri Üzerine Etkilerinin Belirlenmesi",
+   "text": "Marul tarımında verimin artırılmasına yönelik aşırı kimyasal gübre kullanımı ve monokültür tarım uygulamaları nedeni ile organik madde içerikleri bakımından zayıf olan topraklarda verim ve kalite kayıpları artmaktadır. Bu amaç ile kaybolan verim ve kalitenin artırılması için, çalışmada bitki gelişimini destekleyen rizobakteriler (Plant Growth Promoting Rhizobacteria-PGPR), artan dozlarda deniz yosunu ve % 25 oranında azaltılmış kimyasal gübre(önerilen doz-KG ) uygulamaları tarla koşullarında marul (Lactuca Sativa L.) yetiştiriciliğinde denenmiştir. Çalışmada hasattan sonra bitkilerde; baş boyu ve çapı, kök boğazı çapı, baş ağırlığı, yaprak sayısı, yaprak yaş ve kuru ağırlığı, suda çözünen kuru madde miktarı ve bitki besin elementi içerikleri ölçülmüştür. Bakteri, deniz yosunun ve 1/4 KG (önerilen doz)’nin birlikte uygulamaları sonucunda uygulamaların kontrol uygulamasına göre verimde art",
+   "outlet": "Adnan Menderes Üniversitesi Ziraat Fakültesi Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.25308/aduziraat.1114264",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Orta Anadolu Bölgesi’nde yaprağı yenen sebzelerde görülen fungal hastalıkların belirlenmesi",
+   "text": "Sebzeler içerdikleri karbonhidrat, yağ, protein, vitamin ve mineraller gibi makro ve mikro besinler açısından insan beslenmesi için önemlidir. Sebze üretiminde fungal hastalıklar büyük ekonomik kayıplara yol açabilmektedir, bu kayıpları engellemek için bitki koruma çalışmaları büyük önem arz etmektedir. Bu çalışmada marul, nane, maydanoz, dereotu, roka ve tere üretimini kısıtlayan faktörlerin başında gelen fungal hastalıkların ve yaygınlıklarının belirlenmesi amaçlanmıştır. Orta Anadolu Bölgesi’nde yapılan bu çalışmada, Eskişehir, Ankara ve Konya illerinde 2015-2017 yılları arasında çalışmalar yürütülmüş, saptanan fungal hastalık etmenlerinin morfolojik teşhisleri yapılmış, patojenisite denemeleri yürütülmüş ve bölgedeki yaygınlık oranları belirlenmiştir. Hastalık belirtisi gösteren bitkilerden izolasyonlar yapılmış, elde edilen izolatlar eğik agar, -20 ºC ve -80 ºC’de saklanmıştır. Çalı",
+   "outlet": "Bitki Koruma Bülteni",
+   "date": "2019",
+   "url": "https://doi.org/10.16955/bitkorb.527754",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Afyonkarahisar'da Çiğ Sebzelerde Helmint Kontaminasyonunun Tespiti",
+   "text": "Bu çalışma, Ekim 2018-Eylül 2019 tarihleri arasında Afyonkarahisar'da yetiştirilen çiğ sebzelerin helmint yumurta kontaminasyonunu araştırmayı amaçlamaktadır. Sebzeler işlenmeden tarladan toplandığı haliyle semt pazarlarına satış için getirilmiştir. Marul, maydanoz, havuç, yeşil soğan, ıspanak, tere, roka, nane, dereotu ve semizotu olmak üzere toplam 508 adet sebze örneği rastgele seçilmiş ve uygun koşullarda laboratuvara getirilmiştir. Uygun yıkama prosedüründen sonra, ışık mikroskobunda helmint yumurtalarını incelemek için sedimentler incelenmiştir. Elde edilen sonuçlara göre, bir marul ve bir dereotu olmak üzere iki (%0.39) sebze örneğinde Taenia/Echinococcus yumurtaları bulunmuştur. Ayrıca, Toxocara spp. bir marul ve bir nane olmak üzere iki (%0.39) sebze örneğinde yumurta bulunmuştur. Ayrıca, bir adet (%0.2) roka örneğinde Toxascaris leonina yumurtaları bulunmuştur. Buna karşılık, d",
+   "outlet": "Kocatepe Veterinary Journal",
+   "date": "2022",
+   "url": "https://doi.org/10.30607/kvj.1158402",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bitki gelişimini teşvik eden bazı bakterilerin kıvırcık salatada (Lactuca sativa L. var. crispa) bitki büyümesi üzerine etkisinin araştırılması",
+   "text": "Marul, tek yıllık, yaprakları yenilen, dünya genelinde yaygın olarak yetiştirilen ve çok tüketilen bir sebze türüdür. Marul örtü altında ve açık alanda yetiştirilmesi yapılabildiği için yılın her mevsiminde tüketilmektedir. Artan dünya nüfusun taze marul talebini karşılamak için üretimde, çevre kirliliğine neden olan ve insan sağlığına zararlı olan aşırı kimyasal gübre kullanımını giderek artmaktadır. Bu çalışmada, 13 adet PGPR straini (Bacillus Subtilis RC631, RC67, RC11, B. megaterium RC34, RC33, B. pumılus RC356, Pseudomonas fluoresence RC77e, RC86, RC9, P. putida biyotip B RC14, Pantoea agglomerans RC 36, RC 16 ve Rodococcus erythropolis RC49) kullanılmıştır. Bakteri strainleri 5'erli grup halinde 5 (B1, B2, B3, B4, B5) farklı kombinasyon olarak tohum ve fidelerin kök bölgesine uygulanarak fide ve bitkilerin gelişimi ve kalitesi üzerindeki etkileri araştırılmıştır. Çalışma Eskişehir ",
+   "outlet": "Eskişehir Osmangazi University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7240638707",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Organik ve inorganik gübrelerin marulun (Lactuca sativa L.) verim ve bitki beslenmesi üzerine etkileri",
+   "text": "Amaç: Bu çalışma Silifke ekolojik koşullarında iki farklı dönemde (bahar ve sonbahar) yürütülmüştür. Çalışmada, marul tarımında aşırı miktarlarda kimyasal gübre kullanımı sonucu ortaya çıkan toprak ve ürün sorunlarına çözüm bulmak amacı ile bölgede kolay temin edilen hayvansal kökenli gübreler kullanılmıştır. Materyal ve Yöntem: Bitkisel materyal olarak Lital F1 marul çeşidi kullanılmıştır. Uygulanan gübre ve miktarları; kaz gübresi (2 ton/da), tavuk gübresi (2 ton/da), sığır gübresi (4 ton/da), koyun gübresi (4 ton/da) ve mevcut gübrelerin karışımından oluşan gübre KRŞG (3 ton/da) ile % 30 oranda azaltılmış kimyasal gübreler (7/10NPK) kullanılmıştır. Kontrol parsellerine gübre uygulaması yapılmamıştır. Hasattan sonra ortalamayı temsil eden 4-6 arasında seçilen bitki örneklerinde; bitki baş uzunluğu, baş çapı, kök boğazı çapı, yaprak yaş ve kuru ağırlığı, kök uzunluğu, yaprak sayısı, baş",
+   "outlet": "Akademik Ziraat Dergisi",
+   "date": "2023",
+   "url": "https://doi.org/10.29278/azd.1082696",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Ülkemiz Lettuce Mosaic Virus İzolatının Tüm Genom Analizi",
+   "text": "Marul ülkemizde birçok bölgede üretimi yapılan önemli bir sebze türüdür. Marul üretiminde sorun oluşturan çok sayıda patojen bulunmakta olup bunlardan biri de Marul mozaik virüsü (Lettuce mosaic virus, LMV)’dür. Bu virüsün ülkemizde ki varlığı farklı bölge ve illerden bildirilmiştir. Hastalığın tanısı ve teşhisine yönelik birçok çalışma yapılmış olmasına rağmen ülkemiz LMV izolatlarının tüm genom dizilimlerinin belirlenmesine yönelik bir çalışma yoktur. Bu nedenle bu çalışma kapsamında ülkemiz orijinli bir LMV izolatının (LMV-CNK) tüm genom diziliminim ortaya çıkarılması hedeflenmiştir. Gerçekleştirilen analizler sonucunda tüm genom dizilimi ortaya çıkarılan izolatın, diğer ülkelerdeki LMV izolatları ile nükleotit seviyesinde, aminoasit seviyesinde sırasıyla %82-98 ve %92-99 oranında benzerlikler gösterdiği saptanmıştır. Yapılan filogenetik analizler sonucunda ise LMV-CNK izolatının gene",
+   "outlet": "Journal of Advanced Research in Natural and Applied Sciences",
+   "date": "2022",
+   "url": "https://doi.org/10.28979/jarnas.960829",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Antalya İli’nde Yetiştirilen Yaprağı Yenen Sebzelerdeki Zararlılar Üzerine Çalışmalar",
+   "text": "Yaprağı yenen sebzeler, insan sağlığı açısından önemli besin kaynaklarıdır. Ancak, bu ürünlerin üretimi sırasında zararlılar nedeniyle büyük ekonomik kayıplar yaşanabilmektedir. Antalya ilinde yaprağı yenen sebzelerde görülen zararlılarla ilgili bir çalışma bulunmamaktadır; bu nedenle, 2015-2016 yılları arasında marul, maydanoz, tere, roka, dereotu ve ıspanak tarlalarında sorun olan zararlı türlerin tespiti üzerine bir çalışma yürütülmüştür. Araştırma sonuçları, Frankliniella occidentalis Pergande (Thysanoptera: Thripidae) ve Helicoverpa armigera (Hübner) (Lepidoptera: Noctuidae) türlerinin, dereotu hariç tüm sebzelerde tespit edildiğini göstermiştir. Ayrıca, Spodoptera littoralis Boisduval (Lepidoptera: Noctuidae) türü marul ve ıspanak bitkilerinde nadiren gözlemlenmiştir. Agrotis spp. zararlısı ise yalnızca marulun ilk dikim döneminde köklerinde zarar yapmıştır. Liriomyzae spp. (Dipter",
+   "outlet": "Uluslararası Tarım ve Yaban Hayatı Bilimleri Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.24180/ijaws.1589266",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Akdeniz Bölgesinde Yetiştirilen Sebzelerin Nitrat Düzeylerinin Tespiti ve Validasyonu",
+   "text": "Bu çalışmada, validasyon, sadece marul örneklerinde nitrat etken maddesinin kalıntı analizi için 24 ve 200 mg/kg seviyelerinde zenginleştirme ile yapılmıştır. Analizler ise marul, ıspanak, baş salata ve roka örneklerinde yüksek performanslı sıvı kromatografi (HPLC) kullanılarak gerçekleştirilmiştir. Matris etkisini elimine etmek için, matrisli kalibrasyon yani marul örneklerine ait kalibrasyon kullanılmıştır. Metodun validasyonu; kesinlik, tekrarlanabilirlik, tekrarlanabilirlik limiti, tekrar üretilebilirlik, tekrar üretilebilirlik limiti, doğruluk, kalibrasyonun doğrusallığı, geri alım gibi kriterler ile gerçekleştirilmiştir. Kalibrasyon eğrisi, 0,2-40 mg/kg aralığında lineer olarak bulunmuştur. Örneklerden geri alım %97,3-100,2 arasındadır. Tekrarlanabilirlik değerleri, iki konsantrasyon için sırasıyla 1,89 (matrix+24 ppm) ve 3,65 (matrix+200 ppm), tekrar üretilebilirlik değerleri ise ",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2019",
+   "url": "https://doi.org/10.24925/turjaf.v7isp1.32-39.2681",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Orta Anadolu Bölgesi’nde Yaprağı Yenen Sebzelerde Görülen Zararlı Türlerin Belirlenmesi",
+   "text": "Sebzeler tüm yıl taze olarak tüketilen önemli besin grupları arasında yer almaktadır. Son yıllarda yaprağı yenen sebzelerde bazı zararlılar önemli sorun olarak ortaya çıkmıştır. Bu sorunların tespit edilmesi amacı ile Orta Anadolu Bölgesi’nde yaprağı yenen sebzelerin yoğun olarak üretiminin yapıldığı Ankara, Eskişehir ve Konya illerinde marul, maydanoz, nane, dereotu, tere, roka ve ıspanakta üretimi kısıtlayan zararlıların tespit edilmesi amacıyla çalışmalar 2015 ve 2017 yılları arasında yürütülmüştür. Bu amaçla sürveyler belirlenen illerde tarla döneminde zararlıların bulunduğu bitkilerden uygun yöntemlerle toplanmıştır. Yapılan çalışmalar sonucunda toplanan böceklerin Coleoptera, Hemiptera, Lepidoptera, Thysanoptera ve Diptera takımına ait zararlılar olduğu saptanmıştır. Roka ve terede zararlı olan Toprak pireleri Phyllotreta atra ve Phyllotreta cruciferae ve marulda ise Nasonovia ribi",
+   "outlet": "Kahramanmaraş Sütçü İmam Üniversitesi Tarım ve Doğa Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.18016/ksutarimdoga.vi.705894",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Balkon sebzeciliğinde verimlilik",
+   "text": "Araştırma, Ankara kenti koşullarında hane bazlı yoğun olarak tüketilen farklı sebze türleri açısından balkon sebzeciliğinin potansiyelini belirlemek amacıyla yürütülmüştür. Bu amaçla balkon sebzeciliği yoluyla farklı sebze türlerinin yetiştiriciliği sırasında ekim-hasat dönemi arasındaki süreçte verim ve maliyet analizi yapılmıştır. Araştırma Ankara İli, Çankaya İlçesi Kavaklıdere Mahallesi'nde bulunan bir evin doğu batı doğrultusuna güney cepheden bakan yaklaşık 120 m2 alana sahip terasında, 3,42 m2 yüzey alanına sahip yetiştirme kasalarında 2021 Mart-2022 Ocak arasında Bahar ve Güz dönemlerinde yürütülmüştür. Bahar döneminde domates (yer ve sırık çeşitleri), biber, hıyar, börülce ve marul; güz döneminde ıspanak, turp, dere otu ve pazı türleri yetiştirilmiştir. Araştırma süresince çıkış, çiçeklenme ve meyve bağlama tarihi, yaprak ağırlığı, boyu, eni ve sayısı, meyve boyu, çapı ve ağırlı",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7241773042",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tarımsal Ürünlerin Beslenmedeki Yeni Tezahürü: Mikroyeşillikler",
+   "text": "Resim 7: Mikroyeşilliklerden Görüntüler (Tunçtürk, 2021) Mikroyeşillikler biyoaktif bileşik kaynakları olup yüksek besin değerleri nedeniyle günümüzde fazlaca ilgi görmektedir. Küçük boyutlarına rağmen (5 ila 10 cm uzunluğunda), mikroyeşillikler gerek görünümleri ve gerekse lezzetlerinden dolayı tercih edilmekte ve çeşitli şekillerde tüketilmektedirler (Sun ve ark., 2013). Kırmızı pancar ve amarant, yalnızca betalainler ve polifenoller içeren besleyici yoğun özelliklerinden değil, aynı zamanda yoğun aromatik tatlarından dolayı en popüler mikroyeşil çeşitlerindendir. Öte yandan, mikroyeşilliklerin endüstriyel kullanımı, kısa raf ömrü nedeniyle sınırlıdır ve 10-14 günü geçmemektedir (Paradiso ve ark.2018). Amaranthus, sukabağı, salatalık, jüt, kabak, turp ve su ıspanağı mikrofilizlerinde yapılan bir çalışmada tüm türlerde K ve Zn konsantrasyonunun olgun sebzelerden daha yüksek olduğu tespi",
+   "outlet": "Van Yüzüncü Yıl University Academic Data Management System",
+   "date": "2021",
+   "url": "https://openalex.org/W7239967023",
+   "countries": [
+    "TR",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mersin ili Tarsus ilçesinde hazır fide kullanarak sebze yetiştiren işletmelerin incelenmesi",
+   "text": "Yaş sebze yetiştiriciliği tarım sektörünün önemli alt sektörlerinden biridir. Sebzecilik sektöründe küçük tarım alanlarından yüksek verim ve kaliteli ürün elde etmek, sebze yetiştiriciliğinde kaliteli sebze fidesi kullanılarak üretime başlamak önemli bir yere sahiptir. Bu çalışmanın amacı, Mersin ili Tarsus ilçesinde sebze yetiştiriciliği yapan işletmelerin hazır fide kullanımının önemi ve avantajlarının araştırılması amaçlanmıştır. Çalışmanın ana materyalini Mersin ili Tarsus ilçesinde sebze yetiştiriciliği yapan işletme sahipleri verileri oluşturmaktadır. Araştırmada kullanılan veriler sebze yetiştiriciliği yapan 47 tarım işletmesiyle anket yöntemi kullanılarak elde edilmiştir. Araştırma kapsamında Basit Tesadüfi Örnekleme yöntemi ve hazır fide kullanarak sebze yetiştiriciliği yapan işletmelerin bulundukları durumları ortaya çıkarılabilmesi amacıyla GZFT(güçlü yönler, zayıf yönler, fır",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7240459624",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Detección del estado de salud de la lechuga basada en visión por computadora",
+   "text": "La identificación temprana de problemas en la salud de las plantas es clave para un manejo agrícola eficiente y sostenible. No obstante, los métodos tradicionales de inspección visual no son viables a gran escala. Por ello, este trabajo propone un sistema automático de detección del estado de lechugas mediante el uso del detector de objetos YOLOv5. El modelo fue entrenado con una base de datos de 144 imágenes de lechugas, capturadas en la granja BIOAlverde (Sevilla, España), clasificadas en dos categorías: en buen estado y en mal estado. Las imágenes fueron etiquetadas manualmente, y el modelo se entrenó aplicando técnicas de aumento de datos, ajuste de hiperparámetros y validación cruzada para mejorar la precisión. Los resultados obtenidos demuestran un alto desempeño del sistema. Para lechugas en buen estado, se alcanzó una precisión del 97,9%, un recall del 99,3% y un mAP del 99,5%; m",
+   "outlet": "Revista Científica de la UCSA",
+   "date": "2025",
+   "url": "https://doi.org/10.18004/ucsa/2409-8752/2025.012.01.003",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Producir lechugas en sistema al aire libre en suelo o sin suelo. ¿Cuál es más rentable?",
+   "text": "This work presents an economic assessment of two lettuce production systems, soil cultivation (SC) and nutrient film technique (NFT). In the NFT system, the yield, the water productivity, the total cost, the revenue and the profit were 5.5, 2.6, 6.2, 5.7 and 3.1 times higher than in the SC system, respectively. The financial assessment showed a net present value in the NFT system 3.1 times higher than in the SC system, however, the internal rate of return in the SC system was 4 times higher than in the NFT system. In this sense, the higher investment and operational costs in the NFT system led to a lower ratio of profit/total costs (0.079 versus 0.134).",
+   "outlet": "Workshop on Agri-Food Research (WiA)",
+   "date": "2024",
+   "url": "https://doi.org/10.31428/10317/11118",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estrategias sostenibles para el control de hongos fitopatógenos vasculares en fresa y lechuga: desinfestación anaeróbica y enmiendas supresivas",
+   "text": "Desde la entrada en vigor de la nueva normativa europea, donde se impusieron severas restricciones para el uso de los principales fumigantes químicos, se hizo primordial la búsqueda de nuevas alternativas al uso de estos. La desinfestación anaeróbica de suelo (DAS) y el uso de enmiendas supresivas se plantean como opciones al haber demostrado su eficacia contra un gran número de enfermedades de suelo de cultivos hortícolas. En la presente tesis doctoral se optimizaron estas técnicas para su futuro uso en cultivos de gran relevancia económica para España, como el cultivo de la fresa y el de la lechuga. En el capítulo 2 de esta tesis doctoral se optimizó el uso de residuos (tiempo en anaerobiosis y dosis de enmienda) cercanas a la zona fresera de Huelva como enmiendas para la DAS en el cultivo de la fresa contra la fusariosis vascular y la verticilosis. Las enmiendas propuestas fueron el s",
+   "outlet": "Deposito de Investigacion Universidad de Sevilla (University of Seville)",
+   "date": "2025",
+   "url": "https://openalex.org/W7198471094",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Mejora en la producción y calidad de lechuga mediante la optimización de las condiciones de cultivo en sistemas hidropónicos bajo invernadero",
+   "text": "En el futuro habrá un aumento de la demanda de alimentos debido al incremento poblacional, mientras que la agricultura seguirá enfrentándose a problemas como la disminución de la tierra cultivable, la contaminación o la escasez de agua. Por tanto, la agricultura se enfrenta al reto de poner en marcha sistemas de cultivo más productivos y ecológicamente sostenibles, que complementen a los tradicionales. Uno opción es el cultivo hidropónico de ciclo cerrado. Aunque la investigación científica y su puesta a punto de forma comercial ha avanzado mucho en los últimos años, se puede considerar que está todavía en su fase juvenil y exige seguir estudiando diversos aspectos tanto del diseño como del manejo. Los objetivos de la tesis fueron: 1) Determinar la forma óptima de gestionar la concentración de la solución nutritiva, 2) definir la mejor forma de manejar los tiempos de riego en los sistema",
+   "outlet": "Hispana",
+   "date": "2022",
+   "url": "https://openalex.org/W7206750607",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Respuesta de cultivos hortícolas en estadios tempranos a la inoculación de un bioestimulante con distintas dosis de nitrógeno",
+   "text": "En este trabajo se ha corroborado un efecto bioestimulante significativo de Azospirillum brasilense L. en cultivos de rúcula y lechuga, favoreciendo un mayor desarrollo de las plantas sin provocar desajustes en su estado nutricional. Los resultados obtenidos indican que este efecto estaría relacionado principalmente con un incremento de la eficiencia del uso del nitrógeno (EUN) y, probablemente, con la estimulación del crecimiento vegetal mediante la producción de fitohormonas asociadas a este microorganismo. Estos resultados adquieren especial relevancia debido a que el nitrógeno es un nutriente esencial para el crecimiento de los cultivos, al intervenir en la síntesis de proteínas, clorofila y ácidos nucleicos. Sin embargo, la baja eficiencia de uso de los fertilizantes nitrogenados provoca pérdidas por lixiviación, volatilización y desnitrificación, lo que reduce el aprovechamiento de",
+   "outlet": "Academica-e (Universidad Pública de Navarra)",
+   "date": "2026",
+   "url": "https://openalex.org/W7224151971",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "UPLC-QTOF-MS-Untargeted metabolomics to expalain enzymatic browning of fresh-cut lettuce",
+   "text": "Metabolómica no dirigida por UPLC-QTOF-MS para explicar el pardeamiento enzimático en lechuga fresca cortada La lechuga es el vegetal más popular cultivado a escala comercial. Un conocimiento detallado de su fisiología, tecnología y bioquímica es clave para una correcta producción, procesamiento y distribución comercial para garantizar un producto de alta calidad. Las nuevas tendencias de consumo y una mayor preocupación por una dieta saludable han llevado a un aumento en la demanda mundial de lechugas frescas en sus ensaladas listas para comer, lo que hace que la lechuga sea la principal materia prima para la industria de procesamiento de frescos. Uno de los principales problemas a los que se enfrenta la industria al comercializar lechugas frescas es el pardeamiento enzimático, que es el principal responsable de la pérdida de calidad después del corte y conduce al rechazo del producto p",
+   "outlet": "Digitum: Institutional Repository of the University of Murcia (University of Murcia)",
+   "date": "2019",
+   "url": "https://openalex.org/W2971222567",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación de la toxicidad y de la bioacumulación del Cu en un cultivo acumulador (Lactuca sativa L.) y otro no-acumulador (Solanum lycopersicum L.) en suelos agrícolas mediterráneos representativos, como base para la propuesta de estrategias de gestión",
+   "text": "Las principales conclusiones de la presente Tesis son: 1. Los valores de toxicidad establecidos para los diferentes suelos cultivados con lechuga de las diferentes regiones agrícolas mediterráneas consideradas abarcaron rangos similares, siendo de 8 a 752 mgCu/kg en la región española y de 49 a 728 mgCu/kg en la australiana. En ambos casos, el valor máximo se obtuvo para el suelo con el mayor pH y el mayor contenido en arcilla, independientemente del tipo de suelo. Por tanto, estas dos propiedades edáficas son muy relevantes a la hora de analizar y evaluar la movilidad y la disponibilidad del Cu en el suelo. La diferencia entre los valores máximos obtenidos para cada área se puede deber al mayor contenido en materia orgánica que presenta el suelo de la región española, lo que aumenta ligeramente su capacidad de retención 2. Los valores de toxicidad establecidos para los suelos de la regi",
+   "outlet": "DIGITAL.CSIC (Spanish National Research Council (CSIC))",
+   "date": "2015",
+   "url": "https://openalex.org/W2268120393",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Caracterización de los factores abióticos que intervienen en la aparición de ciertas fisiopatías en el cultivo sin suelo",
+   "text": "En el actual escenario de cambio climático provocado por el ser humano, es probable que los fenómenos meteorológicos extremos afecten a la producción agrícola en todo el mundo. Los sistemas de producción sin suelo han surgido recientemente como solución para optimizar el uso de los recursos naturales, como el agua y el suelo, y por tanto contribuirán a reducir el impacto ambiental de la agricultura. El desequilibrio nutricional debido a factores ambientales adversos, como la sequía, las altas temperaturas y la salinidad, podría producir trastornos fisiológicos relacionados con el calcio durante el crecimiento de las plantas, como la podredumbre del extremo de la flor o blossom end rot (BER) en los frutos y la quemadura de la punta o tipburn (TB) en las hojas, que constituyen un grave problema en la producción de cultivos. El análisis de los factores agronómicos, fisiológicos y genéticos ",
+   "outlet": "RIUCAM",
+   "date": "2022",
+   "url": "https://openalex.org/W7132313000",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Analytical approaches for the screening of antimicrobials and their by-products in agri-food systems",
+   "text": "La presente tesis se basa en el desarrollo de metodologías analíticas para la determinación de antimicrobianos (AMs) y sus productos de transformación en el sistema agroalimentario. En este contexto, se han optimizado y validado métodos analíticos para el análisis simultáneo de 6 familias de antibióticos, 1 derivado de Penicillium stoloniferum y 2 grupos de antifúngicos en aguas (influente y efluente de plantas de tratamientos de aguas, agua de estuario y agua de mar), estiércol, suelo, vegetales (lechuga, tomate, zanahoria y cebolla) y lombrices de tierra. Dichos métodos han sido posteriormente aplicados para estudiar la magnitud del problema de la contaminación por AMs en la Comunidad Autónoma Vasca. Por otro lado, también se han realizado estudios controlados de degradación de AMs en suelos para esclarecer la formación de nuevos derivados de AMs, así como experimentos de exposición a ",
+   "outlet": "Communities in ADDI (University of the Basque Country)",
+   "date": "2025",
+   "url": "https://openalex.org/W7125359648",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estudio y evaluación del potencial alimentario del alga verde ulva spp. De los esteros gaditanos",
+   "text": "Las algas marinas ofrecen gran riqueza nutricional, funcional, tecnológica y sensorial y están consideradas como un producto clave dentro de la búsqueda de nuevas fuentes de alimentación humana. Además, la creciente demanda de alimentos saludables, naturales y sostenibles ha promovido su interés culinario en los últimos años, llegando incluso a surgir recientemente una nueva tendencia conocida como “ficogastronomía”. En España, sin embargo, a pesar de su riqueza costera, las algas no son un elemento habitual de nuestra dieta y por lo tanto tampoco de nuestra gastronomía. No obstante, en los últimos años se está incrementando el interés por estos productos marinos para su consumo directo o como ingrediente en el desarrollo de nuevos productos. En Andalucía, y concretamente en la Bahía de Cádiz, se desarrollan algas como Ulva spp. en lugares como los esteros, zonas pertenecientes a antigua",
+   "outlet": "RODIN (Universidad de Cádiz)",
+   "date": "2020",
+   "url": "https://openalex.org/W3010810218",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "SEDOPTICA Newsletter",
+   "text": "Llegamos al último número de 2022 con la satisfacción de haber remontado muchas de las dificultades que trajo consigo la pandemia de coronavirus. Lamentablemente, las pérdidas en vidas humanas son irrecuperables y algunas de ellas afectaron también a nuestra sociedad. El año 2022 ha transcurrido con episodios claroscuros y, en el momento actual, se mantiene abierta la guerra que se inició en febrero con la invasión de Ucrania. Esperemos que el año 2023 propicie la resolución de este conflicto bélico. En SEDOPTICA trabajamos convencidos de que la luz y la paz son buenos aliados de los avances científicos y técnicos, del desarrollo de las personas y el progreso de la humanidad.A continuación, resumimos lo ocurrido en SEDOPTICA en los últimos meses. SEDOPTICA y sus miembrosLaura Lechuga, profesora de investigación del CSIC en el Instituto Catalán de Nanociencia y Nanotecnología-ICN2 y socia",
+   "outlet": "Optica Pura y Aplicada",
+   "date": "2022",
+   "url": "https://doi.org/10.7149/opa.55.4.5542",
+   "countries": [
+    "ES",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "La rentabilidad en las explotaciones hortícolas del levante español y su conexión con la dimensión empresarial. Efectos favorables que ejerce el cooperativismo",
+   "text": "Se analiza cómo ha cambiado la rentabilidad de las hortalizas cultivadas al aire libre entre los años 2018 y 2022, y la relación que tiene la dimensión de las explotaciones en dicha rentabilidad, valorando el papel del cooperativismo. Se eligieron como referencia tres hortalizas muy extendidas en la comarca del Baix Maestrat (Castellón). Para los datos de costes de producción, rendimientos de cosecha y precios de liquidación de las cosechas, se tomaron los valores medios de 63 ha de alcachofa, 38 de lechuga y 30 de sandía que es la superficie que está siendo gestionada por una gran cooperativa de la zona. Se compararon esos resultados con los resultantes en 13 explotaciones gestionadas por profesionales que fueron clasificadas por su dimensión, según ingresos medios, superficie, volumen del parque de maquinaria, etc. Los resultados mostraon el incremento de costes y la bajada de rentabil",
+   "outlet": "",
+   "date": "2025",
+   "url": "https://doi.org/10.4995/ciedeac2025.2025.19256",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "EFFECT OF GOOD AND POOR POSTHARVEST HANDLING PRACTICES ON THE LOSSES IN LETTUCE AND TOMATO SUPPLY CHAINS",
+   "text": "The amount of losses caused by good (GHP) and poor (PHP) practices in the post-harvest processes of lettuce and tomato was determined under real supply chain conditions. Along with the commercial losses, changes in the nutritional and microbiological quality of crops were also quantified. The results showed that the weight loss of lettuce and tomato was reduced three and nine-fold, respectively by GHP during supply chains. The retail-display and transportation of the product in the postharvest process were determined to be the most critical supply chain stages affecting quality. The nutritional quality of crops exposed to PHP has shown differences by both crop and compound. The microbial quality of the produces, however, was adversely affected by the poor postharvest handling practices. In conclusion, still huge amounts of postharvest losses can be avoided if already known good postharve",
+   "outlet": "GIDA / THE JOURNAL OF FOOD",
+   "date": "2021",
+   "url": "https://doi.org/10.15237/gida.gd21049",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Valorization of organic residues for lettuce production minimizes nitrogen loss in soil in comparison to mineral fertilization",
+   "text": "The agri-food industry, produces organic residues that could be reused as fertilizer, thereby allowing the recycling of nutrients for crops and the replacement of mineral fertilizers. In this context, here we examined the capacity of anaerobic digestates and mixed residues (digestates plus spent mushroom substrates) to supply nutrients to lettuce (Lactuca sativa L.) grown in a greenhouse experiment. Moreover, the potential leaching of nutrients into the soil was evaluated in a column assay. The results obtained from organic residues treatments were then compared to those achieved in soil treated with mineral fertilizer and in untreated soil. Digestates treatments minimized the potential risk of nitrate (NO3−) leaching by allowing the slow release of NO3− maintaining crop yield. Given our observations, this type of organic residues emerges as an alternative to mineral fertilizer. The loss",
+   "outlet": "Journal of Plant Nutrition",
+   "date": "2024",
+   "url": "https://doi.org/10.1080/01904167.2024.2319161",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Lettuce in Monoculture or in Intercropping with Tomato Changes the Antioxidant Enzyme Activities, Nutrients and Growth of Lettuce",
+   "text": "Intercropping systems are a widely used agricultural practice by smallholder farmers to enhance food security and to use natural resources more efficiently. The objective of this study was to evaluate two lettuce cvs under an intercropping system. Enzymatic growth, yield and economic benefit were evaluated. The experiment was carried out from August to February in Jaboticabal (Brazil) using tomato plants as a main crop and Lucy Brown and Vanda cvs of lettuce as secondary crops. The catalase, superoxide dismutase and peroxidase activity of lettuce plants was analyzed. Mineral nutrient content, growth, yield parameters and commercial economic benefit were measured. Significant differences in stress and activity enzymatic indicators were found versus cultivars of lettuce. The loss of abiotic factors such as radiation or its effect on enzymatic stress indicators was greater than its effect o",
+   "outlet": "Horticulturae",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/horticulturae9070783",
+   "countries": [
+    "BR",
+    "ES",
+    "IT",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Virus diseases of lettuce in ankara province",
+   "text": "Lettuce is one of the widely grown vegetable in Ankara province of Turkey and virus diseases cause great yield loss. Surveys were conducted to five different districts of Ankara during two years, 2014-2015 and a total of 544 samples were collected, and all were tested with the DAS-ELISA against Mirafiori lettuce big vein virus (MiLBVV), Lettuce mosaic virus (LMV), Cucumber mosaic virus (CMV), Tomato spotted wilt virus (TSVW) antisera. LMV was the predominant and unique infection detected in 2014 and was present in the 65 of the specimen collected but in 2015, 39 MiLBVV, 25 LMV infected isolates were detected. TSWV and CMV were not present in the research area. RT-PCR tests were performed to determine the coat protein gene regions of those viruses. Amplicons were obtained at 800 bp, 469 bp and 296 bp of LMV, MiLBVV and LBVaV, respectively. Lettuce big vein-associated virus (LBVaV) were pr",
+   "outlet": "International Journal of Agriculture Forestry and Life Sciences",
+   "date": "2019",
+   "url": "https://openalex.org/W2972483307",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Growing season climates affect quality of fresh-cut lettuce",
+   "text": "",
+   "outlet": "Postharvest Biology and Technology",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.postharvbio.2016.08.013",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Leafy vegetables: Fresh-cut lettuce",
+   "text": "",
+   "outlet": "Elsevier eBooks",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/b978-0-12-804599-2.00044-2",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A methodology to optimize nitrogen management by accounting for the trade‐offs between crop yield, available nitrogen and potential nitrogen losses in lettuce",
+   "text": "Intensive vegetable production systems are of major economic relevance in many areas despite being associated with excessive use of fertilizers and nitrogen (N) losses to the environment. To improve N fertilizer management adapted to crop N demands, this work developed a methodology that requires the combined use of crop N status indicators with empirical relations that assess crop N dynamics, accounting for the trade‐offs between crop yield, total available nitrogen (TAN) and potential N losses (calculated as the sum of leaching and gaseous losses). Four lettuce crops were grown with spring cycles in open field conditions under a Mediterranean climate, with seasonal N fertilizer rates ranging from 9 to 171 kg N ha −1. A critical curve of %Nc = 3.39 · DMP −0.22, where %Nc is the minimum total crop N content associated with maximum total dry matter production (DMP), was determined for let",
+   "outlet": "Annals of Applied Biology",
+   "date": "2025",
+   "url": "https://doi.org/10.1111/aab.70019",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Biofertilizers Improve the Plant Growth, Yield, and Mineral Concentration of Lettuce and Broccoli",
+   "text": "Biofertilizers and organic fertilizers are eco-friendly treatments that reduce the consumption and problems associated with chemical fertilizers. The aim of this research was to investigate the effects of biofertilizers and organic fertilizers on reducing consumption and improving the effectiveness of chemical fertilizer treatments by comparing the growth parameters, yield, quality criteria, and nutrient concentration in lettuce and broccoli grown under greenhouse conditions. The biofertilizer (BM-MegaFlu®) comprised Bacillus megaterium, Pseudomonas fluorescens, and Pantoea agglomerans bacteria. The experiment consisted of six treatments comprising (1) biofertilizer (BF), (2) chemical fertilizer + biofertilizer (CF + BF), (3) chemical fertilizer (CF), (4) CF (1/2 dose) + BF, (5) CF (1/3 dose) + BF, and (6) organic fertilizer (OF + BF). BF did not adversely affect the head height and root",
+   "outlet": "Agronomy",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/agronomy13082031",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Lettuce plants treated with L-pyroglutamic acid increase yield under water deficit stress",
+   "text": "",
+   "outlet": "Environmental and Experimental Botany",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.envexpbot.2018.10.034",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Substrates alternative to peat in the production of lettuce seedlings",
+   "text": "[SPA] El uso generalizado de la turba como sustrato en horticultura ha generado problemas ambientales, como la sobreexplotación de las turberas, la pérdida de biodiversidad y la liberación de carbono a la atmósfera. Ante esta problemática, resulta fundamental identificar materiales alternativos que permitan reducir la dependencia de la turba y, mantengan la calidad de la producción agrícola. El objetivo de este trabajo fue evaluar la viabilidad agronómica de distintos sustratos alternativos a la turba en la producción de plántulas de lechuga, cultivo de gran relevancia en la Región de Murcia. Para ello, se evaluaron tres sustratos elaborados con materiales renovables frente a un sustrato comercial a base de turba. La composición de los sustratos fue la siguiente: S0 (control): 70% turba rubia, 30% turba parda (v/v); S1: Sustrato de residuos de algas y plantas marinas del Mediterráneo, 10",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2025",
+   "url": "https://openalex.org/W7111818767",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Reducing Deep Percolation Losses Using a Geotextile Layer at Different Soil Depths and Irrigation Levels for Lettuce Crop (Lactuca sativa L. var. capitata) (Limor)",
+   "text": "Due to rising food demand and the limitation of water resources, achieving water security is essential. The lettuce crop is affected when grown under limited water supplies as it produces small heads, especially during the late growing stage. For this reason, it is important to maximize water use efficiency and crop productivity. Two successive experiments were conducted during 2021 and 2022 to reduce losses via deep percolation using a geotextile layer at different soil depths under different irrigation levels of the lettuce crop (Lactuca sativa L. var. capitata). This study aims to reduce water losses due to deep percolation and improve crop growth and yield parameters for iceberg lettuce under subsurface drip irrigation in sandy loam soil conditions. In order to achieve these aims, different amounts of irrigation (100, 80, and 60% of crop evapotranspiration “ETc”) and a geotextile lay",
+   "outlet": "Agronomy",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/agronomy13061652",
+   "countries": [
+    "EG",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Weather Variability Influences Color and Phenolic Content of Pigmented Baby Leaf Lettuces throughout the Season",
+   "text": "The lack of consistency in homogeneous color throughout the season of pigmented baby leaf lettuce is a problem for growers because of the rejection of the product and consequently the economic loss. Changes in color as well as individual and total phenolic composition and content as a response to the climatic variables were studied following the analysis of three pigmented baby leaf lettuces over 16 consecutive weeks from February to May, which corresponded to the most important production season in winter in Europe. Color and phenolic content were significantly (P ≤ 0.001) affected by cultivar, harvest week, and climatic variables that occurred in the last week before harvest. Radiation and temperature showed positive correlations with the content of phenolic acids and flavonoids that increased in all three cultivars as the season progressed. Cyanidin-3-O-(6''-O-malonyl)-glucoside conte",
+   "outlet": "Journal of Agricultural and Food Chemistry",
+   "date": "2015",
+   "url": "https://doi.org/10.1021/acs.jafc.5b00120",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The use of biostimulants as a key to sustainable hydroponic lettuce farming under saline water stress",
+   "text": "BACKROUND: The utilization of high-quality water in agriculture is increasingly constrained by climate change, affecting availability, quality, and distribution due to altered precipitation patterns, increased evaporation, extreme weather events, and rising salinity levels. Salinity significantly challenges salt-sensitive vegetables like lettuce, particularly in a greenhouse. Hydroponics water quality ensures nutrient solution stability, enhances nutrient uptake, prevents contamination, regulates pH and electrical conductivity, and maintains system components. This study aimed to mitigate salt-induced damage in lettuce grown via the floating culture method under 50 mM NaCl salinity by applying biostimulants. RESULTS: We examined lettuce's physiological, biochemical, and agronomical responses to salt stress after applying biostimulants such as amino acids, arbuscular mycorrhizal fungi, pl",
+   "outlet": "BMC Plant Biology",
+   "date": "2024",
+   "url": "https://doi.org/10.1186/s12870-024-05520-8",
+   "countries": [
+    "DE",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "media",
+    "researcher"
+   ],
+   "sources": [
+    "S33",
+    "S34",
+    "S45",
+    "S77"
+   ],
+   "tr": {
+    "title": "İspanya'da marul fiyatlarının çökmesi ve ürünün tarlada imha edilmesi",
+    "statement": "İspanya'nın Murcia ve Akdeniz kuşağında artan girdi maliyetlerine karşın marul alım fiyatları maliyetleri karşılamayacak seviyelere gerilemiştir. Üreticiler fiyat çöküşünü durdurmak ve piyasayı dengelemek için hasat olgunluğuna gelmiş marulları tarlada sürmek ve yok etmek zorunda kalmaktadır.",
+    "existing": "Piyasa fiyatlarını yukarı çekebilmek için hasadın tarlada parçalanıp imha edilmesi ve kooperatifleşme modelleri.",
+    "shortcoming": "Tarlada ürün imhası doğrudan üreticiye finansal kayıp yazmakta; artan üretim maliyetleri karşısında sürdürülebilir bir fiyat istikrarı sağlayamamaktadır.",
+    "doubt": "",
+    "impact": "Murcia'da üreticiler fiyat düşüşünü durdurmak için marul hasadının %30'a varan kısmını tarlada imha etmiştir."
+   },
+   "en": {
+    "title": "Lettuce price collapse and crop destruction in Spain",
+    "statement": "In the Murcia and Spanish Levante regions, lettuce prices have plummeted below production costs despite constant cost increases. To halt the price crash and regulate market supply, growers have been forced to destroy mature crops directly in the field.",
+    "existing": "Destruction of field crops to regulate supply and reliance on agricultural cooperatives.",
+    "shortcoming": "Direct destruction in the field inflicts severe financial losses on farmers and fails to ensure long-term profitability against rising input costs.",
+    "doubt": "",
+    "impact": "Farmers in Murcia destroyed up to 30% of the lettuce harvest in the field to halt the price slump."
+   },
+   "strength": "strong",
+   "id": "c08-P1"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "government",
+    "media"
+   ],
+   "sources": [
+    "S39",
+    "S40",
+    "S41",
+    "S42",
+    "S43",
+    "S44"
+   ],
+   "tr": {
+    "title": "İspanya'da yaprak biti (pulgón) salgını ve ruhsatlı kimyasal kısıtlaması",
+    "statement": "İspanya'nın Murcia, Almería ve Galiçya bölgelerinde marul ekim alanlarını saran şiddetli yaprak biti salgını ürünlere büyük zarar vermektedir. Üreticiler ve temsilciler, etkili bitki koruma ürünlerinin (örneğin Movento) kullanımına izin verilmemesi veya kısıtlanması nedeniyle zararlıyla mücadelede çaresiz kaldıklarını belirterek bakanlıktan acil çözüm talep etmektedir.",
+    "existing": "Movento gibi spesifik bitki koruma ürünlerinin ruhsatlandırılması veya acil kullanım izni verilmesi talep edilmektedir.",
+    "shortcoming": "Mevcut mevzuat çerçevesinde izinlerin gecikmesi ya da kısıtlanması sahadaki zararlı baskısını kontrol altına almayı engellemektedir.",
+    "doubt": "",
+    "impact": "Lorca'da (Murcia) yaprak biti zararı 6.000 hektardan fazla alanı etkilemiş, Almanzora havzasında ise 2.000 hektarlık marul alanı zarardan etkilenmiştir."
+   },
+   "en": {
+    "title": "Aphid infestation and restrictions on authorized pesticides in Spain",
+    "statement": "Severe aphid (pulgón) infestations in Spain's Murcia, Almería, and Galicia regions are devastating lettuce crops. Growers and representatives report being helpless against the pest due to regulatory restrictions and lack of authorization for effective chemicals (such as Movento), demanding urgent action from the Ministry.",
+    "existing": "Requests for emergency authorization or registration of specific plant protection products such as Movento.",
+    "shortcoming": "Delays or restrictions under existing regulations prevent timely and effective control of high pest pressure in the field.",
+    "doubt": "",
+    "impact": "In Lorca (Murcia), aphid infestation affected over 6,000 hectares, while in the Almanzora region it affected 2,000 hectares of lettuce."
+   },
+   "strength": "medium",
+   "id": "c08-P2"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S5",
+    "S10",
+    "S16",
+    "S19",
+    "S21"
+   ],
+   "tr": {
+    "title": "Aşırı hava olaylarının (sel, don, dolu) marul alanlarında yarattığı tahribat",
+    "statement": "Türkiye'de açık alan ve seralarda yetiştirilen marullar; Sakarya'da meydana gelen su baskınları ve seller, Ankara'da dolu ve fırtına, Eskişehir'de ise zirai don gibi ani iklim olayları nedeniyle hasat edilemez hale gelmekte veya ağır hasar görmektedir.",
+    "existing": "Su baskını mağduru çiftçilere fide desteği verilmesi; ısıtmasız seralar.",
+    "shortcoming": "Açık alan üretiminde şiddetli sel, dolu ve don felaketlerine karşı pasif önlemler yetersiz kalmaktadır.",
+    "doubt": "",
+    "impact": "Sakarya'da marul tarlalarını su basmış ve hasat imkansız hale gelmiş, Ankara'da dolu nedeniyle tarlalar zarar görmüştür."
+   },
+   "en": {
+    "title": "Severe weather damage (floods, frost, hail) in lettuce cultivation",
+    "statement": "Open-field and greenhouse lettuce crops across Turkey suffer heavy destruction from extreme weather events, including flash floods and field inundation in Sakarya, severe hail and storms in Ankara, and late frosts in Eskişehir.",
+    "existing": "Post-disaster seedling distribution to flood victims; unheated greenhouse structures.",
+    "shortcoming": "Passive protective methods are insufficient to shield open-field crops from violent floods, hail, or extreme freezes.",
+    "doubt": "",
+    "impact": "Lettuce fields in Sakarya were flooded making harvesting severely hampered or impossible, while hail caused extensive damage in Ankara."
+   },
+   "strength": "medium",
+   "id": "c08-P3"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S47",
+    "S52",
+    "S59",
+    "S81"
+   ],
+   "tr": {
+    "title": "Geniş marul ekim alanlarında viral hastalıkların yaygınlığı",
+    "statement": "Türkiye genelinde (özellikle Ankara, Konya ve Hatay üretim bölgelerinde) Marul mozaik virüsü (LMV) ve Marul iri damar virüsü (MiLBVV) gibi viral etmenler marul tarlalarında yaygın olarak tespit edilmekte ve ciddi verim kayıplarına yol açmaktadır.",
+    "existing": "DAS-ELISA ve RT-PCR yöntemleriyle erken tanı ve izolat karakterizasyonu çalışmaları.",
+    "shortcoming": "Virüs bulaştıktan sonra tarlada doğrudan bir kimyasal tedavisi bulunmamakta, vektör kontrolü ve tohum sağlığı zorlukları devam etmektedir.",
+    "doubt": "",
+    "impact": "Ankara'da yapılan 544 örneklik sürveyde 2014 yılında 65 LMV izolatı, 2015 yılında 39 MiLBVV ve 25 LMV izolatı saptanmıştır."
+   },
+   "en": {
+    "title": "Prevalence of destructive viral diseases across lettuce producing regions",
+    "statement": "In major Turkish production regions including Ankara, Konya, and Hatay, viral pathogens such as Lettuce mosaic virus (LMV) and Mirafiori lettuce big vein virus (MiLBVV) are widely detected, causing significant yield and quality losses.",
+    "existing": "Early diagnosis and strain sequencing through DAS-ELISA and RT-PCR tests.",
+    "shortcoming": "There are no curative post-infection treatments in the field once viral infection occurs, leaving management dependent on vector and seed control.",
+    "doubt": "",
+    "impact": "In an Ankara survey of 544 samples, 65 LMV infections were detected in 2014, and 39 MiLBVV and 25 LMV infections in 2015."
+   },
+   "strength": "medium",
+   "id": "c08-P4"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S15",
+    "S20",
+    "S23"
+   ],
+   "tr": {
+    "title": "Türkiye'de sert fiyat dalgalanmaları ve marulun tarlada kalması",
+    "statement": "Türkiye'de marul üreticileri aşırı fiyat istikrarsızlığı ile karşı karşıyadır. Geçen sezona kıyasla kasa fiyatlarının sert düşmesi ve hasat maliyetinin karşılanamaması nedeniyle yüksek yatırım yapılan ürünler tarlada çürümeye terk edilmektedir.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Konya'da bir üreticinin 50 milyon lira yatırdığı ürün tarlada kalmış; üreticiler bir önceki yıl kasasını 250 liraya sattıkları marulu 50 liraya satmakta zorlandıklarını belirtmiştir."
+   },
+   "en": {
+    "title": "Severe price volatility and unharvested lettuce in Turkey",
+    "statement": "Lettuce growers in Turkey face acute price instability. Sharp drops in crate prices compared to previous seasons and unviable harvest economics force heavily invested crops to remain unharvested in the fields.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "In Konya, a farmer's crop representing a 50 million TL investment was left unharvested; growers reported struggling to sell for 50 TL per crate what fetched 250 TL the previous year."
+   },
+   "strength": "medium",
+   "id": "c08-P5"
+  },
+  {
+   "category": "regulation",
+   "machine": false,
+   "region": [
+    "ES",
+    "EU"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S48",
+    "S68"
+   ],
+   "tr": {
+    "title": "AB fumigant kısıtlamaları ve toprak kökenli vasküler mantar hastalıkları",
+    "statement": "Avrupa Birliği mevzuatının kimyasal toprak fümigantlarına getirdiği katı yasak ve kısıtlamalar, marul üretiminde Fusarium ve Verticillium dahliae gibi toprak kökenli vasküler fungal patojenlerle mücadelede üreticileri korumasız bırakmaktadır.",
+    "existing": "Anaerobik toprak dezenfeksiyonu (DAS), baskılayıcı organik materyaller, Trichoderma ve salisilik asit uygulamaları.",
+    "shortcoming": "Biyolojik ve organik alternatiflerin optimize edilmesi, uygulama süreleri ve saha düzeyinde kimyasal fümigantlar kadar homojen sonuç vermemesi.",
+    "doubt": "",
+    "impact": "Geleneksel kimyasal fümigantların yasaklanması İspanya'da ekonomik öneme sahip marul alanlarında toprak kaynaklı patojen riskini artırmıştır."
+   },
+   "en": {
+    "title": "EU chemical fumigant restrictions against soil-borne vascular fungi",
+    "statement": "Strict European regulations banning and restricting conventional chemical soil fumigants have left lettuce growers vulnerable to soil-borne vascular fungal pathogens such as Fusarium and Verticillium dahliae.",
+    "existing": "Anaerobic soil disinfestation (ASD/DAS), suppressive organic amendments, Trichoderma species, and salicylic acid.",
+    "shortcoming": "Organic and biological alternatives require delicate optimization (duration and doses) and often lack the broad uniformity of chemical fumigants.",
+    "doubt": "",
+    "impact": "The ban on primary fumigants creates major disease management pressures in economically vital lettuce growing regions in Spain."
+   },
+   "strength": "medium",
+   "id": "c08-P6"
+  },
+  {
+   "category": "regulation",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S50"
+   ],
+   "tr": {
+    "title": "Marulda ruhsatlı herbisit eksikliği ve yabancı ot kontrolü sorunu",
+    "statement": "Marul yetiştiriciliğinde yabancı ot mücadelesinde kullanılabilecek herhangi bir ruhsatlı bitki koruma ürününün (herbisit) bulunmaması, geniş üretim alanlarında verim kayıplarına ve yoğun el emeği/maliyet baskısına yol açmaktadır.",
+    "existing": "Görüntü işleme ve yapay sinir ağları ile yabancı otların tür ve yoğunluk tespitine yönelik deneysel çalışmalar.",
+    "shortcoming": "Ruhsatlı kimyasal koruma eksikliği nedeniyle saha ölçeğinde pratik, ruhsatlı ve yaygın bir doğrudan mücadele aracı bulunmamaktadır.",
+    "doubt": "",
+    "impact": "Geniş marul üretim alanlarında ruhsatlı herbisit olmaması doğrudan verim ve işçilik maliyetlerini olumsuz etkilemektedir."
+   },
+   "en": {
+    "title": "Absence of registered herbicides for weed management in lettuce",
+    "statement": "The complete lack of registered plant protection products (herbicides) for weed control in lettuce crops causes significant yield losses and increases manual weeding costs, posing a critical issue especially in large-scale fields.",
+    "existing": "Experimental methods using computer vision and neural networks to detect weed species and population density.",
+    "shortcoming": "In the absence of registered chemical tools, there is a lack of scalable, registered direct control options for commercial acreage.",
+    "doubt": "",
+    "impact": "The absence of registered herbicides directly creates severe weed management bottlenecks and costs across commercial lettuce fields."
+   },
+   "strength": "weak",
+   "id": "c08-P7"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "ES",
+    "global"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S71"
+   ],
+   "tr": {
+    "title": "Hazır doğranmış (IV. gama) marulda enzimatik kararma",
+    "statement": "Tüketime hazır, doğranmış taze marul sektöründe kesim sonrası ortaya çıkan enzimatik kararma, ürünün raf ömrünü ve görsel kalitesini hızla düşürerek tüketici reddine ve ticari kayıplara yol açmaktadır.",
+    "existing": "Metabolomik analizlerle esmerleşmeyi tetikleyen biyokimyasal mekanizmaların ve fenolik bileşenlerin araştırılması.",
+    "shortcoming": "Kesim işlemi doku hasarı yarattığı için enzimatik reaksiyonların depolama ve perakende zincirinde tamamen önlenmesi teknik olarak zordur.",
+    "doubt": "",
+    "impact": "Taze doğranmış marul endüstrisinde tüketici reddinin ve kalite kaybının birincil sebebidir."
+   },
+   "en": {
+    "title": "Enzymatic browning in fresh-cut (IV range) lettuce",
+    "statement": "In the ready-to-eat fresh-cut lettuce processing industry, rapid enzymatic browning following cutting causes major loss of postharvest quality, leading to consumer rejection and commercial losses.",
+    "existing": "Untargeted metabolomics research to identify biochemical markers and phenolic compounds responsible for browning.",
+    "shortcoming": "Mechanical cutting intrinsically damages tissues, making complete prevention of enzymatic discoloration throughout retail storage difficult.",
+    "doubt": "",
+    "impact": "Enzymatic browning remains the primary driver of post-cut quality degradation and consumer rejection in fresh-cut lettuce."
+   },
+   "strength": "weak",
+   "id": "c08-P8"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "Tüketime hazır marullardaki mikrobiyolojik patojen salgınlarının (E. coli / parazit) tarladaki sulama suyu veya gübre kaynaklarına ilişkin doğrudan saha analizleri kaynak paketinde detaylandırılmamıştır.",
+  "en": "Direct field data linking microbiological pathogen outbreaks in fresh lettuce to specific on-farm irrigation water or manure contamination sources were not detailed in the source packet."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

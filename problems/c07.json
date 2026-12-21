@@ -1,0 +1,1294 @@
+{
+ "crop": "c07",
+ "tr": "Taze fasulye",
+ "en": "Green bean",
+ "date": "2026-12-21",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "\"Tescilli fasulye\"de hasat heyecanı",
+   "text": "",
+   "outlet": "Haber 7",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcWNybGQ5MVRnS0FxWU9nZVpZZ1Ezb254VEQ1NHZoS0NvVFhhWjQ3ZmZnTlVJV0hHRm9wVXpSUW45Zkl5ZzM4d29OQlpMWnhwTDViT0I3Q0cwXzViVG91MDE1cl83NS15U1d3VHJEdEZaOFZwQVBteVJ3REFMckkwSGh3?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'nin fasulye ve barbunya deposu Çamyayla'da hasat zamanı",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-07-13",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOUV4MGwySHJVVFl6cGVOMGVMQjFBMmxvT1VhT1dlQm1zSVpsUGphczFoVTR5Z0JadTlxblQ4dFdxc2hPbUFKODBHeTlHNlNqRjdkZHd2a0o2NXFnOGVkYkZWYnJWRWdPdkpMR3NjcExQVUpjRW5uYW9tbEhqclNqc3p3RWRscjRtUkxuSDhBUHRzQkRxX2pSSGQyYzF0MWtMcXJjYUo4MHlVRG9SZkhMX19tSVViU0FvZi10QktR?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yağmur bakliyatı tarlada vurdu... Kuru fasulye üretiminin yüzde 17 düşmesi bekleniyor",
+   "text": "",
+   "outlet": "Türkiye'de İş Dünyası",
+   "date": "2026-11-26",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMUhRQjFpQjlKVkd4amhsMHZwY19LY3RpTF9SODk0cWt5b2hKWmVXM3BWc21KX3hmUk5nSFhNUnlYaGZOd0hWNEhuTE9jLWVtZWlrQW03STZKdkRFLWN1eHJFU0d2QWJPSlZfVi1QTHFIYk00XzFvRnZ1cWpzMzVEN2pFUHJpWDZBSEVxdkIwQ25naWJ2TjJ0TUw3SWt5NElGbUduSGZsRW5EN2lLUktQQk9GeUs2MHMyTXRoVFFldkY4MW5DWE1aM1BlOA?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Her gün yiyoruz ama “Yılın Zehirli Bitkisi” seçildi: Taze fasulye ne zaman riskli olur?",
+   "text": "",
+   "outlet": "Gıda Bülteni",
+   "date": "2026-08-17",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSTdabXp5N2NMbHp3eXFFTHoxZDhCVXRweGZtdU1LTmU0TEVHTHFLREhBNk15OGF4UDR4S0dJLThkNWVSQVZvcmc3Qnh5b1Q0N1ByTTByRE1LUlduTzhGdkdadTZfWGwyNXltMG40TnctZ0w3bkJmYzhQVTZYX2lGOHN4ODhIVzZjTjNyOUZGQ2p5SThWZUpxSEluQUEwdzQ1OWtFRjFqNkh3Vk5NZ2xidW9OSlZwa1d1QTdqUjJJZURGdFE?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kavurucu sıcağa rağmen hasat sürüyor: Şuhut'ta fasulye sezonu başladı",
+   "text": "",
+   "outlet": "Afyon Postası",
+   "date": "2026-07-29",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMS1pY1ctd2JWRGpIX1dsYnBnY20xV1lPanlPR2x5UFR3NXZSOF9MdlVMVjhBdXRUWHFuYTdnenFWYmhkb3ZSckx2Z3VGa1Rfd25wdUVqMWloMXRBcENQWUNMWFNCVUJJRUd5WlloY21ySzJWelNDaVd5THNGSzI1SmpZT29HOHVsQ2NLT0VVRXFFdVI0dzN1NXF0ak1nSEo0?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ly Son'da deniz kumu kullanarak fasulye filizi yapmanın eşsiz zanaatı.",
+   "text": "",
+   "outlet": "Vietnam.vn",
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUVVTb2k5bzBqN09RZ001aGZ4VkcwWjROTFoxMEtiV3pqOV96OWwzZnlOS1pOU1RudWVqRlFUcTRBLXQxZFNIWXpXRFNmVFJEWEhrazF1OFd4Q1NESTV6QVphaFBFXzZ3cTNtbkpEY0wzai1wREViVXYweEM1OE5qOGZiSQ?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kaymakam traktörle fasulye hasadı yaptı",
+   "text": "",
+   "outlet": "MİA Haber",
+   "date": "2026-11-25",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOGpFLUxRc01mTFdkY1RsVUlfRDBOOV80UlNIZ3hldkZfQ1JsMXk4QVFZbkQ3a0xIUnFETm14VUdjQ1F1R1dRT0MtVjZSY2tXTWtOLUE3SEZDcENkX1drX2RNeHNnb2xzUDJuVUw1Ny1JUjk3RHVPZE44a3lRRlZya1ln?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tufanbeyli’de hasat başladı! Beyaz kuru fasulye tarladan sofraya uzanıyor",
+   "text": "",
+   "outlet": "Mersin Portal",
+   "date": "2026-09-02",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPblA5Q2pQY0V4RUxYOE5EY2FyUUNvZjMtc01VaUZMRFEwc2xiM3VyU001N2pvejZ0N21LRzhpNEN5NExzWi1fNEV3UWVrLVJUbHNvVTdMRFdiaE5WWDVyNGc3RWM4aExuSXJzYVJKamFwNnJyaW1Fa0d2ZnFxblpLRUNheE5xLXBIWGhTbEpaMGFpeDJvbDU3SFBZOU5fSFBvVVE?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Adana'da fasulye hasadı başladı",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-09-11",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa05nTWRhUzRXdXBpeU5wYjJmODVTLVlOVXJrR2lMSWhfcmlub09QRXltb0NwUW9CbUhvblQzZC1CckwtMEpQQ1U2WTdlZHR5MFNxcTdDc281TWFjYWs2enQzbmpKNmRIR1VhbDhnanE1ZGcyUGZLRUlYNUxpVEhZdFR3TGdZbVluX3c?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya’da tarlada işler karıştı, üreticinin hesabı şaştı",
+   "text": "",
+   "outlet": "Haber Dairesi",
+   "date": "2026-08-30",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYktSTE12TTliSm1ZcHl0Y19HZUUwUDRmd29IcVdnY0pzOENHMmcyZFVvUjZqRVZWbEQ2cnVwdlJKUmhWY3g4dDhsUFRlczQ2QldVcDBIc0dXbUkxUlhmR3FwdHF1MzJ1YVlFRVkya3hlTEl0bFZTX1Z2LS1fLWJpWS1OTXJXcEktdVkwNUZ3WmFhTFBYeEVr?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Erzincan’da Kuru Fasulye Hasadı Başladı!",
+   "text": "",
+   "outlet": "Ajans Erzincan",
+   "date": "2026-08-24",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKT3JMcjJVeFpaeU5vTU8xTGY5c2VITm5qWFg3cnY3UWFHZFRzTFlPNmJQcVFDaTRwR3ZORXZ4Q1JfSTVzVnFjODNDSlBTTExBZVF2dVhHNzlkVDF4eUJQY1Z4TFZoTzRBX2Z6ZVUzSHJRbVF3QmlnZmdR?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bayburt'ta Fasulye Hasadı Verimli Geçiyor",
+   "text": "",
+   "outlet": "Bayburt Haber",
+   "date": "2026-10-25",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBudGhuY1haN1dVZmRFdW54S0FDd3N1OWxSWkRzanMyZWhqRXV2VjlCdzZFZmRKYV9JR3FrSWhwVk80RWFHY1ZqOEdxM3NCUkFNT1JqNnFsV2NmT2JTQk5Uanh4QXZWS0dyV3p1ZEcyQUtOejBpcHlKTHQzN21ySUE?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Vali Atay Kelkit’te Hasat Mesaisine Katıldı",
+   "text": "",
+   "outlet": "Gümüşkoza Gazetesi",
+   "date": "2026-10-21",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc19MVGE1WE9LSXJndkdQaVl0eTVUeDVkbHhEMzV6eUFoN1NXdjVzTS1sQkNzaFpaZzVGNHAtLXdNQndpNnBvaW53cDJXTE5sVHpwcERTcXZPZ05NVG1zcGQ5WVZBN2hoOW1neDRLbDVENDRya0plQkh0cXJMNmdkYTFXMmZEVl9Ub1RYZXRBa9IBlAFBVV95cUxNZzhlWjNXS2Y3YzdJNjVhejdneTlOTGpVWmRYTXJ3a3l0emJDbWdjMUh0TkdtaW54Y1Z2blhkeDFhMVEyb21uZkk0UUE3UlBmUkE5aG80Tm5ETml0QWJ6alpURlB4clQ2dk5KWi1yRjdJaFhSdzBoZHMxTFBTMHNXeS1KQlQwREV3QVJyd3kxMWR1a2Fi?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tufanbeyli’de coğrafi işaretli fasulye: Üretimden sofraya hasat süreci başladı",
+   "text": "",
+   "outlet": "Küçük Saat | Adana Haberleri",
+   "date": "2026-09-02",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaTBkNUlIYkN2ZGZNMFFEU2FveUw4LWRxT1cxNFpUM3gteU82dmJ2ZzhVbWJHMzVlN1BWYmF1NktYbHNKdGRRR2kxaERNTWlFZDE4by1yWi1qdzhSblpOZXAyZS01cDhiRXlSbjQ3R3IyWGxZWHA4dllfeFVtVWJES3NIN1paUHhVUnFuSHJiM1BnZ3gwRlhEQWc3WXZZWnZiZUpLbVY0X21FM1dSVnpqTXEyQdIBwwFBVV95cUxQdGZGQ1VPRllWMUhZRlR1aGQ1bmQ5NHZoOExmUVZnR0JNNWk2WkdwN0o5dHU3TnFLRUwzYVRHMHVjQWkxMXk5bGI2YzZOYzBwaEszVmV4OUppU1NGcENvZTRLSGcxTm5aREpJTjFiaTZrZUwwckViUmZDbHdSVVo4RUJmN3VMMjI0bWsyQUtMMUUxZUpjTkVQMmMwTHFYVzBvbWQwQUxiZE1QT2c5Y2pVUldFQkRYTUxpNUxlczZQLThNRUk?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Coğrafi işaretli beyaz kuru fasulye hasadı başladı: Bu lezzet servet değerinde",
+   "text": "",
+   "outlet": "Haberler",
+   "date": "2026-09-02",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMlBxd2xfZ185bHJndHI2bkNIbHlrRzJfNFd0LWR5V3lISGVxQXhXNmVEQ2NoQ05POFVoZElGS1VVRlBfcW5TUThaUXN6QzUzdDk4SUZHdUhpbEtkUl9MZVQxRXlRdlF5OGJHTDRpdlN1eDNwS1NORTBQWnJTZklRNUFXMFhTZEVaU25aOVlwQXQwQUc1LW1naFJR0gGUAUFVX3lxTE5ocE9Yb1NUX1pWVzJ2OUtvSzZ2RUVjUzV5NzNVZEJXTS1NbDRVb0NhQW9wNlRfZEdfRk5ESnhpTVFmbDJ1SUhWcFdvOHVJbkFIbVFpUlAzTGV4Zm1NM3FaU01uM1RNaFpJQ0I5R3FudW9aVEQ1OEktb1o5ZlgxT2hXSUN5LW1vYXdzdXljNXJTaGhVMFo?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Osmaniye'de asker harçlığı için ekilen fasulyede ilk hasat sevinci",
+   "text": "",
+   "outlet": "EtikHaber",
+   "date": "2026-10-13",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMDRTUVluc2RMUzBmbzFJckxEbVgyb2tWQmtFOGdMQUdoTnI3YVBDNG1sVExRaWZmYWVRcU5ZcFpzV01OYzg2NXRwUzQxcV92WEpDX2NmRVVWRFp3VE9zVHhzWU53WGNHZ1oxWE9RY2JEZnlsTGMwR2x5OFFWdkZPN28tV0lNblJ3b2FWNzhRQlZqUkUyc2c?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hasat dönemine denk geldi, çiftçi çaresiz! Binlerce dekarlık ürün toprak altında",
+   "text": "",
+   "outlet": "Türkiye Gazetesi",
+   "date": "2026-11-13",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUNxdkxKMUlIQTdoVXRxODdUZnhBeVVlbUt4NnQweWdaZ1JnUGFOYmZpV3VIYTlkU3JwSFhIdWFMTWt1YTBWNnJzR29NMTZNNlZQOE45My1CVTVsUHNhMGtNTGM4RFFsQkhzdzB5MW9JQS1iR3RlRHU3N0tBWjZ1MF8yZEpoZnVXZzAtYy05LUV6LTJ2N3FYV0l6Uk9TbUU2RlBTc2Rad28yUG9WcmFIQkNTTUM2aGVkUHc?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ahlat’ta yağışlar nedeniyle patates ve fasulye tarlalarında hasar tespiti başladı",
+   "text": "",
+   "outlet": "Bitlis Haber",
+   "date": "2026-11-22",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdjdxWGgtZU5zLThHVFNkQ3dFcDdZRUZIOWpxU3VXaGwxRlhpekxnRUJQUlYzTW43X1c2d1lQZHZuUzNuRzZOTnBSZXAtVl9fV1hSX25IOXV5Z1ZRTUFtb3BEekl1bE1ZR1hudWdIeHRkek9FTlV4eGNlLUloVGo4S1RlVzAzaGRfSEl0LU5sMU1ESmd5RlZlNXJLYlo2a2o0TjdEQTZZdGNzbHRxS1J3?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bayburt’ta fasulye hasadında rekolte sevindirdi",
+   "text": "",
+   "outlet": "Haber61",
+   "date": "2026-10-24",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWlJuRnJsSUJhVFJycHdacVRqb2NYNGFJUFlFOERwaXdrMVE1SHIyV05EYTFDblFiRnFTeklVSnBRZFF0dlhNOWMwTTl2ZG41cGlMMUhzZEpRa2NRaDdsMXVVTVA5UVhucFYtSjVWRExhVjhqZkhVZ29UOGxwbXlESU1CQmRVczdQU1dQR0owSQ?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "15 Bin Dekar Patates Ve Fasulye Toprak Altında Dondu",
+   "text": "",
+   "outlet": "Akdeniz Gazetesi",
+   "date": "2026-11-13",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONHllYjRSMVVIeDlVT3MtQmxjb19aY1VKaVplQ0hHc3FKVTA4S1NKQ0xPRy0xTFFmMjJSUnJaeklkUjNPNzBPazdZNXBnZVo1Mkw5U2w0RFZPelVNbW9qQjBFUkhNTHVfb0RiakNQVUx5dmozWjVkakpTSGhMeGFRazhUWFBBczNWLVVsVQ?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Almanya'da taze fasulye 2026 yılının zehirli bitkisi seçildi",
+   "text": "",
+   "outlet": "Almanya Haberleri | ARTI49",
+   "date": "2026-08-17",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2VWdTZoakEtVTY2UjBWcGNkYXN3M3IteHdVOG1WRHFFYlNjT1NoSTl2cHJCX0tMRlJIclZZbmh6VUs1YVRzZjVWY25PRG1DaUlldU5FWWQ4NUtEU2g2QXdmQnZ5TXRENEtKVkVXZFJJdUhmT1ZEN3VUQlJaTG9PaTIxcGNGV2JaQUVoczdaNGZzWEk5T3QwbUlrSQ?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bilecik Valisi Sözer, bal sağımı ve fasulye hasadına katıldı",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-08-14",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYXdxa1ZWNzJDQ0Z1M2p4cVBWTkFHdmVmcnI5a2JpZjM1M2cxMTJGd3R3eURrTHNTdzFUYUJDaEExei1fSFZ3eS0zWlVYQkFaS05YcDE2a0lnZ2xfd2llbXViSm0zZ0cwcGRkQlhCVE1lWkowT09hWER4M2dSWl9hWEZCcHJ4NURGV1dBQUttSjc5T0FZNUN5MjNEbUpjTkJ5a0xsa3lKVzRwdzA0REJFWW5SYTcydEota2Q3MjJCaTY?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tufanbeyli’de Kuru Fasulye Hasadı Başladı: Tarladan Sofraya Uzanan Emek",
+   "text": "",
+   "outlet": "Habere Güven",
+   "date": "2026-09-02",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXN2QkwxczNHQmtSWWhjbHFzQ0FHU2lubzBLWEtRa2FhRGtTUlhZSTAzdlpMMjVoOHZFTHozeEVTUzU1SmQ3TVBFVVNqVXIydVdnb1lMLUlrOTd1UjZRdVRDS0tPaHA1ZEFBbzhqb1NuOHhPU2pTTlNiZVpyQlZDMlpDZHJkOFo3R19uMV9QcG9wRWhMSkE3TTFDNXpaQQ?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tufanbeyli’de fasulye hasadı başladı: Ürünler tarladan sofraya hazırlanıyor",
+   "text": "",
+   "outlet": "Küçük Saat | Adana Haberleri",
+   "date": "2026-09-11",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQm5BRnVFS2NKLWloYUZaUFIzMzllTDhfT2E2V0dCUGxReHJwTDZvaVFPaWs4Tm5Bbl96eHdjdXBybGdHQXBDcWNnS3NUWjJycGFiNlNvV0lNV1MzNnRjUW16NTZUdDZFRmRGb0dQSVpfNUk1bGhnVVFrTmtJcE9iLTZQVmp2eXlDSGhuaXRHbDhOa1M2RThFVjFpdGxPQXNrNEFpUFdQLUE4cG0xc0800gG_AUFVX3lxTE9JUnJVTFY4b2k1WlJvVlc3RmhtNWlvNGw3dnliMjZRWElZNzd0ZDBaZVVZOG9nM3d0cjJkTW5yUDVrMEZzclllcG9USEhDSnVocWRabUZ1X3Bva2VVY0dSRk1pd2Q0djM1dGFFblA5eTZRZTZLY0JNMzhGWGRWZ2hGWWwtbmw5Y2RfWFliZXFMNVFBUGM5cWZmU1I4MXRZanZ0a2xIU3hYOWxFNDBncEwyVF9MS05jbU5WcUZYdVRr?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Coğrafi işaretli kuru fasulye hasadı başladı",
+   "text": "",
+   "outlet": "Medya Gazete",
+   "date": "2026-09-02",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUVJBRi1CVy0wR3NCcEVOMENtT0lNaUV4cmU5ODk5djNpOFNGTWNPWU9Mcms0Rm5HMVFnWFRKY3lSemlBNmtnTlp5cnF3anJmWmpTdlNTOVRHY3pxYThiRWtXLThGcndMbklsTERvOHR3Q1hUc01NczRaZWV6R3ZNS0Myc2g?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tokat İl Tarım ve Orman Müdürlüğü Turhal’da Taze Fasulye Denetimi Yaptı",
+   "text": "",
+   "outlet": "Yeşil Niksar Yerel Haber Sitesi",
+   "date": "2026-08-21",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3FjeXZIaTMxbEtUY1JscEFhMkFSYlp5NDh0aXRZeXNhUWZSM0xzLWtEdC1LNlpncHUtTU03Yjc0SlMwSXlWa21tSUFBTm1saDdqNFhPMkhDS1pFZmowM1g1dmN3ajRkS3dSZlk0cjcyYlJUQWtQRWJtdFJ0eTVxV1BrTWRWSjNRNUlpQWdNNF9RUmFmUUc4bHdWRVBjRnVo0gGoAUFVX3lxTE5hR0VOaDN5aDRndktBWlRZcy1kZV9JT3NFRm5adWdwZFN2bllaY2ZxYTJLRmhFSzlhT0UyeDhqOW53UFZva3JsWlhTVmc0bk9qYlNQamRVY2JvZll6WjNyR3lHb3lvb1Q0XzJnVXNJNktodkR3N2U4MjVNbmUtZDI2ZnFVakFmc29nUWt6REYwTkc4d1RScU55eGUtRG5SX05KeGROaEprag?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Karaman’da proje destekli kuru fasulyede hasat başladı",
+   "text": "",
+   "outlet": "Karaman Gündem",
+   "date": "2026-08-29",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVnBjTmU3MmFqX2lGbGlDNW1Ka2FMRXctLU10TnQ1NUthS0RiNVlIeHhVYldMMUtjTnlrd3BIc2kwV2xzRktEU3BFT09ONE1HSm50TlNFQ0ZzY2FrUVh0UDRPLVlNSUxDcjNaZFRjWlJVWG5KbzlQcWI0Mk00b0V2bmNrdEtQLW9Nck9jelNPckRsSkhx?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Anadolu'da hasat bereketi! Denizli'de üzüm, Van'da fasulye, İzmir'de Sucahlı kavunu",
+   "text": "",
+   "outlet": "A Haber",
+   "date": "2026-08-25",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS1RoQ0Y2SVctZnRhZnFtdFVhSTFZREExdkdCMWg2Yi01YVM1NmJldFF1clpQb3R1eGgtWDgxUDlIMEpBMi1KNVJCY29KSkZmYXFJXzZrbjNpMVFFczdVVTl6RWFzaUdSd3lNVEZhdWVmc1dHVkQ0MUZyUVpSYlliSkpzX1U2dGlDVnBBOFZvVGxFMTgtT29aM0o5Q2NaNkJVamJ2YXE1b1pWMVFNSnMwTUE0cjR1LU1hVjlN?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kahramanmaraş’ta İlk Fasulye Hasadı Başladı: Kilosu 90 TL",
+   "text": "",
+   "outlet": "Kahramanmaraş Manşet Gazetesi",
+   "date": "2026-08-09",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM0NJeGZxRmZHY2lBdDgyXzJfVWxaVVE4U2lPZVZ1OTJyaGRtRmdON1QzZjBaQmRYN0lNVEdJUEFXVHBlWUNBQmhVVktScTBMU2ZrakVKcVp2NGVrSm5RMV84cXR3YjRqV05la0F1Q0ZUeW5sUTlKS1RVYTRIMS1XOHFnNGhGN2tMYk9r?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "2026'nın En Tehlikelisi ‘Sofralarımızın Baş Tacı’ Oldu: Uzmanlar Pişirmeden Asla Tüketmeyin Çağrısı Yaptı",
+   "text": "",
+   "outlet": "Onedio",
+   "date": "2026-08-17",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPckZRbWZxZnR6WEYyUjhzVmZMWU11X2lubDN1SUg1eUV4eDhkR1VjQ0wtOUttc0dtcmE5UFBjak5SS0prRVdiZ3FneTBDZDFJZG5mSmRPa1BTS3lhT1JWTGRVQzhZbjY2dW96RjR0ZVNXeTNwRy1SNEJLRl9WaFNQV193eS1UQjJJZENDamtUa3VFR0dVYmNYYmpCWHFheXlNNFZJWWY5RXUxQU1PR1FHSDJnRVFSa0pmSmp6b3o2bWs3MkQ5WTlaZjVmb0xkenNP?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Raúl, frutero: \"En Marruecos las judías verdes son peores y recoger 1 kg cuesta 1 euro, mientras en España son 4 euros\"",
+   "text": "",
+   "outlet": "El Español",
+   "date": "2026-10-23",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRWwwNDdBRlN3Tjk4QXRmRU9jTXAxSjVDbklwNHlaZU1vN2F1OERUZnBLMXYxR0JTbFBKQlZhek1lRURUUEpNemxibV9fNC1JUU5qUEt0cmZnM05WNjdTdWdjMjkwZ3RaX3JUcnZ0SGo5Rl9FcVM2NXJtQnpRM2doVEtvaERQc3NJWUEwdktleEplZlF5VXY3SWw4eWJHWjE3bF9paUNQOHFkNnpvak9pdlJud2oxMXo2VkFCX2dFX1BqM3ZDWklLVUhRdWxiT3I4VC05SzItNWF3MUVselE1aNIB5gFBVV95cUxQY185aTJ6NFYyZzI3ZDdWOHlianJyak9meE81eFZpZ3JmYXZGZC1NaXpyVVI0RldBZjRaZ1JEeTVVYlp1cjNVQy11Wldxb21sUEtkOGMzYXRiUHNlR2JjVGRUYTRjOXpCb2JVYy1wTXZCdVVxLS1RMjFzU2YwRnRPeGpRbktocDlxUlFjUHBrYlk3eVBOOFVfZWtJNEVieEozUHE5OTRjN282TDZPQTVNZ1ZIdTUtZDBpZHRTMGpkTDBkcXBQME5BcTh0UnpZWElsTXhKTHFXQkVycUxkVzhLNU4yYVdaZw?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Marruecos se lleva la producción de judía verde española gracias a su mano de obra barata",
+   "text": "",
+   "outlet": "El Economista",
+   "date": "2024-01-31",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSFlOdG8zUkt2U0RWMmtlaDljVmdCeFNMT19xVXZUUGdad1U4YkpPRVN3R3lSM2xxYU9JSWZSeTNiX1VzRFp6ZEJQaHAxUVNUNTVuNHp6OU15V2o5RElkSW9sU0tKUlp6RjNlTm5zdEh2VGhyUmRqRGVYVDNZZ0NfNlZFMnBUOGkwVi1qeDBTak5qZzVYbDBJODRqMDhaQW05VXNlaGZIMWhYa3dkbl8wNDJqRDRIRWNLb3c5cHp5aEhqUzY0SGxpXy1QVDVPeWk1N0VVRmt5TVQwTU5xZU9Vb1JKX3JPSGRwOFBn0gHWAUFVX3lxTE0wNzZlNm8wNXR1N0hadzByZDduNlhjdnlGd1VwQlhpeW5sWGxpc3JBSDNweEZudjhKUldwby1rclpwRkNIdERFY1ZneWlrdkVDQXFabXlrZ3NFSE5EcmYtQW1FQ0hHN000elppTVRCSFRFbXdoLVpZTmZkMEZvY003RWNfZEExTHUyZGdYTDFEZmRQa1h2TjlTVk93T0pFNnEwQ3F5ZklmN3RlZ0loMFFuUFVOUTR4dFVoUFpVeU9lSnpDa2trQkRhbVB3VjNQTVV3Q0JtT1E?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "¿Desaparecerá el cultivo de judía verde en España?",
+   "text": "",
+   "outlet": "La Vanguardia",
+   "date": "2024-01-29",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNnBON19haDVpMGtDMWZfTm12ekNUb1VTRGowczJDc2ZxQV9jOGRhS0d0c3FEQm5ON3FHUl9IVzBPWnFiT0h3SnN3Z2ZsY3Awa2hibnp2Z2RzSnZIOGZuZVFYX2h1a2w5V21QeVNyNzRLM0dvS3puNF9SQmRjM0ZVNDNLczctd3F2X010VDJxNGhKMlBpb2lTRXJfR3FSMVBDd2hoQUJ1ejczclBxOEk00gG0AUFVX3lxTFA5WWVjWEhreUlfMHg3OURUbmtwQld0LW1TRkZEM2xpbTBCVUYycnZHM29CRXJQNmVLem85QWlVaVBMX21aaWxPbzVsLURxYTVxazZqZUpBVkxWS21EcTJfSVhFeHRHM2tLQVdzUzR3NFhpdTNUMk9jS1BuZFpUSWI3UGQ0OV9RZ2xtXzhNWmNNZG9Xdlpjem1KTWl6NWlvMXVHOEFpajd6eUR0dl9QRXVKeVZiaw?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El cultivo de la judía verde toma fuerza en la Comarca de Cinco Villas",
+   "text": "",
+   "outlet": "El Periódico de Aragón",
+   "date": "2024-05-05",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeXNaYzNCYTRBWmVzMFc0eHgzbG1Mb2pKRGJLeW5hMWdjUzZSVXFUTjYxaEdPWURqdEpiYUJNSk1HX1pjdU5Na2p4Z3hFbVJEdTQ0LVZCMVdjY2VlX3I4dlhzZGxyOUthLUtpRzNBRHhWd0R0b0RYa2wxaVZGUmlBTG9OdWVNWm8zY3EwdHNiRTBFQXh0SF92MWVaZWgtbFZqcW13MzlrSmlwcFlwaVJLdTZFTl9RNmvSAbwBQVVfeXFMUDV4a2VBYlRJenlzNldlWjY3TkhGWGJRMWhKRnJJNUdxTXZhRW1DR0pxR0pvQnA4MTZmMGRfZnFXbUY0VEIyZTJkMEU2M3NULWRLSmdNd3JvQkFvQ1RmRndadDVxS192ZHh3LVpLQzI1QWRoZnA4NkhIZWtRSkRiZ2c5emtPdkZzTDlKejNTOUw3WXNUVGpKbTdGZkhURU50WHJLcE9Od01pc1RHNTd6OTBjbGlNMkFHc25TZWY?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Marruecos se come las judías verdes españolas",
+   "text": "",
+   "outlet": "El HuffPost",
+   "date": "2024-01-31",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMnc2WDREYUZFSmVXYXZkczF6Z0szd0pDTkxVMFpfTnc4UzhlcHNTdHAxODl2T0JmRldueXpfRkJQdGg0dm56azRzdXFsNHowcG1pSmhBNDR6N09KVWpSXzRCRWxJVE1haTRlYVJrLXNMWG91T2VVcDJZY1RNc3JoNkhNX25PN0o2X2p3bEVsTdIBowFBVV95cUxOZTNGbFdHVTBmLXBHYXdEdy1VTGlMUWtmMURmM1RkcDBQOEM3OWJyYWZJbmJTRDE2TkhTTzdobm1FbFRQcnJ3NXZqb3I3R0hETXowM25KUkxwRkMxeVEyT1RSRGpQd1lyQXJ1aDdKMlMzOURtWkZSQ2I4dF93ZnoxcUhNRnlHY1BEdVNfRGJaZ0EtY0FPbmdua0lhTURNdEY1T09V?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Catalunya desperdicia el 26% de la producción hortícola antes de su comercialización",
+   "text": "",
+   "outlet": "Universitat Autònoma de Barcelona",
+   "date": "2026-03-28",
+   "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQTFdUaGlTUTkwTloxazBvTzdIRmYzZmFyanBTQk10MC1QS0p3ZjVqUVp5NXVCdzBnRHZ1VGFUd192a052dVM0bEYzZXB1YnZ1YllfbzZSaXdPWENsVUdUVEVzQUR3dUVBRUJKck1zRUpyclRacnIweGVBWDAzdE1tQXljdzdGalh4MEdPQ2dZeXlYTF9iWDEtSnF5ZGVJRVdiVWZpUGZlQVotVkFja3JfamtSYmlqZzcxUGZYU0xjT1lwM0JTN2JOSVJhOFNJT0ZMRTdJNkFTWHUtNzRVcmtzaG1rdTV4WVZYemExZG9iUWtJRC1uX1JuRTR6Y1dGbTRkMTNVeU1Bc1hYY3I5VG5keWNjRWdET2d4S0htSDlXTFpfYk5Xa1FNcW1NZ1RDbk5ucUhmSDJGVWN1WVp5ajQ3MEtZNEVEa3hRZzk5dzNaOUF3LVc4d2x5OUg4YnNXMFRaYW5CR1ROTVVHNEo4WXFOMDNlbDNLVm55NDBmNmp3elJQcXM?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Análisis de la campaña hortofrutícola de Almería 2024/2025",
+   "text": "",
+   "outlet": "Plataforma Tierra",
+   "date": "2026-05-11",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZlpVdXMwdm80VF94S1VNRkxiWjdLRUpId3RhWFBvdHk0WXBVS25VQkJ5bG9xNXEtYmcwbDlSSWJRZUZLb3NwOFlQSmRpTTR2ckt3bUVIVV84Q2hHem1TS3dvVUp1SktVXzBFQVVKX0p4SHQteFFfRzRrLThyWWlOUXZMeUx3RzdoTENkbGE1N1JjMzVHczd5ZmVMdWk5dzJfZEcyUm5HelFvOEk?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Marruecos, la otra huerta de España",
+   "text": "",
+   "outlet": "ABC",
+   "date": "2024-03-25",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jdUdGQmpRY2R3TjlLNzBRZjNoWHg4SEJveWowM2NSbmZBbFNpTkgtaGNySzVTRWVNd3NuazFKY1FsRkhxaXA0bnNDQXBfS09DcUFrS3psUGM2RS1pQXprQkdfMUNJNnBoeS1CMW1jMDhMeDVURWFGMW9mT01PbkXSAYQBQVVfeXFMUG9nVUZYRUtCZy00dWpIYURpa2ZGQVBKVjBxSHpqM1dTZTdlSzhWeUJvLWwyaW1TTExZSENIakVBNUpHMkw1SVdncVhkQ01ibm13VXpEQllwWFRmV2VrVW5wdnM3ME9HSVBYUnYxNHN0ZGlLRlRMYzI2cVczMzg4bEp0d0FU?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los agricultores protestan y cortan con sus tractores decenas de carreteras en toda España",
+   "text": "",
+   "outlet": "RTVE.es",
+   "date": "2024-02-06",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWlYdW5hSTAwdENFYXZxUUk4d1c3bTFFRGdDcUtRR2tUU2pRVENjWFZVNkZCNV9keUpzZjUxYVB4STlhUkxUU0lOUnFiR2Rwb2lVY0tWWG5Oc2Z5Q2dHazJNaG9MQ1VOOG8ta3hmbU9MS0p3aFh3MTZ5dHRvWXhjSm5NQjgyUEU5bmFpYTZrenEzSmNOaFJBQ1RzbnBrU2hXSWZFcjdmTzd3Zkd5Vmt3RUx2MA?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un estudio revela abusos laborales marroquíes en cultivos de judías",
+   "text": "",
+   "outlet": "Diario de Almería",
+   "date": "2024-06-18",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZFFEeWRPZWUtRW1CY1RLVVJJdHJUNzVyaDZBcTIyaTQxSXNWQzZQUTNOcDNSc1RFM0J1VmxUZVRZN1NSVTViU3VPbWlVSFlaQnlQOHNGR1BiMVhFbTRHZHZZWmtHeDBoTHFHZHJsR0tzT0dkWEF2dVlid3YtYUtNZnctUWQzMzNKajJXdVdDa1RBbUZhTTZMc0l6T2dzYlB6LVB3eE82WTU0V1E1b05QbmdBc9IBuAFBVV95cUxQRF9ZX2VjbnZjUGQ2eGF3Ti0zajJaYXYtMUhjYTl3c3B2WGI2NDNvSlNlcHNzY09ROHB5MmZTNGh2R0lCc2ZpSTBJQUZzdk9MVThadTJxWlhPNHBONkROb25HcUdFelR2N0xIcUN4Q0tsd0FjSFZOWUJoTzJNRUFVeFg4RzNoT1lFS3Bjc0theDMwaGVwQ2ljVHJ6ZDZvZ1QxTVpqbEJYbjBwejRBTFM3OTRIcGtnY2cy?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El huerto privado de Mohamed VI amenaza al campo español ante la indiferencia del Gobierno",
+   "text": "",
+   "outlet": "El Debate",
+   "date": "2024-11-19",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTmE0Sm8wZ2U5Yjc4TlY1Snk0cE5jSGJyVEd5ZHNNQkQwTG1OWDdXXzZ4WUFyUTZkN2tieVAzeHNwRnZ4SThtcUdfMEo0N0QtaldHcEtMYktVX1kzMkk0ZUVRNFEwak1xUFlvd1lZZ1E2czJnMjVPSUJHcWdvMlhWMTJrajlUWEhCTWRnSnpxRW4xc2g4UVRhR3JuNTlYdlBfNlJtSWpoTl9tMkQ2bkl2eUNJSllFUHZ0WHB5VW5SLW1SNjVUS1BOcdIBzgFBVV95cUxQdFdHa01tWGMxYl9yMHJIQUU4OVkyQ1ZXT1VRSU5RUmpETW0xRE9uRVByQVdvazB2SmV4M3hkY24xY1FpcXNycWR5anJxQXVuUFFBdF85YVN3dXlzMUZoaHh6cXFvTFlVa3ROdzNpbkFPWlpPcURibnR0ajlxNmRkb0JZWWY1a1RsX2dnOWZhSmUzU2ROaWZJWWNzYVg5VUQ2M3R0NGEtczBUWHpSamgzZ1AyNDNiZzdMM0FGTDBYdWh0OGFjMnY0RzBlbU1NZw?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "España, el segundo país europeo que más frutas y verduras importa de terceros países",
+   "text": "",
+   "outlet": "Telemadrid",
+   "date": "2024-02-09",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQVdmQXBRcDFfaXlhNS1GS2ZVOEFKRjFzMHU4U3U1bTFSMk11UHd5TUJnRldNOVhNU2pXaEpTbWFmLWc4dmZBbTE0OWstRG01Zk9rOG53MmpVc1FJcTFXS1IydU5LRDJGOEpJRmJLRzZhUzduME8yUGUtTjE3ZFBFXzVvbC01NU5NdHRUSGdaY28wWW85ek9EV3dWaHh4SFVDdTljeUh1cHNpTDFFa3RaNnhzMmJBLXlkTEYzcVJ5a0ZaQVV5VE5OTlpqQ21CZWxZRjNHd0NhTU41T09DNkI1Rk50MzBxMlljdV9DNXhoV1Z4WGNOdll5Ull4bFTSAYICQVVfeXFMTWZ6WEVzOXIzbXBSbGhQeWozaVFDaTVLSHVQUkpGS3dlU3NKQXZocTVuQ3NkUWVfQnNOaXF0RHVKVVloWWsyZGNxTTZJbDNoTnBVbzFlX05rdmh0NXpUMUIxcU9SdFBjLW9VTmc4eEFSWHphU25jRGt5ejBIZHlvcWdaM0lEeHhWWW45U3hCeFJTam5PdlFUamwwUzJweW41aURXdDFLZzhDZTNoWDE2ZEVWOXoyRGs2eEpUV3hweDlfdlJHOUhzSG01aUotQ0U4Zm9leVVUVXNWZVlmOXYxZlhxb3hGQWg2bmJ4d0owSGFTMGFpUE9fSE44OGk5Tm9BTVZn?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Barra libre de alimentos marroquíes: España importa casi un 40% más en solo cuatro años",
+   "text": "",
+   "outlet": "El Economista",
+   "date": "2024-02-07",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQX2E2bm5na29HWnhmRWhVekU0cGEtRVZySlBwWENGYmZ0dmF6eU93MjE2RXg5dGxxVDEzNU5KYzFqamdZaUxubkpCNVl5OXJndE1XZjFhWUlUSVkwYVpiX3gxdnNGQXA4VHBudUhNU3p2UmVDaFpHVHYyMnJIdWQtcVhaUDlfNXJCRnBFMnNQdUZTdGRMSTVXcG90VjQ0Tm9temtodlRpaUR0aFVncklqRGFHV2lqM3Z6NHRJQ0FldXRiaC12MGpZY0I5SUVDa1VlazRaaW1mMDI0TmZkZGNuSVNUMkJBalVmQjRLWXFB0gHYAUFVX3lxTE81aTU5a3ZMVEZkMmd0T3BBYXFhSFV3eU9KVkVqV3dGVldsVXdGUjNPaUpCMjJ4Y3hrNnZuclZMWjdIUHlqazdLYlRjdGs1SFZPY1g3eHRRa21qbk1UWmtwVVBWSFA5RWFwUTVmM3dWOGJZalEtaXQ4X1EyNXYyTk5Bbmk0ZWt6czNjVlBFNDlaN3BKbk9zOVRGV3VHLVkxNlF0R2tTczRaY1FBZFBqS2JpWVlJVVRKUktxMkd1cUJIbWFGeTFKX0hTQ2lWb0Fia0t6SzJKT2JuQw?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los productos europeos afrontan aranceles de hasta el 200 % en Marruecos frente al 81 % que fijó Bruselas para Rabat",
+   "text": "",
+   "outlet": "El Debate",
+   "date": "2025-04-09",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYU80SzE3ZXRLRzBLcTdGSW9pamlPMWZVTXBNTlUzN1h5a0ZmMXE4aFBfbV9TbnlnSWFZTVlLNVJqWjFOYk5UTWlsLXN6SlhVN0d0aUJwNl9yWS1ac3BqZnVnQlkwR0UtOTdHa0FZWjBoRks2aGN0VTlwbC11ei1XTHAySXU2TnJYVDh1ZTZjQmx4dTF1VmJtZ1M1NzlmUkRWZVpIMDNMRmRNUVZuQWR0dzdsckhrd21wVUlONjdIMjlUY3RpTlRvY2d6QVUzQk1FaG11QU91ejV6Mkt3SjdZ0gHkAUFVX3lxTFBMdDR1d0FscVhLbzRRbloyVGpBNmJMSmxWMGJ6dzB4RGpjWi10R0I4SVc1RlBqbU5rak9XaTRKYURwa2JUd3FnWTlrWTNweVBkZVlzTFdhc21PQ0lVNXBNRXJEUWxJcWx5VVhpdVF5Tk04bjZNd19pVXl3UVoycU1WZzZtZFRSUnVPbEhjdkZyNF81bmprZUdVUkZiNGRqdWhnSU9GaTBsX3BEWGZyd0NLVnVTYVJnTUlPd1B2YS1aSVJ1REJoaDFBQkxTWUVRVTRQLTY1bVY1OEc4d0ZHN01kMkVFSg?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "MWW reports bumper green bean harvest despite drought",
+   "text": "",
+   "outlet": "Fruitnet",
+   "date": "2026-08-26",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObXlsWDdZU3gxUXp1Sl9UeVNoZTItTURDM2ZVS1dFNGtEemV1bVZ2ZDBQTUVBTHU4bUlIeVJlSFZLT1drZVFBYURka3FaLWxUa3RMZ1ZCckJJTWZCdDM3UHY2XzdwWGFWVi1xZ0RMTWttOWVsUnlaOTFNbnZBTHpKOG5nMFJWZm1jcG1qYmU1Tkl5Q2dGSzBncU9ZaFpIenU2N3ZGOVNjcV9xcWpuanJLZW1KZHlTZw?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Taze fasulye üretiminin ekonomik yapısı ve sorunları: Burdur ili örneği",
+   "text": "Burdur'da taze fasulye üretimi 1991 yılında 3106 ton iken 7.55 kat artarak 23452 tona ulaşmıştır. Bu noktada çalışmanın amaçları; Burdur ilinde taze fasulye üreten işletmelerin sosyo-ekonomik yapılarının incelenmesi, üretiminin fonksiyonel analizi, üretim ile ilgili sorunlarının belirlenmesi ve çözüm önerilerinde bulunulması olarak saptanmıştır. Çalışmada uygulanacak olan anket çalışmasında örnek sayısının belirlenmesinde tabakalı örnekleme yöntemi kullanılmıştır. Bunun için Neyman Yöntemi kullanılmıştır. Buna göre ana kitleyi temsil edecek örnek sayısının 112 işletme olduğu hesaplanmıştır. Analiz için gerekli veriler, Burdur ili Merkez ilçesi köylerinde taze fasulye yetiştiriciliği alanında faaliyet gösteren işletmelerden yüz yüze anket yoluyla elde edilmiştir. Fasulye üretimi yapan işletmelerin genel yapısal özellikleri, işletmelerin arazi varlığı ve kullanım durumu, işletmecilerin yaş",
+   "outlet": "Süleyman Demirel Üniversitesi - AVESIS",
+   "date": "2018",
+   "url": "https://openalex.org/W7240738579",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Erzurum ilinde taze fasulye üretim maliyeti",
+   "text": "Çalışmada, Erzurum ilinde taze fasulye üretiminde maliyet unsurlarının belirlenmesiyle taze fasulye üretim ve pazar maliyetlerinin hesaplanması amaçlanmıştır. Bu amaçla Erzurum İlinin 5 ilçesinde (İspir, Uzundere, Tortum, Pasinler ve Oltu) taze fasulye üretimi yapan 100 tarım işletmesinde anket yapılmıştır. Araştırma bölge ortalamasında değişken masraflar 735.13 ₺ da-1, sabit masraflar 112.90 ₺ da-1 ve toplam üretim masrafları 848.03 ₺ da-1 olarak hesaplanmıştır. Taze fasulye verimi ortalama 1 552.86 kg da-1, 1 kg taze fasulye üretim maliyeti ise 0.546 ₺ olarak hesaplanmıştır. Taze fasulye pazar masrafları 928.19 ₺ da-1, 1 kg taze fasulye pazar maliyeti ise 0.598 ₺ olarak hesaplanmıştır.",
+   "outlet": "Mediterranean Agricultural Sciences",
+   "date": "2018",
+   "url": "https://doi.org/10.29136/mediterranean.387704",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Erzurum İlinde Taze Fasulye Üretim ve Pazarlama Ekonomisi.",
+   "text": "Çalışmada Erzurumilinde taze fasulye üretiminde maliyet unsurlarının belirlenmesi, taze fasulyeüretim ve pazar maliyetinin hesaplanması amaçlanmıştır. Bu amaçla Erzurumİlinin 5 ilçesinde (İspir, Uzundere, Tortum, Pasinler ve Oltu) taze fasulyeüretimi yapan 100 tarım işletmesinde anket yapılmıştır. Anketverileri 2015 üretim yılını kapsamaktadır. Araştırmabölgesinde ortalama mülk arazi varlığı 31.20 da, ortalama işletme arazibüyüklüğü 39.39 da, ortalama parsel sayısı 5.65 adet ve mülk arazinin ortalamaparsel büyüklüğü 5.52 da olarak hesaplanmıştır. Ortalama aile nüfusunun 3.42kişi, ortalama aile işgücünün ise 2.00 EİB olduğu belirlenmiştir. Araştırmabölge ortalamasında değişken masraflar toplamı 735.13 ₺/da, sabit masraflartoplamı 112.90 ₺/da ve üretim masrafı toplamı 848.03 ₺/da olarakhesaplanmıştır. Taze fasulye verimi bölge ortalamasında 1 552.86 kg/da, 1 kgtaze fasulye üretim maliyeti ",
+   "outlet": "Ataturk University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7239960137",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Taze Fasulye Üretiminin Ekonomik Yapısı Ve Sorunları: Burdur İli Örneği. SDÜ Fen Bilimleri Enstitüsü, Tarım Ekonomisi Anabilim Dalı, 100s, Isparta.",
+   "text": "",
+   "outlet": "Süleyman Demirel Üniversitesi - AVESIS",
+   "date": "2018",
+   "url": "https://openalex.org/W7240599584",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Karaman İlinde Kuru Fasulye Yetiştiriciliğinde Mekanizasyon Girdi ve Maliyetlerinin Belirlenmesi",
+   "text": "Bu çalışmada Karaman ilinin tarımsal üretiminde önemli bir paya sahip olan kuru fasulyenin, birim maliyet değerleri ve bu maliyet içerisindeki mekanizasyon ve işçi maliyetlerine ait girdilerin payı araştırılmış, farklı işletmelerle yapılan anketler sonucunda elde edilen veriler üzerinde değerlendirmeler yapılmıştır. Elde edilen sonuçların değerlendirilmesi sonucunda, birim başına üretim maliyetleri toplam 868.2±127.85 TL da-1yıl-1 olarak belirlenmiştir. Bu toplam gider içerisinde en büyük pay356.5±54.25 TL da-1yıl-1ile mekanizasyon giderlerine aittir. İşçilik ile ilgili giderler toplamı ise 135.7±38.16TLda-1yıl-1 olarak belirlenmiştir. Mekanizasyon maliyetinin toplam giderler içerisindeki payı %47’dir. Ortalama bir verim değeri üzerinden yapılan nispi kar (oransal kar) değerlendirmesi sonucunda 0.94±0.313 olarak belirlenmiştir. Dekardan 262.5±68.22 kg ortalama ürün elde edilmiştir. Bu ko",
+   "outlet": "Journal of Agricultural Faculty of Gaziosmanpasa University",
+   "date": "2016",
+   "url": "https://openalex.org/W3167457089",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Orta Kızılırmak Vadisi’nde Üretici Şartlarında Yerel Kuru Fasulye Popülasyonlarının Doğal Kaynak Ekonomisi Açısından Genel Değerlendirilmesi",
+   "text": "Ana vatanı olmadığı halde kuru fasulye için mikro gen merkezlerine sahip olan Türkiye, hem genetik çeşitlilik hem de yemek kültürü açısından önemli bir ülkedir. Araştırmada Türkiye’de kuru fasulye için önemli bir yere sahip olan Orta Kızılırmak Vadisi’nde yerel kuru fasulye popülasyonları (YKFP) üretimi yapan 140 üretici ile yüz yüze görüşülerek anket soru formları doldurulmuştur. Üreticiler tarla tipi üretim (TTÜ) yapan ve bahçe tipi üretim (BTÜ) yapanlar olarak iki gruba ayrılmıştır. Bu çalışma ile YKFP üreticilerinin bu popülasyonları tercih nedenleri ve üretmiş oldukları YKFP’nin genel karakteristikleri ortaya konulmuştur. Ayrıca üreticilerin bu tür yerel ürünlere ekonomik (kırsal kalkınmanın ekonomik boyutu) ve genetik kaynak (doğal kaynak) açısından bakış açıları araştırılmıştır. Sonuç olarak, araştırma bölgesinde üreticilerin iki yıllık üretim dönemleri değerlendirilmiş ve yerel k",
+   "outlet": "Kahramanmaraş Sütçü İmam Üniversitesi Tarım ve Doğa Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.18016/ksutarimdoga.vi.500621",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Konya İlinde Kuru Fasulye Üretiminin Maliyet ve Kârlılığının Gelişimi",
+   "text": "",
+   "outlet": "Yozgat Bozok Üniversitesi - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7240439204",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Van İli Sebzeciliğinde Üretici ve İşletme Profiline Yönelik Değerlendirmeler",
+   "text": "Çalışmada, Van ilinin 6 ilçesinde (Gevaş, Edremit, Erciş, Tuşba, İpekyolu ve Muradiye) sebze üreticilerinin sosyo ekonomik ve demografik yapıları ile işletme yapılarının ortaya konulması amaçlanmıştır. Çalışma, Van ilinin 6 ilçesinde 2024 yılı çiftçi kayıt sistemine kayıtlı toplam 194 üreticiden oransal örnek hacmi formülüyle belirlenen 112 katılımcı ile yüz yüze anket yöntemi kullanılarak gerçekleştirilmiştir. Elde edilen veriler SPSS istatistik paket programında değerlendirilmiştir. Sebze üretimi yapan çiftçilere ilçeler bazında üretici profili ve işletme profilini belirlemeye yönelik sorular sorulmuştur. Elde edilen bulgularda, sebze üreticilerinin %96.4’ünün erkek üreticilerden oluştuğu, üreticilerin %43.8’sinin 60 yaş üzeri, %45.5’inin ise 40-60 yaş arasında olduğu, eğitim düzeyi bakımından ise katılımcıların %49.1’inin ilkokul mezunu olduğu saptanmıştır. Bununla birlikte sebze üret",
+   "outlet": "ANADOLU JOURNAL OF AGRICULTURAL SCIENCES",
+   "date": "2026",
+   "url": "https://doi.org/10.7161/omuanajas.1914801",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Muğla İli Örtü Altı Domates Yetiştiriciliğinde Fitopatolojik Uygulamalar ve Üretici Bilincinin Değerlendirilmesi",
+   "text": "Bu çalışmada domates üretiminin yoğun olarak yapıldığı Muğla ili Seydikemer, Fethiye ve Ortaca ilçelerinde örtü altı domates yetiştiriciliği yapan üreticilerin yetiştiricilik deneyimleri, karşılaştıkları fitopatolojik sorunlar, bitki koruma uygulamaları konusunda bilgi düzeylerinin ve tarımsal ilaç kullanımındaki eğilimlerinin belirlenmesi amaçlanmıştır. Bu amaçla, 2019 yılında basit tesadüfi örnekleme yöntemine göre örtü altı domates yetiştiriciliği yapan ve rastgele seçilen 100 üreticiyle birebir görüşülerek, 55 soruluk anket çalışması yürütülmüş ve verilen cevaplar değerlendirilmiştir. Elde edilen sonuçlara göre, üreticilerin %85’inin ilkokul mezunu olduğu, daha çok polietilen (%61) örtülü seraları tercih ettikleri, genellikle 1-2 dekar arasında değişen küçük ölçekli aile işletmelerinde uzun yıllar yetiştiricilik yaptıkları belirlenmiştir. Bu seralarda başta domates (%51) olmak üzere ",
+   "outlet": "Adnan Menderes Üniversitesi Ziraat Fakültesi Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.25308/aduziraat.1021823",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Karaman İli Fasulye Ekim Alanlarında fasulye sarı mozaik virüsü (BYMV), fasulye adi mozaik nekroz virüsü (BCMNV) ve fasulye adi mozaik virüsü (BCMV) Varlığı ve Enfeksiyonu",
+   "text": "Tüm dünyada olduğu gibi Türkiye’de de fasulye (Phaseolus vulgaris L) insan beslenmesinde, sahip olduğu mineraller, bitkisel proteinler ve antioksidan bileşikler sebebiyle önemli bir yere sahiptir. Bu bitkinin, tüm dünyada özellikle en önemli bitkisel protein kaynağı olarak kullanılan baklagil bitkisi olduğu bilinmektedir. Hem ekonomik değeri yüksek hem de insan beslenmesinde bu denli öneme sahip olan bu bitkide sorun oluşturabilen bazı virüs hastalıklarının, Türkiye fasulye yetiştiriciliği açısından önemli bir yeri olan Karaman ilindeki üretim alanlarındaki mevcut durumları araştırılmıştır. Araştırmaya konu olan virüsler, Potyviridae familyasının Potyvirus cinsine ait olan Fasulye adi mozaik virüsü Fasulye sarı mozaik virüsü (Bean yellow mosaic virus, BYMV), (Bean common mosaic virus, BCMV) ve Fasulye adi mozaik nekroz virüsü (Bean common mosaic necrosis virus, BCMNV) ‘dür. Bu virüslerin",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2025",
+   "url": "https://doi.org/10.24925/turjaf.v13is3.3921-3926.8133",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’de Kuru Fasulye Piyasasının Ekonomik Analizi ve Pazarlama Marjları",
+   "text": "Bu çalışmada Türkiye’de kuru fasulyenin üretici–tüketici fiyatları ve pazarlama yapısı incelenmiştir. 2003-2017 yılları arasında üretim–tüketim, dış ticaret, fiyat dalgalanmaları ve pazarlaması üzerinde durulmuştur. Türkiye’de ekim alanları ve üretim miktarında düşüş, verimde ise artış olduğu tespit edilmiştir. Bu çalışmada kuru fasulyenin cari ve reel fiyatlara göre pazarlama marjları hesap edilmiş. Yine cari fiyatlara göre üretici ve tüketici zincirleme indeksleri hesaplanarak yıllık enflasyon oranları ile karşılaştırılmıştır. Kuru fasulye üretim fonksiyonu ile ilgili model tahmin edilmiş, kuru fasulye üretimi üzerine tarım işçi reel fiyatı, mazot reel fiyatı ve trendin (zamanın) etkili olduğu bulunmuştur.",
+   "outlet": "ÇOMÜ Ziraat Fakültesi Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.33202/comuagri.545838",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çeşitli Islatma ve Haşlama İşlemlerinin Kuru Baklagillerin Çinko, Demir ve Kalsiyum Değerlerine Etkisi-I: Islatma İşlemleri Sırasında Oluşan Mineral Kayıpları",
+   "text": "Bu araştırma, çeşitli kurubaklagillerde ıslatma suyuna geçen çinko, demir ve kalsiyum miktarlarını saptamak amacı ile planlanmış ve yürütülmüştür. Araştırma sonuçları, incelenen kurubaklagiller arasında en yüksek çinko içereni yeşil mercimek, en yüksek demir içerenin barbunya, en yüksek kalsiyum içerenin ise dermason fasulye olduğunu göstermektedir. Islatma işlemleri sırasında kurubaklagillerin çinko, demir ve kalsiyum içeriklerinde çeşitli düzeylerde kayıplar oluşmaktadır. Bu kayıplar, minerallerin ıslatma suyuna geçişi ile meydana gelmektedir. Ancak ıslatma işlemleri sonucunda oluşan kayıplar önemsenecek düzeyde bulunmamıştır.",
+   "outlet": "GIDA / THE JOURNAL OF FOOD",
+   "date": "2015",
+   "url": "https://openalex.org/W4300448715",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye'de kuru fasulye üreten işletmelerin ekonomik analizi ve etkinliklerinin belirlenmesi",
+   "text": "Bu çalışmada, Türkiye kuru fasulye üretiminin yaklaşık % 61'ini oluşturan yedi ilde kuru fasulye üretimi yapan tarım işletmeleri incelenerek, bu işletmelerde kuru fasulye üretim faaliyetinin ekonomik yapısı, üretim sorunları, etkinlik düzeyi, etkinsizlik nedenleri ile üreticilerin üretim kararları üzerine etkili faktörler ortaya konulmuştur. Elde edilen bulgular çerçevesinde kuru fasulye üretim faaliyetine yönelik çözüm önerileri geliştirilmiştir. Elde edilen sonuçlara göre, incelenen işletmelerin ortalama işletme arazisi 132,6 da ve kuru fasulye arazisi 25,3 da'dır. Kuru fasulye üretiminde ortalama verim 244,4 kg/da olarak belirlenmiştir. Kuru fasulye yetiştirciliği yapan işletmelerin aktif sermayesi ortalama 530,1 bin TL'dir. Bunun %81'ini çiftlik sermayesi ve %19'unu ise işletme sermayesi oluşturmaktadır. İncelenen işletmelerde dekara ortalama gayrisafi üretim değeri 1442 ve üretim ma",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7241449605",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bingöl İli Kuru Fasulye Üreten İşletmelerin Mevcut Durumu ve Ekonomik Analizi",
+   "text": "Değişen dünya şartlarına hazır olmak ve doğal kaynakların korunmasına yardımcı olması açısından baklagil üretiminin arttırılması son derece önemlidir. Bu çalışmanın amacı Bingöl ilinde kuru fasulye üreten işletmelerin ekonomik analizinin yapılması ve üreticilerin sosyo-ekonomik ve kültürel durumlarının belirlenmesidir. Araştırmanın temel verilerini Nisan-Haziran 2022 tarihleri arasında Bingöl ili Merkez ilçesinde “Tarım Bilgi Sistemi”ne kayıtlı olan 25 üretici ile anket yoluyla toplanan veriler oluşturmuştur. Araştırma bulgularına göre; Bingöl ilindeki işletmelerin ortalama arazi genişliği 11,3 da olarak hesaplanmıştır. Anket yapılan çiftçiler en çok geçim amacı olduğu için (%96), karlı olduğu için (%56), kuru fasulye üretimi kolay olduğu için (%36) kuru fasulye yetiştirdiklerini bildirmişlerdir. Anket yapılan işletmelerin %54.2’si tarımsal destek aldığını, %45.8’i ise almadığını belirtm",
+   "outlet": "Ziraat fakültesi dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.54975/isubuzfd.1172761",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Konya İlinde Çiftçilerin Kuru Fasulye Üretim Kararını Etkileyen Faktörlerin Belirlenmesi; Çumra İlçesi Örneği",
+   "text": "Çalışmanın temel amacı; Son yıllarda Türkiye ve Konya İlinde kuru fasulye üretim alanlarının daralması ile insan beslenmesinde önemli bir yeri olan kuru baklagillerin üretiminde çiftçilerin karar kriterlerinin belirlenerek önceliklendirmek ve öneri geliştirmektir. Türkiye’de kuru fasulye üretim alanı ve miktarı bakımından uzun yıllar ilk sırada yer alan Konya İli ilk sıradaki yerini kaybetmiş olmasına rağmen, Türkiye’nin kuru fasulye üretim alanının %16,14’üne, üretim miktarının %18,7’sine sahiptir. Üretim miktarı bakımından Konya ilinin %31,61’ini oluşturması bakımından Çumra ilçesi araştırma alanı olarak seçilmiştir. İşletmelerin kuru fasulye üretim kararlarına etki eden faktörlerin belirlenmesinde Analitik Hiyerarşi Prosesi (AHP) yöntemi kullanılmıştır. İşletmeler geçmiş tecrübelerinden yararlanarak üretim karalarını belirlemektedirler. Kuru fasulye üretim kararlarını etkileyen temel ",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2023",
+   "url": "https://doi.org/10.24925/turjaf.v11i5.925-932.6019",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Farklı Tuz Konsantrasyonlarının Fasulye (Phaseolus vulgaris L.) ve Börülcede (Vigna unguiculata L.) Çimlenme Üzerine Etkilerinin Belirlenmesi",
+   "text": "Havanın serbest azotunu toprağa bağlama özellikleri, çevrecilik ve sürdürülebilir tarımın önemininarttığı günümüzde baklagil bitkilerinin önemleri daha da artmaktadır. Baklagiller yılda ortalama 5-20 kg/da azotu toprağa bağlayabilmektedirler. Yemeklik tane baklagiller içerisinde Fasulye,dünyada ekim alanı ve üretimi yönünden ilk sırada yer almaktadır. Börülce bitkisi yetiştiricilik vetüketim açısından fasulyeye benzeyen bir baklagil bitkisidir. İnsan beslenmesi yanında hayvanyemi olarak da değerlendirilebilmektedir. Tuz stresi özellikle kurak ve yarı kurak yerlerde verimioldukça sınırlayan bir etkendir. Fazla gübre kullanımı toprakta tuzluluğa sebep olmaktadır. Türkiye'de 1.5 milyon hektarlık alanda tuzluluk ve alkalilik sorunları vardır. Bu alan sulama içinuygun arazinin yaklaşık % 32.5' ine eşdeğerdir. Bu çalışmada farklı dozlarda tuz solüsyonlarının(0-50-100-150-200 mM) fasulye ve bör",
+   "outlet": "Ordu Üniversitesi Bilim ve Teknoloji Dergisi",
+   "date": "2017",
+   "url": "https://openalex.org/W2784679121",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Fasulye Tohum Böceği, Acanthoscelides obtectus Say (Coleoptera: Chrysomelidae), Mücadelesinde Bazı Zeolitlerin İnsektisidal Potansiyel Etkisi",
+   "text": "Bu çalışmanın amacı depolanmış ürün zararlısı olan Acanthoscelides obtectus Say (Coleoptera: Chrysomelidae) ile mücadelede kimyasal kullanımının azaltılmasına alternatif olarak 3A, 4A ve 5A zeolitleri kullanarak zararlı popülasyonunu ekonomik zarar eşiğinin altına düşürmektir. Ülkemizde ve dünyada depo zararlılarıyla mücadelede kalıntı bırakmayan uygulamaların geliştirilmesi ve özellikle baklagillerin muhafaza edilmesinde kullanılan zeolit minerallerini de içeren inert tozların kullanımı önem arz etmektedir. İnert tozlar içinde yer alan zeolit, depolanmış tahıllarda ürüne karıştırılarak zararlılara karşı uzun süreli koruma sağlamaktadır. Sentetik zeolitlerin adsorplama, katalizör olma ve iyon değiştirici özelliklerine göre kullanım alanları oldukça geniştir. Bu amaçla A. obtectus’a karşı 3A, 4A ve 5A zeolitler 27 ± 2°C, %65 ± 5 bağıl nem sabit koşulları altında ısıtmalı/soğutmalı inkübat",
+   "outlet": "Research in Agricultural Sciences",
+   "date": "2024",
+   "url": "https://doi.org/10.17097/agricultureatauni.1437527",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Fasulye yaygın mozayik nekroz virüsü (Bean common mosaıcnecrosıs vırus) izolatlarının biyolojik ve moleküler karakterizasyonu",
+   "text": "Bean common mosaic virus (BCMV) ve Bean common mosaic necrosis virus (BCMNV) baklagil bitkilerini enfekte eden önemli bitki virüsleridir. Her iki virüs türü Potyviridae familyası, Potyvirus cinsi üyesidir, ve tohumla ve yaprak biti türleri ile taşınma özelliğindedir. BCMNV, özellikle Afrika'da yaygın olup, I geni içeren fasulye bitkilerinde şiddetli tepe nekrozu sebebiyle önemli ürün kayıpları oluşturmaktadır. Dünyada şu ana kadar belirlenmiş olan BCMV ve BCMNV izolatları, sekiz patojenite grubuna (Patogrup; PG) ayrılmıştır. BCMNV ırkları PG III ve PG VI'da yer almıştır. Bu çalışmanın ilk bölümü, BCMNV izolatlarının biyolojik olarak patogruplarının belirlenmesini ve kısmi Nuclear inclusion b (NIb) ve kılıf protein (CP) gen bölgelerinin moleküler karakterizasyonunu içermektedir. Öncelikle, BCMNV izolatlarının (NL-5-benzeri ve NWS) hassas fasulye çeşitlerine mekanik inokulasyon yöntemi ile",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7241811513",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tescilli Fasulye Çeşitlerinin Pas (Uromyces appendiculatus) Etmenine Karşı Dayanıklılık Durumlarının SCAR Markörleri ile Belirlenmesi",
+   "text": "Fasulye pas hastalığı tüm dünyada fasulye üretiminde sorun oluşturan önemli fungal hastalıklardan birisidir. Fasulye pası ile en etkili ve çevre açısından en zararsız mücadele şekli dayanıklı çeşit ıslahı ve kullanımıdır. Son yıllarda geliştirilen moleküler markörler sayesinde hastalıklara karşı dayanıklılık önceden belirlenebilmekte ve ıslah programları bu veriler ışığında planlanabilmektedir. Bu çalışmada, Türkiye’de yaygın olarak yetiştiriciliği yapılan 43 tescilli fasulye çeşidinin pas hastalığına dayanıklılık durumları SCAR markörleri ile incelenmiştir. Dayanıklılıkla ilgili 4 farklı markör (SA14, SI19, SBC6, AE19) yardımıyla yapılan PCR çalışmaları bazı çeşitlerin pas hastalığına karşı dayanıklılık sağlayan genlere sahip olduklarını ortaya çıkarmıştır. Elde edilen tarama sonuçlarının mevcut çeşitlerin dayanıklılık durumlarını ortaya koymasının yanı sıra, pas ile ilgili yapılacak mo",
+   "outlet": "Türk Tarım ve Doğa Bilimleri Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.30910/turkjans.595202",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yozgat ilinde yetiştirilen önemli tarla bitkilerinin üretimi ve karşılaştırmalı maliyet, gelir ve kâr analizi",
+   "text": "Amaç: Bu çalışmanın amacı, Yozgat ilinde yetiştirilen önemli tarla bitkilerinin üretim ve verim durumları ile, masraf, maliyet, gelir ve kâr analizinin yapılarak, Türkiye ortalaması ve diğer araştırma sonuçları ile karşılaştırmaktır. Tasarım/Metodoloji /Yaklaşım: Çalışmada, incelenen tarla bitkilerinin yetiştirildiği Yozgat ili Merkez ilçesi incelenmiştir. Çalışmanın ana materyalini, hem birincil veriler ve hem de ikincil veriler oluşturmuştur. Birincil veriler, Yozgat ili Merkez ilçesinde üreticilerle yüz yüze görüşmeler sonucu doldurulan “Ürün Maliyet Çizelgesi”nden oluşmaktadır. Ürün Maliyet Çizelgesi İl Tarım ve Orman Müdürlüğünden temin edilmiş olup, 2023 yılına ait verileri kapsamaktadır. İkincil veriler ise, Türkiye İstatistik Kurumundan elde edilen “Bitkisel Üretim İstatistikleri”, “Tarım Ürünleri Fiyat İstatistikleri” ve “Tarımsal Girdi Fiyat Endeksi”nden oluşmaktadır. Çalışmada",
+   "outlet": "Tarım Ekonomisi Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.24181/tarekoder.1640889",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Catálogo de Judías Tradicionales de la Comunidad de Madrid",
+   "text": "La biodiversidad vegetal es clave para la alimentación y los ecosistemas. Su pérdida amenaza la seguridad alimentaria ya que el 90% de la alimentación mundial está basada únicamente en unas 30 especies vegetales. Nuevos programas y proyectos se han establecido para asegurar la conservación y promover la disponibilidad y la utilización sostenible de los recursos genéticos. La judía común (Phaseolus vulgaris) es una leguminosa originaria de América que llegó a España tras el descubrimiento del continente. Su adaptación y el cruce de variedades andinas y mesoamericanas generaron una gran diversidad genética, convirtiendo a España en un centro secundario de diversidad. Tradicional en la dieta mediterránea, hoy se revaloriza por sus beneficios nutricionales. La judía destaca por su alto valor nutricional, aportando proteínas, hidratos de carbono de absorción lenta, fibra, minerales y vitamina",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2016",
+   "url": "https://doi.org/10.5281/zenodo.22644702",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "INPUT USAGE AND PROBLEMS IN GREEN BEAN PRODUCTION: A CASE OF BURDUR PROVINCE, TURKEY",
+   "text": "The production of green beans increased by 6.5 times from 3,106 tons in 1991 to 20,199 tons in 2015 in Burdur. In this study, it was aimed to reveal the use of inputs and problems of farmers who produce green beans in Burdur province. The study was carried out in the central district of the province of Burdur, where the production of green beans was the most intensive. Stratified sampling method was applied and the number of samples according to this method was determined as 112 farmers. Data were obtained by the face-to-face survey method. Sales quantities of farmers in the region varied depending on the cultivation area and yield of green bean. It was found that the use of unit labour in the unit area was 251.72 MLU hours in the production of green beans. Machine power usage was calculated as 2.18 hours per decares. The amount of seed used was 8.20 kilograms. The most important criteri",
+   "outlet": "AgroLife Scientific Journal",
+   "date": "2017",
+   "url": "https://doi.org/10.17930/agl2017118",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Influence of postharvest UV-C illumination on biochemical properties of green beans",
+   "text": "",
+   "outlet": "Scientia Horticulturae",
+   "date": "2021",
+   "url": "https://doi.org/10.1016/j.scienta.2021.110499",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The interactive effects of phosphorus and salt on growth, water potenital and phosphorus uptake in green beans",
+   "text": "The salt tolerance of crop species and cultivars may vary depending on the mineral content of the soil. Phosphorus (P) availability and uptake is limited in calcareous soil. The main problem of salinity and P deficiency is reduced yield in arid and semiarid regions. To examine the relations between NaClsalinity (0, 50 mM, 100 mM and 150 mm) and P (0, 30, 60 and 90 kg P 2 O 5 ha -1 stated P 0 , P 30 , P 60 and P 90 , respectively) on growth, water potential, chlorophyll and P concentration of green beans, a pot experiment was conducted for thirty days in a climate chamber. The experiment was designed as a complete randomized block with three replicates. Salinity decreased dry matter and P concentrations of root, stem and leaf as well as the chlorophyll content of old leaves, while P application increased dry weight and the P concentration of plants. Chlorophyll content of young leaves was",
+   "outlet": "Applied Ecology and Environmental Research",
+   "date": "2017",
+   "url": "https://doi.org/10.15666/aeer/1503_18311842",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of freezing rate and storage on the texture and quality parameters of strawberry and green bean frozen in home type freezer",
+   "text": "",
+   "outlet": "International Journal of Refrigeration",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.ijrefrig.2018.02.030",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Assaying the efficiency of sulfate, chelate and zinc nanoparticle fertilizers in green bean grown in alkaline soil",
+   "text": "The excessive fertilizer application is a recurring problem in agriculture as it not only harms the soil texture but also diminishes the micronutrient availability i.e., zinc (Zn). Zn is an essential element for crop production and quality, and is also indispensable for human diet. Zn deficiency is a common problem in alkaline soils. This study aims to assess the efficiency of three different Zn fertilizers in Phaseolus vulgaris plants, grown in an alkaline soil. P. vulgaris plants were grown in an experimental greenhouse under four different treatments: control (no Zn fertilization), ZnSO4, the chelate diethylenetriaminepentaacetic acid (DTPA-Zn), and Zn nanoparticles (NfsZnO). Each Zn source was applied at three different doses (0, 25, 50, 100 mg kg−1). Parameters related to biomass, photosynthetic pigments, and Zn accumulation were analyzed. Zn sources enhanced bean pod growth and yie",
+   "outlet": "Journal of Plant Nutrition",
+   "date": "2022",
+   "url": "https://doi.org/10.1080/01904167.2022.2067062",
+   "countries": [
+    "ES",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Physiological responses of green beans to postharvest salicylic acid treatments under cold storage conditions",
+   "text": "This study evaluated the effects of different salicylic acid (SA) concentrations (0.5, 1, and 2 mM) on the postharvest quality of green beans during cold storage (4 ±1 °C). Physiological parameters (respiration rate, electrolyte leakage, weight loss, and cutting resistance), biochemical traits (total soluble solids, TSS), and colorimetric properties (L*, h°, C*, and browning index) were assessed to determine treatment efficacy. Multivariate analyses, including principal component analysis (PCA), correlation analysis, and hierarchical heatmap clustering, were applied to characterize multidimensional treatment responses. Salicylic acid exhibited dose-dependent and parameter-specific effects. The 0.5 mM SA treatment improved visual quality by maintaining higher chroma values and a more stable hue angle, while also enhancing cutting resistance. The 1 mM dose increased respiration rate and el",
+   "outlet": "Acta Scientiarum Polonorum Hortorum Cultus",
+   "date": "2026",
+   "url": "https://doi.org/10.24326/asphc.2026.5647",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Integrating plant growth-promoting rhizobacteria and machine learning for drought tolerance assessment in green bean (Phaseolus vulgaris L.)",
+   "text": "Drought stress is one of the most critical constraints limiting crop productivity worldwide, particularly under increasing water scarcity driven by climate change. In this study, the effects of plant growth-promoting rhizobacteria (PGPR) on green bean (Phaseolus vulgaris L.) under varying irrigation regimes were evaluated, and their responses were further analyzed using machine learning (ML) approaches. A greenhouse experiment was conducted using four irrigation levels (I100, I80, I60, and I40) and three bacterial treatments, including Stenotrophomonas rhizophila EU.2B33 (R2), Bacillus marisflavi EU.18 (R1), and their combination (R3). Severe water deficit (I40) reduced shoot and root biomass by approximately 40% compared to full irrigation. However, PGPR applications significantly mitigated these effects, with S. rhizophila EU.2B33 (R2) producing the highest shoot fresh weight (68.03 g)",
+   "outlet": "BMC Plant Biology",
+   "date": "2026",
+   "url": "https://doi.org/10.1186/s12870-026-09065-w",
+   "countries": [
+    "IT",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Changes in morphological and physiological traits and stress-related enzyme activities of green bean (Phaseolus vulgaris L.) genotypes in response to waterlogging stress and recovery treatment",
+   "text": "",
+   "outlet": "Horticulture Environment and Biotechnology",
+   "date": "2015",
+   "url": "https://doi.org/10.1007/s13580-015-0127-9",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of different freezing rates on the texture and quality parameters of selected fruit and vegetable",
+   "text": "The freezing rates of strawberry and green bean were determined at -23, -26 and -27°C in a home type freezer. For the estimation of freezing rate, the temperature-time data was obtained with a thermocouple embedded inside the sample. The freezing rates of strawberry were 0.75, 0.93 and 1.02 cm/h at -23, -26, and -27°C, respectively. For green bean, the freezing rates were 0.36, 0.50, 0.57 cm/h at -23, -26, -27°C, respectively. In three freezing rates studied, cellular integrity was examined with NMR relaxometry analysis. NMR relaxometry analysis showed that the freezing rates studied did not keep the cellular integrity in strawberries. However, cell integrity of green bean was kept better after freeze-thawing in comparison to strawberry. Packaged strawberries and green beans were frozen stored at -27°C for 3 months to determine some quality parameters such as L-ascorbic acid, total pheno",
+   "outlet": "Middle East Technical University - AVESIS",
+   "date": "2015",
+   "url": "https://openalex.org/W7110641598",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Physiological, biochemical and mineral dimensions of green beangenotypes depending on Zn priming and salinity",
+   "text": "The effects of salinity and zinc (Zn) priming on the physical and mineral composition of green bean genotypes were investigated on two green bean genotypes (‘ªeker Fasulye’ and ‘Local Genotype’) by soaking seeds in 0.05% Zn (ZnSO4.7H2O) solution and by exposing to salt stress by applying 50, 100 and 150 mM NaCl after first true leaf emergence. Plants not exposed to salt stress were treated as control. The effects of Zn priming on the salt tolerance of genotypes, fresh and dry weight of plant leaf relative water content (RWC), loss of turgidity (LOT), Na, K, Ca and Zn concentrations in the leaves, stem and root portions of plants were evaluated. The NaCl concentrations led to significant variations in the examined parameters. The highest concentration of salt (150 mM) caused fading in leaves and led to inhibition of growth and development. Salt application generally reduced the fresh and ",
+   "outlet": "Legume Research - An International Journal",
+   "date": "2016",
+   "url": "https://doi.org/10.18805/lr.v0iof.3543",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Uptake and accumulation of emerging contaminants in soil and plant treated with wastewater under real-world environmental conditions in the Al Hayer area (Saudi Arabia)",
+   "text": "",
+   "outlet": "The Science of The Total Environment",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.scitotenv.2018.10.224",
+   "countries": [
+    "ES",
+    "SA"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Epidemiology and control of emerging criniviruses in bean",
+   "text": "",
+   "outlet": "Virus Research",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.virusres.2020.197902",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Assessment of selenium and zinc enriched sludge and duckweed as slow-release micronutrient biofertilizers for Phaseolus vulgaris growth",
+   "text": "",
+   "outlet": "Journal of Environmental Management",
+   "date": "2022",
+   "url": "https://doi.org/10.1016/j.jenvman.2022.116397",
+   "countries": [
+    "BE",
+    "CN",
+    "ES",
+    "NL"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Life table parameters and susceptibility levels of Hercinothrips femoralis (Reuter, 1891) (Thysanoptera: Thripidae) to spinosad and abamectin",
+   "text": "The banded greenhouse thrips, Hercinothrips femoralis (Reuter, 1891) (Thysanoptera: Thripidae), is a tropical-origin species that has been identified on fruits, vegetables, ornamental and industrial crops in certain regions, such as Africa, the Americas, Europe, Oceania, and Asia. This study aimed to provide essential data on the biology and management of H. femoralis. The research was conducted in 2024 at Plant Protection Department Laboratory of Akdeniz University. The H. femoralis population was maintained as a stock culture on green bean pods. Experiments were conducted at 25±1ºC, with 65±10% relative humidity and a 16:8 h photoperiod. Results indicated a total development time from egg to adult was 20.82 days. Development time of the egg, first instar, second instar, prepupa, and pupa stages were 9.0, 2.85, 4.0, 1.41, and 3.56 days, respectively. The total adult longevity was 74.88 ",
+   "outlet": "Turkish Journal of Entomology",
+   "date": "2026",
+   "url": "https://doi.org/10.16970/entoted.1802852",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Interaction Effect of Water Magnetization and Water Salinity on Yield, Water Productivity and Morpho-Physiological of Balkız Bean (Phaseolus vulgaris)",
+   "text": "",
+   "outlet": "Gesunde Pflanzen",
+   "date": "2022",
+   "url": "https://doi.org/10.1007/s10343-021-00606-x",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Circular economy approach to coffee processing residue valorization: Bioactive by-product extracts for managing pre- and post-harvest fungal pathogens",
+   "text": "The coffee industry generates a large amount of waste that is usually discarded, creating an environmental and economic problem. However, these by-products can be a valuable source of bioactive compounds with antimicrobial properties and present an opportunity for use in crop protection, either pre- or post-harvest. Following the principles of the circular economy, this study proposes the extraction and characterization of bioactive products from coffee by-products, as well as the evaluation of their antifungal activity against pathogens that affect coffee plants and/or stored coffee beans, such as Fusarium xylarioides , Aspergillus flavus , A. niger , and Penicillium verrucosum . In vitro activity assays demonstrate high antimicrobial activity of the husk, parchment, defective green beans with silverskin, and silverskin extracts, with minimum inhibitory concentrations ranging from 15.6–",
+   "outlet": "Crop Protection",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/j.cropro.2025.107442",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Determination of Yield and Quality of Different Snap Bean Varieties Under Deficit Irrigation",
+   "text": "In the Konya region, snap bean requires frequent irrigation due to high evaporation and low precipitation during the growing season. However the drought in recent years at Turkey, especially in Konya plain has been one of the most important abiotic stress factor affecting the snap bean production. Several ways to reduce yield losses are deficit irrigation practices, to improve and disseminate the varieties that are tolerant to water stress. In this research, the response of two green bean varieties one of which was improved by Prof. Dr. Önder Türkmen, Horticulture Department of Agriculture Faculty of Selcuk University (S3) and a commercial variety existing in Turkey market (Nazende) to different irrigation water levels under drip irrigation has been investigated. The irrigation treatments included five irrigation water level according the amount of water evaporated from Class A Pan withi",
+   "outlet": "Tekirdağ Ziraat Fakültesi Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.33462/jotaf.654879",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Assessing Thermal Requirements for Lebanese Greenhouses via Computational Analysis",
+   "text": "In Lebanon, research related to energy consumption rates in plastic greenhouses is increasingly important, as these structures are a fundamental pillar of the agricultural sector, especially in areas prone to severe weather fluctuations. Amid current challenges and the scarcity of energy sources, understanding how energy is consumed is essential for increasing production levels and reducing expenses. Efficient management of protected houses requires familiarity with the climatic and environmental factors that affect crops, in order to implement productive management methods suitable for different seasons. Heating systems, which represent an important part of the costs, need precise regulation to avoid negative impacts on the quality and quantity of production. Reducing reliance on imports becomes possible by improving productivity through precise control of heating systems, which helps i",
+   "outlet": "Erciyes Tarım ve Hayvan Bilimleri Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.55257/ethabd.1703713",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Green bean supplies may not meet demand for Thanksgiving",
+   "text": "",
+   "outlet": "www.bluebookservices.com",
+   "date": "2026-11-12",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQjhWZVNDR08wWTNTZF9vS0lVVlFvRmJDckFjR0V0NFRHMTdubjNMLU1VTnprX3BIQXBTV2ZJTWJNQXlUT3hGbHM3SXRjY1d6d1BZNUFHT2l4S0hvMElzYmdHZ19xckZ5TW10RnFrRndWQlBiZl9CYW5CLW01OHRidndRa2NxelZQVnhDMDlNZWJVMVFN?oc=5",
+   "via": "Google News",
+   "id": "S85"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "How to grow runner beans for a huge summer harvest packed with pods",
+   "text": "",
+   "outlet": "The English Garden",
+   "date": "2026-05-11",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdGZJNkpNR1NhWml4aHhEUTZ5N0E0a0ppOGhXY0cyRzFnRjIzTW5wRFRVbE1CZE5aXzhJVGl3SFhFNy1URUFubGJwOE9UTTlkRGpZWUdzU3pxVXl1OWwzOTBTd0dwMFoxS1cyMkVjNmxLc2NKQWVrWG04RkJNTUkwOC1ZZnNpTnh0c2hMLWRzc3JyTTNMRWdtMmR5TQ?oc=5",
+   "via": "Google News",
+   "id": "S86"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "How Long Do Green Beans Take to Grow? Here’s What Gardeners Say to Expect From Planting to Harvest",
+   "text": "",
+   "outlet": "The Spruce",
+   "date": "2026-07-08",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KVUd2XzBfMi1tYVVFMUo5SlJ2Q21PbWw4ZmZvWEdFXzFlSnZfUU1UNVBFdzRZS25MXzYwd1lwNU5scE9CbGpPS2ZWN2JDaFByTElpVEp2SkFZTHhKbmJtcm04VUtseXNETGo5MjB3?oc=5",
+   "via": "Google News",
+   "id": "S87"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "\"Our green bean yields and uniformity keep getting better every season\"",
+   "text": "",
+   "outlet": "Hortidaily",
+   "date": "2026-02-27",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN09ZTFBfZEhwOHB3NEFzTXluY1RDOTlTcWd1NE9OSHpuRzhEMU84b01IeldTTVhxMm52WjA4Z1l2QXdxT2NsaWR0ZFJpSG5fV0ZVZmZtbXdBc0ZFekwxNlV5eDlDQXlBRkt4SW4yZUJRRTEwbElPcWF2MWFtQno2RzB1VUJmS1ZMajl5RE94UURpal8xN1NCY2dBbEZtcE9qMW92dEZ4bVlrX2RFZXpmRDlBOA?oc=5",
+   "via": "Google News",
+   "id": "S88"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Florida freeze pushes up corn and green bean prices",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-02-10",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ3JRYTJxTlUyN3RuTUJXYm01QXZZMGdfZ0tSWkxUTDQ1a2NKREphdHE2ai1hVlA0b0dGZzQ1RU5nUG9yS2dleUtMVEN6RzZVRlZhM0cxN1AtekRxYkpmNU9tOUE4UzlpOGpaaE4xbnp6dmxoX1dRV1FvY2tzWG5MZ09OMUlBNmY5eWFHNHFXQ0d1dlRqcmVwbXM3X0pOdE8zQnV4VHFyOVBlSjdEVnc?oc=5",
+   "via": "Google News",
+   "id": "S89"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "This Is Probably Why Your Green Bean Casserole Topping Always Turns Out Soggy",
+   "text": "",
+   "outlet": "Tasting Table",
+   "date": "2026-11-10",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMTZnOTUxeGlhWE9Hb1JES0ZCclNQTmtLSW9ocFRRNFVNQnpEbWdyMFZvQXpRU0d4cHpMNlcwODVHOEcycFVMb0lPLWpDZEk1bi1fMmlCSnNtMktxeWJzeXM0WHhOWmxwNE5rTmpJZjJuaFRjbzQtdXNTT3lKT2Z5WHM1R0FHcW8?oc=5",
+   "via": "Google News",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "market_price",
+   "machine": true,
+   "region": [
+    "ES",
+    "EU"
+   ],
+   "voices": [
+    "farmer",
+    "media",
+    "industry"
+   ],
+   "sources": [
+    "S31",
+    "S32",
+    "S33",
+    "S35",
+    "S40",
+    "S43"
+   ],
+   "tr": {
+    "title": "Fas menşeli ucuz iş gücü rekabeti nedeniyle İspanya'da taze fasulye üretiminin yok olma tehlikesi",
+    "statement": "İspanya'da taze fasulye tarımı, Fas'ın düşük işçilik maliyetleriyle gerçekleştirdiği ithalat baskısı altında çöküş tehlikesi yaşamaktadır. Fas'ta 1 kg taze fasulye toplama işçiliği 1 avro iken, İspanya'da bu maliyet 4 avroya ulaşmakta ve İspanyol üreticilerin rekabet gücünü kırmaktadır.",
+    "existing": "İspanyol çiftçilerin traktörlü yol kapatma eylemleri ve yerli ürün tercihine yönelik kamuoyu çağrıları.",
+    "shortcoming": "İşçilik maliyeti makası kapatılamamakta, Fas'tan ithalat son dört yılda yaklaşık %40 oranında artarak iç pazarı baskılamaya devam etmektedir.",
+    "doubt": "",
+    "impact": "1 kg toplama maliyeti Fas'ta 1 avro iken İspanya'da 4 avro; İspanya'nın Fas'tan gıda ithalatı 4 yılda yaklaşık %40 artmıştır."
+   },
+   "en": {
+    "title": "Risk of extinction of Spanish green bean cultivation due to low-cost Moroccan labor competition",
+    "statement": "Green bean farming in Spain faces the threat of disappearing under the pressure of Moroccan imports underpinned by low wage costs. Picking 1 kg of green beans costs 1 euro in Morocco compared to 4 euros in Spain, severely undermining the competitiveness of Spanish growers.",
+    "existing": "Tractor protests and road blockades by Spanish farmers, alongside public campaigns advocating for domestic produce.",
+    "shortcoming": "The labor cost disparity remains unaddressed, while imports from Morocco have increased by nearly 40% in just four years, continuously capturing market share.",
+    "doubt": "",
+    "impact": "Harvesting 1 kg costs 1 euro in Morocco versus 4 euros in Spain; Spanish food imports from Morocco rose by nearly 40% over four years."
+   },
+   "strength": "medium",
+   "id": "c07-P1"
+  },
+  {
+   "category": "quality_safety",
+   "machine": false,
+   "region": [
+    "EU",
+    "TR"
+   ],
+   "voices": [
+    "media",
+    "researcher"
+   ],
+   "sources": [
+    "S4",
+    "S21",
+    "S30"
+   ],
+   "tr": {
+    "title": "Çiğ taze fasulyedeki fazin toksisitesi ve tüketici gıda güvenliği riski",
+    "statement": "Taze fasulyenin içerdiği toksik fitohemaglutinin (fazin / lektin) nedeniyle Almanya'da 2026 yılı için 'Yılın Zehirli Bitkisi' seçilmesi, çiğ ya da yetersiz pişirilerek tüketildiğinde ortaya çıkan zehirlenme risklerine ve tüketici tedirginliğine yol açmaktadır.",
+    "existing": "Ürünün kesinlikle çiğ tüketilmemesi ve pişirilerek tüketilmesi yönünde uzman ve kamuoyu uyarıları.",
+    "shortcoming": "Kamuoyu bilgilendirmelerine rağmen çiğ veya az pişmiş tüketim kaynaklı zehirlenme vakaları ve tüketici algısı riski devam etmektedir.",
+    "doubt": "",
+    "impact": ""
+   },
+   "en": {
+    "title": "Food safety hazard and consumer anxiety regarding toxic phasin in raw green beans",
+    "statement": "Due to toxic phytohaemagglutinin (phasin/lectin) present in raw pods, green bean was declared the 'Poisonous Plant of the Year' for 2026 in Germany, raising awareness of poisoning hazards and consumer food safety concerns regarding raw or undercooked consumption.",
+    "existing": "Public health advisories and culinary warnings mandating thorough cooking before consumption.",
+    "shortcoming": "Advisories do not fully prevent poisoning incidents among uninformed consumers, maintaining negative perception risks.",
+    "doubt": "",
+    "impact": ""
+   },
+   "strength": "medium",
+   "id": "c07-P2"
+  },
+  {
+   "category": "labour",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S46",
+    "S67"
+   ],
+   "tr": {
+    "title": "Taze fasulye üretiminde aşırı el emeği bağımlılığı ve yetersiz mekanizasyon",
+    "statement": "Burdur örneğinde taze fasulye üretiminde dekara iş gücü kullanımı 251,72 İSB düzeyindeyken, makine gücü kullanımı yalnızca 2,18 saatte kalmaktadır. Hasat ve yetiştiricilik işlemlerinin el emeğine bağımlı olması işletmeler için ağır bir iş gücü yükü oluşturmaktadır.",
+    "existing": "Geleneksel el işçiliği ve aile iş gücü kullanımı.",
+    "shortcoming": "Mekanizasyon seviyesinin dekara 2,18 saatle sınırlı kalması, üretim maliyetlerini artırmakta ve üretimi mevsimlik iş gücü tedarikine kırılgan hale getirmektedir.",
+    "doubt": "",
+    "impact": "Birim alanda dekara 251,72 İSB iş gücü kullanımına karşılık yalnızca 2,18 saat makine gücü kullanımı."
+   },
+   "en": {
+    "title": "Excessive manual labor dependency and negligible mechanization in green bean cultivation",
+    "statement": "In Burdur, green bean production requires 251.72 MLU hours of manual labor per decare, while machine power usage is confined to just 2.18 hours per decare. Relying heavily on manual labor for harvesting and cultivation creates an immense operational burden.",
+    "existing": "Traditional manual picking and family labor utilization.",
+    "shortcoming": "With machine power limited to only 2.18 hours per decare, operations suffer from high costs and acute dependency on seasonal labor availability.",
+    "doubt": "",
+    "impact": "Labor usage stands at 251.72 MLU hours/da compared to only 2.18 hours/da of machine power."
+   },
+   "strength": "medium",
+   "id": "c07-P3"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S73",
+    "S83"
+   ],
+   "tr": {
+    "title": "Kuraklık ve kısıntılı sulama baskısının taze fasulyede neden olduğu biyokütle ve verim kaybı",
+    "statement": "Konya Ovası gibi yüksek buharlaşma ve düşük yağış görülen yarı kurak bölgelerde taze fasulye sık sulamaya ihtiyaç duymaktadır. Şiddetli su kısıtı (%40 sulama seviyesi), tam sulamaya kıyasla sürgün ve kök biyokütlesinde yaklaşık %40 oranında kayba yol açmaktadır.",
+    "existing": "Damla sulama sistemlerinde kısıntılı sulama protokolleri, kurağa toleranslı çeşit ıslahı (örn. S3) ve bitki gelişimini teşvik eden rizobakteri (PGPR) uygulamaları.",
+    "shortcoming": "Ciddi su kıtlığı dönemlerinde rizobakteri veya kısıntılı sulama yöntemleri uygulansa dahi vejetatif gelişim ve verim kayıpları bütünüyle önlenememektedir.",
+    "doubt": "",
+    "impact": "Şiddetli su açığında (%40 sulama düzeyi) sürgün ve kök biyokütlesinde yaklaşık %40 azalma."
+   },
+   "en": {
+    "title": "Biomass and yield reductions in green beans induced by drought and deficit irrigation",
+    "statement": "In semi-arid areas like the Konya plain with high evaporation and low precipitation, green beans require frequent irrigation. Severe water deficit (40% irrigation level / I40) causes an approximate 40% reduction in shoot and root biomass compared to full irrigation.",
+    "existing": "Deficit irrigation strategies under drip systems, breeding drought-tolerant varieties (e.g., S3), and plant growth-promoting rhizobacteria (PGPR) inoculations.",
+    "shortcoming": "Under severe water scarcity, mitigating practices cannot completely offset vegetative growth stagnation and yield drops.",
+    "doubt": "",
+    "impact": "Severe water deficit (I40 level) reduces shoot and root biomass by approximately 40%."
+   },
+   "strength": "medium",
+   "id": "c07-P4"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR",
+    "global"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S55",
+    "S63"
+   ],
+   "tr": {
+    "title": "Tohum ve yaprak bitleriyle taşınan potyvirüslerin oluşturduğu tepe nekrozu ve verim kayıpları",
+    "statement": "Fasulye üretim sahalarında Fasulye adi mozaik virüsü (BCMV), Fasulye adi mozaik nekroz virüsü (BCMNV) ve Fasulye sarı mozaik virüsü (BYMV) enfeksiyonları yaygındır. Tohumla ve yaprak biti vektörleriyle taşınan BCMNV, özellikle I genini içeren fasulye bitkilerinde şiddetli tepe nekrozu meydana getirerek ağır ürün kayıplarına yol açmaktadır.",
+    "existing": "Mekanik inokulasyon ve moleküler karakterizasyonla patogrupların belirlenmesi ve dayanıklı çeşitlerin tespiti.",
+    "shortcoming": "Virüslerin tohum ve böcek vektörleriyle hızla yayılması nedeniyle sahada doğrudan kimyasal kontrolünün mümkün olmaması.",
+    "doubt": "",
+    "impact": ""
+   },
+   "en": {
+    "title": "Apical necrosis and crop losses caused by seed- and aphid-borne potyviruses",
+    "statement": "Potyviruses including Bean common mosaic virus (BCMV), Bean common mosaic necrosis virus (BCMNV), and Bean yellow mosaic virus (BYMV) are prevalent in bean crops. Transmitted by seeds and aphid vectors, BCMNV triggers severe apical necrosis, particularly in genotypes carrying the I-gene, leading to substantial yield losses.",
+    "existing": "Identification of viral pathogroups and genetic resistance profiling via mechanical inoculation and molecular tools.",
+    "shortcoming": "Direct chemical cure is unavailable once infected, and rapid dissemination via seed stocks and insect vectors hampers containment.",
+    "doubt": "",
+    "impact": ""
+   },
+   "strength": "medium",
+   "id": "c07-P5"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "Taze fasulyede hasat sonrası soğuk zincir kayıp oranları ve taze fasulyeye özel mekanik hasat ekipmanlarının teknik verimi paket kaynaklarında bulunamamıştır.",
+  "en": "Quantitative cold-chain postharvest loss rates and specific mechanical harvesting machinery performance data for fresh green beans were not found in the source packet."
+ },
+ "counts": {
+  "news": 51,
+  "paper": 39
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

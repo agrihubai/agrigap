@@ -7,6 +7,9 @@ Durum kararı: **A** çözüm var ve yaygın · **B** çözüm başka yerde var 
 
 | Tarih | Rapor | Ürün | Bölge | Durum | Olgunluk | Tür |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | [Nohut: İklim koruma (don, dolu, sera iklimi) işinde makine & donanım: dünyada yalnızca 3 yayın; aynı gruptaki ürünlerde bu iş için ortanca 26 yayın](2026-12-21-trg-080-nohut.md) | Nohut | TR+EU | D | insufficient_evidence | Otomatik tarama |
+| 2026-12-21 | [Elma: Budama, seyreltme & uç alma işinde yazılım & yapay zekâ: dünyada 152 yayın var, TR kaynaklı yayın yok](2026-12-21-trg-041-elma.md) | Elma | TR | B | field_reported | Otomatik tarama |
+| 2026-12-21 | [Mısır: Stok & lojistik işinde yazılım & yapay zekâ: dünyada 184 yayın var, TR kaynaklı yayın yok](2026-12-21-trg-040-misir.md) | Mısır | TR | C | field_reported | Otomatik tarama |
 | 2026-12-18 | [Mercimek: İklim koruma (don, dolu, sera iklimi) işinde makine & donanım: dünyada yalnızca 2 yayın; aynı gruptaki ürünlerde bu iş için ortanca 26 yayın](2026-12-18-trg-076-mercimek.md) | Mercimek | TR+EU | D | insufficient_evidence | Otomatik tarama |
 | 2026-12-18 | [Mısır: Toprak işleme & analiz işinde yazılım & yapay zekâ: dünyada 193 yayın var, TR kaynaklı yayın yok](2026-12-18-trg-039-misir.md) | Mısır | TR | C | field_reported | Otomatik tarama |
 | 2026-12-18 | [Arpa: Saha gözlemi (hastalık, verim izleme) işinde makine & donanım: dünyada 416 yayın var, TR kaynaklı yayın yok](2026-12-18-trg-038-arpa.md) | Arpa | TR | B | field_reported | Otomatik tarama |

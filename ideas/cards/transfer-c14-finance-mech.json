@@ -1,0 +1,326 @@
+{
+ "id": "transfer:c14:finance:mech",
+ "created": "2026-12-21T05:37:33.312046+00:00",
+ "candidate": {
+  "id": "transfer:c14:finance:mech",
+  "type": "transfer",
+  "crop": "c14",
+  "op": "finance",
+  "layer": "mech",
+  "w": 203,
+  "tr": 1,
+  "es": 2,
+  "eu": 37,
+  "score": 2.31,
+  "regulations": [
+   "eu-machinery-2023-1230",
+   "tr-makine-emniyeti-2026",
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act",
+   "eu-eudr",
+   "eu-cbam",
+   "tr-7584-pancar"
+  ],
+  "target": "",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ]
+ },
+ "query": "(potato) AND (\"cost analysis\" OR profitability OR \"farm management\" OR \"record keeping\" OR certification OR \"economic analysis\") AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)",
+ "published": false,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.6-flash",
+   "date": "2026-12-21",
+   "status": "rejected",
+   "reason": "unsourced_number: ['85%']",
+   "content": {
+    "relevant": true,
+    "relevance_reason": {
+     "tr": "Kaynak paketinde tohumluk patates üretiminde sertifikasyon düşüşlerini önlemek için hiperspektral sensörlü otonom tarla robotları ve sertifikasyon maliyet/iş gücü analizi yer almaktadır; bu durum donanım ve kayıt/sertifikasyon katmanı ile doğrudan ilgilidir.",
+     "en": "The source package contains research on autonomous field robots with hyperspectral sensors to prevent seed potato certification downgrades and cost/labor analyses of certification, directly matching the machine/hardware layer for cost, records, and certification."
+    },
+    "tr": {
+     "title": "Patates Üretiminde Maliyet, Kayıt ve Sertifikasyon için Makine ve Donanım Çözümleri",
+     "finding": "Bu analize göre, tohumluk patates üretiminde sertifikasyon reddi ve derece düşüşlerinin ana nedeni olan virüs ve bakteri hastalıkları, otonom veya traktör arkası hiperspektral tarama donanımları ve dijital veri paylaşım sistemleriyle tarlada erken dönemde tespit edilebilmektedir.",
+     "problem": "Tohumluk patates yetiştiriciliğinde sertifikasyon süreçleri manuel görsel tarlada ayıklama (roguing) işlemlerine dayanmakta, bu da yüksek iş gücü maliyetine yol açmakta ve belirti göstermeyen enfeksiyonların gözden kaçması sonucu ürünlerin sertifika derecesinin düşmesine (downgrade) veya reddedilmesine neden olmaktadır. Ayrıca tohumluk patates satın alımı ve makine/işçilik giderleri toplam üretim maliyetlerinin en büyük payını oluşturmaktadır.",
+     "existing": [
+      {
+       "what": "TraitSeeker otonom arazi robotu ve VNIR/SWIR hiperspektral sensör sistemi",
+       "where": "Hollanda ve İspanya",
+       "how": "Robot, patates kanopisini 400–1700 nm spektral aralıkta kontrol edilen aydınlatma altında görüntüleyerek Patates Y virüsü (PVY), Patates yaprak kıvrılma virüsü (PLRV) ve karabacak kompleksini tarla koşullarında tespit eder.",
+       "pros": "Görsel olarak semptom göstermeyen enfekte bitkileri erken tespitle sınıflandırarak sertifikasyon derece düşüşlerini engelleme imkanı sunar.",
+       "cons": "Görsel değerlendirmeye dayalı etiketleme gürültüsü bulunması, robotik donanımın yüksek yatırım maliyeti ve optik sensörlerin tarlada yüksek veri işleme gereksinimi.",
+       "source_dois": [
+        "10.1016/j.atech.2026.102689"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Traktör Arkasına Monte Edilebilir Modüler Hiperspektral Tarama ve Dijital Sertifika Kayıt Ekipmanı",
+       "how": "Mevcut tarım traktörlerine veya pleyerlere takılabilen, VNIR/SWIR spektrumunda çalışan optik tarama donanımı geliştirilir. Ekipman tarla bakımı sırasında bitkileri tarayarak hastalıklı alanları coğrafi konumla eşleştirir ve AB Veri Yasası'na uygun şekilde doğrudan dijital sertifikasyon kayıt sistemine iletir.",
+       "difference": "Pahalı bağımsız otonom robotlar yerine mevcut çiftlik makinelerine entegre edilen modüler bir donanım kiti sunarak ilk yatırım maliyetini düşürür ve verileri otomatik kayıt altına alır.",
+       "overcomes": [
+        "Manuel tarla kontrolü (roguing) için gereken yüksek iş gücü harcaması",
+        "Belirtisiz virüs enfeksiyonları nedeniyle yaşanan sertifika iptali ve derece düşüşü maliyetleri"
+       ],
+       "effect_assumptions": "Manuel kontrol işçiliğinin azalmasına ve sertifikasyon derece düşüşlerinin önlenmesiyle elde edilen kaliteli ürün oranına bağlıdır.",
+       "regulation_fit": "AB Makine Tüzüğü (2023/1230) ve Türkiye Makine Emniyeti Yönetmeliği emniyet standartlarına uymalı; AB Veri Yasası uyarınca makine verisine doğrudan erişim sağlamalıdır.",
+       "premortem": "Tarla ortamındaki aşırı toz, çamur veya değişken doğal ışık koşullarının optik okumalarda gürültü yaratması ve yanlış pozitif teşhisler yüzünden sağlıklı tohumluk bitkilerin sökülmesine yol açması.",
+       "min_experiment": "1 hektarlık tohumluk patates tarlasında traktör arkası 1 optik tarama başlığıyla görsel muayene ile tespit edilen viral enfeksiyonları en az %85 doğrulukla tespit edip konumlandırmak."
+      },
+      {
+       "title": "Paylaşımlı Optik Teşhis Donanımı ve Dijital Sertifikasyon Hizmet Modeli (HaaS)",
+       "how": "Küçük ve orta ölçekli üreticilerin yüksek maliyetli hiperspektral donanımları satın alması yerine, donanımın kooperatifler veya hizmet sağlayıcılar tarafından dönüm başı kiralama yöntemiyle sahaya getirilmesi. Donanım tarafından toplanan dijital sağlık verileri sertifikasyon kuruluşuna iletilir.",
+       "difference": "Donanımı sabit sermaye yatırımı olmaktan çıkarıp işletme hizmet giderine dönüştürerek küçük üreticilerin yüksek teknoloji sertifikasyon kontrolüne erişimini sağlar.",
+       "overcomes": [
+        "Küçük ölçekli işletmelerin yüksek makine ilk yatırım maliyetini karşılayamaması",
+        "Teknoloji ve veri erişim kısıtları"
+       ],
+       "effect_assumptions": "Cihazın sezon boyunca yüksek kullanım oranına ulaşmasına ve dönüm başı hizmet maliyetinin manuel işçilik maliyetinin altında kalmasına bağlıdır.",
+       "regulation_fit": "AB Veri Yasası (2023/2854) kapsamında çiftçilerin makine verisini üçüncü taraf hizmet sağlayıcılarla paylaşabilme hakkı ile uyumludur.",
+       "premortem": "Donanımın farklı işletmeler arasında taşınması sırasında titreşim ve darbe nedeniyle optik kalibrasyonunun bozulması ve saha hizmetinin aksaması.",
+       "min_experiment": "3 farklı işletmede tek bir tarama kiti ile 1 sezon boyunca ortak hizmet verilerek hektar başı denetim maliyetinin manuel denetime göre en az %20 düşürüldüğünü doğrulamak."
+      }
+     ]
+    },
+    "en": {
+     "title": "Machine and Hardware Solutions for Cost, Records, and Certification in Potato Production",
+     "finding": "According to this analysis, viral and bacterial diseases causing seed potato certification downgrades and rejections can be detected early in the field using autonomous or tractor-mounted hyperspectral scanning hardware combined with digital data sharing systems.",
+     "problem": "Seed potato certification relies heavily on manual visual field roguing, incurring high labor costs and leaving asymptomatic infections undetected, which leads to certification downgrades or rejections. Additionally, seed potato purchasing and machinery/labor operations constitute the largest share of production costs.",
+     "existing": [
+      {
+       "what": "TraitSeeker autonomous ground robot with VNIR/SWIR hyperspectral sensor system",
+       "where": "Netherlands and Spain",
+       "how": "The robot images the potato canopy under controlled illumination across 400–1700 nm spectral ranges to detect Potato virus Y (PVY), Potato leafroll virus (PLRV), and blackleg complex under field conditions.",
+       "pros": "Enables early classification of infected plants before visible symptoms appear, preventing seed potato certification downgrades.",
+       "cons": "Label noise in visual reference datasets, high hardware purchase cost, and complex data processing requirements in the field.",
+       "source_dois": [
+        "10.1016/j.atech.2026.102689"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Tractor-Mounted Modular Hyperspectral Scanning and Digital Certification Recording Kit",
+       "how": "A modular optical scanning hardware operating in VNIR/SWIR spectra is mounted on existing farm tractors. As the machine travels for field operations, it scans the canopy, geo-tags disease sites, and transmits inspection records directly to digital certification platforms compliant with the EU Data Act.",
+       "difference": "Replaces expensive standalone autonomous robots with a modular retrofit kit for existing farm machinery, significantly reducing initial capital investment while automating digital record-keeping.",
+       "overcomes": [
+        "High labor costs associated with manual field roguing",
+        "Financial losses resulting from certification downgrades caused by asymptomatic viral infections"
+       ],
+       "effect_assumptions": "Depends on the reduction of manual inspection labor and the increase in premium seed yields protected from downgrades.",
+       "regulation_fit": "Must comply with safety rules of EU Machinery Regulation (2023/1230) / TR Machinery Safety Regulation, and provide direct data access under EU Data Act (2023/2854).",
+       "premortem": "Excessive field dust, mud, or variable natural light interfering with spectral readings, causing false positives and accidental removal of healthy seed crops.",
+       "min_experiment": "Deploy a tractor-mounted optical scanner on a 1-hectare seed potato field to detect and locate visually confirmed viral infections with at least 85% accuracy."
+      },
+      {
+       "title": "Shared Optical Inspection Hardware and Digital Certification Service Model (HaaS)",
+       "how": "Instead of small and medium-scale growers purchasing expensive hyperspectral hardware, local cooperatives or service providers offer hardware-as-a-service on a per-hectare fee structure. Field diagnostic data is automatically shared with certification authorities.",
+       "difference": "Converts hardware expenditure from a fixed capital investment into an operational service expense, enabling smallholder access to advanced certification inspection tech.",
+       "overcomes": [
+        "High initial machinery capital costs for small farms",
+        "Barriers to adopting advanced sensor technology and data connectivity"
+       ],
+       "effect_assumptions": "Depends on maintaining high hardware utilization rates across multiple farms and keeping per-hectare service fees below manual labor costs.",
+       "regulation_fit": "Aligns with EU Data Act (2023/2854) enabling farmers to access and share connected machine data with third-party service providers.",
+       "premortem": "Calibration loss or physical damage to optical sensors during frequent transport between farms leading to service downtime.",
+       "min_experiment": "Share 1 optical scanning unit across 3 seed potato farms over 1 season to verify at least a 20% reduction in per-hectare inspection cost compared to manual roguing."
+      }
+     ]
+    },
+    "proposals_meta": [
+     {
+      "type": "machine",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-machinery-2023-1230",
+       "tr-makine-emniyeti-2026",
+       "eu-data-act"
+      ],
+      "source_dois": [
+       "10.1016/j.atech.2026.102689"
+      ],
+      "novelty_query": "(hyperspectral OR optical) AND tractor AND (seed potato) AND certification"
+     },
+     {
+      "type": "business",
+      "grades": {
+       "problem": "strong",
+       "evidence": "medium",
+       "regulation": "strong",
+       "field": "strong",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-data-act"
+      ],
+      "source_dois": [
+       "10.1016/j.atech.2026.102689",
+       "10.5604/01.3001.0010.6194"
+      ],
+      "novelty_query": "hardware-as-a-service AND (seed potato) AND inspection AND certification"
+     }
+    ]
+   },
+   "relevance": {
+    "tr": "Kaynak paketinde tohumluk patates üretiminde sertifikasyon düşüşlerini önlemek için hiperspektral sensörlü otonom tarla robotları ve sertifikasyon maliyet/iş gücü analizi yer almaktadır; bu durum donanım ve kayıt/sertifikasyon katmanı ile doğrudan ilgilidir.",
+    "en": "The source package contains research on autonomous field robots with hyperspectral sensors to prevent seed potato certification downgrades and cost/labor analyses of certification, directly matching the machine/hardware layer for cost, records, and certification."
+   },
+   "sources": [
+    {
+     "doi": "10.9734/aprj/2024/v12i3251",
+     "title": "Planting and Harvesting Mechanization on Productivity, Energy Efficacy and Profitability of Potato Production",
+     "year": 2024,
+     "countries": [
+      "BD"
+     ]
+    },
+    {
+     "doi": "10.2991/ispc-19.2019.118",
+     "title": "The effectiveness of modern mechanized potato cultivation technologies",
+     "year": 2019,
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "doi": "10.26832/24566632.2023.0804022",
+     "title": "Impact assessment of farm mechanization on potato production in Dadeldhura district, Nepal",
+     "year": 2023,
+     "countries": [
+      "NP"
+     ]
+    },
+    {
+     "doi": "10.1016/j.atech.2026.102689",
+     "title": "In-field hyperspectral detection of Potato virus Y, Potato leafroll virus and blackleg in seed potato canopies using an autonomous ground robot",
+     "year": 2026,
+     "countries": [
+      "ES",
+      "NL"
+     ]
+    },
+    {
+     "doi": "10.47278/journal.ijab/2025.204",
+     "title": "The Economic Feasibility of Mechanized Potato (Solanum tuberosum L.) Cultivation Compared to Traditional Agriculture in North Jordan",
+     "year": 2025,
+     "countries": []
+    },
+    {
+     "doi": "10.1094/pdis-05-13-0477-fe",
+     "title": "Integrated Control of Potato Pathogens Through Seed Potato Certification and Provision of Clean Seed Potatoes",
+     "year": 2013,
+     "countries": [
+      "US"
+     ]
+    },
+    {
+     "doi": "10.59665/rar4362",
+     "title": "Mechanised Potato Harvesting: Technical Aspects and Economic Implications for Potato Production",
+     "year": 2026,
+     "countries": []
+    },
+    {
+     "doi": "10.14397/jals.2024.58.6.199",
+     "title": "Economic Analysis of Manual and Mechanical Seeding for Summer Potatoes in Highland of Gangwon-do",
+     "year": 2024,
+     "countries": [
+      "KR"
+     ]
+    },
+    {
+     "doi": "10.1016/j.renene.2024.120535",
+     "title": "Machine learning, mathematical modeling and 4E (energy, exergy, environmental, and economic) analysis of an indirect solar dryer for drying sweet potato",
+     "year": 2024,
+     "countries": [
+      "AE",
+      "CN",
+      "EG"
+     ]
+    },
+    {
+     "doi": "10.5604/01.3001.0010.6194",
+     "title": "PROFITABILITY OF EDIBLE POTATOES CULTIVATION BELLAROSA",
+     "year": 2017,
+     "countries": [
+      "PL"
+     ]
+    },
+    {
+     "doi": "10.14199/ppp-2019-012",
+     "title": "The profitability of using mechanical treatments, herbicides and biostimulants in the cultivation of the edible potato cultivar Bartek",
+     "year": 2019,
+     "countries": [
+      "PL"
+     ]
+    },
+    {
+     "doi": "10.1016/j.energy.2010.03.024",
+     "title": "A comparative study on energy use and cost analysis of potato production under different farming technologies in Hamadan province of Iran",
+     "year": 2010,
+     "countries": [
+      "IR"
+     ]
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "Maliyet & yatırım",
+     "en": "Cost & investment",
+     "n": 6
+    },
+    {
+     "tr": "İşçilik & ergonomi",
+     "en": "Labour & ergonomics",
+     "n": 6
+    },
+    {
+     "tr": "Güvenlik & mevzuat",
+     "en": "Safety & regulation",
+     "n": 2
+    },
+    {
+     "tr": "Enerji, su & yakıt tüketimi",
+     "en": "Energy, water & fuel use",
+     "n": 1
+    },
+    {
+     "tr": "Küçük işletme ölçeği",
+     "en": "Small farm scale",
+     "n": 1
+    },
+    {
+     "tr": "Veri & bağlantı",
+     "en": "Data & connectivity",
+     "n": 1
+    }
+   ],
+   "novelty": [],
+   "checks": {
+    "issues": [
+     {
+      "kind": "unsourced_number",
+      "detail": [
+       "85%"
+      ]
+     }
+    ]
+   }
+  },
+  "audit": null
+ }
+}

@@ -1,6 +1,32 @@
 {
- "generated": "2026-12-16T11:56:42.544934+00:00",
+ "generated": "2026-12-21T05:37:34.113179+00:00",
  "cards": [
+  {
+   "id": "layer:c19:mulch:digi",
+   "file": "layer-c19-mulch-digi.json",
+   "type": "layer",
+   "crop": "c19",
+   "op": "mulch",
+   "layer": "digi",
+   "status": "skipped",
+   "published": false,
+   "created": "2026-12-21T05:37:34.109992+00:00",
+   "title_tr": "",
+   "title_en": ""
+  },
+  {
+   "id": "transfer:c14:finance:mech",
+   "file": "transfer-c14-finance-mech.json",
+   "type": "transfer",
+   "crop": "c14",
+   "op": "finance",
+   "layer": "mech",
+   "status": "rejected",
+   "published": false,
+   "created": "2026-12-21T05:37:33.312046+00:00",
+   "title_tr": "Patates Üretiminde Maliyet, Kayıt ve Sertifikasyon için Makine ve Donanım Çözümleri",
+   "title_en": "Machine and Hardware Solutions for Cost, Records, and Certification in Potato Production"
+  },
   {
    "id": "neighbor:c17:weed:digi",
    "file": "neighbor-c17-weed-digi.json",

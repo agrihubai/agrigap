@@ -1,0 +1,60 @@
+{
+ "id": "layer:c19:mulch:digi",
+ "created": "2026-12-21T05:37:34.109992+00:00",
+ "candidate": {
+  "id": "layer:c19:mulch:digi",
+  "type": "layer",
+  "crop": "c19",
+  "op": "mulch",
+  "layer": "digi",
+  "w": 2,
+  "tr": 0,
+  "es": 0,
+  "eu": 1,
+  "score": 1.114,
+  "regulations": [
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act"
+  ],
+  "target": "",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ],
+  "other_layer": "mech",
+  "other_w": 38
+ },
+ "query": "(apple) AND (mulch OR mulching OR \"plastic film\" OR \"film mulch\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+ "published": false,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.6-flash",
+   "date": "2026-12-21",
+   "status": "skipped",
+   "reason": "Kaynak paketi çok küçük (1 yayın).",
+   "content": null,
+   "relevance": null,
+   "sources": [
+    {
+     "doi": "10.15414/afz.2021.24.04.301-308",
+     "title": "Diversity of small terrestrial mammals under different organic farming management in Mediterranean and Continental agriculture ecosystems",
+     "year": 2021,
+     "countries": [
+      "SK"
+     ]
+    }
+   ],
+   "constraints": [],
+   "novelty": [],
+   "checks": {
+    "issues": []
+   }
+  },
+  "audit": null
+ }
+}

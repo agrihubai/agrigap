@@ -4,27 +4,15 @@
  "tr": "sera arabası",
  "en": "greenhouse trolley",
  "es": "carro de invernadero",
- "date": "2026-12-19",
+ "date": "2026-12-22",
  "method": "machine_scan v1",
- "sources": [
-  {
-   "type": "news",
-   "lang": "en",
-   "title": "New pipe rail trolley launched at Fruit Logistica",
-   "text": "",
-   "outlet": "MMJDaily",
-   "date": "2024-01-29",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS1NoNUw0SVg4czViT2FMZlB4NTYwTUhJUlBuNWs4Y01LU0tvenpyRlJQeWZwM3N5T0h5cVoxV3YzQ1E2eEF1ZkZkakJ3RzBjVEZjUWlpLWhpTUlDcHlObGprWW9LbGdEOGJ6WFFxc2ppX2pYQVZPNTlzcGphamY0aGExUGVpYUFtMzdyZG9hY3M4bWNDdEE?oc=5",
-   "via": "Google News",
-   "id": "S1"
-  }
- ],
+ "sources": [],
  "needs": [],
  "rejected": [],
  "born_for": {},
  "not_found": {},
  "counts": {
-  "news": 1,
+  "news": 0,
   "paper": 0
  },
  "status": "too_few_sources",

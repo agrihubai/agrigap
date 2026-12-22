@@ -1,0 +1,778 @@
+{
+ "machine": "m16",
+ "group": "spraying",
+ "tr": "atomizör",
+ "en": "airblast sprayer",
+ "es": "atomizador agrícola",
+ "date": "2026-12-22",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "​John Deere and GUSS Automation unveil electric option",
+   "text": "",
+   "outlet": "Future Farming",
+   "date": "2024-02-20",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPejhuTzl5Ym12YmEyN1NCTzQ0SVpzM0xVUzlkNExGMHE1QWdOYmxWdG9jRzRCdlJPdGlkc205YUFycE1RMnZCWHE1dkFiWXg0V2NOWGpnaDBCMDM3X005YnNXODlyR09oNmIzbS1tbV9YdFB6Zk1RRG5EYXVLM2laNWFkTVBHWUlaR290MjlDRHJmRUlIUHJrOHlyV05IOVBQcGtfTmh4aFE0TXhub1BMSjJ6NktvM0I2NkxhbGF5aw?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "What Upgrade Makes This High Tech Orchard Sprayer Even Smarter",
+   "text": "",
+   "outlet": "Growing Produce",
+   "date": "2025-01-20",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ3g0eFpHWHR5cnIyNGtRSm5KWFlkaHdwa2hPbXJyTTdTZzRORENjNmFvWUtabU8zbjlmTXpfc19feTljVFJJeW1qbnk4aThRQTNnYmJ2ODlfMXVCWUNuLWsxS3RwS244U2FoODI3MUYyV0ZoeFdzWS1aRHExTmZBcnRCOHZSZF9obWQ3Yl9jR2pKZi1RZENIZW9GTnBNbFhmT191R2NJVkxkakRabUNuRkpoLWtCdw?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Investigation of the use of gasoline alternative fuels in a gasoline engines using an ultrasonic atomizers",
+   "text": "Bu çalışma, buji ile ateşlemeli motorlarda, gelecekte benzinin yerine kullanılması muhtemel olan biyoetanol benzin karışımının ve ultrasonik yakıt enjeksiyon sisteminin saatlik yakıt tüketimi ve egzoz emisyonları üzerindeki etkilerini belirlemek amacıyla yapılmıştır. Yakıt, yüksek frekanslı ses dalgası ile atomize edilerek, motorun yakıt tüketimi ve egzoz emisyon sonuçları belirlenip, günümüzde kullanılan benzin püskürtme sistemi ve eski teknoloji olan karbüratörlü sistem ile karşılaştırılması yapılmıştır. Çalışmanın birinci bölümünde konuya giriş yapılarak konu ile ilgili mevcut literatür çalışmaları incelenmiştir. İkinci bölümde, deneysel yöntem tanıtılmış, üçüncü bölümde elde edilen veriler sunulmuştur. Dördüncü bölümde, elde edilen sonuçlar tartışılarak yorumlanmış ve ilgili literatür ile ilişkilendirilmiştir. Beşinci ve son bölümde öneriler verilerek çalışma tamamlanmıştır. Sonuç ol",
+   "outlet": "DSpace - FIRAT (Fırat University)",
+   "date": "2019",
+   "url": "https://openalex.org/W7216815025",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S3"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Investigation of the effect of frequency on 316L powder production using ultrasonic atomization",
+   "text": "Bu çalışmanın amacı, 316L toz üretim ve karakterizasyon süreçlerini ultrasonik atomizasyon yöntemiyle deneysel olarak araştırmaktır. Üretilebilirlik parametreleri, ultrasonik atomizasyon cihazı üzerinde önerilen parametreler olarak belirlenmiştir. Deneysel çalışmalar, 20 kHz ve 35 kHz olmak üzere iki farklı frekansta gerçekleştirilmiştir. Üretilen 316L tozlarının şeklini belirlemek için taramalı elektron mikroskobu kullanılmış, X-ışını Floresans Spektroskopisi ve Enerji Dağılımı X-ışını Spektroskopisi analizleriyle toz içindeki fazlar ve yüzdeleri belirlenmiştir. Araştırma, ultrasonik atomizasyon yönteminin yüksek küresellikte metal tozlarının üretiminde etkili bir teknik olduğunu göstermektedir. Bulgular, frekans artışının tozların ortalama partikül boyutunda belirgin bir küçülmeye neden olduğunu ortaya koymuştur. Özellikle, 20 kHz frekansta üretilen metal tozlarının ortalama partikül b",
+   "outlet": "Pamukkale University Journal of Engineering Sciences",
+   "date": "2025",
+   "url": "https://doi.org/10.5505/pajes.2024.27917",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S4"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Dizel Motorlarda Performans ve Egzoz Emisyonlarının n-hexadecane Katkı Maddesi ile İyileştirilmesi",
+   "text": "Physical and chemical properties of fuels significantly affect engine performance and emissions. Various additives are added to the fuel to improve fuel quality, better combustion and reduce emissions. These additives create a catalytic effect for better combustion of hydrocarbons. In this study, the effect of varying fuel properties on engine performance and exhaust emissions of n-hexadecane additive added to diesel fuel was investigated. As a result of the experiments, while the viscosity of n-hexadecane added fuels decreased, the cetane number increased. This improvement in fuel properties leads to better atomization and increased combustion quality when fuel is injected into the fuel cylinder. As a result, the best improvement was obtained at 16% n-hexadecane (DHD16) ratio. At 2800 1/min, the power increases by 1.06% compared to diesel fuel (D0) while the brake specific fuel consumpt",
+   "outlet": "Journal of Polytechnic",
+   "date": "2018",
+   "url": "https://doi.org/10.2339/politeknik.382994",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S5"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Investigation of the effects of biodiesel and EGR use on performance and emissions in an supercharging partial insulated diesel engine",
+   "text": "Dünyada fosil yakıtların kısıtlı oluşu insanları alternatif yakıtlara yönlendirmiştir. Biyodizel, çeşitli yağlardan üretilebilen dizel yakıt özellikleri gösteren alternatif bir yakıttır. Pamuk yağından üretilen pamuk yağı metil esteri ile dizel yakıtın farklı oranlarda karıştırılarak yakıt özelliklerinin iyileştirilmesi, alternatif yakıtın dizel yakıta harmanlanması ile petrol kullanımın azaltılması yönünde çalışma yapılmıştır. Biyodizelin viskositesinin yüksek olması sebebiyle yüksek oranlarda kullanıdığında yanmada problemler açığa çıkarmaktadır. İçerdiği oksijen ile yanmayı iyileştirsede püskürtme sırasında tam atomize olamaması yamamış yakıt partiküllerini artırmaktadır. Motorun piston yüzeyi seramik ile kaplanarak soğutma suyuna geçen enerjinin azaltılması ve yanma odası sıcaklığının yükselmesi sağlanarak yanmanın iyileşmesi ile biyodizelin yanma kalitesinin artırılması amaçlanmıştı",
+   "outlet": "Sakarya University of Applied Sciences Institutional Repository",
+   "date": "2019",
+   "url": "https://openalex.org/W7132205107",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S6"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Büyük silindir hacimli dizel motorlarda silindir içindeki girdap tipi hava hareketlerinin incelenmesi ve ölçüm metotlarının karşılaştırılması",
+   "text": "Dizel motorlar, son yıllarda kamyon ve otobüs gibi ağır ticari araç uygulamaları için ana güç kaynağı olmuştur. Genellikle, benzer motor hacmine sahip dizel motorlar ve benzinli motorlar kıyaslandığında, dizel motorların daha fazla yakıt ekonomisi, yüksek dayanıklılık ve tork sağlamakta olduğu görülmektedir. Ancak dizel motorlarda yanma odası içerisindeki yakıt ve hava homojen olarak karışmış durumda değildir. Basınç altında püskürtülen yakıt, yüksek basınç ve sıcaklıktaki hava içinde çok küçük taneciklere ayrılarak atomize olur. Silindir içindeki yakıt hava hareketlerinin yanma performans ve emisyon çıktıları üzerindeki etkisi büyüktür. Son yıllarda gelişen teknoloji ile birlikte motor hava giriş portu tasarımını geliştirmek için motor yanma odasındaki girdap hareketinin özelliklerini belirlemek mümkün olabilmektedir. Bu çalışma kapsamında, Motor-A ve Motor-B kullanılarak port testleri ",
+   "outlet": "Kocaeli Üniversitesi - AVESİS",
+   "date": "2021",
+   "url": "https://openalex.org/W7239461737",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S7"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Dizel-bütanol ve dizel-biyodizel-bütanol karışımlarının sıvı yakıtlı bir kazanda yakılmasının deneysel ve sayısal incelenmesi",
+   "text": "Günümüzde petrol için büyük savaşlar çıkmaktadır ve enerji her geçen gün daha önemli hale gelmektedir. Bundan dolayı gelişmiş ve gelişmekte olan ülkeler alternatif yakıtlar bulmaya ve mevcut enerjiyi daha verimli kullanmaya çalışmaktadırlar. Enerjiyi verimli kullanmak daha verimli yanma sağlamakla mümkündür. Bu çalışmada dizel-alkol karışımlarının bir kazanda yakılması deneysel ve sayısal olarak incelenmiştir. Farklı oranlarda (%10,%20,%30) bütanol, dizel yakıt içerisine karıştırılarak deneyler yapılmıştır. Ayrıca biyodizelin olduğu 3'lü karışım ile de deneyler yapılmıştır. Deneysel çalışma laboratuvarda bulunan sıvı yakıtlı kazanda gerçekleştirilmiştir. Sayısal kısımda farklı püskürtme şekilleri (pressurized swirl atomizer ve solid cone) ve farklı hava giriş tipleri modellenmiştir. Hesaplamalar 3 boyutlu olarak yapılmıştır. Tüm modelleme çalışmalarında türlerin taşınım modeli kullanılmı",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7241319076",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S8"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Eş merkezli basınçlı girdap enjektörlerin deneysel ve sayısal olarak incelenmesi",
+   "text": "Bu çalışmada sıvı-sıvı tipi eş merkezli basınçlı girdap enjektörler deneysel ve sayısal olarak incelenmiştir. Temel enjektör geometrisi olarak, eş merkezli iki atomizörden oluşan RD-0110 motorunun enjektörü seçilmiştir. Bu enjektörü oluşturan iç atomizör oksitleyici sağlayan kapalı uçlu atomizer tipi iken, dış atomizör yakıt sağlayan açık uçlu atomizördür. Testler iki farklı girinti uzunluğunda ve farklı debilerde gerçekleştirilmiştir. Sprey açısı hızlı kamera yardımıyla ölçülmüştür. Spreyin, iki boyutlu hız profili ve Sauter ortalama çapları Faz Doppler parçacık analizcisi ile eş merkezli enjektör ve iç atomizör için elde edilmiştir. Ancak, Faz Doppler parçacık analizcisi ölçümleri dış atomizör için, dış atomizörün sprey açısının yüksek olması nedeniyle gerçekleştirilememiştir. Ölçümlere ek olarak, 2 boyutlu eksenel simetrik döngülü ve üç boyutlu sayısal analizler iç ve dış atomizörler ",
+   "outlet": "Middle East Technical University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7110471815",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S9"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Ters akışlı yanma odasının hesaplamalı akışkanlar dinamiği simülasyonları",
+   "text": "Hesaplamalı akışkanlar dinamiği (HAD) simülasyonları, yanma odası içerisindeki akışın fiziksel davranışlarını tespit etmekte ve yanma karakteristiğini tayin etmekte kolaylık sağlamaktadır. Simülasyon analizleri, deneysel çalışmalardan önce yanma odasının başlangıç tasarım kriterlerini belirlerken, zamana olan bağımlılığı ve deney sırasında karşılaşılabilecek sorunlardan kaynaklanacak deneme-yanılma masraflarını azaltmak için gereklidir. Bu tezde, yanma odasının ön tasarımı sırasında halkasal yanma odasının nominal çalışma şartları belirlenmiştir. Yanma odası 1000 HP gücünde bir turboşaft motora uygun olarak tasarlanmıştır. Bu tip motorlarda yer kısıtlı ve ağırlık kritik olduğundan ters akışlı yanma odaları tercih edilir. Ters akışlı yanma odası tam halkasal tipte olacak şekilde tasarlanmıştır. Halkasal yanma odasının diğer yanma odası tiplerine göre önemli tasarım avantajları mevcuttur. ",
+   "outlet": "Istanbul Technical University Academic Open Archive (Istanbul Technical University)",
+   "date": "2016",
+   "url": "https://openalex.org/W7117398550",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S10"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Gaz türbinli motorlarda kullanılan girdap üreteçlerinin yanma performansına olan etkisinin incelenmesi",
+   "text": "Bu tez çalışması kapsamında giriş koşulları SLS ISA olan 500 N itki sağlayacak askeri bir turbojet motoru için yanma odası tasarlanması hedeflenmiştir. Turbojet motorları içerisinde bu itkiye ulaşabilen araçların yanma odalarında kullanılan girdap üreteçlerinin yanma performansına olan etkisi incelenmiştir. Çeşitli girdap üreteçlerinin etkilerini görebilmek adına öncelikle 1 ve 2 boyutlu hesaplamalı akışkanlar dinamiği (HAD) analizleri ile önceden yapılmış olan hesapların tutarlı olup olmadığı karşılaştırılmıştır. Tez kapsamında tasarım girdisi olarak dış muhafaza çapı 176 mm, iç muhafaza çapı ise 35 mm olarak belirlenmiş olup ileride yapılacak çalışmalarda iç muhafaza çapı rotor dinamiği analizlerine bağlı olarak değişiklik gösterebilecektir. Gasturb14 programı üzerinde yapılan termodinamik çevrim neticesinde 500 N itkiyi sağlayacak yanma odası giriş toplam basıncı 402.633 kPa, giriş to",
+   "outlet": "Yildiz Technical University - AVESIS",
+   "date": "2026",
+   "url": "https://openalex.org/W7239912844",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S11"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bir süt fabrikasında süt tozu üretimi proses ihtiyacı için ısı eşanjörü tasarımı ve HAD analizi",
+   "text": "Bir endüstriyel süt tesisinde iki farklı yarı mamulden, altı farklı ana mamul elde edilmektedir. İstenilen protein ve yağ oranlarına göre farklı kalitelerde ve farklı alt ürünlerde elde edilmektedir. Peynir altı suyu tozu, Peynir altı suyu kreması, Süt, Süt tozu, Süt kreması, Tereyağı gibi üretimi yapılan ürünler farklı karbonhidrat, yağ, protein oranlılarında paketlenerek merkez fabrikaya sevk edilmektedir. Süt tozu üretimi, işlenmemiş sütün fabrikaya gelmesi ile başlar. Üç farklı basamakta meydana gelir. Bunlar: Ön işlem, Standardizasyon ve Yoğunlaştırılmış sütün kurutulmasıdır. Yoğunlaştırılmış sütün kurutulması süt kulelerinde yapılmaktadır. Süt kulesinde “Atomizer” tip püskürtücüler mevcuttur. Pompa vasıtasıyla 35 metre yükseklikteki püskürtücüye 300 bar basınçta gönderilen yoğunlaştırılmış süt, buhar ile ısıtılmış, şartlandırılmış ve girdap şeklinde yönlendirilmiş olan sıcak havaya",
+   "outlet": "Gazi Üniversitesi Mühendislik-Mimarlık Fakültesi Dergisi",
+   "date": "2023",
+   "url": "https://doi.org/10.17341/gazimmfd.1038048",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S12"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Okul Yöneticilerinin Suriyeli Mülteci Velilerle Yaşadıkları Sorunlar Sorunların Nedenleri ve Çözüm Önerileri",
+   "text": "Araştırmanın amacı okul yöneticilerinin Suriyeli mülteci velilerle yaşadıkları sorunları, sorunların nedenlerini, sorunların eğitim ve öğretime yansımasına ve çözüm önerilerine ilişkin görüşlerini belirlemektir. Araştırmada Suriyeli mülteci velilerle iletişim ve etkileşimde halinde bulunan temel aktörlerden okul yöneticilerinin Suriyeli mülteci veli deneyimleri ve bu deneyim sürecinde yaşadıkları sorunlara yönelik algılarını ortaya koymak amaçlandığından nitel araştırma desenlerinden Fenomenoloji deseni (olgu bilim)tercih edilmiştir. Araştırmanın çalışma grubunu Kahramanmaraş ilinde Suriyeli öğrencilerin yoğun olduğu okullarda görev yapan on üç yönetici oluşturmuştur. Araştırmanın verileri araştırmacılar tarafından geliştirilen yarı yapılandırılmış görüşme formuyla elde edilmiştir. Verilen analizinde içerik analizi kullanılmıştır. Araştırmanın sonucuna göre okul yöneticileri mülteci veli",
+   "outlet": "Kahramanmaraş Sütçü İmam Üniversitesi Sosyal Bilimler Dergisi",
+   "date": "2021",
+   "url": "https://openalex.org/W4313349336",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S13"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Nem Kontrollü Bir Kamarada Depolanan Baklanın (Vicia faba L.) Sorpsiyon İzotermlerinin Modellenmesi ve Termodinamik Özelliklerinin Belirlenmesi",
+   "text": "Sabit sıcaklık ve bağıl nem ortamı sağlayan bir kamarada baklanın (Vicia faba L.), nem sorpsiyon özellikleri; üç farklı sıcaklıkta (25, 35 ve 45 °C) ve bağıl nemi atomizer nemlendirici ile ayarlanarak farklı su aktivitesi değerlerinde (0.1-0.9 aw) incelenmiştir. Elde edilen deneysel verilerden baklanın sorpsiyon izoterm eğrilerinin, BET su buharı sorpsiyon izotermleri sınıflandırmasına göre Tip III (J şekilli) özelliğe sahip olduğu bulunmuştur. Belirli bir su aktivitesinde sıcaklığın artması ile denge nem içeriği değerlerinde azalma gözlenmiştir. Baklanın sorpsiyon izotermleri tüm su aktivitesi aralığında histeresis etki göstermiştir. Sorpsiyon verilerinin matematik modellere uygunluklarının belirlenmesi amacıyla 12 farklı izoterm modeli (GAB, BET, Henderson, Oswin, Peleg, Smith, Caurie, Halsey, Ferro-Fontan, Kuhn, Chung-Pfost ve White-Eiring) kullanılmıştır. En iyi uyumu; adsorpsiyon iz",
+   "outlet": "Fırat Üniversitesi Mühendislik Bilimleri Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.35234/fumbd.1126606",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S14"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Isı eşanjörlerinde optimum sprey karakteristiklerinin belirlenmesi",
+   "text": "Bir atomizerden belirli bir basınç ile çıkan kararsız bir sıvı kütlesi, aerodinamik direnç kuvvetlerinin ve atomizer tasarımına göre değişen çeşitli kuvvetlerin etkisiyle parçalanarak tabakalara, ligamentlere ve son olarak damlacıklara dönüşür. Sprey soğutma prosesi nozul çapı, yüzey alanı, yüzey geometrisi, kritik ısı akısı, kütle akısı, yer çekimi, spreyleme açısı, yüzey eğimi gibi pek çok parametreye bağlıdır. Sprey yapısını daha iyi analiz edebilmek için çok sayıda deney sonucuna ihtiyaç duyulmaktadır. Dikdörtgen kanatçıklı ısı alıcı kullanılarak yapılan bu deneysel çalışmada, nozul-ısı alıcı mesafesinin nozul çapına oranı (h/d), kanat yüksekliği, kanat genişliği, kanatlar arası x doğrultusundaki mesafe, kanatlar arası y doğrultusundaki mesafe, dilimler arası x doğrultusundaki mesafe, dilimler arası y doğrultusundaki mesafe, sıvı debisi, hava debisi ve zamanın ısı ve akım karakterist",
+   "outlet": "Ataturk University - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7239615406",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S15"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kurumların Örtülü Gücü İnsan Sermayesi: Türk Spor Yönetimi Üzerine Bir Değerlendirme",
+   "text": "Modern çağda insan, diğer üretim ögeleri gibi atomize edilerek makineleştirilmek istenmekte ve bu sayede nitel varlığı niceliksel olarak beşere indirgenmeye çalışılmaktadır. Dolayısıyla kültürel olarak kökü kendine ait olmayan yeni devşirme kavramlar insanı öz değerlerine yabancılaştırmakta ve kişilerde anlam karmaşasına neden olmaktadır. Bu husus sosyal bir disiplin olan yönetim bilimine de sirayet ederek kavramsal bir sorun haline gelmektedir. Belli bir amacı gerçekleştirebilmek için insanların sistemli bir şekilde sevk ve idare edilebilmesi olarak tanımlanan yönetim kavramı, farklı tarihsel dönemlerde çeşitli düşünce ekolleri tarafından irdelenmiştir. Bu kavramın tarihsel izi sürüldüğünde geçmişinin insanlık tarihi kadar eski olduğu bilinmesine rağmen bilimsel bir disiplin olarak kabul edilmesi 20. yüzyılın başlarına denk gelmektedir. Yönetim, Frederick Winslow Taylor’un çabalarıyla s",
+   "outlet": "Sportive",
+   "date": "2024",
+   "url": "https://doi.org/10.53025/sportive.1535739",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S16"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "KARMAŞIK MI, POLİTİK Mİ?: SOSYAL POLİTİKA ALANINDA KARMAŞIK SORUNLAR YAKLAŞIMINA BİR ELEŞTİRİ",
+   "text": "Küreselleşme altındaulusal politika yapımı süreçlerinin küresel aktörlerden ve süreçlerdenetkilenmesi kaçınılmazdır. Buna ek olarak, tüm insanlığı ilgilendiren iklimdeğişikliği gibi çevre sorunlarının farklı ölçeklerde birbiriyle örtüşen çözümarayışlarına neden olduğu da bilinmektedir. Farklı paydaşları etkileyen,belirsizlikle karakterize, çözümü kolay ve açık olmayan toplumsal sorunlar,literatürde giderek yaygınlaşan bir biçimde, Rittel ve Webber (1973)’inkavramsallaştırmasına referansla “karmaşık sorunlar” (wicked problems) olarakadlandırılmaktadır. Özellikle politika yapımı alanında kimi sorunların busınıflandırmaya dahil edilerek, çözümlerinin de bu karmaşıklığa denk gelecekbiçimde çok boyutlu olması gerektiği vurgulanmaktadır. Bu çalışma, sosyalpolitika alanına odaklanarak karmaşık sorunlar kavramsallaştırmasının vekullanıldığı farklı anlamlarının yol açtığı teorik açmazlara dikkat ",
+   "outlet": "AYBU AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7132095083",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S17"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "The Impact of Next-Generation Management Techniques and Internal Communication on Unionization: The Conflict Between Corporate Belonging and Class Consciousness",
+   "text": "Neoliberal yeniden yapılanma süreçlerinin ivmelendirdiği Post-Fordist üretim rejimine içkin esnek birikim modelleriyle birlikte, bir zamanlar yalnızca tek yönlü bir bilgi aktarım aracı olarak görülen kurum içi iletişim; günümüzde kurum kültürünün hegemonik inşasında ve çalışan rızasının sistematik imalatında merkezi bir ideolojik aygıta dönüşmüştür. Bu çalışma; özellikle “biz bir aileyiz” metaforu ve hâkim “örgütsel özdeşleşme” söylemi etrafında kurgulanan yeni nesil insan kaynakları ve yönetim tekniklerinin; işçilerin sınıf bilinci, geleneksel sendikal aidiyet duygusu ve kolektif direniş potansiyeli üzerindeki dönüştürücü ve pasifleştirici etkisini eleştirel bir sosyolojik yaklaşımla incelemektedir. Kapsamlı bir literatür taramasına ve derinlemesine bir teorik analize dayanan bu araştırma, kurumsal düzeyde manipüle edilmiş örgütsel aidiyet ile asimetrik psikolojik sözleşme kurgularının ",
+   "outlet": "DergiPark",
+   "date": "2026",
+   "url": "https://openalex.org/W7169641399",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S18"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Investigation of heat and mass transfer in new type spray dryer",
+   "text": "Kurutma, ürünün içeriğinde bulunan nemi uzaklaştırma işlemidir. Gıdaların kalitesini bozmadan raf ömrünü uzatmak için kullanılan en eski ve ucuz yöntemlerden birisidir. Kurutulmuş ürünün ağırlığı azaldığından dolayı, taşınabilme ve paketleme kolaylığı sağlamaktadır. Kurutma işlemi gıda, kimya, ilaç ve tarım gibi sektörlerde yaygın olarak kullanılmaktadır. Kurutma işlemi için mikrodalga, vakum, dondurarak, hibrit ve püskürtmeli kurutma gibi birçok kurutma yöntemi kullanılmaktadır. Gıda sanayisinde toz ürün elde etmek için en yaygın kullanılan yöntemlerden biri püskürterek kurutmadır. Püskürtmeli kurutma yöntemi daha çok ısıya duyarlı malzemelerin kurutulması için kullanılmaktadır. Püskürterek kurutma işleminde ürün, sıcak hava bulunan kurutma bölmesine atomizer aracılığıyla parçalanarak püskürtülmektedir. Böylelikle, atomizerden püskürtülen ürün geniş bir yüzey kazanmış olur. Bu işlemde, ",
+   "outlet": "DSpace - FIRAT (Fırat University)",
+   "date": "2019",
+   "url": "https://openalex.org/W7217069599",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S19"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Spray Drift from a Conventional Axial Fan Airblast Sprayer in a Modern Orchard Work Environment",
+   "text": "Pesticide spray drift represents an important cause of crop damage and farmworker illness, especially among orchard workers. We drew upon exposure characteristics from known human illness cases to design a series of six spray trials that measured drift from a conventional axial fan airblast sprayer operating in a modern orchard work environment. Polyester line drift samples (n = 270; 45 per trial) were suspended on 15 vertical masts downwind of foliar applications of zinc, molybdenum, and copper micronutrient tracers. Samples were analyzed using inductively coupled plasma mass spectrometry and resulting masses were normalized by sprayer tank mix concentration to create tracer-based drift volume levels. Mixed-effects modeling described these levels in the context of spatial variability and buffers designed to protect workers from drift exposure. Field-based measurements showed evidence of",
+   "outlet": "Annals of Work Exposures and Health",
+   "date": "2018",
+   "url": "https://doi.org/10.1093/annweh/wxy082",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S20"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Spray Drift from Three Airblast Sprayer Technologies in a Modern Orchard Work Environment",
+   "text": "Pesticide spray drift represents an important exposure pathway that may cause illness among orchard workers. To strike a balance between improving spray coverage and reducing drift, new sprayer technologies are being marketed for use in modern tree canopies to replace conventional axial fan airblast (AFA) sprayers that have been used widely since the 1950s. We designed a series of spray trials that used mixed-effects modeling to compare tracer-based drift volume levels for old and new sprayer technologies in an orchard work environment. Building on a smaller study of 6 trials (168 tree rows) that collected polyester line drift samples (n = 270 measurements) suspended on 15 vertical masts downwind of an AFA sprayer application, this study included 9 additional comparison trials (252 tree rows; n = 405 measurements) for 2 airblast tower sprayers: the directed air tower (DAT) and the multi-",
+   "outlet": "Annals of Work Exposures and Health",
+   "date": "2019",
+   "url": "https://doi.org/10.1093/annweh/wxz080",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S21"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Downwind Spray Drift Assessment for Airblast Sprayer Applications in a Modern Apple Orchard System",
+   "text": "Highlights Airblast sprayer drift potential was evaluated up to 183 m (600 ft) downwind from an orchard edge. A central leader apple orchard was sprayed at dormant and full canopy stage. Higher drift at full canopy stage was likely due to higher wind speeds and lower humidity. String and artificial foliage samplers had higher collection efficiencies than Mylar cards. Abstract. Risk assessment of orchard pesticide spraying is currently based on spray drift estimation using a worst-case scenario (dormant stage). However, most spray applications are conducted during non-dormant canopy growth stages. Such overestimation leads to restrictive operational regulations in pest management activities. Therefore, field data were generated and studied for a mechanistic model that will predict spray drift from airblast spray applications in tree fruit orchards. Spray trials were conducted at dormant a",
+   "outlet": "Transactions of the ASABE",
+   "date": "2021",
+   "url": "https://doi.org/10.13031/trans.14324",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S22"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Real-Time Monitoring of Spray Drift from Three Different Orchard Sprayers",
+   "text": "",
+   "outlet": "Chemosphere",
+   "date": "2019",
+   "url": "https://doi.org/10.1016/j.chemosphere.2019.01.092",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S23"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Comparison of spray drift between spraying drone and conventional airblast sprayer in vineyards",
+   "text": "Spraying Unmanned Aerial Vehicles (UAVs) are autonomous airborne platforms that primarily operate on predetermined flight plans and spraying missions. Although spraying UAVs are increasingly used for plant protection in vineyards, limited experimental evidence exists on how operational parameters influence spray drift under real field conditions, especially in European vineyards. This study quantified ground-level drift from a UAV sprayer in a commercial vineyard, evaluating two flight altitudes (2.0 m and 2.5 m AGL), two flight speeds (1.0 and 1.5 m/s), and three application strategies (inter-row with and without a buffer line, and over-row with a buffer line). An additional set of replicates using a conventional air-assisted sprayer was included as a reference for current vineyard practice. Spray drift was measured at multiple downwind distances using filter paper collectors and analys",
+   "outlet": "Smart Agricultural Technology",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/j.atech.2025.101741",
+   "countries": [
+    "GR"
+   ],
+   "via": "OpenAlex",
+   "id": "S24"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Drift Measurements for the Dominiak Streamliner orchard sprayer 2022",
+   "text": "De geschatte driftreductie op 4.5 tot 5.5 m van de Dominiak Streamliner boomgaardspuit is 99.2 % ten opzichte van een referentie boomgaardspuit. De metingen zijn uitgevoerd in 2022 bij bespuitingen van een appelboomgaard in het volblad stadium (BBCH 75-91). De drift van de Dominiak Streamliner boomgaardspuit is gemeten in combinatie met Teejet AI 80-02 VS spuitdoppen bij 2 bar, 270 RPM PTO, versnellingsbak van de ventilator in stand 1, de buitenste bomenrij eenzijdig bespoten (alleen naar binnenkant perceel) en met de buitenste 6 spuitgangen de luchtondersteuning volgens een vast randrijprotocol. De geschatte driftreductie van de Dominiak Streamliner boomgaardspuit in vergelijking met een referentiespuit is gelijk aan 99,2% op de evaluatiestrook op 4,5-5,5 m van de buitenste bomenrij. Het 95%-betrouwbaarheidsinterval ligt daarbij tussen 98,9% en 99,4%.",
+   "outlet": "",
+   "date": "2023",
+   "url": "https://doi.org/10.18174/582989",
+   "countries": [
+    "NL"
+   ],
+   "via": "OpenAlex",
+   "id": "S25"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Modelling Airborne Pesticide Spray Drift for Orchard Sprayers",
+   "text": "",
+   "outlet": "Wageningen University & Research Publications",
+   "date": "2026",
+   "url": "https://openalex.org/W7236879277",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S26"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development and validation of a 3D CFD model of drift and its application to air-assisted orchard sprayers",
+   "text": "",
+   "outlet": "Biosystems Engineering",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.biosystemseng.2016.10.010",
+   "countries": [
+    "BE"
+   ],
+   "via": "OpenAlex",
+   "id": "S27"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "CFD Modeling of Pesticide Flow and Drift from an Orchard Sprayer",
+   "text": "",
+   "outlet": "Journal of The Korean Society of Agricultural Engineers",
+   "date": "2018",
+   "url": "https://openalex.org/W3085946716",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S28"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Drift Measurements of two Mitterer Orchard sprayers 2021-2022",
+   "text": "De geschatte driftreductie op 4.5 tot 5.5 m van de Mitterer VV en VR boomgaardspuiten is 98,2 respectievelijk 99,1 % ten opzichte van een referentie boomgaardspuit. De metingen zijn uitgevoerd in 2021 en 2022 bij bespuitingen van een appelboomgaard in het volblad stadium (BBCH 75-91). De drift van de Mitterer VV boomgaardspuit is gemeten in combinatie met Lechler ID 90 01 C spuitdoppen bij 5 bar, 300 RPM PTO, versnellingsbak van de ventilator in langzame (schildpad) stand, de buitenste bomenrij eenzijdig bespoten (alleen naar binnenkant perceel) en met de buitenste 4 spuitgangen de luchtondersteuning volgens een vast randrijprotocol. De geschatte driftreductie van de Mitterer VV boomgaardspuit in vergelijking met een referentiespuit is gelijk aan 98,2% op de evaluatiestrook op 4,5-5,5 m van de buitenste bomenrij. Het 95%-betrouwbaarheidsinterval ligt daarbij tussen 97,8% en 98,6%. De dri",
+   "outlet": "",
+   "date": "2022",
+   "url": "https://doi.org/10.18174/579506",
+   "countries": [
+    "NL"
+   ],
+   "via": "OpenAlex",
+   "id": "S29"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Toward a new method to classify the airblast sprayers according to their potential drift reduction: comparison of direct and new indirect measurement methods",
+   "text": "BACKGROUND: Drift is one of the most important issues to consider for realising sustainable pesticide sprays. This study proposes an alternative indirect methodology for comparative measurements of drift reduction potential (DRP) generated by airblast sprayers, aimed at overcoming the practical inconveniences and drawbacks of standardized ISO 22866:2005. A test bench in the absence of target crop and wind was employed to measure drift potential values (DPVs). A variation to the proposed method that introduced a crop between sprayer and test bench device was considered to study the canopy effect (absence/presence) and to validate the method. In parallel, direct spray drift measurements (ISO 22866) were performed to obtain the drift value (DV). A representative vineyard airblast sprayer was evaluated in four configurations (a combination of two fan airflow rates and two nozzle types). The ",
+   "outlet": "Pest Management Science",
+   "date": "2019",
+   "url": "https://doi.org/10.1002/ps.5354",
+   "countries": [
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S30"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Spray Deposition and Losses to Soil from a Remotely Piloted Aircraft and Airblast Sprayer on Coffee",
+   "text": "Remotely piloted aircraft (RPAs) have been increasingly used for crop protection in coffee plantations. However, the applications can result in low spray deposition on leaves and higher product losses between rows compared to ground airblast sprayers. This study aimed to evaluate the spray deposition on the coffee canopy and potential losses to the soil during application with an RPA and an airblast sprayer at varying spray volumes. The experiment comprised four spray treatments: RPA at 10 L ha−1 and 20 L ha−1, and airblast sprayer at 200 L ha−1 and 300 L ha−1. Leaf deposition was quantified by measuring a tracer on leaves from the lower and upper parts of the coffee canopy using spectrophotometry. Spray losses to the soil were measured by analyzing tracer residues on Petri dishes positioned within the inter-rows and beneath the coffee canopy. Statistical process control was used to anal",
+   "outlet": "AgriEngineering",
+   "date": "2024",
+   "url": "https://doi.org/10.3390/agriengineering6030139",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S31"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Real-time particle monitoring of pesticide drift from an axial fan airblast orchard sprayer",
+   "text": "",
+   "outlet": "Journal of Exposure Science & Environmental Epidemiology",
+   "date": "2018",
+   "url": "https://doi.org/10.1038/s41370-018-0090-5",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S32"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Precision airflow optimization in air-assisted orchard sprayers to reduce drift and improve coverage",
+   "text": "The effectiveness of air-assisted orchard spraying depends on matching airflow to canopy structure, since improper airflow reduces coverage and increases spray drift. However, the optimal airflow conditions that balance coverage and drift remain unclear. A hydraulically driven axial-fan orchard sprayer capable of continuously adjusting airflow was developed, and different airflow levels were generated by regulating fan speed through a proportional valve operated at different voltage levels. Air velocities generated at different voltage levels were first quantified under laboratory conditions and subsequently validated in a pecan orchard by measuring canopy-exit air velocity under airflow-only conditions. Finally, spray applications were performed at a constant application volume while varying air velocity, and coverage and drift (ground and airborne) were evaluated using water-sensitive ",
+   "outlet": "International journal of agricultural and biological engineering",
+   "date": "2026",
+   "url": "https://doi.org/10.25165/j.ijabe.20261904.10629",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S33"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Real-Time Particle Monitoring of Pesticide Drift from Two Different Orchard Sprayers",
+   "text": "University of Washington Abstract Real-Time Particle Monitoring of Pesticide Drift from Two Different Orchard Sprayers Magali N. Blanco Chair of Supervisory Committee: Professor Richard A. Fenske Department of Environmental & Occupational Health Sciences Pesticide drift from agricultural spraying is a significant public health concern, affecting workers and surrounding communities. In Washington State, a majority of pesticide-related illnesses and application-related complaints involve drift. This study employed real-time particle monitors to characterize off-target spray drift during a series of orchard spray trials. The study was nested within a larger study that used micronutrients as tracers, and both active and passive sampling methods. Sections of an orchard block were randomly sprayed by alternating two orchard spray technologies – axial fan airblast (AFA) and multi-head fan tower",
+   "outlet": "ResearchWorks at the University of Washington (University of Washington)",
+   "date": "2017",
+   "url": "https://openalex.org/W2767940884",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S34"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Analysis of Advanced Airblast Sprayer Systems for Tree Crop Production",
+   "text": "Airblast sprayers are the main types of sprayers used for pesticide application in the production of various tree crops in California including almond, pistachios, walnut, and citrus. Achieving high on-target deposition/coverage with minimal losses are critical for effective and economical pest control. However, significant material loss (drift and ground fallout) can result from tree canopy profile and size variability increasing production cost and minimizing profit. Efforts to improve spray application through sensor technology and automation have led to commercialization of some breakthrough technologies such as automatic rate controller for maintaining a desired application rate and canopy sensing with automatic nozzle on/off control. Yet, adoption rate of such technologies among growers remain low, one reason being the lack of understanding of their true value from a holistic viewp",
+   "outlet": "ASABE Annual International Meeting",
+   "date": "2019",
+   "url": "https://doi.org/10.13031/aim.201900985",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S35"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "First Experiences in Data Handling to Characterise Air Distribution from Airblast Sprayers",
+   "text": "",
+   "outlet": "Lecture notes in civil engineering",
+   "date": "2025",
+   "url": "https://doi.org/10.1007/978-3-031-84212-2_86",
+   "countries": [
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S36"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of Potential Spray Drift Generated by Different Types of Airblast Sprayers Using an “ad hoc” Test Bench Device",
+   "text": "",
+   "outlet": "Lecture notes in civil engineering",
+   "date": "2020",
+   "url": "https://doi.org/10.1007/978-3-030-39299-4_48",
+   "countries": [
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S37"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A Review of Intelligent Orchard Sprayer Technologies: Perception, Control, and System Integration",
+   "text": "With the ongoing advancement of global agricultural modernization, intelligent technologies have gained significant attention in agricultural production—particularly in the field of intelligent orchard sprayers, where notable progress has been achieved. Intelligent orchard sprayers, equipped with precise sensing and control systems, enable targeted spraying. This enhances the efficiency of crop health management, reduces pesticide usage, minimizes environmental pollution, and supports the development of precision agriculture. This review focuses on three core modules of intelligent sprayer technology: perception and intelligent control, spray deposition and drift control, and autonomous navigation with system integration. By addressing key areas such as sensor technologies, object detection algorithms, and real-time control strategies, this review explores current challenges and future d",
+   "outlet": "Horticulturae",
+   "date": "2025",
+   "url": "https://doi.org/10.3390/horticulturae11060668",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S38"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and experiment of variable rate orchard sprayer based on laser scanning sensor",
+   "text": "During different growth periods, canopy size and density in orchards are variable, which need application conditions (flow rate and air flow) to be adjusted to match the canopy’s characteristics. In order to improve orchard sprayer’s automatic operating performance, an automatic variable-rate orchard sprayer (VARS) fixed with 40 electromagnetic valves and 8 brushless fans was developed based on the canopy’s spatial dimensions. Each solenoid valve and brushless motor can be individually adjusted in real-time through pulse width modulation (PWM) signals emitted by a control system to adjust each nozzle’s spout and fan rotation speed. A high-precision laser scanning sensor (light detecting and ranging, LIDAR) was adopted as the detector to measure the canopy volume using the variable rate algorithm principle. Field experiments were conducted in an apple orchard, and conventional air blast s",
+   "outlet": "International journal of agricultural and biological engineering",
+   "date": "2018",
+   "url": "https://doi.org/10.25165/j.ijabe.20181101.3183",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S39"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Variable air assistance system for orchard sprayers; concept, design and preliminary testing",
+   "text": "",
+   "outlet": "Biosystems Engineering",
+   "date": "2017",
+   "url": "https://doi.org/10.1016/j.biosystemseng.2017.09.004",
+   "countries": [
+    "PL"
+   ],
+   "via": "OpenAlex",
+   "id": "S40"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Adjusting Air-Assistance and Nozzle Style for Optimized Airblast Sprayer Use in Eastern Washington Vineyards",
+   "text": "Summary Goals: There are many ways to optimize an airblast sprayer for use in vineyards. Three techniques growers use include: 1) changing nozzle type, 2) reconfiguring or adjusting the nozzles, and 3) adjusting the air-assistance to the droplets during an application. This study evaluated the effects of nozzle type and air-assistance use in airblast sprayers on canopy spray deposition and drift in a Washington wine grape vineyard that is trained to a modified vertical shoot positioning system. Key Findings: The one-piece nozzle with air assistance showed consistently high total collected canopy deposition regardless of time of season (early or mid-season). However, drift was reduced when air-assistance was not used. The air induction nozzle had the greatest total collected canopy deposition when using air-assistance during the early season, but had the greatest deposition mid-season wit",
+   "outlet": "Catalyst Discovery into Practice",
+   "date": "2021",
+   "url": "https://doi.org/10.5344/catalyst.2021.21001",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S41"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Environmental Evaluation of Vineyard Airblast Sprayers Through a Comprehensive Spray Mass-Balance Approach",
+   "text": "",
+   "outlet": "Lecture notes in civil engineering",
+   "date": "2022",
+   "url": "https://doi.org/10.1007/978-3-030-98092-4_39",
+   "countries": [
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S42"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Performance Analysis and Testing of a Multi-Duct Orchard Sprayer",
+   "text": "A multi-duct orchard sprayer is designed in this paper to address the problem of low droplet coverage during plant protection in walnut orchards in South Xinjiang, China. This spray comprises a base frame, a pesticide tank, an air delivery system, a copying base frame and a drive system. Effects of the sprayer structure on the flow field were simulated using computational fluid dynamics. Operation parameters were optimised using the response surface analysis and validated using a field test. The results demonstrated that five jet tubes in the simulation design could fulfil the design requirements of GB/T 32250.3-2022. The upper, middle and lower droplet coverages were 74.92%, 90.01% and 69.9%, respectively, when the sprayer’s advancing speed, the angle of jet tubes and the nozzle diameter were 0.53 m/s, 70.27° and 0.81 mm, respectively. The machine can effectively enhance the spraying ef",
+   "outlet": "Agronomy",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/agronomy13071815",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S43"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Site-specific orchard sprayer equipped with machine vision for chemical usage management",
+   "text": "",
+   "outlet": "Computers and Electronics in Agriculture",
+   "date": "2019",
+   "url": "https://doi.org/10.1016/j.compag.2019.04.040",
+   "countries": [
+    "IR",
+    "NZ"
+   ],
+   "via": "OpenAlex",
+   "id": "S44"
+  }
+ ],
+ "needs": [
+  {
+   "type": "inadequate",
+   "driver": "precision_data",
+   "crops": [
+    "elma",
+    "badem",
+    "antep fıstığı",
+    "ceviz",
+    "narenciye"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S35",
+    "S38",
+    "S39",
+    "S44"
+   ],
+   "tr": {
+    "title": "Sabit debili atomizörlerin değişen kanopi hacim ve yoğunluğuna uyum sağlayamaması",
+    "statement": "Geleneksel bahçe ilaçlama makineleri sabit debi ve sabit hava akışı ile uygulama yaptığından, bahçe içindeki ağaç boyu, kanopi hacmi ve yaprak yoğunluğu değişimlerine yanıt verememekte, boşluklarda aşırı kimyasal israfına yol açmaktadır.",
+    "shortfall": "Sabit sistemli pülverizatörler kanopi hacmini veya varlığını anlık olarak algılayamadığı için açık alanlara da ilaç püskürtmeye devam etmekte ve girdi maliyetlerini artırmaktadır.",
+    "better_versions": "LIDAR tarama sensörlü, 40 selonoid valf ve 8 fırçasız fan ile anlık değişken debili/havalı atomizörler (VARS, S39); makine görülü (site-specific) ilaçlama sistemleri (S44) ve akıllı kanopi algılamalı otomatik nozul açma/kapama sistemleri (S35, S38).",
+    "why_not_adopted": "Sistem maliyetleri ve yetiştiricilerin bu teknolojilerin bütünsel bazda ekonomik katkısını/değerini tam olarak kavrayamaması nedeniyle ticari benimsenme oranı düşüktür (S35).",
+    "requirement": "İlaçlama makineleri, LIDAR veya kamera tabanlı sensörlerle kanopi hacim ve yoğunluğunu gerçek zamanlı ölçerek hava debisi ile sıvı püskürtme miktarını bağımsız nozullar üzerinden değişken oranlı (VARS) ayarlayabilmelidir."
+   },
+   "en": {
+    "title": "Inability of fixed-rate airblast sprayers to adapt to varying canopy volume and density",
+    "statement": "Conventional orchard sprayers apply pesticides at fixed application and airflow rates, failing to adapt to variations in tree height, canopy volume, and leaf density across the orchard, leading to chemical waste in canopy gaps.",
+    "shortfall": "Fixed-rate sprayers cannot sense canopy presence or spatial volume in real time, continuing to spray in open row gaps and sparse foliage zones.",
+    "better_versions": "Automatic variable-rate orchard sprayers (VARS) using LIDAR sensors, 40 solenoid valves, and 8 brushless fans (S39); machine vision site-specific sprayers (S44); and smart targeted sprayers with automatic nozzle on/off control (S35, S38).",
+    "why_not_adopted": "Grower adoption remains low due to a lack of understanding of their true economic value from a holistic perspective (S35).",
+    "requirement": "Sprayers must integrate real-time canopy perception (such as LIDAR or vision sensors) to continuously adjust liquid flow rate and fan speed individually across multiple nozzles based on spatial canopy density."
+   },
+   "strength": "medium",
+   "id": "m16-N1"
+  },
+  {
+   "type": "inadequate",
+   "driver": "environment",
+   "crops": [
+    "bağ",
+    "elma"
+   ],
+   "region": [
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S33",
+    "S40",
+    "S41"
+   ],
+   "tr": {
+    "title": "Sabit fan devri ve hava desteği nedeniyle mevsimsel yaprak gelişimine ve rüzgara uyumsuzluk",
+    "statement": "Bahçe ilaçlama makinelerinde hava desteğinin (fan hızı/debisi) kanopi gelişim evresine (erken sezon / tam yaprak) ve hava koşullarına göre hassas bir şekilde ayarlanamaması, kaplamayı bozmakta veya rüzgarla sürüklenmeyi artırmaktadır.",
+    "shortfall": "Sabit fanlı sistemlerde hava akışı fenolojik evreye göre ayarlanamadığından, erken sezonda yaprak azken aşırı hava akışı ilacı hedeften uzaklaştırmakta, tam yaprak evresinde ise yetersiz kalabilmektedir.",
+    "better_versions": "Orantılı valf (proportional valve) ile fan devri ve hava hızı sürekli ayarlanabilen hidrolik tahrikli eksenel fanlı pülverizatörler (S33); değişken hava destek sistemleri (S40); erken sezonda hava desteğini kapatma veya hava enjeksiyonlu nozula geçme kombinasyonları (S41).",
+    "why_not_adopted": "",
+    "requirement": "İlaçlama makinesi, kanopi çıkış hava hızını ve fan devrini orantılı valfler veya kademesiz kontrol mekanizmalarıyla mevsimsel fenolojiye ve rüzgâra göre sürekli modüle edebilen değişken hava destek (variable air assistance) sistemine sahip olmalıdır."
+   },
+   "en": {
+    "title": "Mismatched fan speed and fixed air assistance relative to seasonal canopy growth and wind conditions",
+    "statement": "The inability to dynamically adjust air assistance (fan speed and velocity) on orchard sprayers according to canopy growth stages (early vs. full canopy) damages coverage efficiency and elevates spray drift.",
+    "shortfall": "Fixed fan speed sprayers apply excess airflow during early season when foliage density is low, driving droplets off-target, while struggling to adapt to changing wind conditions.",
+    "better_versions": "Hydraulically driven axial-fan sprayers with proportional valves for continuous fan speed and air velocity regulation (S33); variable air-assistance systems (S40); early-season air-assistance shutoff or air-induction nozzle combinations (S41).",
+    "why_not_adopted": "",
+    "requirement": "Sprayers must feature continuously variable air assistance control (such as proportional valve fan speed regulation) allowing real-time adjustment of air velocity to match seasonal canopy growth and atmospheric conditions."
+   },
+   "strength": "medium",
+   "id": "m16-N2"
+  },
+  {
+   "type": "inadequate",
+   "driver": "crop_quality",
+   "crops": [
+    "ceviz",
+    "kahve"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S31",
+    "S43"
+   ],
+   "tr": {
+    "title": "Yüksek ve yoğun kanopili ürünlerde (ceviz, kahve) yetersiz ve dengesiz damlacık kaplaması",
+    "statement": "Yüksek ağaçlı ceviz veya yoğun yapılı kahve gibi ürünlerde geleneksel eksenel fanlı atomizörler kanopinin üst bölümlerine yeterli damlacık nüfuz ettirememekte, insansız hava araçları (İHA/RPA) ise yaprak kaplamasını düşürüp sıralar arası toprağa ilaç sızdırmaktadır.",
+    "shortfall": "Geleneksel pülverizatörler yüksek/yoğun ağaç yapılarında alt, orta ve üst kanopi katmanlarında homojen damlacık kaplaması (üst katmanlarda düşüş) sağlayamamaktadır.",
+    "better_versions": "Yönü ayarlanabilir 5 püskürtme borulu çok kanallı (multi-duct) ceviz atomizörü (S43); yer tipi hava destekli pülverizatörler (İHA'ya kıyasla kahvede daha iyi kanopi kaplaması sağlar, S31).",
+    "why_not_adopted": "",
+    "requirement": "İlaçlama makinesi, yüksek ve yoğun kanopili ürünlerde ağacın üst, orta ve alt kısımlarında en az %69,9 - %90,01 arasında dengeli damlacık kaplaması sağlayacak ayarlanabilir çok kanallı (multi-duct) hava/püskürtme yapısına sahip olmalıdır."
+   },
+   "en": {
+    "title": "Inadequate and uneven droplet coverage in tall and dense canopies (walnut, coffee)",
+    "statement": "In tall crops like walnuts or dense crops like coffee, standard axial fan sprayers struggle to penetrate upper canopy layers effectively, while drone sprayers (RPAs) yield lower leaf deposition and higher inter-row soil losses compared to ground airblast sprayers.",
+    "shortfall": "Standard sprayers fail to achieve uniform droplet coverage across all canopy heights (upper, middle, lower) in dense or tall tree structures.",
+    "better_versions": "Multi-duct orchard sprayers equipped with 5 adjustable jet tubes for high canopy penetration (S43); ground airblast sprayers over drones in coffee applications (S31).",
+    "why_not_adopted": "",
+    "requirement": "Sprayers must utilize adjustable multi-duct jet air delivery structures capable of maintaining uniform droplet coverage (ranging between 69.9% and 90.01%) across lower, middle, and upper canopy zones in tall tree crops."
+   },
+   "strength": "medium",
+   "id": "m16-N3"
+  }
+ ],
+ "rejected": [
+  {
+   "type": "inadequate",
+   "driver": "safety",
+   "crops": [
+    "elma",
+    "bağ"
+   ],
+   "region": [
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S20",
+    "S21",
+    "S25",
+    "S29",
+    "S34",
+    "S35"
+   ],
+   "tr": {
+    "title": "Geleneksel eksenel fanlı atomizörlerde hedef dışı sürüklenme (drift) ve çevre/çalışan maruziyeti",
+    "statement": "1950'lerden bu yana kullanılan geleneksel eksenel fanlı hava destekli bahçe ilaçlama makineleri, meyve bahçelerinde yüksek miktarda hedef dışı sürüklenmeye (drift) ve toprak kayıplarına yol açarak tarım işçilerinde zehirlenme riskine ve çevresel kirliliğe neden olmaktadır.",
+    "shortfall": "Mevcut eksenel fanlı makineler, hava akışını ağaç kanopisine göre yönlendiremediği için sık sık ilaç sürüklenmesine yol açmakta ve modern bahçe yapılarında hedef dışı alanlara yüksek oranda kimyasal yaymaktadır.",
+    "better_versions": "Yönlendirilmiş hava kuleli (DAT) ve çok kafalı fanlı kule tipi atomizörler (S21, S34); hava enjeksiyonlu / drift azaltıcı nozullar ve kenar sıra protokolleri ile %98,2 - %99,2 arası drift azaltımı sağlayan Mitterer VV/VR ve Dominiak Streamliner tarzı özel bahçe pülverizatörleri (S25, S29).",
+    "why_not_adopted": "Üreticilerin akıllı ve kule tipi teknolojilerin bütünsel değerini ve yatırım getirisini yeterince anlayamaması nedeniyle yaygınlaşma oranı düşük kalmaktadır (S35).",
+    "requirement": "İlaçlama makinesi, hedef dışı sürüklenmeyi en az %98-%99 oranında azaltacak şekilde yönlendirilebilir hava akışı, kule tipi hava dağıtımı veya drift önleyici nozul/sistem kombinasyonlarını içermelidir."
+   },
+   "en": {
+    "title": "Off-target spray drift and worker exposure from conventional axial fan airblast sprayers",
+    "statement": "Conventional axial fan airblast sprayers used since the 1950s cause significant off-target spray drift and soil losses, creating health risks for farmworkers and environmental contamination in modern orchards.",
+    "shortfall": "Existing axial fan sprayers fail to directionalize airflow according to orchard canopy architecture, resulting in high off-target drift and chemical loss beyond the intended tree canopy.",
+    "better_versions": "Directed air tower (DAT) and multi-head fan tower sprayers (S21, S34); specialized orchard sprayers like Mitterer VV/VR and Dominiak Streamliner utilizing air-induction drift-reduction nozzles and border row protocols to achieve 98.2% to 99.2% drift reduction (S25, S29).",
+    "why_not_adopted": "Grower adoption remains low due to a lack of understanding of the holistic value and economic return on investment of these technologies (S35).",
+    "requirement": "Sprayers must incorporate directed airflow, tower-style distribution, or drift-reduction nozzle configurations capable of reducing off-target drift by over 98-99%."
+   },
+   "issues": [
+    {
+     "kind": "unsourced_number",
+     "detail": [
+      "98",
+      "99"
+     ]
+    }
+   ]
+  }
+ ],
+ "born_for": {
+  "tr": "Ağaç meyveciliğinde ağaç kanopisine ilaç püskürtme kaplamasını ve nüfuzunu artırmak (1950'lerden itibaren yaygınlaşan eksenel fanlı hava destekli ilaçlama makineleri).",
+  "en": "Improving spray coverage and canopy penetration in tree fruit orchards (conventional axial fan airblast sprayers widely used since the 1950s)."
+ },
+ "not_found": {
+  "tr": "Türkiye ve İspanya'ya özel arazi meyli/küçük parsel kısıtları, yakıt tüketim rakamları ve yerel mevzuat sınırlarına dair veriler kaynaklarda yer almamaktadır.",
+  "en": "Data regarding specific terrain slope/small parcel constraints, fuel consumption figures, and local regulatory limits in Turkey and Spain are not present in the sources."
+ },
+ "counts": {
+  "news": 2,
+  "paper": 42
+ },
+ "model": "gemini-3.5-flash",
+ "status": "ok",
+ "linked": []
+}

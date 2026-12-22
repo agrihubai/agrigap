@@ -1,0 +1,1335 @@
+{
+ "machine": "m30",
+ "group": "transport",
+ "tr": "traktör",
+ "en": "farm tractor",
+ "es": "tractor agrícola",
+ "date": "2026-12-22",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Condenado por causar con un tractor el accidente mortal de un motorista de Cortes en la muga con Navarra",
+   "text": "",
+   "outlet": "Noticias de Navarra",
+   "date": "2026-10-13",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSVdMZVRhdC1Eb3hIQ2hUWUZUb2xJWU50OHg3Umk0eHYwYnlDc1dCVlVkaWQwWFlPbnRTX1hoajJwWk85QlFsWXR0OTYwbDVqUDFWUU9tLWtFZ3JDMHhFU3F6WlpyR2thMUVJcDZGT1pIU1ZKTzJfaTBmQXE0eDdlaEFxckZMRER3aW9paUVJeDRrc1pSN2pvdlAzTWVYN3d1SXl5d002OFpXOGNY0gGyAUFVX3lxTE56Q0hVazlUSkY3aXNfYVFEb2p6UkhzNEVWY2JFbGhzSGhKUXpzSUdKQm9kVGFMWDVhSkgzTDQtWFJjaDR6QlEtaFBqZTRRZGVGU1NoZUw5bU5EWnRDMC0yY0htX3h0SEZrYl93YnhLYWVTdXp4azMxckNDS1V1bExLX2JObTdkSlpnbXB5dDVzZGljaHl0QXEyR3p0Uk1URGNvY3ItX3dPQ0trdHdseXlTN2c?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Accidente entre un camión y un tractor agrícola en Trebujena con un atrapado",
+   "text": "",
+   "outlet": "Diario de Cádiz",
+   "date": "2026-04-18",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNlFwMUotemczR1lsNFZpMjBodEx4aXNWbmdESDBWbmdVaURBdm9OYVNTWU5XZ1Bqb0l5ZmRYX1FjLTUyejVLb0x3NFlubDdIMVJqUWRZZVNuc3Y4czktTVNNel9hblBXa0F0SU5LWkhmTVNKejRRbzlTWXMxZ0x3cFlSTTQ2N0JaYUIzZzJWc3BfMjU2SW9ZWERianpMRjdadTJKTUhHYWJLR0RDR25XaXVfaXp6QdIBuwFBVV95cUxPTWxmU29jNWlhQnRocGFMWVhjTC1Uei1mRFk1Z3RCVDFSODZLc3pyMEdfYWFVSzVuX2tydm0zbE9nNEtsdDhsNW9mNVBqdWpBZVlTWTV3QlNoc0hFMFVKNjE4anVLWGNJYWdhSGJXUnlnMDlhNkFxQTk1NmZkaVFDVjczMFVDMkdDeHRXT3RTWEpDRFlFOUxvMXNrbFZzMzFOVmVudS1HZncwYk5yeWd0RDk4OVFrR082aDRv?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Tres heridos en una colisión entre una furgoneta y un tractor agrícola en Caparroso",
+   "text": "",
+   "outlet": "Diario de Navarra",
+   "date": "2026-10-07",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTWh5NXdPdWhxVjRRSW0tTjJMdDZHOWdZemo5M2ZDa2JtR2tjRTg3ZzFyeUhUTDJVQi1XMzJBclhNZkRxWUN5UjRzc1dBRGR4eFFIYjZuN29HejVvRzBuVHpTOG43RUVRREl1MDlOeDRrdUJrOERad3dYTm9JZWhTTllkS2drSk81dGJ2UmlxMlZ3TlNvTHc4WGE4d2pWa19paERCTXUyQWU3TldobVZwVkZOdzViYzlRWV90UVhqWXBzcGFSZXllVzJubFlNTXN3SzNDYm9oRlRCTWFESTFrVXRVc3JXdw?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Fallece un joven de 25 años en un accidente de tractor en Arjona (Jaén)",
+   "text": "",
+   "outlet": "Cadena SER",
+   "date": "2026-10-28",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS0pCTTdBZEh5Y29rU1BGXzcwdFUxb09UcnRzZnNPOWhxZDh4SXVDOV83TmtKQ1dKalQzX2JaajJHYVZ2WjBKMDRSQUxmV3FKTEQ2ejhvamczSGlSVEUxWDh2bXNBTmVDdkkwb1htZDNpZk01VE5iWnB4UE95Q0Y5cGF2MG1CNlM4ZWczcndiZV9Va1A3VzVLczhFcXFuTlRtZkhfWUp2SkdEa1JJTGRpcTZXaVB6Q2Iyb3VZT3NuVXFucFHSAdcBQVVfeXFMUHhIU09PdWFVZkpDQ0hUaU9Zd1hES3pld0xlZmtLUm9LeUdaN0tiSlg2bEQyb3ZWZjVtV25nTF9wZjM3X0lVa05hd3FELTk2WS1IUXhIcmktMmJIeXVoM2luWGVhNi1uWlJULS01LUM3SDVnSVBOMURyWkJjU29MUG8wSmRXVWhpZXloWHZOdGNIYnRkVFQ0N2xuV3ZRMlV2U3JkamdSSG5kcnZibTRFZ25RVFdTR0lWRDI3b2VQZEt0cm92U29sblhHR3NFYzUydnBQWDdjbVE?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Herido leve un ciclista al chocar contra los aperos de un tractor en la A-221, cerca de Maella",
+   "text": "",
+   "outlet": "La Comarca",
+   "date": "2026-11-04",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPazRSdnpsSEhTYTVTclZiLXMwZ1FvN2ZURl9UTEl1U2pfQVY2OHNBVGVVVTA0cUgzeDg5aFZncVdRMEJpT0JQMzZuOUVhZ0RsY2FLUkJUaHByYUJ4NnFNYkhnZnlra3ZPNWh0MkxWOW1WMmtPUEozb1dpQlVrTFJBdVRmWlBBMXo1ZnBFYXRPbm55VU13ci1HaDhiNHTSAaIBQVVfeXFMTUc4d2pKZjF1UkRXdUlkSUdVSEQ1Rlp4S3l2UGR3UEE5U2t6NG9iR2dMNm4zdGlCY21JN2VsdHNiM3BkclZFTVJ6eVppaFhxXzFiZS1aNnpoQUw5TnBzXzY4OTR0NWw4d1kweThGVXp0OW9taG9OVkt5dTgwLXpRNW50SjVTdnUyN2F0SFBpOElGaXA3U2xIOFdJTW9jNlJ1cnRn?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un fallecido y una herida en un accidente de tráfico entre un tractor y una furgoneta en Binéfar",
+   "text": "",
+   "outlet": "diariodelaltoaragon.es",
+   "date": "2026-10-17",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLVRNQUpWcVE1STF5ZC1KWlppNF85enRHREdVM3NYdTZaaGw5NEttSTRnbGRkMklJRUt3Qjh0MWJndFhBZE1IMnVlYjQ2cjNLMGZLOVRfVUlxTGF5MWpVeHVsY3Z1TkZSbDJndU5GOWV4TEU5OFpYSmE5UzA5YzVibHdVYXhIZTNkQU1ZUk54VldCYmRuMDIwZFVBZTdFUW42cENzSE9jTGs5YTJWNUtGWWhQdF9kc1ZLWmFJMTNWR0x0ejJhYnY5V2hRa200eXZwOVhHdEpSQ0pnc2g4aTRYMUhZUWlBRkUyZmVXZ1ExR2dNQQ?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Imputado por homicidio imprudente el conductor de un tractor por la muerte de un motorista en Membrilla",
+   "text": "",
+   "outlet": "ABC",
+   "date": "2026-06-22",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVlZmU0c2eDg4V3d1ckRpWS1CTjFqMmlUUy0tR1JIZHZoUnV1emZtZ29ZZzl6TENSbGpHYXAxamVoaTNBTEkzZm9jNkVKNEhRVE5pZDFxOHZUSGdfUkQ0R09RdmRJcm5RaXZ1dXUxQ0plemJVYkFPaUIwdW8tbFJDaURUNTE4U3RWVkFaU1NCdHhfcEtaWGJZbkZ1R0NMSlhZYjNTM2VaSXJuT0IyUlFBQkdkMThtcTFsNWZfVDZCUWZJNHZMREdqUHp2dG8?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Investigan al conductor de un tractor agrícola por un delito de homicidio imprudente en Membrilla",
+   "text": "",
+   "outlet": "cmmedia.es",
+   "date": "2026-06-22",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSGtfR2thaDhjR3FrVm5iZG9LYUFoTS1vdXRqUUdFT0ZtT0VYbW1SY0IwUzhxaFFTWEtJQUY1dDQ3ejhjX29nYnhvelVNZ0JPYl9VNGhsdFVlMFF1bE4wNU9za2NWOEFtVXBPVm5SVDdJYkxZLXR2eG1lN3NVZUJkOElhUzM0ZGxDYV9ndmtaZ3hka1dES1p0QlAxbXZNcHEtZkpTZWlfTFJsNy1wT0ZFZ1B6ZTNkMmN6RTNoLUlEaDVjNVFHN21QcjBKNV9JQVdR?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Muere un hombre de 89 años y una mujer de 87 resulta herida grave en un accidente de tráfico en Binéfar",
+   "text": "",
+   "outlet": "Aragón Digital",
+   "date": "2026-10-17",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUHUzWlJwRUV2T215aGhaZUdGNkpPS2tpYXEyX0FEbVNGcE1pR1V4dmR4Z1hoSThnRDNTNW94WGFLMjhCUE5BUjF2UWFWVVduT3dvSFJHTlFEYzl3LVlsTGtqcTlUamlDcXROWHc1R1FZeFFBYncwR1hVYUlqYW5hYTlkd3ljQWFQRnBrRjFJR1ltSjFKbEZGOVR2QUtqZEx6QmpQcXpjRnNDLTVqTjhxNW1aRUpVejhvdGxOTklUUU1QLUQ3SEx5MlhNSEQ1TXdURjdja1gzWkhkbjFDV0t6TVltd092QdIB6wFBVV95cUxQWDZ2TG5URGRkWHd2eEtMOEtoRUJWdnlxeWwwb0xPRjNTaE9YZlh1NkljRzcxUWpLMXdZbi1XUVhLaTVHeDF2dl9RSVJtVHRZTjczc1ZSenJKNFp6Y0VFS1dGZVJQaFNsZFY3a3FHNkJGV2UxWDZoNXRHcXpWemxnUFQ5SG95ZFpLRmcwakZ0aV9PZ1k0aVNQUzA0c28wWnRjMm9Hdm5laHZITzlCZWlUWm5Ec2hiVzVRTkNGRk9NVU85LTdTa1h3OEJQX0M3M2lTelJ0bkZtc1RTRU1MWTNUaVZoZVN1RHBVUGRB?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Tres heridos en un accidente entre una furgoneta y un tractor en la N-121 a su paso por Caparroso",
+   "text": "",
+   "outlet": "Navarra.com",
+   "date": "2026-10-07",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNY0xnWW1md2stS005bVUzUm5WbE1aYU1OWWtfbENyUHg4OE91NmxsMWZ0SEt0X18ycmhMQmJyZ2tsMXVZclAtSkJNMjBZUzNVMUUzamRscV9wekh2UXJnOHJ6SEJSX2ttRTlxTlc0YlIzMXhWYzVVMGdKak5yZjlwZ25YNlN6R0tKdDVrZUJyTWlBcVlqbkJ0a3dBc1ZqVDBIWXhWUnVTR1NiSEJXdk1zMVQ4OVVROTRSNkI4VmVwNE5OTDVQTWRCTkNORWZmdU9iQ2s4MDlwSnJFWmNwakpBV2RhTE1wUzBjYlNwYk0zc2xETmxU0gH6AUFVX3lxTFA3cWlqQVl4ZFJUUUZUREhTeks5cG1OTzFpTEdjaXhsUmI1LXlLMmlEOFhDNGhUVGRhX0xTcmdNSXdtMlk5NkJFeUMxN3BVbzBBLU81aXN4WDY0OE0zekxMQ1ptczRDczE4S3hZY0xyZkFaRXUxVUZtX1ZEU3VtVXNfX1o1ZjB4Zk92QWRCcXN4TmMwYXRPT2diUDNxWm45dFNkQWpSRTdGdFdmZEFxc2FOQWdPZ3V1eElSVllzaFBrdXUzRlh6Sl9ZZzVSaVc2bjI1dEJwenA3TzhLa2tNanJpSlAxMTYwUHJqTDNpbmE5SnBHZ3VhUDJUcFE?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Mu*re hombre tras accidente con tractor agrícola en El Llano. #aguascalientes #noticias #policiaca #patrulla790",
+   "text": "",
+   "outlet": "Facebook",
+   "date": "2026-07-21",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONkF1WWRfY1FkcExxVWk0eHItWHFhVXFrSEowZXdQUUVPUnFMa2NrbGVCM1BQUzVlM3JTdHBFT1ZqSU5fLWhKQlgyeWhwb2ZLZjdTbzRraWRsQkdoWW1RSFdZOTl2RTRhZ1M3ZE05ZnBIMVJqTnRGQXlTSDIxXzNQclVfVk1CSUo2QXBXNkNMTWtmMWNXWXg2WVJKUUhOX0xDc2pBX0dETUxrOXVzaGdQNmEzY3pJS19MSENvb3dUWXVEdElqYURhQVBnLWRyWDNrZ0dlQ19rS1FJYXBxUTFhUnpB?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Tres heridos debido a un choque entre una furgoneta y un tractor agrícola en la N-121, en Caparroso",
+   "text": "",
+   "outlet": "Pamplona Actual",
+   "date": "2026-10-07",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeEozUXVZYWFxQmdVXzV4QkNGVzF1bmJWOEE4RGNLY0R1SzZaZldWR0g0bzFldDRiNEJ3YmE4QUpRamtwNEVkQldhbFI5QzlYZVpQTk5IcTlBcGpzbWtlWVhlVDdiSTB1Sk5DUy1sNjdZeG5kbE12Y3RCQVItYVpLeDViZlhtM08xN1RBSDE1RzdQbFNVcVc2RVVpcjJnTHEyd19ZcnRwYkJXV1dySTRTYjM2blBvaHZJajIxOXpBdWhTUEpDX1IyekdmZjhGMmdmUFJ2X0w5cnRIZw?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Mujer muere tras choque que involucró a un tractor agrícola en Brentwood",
+   "text": "",
+   "outlet": "Telemundo Area de la Bahia",
+   "date": "2026-09-05",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYzVQSWVETVBvekVIbGtYMjNWTHppSld0MGl0SXljV3Y4MmczUUFQeHRBdllmNWczNUF0bUdoQ0d4S2NocTl6VEJlTGtRUEFNNlZWemRtSGVtUi1ieEZRXzIyRUlEdVJ5cW9pOEE4eVBrSWNzSzBCUGFtY0V2R0FHYWdKT0JBQ1hOZldqSk9jdEJNeENqUTZrYmtEeFNGVzZfWWFEX2h30gGuAUFVX3lxTE9xZ2VkT1Vkd3RZTVVST1dPMWduUzFPVkxHOHV3SU5EbVdPalVYZDQ1NmdmWmp1anl3NWY0WHJjVldyZVR4TTZTRHI0NWh0QTJjR2dnbGVrTlFvR0Jtckw1V1ZsaU5YWkdLb19nUXRIV2tibjFaa1BBRlgxVHlPajVLdGxyTlhtLU9XcHAtSy1SQnRuTVVySHdMTElET0N4SDNYWkxXY0lUdERhMWdUUQ?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Atendida una colisión por alcance entre una furgoneta y un tractor agrícola en la N-121 en Caparroso",
+   "text": "",
+   "outlet": "Noticias de Navarra",
+   "date": "2026-10-07",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa2hVVU1tSXdiVmZncjA5d1B3cFJTRkZNOGV1Tmt3ZXYyMGstNDJzOHhwMGFRbUZocHpBZU1URmNyOVkyTVZpbVFrWjc4QWF4UW8tcGJkMjhCaktPVEdWNThaYWRPMnlPc1FNQmxPZGRpXzg4TDFzVWdGc0I5VkdJQ0xCWE1jUWh5M0J4OXV6QkNFYS0wUTFSMjJIakhoNmNVMkVSVFAzYm1VUWtCa0dr0gG0AUFVX3lxTFBFYVlyUE9TVTN1ajQyczlqMEN3cWRvQzVPbnh0c1pKenBIdkRVaWk5MWtycjdTcVEyWkpKdUZ4NXVCWFZTNFNkVTl6c3lqellkdXJDaXg5aVBMbVNWOTctb1NheTEtRm5VWDdmVGk2cFZYbTZ6MTFpaFhaLTFDR2R3ak5NY1pRR1g4MXprTXNtSmJGVW5sNVkxeUVCbkhnNFF3UjBFeXdoLWV0dk1iWG8wbkIwNw?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un aparatoso choque entre un tractor y un turismo en Socuéllamos envía a los dos conductores al hospital",
+   "text": "",
+   "outlet": "Diario Público",
+   "date": "2026-01-07",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWTUzUF9RdlFTX3RMZzNvVUpoT1BfSjhOSTRJdW9oZHV3YUd1dWhDbDR2Y3ljeFRNUjJpcXRIbXNkWlh3OVFNdVI0dXE2SWZmeUdGdHpsTlFJVUs3WDA1X0dFaEd3RS1YQXREUkxKLU9ybi1nNjR0UjYwbU5HR0hpV1hEOXp1dEdzYkxGYkJuSlFCZUY4UV80ZFNLRWJQWUxuSjdFM1RDWFRkLXEzOEZNYWpaZDBwRlRxU05JQWJZZ0xNamg1NlpuYjhMM0bSAdIBQVVfeXFMTTNWNE9lWG50dEZDTHczc0tZRmQ0bV9BS3Z0WUN5VjVPZlItT1hveEtHdFBkNU1Mckw2bm1pbnZyMkpxNk1EMEYyd25kZXp0SEpuNDFleDlqY2VTa1p5VGdxN2YxTTA1QW1nbkxxU1NXNjNBWkNwUEd5c2VFaFJob0lQMU53UkNlWmNnd3FqeXNGcVdISnZOc2pRZXVBeGpTZ2RRcnVOS0x3ZXZiSnVacDN5YUQyUWZtNi16X1ZhSDdKLVRfX0dxcjNLQUlsYWNmWkdn?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un accidente entre un turismo y un tractor agrícola deja dos heridos en la CM-3111, a la altura de Socuéllamos",
+   "text": "",
+   "outlet": "La Voz de Tomelloso",
+   "date": "2026-01-07",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR3dwZVQwUDBWT2NPTU5ZbGpSMUMxVTVYSmF5ZkN0Zk5LbHpueURNOGRXSnFBZWRaaGxqaEI0RWhPYzJVQk5IbHM1QnpPUmxSQ0piVUw1S3ZkdFlfNFVfQjV3ZTJJTW16Y20wSURYaGI1WHpLbHNYc2owRWpyWE5lcmJSMHlfdHpJQ3hlb3V6cVl2T1VwTDhJNWdwWEhaUTJuNnFRWVFfVlJfelRPcEFvQnFkWVY?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Chincha: tres personas heridas por colisión entre automóvil y tractor agrícola",
+   "text": "",
+   "outlet": "Diario Correo",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzlmcTJwMkRpZmU4TDRRTVZxN3hqSXlHWlp0amJIdXRiUV9ObnJXcDY4VUhZblRjOU82X092YTdFYUhyYmlDWGRXRy0tSmwtdzlFUFoxZm5yWDRKdGl4QWtrSlBFMXlfcTBWNFNncTEtRDgxandXZ2VZbDlLNUdRYVhmcllwM0dVNmxPdzNLaUpMMFk1M0pYdzhhQmFxX3ZsYmtUMGJqQTR5cVFQYTFRVFhlU2Y0S3RTWVZ6S3B6Z9IB0wFBVV95cUxPSVBDQmlIQUhhMFVYMjVVQXRISnh4S0Fxd19DcVVFWWpzeUJaUVJuVlVGSFN6QVpyaGs4b0ZoS0NkRS02MjlTQ3kwM1BTamt5SFhqdmRPX2xINzRueVVlQUdrX004bFYwcXhVU21rUmlhb0hZNm43ZHBHZ1NMRV9ndkczZUhTbmk5dktpbEhaLWY1SUFGQ25JZzF1WW1TM1o3R1BGNHd2eU9kWnRmdGoyS3A4M2NkbXYyN3pVMm5fZ3Y1VllvQ0VEMTlReGg1QUNnOHM0?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Tragedia en Miramar: un tractor circulaba por la ruta de noche, un jubilado lo chocó de atrás y murió decapitado",
+   "text": "",
+   "outlet": "Infobae",
+   "date": "2026-05-26",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNENJV3dEcUVZN0ppT2pYbWF3c2hfTm9QSGFQblhKeHViUnk5aFhjcFE3RW1EMDdZX2xPbmVZVzJwalRUU1otUDhacE85cWZOa2lpZlFPUkFScFB4X1B4WU5GU0JMbWxCSzRxeHVva1UtUFB4OU1yWTJfdzUzOThlNlVhN0dpVGppTjJwNFJQTEdKMHctQUpsMFFsaUdzeEt0ZGVwOUpNMkEybUxZSkpBRm9RSjdweUR2LTFtdFNROVRXemZ5bUxDQV9GZ21kYU9mbk5uOXNJd3J6YjBJNHBIMmpkS1BtMXljRUVB0gGGAkFVX3lxTE9JODZ3ZmwzN2loeEVSWnNmaXlGQWNfQkphTEw0aFFZd0FkdkNQNDFPYjFsZUV3aTFRRWtoS2xaUEdobzRENWtsZ1lFOEV2SGRWbFVrb0lEMVZaNi1YWGJ3eVhlRFlqejhmRU9CMTJYejNvcF9HcU9DTWN2bUdYRVlHU3J0U2V2QVp5LV9DeFM0ZnVUREt6al9ReWNFcHdqZ3laOTA1Z3I1RGw3OFdIWnZhUmpNWmpiMUxUbFhES1NYWnE5MEN6Y09iSW5USXZqLWtHazVGa2lIdlVMdUF2UWY2YXJDeXczVXR2Vk9jYUJ0NEtWVjV0LUhEYUR1U2ItQWZCWGIzaFE?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un fallecido y una herida grave en un accidente de tráfico entre un tractor y una furgoneta en Binéfar",
+   "text": "",
+   "outlet": "Cadena SER",
+   "date": "2026-10-16",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMm16R1NEWV95MlJrdEJ2N2NJQnBsYk5sb09LREVGOGczY2pGSnZaQ2NNcl9fTFhEcWx4amp6bDgzZzFvSlkzcmljeUt5VXI2RzFjT2FZV05pYVBBajBFeDJIa25oTjg2a29rR25qaGpqak0ycFhoVFRGOFM5RFh6WTlZbHdpYlJPNHpqWmhkRlFaXzFUT3c4UXljYlE0eExNcnctMXVmN3JObm9zU2F1Yk5PUnMtZTdUMGExdWdLZmJjcTV5dXBvcUJ1WWxCenkxUW1hUjRHRDI5ckpacUhCQVVyZzJBQ1JRVU5LQ3JR0gGCAkFVX3lxTE1mMjdLUE5zVjdsYmFOdkhIMzFtb0dGU09Id1RQSjhnX2dJUnljR1JWN04tWTM5ZmN3M0lxNDd2T3otSmVIM05fcmFtVnBXdmZaMTZhWlhQZzBzYkEwTVV6dk0zMkZNMW1tQnBnTTRBZWFlU2hzQVJKM2R0MnQyWHZES1d5S0FDOGRtOThKWkFNb280cnRORVMzeU15WUV3ZmpFUlFKQ1hKQ191bzZicC1pcnY1ckYyVmF0ZXA4MVdsMS0wekxMTWlCdFEybUVybDY4OVBzdWZWVUlnLWs0S3gwdlhieXVzZG9oekt5b3QxU3R6UGJpeVQxNkJMNmxGRVhkUQ?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "🔴 ADULTO MAYOR CAE DE SU TRACTOR AGRÍCOLA Y ÉSTE LA PASA POR ENCIMA PROVOCANDO SU MU3RT3 Un agricultor de 74 años de edad perdió la vida luego de caer del tractor agrícola que operaba y ser arrollado en repetidas ocasiones por la misma unidad, en un accidente ocurrido en la comunidad de La Paz, pert",
+   "text": "",
+   "outlet": "Facebook",
+   "date": "2026-07-21",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOWhhajJSd0U5SHNtUEExSDRXX1ZJYTJVSUdqc1k2Tm5xVHY5ZWFCRzZOZFdrdUxlaHlXZjRKQlhsUWp1OTNwUjlmdVZkNlZvZTVmN21KOHd0RDNnV21GZDZhZTBhM3phZXNjLXBYOEpzRHdOUGlEV205eWhnQnN2czExangyWmQwS2lIME9oYVFsTTRlVUttOTlGd19KSGx2UHdUVnB2ck95RXBmOFBHNlBmelRub1JFRktZbnhNSkRTbzZ6dzRLbVZ1aGFxUW1xbGxabWpXQ3ZON2tDNGVjQkU4MFltMi1X?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Bomberos de Tomelloso intervienen en un accidente entre un turismo y un tractor en Socuéllamos",
+   "text": "",
+   "outlet": "Onda Cero",
+   "date": "2026-01-07",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQM2YyQ244eldnY0tSN3liTXZGZlMwRTZ3UTRaZXU5ZWNORVdUX1l1WXNVekVsQ1JGYWxEV1VLZlJ4dnlDRDMxcTMwS3hQeUk1Ny1XSTY3MEJ2LUEtbGc3V2FSQzdwODZOeFlFUURHdXh6UGVzSTFfcU5vclZKbmZKSHBPdllDNUp2Sk5kSEJZT1JGakRGcUxWVkVLeThjb2tPc0ZzVXpBaHpvUmlnbFRLLTZ1LUhlQ1k2TnhwZWh4V0dTNEh2SEhlRkdhMXhaczFiNTNkZDdQSnViMlZ4d3ZSaF9Cc0JJX0g5enczRHdCZ2JlalNmNjFEdXdtR2NpdlJsM0lzTFQ1MnVXMzjSAYsCQVVfeXFMUF9yVGRtUElMSTdqMHJ2WFNTQWN0d0tCVTZ1ODRqYk1lb2t6OWUxN013X0ZncVJLYWd6VHkzVlEweDVlTjZPREk5UTA3eTRoSUZHcEw0akJaLWd2RVlnZUJNZVFNNlhmVUFlVUFpV1NZYnBPY0VrMjRxVVZHV0g5SU0yV3lKR3pYN1pZYzE4dGFpTlAydmM1bmNZWjYzandUY2ktT0w2SUxUZkJXRW8tb0dRYnc0OG4zU0RGU3lFbDhWWU9QX2hiWmR0ZzhnRFBidWVpZTBNWWREc2FhZ2FRMjFRYldRd3gzN1oyM3dCbUM5UEtHX3FTdGpsRGh1c0tuR3U4bG5jUVNpa3dV?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Choque fatal en la Ruta 18: murió el conductor de un tractor tras ser embestido por un camión en La Pampa",
+   "text": "",
+   "outlet": "Diario Río Negro",
+   "date": "2026-10-13",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUUY2aU8xXzNWeGxucGxzTGpvRGJzT3V1QXEtY0oxYldtcmdVaV9xY1dkQlNvZVVlZDdVdDVnM1FIUkxtQWZ1SUFNNjhMRnZQSnFKdnN6M2FKVjRiZDRabDdHOXZYMy1lMWRvRldzUU92dFpUV3hXS2tITUFfdGxFR04xNVp4NjJtNzdfemV3RGNDaXFkNlA5cXFqTDR2YVJIeHI3NXdkYmlqd3gxdG9jamplUTFZNFFXZU5zMjdpRFI0UXUyQ01QZkZfeWVac1EtRUo4X2pKeHRmRXZOZG9TQnNCRmjSAewBQVVfeXFMTkRTdGt3cEUxU3VWZFFRQ21OVzZ4OEVTbEtfN0R2VnZMWFYtMWVUZFMtOEJKOGVfNHFuRFZqVnV4RmFFS1V5M2NBSkZRM0hDekExTklVekE4MlNWLVljaTJhT1ppYXVwNk5rTnZvbjJ6V09ldlh4ZVFwRHVrcVk2YUxQSkJGMHhtQmZ3QXA1d0tVdWtTU1V2ZWFiRUxWRUdCNllWTElTWUppcEpVSnZCejAwZk1hM000d2U1QUUtQThNb25sY0RFblNudG1zM0dhN2hBSzMyQ1ZkSHRBbE12bDFwZ1ZHcFFVdHZLNEo?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Choque entre una camioneta y un tractor en Ruta 5 dejó dos personas lesionadas",
+   "text": "",
+   "outlet": "Debate Uruguay",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUE1QSzY2TGF2Uk9ONzJjbnloMl9qS19TRXJrZmUwUzlTZXNFYXZ0ZlZidl9Ud3loZFhSeVY0UU9EeG1QQm9zVUZIMG5zanlwRnFpOWVjQXoxd3dHNUNhZTRSZzM4b2NKM1VwV2VxR0pFNHhsdWNEUG9XT0s5YVE0MFNyWjBfSy1CdVdFZjBwcllwVXM0d1V5cmdTaVJBRm41VVRKRFN0X3dJek9CQlFCSW0tWE9fZzRqWXV2WDltREJzODk2Y3NGdkNoYjFHQQ?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Accidente en el Corredor Manitoba deja un hombre sin vida tras choque entre auto y tractor - El Heraldo de Chihuahua",
+   "text": "",
+   "outlet": "El Sol de México",
+   "date": "2026-11-25",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZHdYcmZFVlJLMFVVaUVUeWNQakpoMWJVTEYyeVpWS3laQmJQbWFlSy1rNkdsMU5rVU1ZYXFzRW1McV92ZzRFdHB5MnZpTWgwOXJ1X0JxZmlQSXBJak1BekhYV25qNE5ldGk3NzJIME9rdnY2T25Oc1dtazd0RVlZVC1GVkxrQmhLZjg5ZkVRanNGa01fdmFQYzkxellRM2dHbmFOa2VFdXJ4WmJsaHh2Mm5KamZSMmtOeWhBUFFOQ2RVdnl2NFo4YVRRNi1Hdm1SWEw2M1RHeS1mbEQ2XzdLazVVSQ?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Muere adulto mayor al reparar un tractor agrícola en Guerrero, Tamaulipas",
+   "text": "",
+   "outlet": "Hoy Tamaulipas",
+   "date": "2026-11-06",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN0J6N3lDNVpPNzVjVC1uZ2pBSFE1ZkM0NmF6azI0Q0U3V0ZZSEF2cXhGZGRHNFMxQXdjWEwwcmZYUHh6bkt2aDJEUU9vZlFkRFRyVVp0NENneE9CN2stZFJDaHE5ejdickZrVkpMa3VRaDFpWmNidHJqU1lBZXByaV9PcllkRkdyLU9acTBxWDdFa1M0eHlWVDlCX241YWRPRnZLZEpJb1A0SVFVNGhtcmlvX2pJV2l6VFN3Xw?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Ingresa grave al IMSS tras ser atropellado por tractor agrícola",
+   "text": "",
+   "outlet": "Super Channel 12",
+   "date": "2026-11-06",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSTA1Zl8tbVkyaWtOTnhTMWJPc3dGSFdzREU3NV82cU5EYTVjeHNqSEhmY1RCNU52YkNhSEZLR3pIeXZaUDlkUkdSZmJHU3ZFbTNZVldIVG0zcjJRWUdVQ0ZrdFJwZ1ZmUWs4VFdlYkUxWE5QSVEtMFRYN1IyUW1faW16SEFDVTlLQVR4NGtZVGdNY19fVGN2ZjBNbWg4WFNOd0hINUVyc3lsVUhpRnNzYmFR?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Tractor agrícola con daños tras accidente de tránsito en peaje de Ilave",
+   "text": "",
+   "outlet": "losandes.com.pe",
+   "date": "2026-09-17",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONHpNU3Y3WGFYWllpMDlJS2xYd3ZyTlNhdy1IZTZpMWY1ek9uSm1ZMVlRYjZ6eEdDRk1oNElmWW5idGtJZmhmSm9FcHJNZEhydVhheUJqdy1ia3ZMY0d1RzhPUTRVNGw0clI0cXpqYlNWNHZaOUJnVElJNWVncTRGMFBWSEtmNWhTN0pxOV96dkl0ZmdGa1l6ZURvRGo?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Conductor queda prensado tras chocar contra un tractor agrícola en el ejido 20 de Noviembre Nuevo, en Ahome",
+   "text": "",
+   "outlet": "Los Noticieristas",
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa1hHU0tIV1Q0aF9welZoSlZ2WFBBRG10ZE5vR1laX0ZnUnlBWEZsb1VYVkJYRHRTNi1wblpLSU9pQWFpV2VKMk1rSjNpSFVuSmptWUdmNXIyakxoUE5XZi1PZkdDXzdSWnVrRkNrcVQtbVhOMFFnWDRkUnBXY2UzWTRhY2JaV2d3R3VVVmRhbVZTSDhXaXU3SV95RHFibWVFNk14ZW5kcHVBUzNXalI4RWd2c2NjZnV2cDRHN2g0YzE5SlFtcmFSSA?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Hombre fallece en Los Muermos tras volcamiento de tractor agrícola",
+   "text": "",
+   "outlet": "MiradaSurTV",
+   "date": "2026-11-07",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNejRwUGxuTVhwY0JQTW5TWXd1MU1wTzU1YW9hc2lGZlFfa25haGRYQ0h6ZUNPWEluR1BGdmxTblNPcFZMSnFIU2tFSXk1Y2JjZ0JFV3c3S0IzanJXVHVHM0ZFVjl3cjhKVWxlRnhnYXJJQjRERTVTXzlpTUtMbEtQekVXU0dyX2xEYjJDSk5EbWs0RU9s?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "TRÁGICA MUERTE DE MÚSICO EN VOLCADURA DE TRACTOR AGRÍCOLA",
+   "text": "",
+   "outlet": "Nayarit Noticias",
+   "date": "2026-11-03",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMDlpV0tSbUlxN19SOHZmVDdJMnpseGxWbjVmVmhIcWlZTEZ4WG9zRldRS2oyWmJQeEl4dEI1LVI4X2k3T1FZX19SS2Ffem1aZXh0dndHclhGc25fYjZheFNGSmFjTWRIMVdFZ0lPVDZzdHRzTktMaUVqRlBobGlUZXhkcUk5czJqVnNqZTFieUlLd29ha3hqTW1fQng0UQ?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "New Equipment Pullback: Tractor and Combine Sales Continue to Plunge as Input Costs Rise",
+   "text": "",
+   "outlet": "AgWeb",
+   "date": "2026-07-02",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEloX2M4OUhxa2sweWpJLUZpc19JVWZEYS1ONDdtUVJPQWFrNk9sSnVLNFgzR1c1LWRiZEQ4WFNPRTJycTVsdE1qb3pqLTdVUGxuWThQZzZMUW9qNWw4LWNDbThidU4xNEFFVHFTRnFjcVVoc2laQllYcFRKY0htaXVqaGtaYTcwaTZSdFhOR0dNSURoZG9FNzVnQnB6a1NNVWFUSGRSWURNRkNiTjBYTGRwTkItU2ZGX0E?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Farmers delay equipment purchases as machinery costs climb",
+   "text": "",
+   "outlet": "Farm Progress",
+   "date": "2026-06-01",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGJyNWNHc2MtQnpqWWlKQjJVbkNITWR3MVFseFE0RXVKYmVRaC16MHRCT1dGTlZDUjhGcTN3cm1Xdmx6dHlGTVpCcDJrY25yYnZNaUxKWU1EYndOYkNCemlLdVhQc2hzRS1hdUpuM1N6c3U3UDZaMlpGTW9oTmFMT1UwN3FZb0w0TU5xejl4dU54eXhpZVdqenZxQ1lhOFNwNk95NHFvT0k?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Farmer dreams of an all-EV fleet, then hits the tractor problem: 3,000 kWh a day",
+   "text": "",
+   "outlet": "The Cool Down",
+   "date": "2026-10-07",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUlJwVHNPOXFTSHBNTUxxY196bjNKM3JQeXhTQlFRYl9ZT1ZRb3psYVNsSnFpeXRVbW1VdEd3SFNJdU1RTnBXa1hHN2Q2NHQ3eElVWmNPcVFDTUFTWVNlc3VsOGZlNWp5X0JHdmF5eEdSRnRfenBNMHhvU09fZjZRRXY5dHFCTEhRRkx0Q0tjWUZ1czJDWlF4N0Rn?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "U.S. Tractor Sales Slide as Farm Economy Pressures Equipment Demand Into Harvest.",
+   "text": "",
+   "outlet": "AgroLatam",
+   "date": "2026-08-12",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVUpEX2FIclNxUE5VN2w2MnZHQWRGSVpFbE54Z2RId3FiUnM5UWowTTVxdFZXUXo0SWd5Z2wwLU9wODBqdWx5dkJTdF9PRzFBQUUyMFAybEhpSkV4TVVzZ0lUNXZwZi1FNE4zaDNUZTc2a0wwckVZZ1ZTRk9XWTlaeFdtaFhIOElBUXdzNUdmQ0pEMVNldEo3NjVtQjRCekotU1pzalZPdzhPaXhTdlJPb3NvVjJETy1ERUw4OTBrcw?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "28-year-old dead following collision between semi truck and farm tractor",
+   "text": "",
+   "outlet": "Yahoo News Canada",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZSTZvbzY1bGJmTFhTNzVFZHRaWGFOQkRxNEhqeWgxOEZRRlJEVEhGMllPdUxwVTk3T3c3ZVRuNGd6NVN0YmhkYnNVRWxXSEs2NEZjV1NDWVNNUnd1emdxUXZiUGtmcHZrUDRGazlpa0Y5eHYzVzBmY0x3Sjc?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Driver killed in crash with farm tractor in Clarkson – RochesterFirst",
+   "text": "",
+   "outlet": "RochesterFirst",
+   "date": "2026-08-20",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQWF0YzRocGdET2U3N0tIQlNiQVVMZFUtdFVWa3Q5U19SVVVUVFloQnpGNGROSC1pQ2ZYaUM4N1VTWG85SHFXcVZETG50OThoM3VFV0pIbFhSam1yZS1tZ2xXb1pEbDVDdE1TNmdTREx1RUxxek1rX2IxemZUTVBycF93QWhiQk1DeXpzRktGcm13M254V0N1elNJdmp5R1Ay?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Tractor Wars II",
+   "text": "",
+   "outlet": "Iowa PBS",
+   "date": "2026-03-03",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQanIzSkIyUkI0TWNwSW9WZEc2ZEpOQmNzWGhCem1jV3BqbTVmbWMweEpUUnNCX2xYdWRkRl9GWEpGeW5TQXVBeTRsX1JYczhPX01GTWxKUlV0UGlDWDQwRXBDaHgwdTdIb2t4YTVSZHBfZzB3cnhkLUt1NEZFNGFiVGFB?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Fertiliser crisis exposes EU farm vulnerability as ministers warn on food security",
+   "text": "",
+   "outlet": "EU Perspectives",
+   "date": "2026-03-30",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTTMyNjE0WDRVR0ktQXVYYWQxYU02UldVN21vQXF1cExmNm5CNXNkNjhxOG9UbUZWdGp2ZllvNUY5N1VhRGxGaTBpa3NyTHZINW9zSHJ2UWhqOFp3S1FRSnhvYnJIbllqR3dKTlo0eWM3NEFIejBTX2lRd0JJTWxBYktPaTAyWERHckdLWlZUb2l0d0llcy1EUmdEdnIycTc3NWZpeFRrMGYyelZKR2prNFlMaWVlVm5M?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Tolkkinen: A tragedy that could have happened to us — or any farm family",
+   "text": "",
+   "outlet": "Star Tribune",
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nWmdhZ1gwWENyTU1uNW1WejFXQ3M3VXVPQVRFRVoyY25adkFVVThIaGZQYWxtM1ExODI5TXNzdm1JXzdycGZUeUxlb1BYMnhHS3UwVVY1ci1oZWFfTHBqWFRMcFFmWEQzemxncjEzSQ?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Farm Tractor Safety Lessons from A Young Life Lost",
+   "text": "",
+   "outlet": "Farms.com",
+   "date": "2026-05-12",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeC1icGZxTXVVV3ZqVFRzNnFuUVJHWnNwOHJINXhHLTVjd2MtWFRNZ3BMZkZoVGdaOTMtYTRDSG11aGJ5aFZRVXN3dElGdEc0S2FuaERiWFBqa2FNdHJVQTNFSFhBcElQSENqQUh0ekhqRlJvaGVNUDE2VElOdGZFblNRZzVzaEk2MVpPdktpcWVESVN3enJLZVJaVTU?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Man dies after farm tractor falls off embankment in Sneedville, THP says",
+   "text": "",
+   "outlet": "WVLT",
+   "date": "2026-04-12",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZFJNSkozTkJqYlhlYTh6WHhuRjRxczZVUHhqYkJlc1VSR280d2dKRWNxNXdQX2FjWDJXNmprUXFBWmRaSG9pcTlscnRvRmVtSU9KaUJqN0ozYUprZ200VWprREhDMGxSX0kzM2RRd25oTzZYdVhiMHlhZHFMR3QtM0JxTnQ0aDZXNFlRb2RqWVBRcFo2VkQ2QXA0ZTNIUWluQWc?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Man dies in a CFMOTO crash involving farm tractor in Scott County",
+   "text": "",
+   "outlet": "KTTN",
+   "date": "2026-11-21",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeENwVkM5MG9ldHhNMTFJNFFlenpabndBY1NxMlpyQWU2ZnFSV3V2RlNad1JQU204bGVWOXM2QXdHWDkzOGlUY2dTTW53TXNmdS1mYWs2QU9DeVJ0aFZYY0ZXazJ3ZTliNzREWi1JaTJiY3I5WXZlcWNTZTJMUTE5Q0JMX25yR1V4aGhpaldCNUI?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "3 farm tractor accidents — all in Western Ontario",
+   "text": "",
+   "outlet": "FarmersForum.com",
+   "date": "2026-06-25",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14VEdMQnIxZkVJamxNTnRVTXdGaUVmVXJ6WFJ5WWxvVWJyWFYtWko3Y2NHQzBJUDlGNUd5bFhrRHBBMmxaQTcxbTdhVmpfbmtsNEFudTdkZThRa3hrVC1VdVU3Z3hIa2JDLUcwOFoxYU5udUV4eWx6Z1ppR2Fadw?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Man dead after crash between tractor and semi in northern Alberta",
+   "text": "",
+   "outlet": "CTV News",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbDc3eVF5ZTBWeDBlUUQyc2xMNTNXZkpoeHVGdTJWejl3WjJ1RlVHcjRMbXAzY01qN1VHSEh3aFJmeE5ENEF0Mmg2b0YwOGh6c1VOV18zTXFVdGNnT18yOGF3UzUtRS1uVElaTnZmc2tnQUZ1N0dFUzdvTzBENkdYVzJXVG1hV2tXWC1GOG9yeVp3eDZxMThlbndTRFhhNFZYSXczcE0xM1J1QQ?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Teen dies in tractor accident on South Jersey farm, police say",
+   "text": "",
+   "outlet": "CBS News",
+   "date": "2026-07-07",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeHhFekJXaFFHcjhHZ21MUnpMal9qRUFLVW1sQ2YyNXBmRllKU3FfalJhZFV3aFk4d2t1VURSQVhnX0dYQjlITWRfeTNMS2RpUXlGQjU1Q1h2UHc4NTdxYmZibUJ4MmdlNWpQbHNNQ2xUekpCeTZwc2s0SjVhMW96R2dWNlYtSnFvUXBNNTZB?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yakıt Sıcaklığının Traktör Performansına Etkisi",
+   "text": "Özet: Atmosferik koşullar dizel motorların performansını etkilemektedir. Bu nedenle traktör performansı belirlenirken elde edilen değerler atmosferik koşulların değişimiyle birlikte üretici firma tarafından bildirilen değerlerden farklı olacaktır. Bu çalışmada, OECD Kod 2'nin traktör performansı standardı baz alınarak birbirlerine benzer ve yakıtlarını motor sıcaklığı ile ısıtabilen 10 adet traktör, yakıt sıcaklığına göre incelemeye tabi tutulmuştur. Yapılan incelemeler neticesinde bütün traktörlerde yakıt sıcaklığının azalmasıyla traktör motor gücünde %3,49 'lara varan artışlar olduğu belirlenmiştir. Yakıt sıcaklığının traktör motor gücüne etkisinin yanında, motor torkuna, saatlik yakıt tüketimine ve özgül yakıt tüketimine etkisi de incelenmiştir. Traktör performans deneylerinde yakıt sıcaklığının sabit tutulması, denemelerde kullanılan traktörlerin aynı kriterlerle deneye alınmasını ve",
+   "outlet": "Tarım Makinaları Bilimi Dergisi",
+   "date": "2020",
+   "url": "https://openalex.org/W3034807093",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tarım Traktörlerinde Kullanılan Klima Sistemlerinin Traktör Verimi ve Özgül Yakıt Tüketimine Etkileri",
+   "text": "In this study, the effects of air-conditioning system on tractor performance and specific fuel consumption were examined and evaluated by experimental data. Loading performed from tractor power take-off in periodically by electrical dynamometer. Fuel consumption were measured in air-conditioning off and air-conditioning on usage and comments were discussed according to these values. In same speed and loading, measured specific fuel consumption value when the air conditioning is on more than measured specific fuel consumption value when the air conditioning is off. Torque values were measured and fuel power and power take-off power were calculated, these values were compared, comments were discussed according to these values. In same speed and loading, measured power take-off efficiency values when the air conditioning is on less than measured power take-off efficiency values when the air",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2018",
+   "url": "https://doi.org/10.24925/turjaf.v6i3.285-290.1676",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Sürdürülebilir ve Enerji Verimli Tarım İçin Uygun Traktör Seçimi",
+   "text": "",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7241832339",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Traktör motor ve kuyruk mili performans testlerinde evaporatif soğutma sisteminin etkisinin belirlenmesi",
+   "text": "Bu çalışmada, dünya genelinde yaygın bir geçerliliğe sahip olması nedeniyle OECD Kod 2 tarım traktörleri için motor ve kuyruk mili performans testleri temel alınmıştır. OECD Kod 2'ye göre yapılacak testlerde ortam sıcaklığı 23±7 oC olma şartı bulunmaktadır. Bu kural sıcaklığın yüksek olduğu yaz aylarında test yapılmasını zaman zaman imkânsız hale getirmektedir. Ayrıca dünyanın çeşitli yerlerindeki test merkezlerinde, değişik ortam koşullarında aynı güçteki traktörler üzerinde yapılan testlerde farklı sonuçların elde edilmesine neden olabilmektedir. Bu sorunların çözümü noktasında, PTO test laboratuvarlarında evaporatif soğutma sistemi (ESS) kullanılması önerilmiş ve ESS'nin traktör motor ve kuyruk mili performans testlerine etkisi araştırılmıştır. Bu amaçla, Tarım Alet ve Makine Test Merkezi Müdürlüğü (TAMTEST) bünyesinde bulunan ESS ile donatılmış PTO laboratuvarında 82 adet traktör tes",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7241724069",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "KULLANILMIŞ BİTKİSEL YAĞ METİL ESTERİNİN TRAKTÖR MOTORUNDA PERFORMANS VE EMİSYON ETKİLERİNİN ARAŞTIRILMASI",
+   "text": "In this study engine and emission performance of a 4-stroke, 4 cylinder, direct injection 62,5 kW engine, with three different biodiesel blends (B25, B50, B75), was compared with those obtained with use of normal diesel (B0) through a 8-mode experimental test procedure, in convention with ISO 8178-C1. The results of the study showed that, performance and emission values of biodiesel fuels produced from vegetable oil and those obtained with diesel fuel (B0) are very close to each other. In this context, the waste cooking oil, which is a serious risk to the environment and should be collected according to related legistlative measures, could be processed to and used as biodiesel without creating any significant loss in terms of engine performance, while providing significant advantages in terms of engine emissions. These results revealed that, waste frying oils can be used as diesel fuel a",
+   "outlet": "Uludağ University Journal of The Faculty of Engineering",
+   "date": "2016",
+   "url": "https://doi.org/10.17482/uumfd.276859",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yerli bir traktör motorunun performans ve emisyon karakteristiklerinin faz III-B standardı için incelenmesi",
+   "text": "",
+   "outlet": "Kocaeli Üniversitesi - AVESİS",
+   "date": "2022",
+   "url": "https://openalex.org/W7132014109",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Traktörle Arazide Çalışmada Yerinde Yakıt Tüketiminin Ölçülebilirliği",
+   "text": "Bu güne kadar arazidetraktörle yapılan çalışmalarda mekanizasyon maliyetlerine esas olmak üzereyakıt tüketimi ölçümü değişik yöntemlerle yapılmıştır. En çok uygulanan yöntemtamamlama sistemidir. Bu sistemde traktör düz bir zemine çekilerek depo tamamendoldurulur ve çalışma bitiminde yine aynı şekilde düz zemindeki traktör deposuölçü kapları yardımıyla tamamen doldurularak tüketilen yakıt kabaca bulunurdu. Bu sistemde araziye gidiş-geliş gibi boşta geçen zamanlarda tüketilen vedökülen yakıtı ölçmek pek mümkün olmazdı. Ayrıca bilgisayardestekli hassas ölçüm sistemleri de geliştirilmiş ve kullanılmayaçalışılmaktadır. Ancak parsel bazındaki denemelerde, kısa süreliğine traktöremonte ve demonte edilmesi kolay olmamakta, çalışma esnasında da sorunlarla karşılaşılmaktadır. Ayrıca arazide bilgisayar ve çevre ekipmanlarının enerji ihtiyaçlarıda süreklisorun olmaktadır. Yakıtmytik77 ise esaszamand",
+   "outlet": "Tarım Makinaları Bilimi Dergisi",
+   "date": "2018",
+   "url": "https://openalex.org/W2987381485",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Erzurum İli Çiftçilerinin Traktör Marka Tercihini Etkileyen Faktörlerin Belirlenmesi",
+   "text": "Bu çalışmada; tarımda mekanizasyonun özellikle de traktör sayısının her geçen gün arttığı Erzurum ilinde çiftçilerin traktör alırken marka tercihinde etkili olan faktörlerin tespit edilerek ortaya konması amaçlanmıştır. Çiftçilerin traktör satın alımında bilinçli davranıp davranmadığının ortaya konması çalışmanın bir diğer amacıdır. Bu amaçla 2020 yılında Erzurum ilinde traktör sahibi olan 200 işletme ile anket yapılarak çiftçilerin marka seçiminde etkili olan faktörler belirlenmeye çalışılmıştır. Çalışmada, Probit ve Multinominal Probit Regresyon Modelleri kullanılmıştır. Araştırma sonuçlarına göre çiftçiler sırasıyla en çok dayanıklılık, yakıt tüketimi, yedek parça durumu, servis hizmetleri, bayi ağı ve marka imajına önem vermektedir. Çiftçilerin %75’i traktörlerini değiştirmeleri durumunda aynı markayı tercih etmektedirler. A markasının tercih edilmesinde yedek parça ve marka imajı, B",
+   "outlet": "Turkish Journal of Agricultural Engineering Research",
+   "date": "2021",
+   "url": "https://doi.org/10.46592/turkager.2021.v02i02.011",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye Traktör Filosunda Karbon Yönetimi ve Emisyon Eğilimleri (1979–2025)",
+   "text": "Bu çalışma, Türkiye'mizin bereketli topraklarındaki sessiz ama kritiksorunlarından biri olan tarım sektörümüzün en temel gücü traktörlerimizinyarattığı sera gazı yükünü, 1979'dan 2025 Ekim ayına kadar olan zaman dilimiesas almaktadır. Araştırmanın temel amacı, yıllar içinde katlanarak artantraktör sayısının, yakıt tüketimini ve buna bağlı CO2 salınımınınasıl dramatik bir şekilde etkilediğini verilerle ortaya koymaktır. Yaptığımızanalizde, hem motor içi yanmadan kaynaklanan doğrudan (TTW) emisyonlara hem deyakıtın tarlaya gelene kadarki üretim ve dağıtım zincirinde oluşan gizli (WTW)emisyonlara odaklanarak resmi bütünleştirdik. Senaryolarımız, bir araç içinyılda 2000 L ile 8000 L arasındaki tüketim farkının gelecekteki karbonfaturamızı nasıl değiştirdiğini gösteriyor. Bulgular, 2025 yılında WTWemisyonlarının 15 ile 61 milyon ton CO2e ve TTW emisyonlarının 12ile 49 milyon ton CO2 toplam yü",
+   "outlet": "İstanbul Gelişim Üniversitesi - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7238595949",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Analitik ağ süreci tekniği ile traktör pazar payı tahmini",
+   "text": "Traktör, tarım sektöründe gerek sürdürülebilirlik gerek de sosyo ekonomik olarak oldukçaönemli bir yere sahiptir. Bir traktör satın almanın, sektörde kişisel olarak yapılan en büyükharcamalardan biri olduğu söylenebilir. Ayrıca, tüketicilerin bir traktörde aradıkları özellikler debölgesel koşulların da farklılığından dolayı yapılacak işler açısından da çok çeşitlidir. Çoksayıda seçeneğin ve kriterin bulunduğu böylesi bir ortamda işletmeci/kullanıcı traktör satınalırken karar vermede zorlanmaktadır. Günümüz traktör sektörü tüketicilere çok çeşitli marka vemodeller sunmaktadır. Bu çalışmanın amacı, çok kriterli karar verme yöntemlerinden biri olanAnalitik Ağ Süreci (AAS) yöntemi ile öncelikle kurgulanan analitik serimdeki belirlenen kriterve alt kriter ağırlıklarının bulunup yorumlanması, devamında ise Türkiye traktör pazar payınıntahmin edilmeye çalışılmasıdır. Çalışmanın çıkış noktasında",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W2479238453",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Traktör kuyruk mili ıslak tip kavrama termal dayanımının incelenmesi",
+   "text": "Güç iletim sisteminin en önemli elemanlarından biri olan kavramaların tasarım ve performans artımı üzerine sürekli iyileştirme ve geliştirme çalışmaları yapılmaktadır. Farklı kavrama modelleri arasında gittikçe yaygınlaşan ıslak tip kavramaların kullanım alanları da artmaktadır. Traktörler ise, ıslak tip kavramaların kullanıldığı önemli bir alandır. Traktörlerin iş görme esnasında ihtiyacı olan yüksek torkun iletmesi, ıslak tip kavramalar ile sağlanabilmektedir. Aynı zamanda kullanım kolaylığı da sağlayan ıslak tip kavramaların performansında en önemli kriterlerden bir tanesi de balata aşınmalarıdır. Bu çalışmada, daha önce teorik ve tezgah ortamında yapılmış aşınma canlandırması, traktör kuyruk mili üzerinde uygulandı. Belirlenen üç farklı zorluktaki test şartlarında kavrama devreye alınarak, iki mil arasındaki açısal hız farkı değeri ölçüldü ve bu değer kullanılarak açığa çıkan enerji ",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W3091947940",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Farklı Zemin Tiplerine Sahip Alanlarda Sürütme Yolu Üzerinde Meydana Gelen Sıkışma Değerlerinin Belirlenmesi",
+   "text": "Ülkemizde odun üretim çalışmalarında kullanılan tesisler; orman yolları, sürütme yol ve şeritleri, bakım patikaları, vinçli hava hatları ve oluk sistemleridir. Orman yolları tüm ormancılık çalışmaları için gerekli olan ana tesisler olup, sürütme yol ve şeritleri odun üretim çalışmalarında traktör, sürütücü ve hayvanlarla taşıma çalışmalarında yoğun bir şekilde kullanılmaktadır. Bu yoğun kullanım nedeniyle sürütme yol ve şeritlerinin planlanması, gerekliyse inşası, kullanımı ve bakımı çok önemlidir. Sürütme yolu ve şeritlerin üzerinde özellikle traktörlerin tomrukları sürütmesinden dolayı zeminde oluşan sıkışma ve deformasyonlar erozyon riski ve toprağın zarar görmesi açısından göz önüne alınması gereken durumlardır. Bu çalışma, İstanbul Orman Bölge Müdürlüğü, Şile Orman İşletme Müdürlüğü, Sahilköy Orman İşletme Şefliği içerisindeki ormanlık alanlarda yapılmıştır. İki farklı sürütme yolu ",
+   "outlet": "Istanbul University - AVESIS",
+   "date": "2018",
+   "url": "https://openalex.org/W7241517509",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Trakya Bölgesinde Traktör Satın Alma Tercihlerini Etkileyen Faktörlerin Belirlenmesi",
+   "text": "Bu çalışmada, Trakya bölgesinde ayçiçeği ve buğday üreten işletme sahiplerinin traktör satın alma davranışlarını etkileyen faktörlerin belirlenmesi amaçlanmıştır. Çalışmanın materyalini 113 adet işletme sahibi ile yüz yüze yapılan anket çalışmasından elde edilen veriler oluşturmaktadır. Trakya bölgesindeki işletmelerin arazi büyüklükleri, traktör sayısı, yaşı ve gücü belirlenmiş, işletme sahiplerinin traktör satın alırken seçimini etkileyen önemli faktörlerin hangileri olduğu saptanmaya çalışılmıştır. Çalışma sonucuna göre; işletmelerde kullanılan ortalama traktör gücü 85,39 bg, yıllık ortalama traktör kullanım süresi ise 368,34 saat olarak belirlenmiştir. Traktör satın alırken işletme sahiplerinin davranışlarını en çok etkileyen kriterler traktörün yakıt tüketiminin düşük olması, traktörün kabinli olması, traktörün fiyatı, servis ve yedek parçanın ucuz olması ve traktörün gücü olarak be",
+   "outlet": "Balkan Journal of Social Sciences Balkan Sosyal Bilimler Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.55589/bsbd.1197811",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Temiz üretim yöntemlerinin traktör üretimi yapan bir tesiste irdelenmesi",
+   "text": "Dünya üzerinde uygulanan temiz üretim tekniklerinin ve yöntemlerinin otomotiv sektöründe, bilhassa traktör alanında, kullanılan üretim prosesleri açısından irdelenmesi, temiz üretimin otomotive uygulanabilirliğinin incelenmesi ve gerekli proses iyileştirmelerinde bulunulması amaçlanmaktadır. Çalışma kapsamında Ankara'da faaliyet gösteren bir traktör üretim tesisi incelenmiştir. Traktör üretim tesisi entegre kalite yönetimini ve dünya klasında üretim yöntemlerini benimsemiştir. Bu kapsamda üretim başta olmak üzere sürekli iyileştirme çalışmaları yapılmaktadır. Tez çalışması kapsamında üretim aşamalarında çevreye yönelik olarak yapılan iyileştirmeler incelenmiştir. İyileştirme projelerinin maliyet, verimlilik ve kazanç edinimleri ortaya konulmuştur. Son adımda ise tesisin uygulayabileceği bir projenin fizibilite çalışması gerçekleştirilmiştir.",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W3091890455",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bir Turboşarjlı Traktör İçin Farklı Boyutlu Termoelektrik Jeneratör Modülleri",
+   "text": "Bu çalışma, turboşarjlı bir traktörün kompresörü ile ara soğutucusu (intercooler) arasına yerleştirilen termoelektrik jeneratör sisteminin voltaj değerlerinin sayısal analizini içermektedir. Mevcut literatürde otomobillerin termoelektrik jeneratörlerinde egzoz gazlarının ısıl enerjisi kullanılırken, bu çalışmada alternatif olarak, termoelektrik jeneratörde, kompresörde sıkıştırılan havanın ısıl enerjisi kullanılmıştır. Bu durum mevcut çalışmanın özgünlüğünü oluşturmuştur. Ayrıca p ve n tipi termoelementlerin kesit alanlarının, ısıl enerjiden elektrik enerjisine olan enerji dönüşümü üzerindeki etkisi araştırılmıştır. Bu amaçla aynı sayıda termokupllardan oluşan ancak farklı kesit alanlara sahip olan TGM-199-1.4-2.0 (ticari modül), TGM-199 1.5-2.0 (tasarlanan modül) ve TGM-199-1.6-2.0 (tasarlanan modül) olmak üzere üç farklı modülün sayısal analizleri gerçekleştirilmiştir. Sayısal analizle",
+   "outlet": "İstanbul Gelişim Üniversitesi - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7238598813",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’de traktörleşme ve tarımsal değişim: 1950’ler Traktör Devrimi ve sonrası",
+   "text": "Bu araştırma kapsamında, 1950’li yıllarda Demokrat Parti döneminde Marshall Planı yardımları ve devlet teşvikleriyle yaygınlaşan “Traktör Devrimi\"nin, Türkiye’nin tarımsal ve toplumsal yapısında yarattığı dönüşüm araştırılacaktır. Tarımda makineleşme sürecinin üretim teknikleri ve verimlilik üzerindeki etkileri; dönemin iktisadi politikaları, teknik altyapı sorunları ve çevresel sonuçları bağlamında değerlendirilecektir. Ayrıca traktörün kırsal kesimde işgücü yapısını değiştirmesi, köyden kente göçü hızlandırması ve köy içinde bir statü sembolü haline gelerek sosyal hiyerarşiyi yeniden şekillendirmesi, sözlü tarih tanıklıkları ve literatür çerçevesinde incelenecektir.",
+   "outlet": "Bilkent University Institutional Repository (Bilkent University)",
+   "date": "2026",
+   "url": "https://openalex.org/W7197778193",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Hafif hibrit traktörlerde düşük yakıt tüketimi ve emisyon salımı için hibrit modların analizi",
+   "text": "Günümüzde çevresel endişelerin artması, otomotiv endüstrisini daha düşük emisyonlu araçlar üretmeye yöneltmiştir. Emisyon regülasyonlarının sıkılaştırılması, yol üstü araçlarda olduğu gibi yol dışı araçlarda da hibritleşme sürecini hızlandırmıştır. Traktörler, tarım sektörünün temel araçları olarak geleneksel içten yanmalı motorlarla uzun süredir güçlendirilmiştir. Ancak, günümüzde hibritleşme konsepti traktörlerde enerji verimliliğini arttırmak, emisyonları azaltmak ve sürdürülebilir tarım uygulamalarını teşvik etmek amacıyla giderek daha fazla benimsenmektedir. Hibrit araçlar için mevcut enerji yönetim stratejilerinde basitliği, güvenilirliği ve uygulama kolaylığı nedeniyle kural bazlı yaklaşımlar tercih edilmektedir. Bu çalışma, dizel-elektrikli hibrit traktör için gerçek zamanlı optimizasyona dayalı bir Enerji Yönetimi Stratejisi (EYS) olan Eşdeğer Yakıt Tüketimi Minimizasyonu Yöntem",
+   "outlet": "Yildiz Technical University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7219186308",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Compactación de un Vertisol debido al tránsito y diferentes masas de tractores agrícolas",
+   "text": "La compactación del suelo es una de las áreas más importantes de la investigación para la protección del ambiente a nivel mundial. Los problemas de compactación del suelo se presentan con mucha frecuencia en áreas donde se tiene una mecanización agrícola extensiva e intensiva. Al respecto, esta investigación tiene como objetivodeterminarelgradodecompactaciónproducido por el tránsito de tractores con diferentes sistemas de rodaje, masas e inflado de sus neumáticos, en un Vertisol. Para tal efecto se probaron tres tipos de tránsito rodado (3, 5 y 10 pasadas de tractores con diferentes masas). La presión media específica de uno de los tractores originó un aumento en el grado de compactación del suelo pero, a partir de las 5 pasadas de tránsito, el impacto fue mínimo. El tractor con fórmula 4 x 4 en su sistema de rodaje, fue el que menos alteró el grado de compactación",
+   "outlet": "Revista Mexicana de Ciencias Agrícolas",
+   "date": "2017",
+   "url": "https://doi.org/10.29312/remexca.v6i4.620",
+   "countries": [
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Degradación del suelo por compactación en función de la distribución del peso en los ejes de los tractores agrícolas",
+   "text": "Soil compaction caused by agricultural machinery traffic has a negative effect on a range of soil functions and ecosystem services. Using the information of the agricultural equipment registered in Costa Rica and considering that the average weight limit that resists the soil in friable conditions is 49kN per axis, three scenarios of static weight distribution were proposed in the front and rear axles. It was found that only 3.1% of the tractors with tires exceeded the weight limit, but when the tractor was analyzed with the suspended implement, it was found that the distribution of the load generates an effect in the percentage of excess weight in the axles. The more powerful tractors should use liftingimplements of less weight than their capacity, or use pulling implements so that they do not exceed the limit weight in any of their axes.",
+   "outlet": "Yulök Revista de Innovación Académica",
+   "date": "2020",
+   "url": "https://doi.org/10.47633/yulk.v3i2.221",
+   "countries": [
+    "CR"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estudio sobre la clasificación de la eficiencia energética de los tractores agrícolas",
+   "text": "Resumen: Eficiencia Energética consiste en optimizar la relación entre la cantidad de energía consumida y el servicio final obtenido, por medio de la implementación de medidas a niveles tecnológicos y de gestión. Desde el pasado hasta la actualidad, se han considerado distintos métodos para definir los términos de eficiencia energética en los tractores. En este documento se consideran las variaciones de clasificación que se producen en una muestra de tractores con distintos posibles métodos de clasificación, comparándolos entre ellos y estudiando las limitaciones que tienen dichos ensayos para ser usados en clasificación energética de tractores. Estos sistemas de clasificación son obtenidos de los sistemas de determinación de características de los tractores que se basan en el estudio de los códigos de la OCDE (CODE2, 2014). Es expuesto un nuevo método considerando la robustez de la esta",
+   "outlet": "Congreso Ibérico de Agroingeniería",
+   "date": "2019",
+   "url": "https://doi.org/10.26754/c_agroing.2019.com.3459",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Efecto del tratamiento magnético al diésel en las emisiones de gases de tractores agrícolas",
+   "text": "Introducción: En esta investigación se analizaron las emisiones de gases de escape de tres tractores del parque automotor agrícola de Banes, para evaluar el impacto del tratamiento magnético al diésel con la tecnología magnética NOVAMAG®01, Objetivo: evaluar la reducción de la emisión de gases con efecto invernadero en escape de tractores, a partir del tratamiento magnético al combustible. Método: se realizaron mediciones de la composición de gases de escape de tres tractores agrícolas, utilizando un analizador de gases de combustión Testo 350; dos mediciones en 2022 y otra en 2024; antes y después de instalar la tecnología magnética. Los indicadores medidos fueron las concentraciones de gases de escape: monóxido de carbono (CO), óxidos de nitrógeno (NOx) y dióxido de carbono (CO2) provenientes de la combustión del diésel y la temperatura de salida de los gases, todo con el motor funcion",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2025",
+   "url": "https://doi.org/10.5281/zenodo.16877992",
+   "countries": [
+    "CU"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Teoría de la tracción para tractores agrícolas",
+   "text": "La predicción del rendimiento de tractores agrícolas en combinación con implementos, es no de los aspectos más importantes para lograr una óptima administración de empresas agrícolas, especialmente en estos días donde los precios de los derivados del petróleo y las demandas en la producción agrícola crecen aceleradamente. La determinación del rendimiento de tractores agrícolas no depende únicamente de factores como la fuerza y potencia de tiro, velocidad de trabajo, eficiencia tractiva, patinaje, razón de trabajo y combustible consumido por unidad de área trabajada. Existen otros factores como maniobrabilidad y estabilidad que también juegan un papel muy importante.",
+   "outlet": "Revista Tecnología en Marcha",
+   "date": "2025",
+   "url": "https://openalex.org/W7203565034",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Efecto del tipo de neumático de tractor agrícola en la compactación y rendimiento de tracción en el CIP Illpa UNA - Puno",
+   "text": "La investigación se realizó en el CIP ILLPA, UNA- PUNO, ubicado en el kilómetro 18 de la carretera Puno – Juliaca. Long. Oeste 70º 4’ 50”. Latitud Sur 15º 42’ 30”, con altitud de 3820 msnm., con una extensión superficial de 409.246 ha. Siendo los objetivos en estudio: a) Determinar la diferencia de densidad aparente, porosidad y patinamiento en un Mollisol por efecto del tráfico de 02 tipos de cobertura de neumáticos de tractor agrícola radial y convencional, b) Determinar la presión mecánica que ejercen estos dos tipos de coberturas radiales y convencionales del tractor agrícola en un Mollisol. La investigación fue bajo un enfoque cuantitativo de corte experimental desarrollando un tipo de investigación a nivel explicativo. El tractor usado fue de marca New Holland de doble tracción, Modelo TD05DPLUS 2014. Los variables independiente fueron: Tipo de neumático (convencional y radial), Ca",
+   "outlet": "renati",
+   "date": "2020",
+   "url": "https://openalex.org/W3209209201",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Propuesta de mejora en los procesos de mantenimiento y reparación en tractores agrícolas",
+   "text": "En el estudio se analiza el mantenimiento y reparación de tractores agrícolas, con el objetivo de Proponer mejoras en el mantenimiento y reparación de tractores agrícolas mediante la implementación de procesos que brinden una mayor eficiencia en el desarrollo estas actividades.",
+   "outlet": "Universidad Politécnica Salesiana Repositorio Digital (Universidad Politécnica Salesiana)",
+   "date": "2024",
+   "url": "https://openalex.org/W7126471201",
+   "countries": [
+    "EC"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Mantenimiento del tractor agrícola New Holland modelo TT75 de la Empresa SYSPRECO S.R.L.",
+   "text": "El presente trabajo de investigación se centra en el análisis y desarrollo de un plan integral de mantenimiento para el tractor agrícola New Holland modelo TT75, empleado en diversas actividades agrícolas por la empresa SYSPRECO SRL Este modelo es conocido por su versatilidad y eficiencia en trabajos agrícolas, pero, como toda maquinaria, requiere de un mantenimiento adecuado para maximizar su vida útil y minimizar tiempos de inactividad. El estudio abarca varios aspectos principales como el diagnóstico del estado actual del tractor, que incluye la evaluación de componentes críticos como el motor diésel, el sistema hidráulico, el sistema de transmisión, el sistema eléctrico y los elementos estructurales. Este diagnóstico inicial se llevó a cabo mediante inspecciones visuales, medición de parámetros operativos y revisión del historial de mantenimientos previos. A continuación, se describe",
+   "outlet": "Repositorio Digital de la Universidad José Carlos Mariátegui (Universidad José Carlos Mariátegui)",
+   "date": "2025",
+   "url": "https://openalex.org/W7110686048",
+   "countries": [
+    "PE"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Plan de negocios de una empresa importadora y comercializadora de tractores agrícolas de alta eficiencia para un determinado sector agrícola del Perú",
+   "text": "El desarrollo del presente trabajo es importante ya que permite dar a conocer la realidad sobre el nivel y potencial de mecanización agrícola con el que cuenta las regiones de Lima, Ica, Arequipa, Ayacucho, Junín, Ancash y SanMartín en Perú ya que los mercados actuales cada vez más competitivos exigen que los productores agrarios puedan participar con productos que cumplen con los estándares de calidad exigidos en el contexto internacional, es por ello que los productores deben tener acceso a servicios públicos y privados de asistencia técnica, capacitación, información de mercados, sanidad y crédito que les permita aplicar las nuevas tendencias tecnológicas en la producción. Se menciona estos factores ya que es vital esta capacitación para que el productor sepa exactamente cuándo y qué cultivar ya que en base a esa información se realizará la elección de la maquinaria adecuada. Es por l",
+   "outlet": "Repositorio Institucional UARM",
+   "date": "2019",
+   "url": "https://openalex.org/W7239949747",
+   "countries": [
+    "PE"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Efecto del balanceo de cargas en los ejes de tractores agrícolas sobre la eficiencia de labranza y las propiedades físico-mecánicas de un suelo vertisol",
+   "text": "Introduction. Due to the high worldwide rate of soil degradation, it is necessary to look for agricultural practices that promote soil conservation. Objective. To assess the tractor axle load balancing dedicated to tillage, through different counterweights distributions, to improve the physical, mechanical, and hydraulic properties of a vertisol and the efficiency of tillage operation. Materials and methods. Three different load balances were set on the front and rear axles, being 40-60%, 30-70% and 50-50%, by adding counterweights to the rear axle of the tractor. Field samples were taken at a depth of 15 cm in 3 sampling stages (before, immediately and 2 months after tillage), in a grass (Digitaria decumbens Stent) cultivated lot. Soil water content, bulk density, plastic limits, soil penetration resistance, as well as the water needs of the crop according to the treatments were analyze",
+   "outlet": "Agronomía Costarricense",
+   "date": "2023",
+   "url": "https://doi.org/10.15517/rac.v47i1.53968",
+   "countries": [
+    "CR"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design of an Automatic Steering System in a Small Farm Tractor",
+   "text": "This study, an additional electro hydraulic circuit was designed and assembled to a conventional hydraulic steering circuit of a small farm tractor (Kubota L4708). The proposed hydraulic circuit is able to connect with a microcontroller which was programmed to command the steering system by using a pre-calculation path way. It is not only flexible to merge with a GPS or a visual navigation module but the system also has a manual/auto mode, easy for replacement and maintenance. The design that is suitable for farming comprises of a 4/3 electro hydraulic proportional valve with infinite position as a main steering actuator. The proportional valve allows the left/right position and velocity control of the front wheels while pressure in the system can be adjusted by proportional feature of the valve and a separated PID control loop via an identified system transfer function.",
+   "outlet": "International Symposium on Wireless Personal Multimedia Communications (WPMC)",
+   "date": "2018",
+   "url": "https://doi.org/10.1109/wpmc.2018.8713139",
+   "countries": [
+    "TH"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Actuating force for transmission controls in small farm tractor considering driver’s comfort",
+   "text": "Tractor drivers are exposed to a lot of physical and mental stress during field operations. In small tractor, lessspace is available in workspace for tractor driver. Therefore, proper design of controls in workspace of small tractoris imperative. A study was carried out at ICAR-Indian Agricultural Research Institute during 2021 to compare theworkspace configuration of small tractor with Indian Standard IS 12343:1998 and measure force requirements ofselected transmission controls. Most of the frequently used controls in the workspace of the selected tractor arelocated at a range less than recommendations of the Indian Standard IS 12343:1998. Force measurements of selected transmission controls were performed in a field of size 30 × 15 m2. Tractor was attached with three implements (i.e. rotary tiller, cultivator and planter) and operated by three different operators. It was observed that ",
+   "outlet": "The Indian Journal of Agricultural Sciences",
+   "date": "2022",
+   "url": "https://doi.org/10.56093/ijas.v92i7.113598",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design of a mechanical system for tillage tool depth control on small farm tractor",
+   "text": "Tractor implements increase the risk of injury by destabilizing the tractor, and therefore they must be designed with caution and mechanical integrity. Tillage tool attachment systems must be designed to determine a tool's maximum depth into the soil and withstand the resulting forces from the soil. The following paper presents a design for an attachment system that incorporates a self-locking rack and pinion jack, load-bearing sliding surfaces, and rack clamp that is used to secure the cultivator sweep. The design is evaluated for deformation and deflection at the maximum theoretical loads using Finite Element Analysis. The design successfully minimizes deflection, but exhibits stresses higher than the material yield stress in a small area. After slight modifications to the bar attachment structure in a future design iteration, the tillage tool design will be ready to test in the field.",
+   "outlet": "DSpace@MIT (Massachusetts Institute of Technology)",
+   "date": "2017",
+   "url": "https://openalex.org/W2778861032",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Ideation, realization and experimentation of prototype device for measuring farm tractor fuel consumption during dyno tests",
+   "text": "One of the most difficult practical problems to overcome when testing agricultural machines (tractors) at the dyno is measuring the fuel consumption and assessing the engine's global efficiency. Indeed, diesel engines have two fuel-lines: a delivery line (from the tank to the cylinders), and a return line, to convey back in the tank the fuel not injected as a consequence of the accelerator position and pump settings. In principle, to measure the consumption, known the delivery flowrate (proportional to the engine speed), a single flowmeter could be used in the return line only (having a variable flow); unluckily, the real suction flowrate is generally unknown, varying with the model and vehicle age (i.e., with the pump components' wear), so two flowmeters are always needed. But there is another metrological problem to consider: a flowmeter inserted in series in a fuel-supply line could s",
+   "outlet": "Engineering for Rural Development",
+   "date": "2018",
+   "url": "https://doi.org/10.22616/erdev2018.17.n446",
+   "countries": [
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "FIELD TESTING OF COMPACTION CHARACTERISTICS FOR FARM TRACTOR UNIVERSAL 445",
+   "text": "In the past few decades, size and weight of agricultural machinery have increased significantly, and as a consequence, the severity and depth to which the stress is transmitted into agricultural soil have increased. The objective of experimental determinations was to study the influence of some factors characteristics to compaction: tire inflation pressure, wheel load and contact pressure on the contact area between tire and soil, as well as 2D and 3D mapping of pressure distribution in the footprint. The front tire of the U445 Romanian agricultural tractor was tested at five tire inflation pressures: 100, 150, 200, 250 and 300 kPa, obtaining contact areas between 0.0252 – 0.0349 m2 and contact pressures between 98 - 136 kPa.",
+   "outlet": "INMATEH Agricultural Engineering",
+   "date": "2019",
+   "url": "https://doi.org/10.35633/inmateh-59-27",
+   "countries": [
+    "RO"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Timber Extraction by Farm Tractors in Low-Removal-Intensity Continuous Cover Forestry: A Simulation of Operational Performance and Fuel Consumption",
+   "text": "Farm tractors represent a possible option for forwarding operations in continuous cover forestry, given the generally lower removal intensities, relatively high dispersion of timber, and heightened concerns regarding the environmental impact of operations. This study evaluated the performance of a farm tractor fitted with an externally operated crane and a bunk for forwarding operations, using field-documented data on operational speed, production, and fuel use, as well as data from high-resolution video recordings for a detailed time-and-motion study. Using this knowledge, performance simulations were run based on extraction distance and log size, to describe the variability in fuel use, cycle time, and productivity, and to estimate the operational cost. The results of the simulation showed important differences in operational speed across different work elements, involving machine move",
+   "outlet": "Forests",
+   "date": "2024",
+   "url": "https://doi.org/10.3390/f15081422",
+   "countries": [
+    "RO"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Exhaust emission from agricultural farm tractor in the course of ploughing",
+   "text": "",
+   "outlet": "Journal of Research and Applications in Agricultural Engineering",
+   "date": "2017",
+   "url": "https://openalex.org/W2981627346",
+   "countries": [
+    "PL"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Productivity and Fuel Consumption in Skidding Roundwood on Flat Terrains by a Zetor Farm Tractor in Group Shelterwood Cutting of Mixed Oak Forests",
+   "text": "Productivity assessment studies are essential in forest operations, mainly because their results enable operational planning and rate setting, the development of equitable payment systems, the assessment of environmental performance, the assessment of improvements brought by technology development, and the optimization of larger forest-based systems. This study examines productive performance and fuel consumption in farm-tractor based skidding operations implemented in flat terrain oak harvesting by developing detailed statistics and predictive models on skidding performance. Two felling areas were selected to monitor the operations, and detailed statistics and predictive models were developed at two resolutions by an end-to-end assessment. Based on 56 observed work cycles, and for average values of the number of logs, payload volume, winching distance and extraction distance of 4.96, 1.",
+   "outlet": "Forests",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/f13081294",
+   "countries": [
+    "RO"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "POWER SUPPLY OF FARM TRACTOR INDUSTRY IN RUSSIA",
+   "text": "Determining the prospects for the development of the tractor fl eet in Russia and its supplying with power units is an important task in establishing a technological foundation to eff ectively tackle the problems of agricultural production. Taking into consideration the indicator of power supply in agriculture in the world’s economically developed countries, the authors consider the domestic needs in agricultural tractors and engines. As a result of the analysis, it is shown that the fl eet of agricultural tractors is at a low level of about 200 thousand units, and it requires further serious development. To ensure eff ective agricultural production, it is necessary to balance the level of farm tractor availability in Russia with that of economically advanced countries. The indicator of 4 kW/ha was taken as a promising level of tractor availability, and the required number of tractors wa",
+   "outlet": "Agroinženeriâ",
+   "date": "2021",
+   "url": "https://doi.org/10.26897/2687-1149-2021-2-4-8",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Analysis of Air Pollutant Emission Inventory from Farm Tractor Operations in Korea",
+   "text": "Due to the decline in the agricultural labor force and rapid aging of farmers, agricultural machinery is becoming larger, higher-performance, and diversified. In this study, an air pollutant emission inventory for agricultural tractors was analyzed and compared with the inventory developed by a national agency. Agricultural tractors include walking and riding tractors and, further, riding tractors were divided into three subcategories based on their engine size. In addition, tractor emissions were classified according to the usage time of each operation. Seven air pollutants, such as CO, NOx, SOx, TSP, VOCs (PM10), PM2.5, and NH3, were included in the inventory. The results showed that the total yearly emissions in 2017 were 3300 Mg, 9110 Mg, 4 Mg, 567 Mg, 522 Mg, 759 Mg, and 33 Mg for CO, NOx, SOx, TSP, VOCs, PM10, PM2.5, and NH3, respectively. The most emitted air pollutant in the tran",
+   "outlet": "International Electronic Conference on Applied Sciences (ASEC)",
+   "date": "2021",
+   "url": "https://doi.org/10.3390/asec2021-11187",
+   "countries": [
+    "KR"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Analysis of the Possibilities of Reduction of Exhaust Emissions from a Farm Tractor by Retrofitting Exhaust Aftertreatment",
+   "text": "The paper evaluates particulate matter emissions and exhaust gas components from retrofitted engines of non-road vehicles measured under actual operating conditions. The content is divided into three main parts: formation of guidelines, production of the filter and emission tests. The obtained results clearly indicate excess PM and PN emissions from the engine under actual operating conditions when compared to the limits outlined in the type approval standards. Moreover, it was observed that the actual conditions are reflected to a very small extent at the points included in the stationary homologation test cycle. Based on these observations, the authors decided to modify the stationary test cycle. The measured exhaust gas compositions and their mass flow rates were used to create the geometry of the newly developed filter. The paper contains detailed results of the relative specific exh",
+   "outlet": "Energies",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/en15217963",
+   "countries": [
+    "PL"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Effects of Biodiesel on the Performance and Gas Emissions of Farm Tractors’ Engines: A Systematic Review, Meta-Analysis, and Meta-Regression",
+   "text": "The need for the decarbonization of heavy-duty vehicles requires a deep understanding about the effects of biofuels, which represent a viable pathway to cut the emissions in the hard-to-abate sectors, like agricultural tractors. A novel meta-analysis approach can help to thoroughly investigate the effects of biodiesel blends on farm tractor engines in terms of performance and emissions. Studies were identified using the main keywords related to internal combustion engines in prominent scientific databases. Standardized mean differences were calculated for each study to evaluate engine performance and gas emissions. Mixed-effects regression models were developed to investigate performance and environmental pollution changes over different biodiesel blending ratios, biodiesel sources, and engine types. The analysis revealed significant effects of biodiesel blending ratio on decreasing torq",
+   "outlet": "Energies",
+   "date": "2024",
+   "url": "https://doi.org/10.3390/en17174226",
+   "countries": [
+    "IR",
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A Review of Cost Analysis Study of Farm Tractor",
+   "text": "Today, tractor is one of the most important power sources in agriculture. Effect of tractor power on agriculture is considerable. The use of modern technology during latter decades resulted in rapid growth of farm production. Tractors and farm machinery are important samples of this modern technology. The quality of inputs of mechanization and consequently land and labor productivity in both situations, may differ considerably. The study was planned and conducted during year 2015-16. The tractors were selected from the directorate of farm CCSHAU, Hisar, Central state farm, hisar and proximity area farmers. In our survey we calculate the actual value of the fuel consumption of tractor from the log book of directorate farm CCSHAU, Central state farm hisar, various farmers and dealers of various tractor agencies. Insurance is taken 1.5-2% from tractor operator farmers and dealers. After int",
+   "outlet": "International Journal of Current Microbiology and Applied Sciences",
+   "date": "2020",
+   "url": "https://doi.org/10.20546/ijcmas.2020.903.335",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "THE PERFORMANCE OF FARM TRACTORS AS REPORTED BY CAN-BUS MESSAGES",
+   "text": "Tractors and agricultural machinery have been designed specifically for land preparation, tillage, and other agricultural operation‘s tasks. Tractors are the primary source of power in farms and fields. Thus, to obtain the optimum output from them, proper management and utilization is needed. Agricultural machinery performance has been studied over the past three decades and optimum results have been obtained for different kinds of agricultural machinery. In general, the evaluation of agricultural machinery using traditional methods is problematic as they are time consuming and labor intensive. Moreover, by using the common evaluation methods it is typically difficult to obtain accurate and instant results. Accurate measurements of field performance parameters are required for monitoring machinery performance and management decisions. Recently, the improvement in the electronics technolo",
+   "outlet": "ASABE Annual International Meeting",
+   "date": "2016",
+   "url": "https://doi.org/10.13031/aim.20162461746",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "An Engineering Review of the Farm Tractor's Evolution to a Dominant Design",
+   "text": "This paper explains the origin and merits of the dominant farm tractor design, which has endured since the 1940s. Understanding the origins and rationale for this dominant design enables engineers to appreciate its merits, and understand its drawbacks, which could be addressed in future designs. Additionally, the methods used in this paper to study tractor evolution are applicable to the study of other products with a longstanding dominant design. Two themes are covered in this paper: first, the historical context that directed the farm tractor's design evolution is presented; and second, a terramechanics‐based tractor model is used to analyze why the dominant design is conducive to good performance. The prominent characteristics of the dominant tractor design are its weight distribution, wheel layout, tool location, and construction. Its weight distribution maximizes drawbar pull by pla",
+   "outlet": "Journal of Mechanical Design",
+   "date": "2019",
+   "url": "https://doi.org/10.1115/1.4042338",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Front end loader with automatic levelling for farm tractors",
+   "text": "",
+   "outlet": "Biosystems Engineering",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.biosystemseng.2016.05.011",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Towards sustainable farming: A state of art review on electrification of a farm tractor",
+   "text": "The scientific aim of this work is to review the technological transition from internal combustion engine (ICE) tractors to battery electric tractors (BETs), with a focus on powertrain technologies, traction motors, and power converter topologies, in the context of advancing sustainable farming practices. The subject of the research was to obtain a comprehensive understanding of the benefits and challenges associated with BETs, including their impact on reducing emissions and enhancing efficiency in agricultural operations. This study extends the existing research in the electrification of agricultural machinery by exploring cutting-edge charging strategies, particularly those integrated with renewable energy sources such as solar and wind. The advantages and limitations of these charging methods are thoroughly analysed, with solar charging identified as a promising solution for BETs. Fu",
+   "outlet": "Results in Engineering",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/j.rineng.2025.104403",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Market potential of electric farm tractors in Germany",
+   "text": "The electrification of agricultural machinery represents a promising pathway to reduce greenhouse gas emissions and increase energy efficiency in the farming sector. This paper analyzes the market potential of electric farm tractors in Germany, focusing on structural and energy-economic characteristics that create particularly favorable conditions for their adoption. A unique driver is the large number of photovoltaic (PV) installations whose feed-in tariffs are expiring. Many German farms will increasingly face declining revenues from electricity feed-in, motivating new strategies for on-site electricity use. Electric tractors offer a direct opportunity to utilize self-generated renewable electricity while reducing dependence on fossil fuels. At the same time, persistently high diesel prices significantly increase operating costs for conventional tractors and strengthen the economic att",
+   "outlet": "",
+   "date": "2026",
+   "url": "https://doi.org/10.13031/aim.202600910",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "needs": [
+  {
+   "type": "better_exists",
+   "driver": "energy_cost",
+   "crops": [],
+   "region": [
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S33",
+    "S89",
+    "S90"
+   ],
+   "tr": {
+    "title": "Ağır tarla operasyonlarında bataryalı elektrikli traktörlerin yüksek enerji darboğazı",
+    "statement": "Fosil yakıt bağımlılığını ve emisyonları sıfırlamak için elektrikli traktör talebi artmaktadır; ancak yüksek güç gerektiren operasyonlarda şebeke ve batarya kısıtları bulunmaktadır.",
+    "shortfall": "Yoğun tarla operasyonlarında traktörün günlük enerji ihtiyacının tek bir işletmede günlük 3.000 kWh düzeyine ulaşabilmesi, mevcut batarya enerji yoğunluğu ve çiftlik elektrik altyapısı ile karşılanamamaktadır.",
+    "better_versions": "Bataryalı elektrikli traktörler (BET) ve çiftlik tipi fotovoltaik (PV) şarj sistemleri.",
+    "why_not_adopted": "Ağır çekiş işlerinde ortaya çıkan devasa günlük elektrik tüketimini (günde 3.000 kWh'e varan) karşılayacak batarya ağırlığı, maliyeti ve şarj altyapısı sınırları.",
+    "requirement": "Günlük 3.000 kWh seviyesindeki ağır tarla iş yüklerinde kesintisiz çalışmayı mümkün kılan veya işletme içi yenilenebilir enerji altyapısıyla hızlı ikame edilebilen enerji depolama/güç mimarisi."
+   },
+   "en": {
+    "title": "Extreme daily energy demand bottleneck in battery electric tractors for heavy field tasks",
+    "statement": "Electrification of tractors offers significant emissions and fuel cost reductions, but high-load field work demands power levels that outstrip current farm-scale battery and charging capabilities.",
+    "shortfall": "Demanding operational cycles requiring up to 3,000 kWh per day cannot be sustained by current battery pack densities and available on-farm charging grids.",
+    "better_versions": "Battery electric tractors (BETs) paired with on-farm photovoltaic (PV) generation.",
+    "why_not_adopted": "Prohibitive battery weight, excessive charging downtime, and grid limitations when dealing with intense daily energy demands reaching 3,000 kWh.",
+    "requirement": "Energy storage and power supply architecture capable of sustaining heavy draft operations requiring up to 3,000 kWh daily without operational interruption."
+   },
+   "strength": "strong",
+   "id": "m30-N1"
+  },
+  {
+   "type": "inadequate",
+   "driver": "safety",
+   "crops": [],
+   "region": [
+    "ES",
+    "global"
+   ],
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S12",
+    "S14",
+    "S15",
+    "S16",
+    "S18",
+    "S19",
+    "S21"
+   ],
+   "tr": {
+    "title": "Karayolu intikalinde yetersiz görünürlük ve ekipman kaynaklı ölümcül çarpışmalar",
+    "statement": "Traktörlerin kamuya açık yollarda intikali sırasında arkadan çarpma, asılı/çekilen ekipmanlara çarpma ve diğer araçlarla (furgonet, otomobil, motosiklet, bisiklet) ölümcül kaza riski sürmektedir.",
+    "shortfall": "Mevcut aydınlatma, sinyalizasyon ve pasif işaretlemeler, özellikle gece şartlarında veya hızlı akan trafikte arkadan gelen sürücülerin traktörün ve arkaya takılı geniş ekipmanların boyutunu ve düşük hızını zamanında algılamasını sağlayamamaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Karayolunda intikal esnasında takılı ekipmanın genişlik ve derinlik sınırlarını arkadan ve yandan gelen sürücülere net şekilde bildiren, gece sürüşünde algılanabilirliği artıran entegre uyarı ve sinyalizasyon mimarisi."
+   },
+   "en": {
+    "title": "Inadequate visibility and fatal collision risks during road transit with implements",
+    "statement": "Transit of farm tractors on public roads presents persistent risks of rear-end collisions and fatal crashes with other vehicles (vans, cars, motorcycles, bicycles) due to speed disparities and trailing implements.",
+    "shortfall": "Standard lighting, signaling, and passive markings fail to give oncoming or trailing drivers sufficient warning regarding the low operating speed and the full profile or width of rear-mounted implements, particularly at night.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Integrated signaling and awareness architecture clearly defining the complete dimensional envelope of rear-mounted implements to approaching traffic during road transport."
+   },
+   "strength": "medium",
+   "id": "m30-N2"
+  },
+  {
+   "type": "inadequate",
+   "driver": "soil",
+   "crops": [],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S63",
+    "S64",
+    "S72",
+    "S77"
+   ],
+   "tr": {
+    "title": "Asılı ekipman kombinasyonlarında aks yükü dağılımının zemin taşıma sınırını aşması",
+    "statement": "Modern traktörlerin yüksek gücü ve artan ağırlığı, özellikle asılı (hidrolik kollarda taşınan) ekipmanlar eklendiğinde aks yükü dağılımını bozarak zemin taşıma kapasitesini aşmakta ve derin toprak sıkışmasına yol açmaktadır.",
+    "shortfall": "Lastikli traktörler tek başlarına 49 kN aks yükü sınırını çoğunlukla aşmasa da, ağır asılı ekipmanlar takıldığında statik ve dinamik yük dağılımı aks limitlerini aşmakta; mevcut traktörler zemin ezilmesini ve taban sıkışmasını önleyecek dinamik aks dengelemesini sağlayamamaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Asılı ve çekilen ağır ekipman konfigürasyonlarında aks başına düşen yükün kritik 49 kN eşiğinin altında kalmasını sağlayacak dinamik yük dengeleme ve optimize edilmiş zemin temas yüzeyi gereksinimi."
+   },
+   "en": {
+    "title": "Axle load imbalance and soil bearing limit exceedance with mounted implements",
+    "statement": "The increasing weight of modern tractors combined with heavy three-point mounted implements alters static axle load distribution, exceeding soil mechanical bearing limits and worsening subsoil compaction.",
+    "shortfall": "While only 3.1% of wheeled tractors alone exceed the 49 kN per axle bearing limit under friable soil conditions, adding mounted implements shifts weight excessively to the rear axle, exceeding permissible soil bearing limits.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Axle load balancing and weight management capability ensuring that wheel loads do not exceed the critical 49 kN per axle limit under varying implement loads."
+   },
+   "strength": "medium",
+   "id": "m30-N3"
+  },
+  {
+   "type": "inadequate",
+   "driver": "precision_data",
+   "crops": [],
+   "region": [
+    "TR",
+    "global"
+   ],
+   "sources": [
+    "S52",
+    "S76"
+   ],
+   "tr": {
+    "title": "Arazide gerçek zamanlı yakıt tüketiminin çift hatlı sistemlerde hassas ölçülememesi",
+    "statement": "Tarımsal operasyonlarda mekanizasyon maliyetlerini yönetmek için parsel bazında anlık yakıt tüketimi verisine ihtiyaç duyulmakta; fakat sahada pratik ve hassas ölçüm yapılamamaktadır.",
+    "shortfall": "Dizel motorlardaki besleme ve geri dönüş hattından oluşan çift hat yapısı, pompa aşınmasına bağlı değişen debi ve harici ölçüm ekipmanlarının sahada güç ihtiyacı ve montaj zorluğu nedeniyle yerinde hassas yakıt ölçümü yapılamamakta, kaba depo tamamlama yöntemine mahkûm kalınmaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Motorun besleme ve geri dönüş hatlarındaki debi farkını kalıcı veya kolay takılabilir sensörlerle harici güç ünitesine ihtiyaç duymadan arazi parselinde anlık ölçen entegre telemetri/ölçüm altyapısı."
+   },
+   "en": {
+    "title": "Inability to accurately measure on-field real-time fuel consumption in dual-line diesel circuits",
+    "statement": "Accurate plot-level mechanization cost analysis requires instantaneous in-field fuel consumption data, but current tractors lack simple, continuous on-board measurement systems.",
+    "shortfall": "Dual fuel line configurations (supply and return lines with variable recirculation) prevent single-sensor flow tracking, while external logging setups suffer from mounting complexity and on-field auxiliary power issues, forcing reliance on inaccurate manual tank fill-up methods.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Integrated measurement architecture capable of resolving differential flow between fuel supply and return lines in real-time under field conditions without requiring external test equipment."
+   },
+   "strength": "medium",
+   "id": "m30-N4"
+  },
+  {
+   "type": "inadequate",
+   "driver": "energy_cost",
+   "crops": [],
+   "region": [
+    "TR"
+   ],
+   "sources": [
+    "S46",
+    "S47"
+   ],
+   "tr": {
+    "title": "Kabin iklimlendirmesi ve yakıt sıcaklığı kaynaklı motor gücü ve verim kayıpları",
+    "statement": "Sıcak yaz şartlarında operatör konforu için klima kullanımı ve yakıtın motor ısısıyla ısınması, traktörün net motor gücünü ve kuyruk mili (PTO) verimini belirgin şekilde düşürmektedir.",
+    "shortfall": "Klima devreye girdiğinde özgül yakıt tüketimi artmakta ve kuyruk mili verimi düşmektedir; ayrıca yakıt sıcaklığının yükselmesi motor gücünde %3,49'a varan kayba yol açmakta, mevcut yakıt ve soğutma sistemleri bu termal performansı dengeleyememektedir.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Klima yükünün PTO verimi üzerindeki parazitik etkisini asgariye indiren ve yakıt sıcaklığını sabit tutarak motor gücündeki %3,49'luk dalgalanmayı önleyen termal ve yardımcı güç yönetim sistemi."
+   },
+   "en": {
+    "title": "Engine power and PTO efficiency degradation from cabin air conditioning and fuel temperature variations",
+    "statement": "High ambient operating temperatures necessitate cab air conditioning and cause fuel heating, both of which degrade tractor engine output and power take-off (PTO) efficiency.",
+    "shortfall": "Activating the air-conditioning system raises specific fuel consumption and drops PTO efficiency, while elevated fuel temperatures cause engine power losses of up to 3.49% under operating loads.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Thermal and auxiliary management capable of stabilizing fuel temperatures to prevent up to 3.49% power loss while mitigating parasitic cabin cooling loads on PTO efficiency."
+   },
+   "strength": "medium",
+   "id": "m30-N5"
+  },
+  {
+   "type": "inadequate",
+   "driver": "labour",
+   "crops": [],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S74"
+   ],
+   "tr": {
+    "title": "Küçük çiftlik traktörlerinde ergonomi eksikliği ve aşırı aktarma kumanda kuvvetleri",
+    "statement": "Küçük ölçekli çiftlik traktörlerinde kısıtlı kabin/platform alanı, operatörlerin aktarma organlarını kontrol ederken aşırı fiziksel ve zihinsel yüke maruz kalmasına yol açmaktadır.",
+    "shortfall": "Küçük traktörlerde sık kullanılan transmisyon kumandaları IS 12343:1998 standardının önerdiği ergonomik erişim sınırlarının dışında kalmakta ve aşırı kumanda kuvveti gerektirerek operatör yorgunluğuna neden olmaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Kompakt şasi kısıtlarına rağmen IS 12343:1998 standardına uygun erişim mesafeleri ve operatör yorgunluğunu önleyecek düzeyde düşük kumanda aktivasyon kuvveti sağlayan ergonomik kumanda düzeni."
+   },
+   "en": {
+    "title": "Operator ergonomic strain and excessive transmission control forces in small farm tractors",
+    "statement": "Restricted operator space in small agricultural tractors exposes drivers to significant physical fatigue and mental stress during continuous field operations.",
+    "shortfall": "Frequently used transmission controls in small tractors deviate from recommendations in standard IS 12343:1998, requiring excessive actuating forces within a constrained spatial configuration.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Transmission control actuation geometry and force thresholds engineered to comply with IS 12343:1998 within limited small-tractor operator stations."
+   },
+   "strength": "weak",
+   "id": "m30-N6"
+  }
+ ],
+ "rejected": [],
+ "born_for": {
+  "tr": "1940'lardan bu yana süregelen baskın traktör tasarımı; çeki demiri çekiş gücünü azamiye çıkarmak amacıyla ağırlığı tahrik aksına aktaracak şekilde konumlandırmak, toprak işleme ve tarla operasyonlarında merkezi bir mekanik çekiş ve güç kaynağı sağlamak amacıyla geliştirilmiştir.",
+  "en": "The dominant tractor design established since the 1940s was engineered to maximize drawbar pull by configuring weight distribution over the drive wheels and to provide a centralized mechanical draft and power source for tillage and field operations."
+ },
+ "not_found": {
+  "tr": "Traktör alımını erteleyen yüksek makine edinim ve girdi maliyetlerini (S31, S32) doğrudan sahada hafifletecek yeni nesil modüler/hafif şasi mekanik tasarım parametrelerine dair veri bulunamamıştır.",
+  "en": "Data regarding specific mechanical design parameters for modular or lightweight chassis directly mitigating the climbing capital acquisition costs delaying tractor purchases (S31, S32) is missing."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "linked": [
+  {
+   "id": "c41-P3",
+   "crop": "c41",
+   "crop_tr": "Mercimek",
+   "crop_en": "Lentil",
+   "strength": "medium",
+   "machine": true,
+   "tr": "Hasat-harman mekanizasyonunda yüksek dane dökülme ve kayıp oranları",
+   "en": "High grain shattering and loss rates during mechanical harvesting and threshing"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T18:22:13+00:00",
+ "generated": "2026-12-23T16:26:03+00:00",
  "order": [
   "c40",
   "c43",
@@ -167,6 +167,45 @@
    "news": 45,
    "papers": 45,
    "model": "gemini-3.8-flash"
+  },
+  {
+   "crop": "c09",
+   "tr": "Lahana",
+   "en": "Cabbage",
+   "date": "2026-12-23",
+   "status": "ok",
+   "problems": 8,
+   "rejected": 0,
+   "machine": 1,
+   "news": 45,
+   "papers": 45,
+   "model": "gemini-3.5-flash"
+  },
+  {
+   "crop": "c10",
+   "tr": "Brokoli & karnabahar",
+   "en": "Broccoli & cauliflower",
+   "date": "2026-12-23",
+   "status": "ok",
+   "problems": 8,
+   "rejected": 0,
+   "machine": 0,
+   "news": 50,
+   "papers": 40,
+   "model": "gemini-3.6-flash"
+  },
+  {
+   "crop": "c11",
+   "tr": "Havuç",
+   "en": "Carrot",
+   "date": "2026-12-23",
+   "status": "ok",
+   "problems": 7,
+   "rejected": 0,
+   "machine": 2,
+   "news": 45,
+   "papers": 45,
+   "model": "gemini-3.6-flash"
   },
   {
    "crop": "c14",

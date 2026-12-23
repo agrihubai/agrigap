@@ -1,0 +1,1408 @@
+{
+ "crop": "c09",
+ "tr": "Lahana",
+ "en": "Cabbage",
+ "date": "2026-12-23",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "120 Bin Kara Lahana Sulara Gömüldü",
+   "text": "",
+   "outlet": "Akdeniz Gazetesi",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5taEV3XzNpejRkcmRxYUMyVDhxbGlBUV9XTVhtWDI2UmVQTHJQVk9Nb3c1YXl2OEZLb1FpU21SX0kxdkMxSTlCak1qblJRVnRIVUNQOFprcnAxVFkxUTQ2anZYd2VkTzhVM0EwbVBJMjlDWGEw?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa'da tarım arazileri sular altında: 120 bin kara lahana telef oldu",
+   "text": "",
+   "outlet": "Bursa Saati Gazetesi",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORjZkd0VxV1M4cGg3ZWJQUm1zQ2MxbFJyNmJReUdDVHpKUUxYVG1FdVlQVUZKVHZ5Q19RTGkwRmRwZ3lqYzBqUVNKbHRIX3ZqdE5oY1dCblMzSl8yWkltaVhidTdiTzlCUnpVTDFTVXdiY3YxeGxHUzR3V0laWXE0bURTZUQ4LTBXZGZVVVFsMm42akNSVG1uZ09XbFljZTg?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sakarya Kaynarca'da lahana rekoltesinde kayıp büyük oldu, toptancılar ürün bulamıyor",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOckFmTFJsTUVCalpRS256TmtmR1R4aGhZanNRR3FIek10Q3BmMGFlWWEyS1VsZzE5RTVqUHRVYmhRS1Nqb1RJeGdzQVFreW5YNGdqQUFrdzU4RFViQk9sTGxock9RVWk5SGI2c0VRM1NPaWR4TzAwT2hSSzdoUGFLSkY5X1hjWklQODBvVWlpVExncUl6N3VzVnQySdIBlgFBVV95cUxQelFEYXRVY3NoclVNOVppaXcwZmtiSlhiS2RMbmR1Rm9fVzdDODFjMTQtc2FCNFRHOGdjeWEtZHYwdEhGcFVQRHRNWllBNHpsRVF0ZnJhX0kyaUtxSkY1czhSRHRTTDZPT2ctcmF5SkJCb2ZHdTMwVFRWZXd0b3pfNjJUcEFxLUR1OEdRbHZtYTlLcGc2OGc?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Niğde'de üreticilerin beyaz lahana hasat mesaisi başladı",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-09-07",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMkttMG5jVXp6a0tMUlhmeVl0SVlnbUZwNFZ4SWxIWHRvaVZpbEFGZml1LXV3SXNYQXMxSU53Z2hfWkgtbmMtOFdtSHZPVEVReHg5MXRQOVE2VjFJOVpYeE9SbnNhblA0SW5CNVd0X3loTVl4QW52cDJ1Znc0LUo3Zmd0aE5LUmllUkZCUUU5X2dYOEd4Ml9rOTgxdXE2Nmk4dmd5ZE1XTFQ5SEdLV3ZfSUdvZFJHYTJtd1E?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Van Erciş'te Coğrafi Tescilli Lahana Kar Yağışıyla Zarar Gördü",
+   "text": "",
+   "outlet": "Mersin Haber",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV3NSbUtHVUhBWG5XczUwWjJVVUZSanFlWWVJc3c0ZXpZR3Ztd2JuS3ZBRWVkcUYwQTBKM0xMVjhndTk0ZUNFWHZsNnJBemIwRlh5SktydnVCQ0JnRElqOXV3YVVoaUs4eTRoaERCQjRGaHRpUEZQdVZGdzUta2tHeVlRT3pQWlE3MHFZVERIRi1JN1A1R0RsTkFGV2xhWHNIZy0yWtIBV0FVX3lxTE5yX2NiY1dtSmZjM3ZOQndvX2FwdFVyUEI0dHV4X3h6NnBobmhaNGRPbjFDN0ZaSkh2VnZLSGl4bEE3UlV3SDM3OVdCMTFtRU1CSW0wSE9PUQ?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bafra Ovası'nda kırmızı lahana hasadı başladı",
+   "text": "",
+   "outlet": "Samsun Gazetesi",
+   "date": "2026-11-17",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNejZqb05kS2JXRHNtbVFrcTJBdjVEdU5hbHU4V1VYV3Q2YWlOOU90VGJ1eEp4VG9tM1piM2ZMWlVGcWRaa0EzdWFnSG12N01PUnlpdU1rY0FxWXJPUGkxaERkVUNEZVBlcERScng0cFRlRzA5eXJFZThNUzAzaERrMjdPeVlLaTFQaFJfYWlwWlZsWkdEUmc?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarımda zarar kârı yuttu",
+   "text": "",
+   "outlet": "BirGün Gazetesi",
+   "date": "2026-10-31",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1MjVYdDF5VW5kamdCMkpkOXZKVHpoTFFMY3B2LTRwbUxyblJKYjdQTElMQmxIcU8tU0Q2RWtycThLRWRCZUtzazhDenRVN1g5bnMzYnZNT09OcjVxT1F1a19leUpYYTVpMkQzUw?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "NİĞDE’DE ÜRETİCİLERİN BEYAZ LAHANA HASAT MESAİSİ BAŞLADI",
+   "text": "",
+   "outlet": "Yozgat Gazetesi",
+   "date": "2026-09-07",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0F2R09PazN1bGRSX2d1RjV3Z3U4cHdrbk0zOWh2VmF1RC1aalc0Yy1IYnUxbGZ0ekt5Q1g5aW1YSzBxUVRvSm5GYy1GcExGSi1MME5EY216VkJwMlFLR0FONFE2b2hIMm9USHdYNVpTUTVJWnItal9sdmxKREJ0NDZ1Q08zUmRfN01MQmRra1ZYa3gxYUd1cVlBLXlXRnlpYUpnTndxSnZua1BvRV9XdjJ1a1o?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'nin ihtiyacının yüzde 65'ini tek başına karşılıyor: Hasat başladı",
+   "text": "",
+   "outlet": "Sözcü Gazetesi",
+   "date": "2026-11-18",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQTBoVDByTUFhRmZqUW1QLVRVdjlxWVZyd1pxajUyVzMyZ3M2Uk5fSlEzSVBTa003S3hHa3BpY29lT19rUjVNNjN5bXRueHFvZUxpdHNOelRORlNMVUZnMC1VVW1YM1pXZ3l4dTE0TEVfVzdUUjJVcFVCdU9kcnZoRE5hRQ?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'nin önemli tarım merkezlerinden Muş Ovası'nda hasat başladı: Şehrin ekonomisine 165 milyon liralık katkı bekleniyor",
+   "text": "",
+   "outlet": "Gazete Vatan",
+   "date": "2026-10-16",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNmF1UHZUM19HdkpEUFJaUTlObUUwb3BJVE92WTJNaVZnLVAtOUZfX05aOWc2WHdKaW1oSWgxaWhZYUFGbkgwS3Q5LVI4eDREWTZOM09pYUFEekxxVW1qWDlLRUdSR2lyTFYxd0xLNHFjX2lkUjB3NG1wQlBTbzNpSHg3ZWttc3ljdjlKWjhpbFRtMjJSVlM4V0VETzBLb3N3WWVMMXdBQTMzTkVrUzN6eHhLMGZXdmpEZ1JxcUdQUnE3TWowS2pwUHNXLXZXbGhfeUtpMU9PUTc4cW5ZenZuRGRXSS1DcFRybnl2eXJ5YlhIc1hXRnc?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kadirli'de lahana üreticisi tarlasını terk etti: 'Zarar etmiş ki bırakıp gitmiş'",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-04-22",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa3lWemgtaExKWVUxSjBUNHhJWExjcVJ4QVRjZE5ESHlCeWZPelFNOFo4QW42M1luSmUxOWhscDh2WWZZbDRHdTBlYk5ZU1I1THJFdWJKUG9XdFNKOXFQR3ROWE9ObExDS3RzMlVoTW1MYlMzZmVzNU5xaXh1dDZHVGZLOWxGSW1IQ3hVU19RUzhadDhtSDRwa0hvY2pEMTNmS2RuOWtCSzQtMG1EcHJTOG9CRHV3eWEzejJpS1FQQzI?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fiyatı 50 liraya kadar indi: Hasat başladı, hanımlar tezgâhlara akın etti",
+   "text": "",
+   "outlet": "Artı Gerçek",
+   "date": "2026-09-30",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU3VwUE1talZfUGtNQmxscG9PbkF1cGw1cmZFNVEtcjY2MG51MDVjWUVUTGI1UTFPUzZkcXEtUGZaQ1phV0lQdFd5MXB4emZEWVVZcC1WM2E1YVFaLWprQmU1Z0xZUlR1OVJYYXlRQU81cTFTR0Nob3ZDdGZEV1BqNk1USEMtb1BzRGJSeGFKWlI0WGo0U2FxbEZhUW5GZ25aWjFGXzFZeUd2UmZDb2xpbnphZ2praUFzWUE?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kadirli'de lahana tarlasında kalan ürünleri toplayan yurttaş: \"Demek ki adam zarar etmiş, böyle bırakmış gitmiş\"",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-04-22",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOG1CM0RmdGtqWUkxQ2xqcWVUQnM1V0RpQkIxbkxZUEpaRjRNQlRldDV3ZWJ5VTl5anJ1NDNPbGRqWmxNZWMtOWJRU3REbnMtTFBzOFF0bExzRUJvVDBhbm9EdXMzOUZSY09zUTJ4eU5YSTM0SHB3WUs3bVdGZV9mcDREVTlvNkhGWHJpYVUtUFRhU1pfNi1RRW1VeXdRT29jOC1TR1RZVGQtX3U5OHlOR2ltTjRxbnV2c3czSDdrakdvd3o0Q2Y4RFdoZ0o5cjhmaF8xS0JmbGdhTHVNVllydkJn?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Söğütlü lahanasında hasat başladı",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-08-24",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZW5KdjZMMHR4YVRUWGtpdmpfZU1IcXJHQXg1NnM4SHNRMkNzWGdiYUxMcjFPNDFjcENySVhOVmFaal93Q2tqS0dpbTBWQ0l4dllsa3o0ZDVLb1VyZU91dGxZZy1CWkV6UUpCWmFfdVBNaWl1eXM2R21kLXRfVjJmWi1tR3JZTFFjNXlxZk1oc2NST09Ua2xfdTdET2l6cEE?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "500 çiftçi yaklaşık 1700 dekar alanda üretiyor; Coğrafi işaretli lahana kapış kapış satılıyor",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-10-31",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObHkzUlFxUHAxOU5lMEJac3hkQmdwZnEya3RRbnNuelBITHg5TDliMHhWUzRFRzFqUjZuczZ6aE9ZeGZ2OUJrcUxHSVFXdzJRMDQtSzNUdDVUMC1LWkFyNEUxWkV5WllPMVAyWXdFQ3FybUlvdlJSbUs5LWlrR0dSUmhRQ2FYMGVQOUNERkNQZGcyR3Y1QXVIRm1BWXlTV1ZYRnfSAZwBQVVfeXFMUFN3UkZ4SjdlTUpJZVE4VFRNaS1pckZZWVZYbnliSHVHR01Nemp0UVlRY2ZPb3BwNFg4TTBleU51Njd1VmI3RldQQU95bEdvSWRxSU5Ga2ZEZUQ1dUxmQ1ZNd0Z5eVNuNEVMU205NnZzNVhraHRGUURrRElNbk13cko0cTR0RnphUk92VTlXMC1oQm1BTjVjQUlWS05l?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Dev hasat 3 ay daha sürecek",
+   "text": "",
+   "outlet": "Nefes Gazetesi",
+   "date": "2026-09-19",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wRDJib3JYNTZrTW5KczByVTRVdnhENzJjRFVEQzgwb1h6TUtvVkEwWTY1WXQ5Q1htOWRSNGc0TXk2THViR3BwWHhKWDNvZGdEcjlPRmp1THNJdHZyWjBJMHRwdWdiT2VJWWQ0?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Isparta’da mor lahana hasadı başladı",
+   "text": "",
+   "outlet": "Bomba 32",
+   "date": "2026-10-28",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94c3RPZVlCbUdIWTNIZ0hWVjVLeW5jM21xRXllSWVpalJjR2dLXzNMV2NtZUtUZHVEY1ZQRm53Nmg2Z1ZxR1JMTTI0eXMzcHZJTmJocUhIc2otamFGM3l2b2lzRUpvRDBqRWxj?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Erciş Lahanasında Hasat Heyecanı Başladı",
+   "text": "",
+   "outlet": "Tek Haber Ajansı",
+   "date": "2026-10-31",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNUnNZLS1TaVFnMGdXTHB3SUxCLUtEc2tkVU9iVklVRzJ3RnpYVVdTd21NdUExNmlBZmMyakg4V1dDV1d0NHlYSXI0eFRKbXpIbndOQWZtX3ozckp2QTNESkNoT05uT0NMNGc2U1NR?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Geoktepe etrabından sebze yetiştiricisi 90 ton sebze hasat edecek",
+   "text": "",
+   "outlet": "Arzuw.news",
+   "date": "2026-11-24",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVVB2bS1CQ2VLRVdHZEk1NnhTYmxNZV9HTk5oTHllSktqQVZMVE1vNk42WHV2cTRpZWhRZDR6N3Z1Wk0yRTFpQ0N0Tlp5N2hyTUNEblFHWTh4U2pyWk1mNlgtQ1pLMEFLWGE3VGpQNjZCUmhDejBBNFRsQVIxSDFnRlFSaDUwS2d2V1J0Mm9iN0owZGJIZ2FHd3hn?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "22 bin dekar alanda hasat başladı! Bafra çiftçisi lahana hasadında verimden memnun, fiyattan şikayetçi",
+   "text": "",
+   "outlet": "Gazete Vatan",
+   "date": "2025-11-12",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRXlKTV9jbVI5RDBobFp6dldBY21MVnRveUViME9sekxPXzd1aXVXYlZSd1hrWjREdUs1V0cxR2t2SzIzNGxfR3h4YWZGWnJBU3QyOWw3ajJMTnFnSmRaTTUxbHNNTnAxVnFlTFNWbldXcXBJckFERHRVZjY4V2dDV0ctY2lSZHl4Zm05eVhCd0FhUi1ZVGlfVGx2VlltRmo2T2lRS054c0RBVHVxQ0laclNPb29MbDBpWFlBOFVhdlBKZ01FZ2VvTWhDSC1tX25ucHFvRjlBdWJJVU0?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Pasinler Ovası'nda hasat tamamlandı: Tanesi 50 kilo geliyor....",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2025-11-08",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSzAtTmItbS1TbG1xcDdCVkY0OGhTUDAyVkEzd2NNY3daYW1wQjc0SHR5N1VXNVdWdC1HbE94OV9UTmRsdHNYZl92YXhrdXdvemlYOVhiZzdfb1NrcEx3ekplR1NpdXZpQWpRbkFPMEI0d1lKajNKQkEzZWcwX1RKYnJWTjF0b1FTSzgxeW51b2hsMEgxUFJxY0M1T3BlZVNCalVLSA?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarlada kilosu 10 lira, üretici memnun: Niğde'de hasat başladı",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2025-08-29",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZERxZktLMm9kWm11WU5qdThTV0tma2d0MDZwU3AtVUdlT3ZLMVVJc2FOTmtOYnNrbDU0dElnWnVwMHFwV0JHWTRRTFZTeUdQSmxwNXJJekdSMTBBTk1TV3dSeHZLLTE4OHBHcG9RQTBBeFlISVNkNTdXQThkai1MeENQa2xHeGxVSUk1dElfdXFMSTBHVmJHVC1XVzhOVWhUQUU1RUdnWUVvckxOS3RFSFdxSzB2UHQta29aR9IBwgFBVV95cUxOcWFJbVFWeE5qSW1rRlN4cUo5N01uVVhPbXJwaEVKeUMzM0t3Mks0eS1OWXpaZDk2bmFLSWVjYTdwR2UzYTJodGJDeDRfUHRsZGFNcDdXczBEaHlwLWdnbFYyNmoxRkd5WEp1czNvSWw4SmhSeXUyczJTZ3Z2THFGVTUyaHpEVlI2RlFVbTdRN2R1OHkxM2xSZ2pkTzZudHJOOGFfNTVfaXpEUlc2alBaQUZWLXZZVFc2ekp5SDRhLUp3UQ?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bafra Ovası’nda lahana hasadı zamanı",
+   "text": "",
+   "outlet": "Ekonomim",
+   "date": "2024-11-13",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWUE4V3Z4cVpxaDgzSkxKSGY0ZWFPbzN2a1NCdVJIVlFodEs3NC1xSUp2YW5TaFZiQWJ4enBEb0REN2NQcHBDSGV0aHdpclR1NXl5WkZ6cTBjc1hkTTdGandKQXJ2aGVWSU5fakxnYV9xTFkzVm9idlB3RTAyTTZ4VUpwTlZUYzFNcEE?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Samsun'da lahana hasadı başladı: Tarlada tanesi 18 TL'yi buluyor",
+   "text": "",
+   "outlet": "Gazete Duvar",
+   "date": "2024-11-13",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR0lvWVdWUHhMcjlWVnRlemQ4UjRwTW1NSjEzb0tpX1pPQ2dHRjJrQ1lheE5fa1FEempOUXdoV0l0dnRWMDIySUpZM2lOaXZjVVNjZU95NTVtc1AzclZjaXdkaVcxRDExOXF3RzRicktyeHNVWE0zZndxanpKOVZkcE0tNG4zR1VyTkVUazFtUHIxRWZOQU44WFcyRDZrbHpGMVo5SWs0VFVhUQ?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "85 bin dönüm alana ekildi: Tarlada 18 liradan satılıyor, binbir emekle toplanıyor",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2024-11-13",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNTNNUXZNdXpKQXZkVnlqM3E0dFZOWUxWYnM0dUw0ck5vazdPbHdRazFuZllnS2dMTXhvR19mUzBRVVlfbkZrRDJ0RHVQUnJEb1lPSUVEWFF5a0VTWmlfbFFtYnBhTkhJTDJFYVlnVXRsa1NESU5GbE5GbzZ5ZmlwT0tLNTVrb3c3eHowWEVPdUx3MHZVSjRpMmdpdDdCekJiQURScHJ3bF9kV1JBVVBtNEVNTmU1MTdzS1hSOEk5RE5wdi15bExBaW4temR3d0dEbVp0MkllMNIB3AFBVV95cUxQajdMZG5QS3VoLXd0RTduOGd1dUZlaG5XNWZobTF2RVYyazNSWHRaUE1hTktMckdJNWZEZ3BEUkdLbUkyc2h2UGlGYTdfUHZjTWdIdzEwNDlKbGh1R09yMUJtREtFUHlqYzhuUS1xbXRQNUpsUGNBQ3lOMDRPMk91UU5EYjVvMVh5Q3Y2aEJvOGxnc2hQOS1JazZjeTBmbnVYalVycU41eDQ3NV9ld3MxZGdfdVRJTEVMTF81b2c2c0N5ejJwWkVFa3ZvSm1qS2FfQmlyQVVhbGJSN1NK?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aşırı lahana tüketiminin zararlı etkileri.",
+   "text": "",
+   "outlet": "Vietnam.vn",
+   "date": "2025-03-01",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ma3R3dDJKZjFsemdfMW9KcWlKZEx4MThycjNMMXpNWmxXUDM1RnRnVGltWHlNNkoyUWVpOGMxNnI4eGlDWUxDVm1pY3VCS2lrY1RteWNhRGJ0T0MyZTcyQXRWTDluMVEzRzBRWmYyc0twZw?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sivas'ta hasat vakti gerçek ortaya çıktı! Ürünü bu sefer zirai don vurmadı ama zarar büyük",
+   "text": "",
+   "outlet": "Gazete Vatan",
+   "date": "2025-10-10",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZFlJLUFHcEl2UmU4Ukd3T1ZkRlppNWJlMEdVNUw4Qk1EaFkyMGV3Q1prLVBseWFSYnU5LTlYUDRmQThPN1NtaE9BWTJHbE5JZ0MtVGQxM0V4YkZWX3lpM3Bvd216b2QyR1haaC1sZnhTajc2ZHFqbG81a2V0M2lzbHR5MENKMnRDZmdnVWNqRHF3Y29GLVo0M21LTHFjdDlnTGhsalhRa2xVbFNjYnNmcHBHTFZMVFJsMTI3OS0tMHlZLTI4M29CVE1vVQ?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Lahana ve karnabahar fiyatları üreticisinin yüzünü güldürüyor",
+   "text": "",
+   "outlet": "Batman Çağdaş",
+   "date": "2024-12-06",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcWNKeWVjeVhNMWNCWldyWmEtbVdoaFpvVWhhZkgwYlF0NVBOUWJDaWllNW1TSlIydWFjTU5MVjVuOGVFV1NiSGxKcVdBZFZBSDBKVmtVSWNaX25maXlMUmd2VVZzUGZaS3NDaC05TkQzLU9mcnE0eWhHS0tnbWE4X1B6d1J1QkQ2M2dUcElOSm9hME5z?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sezer Köroğlu: Bu ne perhiz, bu ne lahana turşusu?",
+   "text": "",
+   "outlet": "Sabah",
+   "date": "2025-05-17",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWthdmJSakNSclJTRmppeExIQUcyT2Q3OE5LeUV2R3Y5Tl9nUDVBRFFUMGN2LUp6V1JfZC00U2kteFFoM3BhNjIta0VWMC13Z25NZkI2OURabk1VTVRYWjhUc3BpVjdxSGRpZUtING5xRFFiWVc1QlRFOHF3SHNtRWFMUkhyY1FWbVVSQXpVRTBSZHV3Z1BBZdIBmwFBVV95cUxPeXNJdEhKQllPRFdNdlJfNmVISThoTmY5WkV2eUtDOU93ZUgzSUlwY2cyNGtialZiRE5kZUdWVXdmLUxHUDNWZXF2bEJ4enhVdldGaGFRcVZvU0ZxUnNDcFZycGg5Ui1QUkNTdWR3VDVHNi0wenNOOE5teFVzQVpGVi1saDlBMUdqa21TcEpBVW4wLW1xNlBGNnQ3Zw?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Alcalde José Mosquera reinaugura la Plaza de San Benito en la parroquia Paraute",
+   "text": "",
+   "outlet": "Noticiascol.com",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUDU0T2piOFhXR0R4YUhNRk1SdVRlNER5TXF4cTh6T2EzejVnaDEwVTVzb1dIWGRRQXQ3YjlUc2dRUzlwYVZHejZCazROeDI0eVBZcmNWU2c2ZFQ5Y2oyNmpqZWNxdjd3ck9ydGhuOEZ3bG5QZHdfUmNJY29MN0lPMHJiYmFjcEkwRDRsemlNdUtjT3JkYm1oZTlXRXdNVHI0dEI4MV9HTFFtc0dCVDhIWnlNUjl1dF90UjJN?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La col picuda Filderkraut, ante el reto del cambio climático y la caída del consumo",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-10-09",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdWhhYTk3Rkg1cS1fZElUN0JYMmtMMVE2enllcmV4WVU0RzNzVEstNGd0NWJMZHRLTURxeTZCZmVZdHdxT0N6OTRIVnc1Tzk0OFh6NHotUmFYZG50TGczNXpJVkV4SnNsdGI4VldQUzRaLVZZallObXlGQzFiMmh6U3Y4aUNQMGhwWUxqZ2VMa0taV1FQMW04end6N194TUVuclUydzd1SzAxaC0wY2JiazlPMFZuTFNOODdTeXhzWC1FTEJyOWFPU3Zwdw?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Exitosa Noticias. . 🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Una obra abandonada en el distrito de Castilla, en Piura, ha provocado el colapso del sistema de desagüe, generando la exposición de los vecinos a aguas residuales. Los moradores piden una pronta solución para evitar mayores afectaciones. 📻 95.5 FM 📡 6.",
+   "text": "",
+   "outlet": "Facebook",
+   "date": "2026-12-02",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaUF6ZVhibXR1LTFDOE9OTWpPVHVCOUVXSGNGTlFJNUl4LVNuZlZ5MHR5bjhhLWI0NE1UQmNPRXFPa2Z2RWd2Ym16dHhxZ0p5M2dVUzQ1MTc0WEwyc0VhZUhXdVNNem1OM19YTUo2YUQ4S0JZV1NXVkNERzB0c292a2Z3ZC1GZ1plZWIydzVFSHU3QWJLNXRPX1ZyRi1uZi1JRlhlNVRydXdCeVhtWWM2RWE5a0ZROExkNW44cDdkTzhZbDdscE5NbVBlMlc5TE1jbG16VnpyRGtLOURoaWtJb2lvRDFoSUJUOTVoaQ?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La vivienda nueva y rehabilitada se desploma un 40% en la ciudad de Barcelona",
+   "text": "",
+   "outlet": "La Vanguardia",
+   "date": "2026-07-16",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZTZwTzRiU0JIbFJTUGJ3TFY3TDR1ZEY1aWhtckREWFduR19WN3JISWs3V1NpWVUwRnFfUXRjcmU4V3Nkdy1KZTBQZjllUmRZaThsVV9VekpRVkd2Z1BWWVMxWlYtbGswRTNqaTBwUExURGNfaHFNZDZvWFBLR0NnbWh5SmhIam9IZGFHa0IxalpmajNBQW9YMTlpS21TU2NDd2hYYjNpVFQ5QXFMckNV0gG0AUFVX3lxTFBBU0dGbVo5WC1QV2wxSnB2YklfcV9QNTdpOGNRYlpuMmJBdl90VmhJeTZ0dF8zQ3BvRWoxU0FCZGRfZ1hRWjBuUTZpY2lKWmtCYUwzaGF3VHpMaGNzM0QtbDlZVzVrRkxUbW5hNUJfVzRKbFZ3RHFyTkZ2OUxWOTNRR2liY3dERkJXUDI5NFItUXFHNGd5c1BlUEhFbFRYWlhKdmk0eDVpNXJfNUMwUzRBd3Qtcw?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El PIT-CNT planteó al intendente Albisu preocupación por el empleo, las tercerizaciones y la crisis del frigorífico Somicar",
+   "text": "",
+   "outlet": "la diaria",
+   "date": "2026-09-09",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPalVwbG5PMDRuYnNocHdlWmM1aHIxZmhHOFllOGl3WV9fT0xWVHZDbzJDZkRpWDVHdEFpd0ViSzZqb3VzOFZ0X3pOb2FJMGtyQmNOTzFsSDRLRnJwVXZXRTQwZERMV0swTm84NkJLcU8ybkdlTnBGZDJPaUlMai1Cc2FSOUstZXBLZVNnV2hwR2d6NlZoV0VjbEM1c01tQzlpQXY1dGFFQkRmSFo1V0YtQUk2cF9ZemkyUVU4TE9GMXI5cEkwRHFYOUl0aWg2T0pSU3hWYUNRVUJvd1Nrb0VUVXlhN1h5TGljc3IyX1h3SjlhTzZnbkd1UldLbVNyUdIBjgJBVV95cUxNXzlXRldmVDRkRktxNEJlTml0a0tweXJzTXZPejZUT0oySFFKU1lTeHc4QVBfMGpwNWJDUVZCN3FuYlZQS0h5UWNmOVdxbkxvVld2bHJwcXRsYTVaYjBneUpTcjU5T2lfOTdEc0FNTkhXbzJQbWFOWW12QnJpUmZKdGdvMmlCQmpveGZhclVWYlFIQUJBMXZldEIxSW4xaFRISmI4RTNZRnhTSm1iZDk0X3I1WUFvX1lVRVZ1QV84cS1JcEZrVkVmVVYyZlh3SVJUc0VvQTJSYnJlN05ibHJEdUl6UXVQT1RTVng0YkdkT1QzZnFpNWUxRWFHTmtoQlBpX013Q1k1OUJRSTVUZWc?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Boom de vivienda en Victoria rebasa mano de obra local",
+   "text": "",
+   "outlet": "Hoy Tamaulipas",
+   "date": "2026-07-29",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOTlkRTFOTE1uZWpQM2dOWUFudXJFN0N4T3JBVldtaXFJVWEtMDA2MGdZZlg5ZXNNZ0Z5NUJfbzRackNibmlwaVBEVkdjMWF6aVdOczNwNEVLWmdaSGRJcDY2TFd3X3NLRWwyUU9uZmdYYV9GWml5ZlpMYmdVb1o5SUhfMzBIaWZjVlNBY2tVZlJlSFkyNDBZS0dxRHgwcklDcko4aQ?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El café que genera empleos: la conservación del bosque abre oportunidades a mujeres cafetaleras de República Dominicana",
+   "text": "",
+   "outlet": "Banco Mundial",
+   "date": "2026-04-30",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVUQ0dEM5Y3hMaXZCTTk2VjZ4d3U3Rlp1M3FaRkxjaTE3UGpwSHB5NnVLUHAtamxhNjlwUXdFMnl0STYtQ0hPalhZdGczMzVjejRja3pNN29ocEdEMTJQeHdaRXlranJvRVhNdGhxWVZ2WFI2UHFGRTZjWUxScUV2dDVLRVZUNk95OFBpUjRXLW5ObGdKZWtORGlyNDc2a0lqTWJHSXJUeWlrRWwxNXBBS1RzdzZJMVdLYVRNQWFjWExPQ1JuU0JsNy1hbG1QRU41eC0ycGhWVFlYY09HZmEzVExnUkFOaUFwOUVhdXNNVHg1QWFDellJaHM2SEpJbndJWUg4?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Este es el municipio de Girona en el que comprarse una vivienda resulta más caro",
+   "text": "",
+   "outlet": "La Vanguardia",
+   "date": "2026-05-27",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmNZbjZzS0F4Y3Z0UlBaMUlGX2N3WGh1Y3I5REpKRkcxM19jbWU3UHktcjQtbllQR3BuWFl3eFVQeWZTWEwxdzJxa2hWWUtuOGJ4UHBmTDNoWmtualY2djB1OEVfM0I1dDNoX1l6cjlHc3E3X1BFQ1REdEN5OHJlT0I2d1REb1NDTDQtYWRMZVRzOE5HMkItSXY2ZkVWRlYtZVVhckhUV1RYR1d5T04wNDhvZ9IBuAFBVV95cUxOSjZuazdGQnhOMVhNNEZTU3B6SlIzTW9hWXl1VmNHMEllYUNCU3Flajd6Ry11a3Y5NWtqRzRyMXZPMlBzUkE1ODhmbDV6MGhzc2ROcEpJN1pmOG1vdFM0Z1ZJVDE4RXBtbGVRMHQ5eWJYWUJrOV82NlhMcWlDaF96MzJWM2JTbm9kNDRrS19CdUJxRTdNVExMeDk5WHFoUkJmVy1nLTFQY29UMUZJSy1nb1F5Sjc4YXRk?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La Tahúlla Bio, hortalizas ecológicas a orillas del Ebro",
+   "text": "",
+   "outlet": "NueveCuatroUno",
+   "date": "2024-12-26",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSHZmeWx4RnQwZ012cnhxRnV5R0RPMDktUEFoM3g2MlhMNXhtMkFqZERrNDM2SUFsUEthanJGajFoS0txM0JJU1ZnLWUxbmtzNWFEVXpPX2hsUDBZUmlLaEN5dDRpejN3amdrTFNveTE3X3oyQ3hfSllaYlNleEZ1czhBbkszb3BhdDZzbWxR?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "“El comportamiento de los vecinos influye en el ruido, pero el verdadero problema es el propio edificio”: Guillem Costa, arquitecto",
+   "text": "",
+   "outlet": "La Vanguardia",
+   "date": "2026-03-24",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNM0xEd051YXRWSktSNVlNREliSHcwWnk2SHJ0RnUwTTU5T3NsVXBMM0c3b1Z1MmVBSEZGM1hQYTk3NTFXYkhpY2NCbHA1c0lHem5zUElCVXVNZUl1MlZmQkFZemJxbVFzRlhfYl9pUWVwREJUQ0x4eURVOHVrUFFvSDk5YmtISFBfTFdJdVZGWkNFZGZZSE43MUhTZHdLYmFqYlNGckxOaDFRSHpPYnBIekZfY21ZZHBqcGVOdXN2dFZiMnV1Y0FSR1BlWFdEc1FVYWlOdlh4YjVMT0FUTm5BZnVqWGFNcVFYYTBSeXBuY0pINjdiem4zdUFfSjBPQlB6U3hNMEh3YmJLVTDSAZACQVVfeXFMTVAzRzM4NmFDZ3otQzUyZDZxNlJHWDFfM3J2SDdjMm9lWVY2SXdVREEzSEd1NnpmaEVUN2pnaHl0d0dnU3h0RnRBSXE1UGZGNEk0eDZ5dFJ6ZE9uLWswZzhpMU8yX21CeXN0aDhCN25scEY1a2RMUnlHMmtlcGdwY1ZPM2kwamQ1d0swU1JXTzJSR19ibGVKbzl6aTZHeWNoVS1ib3AyUjhtMHdHamJqeVFwcEFnSnBLX05qdWxoRjNsYzMyc29rbVZjR3djZEZuRDJRSmhHWVRBdWNYc0NrVjRFT3JVQTh2b1JEcWlnR1RpSnV4QWVkLW1mOE5Db2Fja1BoQ3hoYjUxUjBubTFJRWs?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Menorca construye más, pero no resuelve su crisis de vivienda",
+   "text": "",
+   "outlet": "Ultima Hora",
+   "date": "2025-09-05",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU2sweWpObWVrdC15VFJFSXZZaUd3NUNhTmFKeXk0dkN2SWJjMm9xWC1QdGlYM1hiVy1MaW00bFBHajRpVHlWZGFTZHB0djBFUFRXMVh5LUV0ZnVEREwxbWduVW5zR3BaSFd5Z3R5Rl82MWVNOTZEek4ybF9sT0FJUDJvUXZPYzBxYXhpZEhneEhISkRKTW8xYnhuQmNiTVk1b2hFSWF3WFBhSC16eEhyWjJqYXZmOWphM200Uw?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Más de un año por una licencia: el colapso municipal que frena la vivienda en Catalunya",
+   "text": "",
+   "outlet": "La Vanguardia",
+   "date": "2026-07-16",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVHpxQy1sLURNdGlPdHBxeFp5RzhWMEM2QURaRExkcFRxVHh5SFJlM0ItNS1iXy1sdEJkbWVLcjRBSmVoeWJQRFVIX3dmeXl2TXEzaDBFZmVSRzQ2ZmQ3Q3Qzbml4bXZacWZZSWpRNWNEZmx5cW5hYU1yeGlGbHZpdXptWmRzc184allLMFdPZXRyWWFLQVY4cFdfTkdkdGsxUUZsMlNydVZlZGNJTmJsZVNEd2p6YV9HVElROWprRnctaW_SAcgBQVVfeXFMUFZfYmppSEY4eWkwQlRhMXdqUjdURURaV0lVdDRQeGxTN2tTQWFXbVBpY0trVGQ4MmNnU0M2eW1XOTF0d09Hd3pEVEVfUFZncWhtZVpKa0FMZzFWX2NHMW54N09xS01FZHpwTEJkYUtrVk5kTGlVbEFWUlBUbDFvQ0lGMFYwN2w2ZXJSLXJveTRNREVhUnphZXc1VjZQbkNNcmtZME5lRkRnVWpxd2ZsaGthb3pQVlM0c2tud1o4Rk1ILXFsZUJyUXY?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Preocupación por Ricard Ustrell, que desaparece por sorpresa de 'Col·lapse' de TV3: \"Un problema familiar\"",
+   "text": "",
+   "outlet": "Mundo Deportivo",
+   "date": "2025-03-29",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUGJPYklBYWUwUUZyTFp1M3NKWlVPY3cxMlJSNGE0Z1FNT3BfMkVOSHM5b2d5el9NYmJCOXR5bmlmUGRmM3BzREtJU3hkakJxUy04V3NzRVVFbnhiLWNUUmZUSTdjSjNKMExaS2Y3Q0Y0SlBWZGtaaUFSU1BsZlRNUElkMHJ2bzRvbEJNTmFhWkNJRlZTSGNZWWVPVnhWd29QbEtoSGFWcFJmUDE2VE9VaGdzeTdWY29JcmR5QUc2bTlMYUw5VWlGMEhTR1o2Tk9rZ1hnUXRNVW1Xell3bENWZzUteGU4bWJETHNRa1EwcGF3a0Rr0gGCAkFVX3lxTFA2OGh6N2tneG5TU2FFbE11alJxYUJVYjhtUVZqYVhkLUdIM3AwTG4tQ2pXT0xGb2xqMEZKVGRWSGlIbHRLdXJtMTNEejh6cU5VUi1YS05Nd0ZmM05iZkFZZmd0NzZ1RWNzZ1hCVDhPNzFnT2dXM1Z5M1RyQ0JUVHYwYzFVeEVoWkRBcTd2UjNOZ2RXemJKeVVTbUR6aWx5T3Z2R0NDMmVYOFBWWXZvS1M5V0ZxNEFoeXotczJzeFlCUlJEVUVQajdGTFNKblptTmdPeUpyVUwxbGN5anpFUXNwT1VzMU5GNVBxajY2UmRBejVqTHlJdDFaTzdrOVFaQkxhQQ?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Banco Mundial destaca oportunidades para que Ecuador encuentre un crecimiento inclusivo y sostenible",
+   "text": "",
+   "outlet": "Banco Mundial",
+   "date": "2024-05-30",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVnRZSkwxdWc2bkpyT1RFQ1VONWpMWjlEbzhyZUVzTENaWnc0YURUTXFTU21JNHpVRjhXZXE4Yk43U1p4aHJ2Y0t0SWV6bk5uM3dJUFQyTFpoQ2RTRENzMHJqMVlwWEg0RlJlQ1lHcC0ySXBLUm1mcFZNWmU3ejVnVHhvSkYtd2o2RFN3MlFFTmk3T2dkblFWSFJvOXpDZWFFYlp0TUI3VlhyMlBsVG5hVU1GM1NnMEQ1UUxPWjd6VEUxdFpwMm5yUHBJRkEzeXBwdEJWZXJlQ2s3MmNPeHVBd2kwSHVzd1JhSE42dU91a3E5cVgz?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "REFORMA PETROLERA: El motor que encenderá la inversión y el empleo en la Costa Oriental del Lago",
+   "text": "",
+   "outlet": "El Regional del Zulia",
+   "date": "2026-04-07",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVFJkMlIzWk12VllQdE84RlAtaDE4c2ZsaENPVUNGcklOWDczZks0bGd3Y0V6OXp1bzRqd2NiRWJhV3VrZWJ1WER4ZWJuTk9iU0s5LXJyVHFfVHBaX1BHWl9EOHlxbkdtVlBTVmZiM3RQMXMxdTBqSVppY1VjemVNa3Y2alFpX3V0OUdicDBXclJ5SEJwdjNBcHFDdHItSWF0VDBkcGxOVk5jWUMtcU03VWVGNkRjLVVoWGtiLVItTWJUUQ?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Duro Felguera recupera’l pulsu col so gran proyeutu en Méxicu: la obra avanza con un \"finxu clave\"",
+   "text": "",
+   "outlet": "La Nueva España",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZEozdmhyM2UzRnFLUHhHeXhUcndJaGhqbkZnNFZkWXUyMUhoeERKbVRmbjMwV3ktWS1fYUZ2UVh3WUFfTEtFYVdlakxCTzg2bzVDUjFlM3VhbHNCeV9SU1VJcm16RTl1NVVrVV9rQndVdVZHZ0FyQ21LcHlTU0hqLWJXN1FRakhUOWliOThYcFcxWlkzTFJkWnhlakbSAaIBQVVfeXFMTm04Ty13V1BqUktPdWFqOWc1VmpJMklYcE5Fd0VKNkRkRzJrNGp6am9Obm9BdnM2YjQxZzdaYUZrUG5zSHBicXBNZDM0WGZpeGpmcWVwQUJjS1NCcm1FR0M0MEhCWnNLV2ozUU9LblN5RGEwMVR3ZTVTSF9ocXZ5NXhaNjN3VUtzaHZvVTYtQm5HdWdXdmhiOWhCZ1dZRjVMcUFR?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Van İli Sebzeciliğinde Üretici ve İşletme Profiline Yönelik Değerlendirmeler",
+   "text": "Çalışmada, Van ilinin 6 ilçesinde (Gevaş, Edremit, Erciş, Tuşba, İpekyolu ve Muradiye) sebze üreticilerinin sosyo ekonomik ve demografik yapıları ile işletme yapılarının ortaya konulması amaçlanmıştır. Çalışma, Van ilinin 6 ilçesinde 2024 yılı çiftçi kayıt sistemine kayıtlı toplam 194 üreticiden oransal örnek hacmi formülüyle belirlenen 112 katılımcı ile yüz yüze anket yöntemi kullanılarak gerçekleştirilmiştir. Elde edilen veriler SPSS istatistik paket programında değerlendirilmiştir. Sebze üretimi yapan çiftçilere ilçeler bazında üretici profili ve işletme profilini belirlemeye yönelik sorular sorulmuştur. Elde edilen bulgularda, sebze üreticilerinin %96.4’ünün erkek üreticilerden oluştuğu, üreticilerin %43.8’sinin 60 yaş üzeri, %45.5’inin ise 40-60 yaş arasında olduğu, eğitim düzeyi bakımından ise katılımcıların %49.1’inin ilkokul mezunu olduğu saptanmıştır. Bununla birlikte sebze üret",
+   "outlet": "ANADOLU JOURNAL OF AGRICULTURAL SCIENCES",
+   "date": "2026",
+   "url": "https://doi.org/10.7161/omuanajas.1914801",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Karadeniz bölgesi'nde beyaz baş lahana üretim alanlarında sorun olan siyah damar çürüklük hastalık etmeninin (Xanthomonas campestris pv. campestris) yaygınlığı ve moleküler karakterizasyonu",
+   "text": "Siyah damar çürüklük hastalığı dünya çapında Brassica spp. bitkilerinin en tahripkâr hastalığı olarak kabul edilmektedir. Siyah damar çürüklük hastalığı etmeni olan Xanthomonas campestris pv. campestris'in en önemli konukçusu Brassica oleracea'dır. Bu çalışma, beyaz baş lahana üretiminin yoğun olarak yapıldığı Karadeniz Bölgesi'ndeki Samsun, Amasya, Çorum ve Tokat illerinde siyah damar çürüklük hastalık etmeninin yaygınlığı, bulunma oranı ve şiddetini saptamak, elde edilen X. campestris pv. campestris izolatlarının fizyolojik, biyokimyasal, moleküler tanılaması, ırklarının belirlenmesi ve tüm genom dizi analizi ile de etmene ait yapısal ve fonksiyonel genom hakkında bilgi edinmek amacıyla yapılmıştır. Arazi çalışmalarında etmene ait hastalık şiddeti (%14.64), bulunma (%34.60) ve yaygınlık (%95.93) oranları ile en yüksek değere sahip il olarak Samsun ili tespit edilmiş, bu ili sırasıyla A",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7240855306",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Robotik Hasat Sistemlerinde Kullanılmak Amacıyla Lahana ve Brokolinin Derin Öğrenme Metodu ile Sınıflandırılması",
+   "text": "Robotik hasat sistemlerinde lahana ve brokolinin derin öğrenme kullanılarak sınıflandırılması oldukça önemlidir. Derin öğrenme, yapay sinir ağları ve büyük veri setleri kullanılarak karmaşık modellerin öğrenilmesine olanak sağlayan bir makine öğrenme yöntemidir. Bu yöntem yardımıyla bitki sınıflandırmasında ve görsel tanıma problemlerinde etkili bir şekilde kullanılabilir. Lahana ve brokoli gibi bitkilerin sınıflandırılması için öncelikle bir derin öğrenme modeli oluşturulması gerekmektedir. Bu nedenle yapılan çalışmada derin öğrenme yöntemlerinden olan Inception_v3 görüntü tanıma ve sınıflandırma modellemesi kullanılmıştır. Çalışma oluşturulan 2 sınıf üzerinden yürütülmüştür. Oluşturulan sınıflar lahana ve brokoli’dir. Modelin eğitimi için Google Colab’ın sağladığı tpu donanım hızlandırıcısı kullanılmıştır. Eğitim döngüsü (epoch) sayısı 10’dur. Eğitim parametreleri olarak öğrenme hızı 0",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2023",
+   "url": "https://doi.org/10.24925/turjaf.v11i9.1639-1647.6177",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Orta Karadeniz Bölgesi'nde beyaz baş lahana alanlarından izole edilen Rhizoctonia grubu fungusların anastomosis grupları, patojeniteleri ve bazı genotiplerin reaksiyonlarının belirlenmesi",
+   "text": "Beyaz baş lahana (Brassica oleracea var. capitata f. alba) Orta Karadeniz Bölgesi'nde yaygın olarak üretimi yapılan bir kültür bitkisidir. Bu bitkilerde fungal hastalıklar sorun teşkil etmekte ve bu sorunların başında da Rhizoctonia spp.'nin neden olduğu hastalıklar gelmektedir. Samsun, Tokat, Amasya, Çorum ve Ordu illerinde 2017-2019 yıllarında yapılan surveylerde 167 Rhizoctonia spp. izolatı elde edilmiş olup, bunların 161 tanesini (%96) MN Rhizoctonia (R. solani), altı tanesini (%4) BN Rhizoctonia izolatları oluşturmuştur. Klasik yöntemler kullanılarak yapılan anastomosis grup ayrımına göre R. solani izolatlarının AG 4 ve AG 2-1, BN Rhizoctonia izolatlarının ise AG-A ve AG-K'ya ait olduğu belirlenmiştir. Moleküler tür teşhislerine göre ise, ITS gen bölgesi sekans analizine tabi tutulan 167 izolatın 145 tanesi AG 4 HG-I, üç tanesi AG 4 HG-II, 11 tanesi AG 4 HG-III, iki tanesi AG 2-1, ü",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7241904492",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Doğu Karadeniz Bölgesi’ndeki Bahçe Bitkilerinin Muhafaza Durumu",
+   "text": "Doğu Karadeniz Bölgesi farklı coğrafi ve iklim yapısı ile Çay ve Fındık başta olmak üzere; kivi, mandarin, kokulu siyah üzüm gibi meyveler yanında lahana ve fasulye gibi sebze türlerinin de yetiştiriciliğinin de yapıldığı bir bölgemizdir. Araştırma da üretici, hal esnafı, satıcı ve tüketiciler açısından bölgenin muhafaza potansiyeli incelenmiştir. Bölgede yetiştirilen bahçe bitkilerinin muhafaza durumu bu araştırma ile detaylı olarak ortaya konularak, bu alanda yapılabilecek tesis ve altyapı ile ilgili temel stratejilere katkı sağlanması hedeflenmiştir.",
+   "outlet": "Meyve Bilimi",
+   "date": "2017",
+   "url": "https://openalex.org/W2763799431",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Enerji dağılım x-ray floresan spektroskopisi ile bitki besin elementi analizleri",
+   "text": "Son yıllarda tarımsal üretimde yaşanan küresel dalgalanmalar mevcut tarım teknolojilerin sorgulanmasına neden olmuştur. Özellikle ülkemizde bitki besin elementi analizleri konusunda halihazırda analiz yöntemlerinin ağır maliyeti ve hammadde konusunda dışa bağımlılık üretici ve araştırmacılarımızın belini bükmektedir. Bu sorunların çözümü adına alternatif teknolojilerin geliştirilmesi amaçlanarak yaptığımız çalışmada günümüzde popüler olan X-ışını teknolojisinden yararlanılmış, bitkilerin toplam besin elementi içeriklerinin belirlenmesinde mevcut yöntemlere göre daha düşük maliyetle ve pratik bir şekilde yapılabileceği hedeflenmiştir. Bu doğrultuda, ülkemizde yaygın olarak yetiştiriciliği yapılan çay, lahana ve mısır bitkilerinin X ışını floresan tekniğiyle çalışan EDXRF cihazıyla kuru bitki okumaları yapılmış Kalsiyum (Ca), Potasyum (K), Magnezyum (Mg), Kükürt (S), Demir (Fe), Bakır (Cu)",
+   "outlet": "Ataturk University - AVESIS",
+   "date": "2015",
+   "url": "https://openalex.org/W7239703024",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Biyotik Stres Koşullarına Dayanıklı Turp Islah Programında Kullanılan Genitörler",
+   "text": "Turp (Raphanus sativus L.), Brassicaceae (Lahanagiller) familyasının içinde yer alan önemli bir sebzedir. Lahanagil grubu sebze türleri içerisinde kültüre alınan en eski türdür. Turplar şekil ve irilik özellikleri yönünden çok geniş bir genetik vasyasyona sahiptir. Günümüzde turp yetiştiriciliğinde biyotik stres (hastalık ve zararlı etmenleri vb.) faktörleri nedeniyle önemli düzeylerde verim ve kalite kayıpları meydana gelmektedir. Turp yetiştiriciliğinde en yaygın olarak gözlemlenen hastalıklar; beyaz pas, Fusarium solgunluğu, mildiyö ve şalgam mozaik virüsü olarak sıralanabilir. Ayrıca turplar; kök, gövde ve yaprakları ile beslenen lahana kurdu, turp afiti, kök lezyon nematodu gibi birçok zararlının da tehlikesi ve tehdidi altındadır. Genetik kaynaklar, çeşit ıslah çalışmalarının başarıya ulaşmasında en önemli faktörlerden birisi olan fenotipik varyasyonun temelini oluşturmaktadır. Ayr",
+   "outlet": "Iğdır Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.21597/jist.1027945",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mersin ili Tarsus ilçesinde hazır fide kullanarak sebze yetiştiren işletmelerin incelenmesi",
+   "text": "Yaş sebze yetiştiriciliği tarım sektörünün önemli alt sektörlerinden biridir. Sebzecilik sektöründe küçük tarım alanlarından yüksek verim ve kaliteli ürün elde etmek, sebze yetiştiriciliğinde kaliteli sebze fidesi kullanılarak üretime başlamak önemli bir yere sahiptir. Bu çalışmanın amacı, Mersin ili Tarsus ilçesinde sebze yetiştiriciliği yapan işletmelerin hazır fide kullanımının önemi ve avantajlarının araştırılması amaçlanmıştır. Çalışmanın ana materyalini Mersin ili Tarsus ilçesinde sebze yetiştiriciliği yapan işletme sahipleri verileri oluşturmaktadır. Araştırmada kullanılan veriler sebze yetiştiriciliği yapan 47 tarım işletmesiyle anket yöntemi kullanılarak elde edilmiştir. Araştırma kapsamında Basit Tesadüfi Örnekleme yöntemi ve hazır fide kullanarak sebze yetiştiriciliği yapan işletmelerin bulundukları durumları ortaya çıkarılabilmesi amacıyla GZFT(güçlü yönler, zayıf yönler, fır",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7240459624",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Organik çeltik (Oryza sativa L.) yetiştiriciliğinde, farklı uygulamaların tarımsal ve teknolojik özelliklere etkisi",
+   "text": "Organik çeltik yetiştiriciliğinde, bitki besleme ve yabancı ot kontrollü en önemli iki sorun olarak ortaya çıkmaktadır. Bu araştırmada beş gübre kaynağı (beyaz lahana atığı kompostu, hayvan gübresi kompostu, tavuk gübresi kompostu, inorganik gübre ve kontrol), beş yabancı ot kontrol metodunun (elle, saman malçlama, çapalama, ördekle ve kontrol) ve iki ekim yönteminin (serpme ve fideleme) çeltikte tarımsal karakterler ve kalite parametreleri üzerine etkileri araştırılmıştır. Tarla denemeleri şerit şerit parseller deneme desenine göre 4 tekrarlamalı olarak 2013 ve 2014 yıllarında yürütülmüştür. İki yıllık araştırma sonucuna göre; incelenen karakterler yönünden gübre kaynakları bakımından serpme ve fideleme ekim yöntemlerinde sırasıyla, en yüksek salkımda tane sayısı (92.79 – 122.14 adet), salkımda tane ağırlığı (2.15 – 3.06 gr), metrekaredeki bitki sayısı (125.50 – 116.25 adet), tane verim",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7241057458",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Islamic theology and religions in Iraq (Yezidism sample)",
+   "text": "ÖZET Irak bölgesi din akide mezheb bölgesidir.ırak devletinde şu anda 1811- 1812 yılılında 4 din ve bu 4 din mezhebi ile yol ve grubları ile vardır. Irak devletinde iki din resmi ve 1 diğer dinde gayri resmi olarak var. Kuzey ırak bölgesinde federal kürt bölgesinde bu 1 dinde yaşamda kullanılıyor. İslam dini mensubları Irak'ta %14 fazladır. Bunların dışında Hiristiyanlık, Yahudilik, Sabiilik ,Yezidilik, Kakeilik ve Zerdüştlük var. Şu anda Irak bölgesinde de yaşanan son savaşlardan dolayı çok kişi bölgeden göç etmiş durumdadır. Bu göç edenlerin çoğu kürt bölgesine ve avrupa bölgelerine göç etmiş durumdalar. Master öğrenimim için hazırladığım bu tezimde bu yedi dinin içinden Ezidi dinini ele alıp bu konu üzerinde tezimi hazırlamışım. Ezidiler aslen kürt miletinde olup dünyanın birkaç devletlerinde yayılmıştır Yalnız çoğunluğu kuzey ırak bölbesinde yani Güney Kurdistanda yaygındır . Nufüsla",
+   "outlet": "Van Yüzüncü Yıl University Academic Data Management System",
+   "date": "2016",
+   "url": "https://openalex.org/W7239561200",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Philippe Ménard, Temas y problemas de literatura artúrica, ed. y trad. Carlos Alvar y José Ramón Trujillo, col. Biblioteca de Bretaña, 1",
+   "text": "La Edad Media es un período demasiado extenso para abarcarla desde un punto de vista unitario u homogéneo que resultaría muy simplista. Es inconcebible creer que, en diez siglos de historia, los seres humanos de distintos lugares, culturas y lenguas perdieran el gusto por contar, escuchar y crear relatos. La literatura nos entretiene, nos permite expresar y compartir inquietudes, experiencias, opiniones... Todo ello forma parte de la propia naturaleza del hombre. La palabra -oral o escrita-hace al hombre. Así pues, la Edad Media no solo se nutrió de lo ya existente, sino que realizó su propia aportación a la literatura universal. Surgen nuevos temas que abordar y nuevos géneros, estilos y técnicas para hacerlo. Prueba de ello, son el origen del roman, la narrativa medieval en verso y prosa de origen francés, y el desarrollo de la subjetividad y de la polifonía en los personajes de estos ",
+   "outlet": "Hermeneus",
+   "date": "2025",
+   "url": "https://doi.org/10.24197/her.26.2024.531-534",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Plan Viabilidad del Senior Coliving en Aragón",
+   "text": "La presente investigación evalúa la viabilidad de un proyecto de coliving senior en Aragón mediante un enfoque de promoción de alquiler, conocido como modelo Build-to-Rent (BTR), construir para alquilar. Para ello, se lleva a cabo un análisis económico-financiero detallado que incluye la estimación de la inversión inicial, la proyección de ingresos y costes operativos, y el cálculo de indicadores clave de rentabilidad, como el Valor Actual Neto (VAN) y la Tasa Interna de Retorno (TIR). Asimismo, se realiza un análisis de sensibilidad para examinar la robustez del modelo ante variaciones en variables críticas (tasa de ocupación, precios de alquiler y costes operativos) lo que permite identificar los factores de mayor impacto en la rentabilidad del proyecto. Además del análisis financiero, el estudio incorpora consideraciones de sostenibilidad, asegurando que el proyecto sea viable a largo",
+   "outlet": "Zaguan (University of Zaragoza Repository)",
+   "date": "2025",
+   "url": "https://openalex.org/W7125467257",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Coliving: la apropiación capitalista de tipos arquitectónicos soviéticos.",
+   "text": "The house-commune is a residential type that was created after the Revolution of 1917 with the intention of modifying the habits of the population and creating a ‘new socialist way of life’ based on collectivization. Along with this model, others coexisted (obschezhitie, transitional housing, supercollectivization) that shared as a common characteristic the existence of spaces intended for collective use, at the cost of reducing individual private space. Currently, terms such as cohousing and coliving have been coined, and the number of cooperative homes in transfer of use has grown. The article aims to show that these neologisms correspond to the phagocytation and appropriation by capitalist economies of those centuries-old Soviet types of minimal housing with shared spaces, currently used as a market product aimed at maximizing profits by reducing the surface area of the home.",
+   "outlet": "Constelaciones Revista de Arquitectura de la Universidad CEU San Pablo",
+   "date": "2024",
+   "url": "https://doi.org/10.31921/constelaciones.n12a2",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Coworking + Coliving a Soneja. Integració arquitectònica en l entorn rural",
+   "text": "[ES] Frente al problema de la despoblación rural, este proyecto propone una nueva forma de habitar y trabajar en comunidad desde el entorno natural de Soneja, en pleno valle del Palancia. A diferencia de los espacios de coworking típicos de ciudad, se plantea un edificio en contacto directo con el paisaje, con buenas vistas y una relación cercana con el entorno. Además de acoger zonas de trabajo y vivienda, el edificio busca ser un espacio abierto, permeable y accesible para los habitantes del pueblo. Su ubicación, junto al parque municipal, permite continuar su recorrido a través de la parcela, generando zonas verdes, terrazas y espacios intermedios pensados para el encuentro. El proyecto se adapta a la topografía del terreno aprovechando los bancales existentes, para reducir la excavación y encajar mejor en el paisaje. Se organiza en tres volúmenes conectados: uno de acceso, otro princ",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2026",
+   "url": "https://openalex.org/W7155752124",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "María Martín Gómez, La Escuela de Salamanca. Fray Luis de León y el problema de la interpretación, (Col. «Pensamiento medieval y renacentista», 178), EUNSA, Pamplona 2017, 151 pp.",
+   "text": "y obra de Martín Lutero, así como del contexto histórico, político y religioso de Centro-europa de la primera mitad del siglo xvi.",
+   "outlet": "Anuario de Historia de la Iglesia",
+   "date": "2018",
+   "url": "https://doi.org/10.15581/007.27.26555",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Dynamic body acceleration as a proxy to predict the cost of locomotion in bottlenose dolphins",
+   "text": "Estimates of the energetic costs of locomotion (COL) at different activity levels are necessary to answer fundamental eco-physiological questions and to understand the impacts of anthropogenic disturbance to marine mammals. We combined estimates of energetic costs derived from breath-by-breath respirometry with measurements of overall dynamic body acceleration (ODBA) from biologging tags to validate ODBA as a proxy for COL in trained common bottlenose dolphins (Tursiops truncatus). We measured resting metabolic rate (RMR); mean individual RMR was 0.71-1.42 times that of a similarly sized terrestrial mammal and agreed with past measurements that used breath-by-breath and flow-through respirometry. We also measured energy expenditure during submerged swim trials, at primarily moderate exercise levels. We subtracted RMR to obtain COL, and normalized COL by body size to incorporate individua",
+   "outlet": "Journal of Experimental Biology",
+   "date": "2022",
+   "url": "https://doi.org/10.1242/jeb.243121",
+   "countries": [
+    "ES",
+    "SE",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Un Suplemento Al Fr. 2 Livrea (= Lomiento) de Cércidas (P.oxy. 1082, Col. Vi, 8-9)",
+   "text": "Se propone un suplemento para Cércidas, fr. 2, 22-3 Livrea2 (= 2, 23-4 Lomiento) que es coherente con la idea de que la primera porción perdida del poema (P.Oxy. 1082, col. VI, 1-9) contenía la descripción de los peligros de la tempestad en el mar como símbolo del amor violento y lujurioso.",
+   "outlet": "Exemplaria Classica",
+   "date": "2023",
+   "url": "https://doi.org/10.33776/ec.v27.7695",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Operational use of mass-trapping to study and suppress Monochamus galloprovincialis (Col.: Cerambycidae) populations: a field case",
+   "text": "Aim of the study: To investigate mass trapping as a less invasive and cost-effective alternative to large-scale clear-cutting for controlling Monochamus galloprovincialis (Olivier, 1795), the primary vector of the pine wood nematode Bursaphelenchus xylophilus (Steiner & Buhrer, 1934) Nickle, 1970, the causal agent of pine wilt disease (PWD) in southern European coniferous forests. Area of study: Two field experiments were conducted in a 209 ha Pinus pinaster Aiton stand in Pino del Río (Palencia, Spain). Additionally, long-term PWD management was evaluated in the demarcated area of Sancti-Spiritus (Salamanca, Spain). Material and methods: Beetle population size was estimated using capture-mark-recapture (CMR) and analyzed with the Jolly-Seber model. Trapping efficiency at different trap densities was assessed using generalized linear models. Long-term disease management combined mass tra",
+   "outlet": "Forest Systems",
+   "date": "2026",
+   "url": "https://doi.org/10.5424/fs/2026351-21077",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Sistema de riego subsuperficial a demanda mediante vasos comunicantes: estudio de caso cultivo de col rizada",
+   "text": "La escasez de agua y la creciente demanda de alimentos imponen la utilización de tecnologías más eficientes en el regadío. Por tal motivo, se abordaron los fundamentos hídricos e hidráulicos del riego subsuperficial a demanda mediante vasos comunicantes (RSVC), estudio de caso cultivo de col rizada. El sistema estuvo compuesto por un depósito de agua, una cubeta con carga hidráulica constante, una línea de derivación, laterales de riego, emisores y vasos de cultivo. La pérdida de carga en el sistema, para el lateral más alejado, fue 7.38491 mm.c.a., permitiendo operar a presiones muy bajas sin requerimiento energético. Debido a la continuidad hidráulica, generada por la tasa evapotranspirativa, los cultivos no sufrieron estrés hídrico, obteniéndose un rendimiento promedio de 360 g de materia fresca/planta, con una eficiencia de uso del agua de 22.38 g/l, rendimientos favorables cuando se",
+   "outlet": "Ingeniería del agua",
+   "date": "2024",
+   "url": "https://doi.org/10.4995/ia.2024.21483",
+   "countries": [
+    "BO",
+    "CO",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estudio numérico del arranque de la convección del problema de Bénard",
+   "text": "El objetivo de este proyecto es el estudio del arranque de la convección del Problema de Bénard. Para ello, nos ayudaremos de un software creado específicamente para estos tipos de problemas, FAHET. El programa FAHET (Alhama y col. [2011a]) ha sido desarrollado en la Universidad Politécnica de Cartagena y es en realidad una adaptación de FATSIM-A a problemas relacionados con el transporte de calor. El Problema de Bénard es un problema geotérmico en un dominio rectangular de medio poroso en el que la parte inferior contiene un foco isotermo de temperatura elevada que transmite calor por conducción y convección hacia la superficie superior en la que se impone una condición isoterma con temperatura inferior. Las paredes laterales están sometidas a una condición adiabática (impermeable al flujo de calor). En relación con el flujo de fluido se impone una condición de impermeabilidad en todas ",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2015",
+   "url": "https://openalex.org/W2111089819",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Coliving, el model residencial comunitari de l'era digital. Anàlisi de la seua situació actual en l'oferta inmobiliària",
+   "text": "[ES] Debido a diversos factores económicos y sociales, la forma de habitar está en constante evolución afectando directamente al sector inmobiliario, mismo que no deja de reinventarse y reconstruirse. Uno de los conceptos emergentes de esta evolución es el coliving, un modelo residencial comunitario que surge en Silicon Valley California, gracias al numeroso grupo de profesionales que llegaban en masa a la ciudad con problemas para encontrar un espacio donde vivir y desarrollarse; a consecuencia de la descompensación entre el número de compañías digitales y la escasez de viviendas de alquiler. Coliving se refiere al alquiler en conjunto, tanto de vivienda como de espacios de trabajo, que fomenta la participación profesional unida a un estilo de vida propio y de uso común. Este concepto se ha abierto camino en algunas ciudades de Estados Unidos y después en otras de Europa como Bruselas y",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2022",
+   "url": "https://openalex.org/W7167752305",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Assessment of Decommissioning Cost of Proton Therapy Centers Depending on the Shielding Material in the Building Process",
+   "text": "",
+   "outlet": "Lecture notes in networks and systems",
+   "date": "2024",
+   "url": "https://doi.org/10.1007/978-3-031-51982-6_14",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Biosynthesis of red cabbage extract directed Ag NPs and their effect on the loss of antioxidant activity",
+   "text": "",
+   "outlet": "Materials Letters",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.matlet.2016.05.056",
+   "countries": [
+    "TR",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Cover crop composition mediates the constraints and benefits of roller-crimping and incorporation in organic white cabbage production",
+   "text": "Roller-crimping of cover crops grown during winter may facilitate reduced tillage efforts in organic vegetable production. A one-year field experiment was conducted twice (autumn 2015–2017) in sandy loam soil in Denmark testing two cover crop termination systems, roller-crimping (RC) without tillage before crop planting, and full incorporation by tillage (FI) of mowed cover crops in organic white cabbage (Brassica oleracea L. convar. capitata var. capitata f. alba) production. Three legume species were investigated: winter faba bean (Vicia faba L.), winter pea (Pisum sativum L.), hairy vetch (Vicia villosa Roth), in pure stands or in a mixture with winter rye (Secale cereale L.). Roller-crimping reduced total white cabbage biomass by 31% (2016) and 19% (2017). Marketable white cabbage yield was 100% (2016) or 24% (2017) lower under RC than FI, likely caused by delayed N release from cove",
+   "outlet": "Agriculture, Ecosystems & Environment",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.agee.2020.106908",
+   "countries": [
+    "BE",
+    "DK",
+    "ES",
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Texture-modified soy protein foods: 3D printing design and red cabbage effect",
+   "text": "3D printing can be used to develop texture-modified foodstuffs that are nutritious and appealing to meet the demands of special consumer needs such as those of the elderly with swallowing disorders (dysphagia). In this work, vegetable-containing protein-based food with different internal 3D structures (infill rates of 12.5, 25, and 50%) was elaborated using 3D printing. First, doughs with different soy protein isolate (SPI) content (20, 25 and 30 w/v %) were prepared to select the dough with the most suitable shape fidelity after being printed in an extrusion 3D printer, the dough with 25% SPI (25-SPI) in this case. Then the 25-SPI doughs with 10, 20 and 30 wt % red cabbage (RC) were prepared, and rheologically and physicochemically analysed before printing. All doughs presented a shear thinning behaviour since the viscosity decreased when the shear rate increased, a suitable rheological",
+   "outlet": "Food Hydrocolloids",
+   "date": "2023",
+   "url": "https://doi.org/10.1016/j.foodhyd.2023.109141",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Quantification and bioaccessibility of intact glucosinolates in broccoli ‘Parthenon’ and Savoy cabbage ‘Dama’",
+   "text": "",
+   "outlet": "Journal of Food Composition and Analysis",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.jfca.2016.11.010",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of C/N ratio on anaerobic co-digestion of cabbage, cauliflower, and restaurant food waste",
+   "text": "",
+   "outlet": "Biomass Conversion and Biorefinery",
+   "date": "2020",
+   "url": "https://doi.org/10.1007/s13399-020-00733-x",
+   "countries": [
+    "ES",
+    "MA"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Sustainable Energy Practices in Cabbage Production in Niğde Province of Türkiye",
+   "text": "Examining the inputs to agricultural production and analyzing their energy implications is a crucial method for assessing environmental challenges and promoting sustainability. The agricultural industry utilizes energy in diverse ways, both directly and indirectly, encompassing pesticides, electricity, fertilizers, farm equipment, irrigation systems, fuel, and human labor. This research focused on assessing the agricultural inputs utilized in cabbage cultivation within one of the most cabbage cultivated area in Türkiye, gathering data on these inputs, and identifying the energy efficiency associated with this production process. In the study, information on the overall energy inputs was gathered from numerous white cabbage producers in the Niğde province using the face-to-face survey method, a quantitative research approach. According to the results of the research, the total energy inpu",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2024",
+   "url": "https://doi.org/10.24925/turjaf.v12i6.893-898.6660",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Carbon dots synthesized from cabbage and nettle: characterization and biological activity",
+   "text": "BACKGROUND: Biomass waste derived from food processing poses environmental problems. Cabbage and nettle are valuable biomass sources having natural heteroatoms (S, N) in their structures. In this study, cabbage and nettle biomass waste were used as precursors in the synthesis of S- and N-doped carbon dots (CDs). The effects of synthesized carbon dots (CNCDs) on seed germination, seedling development and fluorescent emission behavior in response to heavy metals (Cr6+, Pb2+, Sn4+, Zn2+) have been studied. It was expected that CNCDs modified with heteroatoms from their precursors would increase germination and contribute to plant growth because of their large surface areas. The seeds were primed with CNCDs at different concentrations (0, 0.05, 0.1, 0.2, 0.5, 1 and 2 mg mL-1) for 18 h. To assess the effect of priming on the seeds, scanning electron microscopy, thermogravimetric analysis, ene",
+   "outlet": "Journal of the Science of Food and Agriculture",
+   "date": "2026",
+   "url": "https://doi.org/10.1002/jsfa.71109",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Field Assessment of Biochar Interactions With Chemical and Biological N Fertilization in Pointed White Cabbage",
+   "text": "The interaction of biochar with mineral fertilization has attracted attention as a strategy to reduce N losses and enhance nitrogen use efficiency. In this study, we investigated the coapplication of biochar with two optimized fertilization strategies based on split urea and a microbial inoculant (Azospirillum brasilense) in a commercial pointed white cabbage crop. Additionally, we evaluated a third optimized N fertilization alternative, a biochar‐based fertilizer (BBF) enriched in plant‐available N, which was developed from the same biochar. We assessed environmental impacts such as greenhouse gasses (GHG) and NH 3 emissions, yield‐scaled N 2 O emissions, and global warming potential (GWP). Additionally, we evaluated agronomical outcomes such as crop yield, plant N, and chlorophyll concentration. Moreover, we examined the N‐fixing gene's total and relative abundance (nifH and nifH /16S)",
+   "outlet": "GCB Bioenergy",
+   "date": "2024",
+   "url": "https://doi.org/10.1111/gcbb.70006",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Prohydrojasmon treatment of Brassica juncea alters the performance and behavioural responses of the cabbage aphid, Brevicoryne brassicae",
+   "text": "Plants encounter a myriad of biotic and abiotic stresses throughout their life cycle, among which aphids pose a significant challenge as herbivorous insect pests. Aphids cause both direct damage through feeding and indirect damage by transmitting viruses. Given the growing concerns about insecticide resistance and the non‐target effects of synthetic insecticides, there is an urgent need to develop novel pest control strategies that are dependent on plant defence strategies. In this study, we assessed the effects of exogenous prohydrojasmon (PDJ), a derivative of jasmonic acid, at 24 h (PDJ24) and 48 h (PDJ48) post‐treatment on the cabbage aphid, Brevicoryne brassicae L. (Hemiptera: Aphididae), feeding on Brassica juncea L. (Brassicaceae). The impact of PDJ treatments was assessed by conducting performance bioassays (survival and fecundity) and behavioural bioassays (settlement and attrac",
+   "outlet": "Entomologia Experimentalis et Applicata",
+   "date": "2024",
+   "url": "https://doi.org/10.1111/eea.13506",
+   "countries": [
+    "CN",
+    "EG",
+    "SA",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Heterodera schachtii (Nematoda: Heteroderidae) Associated with Cabbage-Cultivation Systems in Anatolia Region of Türkiye",
+   "text": "Heterodera schachtii (Schmidt, 1871) (Nematoda: Heteroderidae) is one of the most widespread plant-parasitic nematodes (PPNs) associated with cabbages, which cause severe yield losses in cruciferous vegetables. This study aimed to improve the current understanding of the prevalence and detection of H. schachtii in the cabbage-growing areas of Niğde Province, Türkiye. Field surveys were conducted between November and December 2021, and 100 soil samples were collected immediately after cabbage harvesting. Heterodera schachtii populations were identified by morphological and morphometric methods along with Internal Transcribed Spacer of the ribosomal region (ITS-rDNA) and Cytochrome Oxidase Subunit (COI-mtDNA) sequencing. The mean body length of H. schachtii was 463 ± 7 μm, while stylet and hyaline length ranged between 20.7–27.8 μm and 20.1–32.1 μm, respectively. Nearly half of the surveye",
+   "outlet": "Horticulturae",
+   "date": "2024",
+   "url": "https://doi.org/10.3390/horticulturae10060635",
+   "countries": [
+    "MX",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Biocontrol Efficacy and Genomic Basis of Endophytic Bacteria Against Xanthomonas campestris pv. campestris in Cabbage",
+   "text": "Xanthomonas campestris pv. campestris (Xcc) is the causal agent of black rot, one of the most destructive bacterial diseases on crucifer crops, resulting in yield losses of up to 90%. The aim of this study was to identify novel endophytic bacteria from cabbages with potential biocontrol agents against Xcc. A total of sixty-five isolates were evaluated for plant growth-promoting characters and antagonistic activity, from which ten were selected for in planta assays and subsequently validated under field conditions. Pseudomonas synxantha BR25/2 consistently demonstrated the highest efficacy, reducing disease severity by 81.12% in in planta trials and 33.5% in field trials, thereby comparing to copper-based control measures. Additionally, Pseudomonas synxantha BR25/2 significantly enhanced yield parameters, including a 31.8% increase in head weight under field conditions. Whole-genome seque",
+   "outlet": "Life",
+   "date": "2026",
+   "url": "https://doi.org/10.3390/life16040647",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Designing New Multifunctional Food Pads Using Red Cabbage Extract (Brassica oleracea)",
+   "text": "Packaged fresh food is one of the factors that trigger the shelf life negatively; It is at the forefront that the liquid percolated by food accumulates inside of the package, accelerating chemical and microbial spoilage and finalized with reducing food quality. In order to prevent the accumulation of liquid in the package, the absorbent pads disposed therein are partially presented as a solution of the problem. The aim of this research is to enrich absorbent pads with naturally derived antioxidants to make them more functional and extend the shelf life of food. It is also possible to easily inform the consumer about the quality of food with the expected color change in the absorbent pad. This is the first study by making use of extract of red cabbage plant and preparing absorbent pads by combining with cellulose for examination of color change on the pad through microbial growth by time.",
+   "outlet": "Journal of Anatolian Environmental and Animal Sciences",
+   "date": "2020",
+   "url": "https://doi.org/10.35229/jaes.754177",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of hydrogen sulfide supply to biostimulate the nutritive and phytochemical quality and the antioxidant capacity of Cabbage (Brassica oleracea L. ‘Bronco’)",
+   "text": "The potential effects of the hydrogen sulfide on shoot biomass, nutritional quality and antioxidant capacity of Brassica oleracea, were investigated through the application of increasing doses of NaHS (H2S donor NaHS; 0.5, 1, 2.5, and 5 mM). The results showed that the 0.5 and 1 mM NaHS treatments increased biomass and the quality composition of ‘Bronco’ cabbage (i.e. chlorophylls, carotenoids, anthocyanins, flavonols, total phenolics and sinigrin). On the other hand, there was an increase in lipid peroxidation and hydrogen peroxide content with the application of doses higher than 2.5 mM NaHS. Therefore, we selected the 0.5 and 1 mM NaHS dosages as optimal for cabbage. The 2.5 and 5 mM NaHS produced an excessive lipid peroxidation, decreases in plant biomass and losses of chlorophylls, being all considered negative effects, and clear evidences of stressful situation for the plants. For ",
+   "outlet": "Angewandte Botanik",
+   "date": "2016",
+   "url": "https://doi.org/10.5073/jabfq.2016.089.038",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Kinetic Characterization and Thermal Properties of Two Acidic Peroxidases from White Cabbage (Brassica Oleracea L.)",
+   "text": "Soluble and membrane-bound peroxidases (POD) were extracted from white cabbage. Optimum activity was obtained at pH 4.0 for both enzymes. The KM and Vm values for H2O2 were found to be 0.62 mM and 6.5 μM/min, respectively, for soluble POD; and 1.1 mM and 7.75 μM/min, respectively, for membrane-bound POD. The KM and Vm values for ABTS were found to be 0.92 mM and 7.4 μM/min, respectively, for soluble POD; and 0.43 mM and 6.95 μM/min, respectively, for membrane-bound POD. The effect of several reducing agents was studied. The effect of cyclodextrins was studied and the complexation constant between ABTS and HP-β-CDs was calculated (Kc = 303 M−1). A thermal inactivation study showed a first-order inactivation kinetic for both enzymes and the Arrhenius plot yielded a straight line with a slope equivalent to activation energy of 153.1 kj/mol for membrane-bound POD and 49.1 kj/mol for soluble ",
+   "outlet": "Journal of Food Biochemistry",
+   "date": "2016",
+   "url": "https://doi.org/10.1111/jfbc.12229",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of lyophilized red cabbage water extract and pH levels on the quality properties of pastırma cemen paste during chilled storage",
+   "text": "",
+   "outlet": "Journal of Stored Products Research",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.jspr.2020.101696",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Changes in the Major Antioxidant Compounds of Red Cabbage Under Water Stress Applied at Different Vegetative Growth Periods",
+   "text": "Effective and efficient use of water resources has become an important issue in recent studies, where the impacts of climate change has become more apparent and alternative solutions are discussed. There, however, are limited studies that look at the impacts of water stress at different vegetative periods. For this reason, in this study, different levels of water treatment (0%, 30%, 70%) were applied to red cabbage at two stages of development (early and late vegetative) in a two-year field study. The effect of water stress on the major antioxidant compounds, as well as on yield and some morphological parameters were investigated. According to the findings, the least yield loss (22%) occurred in the early vegetative period of the second-year trial where 70% irrigation water was applied, while the highest yield loss (56%) was obtained during the early vegetative period of the first-year t",
+   "outlet": "Tarım Bilimleri Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.15832/ankutbd.1451013",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Preparation of a novel cold storage phase change material and its application in the post-harvest preservation of cabbage",
+   "text": "This study was conducted to develop a phase change material (PCM) and validate its applicability in the preservation of cabbage. The optimal formula was 20 g/L xylitol as primary energy storage agent, 2.5 g/L potassium chloride as temperature regulator, 0.05 g/L silicon dioxide as nucleating agent, 1.0 g/L potassium sorbate as preservative, and 12.0 g/L sodium alginate as thickener. Novel PCM exhibited a phase change latent heat of 344.75 J/g, low super-cooling degree, sound thermal stability, and resistance to phase separation after 20 freeze-thaw cycles. Its cold-storage efficiency was validated in the preservation of cabbage at 4°C. Results demonstrated that the PCM effectively maintained an environment below 6°C for 12 h, significantly reduced the weight loss (1.49 vs. 6.93%), delayed chlorophyll degradation, preserved firmness (92.29 vs. 65.80 N), titratable acidity (8.2 vs. 5.6 g/L",
+   "outlet": "LWT",
+   "date": "2026",
+   "url": "https://doi.org/10.1016/j.lwt.2026.119722",
+   "countries": [
+    "CN",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Biocontrol Potential of Bacillus Species Against Black Rot Disease (Xanthomonas campestris pv. campestris) in Cabbage",
+   "text": "",
+   "outlet": "Journal of Plant Diseases and Protection",
+   "date": "2026",
+   "url": "https://doi.org/10.1007/s10343-026-01381-3",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of Different Levels of Water Salinity on Plant Growth, Biochemical Content, and Photosynthetic Activity in Cabbage Seedling Under Water-Deficit Conditions",
+   "text": "",
+   "outlet": "Gesunde Pflanzen",
+   "date": "2022",
+   "url": "https://doi.org/10.1007/s10343-022-00788-y",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Balancing phytochemical quality and growth in pointed white cabbage through bio-based and mineral nitrogen nutrition strategies",
+   "text": "Organic food production based on green fertilization practices is gaining interest and applicability in the context of global warming, food security, and agricultural sustainability challenges. Although biochar can affect crop bioactive compounds, including Brassica species, its combination with plant growth-promoting microorganisms (PGPM) or the use of biochar-based N fertilizers (BBF) remains underexplored. This study evaluated how innovative N management strategies influence glucosinolates and phenolics in pointed white cabbage using Azospirillum brasilense and biochar-based products. BBF and mineral fertilization, with or without biochar, reduced N and S concentrations despite producing the highest cabbage yield (∼ 3 t ha −1 ), compared with the Control treatment (∼ 0.5 t ha −1 ). Total phenolic content was highest with the application of PGPM and biochar, reaching 4.59 mg g −1 , alt",
+   "outlet": "Scientia Horticulturae",
+   "date": "2026",
+   "url": "https://doi.org/10.1016/j.scienta.2026.115387",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Determination of Morphological and Physiological Changes of Ornamental Cabbage (Brassica oleracea var. acephala) against Boron Toxicity in Phytoremediation",
+   "text": "Boron toxicity in agricultural lands limits plant breeding as a plant nutrition problem. Some plants are able to tolerate high levels of heavy metals at potentially toxic doses, accumulate them in their bodies and remove them from the soil. In this study, it was aimed to determine the morphological and physiological responses of ornamental cabbage in phytoremediation against boron toxicity. This study was conducted under controlled greenhouse conditions, 4 different boron doses (0, 10, 25, and 50 mg kg-1 B) were applied to 2 different soil structures (acidic (S1) and alkaline (S2) soils). Toxicity symptoms were appeared at 50 mg kg-1 B. At alkaline soil, plant weights and visual properties of plants were found to be low in quality. Results show that as the boron dose increased, shoot-root fresh and dry weight, stomatal conductance, chlorophyll content, relative water content (RWC) were d",
+   "outlet": "Horticultural Studies",
+   "date": "2021",
+   "url": "https://doi.org/10.16882/hortis.867761",
+   "countries": [
+    "IN",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Bio-Products Obtained from Broccoli and Cabbage Wastes Are Proposed as Functional Food Ingredients and Bioherbicides for Sustainable Weed Management",
+   "text": "Developing processes that contribute to the valorization of vegetable wastes is of great importance since these residues are characterized by being of high quality, having a huge potential for valorization. However, upcycling vegetables residues and defining specific applications for the value-added products obtained might be a challenge, and they should be tackled by means of different and complementary innovations. In the present study, broccoli and white cabbage discards were transformed into powdered products by means of selected techniques and conditions, which have been explored for applications in the agri-food sector. The obtained brassica powders were rich in bioactive compounds such as phenolics and isothiocyanates. Their antioxidant properties in response to in vitro digestion were evaluated to assess the potential of the products as functional food ingredients. On the other h",
+   "outlet": "Sustainability",
+   "date": "2025",
+   "url": "https://doi.org/10.3390/su17010282",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Preserving nutrient content in red cabbage juice powder via foam‐mat hybrid microwave drying: Application in fortified functional pancakes",
+   "text": "Red cabbage, a highly nutritious cool-season cruciferous vegetable, is rich in anthocyanins; however, the instability of anthocyanins during processing and storage poses challenges. This study aimed to optimize the foam-mat drying process of red cabbage juice (RCJ) with a high anthocyanin content using a hybrid microwave hot air-drying system (MW-HAD) as a dehydration method compared to conventional techniques (HAD) using response surface methodology (RSM). Additionally, the produced red cabbage juice powder (RCJP) was used to enrich the pancake formulation. The developed model exhibited a high degree of reliability with optimal conditions and was determined for microwave power, temperature, foaming agent carboxymethylcellulose (CMC), and egg white protein (EWP) as 360 W, 60°C, 0.3%, and 1.2%, respectively. Moisture content (%) was decreased from 93.47 to 8.62 at optimum process conditio",
+   "outlet": "Food Science & Nutrition",
+   "date": "2023",
+   "url": "https://doi.org/10.1002/fsn3.3847",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S11",
+    "S13",
+    "S20"
+   ],
+   "tr": {
+    "title": "Kadirli ve Bafra'da Düşük Satış Fiyatları ve Tarlada Kalan Ürünler",
+    "statement": "Kadirli'de lahana üreticileri maliyetlerini karşılayamayarak zarar ettiği için ürünlerini tarlada bırakıp gitmiş, Bafra Ovası'nda ise 22 bin dekar alanda verim iyi olmasına rağmen çiftçiler ürün satış fiyatlarının düşüklüğünden şikayet etmiştir.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Kadirli'de ürünler tarlada çürümeye terk edilmiş, Bafra'da 22 bin dekar alandaki üreticiler düşük fiyatlardan etkilenmiştir."
+   },
+   "en": {
+    "title": "Low Market Prices and Crop Abandonment in Kadirli and Bafra",
+    "statement": "Cabbage growers in Kadirli abandoned unharvested crops in fields due to financial losses, while producers in Bafra, despite good yields across 22,000 decares, expressed dissatisfaction with low market prices.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Crops were left to rot in Kadirli fields, and producers across 22,000 decares in Bafra faced low returns."
+   },
+   "strength": "medium",
+   "id": "c09-P1"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR",
+    "global"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S47",
+    "S78",
+    "S85"
+   ],
+   "tr": {
+    "title": "Karadeniz Bölgesi Beyaz Baş Lahana Üretiminde Siyah Damar Çürüklüğü Hastalığı",
+    "statement": "Lahanagillerde %90'a varan verim kayıplarına neden olabilen Xanthomonas campestris pv. campestris (Xcc) etmeni, Karadeniz Bölgesi'nde (Samsun, Amasya, Çorum, Tokat) yaygın bir hastalıktır. Samsun'da yapılan saha çalışmalarında hastalığın yaygınlık oranı %95.93, bulunma oranı %34.60 ve hastalık şiddeti %14.64 olarak saptanmıştır.",
+    "existing": "Bakır bazlı kimyasal ilaçlar ve Bacillus veya Pseudomonas synxantha BR25/2 gibi biyokontrol ajanları kullanılmaktadır.",
+    "shortcoming": "Bakır bazlı mücadele yöntemleri çevresel yan etkilere yol açabilmekte, biyokontrol uygulamalarının başarısı ise saksı denemelerine (%81.12 hastalık şiddeti azalması) kıyasla tarla koşullarında (%33.5 hastalık şiddeti azalması) düşmektedir.",
+    "doubt": "",
+    "impact": "Samsun'da %95.93 yaygınlık ve %34.60 bulunma oranı; küresel ölçekte %90'a varan verim kaybı riski."
+   },
+   "en": {
+    "title": "Black Rot Disease in Cabbage Production Across the Black Sea Region",
+    "statement": "Xanthomonas campestris pv. campestris (Xcc), causing yield losses of up to 90% in brassicas, is prevalent in the Black Sea region (Samsun, Amasya, Corum, Tokat). Field surveys in Samsun revealed a disease prevalence of 95.93%, an occurrence rate of 34.60%, and a severity of 14.64%.",
+    "existing": "Copper-based chemical treatments and biocontrol agents such as Bacillus species or Pseudomonas synxantha BR25/2.",
+    "shortcoming": "Copper-based controls carry environmental risks, while biocontrol efficacy drops under field conditions (33.5% severity reduction) compared to pot trials (81.12% reduction).",
+    "doubt": "",
+    "impact": "95.93% prevalence and 34.60% occurrence rate in Samsun; up to 90% potential yield loss globally."
+   },
+   "strength": "medium",
+   "id": "c09-P2"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "media"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "tr": {
+    "title": "Bursa'da Su Baskını Sonucu 120 Bin Kara Lahananın Telef Olması",
+    "statement": "Bursa'da tarım arazilerinin sular altında kalması sebebiyle 120 bin kara lahana su altında kalarak ziyan olmuştur.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "120 bin kara lahana sular altında kalarak telef olmuştur."
+   },
+   "en": {
+    "title": "Destruction of 120,000 Black Cabbages Due to Flooding in Bursa",
+    "statement": "Agricultural lands in Bursa were inundated by floodwaters, resulting in the destruction of 120,000 black cabbages.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "120,000 black cabbages were destroyed under floodwaters."
+   },
+   "strength": "medium",
+   "id": "c09-P3"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S77"
+   ],
+   "tr": {
+    "title": "Niğde İli Lahana Üretim Alanlarında Heterodera Schachtii Nematodu Yaygınlığı",
+    "statement": "Niğde ilindeki lahana ekim alanlarında yürütülen saha taramalarında, cruciferous sebzelerde ciddi verim kayıplarına yol açan Heterodera schachtii (şeker pancarı kist nematodu) zararlısının incelenen 100 toprak örneğinin neredeyse yarısında mevcut olduğu saptanmıştır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Niğde'de hasat sonrası toplanan 100 toprak örneğinin yaklaşık yarısında kist nematodu tespit edilmiştir."
+   },
+   "en": {
+    "title": "Prevalence of Heterodera Schachtii Nematodes in Niğde Cabbage Fields",
+    "statement": "Field surveys in Niğde province showed that Heterodera schachtii (sugar beet cyst nematode), which causes severe yield losses in cruciferous crops, was present in nearly half of the 100 soil samples collected after harvest.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Cyst nematodes were detected in nearly half of the 100 soil samples collected in Niğde."
+   },
+   "strength": "weak",
+   "id": "c09-P4"
+  },
+  {
+   "category": "soil",
+   "machine": true,
+   "region": [
+    "EU"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S69"
+   ],
+   "tr": {
+    "title": "Organik Beyaz Lahana Üretiminde Merdane ile Bastırma Yönteminin Verim Kaybına Neden Olması",
+    "statement": "Organik beyaz baş lahana yetiştiriciliğinde örtü bitkilerini toprak işlemesiz sonlandırmak için kullanılan merdane ile bastırma (roller-crimping) yöntemi, azot salınımını geciktirdiği için lahananın toplam biyokütlesini %19-%31 oranında, pazarlanabilir verimini ise tam toprak işlemeli sisteme kıyasla %24-%100 oranında düşürmüştür.",
+    "existing": "Örtü bitkilerini merdane ile bastırarak (roller-crimping) toprak işlemesiz fide dikimi gerçekleştirmek.",
+    "shortcoming": "Geciken azot salınımı nedeniyle toplam biyokütlede %19-%31, pazarlanabilir verimde ise %24-%100 oranında düşüş meydana gelmektedir.",
+    "doubt": "Toprak işlemeyi azaltarak işçilik ve koruma sağlamayı amaçlayan merdane yöntemi, azot salınımını geciktirerek pazarlanabilir verimi tamamen sıfırlayabilmektedir.",
+    "impact": "Pazarlanabilir lahana veriminde %24 ile %100 arasında kayıp ve biyokütlede %19 ile %31 arasında azalma."
+   },
+   "en": {
+    "title": "Yield Losses Caused by Roller-Crimping Cover Crops in Organic White Cabbage Production",
+    "statement": "In organic white cabbage production, roller-crimping of cover crops without tillage reduced total cabbage biomass by 19-31% and decreased marketable yields by 24-100% compared to full soil incorporation, due to delayed nitrogen release.",
+    "existing": "Terminating cover crops via roller-crimping without tillage prior to planting.",
+    "shortcoming": "Delayed nitrogen release leads to a 19-31% reduction in total biomass and a 24-100% decrease in marketable yield.",
+    "doubt": "The roller-crimping technique meant to reduce tillage efforts impairs nitrogen release dynamics, potentially eliminating marketable crop yield entirely.",
+    "impact": "24-100% reduction in marketable yield and 19-31% reduction in biomass."
+   },
+   "strength": "weak",
+   "id": "c09-P5"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "media"
+   ],
+   "sources": [
+    "S5"
+   ],
+   "tr": {
+    "title": "Van Erciş'te Kar Yağışının Coğrafi Tescilli Lahanaya Zarar Vermesi",
+    "statement": "Van'ın Erciş ilçesinde yetiştirilen coğrafi işaret tescilli Erciş lahanası, erken yağan kar nedeniyle tarlada zarar görmüştür.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Coğrafi tescilli Erciş lahanası ekili alanlarda zararlar meydana gelmiştir."
+   },
+   "en": {
+    "title": "Snowfall Damage to Geographically Indicated Cabbage in Van Erciş",
+    "statement": "Geographically registered Erciş cabbage produced in Erciş district of Van suffered crop damage due to early snowfall.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Crop damage occurred across geographically indicated Erciş cabbage fields."
+   },
+   "strength": "weak",
+   "id": "c09-P6"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S49"
+   ],
+   "tr": {
+    "title": "Orta Karadeniz Bölgesi Beyaz Baş Lahana Alanlarında Rhizoctonia Fungal Hastalıkları",
+    "statement": "Samsun, Tokat, Amasya, Çorum ve Ordu illerinde beyaz baş lahana alanlarında yürütülen sörveylerde 167 Rhizoctonia izolatı elde edilmiş, bunların %96'sının Rhizoctonia solani olduğu ve fungal hastalıkların lahana üretiminde önemli bir sorun teşkil ettiği saptanmıştır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Orta Karadeniz Bölgesi'ndeki 5 ilde lahana alanlarından 167 Rhizoctonia izolatı tespit edilmiştir."
+   },
+   "en": {
+    "title": "Rhizoctonia Fungal Diseases in White Cabbage Fields of Central Black Sea Region",
+    "statement": "Surveys across Samsun, Tokat, Amasya, Corum, and Ordu revealed 167 Rhizoctonia isolates from white cabbage fields, with Rhizoctonia solani accounting for 96% of the cases.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "167 Rhizoctonia isolates identified across cabbage fields in 5 Black Sea provinces."
+   },
+   "strength": "weak",
+   "id": "c09-P7"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "EU"
+   ],
+   "voices": [
+    "media",
+    "industry"
+   ],
+   "sources": [
+    "S31"
+   ],
+   "tr": {
+    "title": "İklim Değişikliği ve Düşen Tüketim Sebebiyle Filderkraut Sivri Lahanasının Ticari Baskı Altında Olması",
+    "statement": "Filderkraut çeşidi sivri lahana, iklim değişikliğinin getirdiği üretim zorlukları ve tüketici talebindeki düşüş nedeniyle ticari devamlılık riskiyle karşı karşıya kalmaktadır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": ""
+   },
+   "en": {
+    "title": "Filderkraut Pointed Cabbage Threatened by Climate Change and Falling Consumption",
+    "statement": "The Filderkraut pointed cabbage variety faces commercial sustainability risks due to cultivation challenges caused by climate change combined with declining consumer demand.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": ""
+   },
+   "strength": "weak",
+   "id": "c09-P8"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "Pakette İspanya ve AB genelinde lahana üretimindeki mekanize hasat zorlukları ve işçilik maliyetlerine ilişkin somut saha verisi bulunamamıştır.",
+  "en": "No concrete field data was found in the package regarding mechanical harvest difficulties or labor costs in cabbage production across Spain and the EU."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.5-flash",
+ "status": "ok"
+}

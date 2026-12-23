@@ -1,0 +1,1424 @@
+{
+ "crop": "c10",
+ "tr": "Brokoli & karnabahar",
+ "en": "Broccoli & cauliflower",
+ "date": "2026-12-23",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Brokoli neden sararır? Sararan brokoli bozulmuş mudur, yenebilir mi?",
+   "text": "",
+   "outlet": "Gıda Bülteni",
+   "date": "2026-10-16",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSHplYXl6Wk00WTFJX1FCUWRXaGZMcFlhR1VaRVhIUmg0eWVuYUgxU2phZUhyZTVDS3BOTkwyOXdlNGpsdXQ3QTJzOXJCX0V0ZHFMZ1VyR3pEODBwV3VCdjlGa2dhdW4xOGNaNGR2b2xjMlVUZkR0c0k3bHRyM2tTRkpER2VEQVRodVJnSWstUDhoN1d3TDh4VUJseEdBOHVGX25XbC1n?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Brokoli üretiminde sap ve yapraklar gelir getirebilir",
+   "text": "",
+   "outlet": "https://www.agronews.com.tr/",
+   "date": "2026-11-27",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaUJRVFQ4NFY1RlNhczdZdnk5Y1FBOEF5Z3Y1dFY5QjJhaDhGbWlLRjRMQjVzd1c1X0pZX0M0RW5VRGZvbWxHSkQ5ME1tTG9GVUl0N0tHWjQwNmFTUmFuekFNUkF6TXZ2VElxMFRQS0FZVFNzOHdkVkM2LWxadGF5MUEyMFJKNWU3eVlZaWRFYW01X1R3LTNjRW4zSQ?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ispanak ve brokoli değilmiş! CDC test etti, 100 tam puan alan o sebze birinci çıktı...\"",
+   "text": "",
+   "outlet": "Posta",
+   "date": "2026-08-27",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSm1vS3gtdjBZRGxZb1VrTjhVejNVc3E4ME5hM2FEclg1SElpbTU2UnJFenc3bGZjNGhRSkpseUprR3lPVEQzQzRZMVFyamJsZHBLNGlnT1lJTHUyQzEteW9faDNhdFFLNURHM1VScFcwNXE1QmU5b2ZDeVllZmxhRnI4WnFQNmZGazRvUHhfZm5Jc0k2Z2NScTVzS3JEQklzQjUxaHBsbGc5dDFOQW0xdWZkVFhrMmQ3bUdMQjBn?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yenişehir Ovası'nda brokoli hasadı yaklaşıyor!",
+   "text": "",
+   "outlet": "Bursada Bugün",
+   "date": "2026-10-14",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWdnMGRwQldGNllISFVaQ2ZKYWdYanBmWUtRVXhOM2FXaGdTWVlMNVJMbGxDRnBFaWlseHRHTzJQV1BYcDhsVEVkVC1VUXJuVmVfYTFwZ0NhbHk0QS1mdk04REdZUHlyQjZNSnhRM2dfVXBveXZKY1h0alRlWEwzeld3NS1PS2hWMG8wRF9YX1JSRDBKMGgtatIBmwFBVV95cUxPb2dQS3lxeXU0azJSclNLVWN4cFp1clJxWkRKa2tLeWoxVTdOazlya3pRbzFSMHNvOVZqMmtwMW5HdkMzb2N5NXVpd0JmUnI0ZnN6VTN2ZXEyUEVwaU1ZdzRlcHppVk9aN210a1pwN1hKRldpeEVZd1dJMldlS3J6VnZvcE1Qd09KSjJzTUQ1Ukg2djIydnB3cVV4OA?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Afyon’un o ilçesi brokoli üretim merkezi oluyor",
+   "text": "",
+   "outlet": "Afyon Postası",
+   "date": "2026-08-31",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU25UTmVJeW1pLXFoT3p0bjF4ck9yRV81N0RrRkJHd0x0Y1lodFJzWkRxUHVNSWswd2pPWUdwbXcxOGtoZmhqc1hhUFI5T1ZRb2pOMHU0elVqWk5YXzZBQ2plOWY2d2VJRXJ2ampuSjlEdE1aeFA4NXZVNTdsa2ZHVWZHTTM?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sinanpaşa'da brokoli üretim alanlarında tarla kontrolleri gerçekleştirildi",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-08-31",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaUxhMGZDWVZDY0ZTODF4ZUFGYnc4MmYwYjJDZnZvZ2hGN0wyNlNubjFSQnBIXzhRUHQ3a25GS0E2QnRDNkxONVZXZGlXSW1XWDJWU3o3MkZDYlhGQXNKZFVHbVdKTE9qaTN1NDh5NXVoMDFzYzVtVjhFZGh2TFEtOFA4SnpaMnJsZ1dJcDNpX3ZOb1B3UElxck94UVVnRG9odk5HazE4a19aaWF1X3RwcXU4dHppeWgtQS1YdjVJVmh4UllleG5xa3lTT3RCdGRwdWJuYjY3YlZGNnRpSXc?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sinanpaşa’da brokoli tarlalarında neler oluyor? Kontroller sıklaştırıldı",
+   "text": "",
+   "outlet": "Odakgazetesi",
+   "date": "2026-08-29",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWUgtMi04WlVMRVZHMmZaSkZQOTdQb0habWxpb0x2YmhmM21qeTV3TmNIMExMVTVXbVc0c2ZwVklGMGNvbjYxWVE2dHI3SFRNRlNIRjBJWTNvTGFJVVNyX1NKMTNGS3l3N1ZHQ2hDQU56dzBnOWtiVjQ1X2NScGw4YXJLU240OGZZRTdRWGg2SmI5QTZpaWxnU2FJUXhzVXNB?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Brokolinin sapı ve yaprağı da gelir getirebilir: Hektar başına kazanç yüzde 35 artabilir",
+   "text": "",
+   "outlet": "Gıda Bülteni",
+   "date": "2026-11-25",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVkNaOU1HdFlvN2s3SElBZk0yWF9oY0dtSF9JaVlnOXlSX0g5T1NOZ0M0WURaTU9aTi04THIxenY2c196YklRZV8xeHVCVmw5d0p3V3cyTTRoQlNDV2RqcUMzUjVuakpzTk9BZWIyNkxEWVhzV1FlZ0dEb3VJRGlPdGFsRklaT1RPQnpGeFFMYktmQmtOdEkxdlRIa05YN0ZtbU9KTXpUVVU5dGpnM3VfcjlFWG9fd3NGMnBrSUc3RWpkMDA?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Brokoli Ekimi Kontrol Edildi",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-08-31",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX3l1YUYzY0xTSzNYRXpHOTBpN1lLM3dFc1RmRHlwWVN5RFd6akFsYUtoWTZVTkRXcTZWVzNGM0Y5VV9yM1lJUGhsWXphcmo4QXF5NzhhRnNYclowY0lHU0hhQllkc2VoamppcFVDc05RVWUtUVVuN1JpbjFGdGNPMlZ30gF_QVVfeXFMTnRGdjVFVW5SWHpTOWt2THJmOW5GaTBpOHo0QjVoSTR3SENTeVZpbFpIVW9Lc21SRUo1WjY1VUFCdW50Q1phc0pBRHZuQ2p4ckk2RVA4THhOUUxsN0FDaXNTVmhVMDNDNTZLMHZYUEpWajRQQ3VvZ1BmWHdZd0o1RQ?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Brokolinin çok az bilinen zararı var: Süper gıdanın gözden kaçan riskleri",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2025-08-04",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNUE5OFdwZzFRdzN4c1lpUDVEV05GbU1TaENOZWs5azlTYlVzVGFXMk1NNEl2Qjk1VEdBRlBqZ3RiVTFwUWZVcEcwQy0zclJaVFNES3BlUTFxaVVYdkhqeEJVeG40UTZPZXhsV0dMcWd5UG5LRVhuUWVDMzdGTUdLRF9ZQ1gxVldwQ1F6bzdPS2R6Mnk0d00yYm9rdnMxdVpxQk5EU3dxRklHM1d6UDduRFZDWXNoeTRUOGhZNEl1ZC1WT0I1RFFXeld6QQ?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bafra Ovası'nda hasat başladı: 13 bin ton brokoli rekoltesi bekleniyor",
+   "text": "",
+   "outlet": "12punto",
+   "date": "2024-11-15",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWVUwM21ZZ2FzdkZsTHNKWmcwempoVmN5OU5OcURYT18xM0t6WGt2TWU0aHg3elZfV2NLYzJqcUQ3dTNJTWhjOGJNeHNsYTBiSjZldXFUMkEzM2wteVlhZlZ3MUFZajJtNXZua2lDRjVXOW5mbVY3Tm01N1hROTlrcEkwSjFUSXJHT3RfRWF1SDJ6SVpNRmJIOVVBLWdHR1MwNUdmT0FR?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Brokoli sinir hastalığına iyi geliyor mu?",
+   "text": "",
+   "outlet": "Gıda Bülteni",
+   "date": "2026-08-22",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVUpmTHdhSUNVMFMzMjVEZEVBRm05Z1ViVmlCaDFkSDZfZ1c3VExUdFJScXpXZHcxMjVyUDNNTWVNQ192bFVLNXI1YXU5QjJkdU5jSEpENFVlZ2JVRWNPYU5tNEhzV2E5QklaVmJZamoxbGN6aHNuUDJNTG53cl9ZTUJJcmk?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Güncel | Kent Bostanı, kadınların elinde yeşerdi",
+   "text": "",
+   "outlet": "Bornova Belediyesi",
+   "date": "2024-12-21",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yYjJaVDRxTGc0NkU2cnZ5UWlDOFBNVnRfd0JvQTRncnhJLUdEdHFUcmgzdThvTFZSZGVzNUdlOFJnTG5DSVJvOG93Mk9hN0VFckVXSnBhWTl0dndGeTA2Y2tPV1BKYm9WVVNLR05B?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ispanak ya da brokoli değilmiş: En sağlıklı sebze bakın hangisi çıktı",
+   "text": "",
+   "outlet": "Sözcü Gazetesi",
+   "date": "2026-08-26",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQnpNbXdaemRaOU96SFZPb1gyTGhYZFJ1UEhCaTBUMTRfQnNZdzNFV0RTR0tVN2ZjejR1bnY1dGR1MzRvdUtWTlRoU3pocXZiUTZYVGItOTJiWURUOHhvWlRuS1dGV2NyVXRZTWQ2VmRJOVFDSnhkalBnZnVrb2tkQkp6N0hJWUJ1U1BsOFNhM09rVEVTa0wwZlBaRmJBSkVkTmlF?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İzmir’de sıcak hava tarımı vurdu! Kışlık sebzelerde erken hasat başladı...",
+   "text": "",
+   "outlet": "Yeni Asır",
+   "date": "2026-11-20",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUUlTTXBYT09YX3dYQ0RfZ2JsZlJMWWFnRnNZYmlhV2xPTktNX3ZiSURFLXpmejNka2dfMl9kZ091Z0VUWVpTMThOdDNjNGEtU3dpcV9fYW5lYks2LVVyWnlVOVFqRWhQUFRtV1NhMWhWX0lKUEZIQ3V0cUZTcXNjaDhfV2pKUUdGbzBsOGR2RXQtbXJ1R19va2ItYlRTTXBSd203c1Vjb05GU3haUnp2U1N5R0E?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yeşil altında hasat başladı. Tarladan pazara fiyatı üçe katlanıyor",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2025-12-14",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT2tOSTc4a0dDd3p5QWRTOHVuV1J0aWFlMVdtaWRaVlJoeHo3NGEzZ2VPY0Rhb2FnOUxrV19JZzdfaERYdy1UUEZ6UFdTRWpBYUNjZkJ5NnZUUjNWUHJsd1hZNEY1ZUplOVdaWVozMEIxYVRVR2FicUlGNGczVzNZbzJuYlI3WjJ3QVBZWGxERUE0QnJGY0NsNFVNcG4yZC12RXFUZ0pHc1JOdlJHeGpDVWg2Y2luc3RsSFE?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Brokoli filizi yiyen 32 kişi hastalandı! 4,3 ton tohumda Salmonella alarmı",
+   "text": "",
+   "outlet": "Gıda Bülteni",
+   "date": "2026-10-26",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTm9RSS16Z1V3TE8wWWFFcExrRGlJODBjclk2Z1c2cVZRbjJpRnJNdWlvQWhIYzllM2FKWmRyZEl0WFZzVUpPMjUzeFF4akJaSm5DUHhJNDE3SUpIMzBBT0gzRFdGZ1FrT0RIQ3BXUUJfVWdCdXR3S3ZKXzZxck5yTmJ2SzhYOUJpMnV4WEoxWnhyM3RQRjltSmw0MmN0Y0lEZDROdEdxdEY3U2I3THliUW11Z2w?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mersin Silifke'de ortaokul öğrencileri hasat etkinliğinde sebze topladı",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSGVFdFRvdXZmRlB3cklTNW11OXotSUxKWURhM180RXpkMUtrY283aXNjNDYyeHZNUlNjRFhLZEFHaHJaX1pwb05pV1dobzNkXzBNbEVjRWd4a19Sdl9mOEVGNDJIT25kSGNXcVU0RVZZRkhmTXFhaGhpZUFOUWVpTzRqODV3WUpralFrbm1jNHhOcGtJajlrd9IBlAFBVV95cUxOZlZhc3VoakQ0NHBJV0FFMjZzSXZkaUJBSzE0b0pTaFY5djR1ZjlIU2V6bXFqemVkUlluSnZlc3ZlQjcyejhobEhWeXIxUVp6YlpJWDJQSG5GTG5WWTZaTlkybU8tamhsWHFINkZRTmRuMjQ3QmtSLUcwRFRTMmZKaHAwOHBJMldnRTI3MnhGZHJHcXBP?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İzmir'deki tarımı kuraklık vurdu: Kışlık sebze üretimi düştü",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2024-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQUVtc1JySFFrV1VTSFNud25Pc0lac09ZX0xMX1RUNjNxNkoweHVhQThzVjQ3dGo1Q3dGLXpBbEZ5Vk1XbkU5UGNaSmhNa3BkMW5XYkVYUlJwMlU3VlBZeW1EaVlIV2JDeFc0dGlqWTlwUG84c3JfVlU4dEFaOHVPZ0VHRGZQYmRMT01ackducjNBcUlzcmpZc2hRX3hPaC1nWVY1UDVvN2ZIMjl1TTc2WVBNbV9lNXhxMjZz0gHAAUFVX3lxTE1CczkzTFBYWW5sR1NqMGVxelREdnVQMEdRdUpIT2tndXM0bHpYV0hTaWNBSU0yRTBGVmZpYkROTHFKQndIajVYbFBhVG0wa0Zna1NiNGxLSmdJaVJxYWJjRDVCc3Q4NW91Skhsc09feUV2eUZWZDhyQjhJUERaS3lTOXhXeVdlV2poSHZhMjBKcFBqQUlwMjI4dm4tQlQxMmZKV094ejV2QTRTbkJuWUhRVnNkRjdBdlFtV00td1pKZw?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarlada 10, pazarda 70 lira; 50 kilometre ötede fiyat değişiyor",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2025-12-01",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWtxeVM4ZGRvTkNTRW9tY2FYR25meG5HVld0djk2SFd0enhURWc3U2k2TEFLQ2d1MGhxVlBkTG8tZWV3ZEZlN05NNUxmRVo3LVVsWnpjWmg4UDJwQ2EtS21fMjc2WUtOSFhOTE9GTjJNWV9nbzVacEROVXdyWDdYVE5taGc4dDNnd3REdFdWOGwwT0FfcGVxVXJSaDdJUjhFb0g4MUY2Mk9yUmfSAbABQVVfeXFMTjlwV2owZEVPOEFYX295YXdNOVNJOGpPVFRrMDI2a2hjQVVmZWxlUm10LUdwNjR1VXBiRHZWVUZxYWJlVktqRE95QVJVS3ZDazEza2ppNVVFTjR4Z0RhQm5vX0s3MTF0TEYxNjExVGZWNHF0UnhOck5kOE5Db1hOd2lQbXZEY1hjaHlSUDlubWQtNndaNDJtRWpLckJTZ25DSnpGNTFSNUlNajNxMTZsQ3A?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bafra Ovası'nda yetişiyor, dönüme 2 ton ürün veriyor!",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2024-11-15",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEo5aWxpNUxnaVRUSExtbXR2OUtUSlZjT2lCeFNvSEZFZXZyei0xcktHU1RiTlZxQ3ZzcHBpTnpYakc0dmc1UHZhY2t5bUNUZ2tyQzFRaTlGbzhrSXZSOGhIUlpuSG5WWXFtLXJjeU5TQ0k2cEpQaHdiMzRHQW0xX0lleG1TQ2JtOFgzRHFtMTAwYzhoTnVNSXd3?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa'da taşkının faturası ağır oldu! Tarım arazileri zarar gördü",
+   "text": "",
+   "outlet": "Bursa Hayat Gazetesi",
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZzRTOUpWY0NZdkhUUHJoSExoYWJFTTk5LUFBMGNHTGpMTUVWTGJ1U1lXNmFuOUtaRzRWNklyV2ppMXlodTFySlF3c3VvQlhSclkzZ3FIcmxXcENaNWpTc1phQTFsZ3ZjQzVTbU85UnRhV3hkOUp5U3pjcXNiM0tvNlJmVko4ekhaeThKNmljMjZRbXJmOWs1QVZBa2ZubWFlQy1WSW96UWZjUW8?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sinanpaşa’da brokoli üretimine yakın takip",
+   "text": "",
+   "outlet": "Odakgazetesi",
+   "date": "2026-08-31",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKeHlkVlFpUWRNcWZaUjFrdG1UNXVqc1JSUlhOYnFsRWJ3Z0VGUm1Kc0tvZWdHZjg2bS16eElKazR2b3NOaXY3YmxvYmVEQWYwT3lvVC1TWm1OMTFBcDl2WWdfZXRncjdFVU1MX3E0TDUxNURKZ1RtWHNB?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Üretici yaz kış tarlada: Bafra Ovası'nda hasat zamanı!",
+   "text": "",
+   "outlet": "Samsun Gazetesi",
+   "date": "2026-02-18",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWE1JaXNSeDFHRk9yV2Z1YWU2Q29kdnRYRzBqc0NVQjMwLVNnVElsY2VudGNKYkV2LXhHX1VYSjZIcU51NFI1dWNJbDlaV2VrTzNldzhCS0FHU29DZG5sai04RFI0NHg3WlRLRno4aWNLcURRaUV6Z0RqdjU5X0M0ZlZLZnh6OG5PSnc?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye’nin kışlık sebzesini İzmir üretiyor",
+   "text": "",
+   "outlet": "Ekonomim",
+   "date": "2024-01-04",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdk5rbUI1dDVOd0pjMmlrSEhMZ2VPZUVLdlAwdUN3cWdaNDZXRm0zX0UzcjJpTVQyV3VWV3AySktONEd5M1N2cXlpUktlTWZTcU9ublFURHJyd2Y1S24zZkpuazQwM0ZVcTRPcDJ2RU94MHBvWHAwS2RJUWRpb0xDWTlLTFlQU0R2TmlWWUhiaWdDa0RS?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bornova’da Kent Bostanlarında büyük hasat coşkusu",
+   "text": "",
+   "outlet": "Ege Postası",
+   "date": "2025-12-07",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSkZ5dXY2bV9WM3FqZm14c25Zbjc2allsclNCc1l5enNfc183c1QySGoxbDRXVnNQQXFibEVlVEh2azhOeG1wWGUzOGV2RjZsRXdoNVE4RURlUW5HRk12VlJESnRPMldrRDc1Z3MxTmVfUl9HeGxldURnRDVYekpGSnNjaC1QR1EyekFwa3JOWHA4dw?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Üretici hasattan ve fiyattan memnun",
+   "text": "",
+   "outlet": "Torbalı Güncel",
+   "date": "2025-10-09",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wRGZSNC1WWGpmWUxMc0d2Z0JOMV9COUk1TlZIaFIyaUJDREhUSDNGRzQ0a0xQUkh4eENRNVhYRzYtOUFDclNndG5XLUVtOG1kMzZHWlN6MTNtN1JYR0FoUndIQkEtZUwzZENvR2FHdEZwREU?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Afyon Valisi Yiğitbaşı, Taşoluk’ta brokoli hasadına katıldı",
+   "text": "",
+   "outlet": "Sabah",
+   "date": "2024-10-02",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeVFySE5hZS10TzYxbVo1TmFYd1VwbmxqbnBFbHRGR3pVTVEzYW1neTZMeFZiN29wVmg2UHgxTG5ULUVBa3BMMjNTT080NmtYaVVXUnRLVEk5eXNvUDVEVndaTUdlMVBBZ0ttcHdGZzJQaWhnOHBqcVJIekhyaUlrYlJhc2FXTmhwc01qSHM4enIxMHhKU0dxYlhGbkxqNzA3aU0xXy1ZTDBXZVEx0gGvAUFVX3lxTFBoQmhRbDE5MWplRnZRZkl4MkVva2NpYklWcU1zdHZ3Vnd5S2Uwd3JGYnBlUGdUZkZhYWFsbFM4TXVQbTV6OGNjU3pIQk81RjRJU0tleHpkNnplcVU1ek9RdU4wcjE0Mkg4U2h2RlJhMnhRNDhCV1ByUzcxRkRvVTVhRmx1aXdRMHVQRV9kWEdubTRjVXlYRzFQU2tvTFhvaXhSLWZ6QTBOektPdlJid0U?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Uzmanından Kış Uyarısı: \"Yaz Sebze ve Meyvelerini Kışın Tüketmeyin\"",
+   "text": "",
+   "outlet": "Objektif Amasya",
+   "date": "2025-11-06",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSGxuVS1JSGVyTmZ1WmNSc2VudUx2UnFGSERONUt6eFZrYmRTYl9WeVZzZ2hZSWZXYUNXV3VjZnJVNVdNN1pseWJMajlmYWZ6NjRDNnRfV1Frb3YwZldMLWVuZ2Uxb1NIQng4ZnlPRElPMnRCR0RzbHYyMDFiVGowS1AxRnVBbE5kWTlYeHNXWTFycENNZGEzVXJEUF8xYS1RLXBSMklxNnhhNElPLUw40gG0AUFVX3lxTFBUSkMxbk5oTGRiMnM0YVJsbjRRb1VBeXlaMFNvNzZSc0JUM1hHZ3l2eS1pMW9iZF9rdTZhbTg5cTVNMFhrTC1RcC1qVFR1NWRlNDFrNHg2T3NFYVNtaHl1MWFNTi1VVFlOcmdjNGpaWk54OTEwNmJXbWRncWtpc1hzSGE4UlpGcWFsUmZrdjRsUDFZSElwRFhjQS1sOWhMeVFMd2tBQkJfZFhPaWJzSVZrMFNTVA?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El brócoli asoma en La Rioja en busca de la revalorización en fresco",
+   "text": "",
+   "outlet": "NueveCuatroUno",
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeXE0Ny0wUXRWTHlQQ2FSbDFsMTJiQ1E1VHlMOGhLVU92Mm5zcUs4OGNqMVQ4T0ZGbl81TG95UWdNOHg4VGpaZVlqRUdTUWZOOWotYlpoOEs3ZDBLdDRlQU96TXNER2tyVlZGemxJd0tPb0dZckNHSWVETFl4QmlpM29pSlBqdU9MajR5TUFETQ?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Una máquina robótica se acerca a la cosecha comercial del brócoli",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-09-18",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSVdZc1c2bE5yMjBkcUl2bFQ0R0tCeVUyd2ZINFpCaHVpZENFVTZLWXBUY0l4LU9UalIzZFBfX0VrSEplbWpVeGw1SmFVTjlqWmtvck1OZmt4Y0pjTTRjZ0JyQnlMTFNwU2czT1FCM0ZEaTktTTdzdWREVnU1ZFIzZFVsUVlHUzd4dUNZbzJLdlN4b01oZGNSdzNRelV3OTJSME5TUUN2RTRCRGlDODllSFVqck8?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El brócoli avanza en campo para su mecanización",
+   "text": "",
+   "outlet": "FruitToday",
+   "date": "2026-12-14",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4dHZLR0ItUF9KRW0xT2JGTUdUdktsRkhUdndMZFZNYTZqVU9zZnd3VDFLQzZSU1k0MWgtREI4LXhwc2hGaGNmQVh1YU9fcVdKZXQyWFoxTkNCUE9ZTml4WVJyLXRBUVNOazlaNTFNcEdkWmJ3YzRicTJtRQ?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los cultivos de Brócoli y coliflor superan una campaña difícil marcada por los temporales",
+   "text": "",
+   "outlet": "Revista Campo",
+   "date": "2026-06-04",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVkpmd0t1VkFFNWczV1I4aG9rUEc0TDFOc2lNaF9yX1N2S0NYZTY5M2x6SF9uUzVyVHVmZWRteDVmZlZ1VjF2NFFWZnF4cmp1ckVnbXRmOTRDYjNlVG9CdmhZYXpsM2hVeDViVTZ2Y2FtNGhpaFByMVRpaFRCUEhuTW1MWWkxMmhVNno5ZE9mVjFnSDFtcl9xb3ZOaUdYSTZX?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Cultivan brócoli bajo paneles solares magenta: consiguen una cosecha similar mientras la misma parcela también produce electricidad",
+   "text": "",
+   "outlet": "EcoInventos",
+   "date": "2026-10-04",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRzFQY2o5dmtWZ2ZfUlR0STA0Y29NaUxIZnN5TEVLUHprX2F4X0RPZ3lzaEEya1RwUXV5U0pMQ2VyZkZZWVpfejR0eld0bXNDdXR4MVRSc09LUndSOGNCTDJMT3V3elc5UDdPT2dpYmR3ZTMyMGhkWEV3RV9TRkRmTFdVVGpnbkdJX3F1WDNsYUJzRkNSMFI5RHRwT0FGcEZvbnVuV2QweUsyN1NURlZuTnp2b2h2WUlLVFJnV01rVnhOVVZwcDRjN3E0YXZ2bHotVlJzUVZtRTMtSEw0c28tV2hVQ1V6TTRhaG80?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Alarma en el campo murciano: el pulgón arrasa cultivos y el sector exige soluciones urgentes al Ministerio",
+   "text": "",
+   "outlet": "La Opinión de Murcia",
+   "date": "2026-03-04",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVZ4TG9CTm9LQmVUYnZYVEFGT0VUQ2YxTXdLTVE5TGtHMl9OMjlNeUU3eHFXdzZvUDVQblVFa0t6ZzVNSExDSDJuSE4za0tOSmhPQXo1MUE4ZUFZSkMwZE9xNFhfdVVJYmh6Z2wtVGtoSVRSZWFMdF9GM0UzaThJbWRvSjJEdmI4Nkk0NlVOcWljT3c1WnloQ1E1TlNvRDVpbDdwNHl2Y9IBrAFBVV95cUxOLUhHMmJCZEx6aG9kZkZqWjJVVnQ0VGw3LVV0U3N4aW83VE9MUjN4TDZ6a1VWeGJ1MlMzejV2T1ctaGZaOHdlWXJURzQ2SXRIdDN6R196QURjT3A2VkdidlRPcWk5WTN0X1VPa0lUdXJSczNiQzZTeF9lUnFwSUY1SjRoVTVfMzBJRG1Ha1luOGdxZTVpdjBBT2pvbXZ3N2JhSExUMTVrNUZabzB3?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los agricultores de Lorca dan por perdida parte de la cosecha tras una plaga de pulgón que afecta a más de 6.000 hectáreas",
+   "text": "",
+   "outlet": "Cadena SER",
+   "date": "2026-04-13",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRFNSLXMtUXhxNHZfcmNXOVBza3pBa3A4bzE4V1lGREk0Wm1xQmxpT0ZndlQxbHVrWDMycl9aekotTnI4blctQ0dFOEJ4X1l6ZmEzODI2MVd0RERTTFNydmVJQnBUa3ZqVXg5dXZaTXlCc2ZCbVZpTjNOWmlNaXJ6a1ozajl0SGhERHdONmkxeEVDNVBvWmRGalY2MjdNUkFxQTRjZS1aZ3VQdE12QzdRbXRISkdNR1luYm1TMmdmSVB4cmc3ZzN4RjVZSG9vaWN5YXRqbllXS3ZkNUsxeEMtLVcxZE5QSUZMd1BpelZ0SFhVdXg4Sl9B0gGLAkFVX3lxTE9RVF9tT2Nnd09jV3FydkgxdUl4RXVkNm5yTF9DZGxRY3ZPNUNPSEVmX3dXdWh5MkxheGxFRnhoYmRDWXhnbDJXcFhPRDNEbFlaTmxQSThqY2NuQTlnMDhTZGdlNjFhNmkySVQ5a2FCTmpwYWl1Y0JGUkdmek14NDR5bnk5ay02MzA1djVVWnQ0bGhYSTVvYjFVSjNDaVVwWERzWEpVVEFJc0RsbUNubmJKMC0zSTI2ZE4ySnI0bnJpQTZfc1NyQVlOZTFmWDNTbXEwdk9LOGhhZWozZHJCZzdEZ3VOblYwTG81WmZZUTkxaFUzVE4ySkFHU2ozTDRhV3p0RkV4clhMWW91SQ?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Resistencia al pie negro, cosecha mecanizada y nuevos colores marcan la hoja de ruta del sector del brócoli",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-09-25",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd2dDeVJoNGZ1U2tBUWJMWlprV0VBN2pVdEN3SXRlNFNOMTlWVHBXT1VLY2hoNk9wYkJvT3pwbk5ZdWxRMV85R2VsdDlCSlBSRlp0QUU2TDhHYW1IUkRwLTlGelFyWkdLRFNnM1NpSHdWeDJ4M3l1VjFxWTFHak1WWi1Dd2VZSV9JVmFIeWYweTA1UFhILWhkOWNhZ0dCalFHQTdCbE5zdzZGQ0dFOEIyaXNBWE94VTljNE1JQjJ0Vll4STVoWWhIRkpmVzV4NlQwQVpDaGt5Y2hVNHpmRVdCZDZzdExqTmRSX3Nv?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El brócoli salva al tomate: la fórmula natural que elimina el 98% de una plaga",
+   "text": "",
+   "outlet": "Lmneuquen.com",
+   "date": "2026-05-22",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM2RlUGZyQTlVT01SOVJEQk1zZUI2WUdjZ3o1d3NFMi1KalFxSUZKY3VXc01lNDZ2aHlSME9ETExobWhoUEUxV1Bld2k2dFdPOHUtLUpMNm0wNGNrak1zTG9oU21BbGxzSHpWS3BTWkU3X3N5QmVfZWxueW4zVDA2Wm1kZHI1dWRka1EyTkZMWlRjUHFhc2lvY1RuU1p3ZTFlaDBaVmRZbGtSN0NMUi1Ud2hsc3JKSzZkQ2hxRVFR0gHDAUFVX3lxTE1VZVZ6VG42RTFpRkxHQlY1b3FIdnIzREZ0d2hKamIzR2JPdFBRSlEwcHdJXzU4YXJjSXVVNkNlaXZXN29WdUlha0Q4U1draVdfY1NhVURFaFQ1M1NodDk2bzNkOEVRaTFFOFZ0TFZTLV84WVo4LTYtRXEzYnRMZlhvR1VvVmVhdjNiUHhtTkZoSjA4MmVPeUhkbFQ1MFlzZFJuN3N4UUFoMlpnMzdKSlpxUGNFODhla2NoZ1FjcWJpeGJ5Yw?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Parada la cosecha de brócoli en los campos de Hellín, a la espera de la resolución del conflicto en Francia",
+   "text": "",
+   "outlet": "CMMedia",
+   "date": "2024-01-31",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeGFFQTRMSDgxMkhwdlo4blNKTUYwcHRTbjY3Q2lid1dsSGxjamhFbHlQWEFtMnIyem14cWVzcG1PSnhsY1ZqalVzUHpDWFZhU19OZTdwa3RsUXVaOU55eTFpX0FYS3cyV3FObkozZ1JSbmlQMm5Gb3Nsa0trYW5maEFNRFBtd0F0UUdjUHNqRkVYUi1ual9wb1JwSVFRN0tZVlN1Z0lmaDhDM2pMOHUzVkI0RlJJcWlPQTA4?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La innovación, un pilar para garantizar la rentabilidad en brásicas",
+   "text": "",
+   "outlet": "Revista Mercados",
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWJ5ZXlweFg2Njd3a2RRaUdvTE5neFh5TVZDOGJsZm5ZNjhWa2M3dFFIR2xLTXQ5T2lCYUN4MXNUS000ZE1jNGR1blM4bFhVV1RHcF80Ujd4anJEemlmdnM2a3UyTDVXcUVUUUhhY1VKZUdPNVRrOU85QzlMSHVlbU1aSnpCQVRXTkdqRnFMM3BaV1V5RzVCaVpraw?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La plaga del pulgón afecta a miles de hectáreas de la comarca del Valle del Guadalentín, Campo de Cartagena y Pulpí",
+   "text": "",
+   "outlet": "Cadena SER",
+   "date": "2026-03-04",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQU29xQzczM2tXZjhaWjNSUTdQTmxNNzFOTGw3UlNtVlh0WFlPUjVmdkxQZElqYV85RzdJMUVyS2Z0UDF6U1BGdjliTF8zUU9HaTdKSWZUNl9RWW1EdXBXUmJ4VUdMMk5qTHlLQ1Zxa2kwandpOG9MUzY2MTV3ZVd2S3FuME0tOTlndldhWVB2cVpzSFFLcHdjRXZvQ3NpMWUzZktYdXZYa0dqcGVZUXJ2c3p1THE1UElEdUd6R0RoeGo0VFFBdGg4YmxJTW9oaUotY24xdmpWV19MN29DbnJDUE00WkF6Z045Y1VPdXp3T1Q3M1ZDX0U2WXcyRdIBjwJBVV95cUxOd1J6WEpzWDZjYjg5NGg2Z3pLamVCMzBJN1hCLWVVRnhxNlExdUZINUUyaWZPZ2ZfME5yMTA1Nzc2WXFGLTE4aGxTV0FzMi14dUxQVXd1NVRPTHhXcDNZOWF2TkxrRlMwdjNrenVtYWNDbEF0dzA5SDdKMDlNYms1ZkR6R0lTSHBUV2RkZm82R3ZaVk4tSkdyblJiOVFaeUp5Z20zaTRnQVQ2RzJJQzNveFRQOEVSZUlXOG8tUXNXNjJXY1Z5S1Bnb1ZlY3RldXU4SHB2RXBGWFpaMEFmcE1IRkVucDhkYzJWLVRiSGZCSEtsVkthdU5DOXdBazdCNF8zZlRpUFhBTzY3cUdYeWNr?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un brócoli riojano que triunfa en el campo y el mercado",
+   "text": "",
+   "outlet": "NueveCuatroUno",
+   "date": "2025-02-23",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNmEyVlI0QmtEZDFBc25FRkxnR3dsT3FzX0pCRUFrRGpSS1lzODJFMUs2U3hrNDZoVVBMUXJMVEdDdjJPZW9ZbmM2UkM5ejlnemRnZ3hwa3FKaUtMc081SDlmSldhOUpDNWpma3plRE1IM3NNcEg4aTA0bGxQcHVEMjln?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El temporal deja sin cosecha de lechuga, brócoli o alcachofa en Totana y Alhama",
+   "text": "",
+   "outlet": "La Opinión de Murcia",
+   "date": "2025-12-17",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORjN3bk1mMXdJejU1bGtRa0k5TDBDekd3QnJEVUlOMXZUa1ozM3JIVU9nLWZWU1NJSlRGclF1WjlCU2lKWWlQcWQ4a1p6N1NpOEhvOWhiSGhYV28tYTVsQXhqek1PdUgtVVYyVU5lTGxLNDlUOVZFMUFQWU5CNVlGUER2eDlQaW5YTHRCZUo3aEVxcUFLREhEMUhEVmtwRmxLSm5NMmdTZnNVZ9IBrwFBVV95cUxQNklQOFY3UUtqRXZsN0laUXpiWkxCNkdqMmEwV0swOHhLR1dJX2JSV3VWbks3a2NqeC1TeGEweFhCUk02ekI3SFhLdzJ5dXNDZ0xKRGVuQ1phcTN0cWl0ODRJV2NJNU82QUhvb01ueERTMUNqVHk1OWoxZzdzT0Y3RHlDZlI1XzhIMW9BZ0I0MjN6Yk1FUmF3bVo0UnJPRFhuREZuX0VtdHVENDRzYmVn?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Rijk Zwaan aporta soluciones frente a plagas, mano de obra y desperdicio",
+   "text": "",
+   "outlet": "A en verde",
+   "date": "2026-02-14",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX1hHR21HVnpYZ3hubUhfYmlTajZKaXAxNmlJTTZrMmtpa0s2NXhXQkRnTVl1WUd1R0hwdGZ1MGt0TDM4X05xUEJSemIwb0N2TkY4ZU9QcHp5N0NLMS1kZG9uY1RXUW1CUWpqS0NMb1ZrUDlpME94MFY4UFpjeGU1NV9iYUVOOVNoT1UyNmxHTlF0S1RIQXRXeDBXNzY?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"Espero una buena demanda de coliflor y brócoli español en noviembre y diciembre\"",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-10-27",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb0ZieHEtUWtYNkY3TTU3S3pIYWZHVFdQcVd5VWtTT1hvUnJwbHFkN1ZybU9nTmszdUtzTVdHQUlVcWVnMmpZWnpKSGY3RE5rWFJOT2YyVGF4YjEtcTdOZmd4d0d0T2hGLUpIOEpBcGQxd0Y1bktEdGpqR0sySHpQNF9KQVBPYWxPUGF3cTkwNjU5TGMzeFQ5Nnp4WlZXbFNkeURzeld5RFBlTW9oZzBWOURaN3l6VHpDQjY3ZlhFN2VVU0tCcF80?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Robotik Hasat Sistemlerinde Kullanılmak Amacıyla Lahana ve Brokolinin Derin Öğrenme Metodu ile Sınıflandırılması",
+   "text": "Robotik hasat sistemlerinde lahana ve brokolinin derin öğrenme kullanılarak sınıflandırılması oldukça önemlidir. Derin öğrenme, yapay sinir ağları ve büyük veri setleri kullanılarak karmaşık modellerin öğrenilmesine olanak sağlayan bir makine öğrenme yöntemidir. Bu yöntem yardımıyla bitki sınıflandırmasında ve görsel tanıma problemlerinde etkili bir şekilde kullanılabilir. Lahana ve brokoli gibi bitkilerin sınıflandırılması için öncelikle bir derin öğrenme modeli oluşturulması gerekmektedir. Bu nedenle yapılan çalışmada derin öğrenme yöntemlerinden olan Inception_v3 görüntü tanıma ve sınıflandırma modellemesi kullanılmıştır. Çalışma oluşturulan 2 sınıf üzerinden yürütülmüştür. Oluşturulan sınıflar lahana ve brokoli’dir. Modelin eğitimi için Google Colab’ın sağladığı tpu donanım hızlandırıcısı kullanılmıştır. Eğitim döngüsü (epoch) sayısı 10’dur. Eğitim parametreleri olarak öğrenme hızı 0",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2023",
+   "url": "https://doi.org/10.24925/turjaf.v11i9.1639-1647.6177",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mersin ili Tarsus ilçesinde hazır fide kullanarak sebze yetiştiren işletmelerin incelenmesi",
+   "text": "Yaş sebze yetiştiriciliği tarım sektörünün önemli alt sektörlerinden biridir. Sebzecilik sektöründe küçük tarım alanlarından yüksek verim ve kaliteli ürün elde etmek, sebze yetiştiriciliğinde kaliteli sebze fidesi kullanılarak üretime başlamak önemli bir yere sahiptir. Bu çalışmanın amacı, Mersin ili Tarsus ilçesinde sebze yetiştiriciliği yapan işletmelerin hazır fide kullanımının önemi ve avantajlarının araştırılması amaçlanmıştır. Çalışmanın ana materyalini Mersin ili Tarsus ilçesinde sebze yetiştiriciliği yapan işletme sahipleri verileri oluşturmaktadır. Araştırmada kullanılan veriler sebze yetiştiriciliği yapan 47 tarım işletmesiyle anket yöntemi kullanılarak elde edilmiştir. Araştırma kapsamında Basit Tesadüfi Örnekleme yöntemi ve hazır fide kullanarak sebze yetiştiriciliği yapan işletmelerin bulundukları durumları ortaya çıkarılabilmesi amacıyla GZFT(güçlü yönler, zayıf yönler, fır",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7240459624",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Improving protein production from agricultural waste through different approaches",
+   "text": "Proteinler, insan ve hayvan beslenmesinde temel makro besin ögeleri arasında yer almakta olup, yaşamın sürdürülmesi için elzemdir. Günümüzde artan nüfus, çevresel baskılar ve sürdürülebilirlik kaygıları, protein kaynaklarının yeniden değerlendirilmesini zorunlu kılmaktadır. Özellikle hayvansal protein kaynaklarının üretimi; yüksek maliyet, aşırı su ve enerji tüketimi, sera gazı salımı gibi çevresel olumsuzluklar nedeniyle eleştirilmekte ve alternatif protein kaynaklarına yönelim artmaktadır. Bu bağlamda, bitkisel protein kaynakları önemli bir potansiyele sahiptir. Yeşil yapraklı bitkiler, bu alternatifler arasında değerlendirilebilecek doğal ve çevre dostu kaynaklardır. Bununla birlikte, bazı sebzelerin üretim ve işleme aşamalarında yapraklarının doğrudan atık hâline gelmesi ve gıda olarak kullanılmaması, önemli bir protein kaynağının israf edilmesine yol açmaktadır. Bu çalışmada, karnab",
+   "outlet": "Istanbul Technical University Academic Open Archive (Istanbul Technical University)",
+   "date": "2025",
+   "url": "https://openalex.org/W7113666959",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación de los efectos del consumo de brotes de brócoli sobre la salud en mujeres menopaúiscas con sobrepeso u obesas.",
+   "text": "El sobrepeso y la obesidad suponen un problema de salud pública de primera magnitud, que padece más del 40% de la población a nivel nacional y mundial, de todas las edades y grupos étnicos. La obesidad supone una pérdida de calidad y esperanza de vida, no sólo porque aumenta el riesgo de problemas cardiovasculares, desequilibrios metabólicos y disfunciones del tejido adiposo, sino también porque induce a una mayor incidencia de otras enfermedades no contagiosas como el cáncer. La menopausia implica un factor de riesgo para la enfermedad cardiovascular, debido a que la depleción fisiológica de estrógenos en el organismo de la mujer tiene un efecto negativo sobre la función cardiovascular y el metabolismo celular. Los brotes o germinados de brócoli (Brassica oleracea L. var. Italica) son la mejor fuente dietética de glucorafanina/sulforafano (GRA/SFN). Debido a sus efectos sobre el metabol",
+   "outlet": "RIUCAM",
+   "date": "2017",
+   "url": "https://openalex.org/W2768363927",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Valorització de subproductes de bròcoli mitjançant la seua incorporació en galetes impreses en 3D",
+   "text": "[ES] Este Trabajo Final de Grado estudia la valorización de subproductos de brócoli, concretamente hojas y tallos, mediante su transformación en polvos liofilizados y su incorporación a galletas elaboradas por impresión 3D. En una primera etapa se caracterizaron ambas fracciones para seleccionar la más adecuada como ingrediente funcional. Posteriormente, el polvo de hoja se incorporó a una masa de galleta y se evaluaron sus propiedades fisicoquímicas, colorimétricas, reológicas y su contenido en compuestos bioactivos. Finalmente, se diseñaron galletas impresas con distintos diseños, incluyendo una figura con la zona enriquecida expuesta (en el centro de la galleta, GFig) y otra cubierta por masa control (GCub), con el fin de estudiar el efecto del recubrimiento y del horneado sobre la estabilidad del producto y los compuestos bioactivos. Los resultados mostraron que el polvo de hoja pres",
+   "outlet": "Hispana",
+   "date": "2026",
+   "url": "https://openalex.org/W7223161411",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación de la eficacia de la combinación de permanganato potásico y radiación UV-C en la conservación de frutos climatéricos y su impacto en la calidad sensorial y la reducción de pérdidas postcosecha",
+   "text": "El etileno es una hormona vegetal producida de forma mayoritaria por los frutos climatéricos, lo que favorece su maduración. Sin embargo, aunque en momentos puntuales del desarrollo de los vegetales puede llegar a tener un efecto positivo, como puede ser el de favorecer el crecimiento de los frutos antes de la recolección, durante la postcosecha y especialmente durante el almacenamiento, esta hormona se acumula y provoca la aceleración de los procesos de degradación relacionados con la maduración. La mayoría de estos procesos son perjudiciales para toda la línea de comercialización de frutas, como es la pérdida de peso, de calibre, de firmeza, de compuestos bioactivos y de calidad organoléptica. Durante las últimas dos décadas se han diseñado diversos sistemas de eliminación o inactivación de etileno para solventar este problema. Entre ellos destaca el empleo de permanganato de potasio (",
+   "outlet": "RIUCAM",
+   "date": "2023",
+   "url": "https://openalex.org/W7132380302",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Efecte de l'aplicació d'ultrasons i l'addició de maltodextrina sobre el potencial probiòtic de les pols de residus de bròcoli fermentats amb Lactiplantibacillus plantarum",
+   "text": "[ES] La industria hortofrutícola genera anualmente grandes volúmenes de pérdidas y desperdicios derivados de criterios comerciales, estéticos o de procesado, lo que plantea importantes retos ambientales y económicos. En este contexto, la valorización de estos subproductos mediante su transformación en ingredientes funcionales constituye una estrategia prometedora para avanzar hacia sistemas alimentarios más sostenibles. Entre las materias primas vegetales de interés destaca el brócoli (Brassica oleracea var. italica), reconocido por su elevado contenido en compuestos bioactivos. La fermentación con Lactiplantibacillus plantarum constituye una estrategia prometedora para mejorar la estabilidad y funcionalidad de matrices vegetales, mientras que la aplicación de ultrasonidos de baja intensidad podría potenciar la actividad microbiana y el proceso fermentativo. Por otro lado, la liofilizaci",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2026",
+   "url": "https://openalex.org/W7223257649",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Molecular and physiological characterization of tolerant or sensitive broccoli lines",
+   "text": "[ES] El brócoli (Brassica oleracea var. italica) es una planta de interés agronómico cuya producción se ve cada vez más amenazada por la sequía y la salinidad en un contexto de cambio climático. No obstante y pese a su gran interés, la caracterización de una variedad como tolerante a sequía o salinidad siempre se ha realizado según la experiencia de los agricultores o mediante pruebas empíricas de campo, del mismo modo que tampoco existe en el mercado ninguna variedad biotecnológica de brócoli. En este trabajo se llevó a cabo una caracterización fisiológica completa de diez variedades de brócoli así como un análisis de aminoácidos y metabolitos primarios que nos permitieron identificar diferentes candidatos a marcadores bioquímicos de forma que podamos predecir la tolerancia a sequía y/o salinidad de variedades no caracterizadas previamente. Asimismo, se identificaron siete genes diana s",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2020",
+   "url": "https://openalex.org/W7139811204",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Buenas prácticas agrícolas para el control de la erosión hídrica del suelo en los cultivos anuales de las montañas de Guatemala y Nicaragua",
+   "text": "Los cultivos anuales (maíz, frijol, arveja, brócoli, papa y zanahoria) son muy importantes para la economía de los pequeños productores en las zonas montañosas de Guatemala y Nicaragua. La sostenibilidad de estos cultivos se encuentra en una situación muy precaria, debido a la degradación del suelo por erosión hídrica. Esta situación hace necesario reconducir los sistemas agrícolas actuales hacia modelos sostenibles. Los objetivos de este trabajo han sido: (1) analizar las pérdidas de suelos en los citados cultivos en Guatemala y Nicaragua, y (2) establecer las malas y buenas prácticas agrícolas para un adecuado control de la erosión. Los resultados obtenidos mostraron que las medidas de control de la erosión que se requieren para revertir la situación son: (1) uso preferente de técnicas de no laboreo y (2) mantener una cobertura vegetal mínima para proteger el suelo de la erosión, lo qu",
+   "outlet": "Ikara Revista de Geografías iberoamericanas",
+   "date": "2023",
+   "url": "https://doi.org/10.18239/ikara.3319",
+   "countries": [
+    "CR",
+    "ES",
+    "GT"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "El control de la erosión hidríca para una agricultura sostenible en cultivos anuales de centroamérica",
+   "text": "Los cultivos anuales son muy importantes en la economía de los pequeños productores de Centroamérica porque, unos, son los alimentos básicos de su dieta (maíz y frijol) y, otros, constituyen una fuente de rentas, dado que se cultivan principalmente por su vocación comercial (arveja, brócoli, papa y zanahoria). La sostenibilidad de estos cultivos en las zonas montañosas de la región se encuentra en una situación muy precaria, debido a la intensa erosión hídrica que está afectando a los suelos, con la consiguiente pérdida de productividad. Esta situación hace necesario reconducir los sistemas agrícolas actuales hacia modelos sostenibles. Los objetivos de este trabajo han sido: (1) analizar la pérdida de suelos en los cultivos anuales de las montañas de Guatemala y Nicaragua, y (2) establecer las medidas adecuadas de control de la erosión. Los resultados obtenidos mostraron que la mayor par",
+   "outlet": "",
+   "date": "2023",
+   "url": "https://doi.org/10.21138/al/2023.18",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Nanovesículas lípido-proteicas de membrana de \"Brassica oleracea L. var. italica\" como transportadores de compuestos bioactivos",
+   "text": "El uso de nanotransportadores de compuestos bioactivos o fármacos se ha extendido en los últimos años debido a las ventajas que aportan en la industria cosmética y farmacéutica. El desarrollo de nuevos sistemas de encapsulación se está enfocando en la línea de obtener nanotransportadores de origen natural, como pueden ser las vesículas de membrana. En esta tesis doctoral se plantea el desarrollo de un nuevo sistema de encapsulación para aplicaciones biotecnológicas basado en membranas celulares obtenidas de plantas de brócoli. El brócoli es un cultivo con un gran interés en España (cuarta productora a nivel mundial) y en la Región de Murcia, la cual contribuye con el 70 % de la exportación nacional de brócoli. Este tipo de cultivos generan una gran cantidad de residuos y/o subproductos, y dado a la escasez mundial de recursos y al problema que supone para el medio ambiente la gestión de ",
+   "outlet": "Hispana",
+   "date": "2023",
+   "url": "https://openalex.org/W7206784819",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Desarrollo e innovación de nuevos productos alimentarios mediante la revalorización de subproductos de frutas y hortalizas",
+   "text": "[SPA] Esta tesis doctoral se presenta bajo la modalidad de compendio de publicaciones. Para abordar el desafío de pérdida y el desperdicio de alimentos en toda la cadena de suministro, desde la producción agrícola hasta el consumo final, es imperativo explorar nuevas estrategias que reduzcan esta problemática en el sector agroalimentario. Entre estas estrategias, destacan las iniciativas de revalorización de subproductos. Los residuos generados en este proceso no sólo representan pérdidas económicas significativas, sino que también conllevan impactos ambientales negativos debido al derroche de recursos como la tierra cultivable, el agua y la energía, entre otros insumos fundamentales. Un ejemplo paradigmático de esta problemática es la exclusión de frutas y hortalizas del mercado debido a criterios estéticos, tales como color, forma o tamaño, lo que constituye una forma de desperdicio al",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2024",
+   "url": "https://doi.org/10.31428/10317/16974",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Aprovechando su potencial: Transformando excedentes agroalimentarios de un Mercado Mayorista Chileno en alimentos saludables y sustentables",
+   "text": "Introducción. El desperdicio de alimentos es un problema global grave con impactos en el medio ambiente, la sociedad y la economía. Alrededor de 1.300 millones de toneladas de alimentos producidos para el consumo humano se pierden o desperdician, siendo las frutas y verduras las que tienen las tasas más altas de desperdicio. Los aspectos morales y sociales del desperdicio de alimentos son igualmente esenciales de considerar, ya que afectan la seguridad alimentaria, principalmente en las poblaciones más vulnerables. El objetivo de este estudio fue agregar valor a las frutas y verduras, o parte de ellas, descartadas desde el principal mercado mayorista de Santiago, Chile. Metodología. Se desarrollaron 17 prototipos de concentrados salados a partir de excedentes de brócoli, apio, remolacha y tomates, los cuales fueron sometidos a evaluación sensorial. Resultados. Se produjeron 79,3 kilos de",
+   "outlet": "Revista Española de Nutrición Humana y Dietética",
+   "date": "2024",
+   "url": "https://doi.org/10.14306/renhyd.28.4.2246",
+   "countries": [
+    "CL",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Bases del diagnóstico e instalación de cajas nido para el control de mamíferos por depredadores naturales en la Ribera Navarra",
+   "text": "El presente Trabajo de Fin de Grado aborda el diseño y las bases ecológicas para la implementación de una red de control biológico de mamíferos plaga en la Ribera Navarra, mediante el refuerzo de poblaciones de depredadores naturales. La intensificación agraria y la simplificación del paisaje han generado un desacoplamiento trófico en el agrosistema, promoviendo una abundancia masiva de pequeños herbívoros que causan importantes daños en la superficie productiva, además de conllevar un déficit estructural de sustratos de nidificación que impide la fijación de depredadores naturales. Para resolver este \"cuello de botella\" ecológico, se ha desarrollado una metodología basada en un protocolo de seis filtros técnicos escalonados, donde se recopila información tanto de los daños presentes y recurrentes en el cultivo de brócoli como de la abundancia y distribución de rapaces depredadoras como ",
+   "outlet": "Academica-e (Universidad Pública de Navarra)",
+   "date": "2026",
+   "url": "https://openalex.org/W7172078036",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Inhibition of ethylene production, and other postharvest quality-degrading enzymatic systems in fruit and vegetable products, by packaging systems containing essential oils",
+   "text": "[SPA] Esta tesis doctoral se presenta bajo la modalidad de compendio de publicaciones. España es un país muy importante dentro de la Unión Europea en cuanto a la producción y exportación de frutas y hortalizas, siendo la Región de Murcia una de las Comunidades Autónomas que más destacan en este sector de la economía. No obstante, existe una gran competencia con los distintos países, especialmente con los países del sureste europeo ya que tienen precios más bajos, aunque con una calidad inferior a la de nuestros productos frescos. Por lo tanto, es necesario innovar en las tecnologías postcosecha, por ejemplo, sistemas de envasado innovadores, para que se conserven mejor los productos hortofrutícolas españoles durante la distribución y lleguen al consumidor con una calidad superior a la de los demás países, incluyendo mejores características microbiológicas, organolépticas y de seguridad a",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2024",
+   "url": "https://doi.org/10.31428/10317/17833",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Physiological and Molecular Characterization of the Differential Response of Broccoli (Brassica oleracea var. Italica) Cultivars Reveals Limiting Factors for Broccoli Tolerance to Drought Stress",
+   "text": "Broccoli is a cruciferous crop rich in health-promoting metabolites. Due to several factors, including anthropogenic global warming, aridity is increasing in many cultivation areas. There is a great demand to characterize the drought response of broccoli and use this knowledge to develop new cultivars able to maintain yield under water constraints. The aim of this study is to characterize the drought response at the physiological and molecular level of different broccoli (Brassica oleracea L. var. Italica Plenck) cultivars, previously characterized as drought-sensitive or drought-tolerant. This approach aims to identify different traits, which can constitute limiting factors for drought stress tolerance in broccoli. For this purpose, we have compared several physiological parameters and the complete profiles of amino acids, primary metabolites, hormones, and ions of drought-tolerant and ",
+   "outlet": "Journal of Agricultural and Food Chemistry",
+   "date": "2021",
+   "url": "https://doi.org/10.1021/acs.jafc.1c03421",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of Biofertilizers on Broccoli Yield and Soil Quality Indicators",
+   "text": "High rates of fertilizer applications potentially have significant environmental consequences, such as soil and water contamination and biodiversity loss. This study aimed to compare the use of biofertilizers and inorganic fertilizers in a broccoli crop to determine their impact on soil microorganism abundance, microbial community structure, functional gene diversity, yield, and greenhouse gas emissions. Four different fertilization treatments were designed: (i) inorganic fertilizers applied at a rate to cover the nutritional demands of the crop (F100); (ii) 50% of the rate of inorganic fertilizers added in F100 (F50); (iii) F50 + the application of a formulation of various bacteria (BA); and (iv) F50 + the application of a formulation of bacteria and non-mycorrhizal fungi (BA + FU). The results showed that reduced fertilization and the addition of both biofertilizer products had no sign",
+   "outlet": "Horticulturae",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/horticulturae10010042",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Influence of Different Cooking Methods on the Concentration of Glucosinolates and Vitamin C in Broccoli",
+   "text": "",
+   "outlet": "Food and Bioprocess Technology",
+   "date": "2017",
+   "url": "https://doi.org/10.1007/s11947-017-1930-3",
+   "countries": [
+    "ES",
+    "PT",
+    "VN"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Biofertilizers Improve the Plant Growth, Yield, and Mineral Concentration of Lettuce and Broccoli",
+   "text": "Biofertilizers and organic fertilizers are eco-friendly treatments that reduce the consumption and problems associated with chemical fertilizers. The aim of this research was to investigate the effects of biofertilizers and organic fertilizers on reducing consumption and improving the effectiveness of chemical fertilizer treatments by comparing the growth parameters, yield, quality criteria, and nutrient concentration in lettuce and broccoli grown under greenhouse conditions. The biofertilizer (BM-MegaFlu®) comprised Bacillus megaterium, Pseudomonas fluorescens, and Pantoea agglomerans bacteria. The experiment consisted of six treatments comprising (1) biofertilizer (BF), (2) chemical fertilizer + biofertilizer (CF + BF), (3) chemical fertilizer (CF), (4) CF (1/2 dose) + BF, (5) CF (1/3 dose) + BF, and (6) organic fertilizer (OF + BF). BF did not adversely affect the head height and root",
+   "outlet": "Agronomy",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/agronomy13082031",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Ensiling Process in Commercial Bales of Horticultural By-Products from Artichoke and Broccoli",
+   "text": "Wastes from artichoke and broccoli crops and cannery industries represent an environmental problem. A viable option to this problem is ensiling them for use as ruminants feed. The aim of this study was to characterise the ensiling process of broccoli and artichoke by-products and assess their suitability to be part of the ruminant diet, as well their minimum shelf life. Twenty-one commercial round bale silos (300 kg and 0.64 m3) of each by-product were made. Samples were analysed at days 0, 7, 15, 30, 60, and 200 to determine microbial populations, fermentation metabolites, nutritional components, and phytosanitary residues. Feedstuffs showed good suitability for ensiling, and stabilisation was achieved on day 30. The variables with the greatest significant differences among sampling times were microbial populations and fermentative components. There were no important dry matter losses, ",
+   "outlet": "Animals",
+   "date": "2020",
+   "url": "https://doi.org/10.3390/ani10050831",
+   "countries": [
+    "ES",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of industrial freezing on the physical and nutritional quality traits in broccoli",
+   "text": "Broccoli was blanched and frozen at industrial scale to ascertain the physical and nutritional changes that take place in industrial processing. Colour, texture, ascorbic and dehydroascorbic acids, glucosinolates, phenolic compounds, antioxidant capacity, mineral nutrients and microstructure were evaluated. Blanching and freezing caused a decrease in lightness and firmness. Losses of phenolic compounds and ascorbic acid + dehydroascorbic acid reached about 57% and 30%, respectively. The antioxidant capacity was similar in fresh and treated broccoli, and the glucosinolates remained constant. These results show that frozen broccoli retains antioxidants compounds, vitamin C and glucosinolates even after industrial processing, meaning that industrially frozen broccoli intended for human consumption can be considered rather similar to the fresh product.",
+   "outlet": "Food Science and Technology International",
+   "date": "2018",
+   "url": "https://doi.org/10.1177/1082013218795807",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Quantification and bioaccessibility of intact glucosinolates in broccoli ‘Parthenon’ and Savoy cabbage ‘Dama’",
+   "text": "",
+   "outlet": "Journal of Food Composition and Analysis",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.jfca.2016.11.010",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Multifactorial Shelf-life Prediction of Refrigerated Broccoli at the Household Level",
+   "text": "",
+   "outlet": "Food and Bioprocess Technology",
+   "date": "2024",
+   "url": "https://doi.org/10.1007/s11947-024-03523-9",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Bioactive Compounds of Broccoli Florets as Affected by Packing Micro-Perforations and Storage Temperature",
+   "text": "Fresh-cut broccoli is a highly demanded product due to its convenience and high content of bioactive compounds. Unfortunately, this product shows rapid senescence and anoxia generation problems, especially when storage temperature varies. Therefore, perforation-mediated modified atmosphere packaging (PM-MAP) of broccoli florets, in different temperature scenarios, was studied. Polypropylene films with different levels of laser perforation were evaluated. After packaging, florets were stored at two temperatures: 2 °C, and 2 °C + 7 °C (during 2 d before sampling). PM-MAP slightly modified the internal composition of O2 (14–20 kPa) and CO2 (0.9–5 kPa) and allowed us to preserve the external quality and bioactive compounds of broccoli florets throughout 21 d, even at 7 °C. The generation of anoxia was avoided at both temperatures. PM-MAP kept broccoli mass loss below 0.5% and preserved its s",
+   "outlet": "Coatings",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/coatings13030568",
+   "countries": [
+    "ES",
+    "UY"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Measuring Preferences in Game Mechanics: Towards Personalized Chocolate-Covered Broccoli",
+   "text": "",
+   "outlet": "Lecture notes in computer science",
+   "date": "2019",
+   "url": "https://doi.org/10.1007/978-3-030-34644-7_2",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of temperature on glucosinolate content and shelf life of ready-to-eat broccoli florets packaged in passive modified atmosphere",
+   "text": "",
+   "outlet": "Postharvest Biology and Technology",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.postharvbio.2018.01.006",
+   "countries": [
+    "ES",
+    "UY"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Use of PLA/PBAT stretch-cling film as an ecofriendly alternative for individual wrapping of broccoli heads",
+   "text": "Broccoli heads are typically packaged and marketed in petroleum-based heat-shrinkable or stretch-cling films that are not biodegradables. These types of films are not compatible with global strategies to reduce plastics waste. One of these strategies is development of biodegradable packaging materials that can be used as an alternative food package. Therefore, a biodegradable stretch-cling film, based on poly(butylene-adipate-co-terephthalate) and poly(lactide) blend (Nature Fresh®), for its application in broccoli head packaging has been studied. To determine suitability of Nature Fresh® film for broccoli packaging, broccoli heads were wrapped in this film and stored at 2°C for 35 d. Broccolis without packaging and wrapped in linear low density polyethylene (LLDPE) were used as controls. Physicochemical and sensory evaluation were determined during storage to study the effect of films o",
+   "outlet": "Scientia Horticulturae",
+   "date": "2022",
+   "url": "https://doi.org/10.1016/j.scienta.2022.111260",
+   "countries": [
+    "ES",
+    "UY"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A photoperiod including visible spectrum LEDs increased sulforaphane in fresh-cut broccoli",
+   "text": "The objective was to elucidate if a photoperiod including fluorescent light (14 h) and visible spectrum LEDs (10 h), during night periods, can increase the phytochemical content in fresh-cut broccoli while not affecting other quality attributes. Monochromatic LEDs used were Cool White -CW-, Blue -B-, Green -G-, Red -R-, and Far-Red -FR-, while darkness was used as control. Changes in weight losses, colour, epiphytic microorganisms, and main bioactive compounds (glucosinolates and isothiocyanates) were assessed during 16 days at 5 ºC. Illumination with G and R lights accelerated yellowing of florets after 14 days. Higher weight losses were registered for LEDs treatments regarding darkness while no changes were observed for microbial development among treatments. All studied photoperiods including LEDs enhanced the sulforaphane content regarding darkness, especially after 7 days, reporting",
+   "outlet": "Postharvest Biology and Technology",
+   "date": "2023",
+   "url": "https://doi.org/10.1016/j.postharvbio.2023.112337",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Novel Vegetation Indices to Identify Broccoli Plants Infected With Xanthomonas campestris pv. campestris",
+   "text": "A rapid diagnosis of black rot in brassicas, a devastating disease caused by Xanthomonas campestris pv. campestris (Xcc), would be desirable to avoid significant crop yield losses. The main aim of this work was to develop a method of detection of Xcc infection on broccoli leaves. Such method is based on the use of imaging sensors that capture information about the optical properties of leaves and provide data that can be implemented on machine learning algorithms capable of learning patterns. Based on this knowledge, the algorithms are able to classify plants into categories (healthy and infected). To ensure the robustness of the detection method upon future alterations in climate conditions, the response of broccoli plants to Xcc infection was analyzed under a range of growing environments, taking current climate conditions as reference. Two projections for years 2081-2100 were selected",
+   "outlet": "Frontiers in Plant Science",
+   "date": "2022",
+   "url": "https://doi.org/10.3389/fpls.2022.790268",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Effects of Salicylic, Folic and Ascorbic Acid Treatment on Shelf Life Quality of Broccoli Florets",
+   "text": "This study aims to investigate the effect of Salicylic acid (2 mM), Folic acid (5 mg L−1) and Ascorbic acid (2 mM) treatments on the shelf life and quality of 'Belstar F1' broccoli variety. Treated broccoli heads were stored at 21±2˚C for 4 days in plastic containers with lids. It is determined that at the end of the storage period, the lowest weight loss (2.74%), total soluble solids (8.07%), pH value (7.14) and the highest amount of titratable acidity (0.12%) were found in the group treated with ascorbic acid and the least change in color parameters (L*; 29.41, a*; -4.59, b*; 10.78) and the highest total chlorophyll content (0.32 mg/g) in the group treated with folic acid. It is thought that the effects of ascorbic acid, salicylic acid and folic acid treatment at postharvest storage period should be investigated in detail in molecular and biochemical studies for more concrete data.",
+   "outlet": "Journal of Agricultural Production",
+   "date": "2021",
+   "url": "https://doi.org/10.29329/agripro.2021.344.2",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Efficacy of broccoli and glucoraphanin in COVID-19: From hypothesis to proof-of-concept with three experimental clinical cases",
+   "text": "COVID-19 is described in a clinical case involving a patient who proposed the hypothesis that Nuclear factor (erythroid-derived 2)-like 2 (Nrf2)-interacting nutrients may help to prevent severe COVID-19 symptoms. Capsules of broccoli seeds containing glucoraphanin were being taken before the onset of SARS-CoV-2 infection and were continued daily for over a month after the first COVID-19 symptoms. They were found to reduce many of the symptoms rapidly and for a duration of 6-12 h by repeated dosing. When the patient was stable but still suffering from cough and nasal obstruction when not taking the broccoli capsules, a double-blind induced cough challenge confirmed the speed of onset of the capsules (less than 10 min). A second clinical case with lower broccoli doses carried out during the cytokine storm confirmed the clinical benefits already observed. A third clinical case showed simila",
+   "outlet": "World Allergy Organization Journal",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.waojou.2020.100498",
+   "countries": [
+    "BR",
+    "DE",
+    "ES",
+    "FI",
+    "FR",
+    "IT",
+    "LT",
+    "PL",
+    "SE"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The effects of UV radiation during the vegetative period on antioxidant compounds and postharvest quality of broccoli (Brassica oleracea L.)",
+   "text": "",
+   "outlet": "Plant Physiology and Biochemistry",
+   "date": "2015",
+   "url": "https://doi.org/10.1016/j.plaphy.2015.02.016",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Enriched‐biochar application increases broccoli nutritional and phytochemical content without detrimental effect on yield",
+   "text": "BACKGROUND: Soil fertility is a major concern during vegetable production. Conventional versus organic fertilization has been studied in order to conserve soil properties. While some reports point out an increase in food nutritional properties, the loss of crop yield under organic conditions continues to be a problem. Thus, an experiment with broccoli in the field was carried out, comparing crop management under conventional fertilization (CF) and two soil amendment treatments: manure pellet (M) and an enriched-biochar (EB) supplemented by an organic fertilizer (AND) applied alone (M + CF; EB+AND) or in combination (M + EB + AND). Crop yield and the nutritional properties in the flowering heads (mineral content, phenolic compounds and glucosinolates (GSLs)), were determined. RESULTS: Enriched-biochar and manure as a standalone amendment resulted in higher crop yield regarding CF, but not",
+   "outlet": "Journal of the Science of Food and Agriculture",
+   "date": "2022",
+   "url": "https://doi.org/10.1002/jsfa.12102",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Can household storage conditions reduce food waste and environmental impact? A broccoli case study",
+   "text": "The consumption stage has been identified as the largest producer of food waste (FW) across the food supply chain (FSC), with fruit and vegetables being the most affected product category. The present study aims to determine the optimal storage scenario at household level to avoid food waste and which has the lowest environmental footprint. Broccoli was stored under different storage conditions: unbagged or bagged (periodically opened) in bioplastic bags inside a domestic refrigerator at 5 or 7 °C for 34 days and then analysed for relative humidity (RH), sensory properties and bioactive compounds. A life cycle assessment (LCA) was conducted to evaluate the environmental profile of 1 kg of broccoli purchased by the consumer (cradle-to-grave). At day 0 (base scenario) the carbon footprint was 0.81 kg CO2 eq/kg, with the vegetable farming being the main contributor to this environmental imp",
+   "outlet": "The Science of The Total Environment",
+   "date": "2023",
+   "url": "https://doi.org/10.1016/j.scitotenv.2023.164779",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Exploring fermentation with lactic acid bacteria as a pretreatment for enhancing antioxidant potential in broccoli stem powders",
+   "text": "Fruit and vegetable industries face a major environmental challenge with food loss and waste. Broccoli stems, comprising 38% of the plant's total weight, are usually discarded by the industry producing fourth-range and ready-to-use products, despite being rich in antioxidants, vitamins, fiber, carotenoids, phenolic compounds, and glucosinolates. Addressing the challenge of reducing waste in this sector includes the production of stable and nutrient-concentrated powders, which can be consumed directly or used as ingredients in functional food formulation. This study investigated fermentation with lactic acid bacteria (Limosilactobacillus reuteri, Lactiplantibacillus plantarum, and Lactobacillus salivarius) as a pretreatment for enhancing antioxidant and probiotic potential in broccoli stem powders. Results showed maximum counts 24 h after inoculation, and no effect of the previous disrupt",
+   "outlet": "AIMS Microbiology",
+   "date": "2024",
+   "url": "https://doi.org/10.3934/microbiol.2024013",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Fresh-Cut Broccoli Packaging Strategies to Reduce Food Waste: The Role of Plastics and Microperforation",
+   "text": "Food waste is a major sustainability challenge, particularly for highly perishable vegetables such as broccoli, where quality deterioration contributes significantly to losses throughout the supply chain. This study evaluated the effectiveness of different packaging materials and microperforation strategies for preserving the quality of fresh-cut broccoli during refrigerated storage. Broccoli florets were packaged in conventional petroleum-based plastics [oriented polypropylene (OPP), polyethylene (PE), and OPP+PE laminate] and in biodegradable polylactic acid (PLA), each tested with and without microperforations, and stored at 3 °C for 20 days. Internal gas composition, fermentation risk, weight loss, odour, and overall appearance were monitored throughout storage. Non-microperforated OPP and PLA generated highly restrictive atmospheres characterized by very low O₂ and elevated CO₂ conc",
+   "outlet": "Global Journal of Human Social Science",
+   "date": "2026",
+   "url": "https://doi.org/10.34257/gjsfri259157",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Postharvest preservation of broccoli and cherry tomatoes using UV-B light in household refrigeration",
+   "text": "",
+   "outlet": "Journal of Stored Products Research",
+   "date": "2026",
+   "url": "https://doi.org/10.1016/j.jspr.2026.103096",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Valorization of broccoli by-products: seasonal variations in bioactive compounds and their biostimulant effects on pak choi germination",
+   "text": "The use of plant-based biostimulants is a sustainable strategy to enhance crop growth while mitigating the environmental impact of synthetic agrochemicals. Broccoli by-products, rich in bioactive compounds, have emerged as a promising resource, though their composition is influenced by plant growing conditions. This study investigates the biostimulant potential of broccoli-derived extracts obtained from leaves, stems, and petioles of plants cultivated in three different seasons (autumn, winter, and spring) and their effect on the germination and early growth of pak choi (Brassica rapa subs. chinensis L.) seeds. A comprehensive biochemical characterization, including mineral content, glucosinolates, and phenolic compounds, was conducted to explore how seasonal and tissue-specific variations impact their composition and biostimulant efficacy. Principal Component Analysis (PCA) revealed dis",
+   "outlet": "PLoS ONE",
+   "date": "2025",
+   "url": "https://doi.org/10.1371/journal.pone.0323848",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Postharvest commercial quality improvement of broccoli (Brassica oleracea L.) after foliar biofortification with selenium",
+   "text": "Broccoli heads (Brassica oleracea L. var. italica Plenck) are one of the most valuable vegetable crops parts due to their high nutritional content. Nevertheless, they are quickly decomposed during postharvest, with the consequent loss of commercial quality. Several postharvest treatments have been analyzed to delay this process, but the influence of preharvest treatments has been little studied. Previously, we have examined the effect of foliar application of sodium selenate and selenite (50 and 100 g ha −1) on selenium accumulation and commercial quality of broccoli at harvest time. Here, we analyze the effect of these preharvest treatments on postharvest shelf‐life of broccoli grown under field and pot conditions, in “Belstar” and “Legend” cultivars. Examination of the external appearance of the heads, quantified by Hue and L parameters, showed a marked delay in yellowing in treated sa",
+   "outlet": "Crop Science",
+   "date": "2023",
+   "url": "https://doi.org/10.1002/csc2.20904",
+   "countries": [
+    "AR",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A new ethylene scrubber reactor that also eliminate ozone: Practical application confirmed with broccoli heads",
+   "text": "Ethylene is a plant hormone that induces changes and accelerates the senescence process in plant organs, even at low concentrations. In this regard, removing ethylene from the atmosphere surrounding fruits and vegetables is necessary to maintain their quality. The aim of the current research was to evaluate, for the first time, the effect of a new VUV (Vacuum Ultraviolet) reactor on the removal of ethylene from storage chambers of fruits and vegetables. To assess the efficiency of this reactor, three experiments were conducted. In the first experiment, the ethylene removal efficiency of the reactor, equipped with two VUV light lamps, one operating at 254 nm and the other at 254 + 185 nm, was evaluated. In the second experiment the ethylene removing efficiency of this reactor connected to NaOH solutions to eliminated the ozone generated was assessed. In the third experiment, the efficacy ",
+   "outlet": "Scientia Horticulturae",
+   "date": "2024",
+   "url": "https://doi.org/10.1016/j.scienta.2024.112939",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La estafa del brócoli en Lebrija: 48 hectáreas en la marisma que han volado y nadie paga",
+   "text": "",
+   "outlet": "lavozdelsur.es",
+   "date": "2025-05-16",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQck5NdGg3UDByTlFHWXpMOEUtX0tEbXJwVmN2YUNEVjVJTFpxaXdJT2tQUkFYSUV6Qkxua1c0V1RQYkxNUjVVd2h2RnJidXhrRU5KSFFQZmllRzVBTXdPb2ZtanhrQUtHNlJPMVdIU2R0UmRQcm1mVVAxbHNpR1ZxaldKYkhwRURvZlhkMndiYklVLXpBLTJMd1YxTnZmMXplaHZZRVY0NWJabE1YNnl2d003TFYta2dPdjY3NTYwUkU3S3JkT3phQ2l0VTE?oc=5",
+   "via": "Google News",
+   "id": "S86"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"La demanda de hortalizas de invierno crece, pero los volúmenes están por debajo de lo necesario\"",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-11-09",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYXRfUFYwT2FONVZPQmh2dGhfOUhOSTRFZmNjS0NLUHN3UXQycGR1MkxGVmx2Q0phUW9NaTQ2UXhMTi1ZaXJSbzl4bkc1d2ptOTU4RGRRLW9vbmRVN0g5WThMZkktRkJ4eERwWG5lSTlhV3Z1T3RhS2RNbEpaSEF6eHZja09Qdm5melcwdXhaT0RuZGtlU2NmYW5iSm1KXy04M1h3SzRMYWVXem01RWFmaGNTanFyYlNRdTRtVnFpX1pYalIwTk1UTV9UOFpBSU00MUhyZ2pCcF94RzQ?oc=5",
+   "via": "Google News",
+   "id": "S87"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Estabilidad en la campaña de hortícolas murcianas pese al solapamiento europeo",
+   "text": "",
+   "outlet": "Valencia Fruits",
+   "date": "2025-11-18",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR1NFcFZnTTB4b002VzVqMktUczZLSmJxWEhiRWdTV25KN1gzaEhZMXl3eHFrMWxOMjA0OTFnWHNnVVJoS3lSY1dhSGVMY0dIUGZkYXlpLXFDSjd3N3lsSVVGN1pVVk45SzIxck5uaC0zN05QN0wtcjNGaVlXQmRIWFVwVFdFUVdVX1VfYkZyM3l0c0Vw?oc=5",
+   "via": "Google News",
+   "id": "S88"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "VOX exige al gobierno de Sánchez que autorice el fitosanitario Movento para acabar con el pulgón que está arrasando las cosechas de lechuga del Levante almeriense",
+   "text": "",
+   "outlet": "VOX España",
+   "date": "2026-03-05",
+   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNQWtNc1FNSWZ2Vl9WNzRsYWFWcTRFaUFtZnNZbHRaVlRiWE9yMG9pcTJlMkI0SUFEOTZ3dHo0Z3pGVk1wS3Q4bHJHYTVVbEdWalV3cE1kLVlCRDNfY1dhX3U4VkRhRV8tNXJtdFlTQ2hoRlpPejRUSHZlQVZ6OWNtM1poajN3QnBjSGFUTmZORWNKbXN3cTlCZVZPbHJaLXJPTmRPajc0WGdIU0JtNXAtOWtMR21TY3V1ZTB3eWlRX0dSZ0xvRkFOYWFBLVYwYURCbEc3NG9kUWlvZG1rcm1uQlhWNTZGZGpQZTVacFdpaWpJVjI3aDlDZkp2SXUtaEt0T21CYlloMnhxMlcxYmVWcVR2aWdQNGZ0S0lBUEtyTFJUeWM2RkZVSWQ2VUtKeXpBM3VJTXlLTWVDcXg0Wks0WjRPZDBoQdIBywJBVV95cUxQdXA4RHRSVS1iVHB6M2gxdkVNMUVyV2JVZkszOVB0NnlnbEhRMlhTYkltVnlkdmlDUFRoRHJIZHM2ZndxTWQwQ0xmOWZfR3RFYU1jWll4Tl9VcnJCRVRKdk1wTUhZRzF4cnZuMHhLRHI0MXdJY1c5ZmlHdk5vRnF2WmQ2Z0xRYXdrc3VQVGRMMUx6anZsclVJMVk3ZEhaQUtoZ0VKemJmX243bXJLd1VxaFZXNzkxLUNMZ1NzdDA3aWlVRFBnOHJlNzZIbnF5OUVjM0J0WEYtRDh3WnVQX2NKaDJnQnpJelZMVHpkOUtZUkluYUVQTWdZSTRjNE1nUUxydk50OUJZZktqSzg2NkJtNklKQV9OMmpBY2RvaGVYQS02b0xPYjZlcHczVlBNcEhDa3hBRGdzcGkxMU8yc0tWb0trR3dLb1BESTNR?oc=5",
+   "via": "Google News",
+   "id": "S89"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Productores alertan pérdidas por falta de lluvias en Azacualpa, Distrito Central y Lepaterique",
+   "text": "",
+   "outlet": "ElHeraldo.hn",
+   "date": "2026-08-03",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS0FnMXh6SlZjMFZmN0hMM09ycHRCMDV0M3hRZklfSy1vbjBscVoxRV9YVF9QdnJ0VWp0T1BzWXZiZzNiMHlVamFYRWh1ek5DOXdoNEUzV1JoczVqSndpY2RWRV9EWXZLRUtyWDExS2Zua0ZzMWp5YnZ3Z3l3MlFBSE9vZlVhOVhVa2RoYmdRTlRZalduWUhjMDdEZDBHYUxDekw5Q3lmbkRESWVEYWNoek04akIxWmMwa0pGclJ0YjUwTEpBMy0zcjNUdTlJTTB6UXlsTw?oc=5",
+   "via": "Google News",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "other",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "researcher",
+    "media",
+    "industry"
+   ],
+   "sources": [
+    "S2",
+    "S8",
+    "S48",
+    "S50",
+    "S80"
+   ],
+   "tr": {
+    "title": "Brokoli işleme ve hasadında sap ile yaprakların atık olarak ayrılması ve ekonomik kayıp",
+    "statement": "Hazır sebze sanayisinde brokoli sap kısmı bitki toplam ağırlığının %38'ini oluşturmasına rağmen genellikle atılmakta, yapraklar da değerlendirilmemektedir. Bu durum çevresel yüke ve yüksek kaliteli protein ile biyoaktif bileşen israfına yol açmaktadır.",
+    "existing": "Sap ve yaprakların liofilize toz, 3D baskılı gıda veya laktik asit fermantasyonu yoluyla yan ürün olarak değerlendirilmesi araştırmaları.",
+    "shortcoming": "Sanayi ölçeğinde yaygın işleme altyapısının eksikliği nedeniyle tonlarca besleyici bitki parçası tarlada veya tesiste atık haline gelmektedir.",
+    "doubt": "",
+    "impact": "Saplar bitki ağırlığının %38'ini oluşturmakta; sap ve yaprakların değerlendirilmesi hektar başına kazancı %35 artırma potansiyeline sahiptir."
+   },
+   "en": {
+    "title": "Discarding broccoli stems and leaves causing substantial byproduct waste and lost farmer income",
+    "statement": "In the fresh-cut and processed vegetable sector, broccoli stems account for 38% of the total plant weight but are routinely discarded as waste along with leaves, leading to environmental burdens and loss of valuable proteins and antioxidants.",
+    "existing": "Research into valorizing stems and leaves via lyophilized powders, 3D printed foods, or lactic acid fermentation.",
+    "shortcoming": "Lack of commercial-scale industrial processing infrastructure results in tons of nutritious plant parts being wasted.",
+    "doubt": "",
+    "impact": "Stems represent 38% of plant mass; commercial valorization could boost revenue per hectare by 35%."
+   },
+   "strength": "strong",
+   "id": "c10-P1"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "ES",
+    "TR",
+    "EU"
+   ],
+   "voices": [
+    "researcher",
+    "media"
+   ],
+   "sources": [
+    "S1",
+    "S69",
+    "S81"
+   ],
+   "tr": {
+    "title": "Paketleme ve atmosfer kontrolü hataları nedeniyle brokolide anoksi, kokuşma ve hızlı sararma",
+    "statement": "Brokoli taze kesim paketlemede mikro deliksiz plastik filmler (OPP, PLA) kullanıldığında iç atmosferde aşırı O2 düşüşü ve CO2 yükselişi meydana gelmekte, bu da fermantasyona, kötü kokuya ve hızlı sararmaya yol açarak raf ömrünü kısaltmaktadır.",
+    "existing": "Lazer mikro delikli modifiye atmosfer paketlemesi (PM-MAP) kullanımı.",
+    "shortcoming": "Sıcaklık dalgalanmalarında veya mikro deliksiz standart ambalajlarda anoksi riski ve tazelik kaybı önlenememektedir.",
+    "doubt": "",
+    "impact": "Ağırlık kaybı, sararma ve anoksi nedeniyle ürünün ticari değerini kaybetmesi ve perakende/evsel seviyede gıda israfı."
+   },
+   "en": {
+    "title": "Packaging and atmosphere control flaws causing anoxia, off-odors, and rapid yellowing in packaged broccoli",
+    "statement": "When fresh-cut broccoli is packaged using non-microperforated films (such as standard OPP or PLA), severely restricted oxygen levels and high CO2 lead to anaerobic fermentation, off-odors, and rapid florets yellowing, drastically reducing shelf life.",
+    "existing": "Perforation-mediated modified atmosphere packaging (PM-MAP).",
+    "shortcoming": "Temperature fluctuations or non-optimized perforation levels still lead to anoxia risks and quality loss during storage.",
+    "doubt": "",
+    "impact": "Commercial loss due to floret yellowing, weight loss, and high food waste at retail and household levels."
+   },
+   "strength": "strong",
+   "id": "c10-P2"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S35",
+    "S36",
+    "S41",
+    "S89"
+   ],
+   "tr": {
+    "title": "İspanya'da pulgón (yaprak biti) salgınının brokoli ve kışlık sebze ekim alanlarını tahrip etmesi",
+    "statement": "İspanya'nın Murcia, Valle del Guadalentín, Campo de Cartagena, Pulpí ve Levante almeriense bölgelerinde şiddetli yaprak biti (pulgón) salgını brokoli ve diğer sebze ekim alanlarında büyük zarara yol açmıştır. Yalnızca Lorca'da üreticiler 6.000 hektardan fazla alanda mahsullerinin bir kısmını kaybetmiştir.",
+    "existing": "Üreticiler ve temsilciler Movento adlı bitki koruma ürününün kullanımı için Bakanlıktan acil izin talep etmektedir.",
+    "shortcoming": "Etkili ve izinli ruhsatlı ürünlerin eksikliği nedeniyle zararlının yayılması engellenememektedir.",
+    "doubt": "",
+    "impact": "Lorca'da 6.000 hektarı aşan alan ve Murcia ile Almería genelinde binlerce hektar ekili alan zararlı nedeniyle etkilenmiştir."
+   },
+   "en": {
+    "title": "Severe aphid infestation devastating broccoli crops in Murcia and Almería, Spain",
+    "statement": "An intense aphid (pulgón) outbreak in Spain's Murcia, Valle del Guadalentín, Campo de Cartagena, Pulpí, and Levante almeriense regions has devastated broccoli and winter vegetable fields. In Lorca alone, farmers lost part of their harvest across more than 6,000 hectares.",
+    "existing": "Farmers and regional representatives are demanding urgent authorization for the Movento phytosanitary product from the Ministry.",
+    "shortcoming": "Lack of timely authorized pest control options leaves growers unable to halt rapid aphid spread.",
+    "doubt": "",
+    "impact": "More than 6,000 hectares affected in Lorca, with thousands of total hectares impacted across Murcian and Almerian agricultural zones."
+   },
+   "strength": "medium",
+   "id": "c10-P3"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "ES",
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S22",
+    "S33",
+    "S43"
+   ],
+   "tr": {
+    "title": "Şiddetli fırtına ve taşkınların brokoli tarlalarında ürün kaybına ve arazi hasarına yol açması",
+    "statement": "İspanya'nın Totana ve Alhama bölgelerinde yaşanan şiddetli fırtına ve kötü hava şartları (temporales) brokoli, marul ve enginar mahsulünün tamamen kaybolmasına neden olmuş; Bursa'da ise meydana gelen taşkınlar tarım arazilerine ağır zarar vermiştir.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Totana ve Alhama'da brokoli mahsulü tamamen kaybedilmiş, Bursa'da tarım arazileri taşkından ağır hasar görmüştür."
+   },
+   "en": {
+    "title": "Severe storms and flooding causing total crop loss and land damage in Spain and Turkey",
+    "statement": "Severe storms and adverse weather events in Totana and Alhama (Spain) completely wiped out broccoli, lettuce, and artichoke harvests, while severe flooding in Bursa (Turkey) caused heavy damage to agricultural lands.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Complete loss of broccoli harvest in Totana and Alhama; heavy agricultural land damage in Bursa."
+   },
+   "strength": "medium",
+   "id": "c10-P4"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S16",
+    "S20"
+   ],
+   "tr": {
+    "title": "Brokolide tarladan pazara aşırı fiyat farkı ve üretici-tüketici makasının açılması",
+    "statement": "Türkiye'de brokoli fiyatları tarladan pazara ulaşana kadar katlanmakta, tarlada 10 TL olan ürün pazarda 70 TL'ye satılmaktadır. Sadece 50 kilometre mesafede bile fiyatlar üçe katlanabilmektedir.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Tarlada 10 TL olan fiyatın pazarda 70 TL'ye çıkması (7 kat artış) ve 50 km mesafede fiyatın 3 katına katlanması."
+   },
+   "en": {
+    "title": "Excessive price spread for broccoli between farmgate and retail markets in Turkey",
+    "statement": "In Turkey, broccoli prices increase dramatically from field to consumer, selling for 10 TL per kg at the farmgate but reaching 70 TL in retail markets, with prices tripling even within a 50 km distance.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Farmgate price of 10 TL vs retail price of 70 TL (7-fold increase); price tripling over 50 km distances."
+   },
+   "strength": "medium",
+   "id": "c10-P5"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S15",
+    "S19"
+   ],
+   "tr": {
+    "title": "İzmir'de kuraklık ve mevsim dışı sıcak havanın brokoli ve kışlık sebze üretimini vurması",
+    "statement": "İzmir'de yaşanan kuraklık kışlık sebze rekoltesini düşürmüş, ardından gelen sıcak havalar tarımsal takvimi bozarak brokoli gibi kışlık sebzelerde erken hasada yol açmıştır.",
+    "existing": "Sıcak havanın ürünü bozmasını engellemek amacıyla erken hasat yapılması.",
+    "shortcoming": "Erken hasat mahsul dengesini ve pazar planlamasını olumsuz etkilemektedir.",
+    "doubt": "",
+    "impact": "İzmir genelinde kışlık sebze üretimi düşmüş ve kışlık sebze hasat takvimi öne çekilmiştir."
+   },
+   "en": {
+    "title": "Drought and elevated temperatures causing reduced yields and forced early harvest in İzmir",
+    "statement": "Severe drought in İzmir reduced winter vegetable production, while subsequent unseasonably high temperatures disrupted the cropping calendar, forcing early harvesting of winter vegetables including broccoli.",
+    "existing": "Executing early harvests to salvage crops affected by warm weather.",
+    "shortcoming": "Early harvesting destabilizes market supply schedules and crop quality.",
+    "doubt": "",
+    "impact": "Reduced overall winter vegetable production across İzmir and forced shift in harvest timelines."
+   },
+   "strength": "medium",
+   "id": "c10-P6"
+  },
+  {
+   "category": "quality_safety",
+   "machine": false,
+   "region": [
+    "TR",
+    "global"
+   ],
+   "voices": [
+    "media"
+   ],
+   "sources": [
+    "S17"
+   ],
+   "tr": {
+    "title": "Brokoli filizlerinde Salmonella kontaminasyonu nedeniyle insan sağlığı riski ve tohum alarmı",
+    "statement": "Brokoli filizi tüketen 32 kişinin hastalanması üzerine yapılan incelemelerde 4,3 ton brokoli tohumunda Salmonella alarmı verilmiştir.",
+    "existing": "Kontamine tohum partilerine yönelik alarm verilmesi ve ürün takibi yapılması.",
+    "shortcoming": "Filizlendirme öncesinde bulaş tespit edilemediğinde doğrudan tüketici sağlığı tehdit edilmektedir.",
+    "doubt": "",
+    "impact": "32 kişi hastalanmış, 4,3 ton brokoli tohumu kontaminasyon riski nedeniyle alarma konu olmuştur."
+   },
+   "en": {
+    "title": "Salmonella contamination in broccoli seeds and sprouts causing foodborne illness",
+    "statement": "An outbreak of foodborne illness affecting 32 people who consumed broccoli sprouts led to a Salmonella safety alarm covering 4.3 tons of broccoli seeds.",
+    "existing": "Issuing seed safety alerts and product tracking.",
+    "shortcoming": "Failure to detect contamination prior to sprouting directly compromises consumer health.",
+    "doubt": "",
+    "impact": "32 individuals falling ill and 4.3 tons of broccoli seeds subject to Salmonella alert."
+   },
+   "strength": "weak",
+   "id": "c10-P7"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S86"
+   ],
+   "tr": {
+    "title": "Lebrija'da 48 hektarlık brokoli mahsulünün ödenmemesi ve dolandırıcılık mağduriyeti",
+    "statement": "İspanya'nın Lebrija bataklık bölgesinde (marisma) 48 hektarlık alanda yetiştirilen brokoli ürünü toplanıp götürülmüş ve üreticilere ödeme yapılmayarak dolandırıcılık mağduriyeti yaşanmıştır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Lebrija'da 48 hektarlık brokoli alanında yetiştirilen mahsulün tamamen ödenmemesi ve üreticilerin zarara uğraması."
+   },
+   "en": {
+    "title": "Agricultural fraud and non-payment affecting 48 hectares of broccoli in Lebrija, Spain",
+    "statement": "Broccoli growers in the marshlands of Lebrija (Spain) suffered severe financial losses when 48 hectares of broccoli harvest were removed without payment to the farmers.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Total non-payment and financial loss involving 48 hectares of broccoli production."
+   },
+   "strength": "weak",
+   "id": "c10-P8"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "Brokoli ve karnabahar robotik hasat makinelerinin ticari sahadaki başarı oranları ve birim alan maliyetlerine dair kaynaklarda somut veri bulunamamıştır.",
+  "en": "Specific commercial field performance metrics and cost data for robotic broccoli and cauliflower harvesters were not found in the provided sources."
+ },
+ "counts": {
+  "news": 50,
+  "paper": 40
+ },
+ "model": "gemini-3.6-flash",
+ "status": "ok"
+}

@@ -1,0 +1,1379 @@
+{
+ "crop": "c11",
+ "tr": "Havuç",
+ "en": "Carrot",
+ "date": "2026-12-23",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Karapınar’da Siyah Havuç Söküm ve Nakliye Ücretleri Belirlendi",
+   "text": "",
+   "outlet": "Yeşilpinar Gazetesi",
+   "date": "2026-10-23",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNXc4ampZY1RvV2hFcDJra0JtM3RUN2xZTURCUy1oUjd3c2ZtaF9tRVotZGg0ZjBwdUdiRFhlWVREZ1lJWjN1cGNvRlF0UDR5UmxmUzEyYVdkQ05lTHF2YWFqdVcxUmFFYlhfVUN4NlV2dUJaNEhrRUJqaXBrQldKbW4wWW9kUTZveDBfZURmaEhHU2dSSUtuVVhVZGc?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ankara'da yetişiyor, restoran ve gurme marketler kapışıyor",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-10-05",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMm9Bd3YzeTd3dzN0VDVxeVd3am1iNDRzQ2JPWlpEOEdEMmVETVVPbHpPRzZ2anBtVTVqVXZQZ1B2eGVsTklfcVNIeGxvdGtFcnEycGdsbUNmX2d1Mkw2VU1IMVlFQ3ZOOExEQ1lET0FCNjZhOGM1dTFwSGJldmxhX0QydHV1ZlNFamxWbDRUVWNHTmRHYjRHTGJ5c1RBRE3SAZoBQVVfeXFMTmI3MnJYc2p5Y0pvY2dwOHpoOW9mQ1V3Ym1NMkctMm8zMU5qVWdndmZLNy1heExHTHJXcEhmSFVfYTB1NFRFTzJZclh0QmFPenBHYUJWNTVjS08tVlNWSFFCLThoeDdiM3ZjQlpjQmR5UWFhSXVPMmRid2VrRjV2VkVET3hCMGNabzJ5b1FfMi05blNSNUZhcno2QQ?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Anadolu'da hasat bereketi! Havuç, zeytin ve safran üreticisinin yoğun mesaisi",
+   "text": "",
+   "outlet": "A Haber",
+   "date": "2026-11-01",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tZjNnZDcySmRoSUJKN2tnT2QwVFdZVDg3SFdjQWtWMnZ0WGlNZE9iSU9VbnBQRzNMT3gxYUdlTVFFb1ZpUUxfNWU5OWJ6NElkQW5WNl9qbzVFUW5JZWJPYnUzYi12QWlGX1cxMA?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Geoktepe etrabından sebze yetiştiricisi 90 ton sebze hasat edecek",
+   "text": "",
+   "outlet": "Arzuw.news",
+   "date": "2026-11-24",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVVB2bS1CQ2VLRVdHZEk1NnhTYmxNZV9HTk5oTHllSktqQVZMVE1vNk42WHV2cTRpZWhRZDR6N3Z1Wk0yRTFpQ0N0Tlp5N2hyTUNEblFHWTh4U2pyWk1mNlgtQ1pLMEFLWGE3VGpQNjZCUmhDejBBNFRsQVIxSDFnRlFSaDUwS2d2V1J0Mm9iN0owZGJIZ2FHd3hn?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkmenistan'ın kuzeyindeki ilçede, devletin erken havuç hasat siparişi başarıyla tamamlandı",
+   "text": "",
+   "outlet": "Turkmenportal.com",
+   "date": "2026-10-08",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1TSVROR1RGTHV3a0oyY3FDTnJPamMyNEw0VDBGc3NIbkFseXJOellsclcxcDN2NHp3M01pd1psMG5UR1VNcmtlSlROQlVPZXJNSEM2MnF2THVYUkQxYzhUTkpoNU0zWkRsV0xrQWZrTm5HaXFpR0QtNw?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hasat başladı, fiyat makası 5 kat artı! Havuç tarlada 8, pazarda 45 liradan satılıyor",
+   "text": "",
+   "outlet": "Ekonomim",
+   "date": "2024-12-07",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMk4yVXhtcVh4bjNILVkxLURqc2VuazUxQVByb2pFVnRma1ZfWm9oTVdqZmlWT0JnWVlRd3M0WDdWT3RTX0tPTkRCWEg2UFJ6MTFYYVlkVGthYXFUbk9YUHZPRkp1SW9FQ0JWZXpZZlRGY3NyTGU4N3RsR1ZqbGtHdnNXdUxsN0c5ODV3RVpRZkhRS1MxWUZ5QnUwRVlXRllzajBIeG8wUjJHdGEyZTFPYWo2VExsME5Eek9NbkI4bHRKdWtJYkZQTg?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Doğanay Şalgam’da feci kaza: Genç işçi havuç doğrama makinesine düşüp öldü İhlas Haber Ajansı",
+   "text": "",
+   "outlet": "İhlas Haber Ajansı",
+   "date": "2026-02-18",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUC00SWM2ejd2ZDFzVFFzeE12bEFhZ3RIc3h0TjkzLUswTDE5ejRfMlR4N0VYOUdZUjBMcnZHdTZUdjNXRG1idHQxa3oyLUVEblY5eVpCSWU1cVFIRzdGMjZGM2pqWnVuMkV2UHRCNmRYQjU0ay1OZGUzanp6RWFkOEVlZ2FXbTlkLVpZQWhYdHlCZVlmSlUwR3plZXByTFM2Ylpna0dPV1AtVXpBakF1blR4dmx6ZURMUzFNZ2xB?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tamara siyah havuçları hasat etmeye başladı: Doğal gıda boyası üretiminde kullanılacaklar",
+   "text": "",
+   "outlet": "Gıda Bülteni",
+   "date": "2025-05-02",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa1hqZ1FXY1hMMmktN2E5YXNwOEN5NDg5OTJIaXBVNnR3b1dmOW1LMGFnMEJJX3ZBeTdEbTlaM3d6YlkyRkFJdnBOUTFDR3BVcC1DSkh4TjlSZzlkNFQ0alBGUXd0aWh5b2wtTXF1YXJka0swT0Vodl9fRTZyZXpJVlJaWGw1ZFA5VHJsY3hNV0FDMUt2QXY3S1U0YWItZ0cwZnBEYmxDVERra2dwRkRLUUJJVFp0NWx5YU9SZWREcW02VU16Zm41UDRCVG14bEE?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şalgam suyu fabrikasında iş cinayeti: Doğrama makinesine düşen genç işçi hayatını kaybetti",
+   "text": "",
+   "outlet": "Evrensel",
+   "date": "2026-02-18",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcmF2RmpWN1IwUjVfYkp2RzQ5MC1pM18zRHg4T240bTIzbExENkRFVUVBbUNKVWowWDFkRmVQY1JLTUdkcU9tQzdqVWppemp3YnZ6U2ZnWFF2ZHZYRmNsYkJ6a2tCV0c5Ym96S3ZwcFRLenIzUjY5bU8zNTNWYm14M0xCNjdaa0xuRHRkVVQwamxERklPTjNXdDZySW8wRUZtMVhVZDFqODA5eWZPT2U2ZVR4bUxUdUdCVll1VFRwbFMtc3REbi1V?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Doğanay Şalgam'da feci kaza: Genç işçi havuç doğrama makinesine düşüp öldü",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-02-18",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObFZuWlNyWnptRWU1am51bEtLN3J4d0JNbGtEQXZDWVJldFFZbFpFdWFCOTl1TGZnbldwZHdKaFExNlQxbHpFRFZJclJzZXpyZWtjWFMteVRKa0hZZXNKS3Q0Ml8xNlhwU3A3dEF5MXY1WFlDazkwanlTMXhremhsY1daRmluM1picGhsVTlYVmFlTnJBWTdfZGEwTXFFckFqMjRHOVpmdHJFbkFLSU00Vk96Q21DWGU2OWM4NFpsX1BCZ1VxcDNxQWlBVXBFM0Ji?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Havuç tarlalarında hasat başladı: Verim dikkat çekiyor",
+   "text": "",
+   "outlet": "Ekonomist",
+   "date": "2025-12-05",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSGFQMHZlMHFaZDdzQ0FCcDRERDI0eS1DQXI4OXFJSVB6VG1zb191OU1DRGtyTGRzVnoyOFRsX3A2U3VVdnY3aU9peEZPV0h0MzBqVDZ4SllobGd3X2FRb2xQYUlxa0JjdkxSaDQzYk5McXdWdXhyWUltQng0YUtqUVdXbjZFTjdUR2s0b05hY1FEdm1DU0xSOXBR?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hasat devam ediyor, fiyatı tarladan markete giderken 38 lira artıyor",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-12-19",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTS1qUmRWTlhhSWoxTjhHc01aQ01VdlBkY3dSZTJyZUJwZlVuajdMSUhGSTMwTlpzUW1ZMjFOTnViZVJoVG5id2toNzd2UzJHR3pKQ0xHWXI2MXVzMG9xcDhXVTdoLWFjd2dsMDRBTC0ybWpsdXVzRGluTElvUzJ5QlVZUXA1UXFNSi1Sc2xkdzFkdjdiLWF0Qm12QUNGNlgxZHVFdUVzWFlyNWFSTl9ic3hIaw?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Adana'da feci kaza! 22 yaşındaki Sami havuç doğrama makinesine düşüp öldü",
+   "text": "",
+   "outlet": "Haber 7",
+   "date": "2026-02-18",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb0R5N09udW5SdktyMkRyNTdNN3ZRR09ZNHRNaVVFamJxcmItV05HSE1tWWdkRXdBM0MxbzJWZndGT3ZRdFdBZFh5QnFJdHlzRlluU0lvcFZ4dXJDX2kwM3pKak5pblJrbWJBLTdxQXMzRXo4OWd3WjZLeXg4R1JKZGZMQUNCMF9sWFg3dFZmQURORVN2WDh3d3NWMmtjbGM3bHlGWXlTdmxSd1gzR2tNQmZWOA?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şalgam fabrikasında havuç doğrama makinesine düşen işçi öldü",
+   "text": "",
+   "outlet": "Memurlar.Net",
+   "date": "2026-02-18",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ1kwWlFBS3hxSnFvVkVST1JRb3dBXzRhZENLQkJTN0FwZ00ySTlqMzhEcE9HQ196X09ILUtiSlFNSVh0MHVlQm1YSmxNNk5oaW5NVUhsZG5wTG1sYXpETkx3eXN0SmFIall4ek91OGt0WEJWazFWRzk2Rks2VjNYRHc0bWlGOFpyYzV2SGlrRkZNQmNPdWMyamNHWlo5M2cxMnNob2tGY9IBrwFBVV95cUxQb0lkNmM1WWpZOUlpM25MSW1mTWo4OFBTOGpnbTdkcVJfQ3F1UzdrNktXQm8xaUI1a3VhRjQtZGJCOUZSUmhkVFRELXdMcTNvNWwxXzdzUmZRbEQ4eEhPT21Nak9LWDNBQloyMWlUMU1iUWl3YVh1anRncHJZcW0yZllaSlhFQzFvcXNVdklSMnVXbDBxX2wtMmNjUGFOTXBYbkNkdzhyMTJTUWczbTU4?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sabahın ilk ışıklarıyla çamurlu arazilere giriyorlar: Kırıkhan’da hasat maratonu başladı... - Son Dakika Yaşam Haberleri",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-03-28",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa2JEMzE2VVBLSGxsSE44UFpRMnFadFJTQmJrN1BNd0pLTXViU0dib0JlYW1mSmlkeWk4MTgyOElBeGpnODVmMVg0dXd3VkpwOHFHQlVLdnhteGszV3l0eEt1c3ExYklJRllUcV9KZVBpa1EzemwtQlg4aHI1SzloaEpwSUxRd1BpTlBHNUFTcGRvVU9QZk15cTgtV1VNbHlGejFGMmFYVmJLSWVGUFdmcjhObWd4VDZ2dUtaZThmQmNCV1pqMXdFaXlDMA?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya Ovası'nda hasat zamanı: Rengi ve aroması ile emsali yok! Yılda 500 bin üretim...",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2024-01-10",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUU5YaDNWOXo2eVpSX2UtLVRwa1dLTUd5MUJFR0diM0MxRVJjMndqMlpMQ3NvbW9nSGd4Rmd4OGdnaElPWTV5Tmk5eUxvbWhaQWhDVlNoTDR1c0E4RGhNTEVvTVFRcUZIc1BuTUt3cmQ2REM4LXNCU1RTY0NXSWo5cXlEOGpkdDZyR19venNPR2RJVGxoQnBhaWd3VFN1c2dETkw1dXFSVU4?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Adana'da iş cinayeti: Doğrama makinesine düşen 22 yaşındaki işçi hayatını kaybetti",
+   "text": "",
+   "outlet": "BirGün Gazetesi",
+   "date": "2026-02-18",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWM2NkR4WGxuTENkLUZsRDdFM0JxM092SE5Wd25pN2tud0NhMG1jMnNwbTMyc0hFZVRUbWlOVl9ES0pKN0NvQ0NxYllkOW9EOTFzREtUMnVDakt6eW95NU55ZmVoV2wtUHUzZmZSVWxDbWhwX284SGdfTnF6bF9pR1Q1N0pEelZ3X2ZoakxfMTEwQno4aXZXNU5UZkdpRk1rQWJCbDVVUGRrdXN0R3NHQkZjRU5DM2ZJ?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şalgam suyu fabrikasında feci kaza... Havuç doğrama makinesine düşen işçi hayatını kaybetti",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-02-18",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOUpPdWVvZjE1ZC1SaE1uc3dDWFQ1WHV5anlTUDZFOFROQ0E1eXBtR0tzV0JjYlMzRzZidVROMzk5b0JXdDI2bG1qRTNkdXpQWGpEM2pMMWFSRFE0N0VKUlZ6T04zaTNST1FDZ19CWGdWZlUyNGNBRVRBM3l2NnVKN2Q4cm9FWWxMRU4xZUhLUmFUQ2h6d1NEU2tlRmFnbVRsRTk5bjF1ejNWSVVsOWhlQS1sY0wxZGxKMGVsRDJUd21UZjhKeVQ3TFVTdmdjLU1lZWx4MXNrY1RwRExBQUZUcDA3dw?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya'nın bu ilçesinde siyah havuç hasadı başladı",
+   "text": "",
+   "outlet": "Konhaber",
+   "date": "2026-10-23",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTGxKVjY0X01mUFdOMFItVm10NFFpN00zNXMxRllIVTE4VTRTWmwweTMxZDYyZUFTZGl1MXFmRGxkY1VNOWRsWG0taWZmdUxqTkdUOVBxbklzUnBBT191b0ViaXRwaHR3S2FwMzZTVHJzYVJZemQ3b2xEYm9vRWlTaTd6cExSOWtuU2hWa0U0bGdxdjlX?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "ÇAKIR HAVUCUNDA HASAT BEREKETİ",
+   "text": "",
+   "outlet": "Denizli Yeni Olay Haber",
+   "date": "2024-11-02",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LMU4tTThlSVZZbWE0Q2doT04xNEdkMll4cmNrV3Zta1JDUUlaOVhLWHNuTUpIZjhTTDBGWDdsZ3BGNDZxV19URmNZaEZKX0kwb2VSZzRkY0hGVEtQcFBveFJEcWt2SGVOTzJhZUpOaElHaXVRODVtcGdiZw?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hatay’da Havuç Hasadı ve Paketleme Çalışmaları Sürüyor",
+   "text": "",
+   "outlet": "Medya Gazete",
+   "date": "2026-12-19",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HbXpFRlFjU3B1ZnM2aThIU1piYkZmeE1ibGYtWk15V1k1bFUxc2liZFZCQjRmSGZ2emVaamtUeF9XcUhBVjlkYXBMd3pQZWhYeWoyNExVSU5zaEtaTWVTMEpnbV94Y3dvZzBxdzlMMFZxZmJT?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İlk hasat başladı, günde 500 ton toplanıyor: 81 ilden talep patladı, 4 bin 900 TL'ye satıyor",
+   "text": "",
+   "outlet": "Yeni Şafak",
+   "date": "2025-05-03",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSWtKU1hWQ2ZFZ184NkN0SEJBa2c2djU2bGVLamExMU50RFNMOWtjZWx3eU54Z2NPel91TWtUOXhwSVpGWnFtODcwNS1LVXpZUEdpaDc1c2g3T2ZKbzVlbWE1YW1GZldTUTBJVmVSeEpEd1J2UUl0bGF2ZlhDeEpzNjhtV3ZhX1AwQ3Z2WUwyWktaRmhOQ0ZsSFdhb3pfdjVTbklUN2pFdG1KR3ZkTDA1b3NWOG9mWEpjTkFOam0zT0VJMzFweWxEYzIyYm1RdlFZbjU4?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Havuç üretiminde rekor artış!",
+   "text": "",
+   "outlet": "Antalya Ekspres",
+   "date": "2024-08-21",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lc1JSemZoODZqaFVxQVBJWTVhckU1UmVPd1F3TGI4cjFSUHgzRzV2TldiRlktRmJvQVdMSEZJa1NVazNFZzMwWFlwV3dqSzU1dUc1Yi1hakhENzhHNUJYUXZVNEpFNVRxR2l5MGhZdw?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya’nın Türkiye’de iddialı olduğu üründe hasat zamanı",
+   "text": "",
+   "outlet": "Haber Dairesi",
+   "date": "2025-07-19",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZjcyRzdFQzg3RE1XSlAzN0xseHVHRVA3NlNHSlZrcnFWd3pzbS14cGJRTmJ4ZGh6eFhWUzYtZzc1Um5aVFoxWDZnSGVhNWhsNnB0eWpQRERUZDR1S1Q3YjhTdEZxRXI5Z2tJRGNkblp6blJoRC0tVHE1OUNMMXd0cVVuUzhnd2d1bTJDMnZJSjR1S21lbnkw?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tuệ Tĩnh beldesindeki havuç tarlasında neşeli anlar.",
+   "text": "",
+   "outlet": "Vietnam.vn",
+   "date": "2026-01-26",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vcUhJUzhuN21SZm51TFVERERmSmx6cmphVzZMR0lwQThzVnJxVWpuT3VLc2hyQjcxd3FSYXFUUzBfQm9jYWNDa0RHdjM5NjYyR2xFYWpvMzJhbGhmeWhza0QyYVJ5LTZiTGg5Mk93?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Havuç üretim süreçleri yerinde incelendi",
+   "text": "",
+   "outlet": "İş'te Mersin",
+   "date": "2026-12-19",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWlBiMlpCMlRRUW8wbm9pc3luc0N5NUhRbXdSZEVvUUhrbUpFM0pRdGNiSFNYVHhOcV90MnJkS3MtWTNobEJGeWdBcFRMYk9iWGc3MUZLQVR0ZDRSWUFyQW9RNm9EQ2hDNjFSVlZmM0tVcEtCZGR1eTM4b3p0NURGWVk2VWVXaWY3emfSAY8BQVVfeXFMT1ExMVo0WXZtcVRsMkhUT0F2d0lkSm5fU2NzR19DenEwU3BVY01zeXJtUmFNYkF5TWlPMWtpWGRvTDVXQWNNUHB5T3Jsbml4VjBpc1I1cEI2UmxoNFI4NXRSNWRIQWJlelZGbWlvcFFlZS1GZWhRdWVBVzNUYVdQNzlhWER5VzgzQmVKMndIZ0E?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Beypazarı'nda havuç 25 TL'den satılıyor: Üretici emeğinin karşılığını alamıyor",
+   "text": "",
+   "outlet": "Kulis TV",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORHhNM1RzWk1tcmVBcEFSQmdKc2hpOE5aVjd6Q0xfNVVhWTFGNjdfXy1jS0hzdnh0R2ExakJKUUJtcURYT01CWHpSaFdKY2VDMmRSMUZRT3NzVzJ1SS14VU5SaDlidDNSMWZzYUFaNDZud255WU9pWGsxRHQ1ZXNjYmNXWm1HTGUwUERtalpJNFRoblBhOUJJYzdCS0V4aHNINUNKbVhhNUvSAbYBQVVfeXFMTjNKeUNEU3lwSG80Wk0xZVpUY04xaVowUTJGY0I0c0dIamRIZnhaRDVfbzJIWUx5cElqTDZDOXI1dG9qTU5INGpnYUZvcmV2eGExTVZJM200ODBHTUNjYzhvNjllTWNwWkloVHRxR3M0bFlCamtCc19VUHhkaHIzMmZwSlhla3RjRXM2X05saHBTZVhLcFpCNm96WkdONUtxUy1wc2NwU1Y4WjQ2aGtUdXp0NFhkaEE?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya'nın bereketli topraklarında hasat zamanı! Kara havuç ve pancar tarlalarda",
+   "text": "",
+   "outlet": "Konya Hakimiyet Gazetesi",
+   "date": "2026-10-20",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV0ZyWHozdUc1Q2xiV3lJRnFqcTY0RnMwU3RBcjdTR1hTSC1UVGpSUWVYUnJ3TlRKOWx3TXFqWnNVYW1wNTQ2Ty1iaXpMZjRNTy1BeUlUdm1Zd1BuVGkzYllBcENuY1ZUMlJJX2VPREpwbVVRMlY4aGRIRXpYdWFEQy0zcjZlQWxuVHBDQnh6ckZKVEFnMkMxN2xwWGh4ZHNCWmxNUzhMZTRIUFFDcWFqMnB3?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya’da kışın tarlada hasat edilen tek ürün! Kadınlar tarafından tek tek sökülüyor",
+   "text": "",
+   "outlet": "Yeni Konya Gazetesi",
+   "date": "2024-01-29",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMFFGODZ3VmNSWm0yWlhLRHBiRkU3SXkzSkZFMlZjRDFWbkVTQ1lIZ1FUQ3YxWkJjMjZkaXVMX2U1ZTFWSVNhQ0R2WUZrNktXMnZhTWdQZWFKa0d2eE10MXBBTko5QnFFT3dsa2JDNFYwXzUzVE5wbzFFZkZtS0wyQ3BpdENsdFIyeEhJV0JqcU1jNjdCcWRvVTI1NTZOdloyNVI2TTRvNzlHcV9LTXNjcjNTeFd3eDhqc0xjWlJLOTlsWDA?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ankara Beypazarı’nda baby havuç üretimi artık gurme sofralara ulaşıyor",
+   "text": "",
+   "outlet": "Türkinform",
+   "date": "2026-10-05",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbkd2SExyYW9fR0lYR0ZqdlZHUDE3MU9EdUxkN3NKWW1FaUlaeHZwM0x0THhLZDZlTU82djdRUklPZEhVc1JEVjdHa2tNRmNUVFNhN2FVS1JZUjlmREpBalpXTWdCZXpXeVhCQzNSY3l0N2tvdjAwSHRUcUE3WUF5LWZqaGRvTzFObWFYUkZGUXFNS243cWozR2d3UQ?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La campaña de zanahoria alemana alcanza su punto álgido pese a las pérdidas provocadas por el calor",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-09-07",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQWxRUWdlQm9JNlcyYjRBWUJWWG1aTV8wdXhCanhSQUstVjU5SVdxREJaaHlUZjdfZkRrR2dyRG5CNEt4T2VCOWpVN2NEUDlaeVpoMGpwd3J3aS1NMjVvM3R2UkhPYVNfMU0yYkt1VWxNajY4ZDFGbEtMenZ5WXJmQ0lRV1NQZmVULUtjY0p1UnlEVnZCTDd5bmpndi1IRk82bWk0aEhIejEzaWo5NjBCV1lxc0NFOVV1ZC1RenhZa2ZrbzVoWDRoeURMcmxwUjFhOEh4MkFsMk5UVVhfM09kY2Jn?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Una mano para los agricultores: MAG lanza ayuda en equipos para quienes siembran en parcelas pequeñas",
+   "text": "",
+   "outlet": "La Teja",
+   "date": "2026-10-22",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORF9jc3k0ekNQbTcxSWhkcmgwanZaTmdCQnF2T2x5MS1ETG1aUUw3WVFwTTJMRExndV80YmxBNlh2ZTNsU29yel92NnRVQk5LWTJ0Q0NyT2VIX1JmRFpUa0xqY1JIajUwZTd3MXdLckFrRDVNRDUxeW1oTno1MEUtbUphdXV4RVhnUERHakhwWnJVMVlkZnYteEI4SG9LQXhSQUZabm4tam1ZSktkaDlMd2NVcVU?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Productores de Constanza con el grito al cielo",
+   "text": "",
+   "outlet": "Ensegundos.do",
+   "date": "2026-07-22",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOWEtbkl5cXU5NmRMd1Baa2hJbU82VnhXckRCcGplRWhNTThrdkM0YXJoeWlpWHdUa0lEU1VndW1mM0h3Rm9VMHpPeWlzTHBmNVRFb3p4TG5pTV9xLV9XTDkzei1LeVJuMGQ4X2Jza1ZBQkI5eXhnTDhFcmZ1Z085elpsMThfSm8?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Castilla y León, el corazón naranja de España",
+   "text": "",
+   "outlet": "Diario de Valladolid",
+   "date": "2025-11-24",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV2tnM01RVGpuQjRHaWNoZnlNZlhFMmpoUWdrNUhyOUdta01XLTJhTGEtRkpXRjhXV0J6MnVLa0I1bk1BajNtSGh3dnFnc1JpdFBlLU5femd5ZE9EV19wajRjOFdsWjd0NW9sNmM0Z05pQlUzZ3JVY2dZd2Jla3dtRDhsRWZSS2MtWjRwQk1VWEdmdkdKNVp3UzMwZzdQSWE1Q3F5emRn0gGrAUFVX3lxTE5PeGFZWjJleEhsOXdxX2pWbzZad3RvTHJfblludWZ6SmFGODR2V0F6T0VFUnNxbUg4dTFpaGVjRFdpcDRhdW13SkpCdE9SQUVSMFlZSXQ2NFh5MWNOUi1Jb1BhU01xZTNnQVRzU0x4eGZPeGp4UmJRbUFKSm1TTXhHV0w0QUhYVVlyaTRjZzY1Q2Z1SEc4U01QZ0pjWGVLMTduLVlnaFVyb1o3Yw?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Lluvias y altos costos impactan a productores agrícolas en la zona central de República Dominicana",
+   "text": "",
+   "outlet": "Infobae",
+   "date": "2026-05-13",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZXJETnpfMXpuVWxNUkQ4bzRGVDAxQXJ2WHd3RzNTTVkwbWczVTI5XzBsbnh5bGExdFNTek5QZloxNmRwMmF1eUpxcWtsVVAzQzEzZDdKdkQ0NVI3UFRGT2l2TVp3ZEhOVlRqaHJDVHlMZXQxdDk3YkxPNndGcGZOSFFScWx6dFJGUnFkajlwZzlSaEJVMW55QnFfZzF4VWEwTUlrVDV6MkJ0WG5JLXBMd0RUWWN4NFBOT2RTRE90bjBydmxNQV9tdHZSUjBGTndZdTBnNlpSZFpQZTB2QWN0OXlrS1RHUU03ODFz0gGGAkFVX3lxTE9sUmpmNDhoQ2RjS1BRZnJlYlREc3I5VXJwZUtUQlcwZmZNYjFnWUs3WVFRdUF3UlNSNFp2YUo1NUJXWFZyVkltN25pUkg2LXY3RDlkY1phR0tNNnQzUVdaRWhzOFVHUi1lcXdKejFYVHNOQ0lfV3pGNHVTRU84Vkp6bDQtd2xCa3ZfdkhLV2E5ajVqSElBNUV0MXBDa0dMb2Rlc1Rvb1dUbnV4VUdXUUVoMjVQYW43NHBaVTFvVlpveTJrUXFqbWQ2NHpEVkFFbGdVa2Z2WEdDTWFYZ0hjT041S2poZ2Q0aDRZMWhZaktCQl9mOHhWZjByMXFMMUxvandldHA0cXc?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El invierno extremo deja el Campo de Gibraltar y la Costa Noroeste al borde del desastre agrícola",
+   "text": "",
+   "outlet": "La Voz Digital",
+   "date": "2026-02-01",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWc2U1ljRHk0d05vNWRjZ2lNUmlEUXI5OF9RTVRaSzlXWjFGMEF4VTZPNS1lX2kyRTdPZWRuczVCcDByREkzUTk5UDhOZGJTTGlfQ1V2QmxEQ2JTUFF5QTNiMXIzc3BIMEZ6TVEyMm9wbmNjWVNnVm1tcW5fS2xPLXpMX282VHdLRTF2OHI2TzkwM0JtRnFNSXZzZjM5NHk3dTU3Ym5EV0VvMVlWNVgzQ0Vhd1PSAboBQVVfeXFMT3R6Y1BKdlB2bHRVTFktbk5iR2Jvc2ZIczgtd1haamgzaTllUTNGS3J3XzFRcFdsa0JQTG1FSjFBSXBSLXN6NEFrdGNOeUhuZkZQSk1sSjVWV1M4Y25vVTNqLVVydHVSbHAwQ0gxWUJIcXpsNG91czBoQ192ZERfakRnS3IyVGppNWhaMmNhdjFhUVhVN0xUcHN3V2tuUnpLT1pKWnd4NlNqamtHdk9VNm9xMmRVTjFNN3VR?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cosecha riojana de zanahoria, a la espera de las congeladoras y de la mejoría del tiempo",
+   "text": "",
+   "outlet": "La Rioja",
+   "date": "2025-12-31",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ1J3bDBsMHZmV2dlMmt2bVFZcnkxcnIyT0RTa2JoUjc5TkhMTXRaZ2loNXJrRXpmaTRSNlZjQjI0N1R1YVVPQzd4eVk0Y2ppQVIwTHZualRTMExsWFpTSTg1SHd3YzM0MVI2MGg1VVZZa1E5ZUczRkNDc29KSjlkNmt6YWRZMFhPSmhQdFVYQ0dLaWdscDVybnVMWUdkU0htb3RxMHY4R2tYci1ZclRMTHBB0gG3AUFVX3lxTFBzSmRmNGRlOE05TXhXTmJGNEcwMmplbHNCblg0YXFtWk0ydEQtQ2MxM09sVVZhQnBpTUk5WHA1OHliOTk2ODFMSDllU0xEM2Z5QjhrTEtLbmwzUTh1V1phNkhEaDV4WjYtN0ROX2kxLUZzczIweGxyQTU1RDR0OG9xM1daNlprWmkyN0ItVmdqRGpnN09mZXZzWloyeFlicE9qdUxFRHdpVXRiS1Zid0JiLVVyOE9OVQ?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La zanahoria, uno de los cultivos más dañados por las borrascas",
+   "text": "",
+   "outlet": "Revista Campo",
+   "date": "2026-02-19",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVlVfeXlVSHdFd2pHSmRfWlFjMDA4bTQ5c3VHWUtpblFJaXQyVmZlNU12bDZVUmRkSHZsUWgtRmxILUM1ZTBvV0xvVGpCNXU0QV9zMld3TWRlMHQ4Z1lyemFSa2F2dHlsN3U4VlBVZmN3d0poMDV1TmQtT2VLUEZ2T1hBelpqbHVxQ2RRVHRWTGFibC1tWHNEWWgzNTJnVjBF?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "¿Peligra la campaña agrícola por las lluvias?",
+   "text": "",
+   "outlet": "Revista Campo",
+   "date": "2026-02-06",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTlkQWpZOW05eERQWXhvU0hmQnphMUtFaUdpRGYybW9TSWwyVWgydGswRXpaOUhtUmNSNXE4cndSNTdfLURFMUpqQmN2X1cyT3V5dS1BX0d1RC1CX1o2SjQxUHNYWDN4SGl3QklkM1RodTRRdlFPbkQ3WDFhc2ZCREJFMHFTWTQ?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"A la cosecha de zanahorias del Reino Unido le faltará poco para llegar hasta la nueva temporada\"",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-01-15",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQLVlyM1VUQU9aeFJJSE1BWUNXUmVva3VwaGZJZ1RrNC00d2RkSVVzajk4Nl9xZVJlZ0ozdC00X1ktYUdjSW8tdFhDMmZIbGhoWXprSHJBYTFEREt4Ykp4N0c2ZmVvMVhHYWEzNjdrdXFtTW42QTI4N0pJVU5zcmczazFUajdVTnV1czZSNGU0YXNxYmI5M3JwbG9XYm9odDVuY3M2TEJFS2xqeGR4OE1zdUNsb1VzRk1lY1kyTmZPQ2gtWXVBeVNhSE5lTVlSUXNlY0NaYVdBWmREQ1Ru?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Precios de zanahoria suben en Polonia, 10 dic 2026: EUR 3.79/kg FCA",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcm00TFJ4dnFCeDIxc1VPVGhzNVY3MTBUYWlrRWlaZnF5SVdZRmZKc3M3MEFpbTlZLXFmQU9ZNkJvUHU4eVU2YzJvMHVVSUFUT1pCNFlEenRoZ0JZV21FaDJOZkJvOTBFN284UTlwLVl5eThnZXN4M2ZPaHBIOFZhQW5yd0Y4ZjRpOE8xZVZzcnpPQlAwb2FISFhrMkJROFBWOTZEMDJiNnFfV3ZVRmxIc2VZQnNnUi1SWjBIMGFoc3pwYmRnaGFtMHNn?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Las borrascas provocan daños en los cultivos del país y los agricultores piden ayudas para hacer frente a las pérdidas",
+   "text": "",
+   "outlet": "RTVE.es",
+   "date": "2026-02-06",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTnJkUEJJNjF0dUE0SmhzM2tlbTJUaWJMc3E0VzRnbVQ0OG1HdGJEeUtyOHZJZ19vdVpqYk42dE41d1pOcXp5elItWEtCMWV6cmpLYkgtV1l2VU5vUlg2TVJxamRiU0JjQnlHcm02LTNNYzdkNFV5MW5ua0xQTUZ2VldzaFZQWFNGbGtZTHhkZnZiZjRmTi00?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Dice productores de zanahoria desesperados las destruyen",
+   "text": "",
+   "outlet": "AlMomento.net",
+   "date": "2026-05-13",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVkx2WWUyUzJ5OHYyTDV5LWE2THpDdGxUTlhJeFhBMFc4UDVOanFGUXB5U250cXdMUlM5Qm1sZG5wVGRHTE5wcWhOWVZzdUlMbkI4OEROU3Vtb1JSaFFPWVBrZFNHdnlSR3pUY0JzRUJYVzJhbjJJMHljWHNlbEJYUXdyVUxiQQ?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Productores de zanahoria poseen “alto” nivel de tecnificación.",
+   "text": "",
+   "outlet": "Todo El Campo Uy",
+   "date": "2025-12-22",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKZGNHWnBoWlFWemV1SlFBMUVaNGI3bjN5cFhveVd4NHFHc3M3Rm9GX3hGT1RmRmNKd1ZSNGFfM0F3S0wyc2ZxbTlXWnhYRmRsMVJ3?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Nicaragua va cerrando julio con 68 mil quintales de zanahoria cosechados: un impulso al abastecimiento nacional",
+   "text": "",
+   "outlet": "AgroLatam",
+   "date": "2025-07-28",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeDJzSFdzTm9sWlppejE1Q1lka3JnY1FQUC0telNmYXVXb01YdGJQRV9YYVA0ZEwydTFZWXVUVVpzaDJ5Uk53Rnl4Y3E3QVczdzRQcXJSSmx1XzFzdVVRTFh2Ni1PRGFRR2w3SWF0cFdJVnVDdHJVY01WSFliTkFjOG9CcXpwMThqak5J?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Amik Ovası Havuç Ekim Alanlarında Sorun Olan Fungal ve Bakteriyel Hastalık Etmenlerin Belirlenmesi",
+   "text": "Havuç [Daucus carota L.], içermiş olduğu vitamin, amino asitler ve yüksek besin içeriği nedeni ile Dünya genelinde en fazla tüketilen sağlıklı sebzelerden biridir. Bu çalışmada 2018-2019 yetiştirme sezonunda Hatay ilinde havuç yetiştiriciliğinin yapıldığı Amik Ovası’nda yer alan tarlalarda karşılaşılan fungal ve bakteriyel hastalık etmenlerinin belirlenmesi amaçlanmıştır. Hastalık sürveyleri bitkinin 3 farklı fenolojik döneminde gerçekleştirilmiştir. Hastalık belirtisi gösteren şüpheli bitkilerin yaprak, gövde ve meyvelerinden yapılan izolasyonlarda farklı türlere ait fungal ve bakteriyel izolatlar elde edilmiştir. Havuç meyvelerinde enine kahverengi kuru çöküntü şeklindeki hastalık belirtilerinin yanısıra yaprak ve gövdelerde görülen kahverengi-siyah lekelerden Alternaria dauci, A. alternata, Rhizoctonia solani, R. carotae, Botrytis cinerea, Sclerotinia sclerotiorum, Geotrichum candidum",
+   "outlet": "Kahramanmaraş Sütçü İmam Üniversitesi Tarım ve Doğa Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.18016/ksutarimdoga.vi.1015936",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Hatay ilinde havuç üretimi ve kadınların rolü",
+   "text": "Bu çalışmanın amacı, Hatay ili havuç üretimini değerlendirmek; üreticilerin ve bu alanda çalışan kadınların sorunlarını inceleyerek sektörel ilerlemeye yönelik çözüm önerileri geliştirmektir. Araştırmanın ana materyalini Hatay ili havuç üretiminde yer alan üreticiler, tüccarlar ve kadın işçiler oluşturmaktadır. Araştırmada üretici ve tüccarlarla derinlemesine görüşme yapılmış olup, kadın işgücüne yönelik 2020/21 havuç üretim sezonu için anket çalışması yürütülmüştür. Anket çalışması ile elde edilen veriler SPSS paket programı ile değerlendirilmiştir. Verilerin güvenilirliği Cronbach’s Alpha katsayısı ile test edilerek yorumlanmıştır. Türkiye’de tarımda istihdam edilen yaklaşık 4.5 milyon kişinin, %40’ı kadındır. Havuç üretiminde de kadın işgücü yoğun olarak kullanılmaktadır. Dereceleme ve paketleme işinde çalışan kadınlara 0.05 ₺/kg işgücü ücreti ödendiği, hem iş hem ev sorumluluğunun yı",
+   "outlet": "Mustafa Kemal Üniversitesi Tarım Bilimleri Dergisi",
+   "date": "2023",
+   "url": "https://doi.org/10.37908/mkutbd.1168137",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Havuç Yetiştiriciliğinin Teknik Yapısı ve Değişimi: Konya İli Örneği",
+   "text": "Bu çalışmada, Konya ilinde havuç üretimi yapan işletmelerin teknik yetiştiricilik yapısı ile değişiminin ortaya koyulması amaçlanmıştır. Ayrıca girdi kullanımı ve çeşitli konularda yargı ve tutumları araştırılmıştır. Bu çerçevede Konya ilinde havuç yetiştiriciliğinin yoğun olarak yapıldığı Meram ve Çumra ilçelerinde Tabakalı Örnekleme Neyman yöntemi uygulanarak, 73 adet havuç üretici işletmesinden anket yöntemi ile konu ile ilgili hazırlanan formlar uygulanarak veriler temin edilmiştir. Havuç yetiştiricisi işletmelerden elde edilen veriler 2011 üretim sezonunu kapsamaktadır. Havuç üretiminde, bölgedeki görüşülen işletmeler hibrit tohum çeşitleri kullanmaktadır. Tohumun ekimi pnomatik mibzerle ağırlıklı olarak Nisan ayında yapılmaktadır. Gübre uygulamaları topraktan ve yapraktan olmak üzere iki şekilde yapılabilmektedir. Havuç yetiştiriciliğinde yapılan sulama sayısı işletmeler ortalaması",
+   "outlet": "DergiPark",
+   "date": "2015",
+   "url": "https://openalex.org/W2300920223",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Beypazarı Yöresinde Havuç (Daucus carota L.) Tarımı Yapılan Toprakların Verimlilik Durumları ile Havuç Bitkisinin Potansiyel Beslenme Sorunlarının Belirlenmesi",
+   "text": "Ankara ili Beypazarı yöresinde havuç tarımı yapılan toprakların verimlilik durumları ve havuç (Daucus carota L.) bitkisinin potansiyel beslenme sorunlarının ortaya konulması amaçlanan bu çalışmada, 100 adet toprak örneği ile birlikte eş zamanlı olarak havuç bitkisi yaprak ve yumru örnekleri alınmıştır. Toprakların fiziksel ve kimyasal analizleri ile havuç bitkisi yaprak ve yumrularının besin elementi konsantrasyonları belirlenmiş ve yeterlik düzeyleri ortaya konulmuştur. Elde edilen sonuçlara göre, havuç tarımı yapılan topraklarda ağırlıklı tekstür sınıfının % 30 ile killi tın (CL) olduğu ve bunu sırasıyla % 23 ile kumlu tın (SL), % 20 ile tın (L) ve % 14 ile kil (C) takip ettiği saptanmıştır. Genelde orta ve ağır bünyeli toprak yapısına sahip olduğu, organik madde yönünden fakir ve toprak reaksiyonunun (pH) yüksek olduğu belirlenmiştir. Havuç tarımı yapılan toprakların potasyum, kalsiyu",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W2782166210",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Samsun ili demiryollarında sorun olan yabancı otlar ve mücadelesi",
+   "text": "Yabancı otlar demiryolunda seyreden lokomotif ve vagonların tekerlekleri ile raylar arasında soruna neden olarak bu makinalarin dönüş ve frenleme kabiliyetlerini düşürerek kaza riskini arttırmaktadır. Bu sorunlar dikkate alınarak 41. Yol Bakım Onarım Müdürlüğü mıntıkaları içerisinde yer alan Samsun iline bağlı cari ve tali hatlar ile gar ve istasyon sahalarında sorun olan hâkim yabancı ot türlerinin belirlenmesi ve bu türlerin kimyasal mücadelesinde kullanılabilecek ve önerilebilecek herbisitlerin etkinlik durumları araştırılmaya çalışılmıştır. Hat boyunca yaklaşık 86,00 km'lik alan üzerinde toplam 57 lokasyonda surveyleme yapılmış ve mevcut yabancı ot türlerinin rastlanma sıklıkları (%) ve yoğunlukları (bitki/m2) belirlenmiştir. Samsun ili demiryolu hattında bulunan yabancı ot türlerinin rastlanma sıklığı açısından ve m2'deki yoğunluklarına göre değerlendirildiğinde ilk sırayı %94,74 ra",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7241318972",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Machinery Levels of Black Carrot-Producing Agricultural Enterprises in Ereğli and Karapınar Towns of Konya Province",
+   "text": "Bu çalışmanın temel amacı, Konya bölgesindeki kara havuç üreten tarım işletmelerinin mekanizasyon seviyeleri için bir veri tabanı oluşturmaktı. Örnek köyler bilerek seçildi ve yüz yüze anket yapmak için 37 işletme ziyaret edildi. Mevcut bulgular işletme başına arazi büyüklüğünün 1124,6 da, ortalama arsa sayısının 10,2, toplam arsa sayısının 379 ve ortalama arsa büyüklüğünün 78,8 da olduğunu göstermiştir. Toplam ekili alanların yaklaşık% 62,69'u kara havuç üretiminde kullanılmıştır ve bunu sırasıyla sulanan buğday tarımı (% 15,39), domates tarımı (% 7,09) ve sulu arpa tarımı (% 6,61) izlemiştir. Mevcut işletmelerin mekanizasyon seviyelerine göre işletme başına traktör sayısı 2.81, ortalama traktör gücü 68.65 kW, traktör başına alet ve makine sayısı 6.52, -1 , 1 000 ha alan başına traktör sayısı 24,99 idi ve traktör başına ekili alan 40,01 ha olarak hesaplandı. Bu çalışmanın temel amacı, K",
+   "outlet": "Selcuk Journal of Agricultural and Food Sciences",
+   "date": "2019",
+   "url": "https://doi.org/10.15316/sjafs.2019.173",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Havuçların soğukta muhafazasına zeolit uygulamasının etkileri",
+   "text": "Bu çalışmanın amacı, Hatay ili Kırıkhan ilçesinde yetiştirilen Nantes grubu havuçlardan ‘Nanco F1’ havuç çeşidinin soğukta muhafazası sırasında kalitesine zeolit ve modifiye atmosferde paketleme (MAP)’nin etkilerinin belirlenmesidir. Hasat edilen havuçlar çeşme suyu içine 3 dakika süre ile daldırıldıktan sonra zeolit uygulanmış, delikli torba veya modifiye atmosferde paketleme (MAP) yapılarak soğuk hava depolarında 0±0,5 °C’de ve %90±5,0 oransal nemde 5 ay süreyle depolanmıştır. Ayrıca raf ömrü belirlemek için her ay soğuk depodan çıkarılan havuçlar 7 gün 20±0,5 °C’de %75±5,0 oransal nemde bekletilerek raf ömrü analizleri yapılmıştır. Periyodik olarak ayda bir ağırlık kayıpları, görünüş (1-9), tat (1-9), mantarsal ve fizyolojik nedenlerle bozulan havuç miktarları, havuç sertliği, havuç rengi (L* ve h°), köklenme ve filizlenme oranları, köklenme ve filizlenme derecesi, titre edilebilir as",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W3143154195",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Sarımsak hasatıyla meydana gelen toprak kaybının belirlenmesi: Balıkesir-Altıeylül İlçesi örneği",
+   "text": "Toprak erozyonu toprak degredasyonuna neden olan tehditlerden birisidir. Toprak erozyonunun toprak koşullarını, bitki verimini, biyoçeşitliliği ve insan beslenmesini tehdit ettiği bilinmektedir. Toprak kaynaklarının sürdürülebilirliğini şeker pancarı, patates, havuç, sarımsak gibi bitkilerin hasatı sırasında oluşan toprak kayıpları etkilemektedir. Bu araştırmanın amacı sarımsak hasatının neden olduğu toprak kaybını, kaybı etkileyen faktörleri, kaybolan topraktaki besin maddelerinin miktarını ve maliyetini belirlemektir. Sarımsak hasadı yılda 3.23 ton ha-1 toprak kaybına yol açmaktadır. Sarımsak hasatında toprak kaybındaki değişkenliğin %95’i toprağın nem içeriği, toprak bünyesi, hacim ağırlığı, kireç, organik madde, bitki sıklığı, baş ağırlığı ve sarımsak verimi açıklamıştır. Sarımsak hasatında besin maddesi kayıplarının yıllık maliyeti 10.74 dolar ha-1 olarak tahmin edilmiştir. Sarımsak",
+   "outlet": "Toprak Bilimi ve Bitki Besleme Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.33409/tbbbd.871070",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "1-metilsiklopropen (1-MCP) uygulamasının ve modifiye atmosferde paketlemenin Kırıkhan yöresinde yetiştirilen nantes çeşidi havuçların soğukta muhafazasına etkileri",
+   "text": "Bu çalışmanın amacı, Hatay ili Kırıkhan ilçesinde yetiştirilen Nantes grubu havuçlardan 'Nanco F' havuç çeşidinde 1-Metilsiklopropen (1-MCP) ve modifiye atmosferde paketlemen (MAP) uygulamalarının kaliteye etkisinin araştırılmasıdır. Bu çalışmada materyal olarak, Hatay ili Kırıkhan ilçesinde yetiştirilen Nantes grubu havuçlardan 'Nanco F' havuç çeşidi kullanılmıştır. Yapılan uygulamalar; 1) Çeşme suyunda yıkandıktan sonra delikli, deliksiz torba veya modifiye atmosferde paketleme (MAP), 2) Çeşme suyunda yıkandıktan ve 1-MCP uygulandıktan sonra delikli, deliksiz torba veya MAP paketleme, 3) Çeşme suyunda yıkandıktan ve %0,5 klor içeren hipokloridli su içine 3 dakika süre ile daldırıldıktan sonra delikli, deliksiz torba ve MAP paketleme ve 4) Çeşme suyunda yıkandıktan, %0,5 klor içeren hipokloridli su içine 3 dakika süre ile daldırıldıktan ve 1-MCP uygulandıktan sonra delikli, deliksiz tor",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7240296231",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Dielektrik tabanlı ölçme sistemi ile havucun depolama esnasında temel kalite parametrelerinin belirlenmesi",
+   "text": "Bu çalışma kapsamında, havucun iç kalite parametrelerini 15 MHz çalışma frekansında tahribatsız olarak ölçebilen paralel plakalı kapasitans ölçüm sistemi geliştirilmiş ve incelenmiştir. Geliştirilen bu sistem ile farklı depolama sürelerinde saklanan havuç örnekleri için 100 paralel elektriksel ölçüm ile kompleks empedans (Z*), sinyal zayıflaması (ΔA), faz açısı (ΔΦ), dielektrik sabiti (ε'), kayıp faktörü (ε''), kayıp tanjantı (tanδ), dağılma faktörü (DF), direnç (R), reaktans (Xc), gibi temel dielektrik parametrelerin yanı sıra çıkış kapasitansı (C), gerilim (V), akım (I) ve güç (P) değerleri ölçülmüştür. Elektriksel ölçümleri tamamlanan havucun suda çözünür katı madde miktarı (SÇKM), pH, titre edilebilir asitlik (TA), elektriksel iletkenlik (EC), meyve eti delme kuvveti (F) ve olgunluk indeksini (SÇKM/TA) analitik olarak belirlenmiş ve kalibrasyon modelleri geliştirilmiştir. Depolama sü",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7241740330",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Malzeme Kimyası",
+   "text": "Bölümümüzün tanıtımı yaparken pek çok aday öğrenci bana ‘hocam dersleriniz ne kadar Kimya ağırlıklı?’ diye endişeli bir şekilde sorarlardı. Bu gençlerin Matematik veya Fizik dersleriyle bir sorunları yoktu ama nedense Kimya dersinden korkuyorlardı. Onları anlayabiliyordum çünkü lisede bir Matematik branşı öğrencisi olarak benim de en sorunlu dersim Kimya idi. Neyse ki bu dersi bana çok sevdirecek hatta üniversitede Kimya Mühendisliği bölümünü seçmeme vesile olacak çok iyi bir Kimya öğretmenim olmuştu. İsmail Can hocamızın Kimya eğitimi biraz havuç sopa yöntemine benziyordu ama bende işe yaradı. Mühendislik adayı (Kimya Müh. istisna) öğrencilerin bu kadar çok Kimya dersinden çekinmesinin bir nedeni de sanırım bu dersin ezber gerektiğineinanmalarıdır.",
+   "outlet": "Akademisyen Kitabevi eBooks",
+   "date": "2021",
+   "url": "https://doi.org/10.37609/akya.556",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Afyonkarahisar'da Çiğ Sebzelerde Helmint Kontaminasyonunun Tespiti",
+   "text": "Bu çalışma, Ekim 2018-Eylül 2019 tarihleri arasında Afyonkarahisar'da yetiştirilen çiğ sebzelerin helmint yumurta kontaminasyonunu araştırmayı amaçlamaktadır. Sebzeler işlenmeden tarladan toplandığı haliyle semt pazarlarına satış için getirilmiştir. Marul, maydanoz, havuç, yeşil soğan, ıspanak, tere, roka, nane, dereotu ve semizotu olmak üzere toplam 508 adet sebze örneği rastgele seçilmiş ve uygun koşullarda laboratuvara getirilmiştir. Uygun yıkama prosedüründen sonra, ışık mikroskobunda helmint yumurtalarını incelemek için sedimentler incelenmiştir. Elde edilen sonuçlara göre, bir marul ve bir dereotu olmak üzere iki (%0.39) sebze örneğinde Taenia/Echinococcus yumurtaları bulunmuştur. Ayrıca, Toxocara spp. bir marul ve bir nane olmak üzere iki (%0.39) sebze örneğinde yumurta bulunmuştur. Ayrıca, bir adet (%0.2) roka örneğinde Toxascaris leonina yumurtaları bulunmuştur. Buna karşılık, d",
+   "outlet": "Kocatepe Veterinary Journal",
+   "date": "2022",
+   "url": "https://doi.org/10.30607/kvj.1158402",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "DERİ ÜZERİNE EKOLOJİK BASKI UYGULAMALARI VE SÜRTME HASLIK DEĞERLERİNİN BELİRLENMESİ",
+   "text": "Günümüzde gelişen teknolojiyle birlikte endüstriyelleşen giyim beraberinde atık problemlerini ve çevre kirliliğini getirmiştir. Gün geçtikçe büyüyen atık problemleri ve çevre kirliliği dolayısıyla giyim sektörü çevreye ve insan sağlığına zarar veren sektörlerden biri haline gelmiştir. Günümüzde farkındalık kazanan üretici ve tüketiciler ekolojik boyama ve baskı gibi daha doğal seçeneklere yönelmektedir. Ekolojik baskı ülkemizde de köklü bir geçmişe sahip olan ekolojik boyamanın modern bir yorumudur. Ekolojik baskı, bazı bitkilerin yaprak ve çiçek gibi bölümleri kullanılarak tamamen doğal liflerden elde edilmiş kumaşlara uygulanmaktadır. Deri, ekolojik baskı çalışmalarında kullanılan yeni bir malzemedir. Ayrıca deri sanayisinde gıda endüstrisi için atık olarak görülen deri, kimyasal maddeler yerine bitkisel malzemelerle tabaklandığı takdirde kullanım ömrü uzun, insan sağlığına ve çevreye ",
+   "outlet": "Avrasya Sosyal ve Ekonomi Araştırmaları Dergisi",
+   "date": "2023",
+   "url": "https://openalex.org/W4385441326",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Doğal Renklendirici Proses Sıvı Atıklarından Glukoz Şurubu Alternatifi Deiyonize Şeker Elde Edilmesi ve Model Gıdalarda Kullanım Olanaklarının Belirlenmesi",
+   "text": "Bu tez çalışmasında siyah havuç ve kırmızı pancar orijinli doğal renklendirici proses atıklarından farklı gıda teknolojisi alanında kullanılabilecek ve glikoz şurubu alternatifi geri kullanım ile elde edilebileceği düşünülmektedir. Bu amaçla farklı gıda alanlarını temsil etmek üzere şekerleme (jelly) ve süt ürünleri (dondurma) üzerinde glikoz şurubu ikame düzeyi ve sonuçlarının belirlenmesi amaçlanmıştır. Tez ön çalışmaları kapsamında belirlenen yöntemde, iki farklı atık türü (siyah havuç ve kırmızı pancar) iki farklı adsorberden, üç farklı besleme hızı ile geçirilmesine yönelik faktöriyel deneme planı uygulanarak sonrası proje somut hedeflerinde tanımlanmış özelliklerde alternatif şeker şurubu elde edilmesi amaçlı araştırma faaliyetleri yürütülecektir. Her bir akışkan atık için bu aşama sonucu belirlenecek olan yöntem uygulanarak elde edilecek örneklerin ikinci iş paketinde jelly şekerl",
+   "outlet": "Eskişehir Osmangazi University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7240671984",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Şalgam suyu üretiminde tanen ilavesinin ve depolama sıcaklığının fenol bileşikleri ve renk stabilitesi üzerine etkisi",
+   "text": "Bu çalışmada, depolama sırasında şalgam suyunda meydana gelen fenolik bileşen kayıplarının engellenerek renk stabilizasyonunun sağlanması amaçlanmıştır. Bu amaçla, çalışma kapsamında şalgam suyu üretiminde geleneksel yöntem kullanılmıştır. Üretim sırasında, II. Fermantasyon (havuç fermantasyonu) başlangıcında üç farklı konsantrasyonda (300 mg/L, 600 m/L, 900 mg/L) tanen ilave edilmiştir. Üretilen şalgam suları, altı ay boyunca iki farklı sıcaklıkta (4 °C ve 20 °C) depolanarak, depolama sıcaklığı ve süresinin renk kayıplarına etkisi incelenmiştir. Farklı miktarda tanen ilavesi ile üretilen şalgam sularında toplam asitlik değerleri laktik asit cinsinden 7,09-7,87 g/L arasında değişmiştir. Altı aylık depolama süresi sonunda ilave edilen tanen miktarı ile toplam monomerik antosiyanin miktarı arasında pozitif korelasyon belirlenmiş ve ilave edilen tanenler ile antosiyaninlerin kopigmentasyon ",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7241077774",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Avrupa Birliği'nin normatif gücünün Sırbistan'daki sınırlılıkları",
+   "text": "Avrupa Birliği (AB), Soğuk Savaş sonrası dönemde uluslararası sistemde yalnızca ekonomik bir aktör olarak değil, aynı zamanda temel değerler ve ilkeler üzerine inşa edilmiş bir \"normatif güç\" olarak konumlanmıştır. Ian Manners tarafından literatüre kazandırılan \"Normatif Güç Avrupa\" kavramı, Birliğin demokrasi, hukukun üstünlüğü ve insan hakları gibi normları dış politika araçları ve genişleme stratejileri aracılığıyla yayma kapasitesini ifade etmektedir. Bu yayılımın en temel uygulama aracı olan koşulluluk ilkesi, aday ülkelerin AB standartlarına uyumunu teşvik eden bir \"havuç ve sopa\" mekanizması olarak işlev görmektedir. Bununla birlikte, Batı Balkanlar'ın kendine özgü yapısal sorunları ve post-çatışma ortamı, AB'nin normatif etkisinin her vaka özelinde aynı düzeyde başarı göstermediğini ortaya koymaktadır. Bu bağlamda Sırbistan, AB'nin normatif gücü ve koşulluluk mekanizmasının sınan",
+   "outlet": "Kocaeli Üniversitesi - AVESİS",
+   "date": "2026",
+   "url": "https://openalex.org/W7239514302",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Production of food ingredients from industrial carrot juice waste using enzyme and ultrasound assisted extraction",
+   "text": "Küresel olarak, insan tüketimi için üretilen gıdaların yaklaşık üçte birinin kaybolması veya israf edilmesi en önemli gıda sistemi sorunlarından biridir. Nüfus ve tüketim sürekli artarken, gıda talebinin en azından bir sonraki 40 yıl boyunca artması beklenmektedir, bu da doğal kaynaklar olan toprak, su ve enerji üzerinde baskı oluşturmaktadır. Gıda israfının önlenmesi bir önceliktir, ancak bazen bu ekonomik veya teknolojik olarak mümkün olmamaktadır. Bu nedenle, gıda atıklarının yem ve enerji üretimi gibi çeşitli süreçler için kaynak olarak kullanılması için çaba gösterilmektedir. Tarım ve gıda sektörlerinden gelen atıklar besin maddeleri bakımından zengin olmasına rağmen, bunların bertarafı çevresel ve sağlık sorunlarına yol açabilmektedir. Araştırmacılar, bu sorunları en aza indirmek ve değerli biyoaktif bileşikleri çıkarmak için ultrasonik ve enzimatik destekli ekstraksiyon gibi çevre",
+   "outlet": "Istanbul Technical University Academic Open Archive (Istanbul Technical University)",
+   "date": "2024",
+   "url": "https://openalex.org/W7113577419",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Koşulluluk bağlamında düzensiz göçle mücadelede Avrupa Birliği geri kabul anlaşmaları ve Türkiye'ye yansımaları",
+   "text": "Düzensiz göç, AB'nin cazip bir hedef ülke olması sebebiyle her zaman gündeminde ve mücadele içinde olduğu bir sorundur. Bu sorun, AB ülkelerinin ulusal politikaları ile çözülemeyecek boyutlara geldiğinde Birlik düzeyinde ortak göç politikası oluşturmayı ve düzensiz göçmen potansiyeli yüksek kaynak ve transit ülkelerle bu politika ile uyumlu şekilde işbirliği yapmayı gerektirmiştir. AB, bu ülkeleri düzensiz göçle mücadelesine ortak etmek amacıyla koşulluluk ülkesini devreye sokmuştur. AB, koşulluluk politikası ile bu ülkelere ortak göç politikasının değerlerini ihraç ederek, bu ülkelerin, söz konusu değerler doğrultusunda ulusal politikalarında ve mevzuatlarında reformlar yapmalarını amaçlamıştır. AB, koşulluluk politikası bağlamında bu ülkelere, yaptıkları reformların başarılı olması halinde ödüller (havuç) sunmuş, başarısız olması halinde ise cezalar/yaptırımlar (sopa) uygulamıştır. AB'",
+   "outlet": "Dokuz Eylül University - AVESIS",
+   "date": "2018",
+   "url": "https://openalex.org/W7240451024",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Sürdürülebilir Mutfak Uygulamaları Çerçevesinde Sebze ve Meyve Kabuklarının Yeniden Değerlendirilmesi",
+   "text": "Gıda atıkları küresel ölçekte ciddi bir sorun teşkil ederken, bu atıkların yeniden değerlendirilmesi sürdürülebilir mutfak uygulamaları açısından önemli bir fırsat sunmaktadır. Bu araştırma kapsamında da çeşitli sebze ve meyve kabuklarının sürdürülebilir mutfak uygulamalarına katkı sağlayarak geri dönüştürülmesi amaçlanmaktadır. Çalışma kapsamında deneysel desenden yararlanılmıştır. Çeşitli sebze meyve (patates, soğan, sarımsak, domates, havuç, portakal, mandalina, limon ve muz) kabukları farklı sürelerde 70 °C sabit ısıyla kurutulmuş ve toz hâline getirilmiştir. Elde edilen tozlar soğuk çay, kek, ekmek ve makarna reçetelerinde test edilmiştir. Ürünlerin tat, aroma, doku ve genel beğeni düzeyleri 11 eğitimli panelist tarafından değerlendirilmiştir. Değerlendirmede Lezzet Profil Analizi ve Hedonik Skala testleri kullanılmıştır. Veriler SPSS 25.0 programı ile analiz edilmiş ve ölçümlerin g",
+   "outlet": "Journal of New Tourism Trends",
+   "date": "2025",
+   "url": "https://doi.org/10.58768/joinntt.1814338",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Doğal ve sentetik boyaların kullanıldığı boya duyarlı güneş pillerinin fabrikasyonu ve performanslarının incelenmesi",
+   "text": "Boya duyarlı güneş pilleri (DSSC), düşük maliyetli üretim süreçleri, esnek tasarım imkânları ve çevre dostu bileşenleri sayesinde üçüncü nesil fotovoltaik teknolojiler arasında öne çıkmaktadır. Bu çalışmada, kırmızı pancar ve mor havuç gibi bitkilerden elde edilen doğal boyalar ile Rhodamine B ve Alizarin Red S gibi sentetik boyaların kullanıldığı DSSC hücreleri hazırlanmış ve performansları potansiyodinamik yöntemle hem aydınlık hem de karanlık koşullarda incelenmiştir. Hücrelerin fotovoltaik tepkileri, akım-gerilim (I-V) karakterizasyonu ve elektrokimyasal empedans spektroskopisi (EIS) ile değerlendirilmiştir. Elde edilen sonuçlar, farklı boyaların elektriksel direnç özellikleri ve verimlilikleri üzerinde belirleyici rol oynadığını göstermiştir. Titanyum dioksit (TiO₂) morfolojisi bir tasarım değişkeni olarak ele alınmış ve hücre performansı üzerindeki etkisi, literatürde rapor edilen ",
+   "outlet": "Gazi University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7241784415",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Candidatus Liberibacter solanacearum y fitoplasmas, agentes etiológicos de la enfermedad amarilleos y enrojecimientos de la zanahoria",
+   "text": "‘Candidatus Liberibacter solanacearum’ es una bacteria parásita obligada de las plantas que hospeda y de sus insectos vectores. En zanahoria causa síntomas de amarilleos, enrojecimientos, brotaciones múltiples, emisión abundante de raicillas, y enanismo, ocasionando importantes pérdidas en las producciones. El vector que transmite la bacteria en zanahoria en Canarias es el psílido Bactericera trigonica. En el presente trabajo se estudió el efecto de diversos productos en el control de los amarilleos y enrojecimientos en zanahoria en campo en dos ensayos, reduciendo la transmisión de la enfermedad por eliminación del vector o debido a su efecto repelente. Los ensayos se realizaron en condiciones controladas en presencia del vector infectado con la bacteria ‘Ca. L. solanacearum’ en zonas próximas a cultivos de zanahorias afectadas por la enfermedad. En el primer ensayo se evaluaron: caolín",
+   "outlet": "RIULL (Universidad de La Laguna)",
+   "date": "2018",
+   "url": "https://openalex.org/W2907532095",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Análisis del Proceso de Producción y Descarte de Zanahorias en la Comunidad de Tomás Romero Pereira. Hacia Soluciones Sostenibles y Eficientes",
+   "text": "En Tomás Romero Pereira, el 91% de la producción nacional de zanahorias, alrededor de 11,612 toneladas anuales, enfrenta pérdidas significativas debido a estándares de mercado. El proyecto \"Mr. Carrot - Rescatando Sabores\", ganador del Desafío Moirū 2022-2023, impulsó esta investigación para abordar el desperdicio de zanahorias, proponiendo soluciones sostenibles. En este estudio se describió y cuantificó pérdidas, identificó causas y propuso soluciones. Es una investigación del tipo acción participativa que incluyó observación de campo, entrevistas y encuestas a actores clave, revisión documental y un taller para la validación de los resultados y propuestas generadas. La muestra fue estratificada de 40 personas. Como resultado se identificó una pérdida del 15% en cosecha y un 25% adicional en el lavado y clasificación postcosecha, dividido en \"De Segunda\" (20%) y \"De Tercera\" (5%). Esto",
+   "outlet": "Ciencia Latina Revista Científica Multidisciplinar",
+   "date": "2024",
+   "url": "https://doi.org/10.37811/cl_rcm.v8i1.9577",
+   "countries": [
+    "ES",
+    "PY"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "COMPARACIÓN ENTRE LA PROPUESTA GENERADAS POR EL MODELO DE SIMULACION DE RIEGO OPTIMIZADO CON UN RIEGO CONSTANTE EN CULTIVO DE ZANAHORIA EN BRASIL",
+   "text": "1) Introducción. Actualmente, el uso eficiente y racional de los recursos hídricos es una prioridad del sector agrario. Los modelos de simulación de cultivos están siendo utilizados como herramientas de ayuda a la gestión de los recursos disponibles, mejorando la productividad con el consiguiente ahorro de costes. Para el cultivo de la zanahoria, son pocos los trabajos que han estudiado el efecto del riego deficitario sobre su rendimiento y la calidad de las cosechas. La metodología ORDI (optimized regulated deficit irrigation), integrada en el modelo MOPECO, optimiza la distribución del agua disponible para riego a lo largo del ciclo de un cultivo bajo condiciones de déficit. Esta metodología maximiza el rendimiento para un cierto nivel de déficit objetivo para todo el ciclo del cultivo (expresado como relación ETa/ETm global objetivo). Los datos de entrada al modelo son: el rendimiento",
+   "outlet": "Congreso Nacional de Riegos",
+   "date": "2015",
+   "url": "https://doi.org/10.4995/cnriegos.2015.1433",
+   "countries": [
+    "BR",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Improvement of the carrot (Daucus carota L.) drying process through vacuum impregnation",
+   "text": "[SPA] Este estudio tuvo como objetivo analizar el efecto de la impregnación al vacío sobre la calidad, las propiedades sensoriales y el coste estimado del secado de zanahorias (Daucus carota L.). Para ello, zanahorias frescas fueron lavadas, peladas y cortadas en rodajas de tamaño uniforme. Una parte de las muestras se mantuvo sin tratamiento como control, mientras que otras fueron sometidas a dos tratamientos de impregnación al vacío utilizando una solución natural a base de zumo de zanahoria y manzana. Posteriormente, las muestras fueron secadas mediante liofilización, secado convectivo con aire caliente y secado microondas-convectivo. La calidad de los productos obtenidos se evaluó mediante el análisis de materia seca, actividad de agua, color, contracción, capacidad de rehidratación, propiedades mecánicas, contenido de carotenoides y características sensoriales. Además, se realizó un",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2026",
+   "url": "https://openalex.org/W7208797511",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Buenas prácticas agrícolas para el control de la erosión hídrica del suelo en los cultivos anuales de las montañas de Guatemala y Nicaragua",
+   "text": "Los cultivos anuales (maíz, frijol, arveja, brócoli, papa y zanahoria) son muy importantes para la economía de los pequeños productores en las zonas montañosas de Guatemala y Nicaragua. La sostenibilidad de estos cultivos se encuentra en una situación muy precaria, debido a la degradación del suelo por erosión hídrica. Esta situación hace necesario reconducir los sistemas agrícolas actuales hacia modelos sostenibles. Los objetivos de este trabajo han sido: (1) analizar las pérdidas de suelos en los citados cultivos en Guatemala y Nicaragua, y (2) establecer las malas y buenas prácticas agrícolas para un adecuado control de la erosión. Los resultados obtenidos mostraron que las medidas de control de la erosión que se requieren para revertir la situación son: (1) uso preferente de técnicas de no laboreo y (2) mantener una cobertura vegetal mínima para proteger el suelo de la erosión, lo qu",
+   "outlet": "Ikara Revista de Geografías iberoamericanas",
+   "date": "2023",
+   "url": "https://doi.org/10.18239/ikara.3319",
+   "countries": [
+    "CR",
+    "ES",
+    "GT"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "El control de la erosión hidríca para una agricultura sostenible en cultivos anuales de centroamérica",
+   "text": "Los cultivos anuales son muy importantes en la economía de los pequeños productores de Centroamérica porque, unos, son los alimentos básicos de su dieta (maíz y frijol) y, otros, constituyen una fuente de rentas, dado que se cultivan principalmente por su vocación comercial (arveja, brócoli, papa y zanahoria). La sostenibilidad de estos cultivos en las zonas montañosas de la región se encuentra en una situación muy precaria, debido a la intensa erosión hídrica que está afectando a los suelos, con la consiguiente pérdida de productividad. Esta situación hace necesario reconducir los sistemas agrícolas actuales hacia modelos sostenibles. Los objetivos de este trabajo han sido: (1) analizar la pérdida de suelos en los cultivos anuales de las montañas de Guatemala y Nicaragua, y (2) establecer las medidas adecuadas de control de la erosión. Los resultados obtenidos mostraron que la mayor par",
+   "outlet": "",
+   "date": "2023",
+   "url": "https://doi.org/10.21138/al/2023.18",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estudi de la fermentació i diversos pretractaments termofísics per a millorar les propietats antioxidants de productes en pols obtinguts a partir de residus de carlota de iv gama",
+   "text": "[ES] La obtención de ingredientes vegetales en polvo a partir de residuos de la industria alimentaria ha suscitado un interés creciente en los últimos años. Los procesos de conversión de estos residuos en productos en polvo permiten la valorización integral de sus componentes, posibilitando su reintroducción en la cadena alimentaria como ingredientes funcionales. De este modo, se obtienen productos estables, versátiles y ricos en nutrientes, al tiempo que se da valor a un producto de desecho que supone un problema medioambiental y de gestión para la industria. Además de favorecer la circularidad de los sistemas alimentarios, este enfoque contribuye al desarrollo de dietas más nutritivas y sostenibles. El proceso de obtención de productos en polvo se basa en tres operaciones unitarias sencillas tales como la desestructuración o triturado, la deshidratación y la molienda final hasta obtene",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2024",
+   "url": "https://openalex.org/W7149231948",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "De la raíz a las puntas (con un insecto en medio): la poesía erótica de Diego Hurtado de Mendoza «reloaded»",
+   "text": "La exclusión de las obras burlescas en la editio princeps de la poesía de Diego Hurtado de Mendoza obedece a un calculado gesto para rescatar la imagen «grave» de un antepasado ilustre del conde de Tendilla. Los preliminares de esta edición apuntan en la misma dirección. El editor del volumen, frey Juan Díaz Hidalgo, solo cita tres de esas obras («la azanahoria, cana, pulga y otras cosas burlescas»), lo que obliga a fijar un corpus conservado en los manuscritos. Los tres poemas son inequívocamente de Mendoza, como lo prueba el prólogo del primer editor y la coherencia sistemática de la transmisión manuscrita (a pesar de sus problemas). La pulga, en la fuente que la atribuye a Cetina, incluye amplificaciones que destruyen la credibilidad de esta autoría. La zanahoria, en la tradición bernesca, no sigue ninguno de los dos capitoli de Franzesi. La cana, por último, se transmite en dos versi",
+   "outlet": "Studia Aurea",
+   "date": "2015",
+   "url": "https://doi.org/10.5565/rev/studiaaurea.164",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Analytical approaches for the screening of antimicrobials and their by-products in agri-food systems",
+   "text": "La presente tesis se basa en el desarrollo de metodologías analíticas para la determinación de antimicrobianos (AMs) y sus productos de transformación en el sistema agroalimentario. En este contexto, se han optimizado y validado métodos analíticos para el análisis simultáneo de 6 familias de antibióticos, 1 derivado de Penicillium stoloniferum y 2 grupos de antifúngicos en aguas (influente y efluente de plantas de tratamientos de aguas, agua de estuario y agua de mar), estiércol, suelo, vegetales (lechuga, tomate, zanahoria y cebolla) y lombrices de tierra. Dichos métodos han sido posteriormente aplicados para estudiar la magnitud del problema de la contaminación por AMs en la Comunidad Autónoma Vasca. Por otro lado, también se han realizado estudios controlados de degradación de AMs en suelos para esclarecer la formación de nuevos derivados de AMs, así como experimentos de exposición a ",
+   "outlet": "Communities in ADDI (University of the Basque Country)",
+   "date": "2025",
+   "url": "https://openalex.org/W7125359648",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Hongos fitopatógenos asociados a la enfermedad de marchitez vascular y muerte regresiva en plantaciones de Tectona grandis L.f. (teca) en el Trópico Húmedo Ecuatoriano",
+   "text": "Plantaciones de teca (Tectona grandis L. f.) en Ecuador están siendo afectadas por una compleja enfermedad de marchites vascular y muerte regresiva, con características epidémicas, sin que hasta el momento se conozca el o los agentes causales. Se planteó describir la sintomatología de la enfermedad e identificar los hongos fitopatógenos asociados a árboles enfermos en el Trópico Húmedo Ecuatoriano. Se seleccionaron tres plantaciones de 2, 5 y 7 años de edad, en cada una se delimitó tres parcelas de 500 m2. Se realizó la descripción sintomatológica, evaluó la incidencia y severidad de la enfermedad empleando una escala de cinco categorías. Por parcela se diseccionaron tres árboles, cuyos tejidos se llevaron al laboratorio, donde se emplearon tres estrategias metodológicas (cámara húmeda, sanduches de zanahoria, y medio de cultivo papa-dextrosa-agar; PDA) para estimular la expresión de los",
+   "outlet": "Boletín micológico",
+   "date": "2019",
+   "url": "https://doi.org/10.22370/bolmicol.2018.33.2.1410",
+   "countries": [
+    "EC",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Impacte de la tècnica de deshidratació sobre les propietats antioxidants i antimicrobianes d'ingredients en pols obtinguts a partir de residus d'industrialització d'hortalisses",
+   "text": "[ES] El desperdicio de alimentos constituye un desafío global con importantes repercusiones económicas, sociales y ambientales. De acuerdo con estimaciones de la FAO, aproximadamente un tercio de los alimentos producidos para consumo humano se pierde o se desperdicia, lo que representa en torno a 1300 millones de toneladas al año. En este escenario, el sector hortofrutícola representa un papel importante, ya que es uno de los que más perdidas genera, llegando en determinadas regiones a desperdiciar hasta más de la mitad de la producción inicial. Como respuesta, diferentes organismos y la propia sociedad, cada vez más concienciada con el cuidado del medioambiente, han impulsado estrategias de gestión y valorización de los residuos alimentarios. Dentro de este contexto, los residuos hortícolas se consideran una fuente rica en compuestos bioactivos, entre los que se encuentran los polifenol",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2025",
+   "url": "https://openalex.org/W7164091154",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Soil losses due to carrot harvesting in south central Turkey",
+   "text": "",
+   "outlet": "CATENA",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.catena.2016.01.012",
+   "countries": [
+    "TR",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of dehydrofreezing conditions on carrot β-carotene and kinetics of β -carotene change in dehydrofrozen carrots during storage",
+   "text": "Dehydrofreezing is a food freezing method in which the foods are partially dehydrated before freezing. In this study, carrots were frozen with convective (-30, -35, -40oC and 2 m/s airflow) and cryogenic methods after dehydrating them by different methods (osmotic dehydration, convective and vacuum drying). The effects of dehydration method, freezing conditions and storage time on β-carotene amounts of dehydrofrozen carrots and the changes in β-carotene content of dehydrofrozen carrots during storage for six months at -20oC were investigated. The findings obtained in this study showed that the reaction representing the carotene change in the storage process took place in accordance with the first-degree kinetic model. The reaction rate constants (k) were affected by freezing conditions, and the k value decreased as the freezing temperature decreased. The β-carotene losses were less in th",
+   "outlet": "Food Science and Technology",
+   "date": "2022",
+   "url": "https://doi.org/10.1590/fst.70220",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Freeze- Drying of Carrot Slices in Diverse Thicknesses",
+   "text": "In this paper we dried carrots by the method of freeze-drying. The carrots had cut in slices; then divided in halves. The mass looses of samples sized. The mass losses measured and recorded during the process. The sections were in 5 mm and 7 mm. Slices were dried with SCANVAC COOLSAFE. Weights of the carrot slices differed also in each unit with the same weight and shape varied. Our team did the drying procedures every two hours, also the experiment applied by different temperatures. While evaluating the amount of carrot slices as samples for freeze-dried observed that, dried samples amount were 5 times less than the amount of carrots before drying. The procedure applied with 10 different mathematical models using the MATLAB program. The error analysis of the models at the result v made by using the estimated standard error (RMSE), chi-square (X2) and regression coefficients (R2). Accord",
+   "outlet": "International Journal of Energy Studies",
+   "date": "2021",
+   "url": "https://openalex.org/W3188287479",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Soil losses due to leek and groundnut root crop harvesting: An unstudied regional problem in Turkey",
+   "text": "Soil loss from root crops is an increasingly significant problem studied for some species, such as potatoes, sugar beets, carrots, celery, and onions. It reduces soil fertility and, subsequently, soil productivity. For leek (Allium porrum) and groundnut (Arachis hypogaea), however, there is little information to date. More research on this topic could help farmers reduce the process of soil degradation. In some countries, such as Turkey, the production of these crops is perennial to supporting rural communities and ensuring food security. Therefore, it is important to quantify soil losses from leek and groundnut crops in Turkey. This study investigated the factors affecting soil losses and the cost of nutrients lost with the transported soil by analyzing randomly selected plants from 45 harvested leek and groundnut plots. Our results showed that soil losses reached 3.99 Mg ha−1 per harve",
+   "outlet": "Land Degradation and Development",
+   "date": "2022",
+   "url": "https://doi.org/10.1002/ldr.4262",
+   "countries": [
+    "ES",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Effects of Microwave Blanching Conditions on Carrot Slices: Optimization and Comparison",
+   "text": "The objectives of this study are (1) to determine conventional blanching (CB) conditions providing 100% peroxidase (POD) inactivation and adapt these inactivation conditions to microwave blanching (MB) for inactivating pectin methylesterase (PME); (2) to optimize the MB conditions by response surface methodology to ensure almost 100% PME; and (3) to compare the properties of samples at the optimum points with those of conventional blanched and unblanched carrot samples. CB conditions were found to be 300 s with 150 mL of blanching water at 94C. MB conditions of samples have been optimized by using independent variables: microwave power (360–900 W), blanching time (10–300 s) and blanching water volume (0–150 mL). Three optimum points were determined: (1) 900 W − 170 s − 75 mL water; (2) 630 W − 190 s − 75 mL water; and (3) 360 W − 300 s − 75 mL water for MB. PME inactivation ratio was det",
+   "outlet": "Journal of Food Processing and Preservation",
+   "date": "2015",
+   "url": "https://doi.org/10.1111/jfpp.12463",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Biorefinery of discarded carrot juice to produce carotenoids and fermentation products",
+   "text": "Discarded carrots are a major food waste that is produced from cultivation to sale. This waste has high humidity, which generates not only economic but also environmental problems, requiring a specific biorefinery for its valorization. The pulp and the juice were separated and received a different treatment. The juice was subjected to a process of separation and purification using several diafiltration cycles (30 kDa) giving rise to a fraction rich in carotenoids (4996.4 μg/g) and a fraction rich in sugars (84.83 ± 3.26 g/L) and nutrients. The carotenoids have potential applications in the food and pharmaceutical industry; therefore, they were formulated through encapsulation with gum Arabic using spray drying and freeze drying. Encapsulation using spray drying was effective as it improved stability in water and reduced degradation by 51.9% compared to unencapsulated carotenoids. The sug",
+   "outlet": "Journal of Cleaner Production",
+   "date": "2021",
+   "url": "https://doi.org/10.1016/j.jclepro.2021.129139",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Seasonal Abundance of Psyllid Species on Carrots and Potato Crops in Spain",
+   "text": "Psyllids (Hemiptera: Psylloidea) can transmit the phloem restricted bacterium 'Candidatus Liberibacter solanacearum' (Lso). In Europe, Lso causes severe losses to carrot and represents a threat to the potato industry. A rising concern is Lso transmission from carrot to potato and within potato, and this has driven the need for monitoring populations of psyllid species which could serve as vectors on both crops. This would provide a fundamental understanding of the epidemiology of Lso. Different sampling methods were used to survey populations of psyllid species in commercial carrot and potato fields in central and eastern mainland Spain from 2015 to 2017. Two psyllid species, Bactericera trigonica and Bactericera nigricornis were found on carrot and potato crops. In carrot fields the most abundant species was B. trigonica (occurring from crop emergence to harvest); whereas in potato crop",
+   "outlet": "Insects",
+   "date": "2019",
+   "url": "https://doi.org/10.3390/insects10090287",
+   "countries": [
+    "CO",
+    "ES",
+    "GB"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Influence of Edible Coating and Process Conditions on The Osmotic Dehydration of Carrot",
+   "text": "Osmotic dehydration is a pre-treatment used for partial removal of water from food materials and inhibits the loss of sensory and nutritional attributes of dried food. The main drawback of osmotic dehydration is the solutes uptake of food material from the hypertonic solution. Optimization of process parameters is critical to achieve desired levels of dehydration and solid uptake. To minimize the solid gain, food materials are coated with edible films prior to drying. In this study, the effects of solution temperature (25°C, 35°C and 45°C), sugar solution concentration (40%, 50% and 60%) and edible film coatings on solid gain (SG) and water loss (WL) of osmotically dehydrated carrot slices were investigated. Solid gain and water loss rates after osmotic dehydration were determined and dehydration efficiency index values were calculated. It is observed that WL and SG values increase with ",
+   "outlet": "Celal Bayar Üniversitesi Fen Bilimleri Dergisi",
+   "date": "2023",
+   "url": "https://doi.org/10.18466/cbayarfbe.1257257",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Investigation of drought induced biochemical and gene expression changes in carrot cultivars",
+   "text": "Background: Carrot is the most important vegetable in Apiaceae family, and it is consumed globally due to its high nutritional quality. Drought stress is major environmental constraint for vegetables especially carrot. Limited data is available regarding the mechanisms conferring drought tolerance in carrot. Methods and Results: Eight commercial carrot cultivars were used in this study and subjected to drought stress under semi-controlled greenhouse conditions. Biochemical, antioxidant enzymatic activity and changes in transcript level of drought related genes was estimated in comparison to their control plants. Gene expression analysis was done by using qRT-PCR. Results revealed that cultivars Coral Orange, Tendersweet and Solar Yellow were resilient to drought stress, which was supported by their higher transcript levels of catalase gene (CAT), superoxide dismutase genes (Cu/ZN-SOD, Cu",
+   "outlet": "Molecular Biology Reports",
+   "date": "2022",
+   "url": "https://doi.org/10.1007/s11033-022-08050-4",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Performance analysis of heat pump and infrared–heat pump drying of grated carrot using energy-exergy methodology",
+   "text": "",
+   "outlet": "Energy Conversion and Management",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.enconman.2016.11.027",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Determining the Carrot Volume via Radius and Length Using ANN",
+   "text": "In this study a total of 464 carrots were taken from Kaşınhanı, where the most carrots are produces in Turkey. The length and radiuses with an interval of 5 cm and volume were measured and recorded. Three different Artificial Neural Network models: BP, LM and PUNN were designed for predicting the carrot volume. To assess the success of the system, statistical measures such as Root Mean Squared Error, Mean Absolute Error and R2 were used. The results were showed that all three methods are successful in this problem, while LM and PUNN seems bit.",
+   "outlet": "International Journal of Intelligent Systems and Applications in Engineering",
+   "date": "2018",
+   "url": "https://doi.org/10.18201/ijisae.2018642081",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Comparative Characterization of Eastern Carrot Accessions for Some Main Agricultural Traits",
+   "text": "Background: Unevaluated open-pollinated germplasm represents a promising source of variability to face the problems of worldwide food production under a changing environment. In carrots, this is particularly true for black carrot accessions, which are the most relevant among Eastern carrot germplasm due to their high anthocyanin content and, concomitantly, antioxidant capacity. Methods: In the present work, a comparative characterization was conducted for the first time on 11 Eastern carrot landraces and Night Bird ‘F1’ as the reference cultivar, grown under glasshouse conditions at temperatures up to 33 °C. Results: Some landraces showed their potential for ulterior evaluation in terms of plant and taproot size, plant compactness, specific leaf area and leaf area ratio, among other traits. The highest anthocyanin and flavonoid contents were found in the reference cultivar, whereas remar",
+   "outlet": "Agronomy",
+   "date": "2021",
+   "url": "https://doi.org/10.3390/agronomy11122460",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of the Potency of Aqueous 1-Methylcyclopropene (1-MCP) Application in Carrots",
+   "text": "The study aimed to evaluate the efficacy of aqueous 1-methylcyclopropene (1-MCP) on postharvest quality of carrots and to compare with/to gaseous 1-MCP and modified atmosphere packaging (MAP) treatments. Carrots initially washed with tap water were distributed into 4 batches the first of which was subject to aqueous 1-MCP application, the second to the gaseous 1-MCP application, the third to MAP and the fourth left non-treated as a control. Carrots were placed in clamshell polyethene terephthalate (PET) boxes except MAP-treated ones and stored 23 ± 1°C for 10 days. During the 10-day period, carrots were evaluated by tracking weight loss, firmness, color, headspace gas composition, total soluble solids, pH, titratable acidity, carotenoid content and decays. The results showed that gaseous 1-MCP application may have the potential for delaying postharvest quality losses by restricting decay",
+   "outlet": "Asian Research Journal of Agriculture",
+   "date": "2018",
+   "url": "https://doi.org/10.9734/arja/2018/42595",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Ultrasonic pretreatment of carrot slices: Effects of sonication source on drying kinetics and product quality",
+   "text": "In this study effects of ultrasonic pretreatment with different sonication sources on drying behavior of carrot slices were evaluated. Fresh carrot slices were pretreated with ultrasonic probe at 65, 75 and 85 W or ultrasonic bath at 10, 20 and 30°C for 3, 5 and 10 min before air drying. Water gain % and solid loss % of pretreated samples were calculated and color values, β-carotene content and rehydration ratios of dried samples were determined. Drying behavior of the pretreated samples was evaluated and the drying data were fitted to thin layer drying models. Constant drying rate period was not observed for the carrot slices; however two definite falling-rate periods having different slopes were obtained. Drying time was significantly reduced (up to 20%) depending on the type of pretreatment. The redness value, total color difference and Chroma values of pretreated and control samples ",
+   "outlet": "Anais da Academia Brasileira de Ciências",
+   "date": "2019",
+   "url": "https://doi.org/10.1590/0001-3765201920180447",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "labour",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "media"
+   ],
+   "sources": [
+    "S7",
+    "S9",
+    "S10",
+    "S13",
+    "S14",
+    "S17",
+    "S18"
+   ],
+   "tr": {
+    "title": "Şalgam fabrikalarında havuç doğrama makinelerindeki hayati iş güvenliği riski",
+    "statement": "Adana'da şalgam suyu üretimi yapan bir fabrikada havuç doğrama makinesine düşen 22 yaşındaki genç bir işçi hayatını kaybetmiştir. Tesislerdeki havuç işleme makinelerinde yetersiz koruma bulunması ölümcül iş kazalarına yol açmaktadır.",
+    "existing": "Endüstriyel havuç doğrama makineleri kullanılmaktadır.",
+    "shortcoming": "Makinelerde düşmeyi ve fiziksel teması engelleyici mekanik koruyucu bariyer veya acil durdurma sistemlerinin eksikliği veya yetersizliği ölümcül risk oluşturmaktadır.",
+    "doubt": "",
+    "impact": "22 yaşındaki bir işçinin hayatını kaybetmesiyle sonuçlanan ölümlü iş kazası."
+   },
+   "en": {
+    "title": "Fatal safety hazards in carrot processing machinery at turnip juice plants",
+    "statement": "In Adana, a 22-year-old worker lost his life after falling into a carrot chopping machine at a turnip juice manufacturing plant. Inadequate protective guards on industrial carrot processing equipment result in fatal workplace accidents.",
+    "existing": "Industrial carrot chopping and slicing machines are utilized in processing facilities.",
+    "shortcoming": "Lack or insufficiency of physical safety barriers and emergency shut-off mechanisms to prevent workers from falling into processing blades.",
+    "doubt": "",
+    "impact": "Fatal workplace accident resulting in the death of a 22-year-old worker."
+   },
+   "strength": "medium",
+   "id": "c11-P1"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S36",
+    "S38",
+    "S39",
+    "S42"
+   ],
+   "tr": {
+    "title": "İspanya'da kış fırtınaları ve aşırı yağışların havuç tarlalarında yol açtığı kayıplar",
+    "statement": "İspanya'da (Campo de Gibraltar ve Costa Noroeste dâhil) etkili olan şiddetli kış fırtınaları ('borrascas') ve aşırı yağışlar, havuç ekili alanları en çok zarar gören ürün grubu arasına sokmuş, üretim sezonunu felaketin eşiğine getirerek çiftçilerin acil yardım talep etmesine yol açmıştır.",
+    "existing": "Üreticilerin kamusal destek ve acil afet yardımı talepleri.",
+    "shortcoming": "Şiddetli fırtına ve su baskınlarına karşı tarla düzeyinde anlık koruma ve drenaj altyapısının yetersizliği ürünlerin çürümesine yol açmaktadır.",
+    "doubt": "",
+    "impact": "İspanya genelinde kış fırtınaları nedeniyle havuç ekili alanlarda meydana gelen ağır ürün ve gelir kayıpları."
+   },
+   "en": {
+    "title": "Severe carrot crop damage caused by extreme winter storms and heavy rainfall in Spain",
+    "statement": "Extreme winter storms ('borrascas') and heavy rainfall across Spain (including Campo de Gibraltar and Costa Noroeste) have severely damaged agricultural fields, making carrots one of the most impacted crops and bringing regional harvest campaigns to the brink of disaster.",
+    "existing": "Farmers requesting emergency government relief funds and official financial aid.",
+    "shortcoming": "Lack of adequate field-level drainage infrastructure or emergency protective measures to prevent waterlogging during extreme storm events.",
+    "doubt": "",
+    "impact": "Significant production and revenue losses in carrot-growing regions across Spain due to winter storm damage."
+   },
+   "strength": "medium",
+   "id": "c11-P2"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S6",
+    "S12",
+    "S27"
+   ],
+   "tr": {
+    "title": "Havuçta tarladan pazara aşırı fiyat farkı ve üretici gelir baskısı",
+    "statement": "Havuçta tarladan son tüketiciye kadar olan fiyat farkı 5 kata kadar ulaşmıştır. Tarlada 8 liradan satılan havuç pazarda 45 liraya kadar yükselmekte, tarladan markete giderken fiyat 38 lira artmaktadır. Beypazarı gibi üretim merkezlerinde üreticiler 25 TL'lik satış fiyatına rağmen emeğinin karşılığını alamamaktadır.",
+    "existing": "Tüccar ve aracı odaklı geleneksel tedarik zinciri satışı.",
+    "shortcoming": "Dağıtım zincirindeki aracı marjları tarladan pazara fiyatı 38 TL artırırken, üretici yüksek üretim maliyetleri karşısında düşük gelir elde etmektedir.",
+    "doubt": "",
+    "impact": "Tarlada 8 TL olan fiyatın pazarda 45 TL'ye yükselmesi (5 kat fiyat farkı) ve tarladan markete 38 TL artış."
+   },
+   "en": {
+    "title": "Extreme field-to-market price disparity and squeezed farmer returns",
+    "statement": "The price gap between field and retail market for carrots has expanded up to 5-fold. While carrots sold for 8 TL/kg at the farmgate reach 45 TL/kg in markets, the price increases by 38 TL from farm to market shelf. Producers in key hubs like Beypazarı report being unable to receive fair returns despite a 25 TL sales price.",
+    "existing": "Conventional supply chain sales relying on local traders and intermediaries.",
+    "shortcoming": "High margins across intermediate distribution channels add 38 TL/kg between farm and shelf, leaving growers with disproportionately low net income.",
+    "doubt": "",
+    "impact": "A 5-fold price disparity (8 TL/kg at farmgate vs 45 TL/kg at retail market) and a 38 TL/kg price markup along the supply chain."
+   },
+   "strength": "medium",
+   "id": "c11-P3"
+  },
+  {
+   "category": "soil",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S53",
+    "S77",
+    "S80"
+   ],
+   "tr": {
+    "title": "Havuç hasadı sırasında gerçekleşen toprak erozyonu ve besin maddesi kaybı",
+    "statement": "Havuç gibi kök sebzelerin mekanik sökümü ve tarladan kaldırılması sırasında bitki köklerine yapışan verimli üst toprak tarladan uzaklaşmakta, bu durum toprak verimliliğinin düşmesine ve uzun vadeli toprak degredasyonuna yol açmaktadır.",
+    "existing": "Geleneksel mekanik söküm makineleri ve elle hasat yöntemleri.",
+    "shortcoming": "Hasat makinelerinin köke yapışan toprağı eleyip tarlada bırakacak gelişmiş eleme ve temizleme mekanizmalarına sahip olmaması nedeniyle hektar başına tonlarca verimli toprak kaybolmaktadır.",
+    "doubt": "",
+    "impact": "Hasat başına hektar düzeyinde tonlarca verimli üst toprağın ve toprak besin maddelerinin kaybedilmesi."
+   },
+   "en": {
+    "title": "Soil erosion and nutrient removal during root harvesting of carrots",
+    "statement": "During the harvest of root crops such as carrots, significant quantities of fertile topsoil adhere to the extracted taproots and are permanently removed from the field, leading to loss of soil fertility and long-term land degradation.",
+    "existing": "Standard mechanical lifters and manual harvesting operations.",
+    "shortcoming": "Current harvesting equipment lacks efficient soil-separation and cleaning mechanisms to detach and retain soil in the field, causing substantial soil loss per hectare.",
+    "doubt": "",
+    "impact": "Multi-ton losses of topsoil and essential soil nutrients per hectare during each harvest cycle."
+   },
+   "strength": "medium",
+   "id": "c11-P4"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "global"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S67",
+    "S76",
+    "S82"
+   ],
+   "tr": {
+    "title": "Ticari pazar standartları nedeniyle tarlada ve yıkama-boylama aşamasında yüksek havuç israfı",
+    "statement": "Havuç üretiminde ticari pazarın görsellik ve boyut standartları nedeniyle tarlada %15, hasat sonrası yıkama ve sınıflandırma aşamasında ise %25 oranında (ikinci ve üçüncü sınıf olarak ayrılan) ürün firesi ve atık oluşmaktadır. Yüksek nem içeren bu atıklar hem ekonomik kayba hem de çevre sorunlarına yol açmaktadır.",
+    "existing": "Atık sularından ve posasından biyorefinelatif ekstraksiyon, kurutma veya toz renklendirici elde etme çalışmaları.",
+    "shortcoming": "İşleme ve valorizasyon proseslerinin yüksek maliyetli olması ve standart dışı ancak yenilebilir ürünlerin doğrudan taze gıda zincirinde değerlendirilememesi.",
+    "doubt": "",
+    "impact": "Hasatta %15, yıkama ve sınıflandırma aşamasında %25 olmak üzere üretimin önemli bir kısmının ıskartaya çıkması."
+   },
+   "en": {
+    "title": "High post-harvest discards driven by rigid market appearance standards",
+    "statement": "Strict commercial market standards based on shape and cosmetic appearance lead to a 15% crop loss during harvest and an additional 25% discard rate during post-harvest washing and grading ('second' and 'third' quality classes). This high-moisture waste generates major economic loss and disposal challenges.",
+    "existing": "Research into biorefinery valorization, extraction of bioactive compounds, or converting waste into functional food powders.",
+    "shortcoming": "High processing costs and technological barriers prevent out-of-spec but wholesome carrots from entering the fresh food market.",
+    "doubt": "",
+    "impact": "A combined 15% field loss and 25% post-harvest processing discard rate due to appearance grading."
+   },
+   "strength": "medium",
+   "id": "c11-P5"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S66",
+    "S83"
+   ],
+   "tr": {
+    "title": "İspanya'da Bactericera trigonica vektörüyle yayılan Candidatus Liberibacter solanacearum (Lso) hastalığı",
+    "statement": "İspanya'da havuç tarlalarında çıkıştan hasada kadar baskın olarak bulunan Bactericera trigonica psillid türü, 'Candidatus Liberibacter solanacearum' (Lso) bakterisini taşıyarak havuçta sararma, kızarma, çoklu filizlenme, aşırı kılcal kök oluşumu ve cüceleşmeye yol açarak ağır rekolte kayıplarına neden olmaktadır.",
+    "existing": "Vektörü engellemeye yönelik kaolin uygulaması ve kovucu etkiye sahip ruhsatlı kimyasal mücadele ürünleri.",
+    "shortcoming": "Vektör popülasyonunun sezon boyunca tarlada varlığını sürdürmesi ve patates gibi komşu ürün alanlarına da Lso taşıma riski oluşturması.",
+    "doubt": "",
+    "impact": "İspanya havuç üretiminde önemli verim kayıpları ve çevredeki patates ekim alanları için yüksek bulaşma riski."
+   },
+   "en": {
+    "title": "*Candidatus Liberibacter solanacearum* (Lso) vectoring by psyllids causing carrot yellowing and stunting in Spain",
+    "statement": "In Spain, the psyllid *Bactericera trigonica* acts as the primary vector transmitting *Candidatus Liberibacter solanacearum* (Lso) to carrots, inducing leaf yellowing, reddening, multiple sprouting, profuse secondary root formation, and severe stunting.",
+    "existing": "Kaolin applications and repellent chemical crop protection products to control psyllid vectors.",
+    "shortcoming": "Continuous presence of vector populations from crop emergence to harvest and cross-transmission risk to adjacent potato fields.",
+    "doubt": "",
+    "impact": "Severe yield losses in Spanish carrot production and persistent epidemiological threat to neighboring solanaceous crops."
+   },
+   "strength": "medium",
+   "id": "c11-P6"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S46"
+   ],
+   "tr": {
+    "title": "Amik Ovası havuç ekim alanlarında kök çürüklüğü ve yaprak lekesine yol açan fungal ve bakteriyel etmenler",
+    "statement": "Hatay Amik Ovası'ndaki havuç tarlalarında yürütülen çalışmalarda, köklerde enine kahverengi kuru çöküntüler ile yaprak ve gövdelerde kahverengi-siyah lekelere neden olan Alternaria dauci, A. alternata, Rhizoctonia solani, R. carotae, Botrytis cinerea, Sclerotinia sclerotiorum ve Geotrichum candidum patojenleri tespit edilmiştir.",
+    "existing": "Gözlemsel tarla sürveyleri ve standart kültürel işlemler.",
+    "shortcoming": "Farklı fenolojik dönemlerde birden fazla fungal ve bakteriyel etmenin eş zamanlı enfeksiyon oluşturması bütüncül mücadeleyi zorlaştırmaktadır.",
+    "doubt": "",
+    "impact": "Amik Ovası'ndaki havuç ekim alanlarında ürün kalitesi ve rekoltesinde kayıplar."
+   },
+   "en": {
+    "title": "Fungal and bacterial pathogens causing root rot and leaf blight in carrot fields",
+    "statement": "Field surveys in the Amik Plain (Hatay) identified multiple fungal and bacterial pathogens—including Alternaria dauci, A. alternata, Rhizoctonia solani, R. carotae, Botrytis cinerea, Sclerotinia sclerotiorum, and Geotrichum candidum—causing transverse brown dry depressions on taproots and brown-black spots on foliage and stems.",
+    "existing": "Visual field monitoring and conventional agricultural practices.",
+    "shortcoming": "Simultaneous infections by multiple fungal and bacterial agents across different phenological growth stages complicate effective disease management.",
+    "doubt": "",
+    "impact": "Widespread quality degradation and potential yield losses in carrot cultivation areas of the Amik Plain."
+   },
+   "strength": "weak",
+   "id": "c11-P7"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "Havuç ekim alanlarında güncel mazot/gübre maliyet artışlarının somut rakamsal etkisi ve İspanya'daki Lso hastalığı mücadelesinin net parasal bilanço verileri kaynaklarda bulunamamıştır.",
+  "en": "Exact monetary impact of recent fuel/fertilizer input costs on carrot farms and precise financial cost figures for disease control in Spain were not detailed in the provided sources."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.6-flash",
+ "status": "ok"
+}

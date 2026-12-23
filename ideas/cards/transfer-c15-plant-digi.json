@@ -1,0 +1,368 @@
+{
+ "id": "transfer:c15:plant:digi",
+ "created": "2026-12-23T06:00:44.664186+00:00",
+ "candidate": {
+  "id": "transfer:c15:plant:digi",
+  "type": "transfer",
+  "crop": "c15",
+  "op": "plant",
+  "layer": "digi",
+  "w": 199,
+  "tr": 1,
+  "es": 0,
+  "eu": 6,
+  "score": 2.301,
+  "regulations": [
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act"
+  ],
+  "target": "",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ]
+ },
+ "query": "(spinach) AND (sowing OR seeding OR seeder OR transplanting OR transplanter OR planting OR grafting) AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+ "published": true,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "date": "2026-12-23",
+   "status": "ok",
+   "reason": "",
+   "content": {
+    "relevant": true,
+    "relevance_reason": {
+     "tr": "Ispanak ekiminde derinlik ve sıra üzeri tohum dağılımı hassasiyeti ile tohum kalitesinin izlenmesi doğrudan yazılım ve yapay zekâ algoritmalarıyla optimize edilebilmektedir.",
+     "en": "In spinach sowing, the precision of seed depth, hole spacing, and seed viability screening can be directly optimized using software and artificial intelligence algorithms."
+    },
+    "tr": {
+     "title": "Ispanak Ekiminde Yapay Zekâ Destekli Parametre Optimizasyonu ve Tohum Canlılık Analizi",
+     "finding": "Bu analize göre ıspanak ekiminde derin öğrenme ve sürü optimizasyonu algoritmalarıyla ekim hızı, derinlik ve gübreleme parametreleri eşzamanlı optimize edilerek delik aralığı ve derinlikte %95'in üzerinde başarı sağlanabilmektedir.",
+     "problem": "Geleneksel ıspanak ekim ve gübreleme ekipmanlarında ekim derinliğinin homojen olmaması, yetersiz operasyonel verimlilik ve gübre kontrol hassasiyetinin düşüklüğü tarla çıkışında dalgalanmalara yol açmakta; ekim öncesi tohum canlılığının tahribatsız tespit edilememesi ise seyrek çıkış riskini artırmaktadır.",
+     "existing": [
+      {
+       "what": "Derin öğrenme ve parçacık sürü optimizasyonu (PSO) tabanlı çok parametreli ekim-gübreleme optimizasyon modeli",
+       "where": "Çin",
+       "how": "Tarla görüntüleri ve sensör verilerinden evrişimli sinir ağı (CNN) ile öznitelik çıkarılmış, iyileştirilmiş PSO algoritmasıyla ekim hızı (1,2 m/s), derinlik (25 mm) ve gübreleme oranı (45 g/m) çok amaçlı olarak optimize edilmiştir.",
+       "pros": "Delik aralığı ve ekim derinliğinde %95'i aşan başarı oranı, delik başına tohum adedinde %100 doğruluk sağlanmıştır.",
+       "cons": "Farklı tarla eğimleri, toprak nemi değişimleri ve traktör hız dalgalanmalarına dinamik adaptasyon kısıtları bulunmaktadır.",
+       "source_dois": [
+        "10.1145/3778886.3778916"
+       ]
+      },
+      {
+       "what": "Yakın kızılötesi (NIR) hiperspektral görüntüleme ve derin öğrenme ile tohum canlılığı tahmini",
+       "where": "Japonya",
+       "how": "Tohumlara zarar vermeden hiperspektral NIR görüntüleri derin öğrenme yaklaşımlarıyla analiz edilerek ekim öncesi canlılık tespiti yapılmıştır.",
+       "pros": "Hızlı, tahribatsız ve ekim öncesi parti canlılığını doğrudan analiz edebilme imkânı sunar.",
+       "cons": "Özel hiperspektral donanım maliyeti ve yüksek veri işleme ihtiyacı gerektirir.",
+       "source_dois": [
+        "10.1016/j.compag.2020.105683"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Açık Veri Uyumlu Kenar Yapay Zekâ Ekim ve Gübreleme Optimizasyon Yazılımı",
+       "how": "Tarla yüzey sensörleri ve görüntü akışından CNN ile veri toplayan, iyileştirilmiş PSO algoritmasıyla ekim derinliğini (25 mm) ve tohum/gübre dağıtım hızını gerçek zamanlı ayarlayan bir kenar yazılımı geliştirilir. Sistem, traktör telemetrisiyle çiftçinin veri paylaşımına izin veren arayüzler üzerinden haberleşir.",
+       "difference": "Mevcut çözümdeki sabit optimizasyon yerine, traktör seyir verisiyle sürekli geri besleme kurarak ekim hızını (1,2 m/s eşiği çevresinde) ve atım normunu arazi şartına göre dinamik düzenler.",
+       "overcomes": [
+        "Ekim derinliğindeki dalgalanma",
+        "Gübre kontrol hassasiyeti düşüklüğü",
+        "Veri ve bağlantı kısıtları"
+       ],
+       "effect_assumptions": "İş gücü ve tohum tasarrufu etkisi, arazinin tesviye durumuna, ekim makinesinin hidrolik/elektrikli aktüatör tepki hızına ve sensör kalibrasyonunun doğruluğuna bağlıdır.",
+       "regulation_fit": "AB Veri Yasası (Tüzük (AB) 2023/2854) kapsamında makine verisinin erişilebilirliği ve taşınabilirliği ilkelerine; siber güvenlik bileşenleri açısından Siber Dayanıklılık Yasası (Tüzük (AB) 2024/2847) kurallarına ve gömülü AI sistemleri için AB Yapay Zekâ Yasası (Tüzük (AB) 2024/1689 / 2026/1744) takvimine uyum gerektirir.",
+       "premortem": "Aşırı tozlu veya sarsıntılı tarla şartlarında kamera ve sensör verisinin bozulması durumunda PSO algoritmasının yanlış parametre üretmesi ve tohumların yüzeyde kalması.",
+       "min_experiment": "1 hektarlık test parselinde CNN-PSO yazılımının takılı olduğu mibzer ile 1,2 m/s sabit hızda ekim yapılıp derinlik doğruluğunun ve delik başına tohum sayısının incelenmesi; başarı eşiği: delik aralığı ve derinlikte %95 başarı oranı."
+      },
+      {
+       "title": "Hiperspektral NIR ve Derin Öğrenme Tabanlı Ekim Öncesi Tohum Sınıflandırma Yazılımı",
+       "how": "Ispanak tohum partileri ekim makinesine yüklenmeden önce, NIR hiperspektral kamera altından bant sistemiyle geçirilir; derin öğrenme sınıflandırma modeli düşük canlılıktaki tohumları eleyerek yalnızca yüksek çimlenme potansiyeline sahip tohumların ekim diskine iletilmesini sağlar.",
+       "difference": "Geleneksel ekimde tohum partisinin ortalama çimlenme oranına güvenilirken, bu yazılım her tohumu bireysel olarak analiz edip cansız tohumların mibzere girmesini engeller.",
+       "overcomes": [
+        "Doğruluk ve hata payı",
+        "Seyrek çıkış ve tohum israfı"
+       ],
+       "effect_assumptions": "Tohum maliyeti ve çıkış yeknesaklığı etkisi, tohum partilerinin homojenliğine, tarama hızı ile konveyör debisinin uyumuna ve optik sensörlerin temiz tutulmasına bağlıdır.",
+       "regulation_fit": "Kullanılan yazılım ve yapay zekâ bileşenlerinin Siber Dayanıklılık Yasası (Tüzük (AB) 2024/2847) zafiyet bildirim ve siber güvenlik yükümlülüklerine uygun olması gerekir.",
+       "premortem": "Tohum boyut ve kabuk yapısındaki doğal morfolojik varyasyonların derin öğrenme modelinde yanlış negatif oranını yükselterek sağlam tohumların gereksiz elenmesine yol açması.",
+       "min_experiment": "Laboratuvar ortamında 1.000 adetlik ıspanak tohum grubunda NIR hiperspektral yazılım tahmini ile standart çimlendirme testi sonuçlarının karşılaştırılması; başarı eşiği: canlılık tespitinde yüksek doğruluk ve tutarlılık."
+      }
+     ]
+    },
+    "en": {
+     "title": "AI-Driven Parameter Optimization and Seed Viability Screening for Spinach Sowing",
+     "finding": "According to this analysis, multi-objective optimization using deep learning and particle swarm optimization can simultaneously regulate sowing speed, depth, and fertilization in spinach, achieving over 95% pass rate in hole spacing and sowing depth.",
+     "problem": "In traditional spinach sowing and fertilization equipment, uneven seeding depth, insufficient operational efficiency, and low fertilizer control accuracy cause variable field emergence, while the lack of non-destructive seed viability prediction before sowing increases the risk of patchy crop stand.",
+     "existing": [
+      {
+       "what": "Multi-parameter collaborative optimization model for spinach sowing and fertilization based on deep learning and PSO",
+       "where": "China",
+       "how": "Features were extracted from field images and sensor data via CNN, and operational parameters (seeding speed 1.2 m/s, depth 25 mm, fertilizer 45 g/m) were tuned using an improved PSO algorithm.",
+       "pros": "Exceeded 95% pass rate for hole spacing and seeding depth, with a 100% pass rate for seed count per hole.",
+       "cons": "Limited dynamic adaptability to slope variations, fluctuating tractor speeds, and changing soil moisture.",
+       "source_dois": [
+        "10.1145/3778886.3778916"
+       ]
+      },
+      {
+       "what": "Non-destructive seed viability prediction using near-infrared (NIR) hyperspectral imaging and deep learning",
+       "where": "Japan",
+       "how": "Hyperspectral NIR imagery combined with deep learning architectures enables rapid and non-destructive assessment of seed viability prior to sowing.",
+       "pros": "Provides rapid, non-destructive, single-seed level viability screening.",
+       "cons": "Requires specialized hyperspectral hardware and substantial computational data throughput.",
+       "source_dois": [
+        "10.1016/j.compag.2020.105683"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Open-Data Compliant Edge AI Spinach Sowing and Fertilization Optimization Software",
+       "how": "An edge software module processes real-time sensor streams and field images via CNN, using an improved PSO algorithm to dynamically adjust sowing depth (around 25 mm) and fertilizer rates at 1.2 m/s. It communicates with tractor telemetry over standardized interfaces compliant with open data sharing.",
+       "difference": "Upgrades offline optimization to a dynamic closed-loop controller that continuously adapts metering mechanisms according to forward tractor speed and ground conditions.",
+       "overcomes": [
+        "Seeding depth variation",
+        "Low fertilizer dosing precision",
+        "Data & connectivity barriers"
+       ],
+       "effect_assumptions": "Labor and input saving benefits depend on ground topography, actuator responsiveness of the seeder, and accurate sensor calibration.",
+       "regulation_fit": "Aligns with machine data access rights under EU Data Act (Regulation (EU) 2023/2854), cybersecurity standards under EU Cyber Resilience Act (Regulation (EU) 2024/2847), and embedded AI timelines under EU AI Act (Regulation (EU) 2024/1689 / 2026/1744).",
+       "premortem": "Sensor optical obstruction due to severe dust or field vibration leads to erroneous PSO parameter generation, causing shallow seed deposition.",
+       "min_experiment": "Deploy the CNN-PSO controller on a test seeder across a 1-ha plot at 1.2 m/s speed to assess seed depth and spacing; success threshold: pass rate exceeding 95% for depth and spacing."
+      },
+      {
+       "title": "Hyperspectral NIR and Deep Learning Seed Sorting Software Prior to Sowing",
+       "how": "Before seeds enter the planter hopper, seed batches pass through a high-speed conveyor under an NIR hyperspectral imager where a deep learning classification software screens and rejects non-viable spinach seeds in real time.",
+       "difference": "Replaces bulk germination rate assumptions with individual non-destructive seed health qualification before mechanized planting.",
+       "overcomes": [
+        "Accuracy and error margin",
+        "Sparse emergence and seed wastage"
+       ],
+       "effect_assumptions": "Cost efficiency and emergence uniformity depend on batch seed coat morphology, conveyor speed stability, and optical lens cleanliness.",
+       "regulation_fit": "Software components must adhere to product security and vulnerability reporting under EU Cyber Resilience Act (Regulation (EU) 2024/2847).",
+       "premortem": "Morphological variations in seed coat thickness across varieties create false negatives in the deep learning model, discarding viable seeds.",
+       "min_experiment": "Run 1,000 spinach seeds through the NIR hyperspectral sorting pipeline and validate viability against standard germination blotter tests; success threshold: high classification concordance."
+      }
+     ]
+    },
+    "proposals_meta": [
+     {
+      "type": "software",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-data-act",
+       "eu-cra",
+       "eu-ai-act"
+      ],
+      "source_dois": [
+       "10.1145/3778886.3778916"
+      ],
+      "novelty_query": "spinach AND sowing AND \"deep learning\" AND PSO AND optimization"
+     },
+     {
+      "type": "software",
+      "grades": {
+       "problem": "medium",
+       "evidence": "medium",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-cra"
+      ],
+      "source_dois": [
+       "10.1016/j.compag.2020.105683"
+      ],
+      "novelty_query": "spinach AND seed AND viability AND \"hyperspectral imaging\" AND \"deep learning\""
+     }
+    ]
+   },
+   "relevance": {
+    "tr": "Ispanak ekiminde derinlik ve sıra üzeri tohum dağılımı hassasiyeti ile tohum kalitesinin izlenmesi doğrudan yazılım ve yapay zekâ algoritmalarıyla optimize edilebilmektedir.",
+    "en": "In spinach sowing, the precision of seed depth, hole spacing, and seed viability screening can be directly optimized using software and artificial intelligence algorithms."
+   },
+   "sources": [
+    {
+     "doi": "10.1016/j.atech.2022.100129",
+     "title": "Estimation of spinach (Spinacia oleracea) seed yield with 2D UAV data and deep learning",
+     "year": 2022,
+     "countries": [
+      "NL"
+     ]
+    },
+    {
+     "doi": "10.18517/ijaseit.14.1.18408",
+     "title": "Monitoring and Controlling System of Smart Mini Greenhouse Based on Internet of Things (IoT) for Spinach Plant (Amaranthus sp.)",
+     "year": 2024,
+     "countries": [
+      "ID"
+     ]
+    },
+    {
+     "doi": "10.34010/injiiscom.v5i2.12705",
+     "title": "Plant Nutrition Monitoring System for Water Spinach Based on Internet of Things",
+     "year": 2024,
+     "countries": [
+      "ID"
+     ]
+    },
+    {
+     "doi": "10.1088/1757-899x/1098/6/062007",
+     "title": "Decision support system to determine hydroponic vegetable cultivation based on Internet of Things (IoT)",
+     "year": 2021,
+     "countries": [
+      "ID"
+     ]
+    },
+    {
+     "doi": "10.1109/icsima55652.2022.9929199",
+     "title": "Photovoltaic (PV) Watering Plant System With Internet of Things (IoT)",
+     "year": 2022,
+     "countries": [
+      "MY"
+     ]
+    },
+    {
+     "doi": "10.1109/bts-i2c63534.2024.10942262",
+     "title": "An Automatic Nutrition Distribution and Disease Detection System for Hydroponic Spinach Plants Using IoT and Deep Learning",
+     "year": 2024,
+     "countries": [
+      "ID"
+     ]
+    },
+    {
+     "doi": "10.1145/3778886.3778916",
+     "title": "Multi-Parameter Collaborative Optimization and Performance Test of Spinach Sowing and Fertilization Machine Based on Deep Learning",
+     "year": 2025,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1016/j.compag.2020.105683",
+     "title": "Rapid and non-destructive seed viability prediction using near-infrared hyperspectral imaging coupled with a deep learning approach",
+     "year": 2020,
+     "countries": [
+      "JP"
+     ]
+    },
+    {
+     "doi": "10.5614/j.math.fund.sci.2022.54.2.5",
+     "title": "Study of the Effect of Physical Parameters on Commercial Hydroponics Based on Internet of Things (IoT): A Case Study of Bok Coy Plants (Brassica rapa) and Water Spinach (Ipomoea Aquatica)",
+     "year": 2023,
+     "countries": [
+      "ID"
+     ]
+    },
+    {
+     "doi": "10.1109/hnicem54116.2021.9732020",
+     "title": "Controlled Environment for Spinach Cultured Plant with Health Analysis using Machine Learning",
+     "year": 2021,
+     "countries": [
+      "PH"
+     ]
+    },
+    {
+     "doi": "10.21273/hortsci17661-23",
+     "title": "Irrigation Scheduling Impacts Vegetative Growth, Seed Yield, and Fungal Diseases of Spinach Seed Crops in a Maritime Mediterranean Climate",
+     "year": 2024,
+     "countries": [
+      "US"
+     ]
+    },
+    {
+     "doi": "10.1109/iemtronics51293.2020.9216421",
+     "title": "Light Spectra Optimization in Indoor Plant Growth for Internet of Things",
+     "year": 2020,
+     "countries": [
+      "CA"
+     ]
+    },
+    {
+     "doi": "10.1088/1755-1315/1356/1/012055",
+     "title": "Optimizing water condition in tropical brackish water aquaponics: A novel internet of things and machine learning approach",
+     "year": 2024,
+     "countries": [
+      "ID"
+     ]
+    },
+    {
+     "doi": "10.1080/23311932.2026.2752635",
+     "title": "Evaluating multitask deep learning for multi-crop plant health recognition under seed variation and crop transfer",
+     "year": 2026,
+     "countries": [
+      "IN"
+     ]
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "Veri & bağlantı",
+     "en": "Data & connectivity",
+     "n": 3
+    },
+    {
+     "tr": "Doğruluk & hata payı",
+     "en": "Accuracy & error rate",
+     "n": 2
+    },
+    {
+     "tr": "Dar alan (sıra arası, sera koridoru)",
+     "en": "Narrow space (rows, greenhouse aisles)",
+     "n": 2
+    },
+    {
+     "tr": "İşçilik & ergonomi",
+     "en": "Labour & ergonomics",
+     "n": 2
+    },
+    {
+     "tr": "Eğim & arazi yapısı",
+     "en": "Slope & terrain",
+     "n": 1
+    },
+    {
+     "tr": "Maliyet & yatırım",
+     "en": "Cost & investment",
+     "n": 1
+    },
+    {
+     "tr": "Güvenlik & mevzuat",
+     "en": "Safety & regulation",
+     "n": 1
+    }
+   ],
+   "novelty": [
+    {
+     "query": "spinach AND sowing AND \"deep learning\" AND PSO AND optimization",
+     "count": 1,
+     "seen": false
+    },
+    {
+     "query": "spinach AND seed AND viability AND \"hyperspectral imaging\" AND \"deep learning\"",
+     "count": 1,
+     "seen": false
+    }
+   ],
+   "checks": {
+    "issues": []
+   }
+  },
+  "audit": null
+ }
+}

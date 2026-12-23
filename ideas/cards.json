@@ -1,6 +1,32 @@
 {
- "generated": "2026-12-21T05:37:34.113179+00:00",
+ "generated": "2026-12-23T06:06:32.899321+00:00",
  "cards": [
+  {
+   "id": "layer:c20:store:digi",
+   "file": "layer-c20-store-digi.json",
+   "type": "layer",
+   "crop": "c20",
+   "op": "store",
+   "layer": "digi",
+   "status": "rejected",
+   "published": false,
+   "created": "2026-12-23T06:06:32.895576+00:00",
+   "title_tr": "Armut Depolamada Yapay Zekâ ve Tahribatsız Ölçüm Odaklı Depo Yönetim Çözümleri",
+   "title_en": "AI and Nondestructive Measurement-Driven Cold Storage Management Solutions for Pears"
+  },
+  {
+   "id": "transfer:c15:plant:digi",
+   "file": "transfer-c15-plant-digi.json",
+   "type": "transfer",
+   "crop": "c15",
+   "op": "plant",
+   "layer": "digi",
+   "status": "ok",
+   "published": true,
+   "created": "2026-12-23T06:00:44.664186+00:00",
+   "title_tr": "Ispanak Ekiminde Yapay Zekâ Destekli Parametre Optimizasyonu ve Tohum Canlılık Analizi",
+   "title_en": "AI-Driven Parameter Optimization and Seed Viability Screening for Spinach Sowing"
+  },
   {
    "id": "layer:c19:mulch:digi",
    "file": "layer-c19-mulch-digi.json",

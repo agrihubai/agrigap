@@ -704,9 +704,11 @@
     "focus_en": "Sowing, planting & grafting — software & ai: 145 publications worldwide, none from TR",
     "crop_label_en": "Garlic",
     "query": "(garlic) AND (sowing OR seeding OR seeder OR transplanting OR transplanter OR planting OR grafting) AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
-    "status": "pending",
+    "status": "published",
     "suggested_by": "Teknoloji Boşluk Haritası",
-    "matrix_cell": "c13|plant|digi"
+    "matrix_cell": "c13|plant|digi",
+    "report": "discoveries/2026-12-23-trg-042-sarimsak.md",
+    "processed_at": "2026-12-23T06:06:39.980573+00:00"
   },
   {
     "id": "TRG-043",
@@ -720,9 +722,11 @@
     "focus_en": "Field monitoring (disease, yield) — software & ai: 131 publications worldwide, none from TR",
     "crop_label_en": "Spinach",
     "query": "(spinach) AND (monitoring OR \"disease detection\" OR \"yield estimation\" OR \"yield prediction\" OR phenotyping OR scouting) AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
-    "status": "pending",
+    "status": "published",
     "suggested_by": "Teknoloji Boşluk Haritası",
-    "matrix_cell": "c15|scout|digi"
+    "matrix_cell": "c15|scout|digi",
+    "report": "discoveries/2026-12-23-trg-043-ispanak.md",
+    "processed_at": "2026-12-23T06:06:43.506985+00:00"
   },
   {
     "id": "TRG-044",
@@ -1383,5 +1387,72 @@
     "link_domain": "labour",
     "status": "pending",
     "suggested_by": "TRG-041"
+  },
+  {
+    "id": "TRG-083",
+    "production_system": "Açık Tarla Tarımı",
+    "crop_group": "Tarla Bitkileri",
+    "crop": "Çeltik",
+    "crop_en": "rice OR paddy",
+    "stage": "Yetiştirme & Bitki Koruma",
+    "region": "TR",
+    "focus": "Budama, seyreltme & uç alma işinde yazılım & yapay zekâ: dünyada 87 yayın var, TR kaynaklı yayın yok",
+    "focus_en": "Pruning, thinning & topping — software & ai: 87 publications worldwide, none from TR",
+    "crop_label_en": "Rice",
+    "query": "(rice OR paddy) AND (pruning OR thinning OR deleafing OR \"de-leafing\" OR topping OR \"canopy management\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+    "status": "pending",
+    "suggested_by": "Teknoloji Boşluk Haritası",
+    "matrix_cell": "c36|prune|digi"
+  },
+  {
+    "id": "TRG-084",
+    "production_system": "Çok Yıllık Bahçe & Bağcılık",
+    "crop_group": "Meyveler",
+    "crop": "İncir",
+    "crop_en": "\"Ficus carica\" OR \"fig fruit\" OR \"fig fruits\" OR \"fig tree\" OR \"fig trees\" OR \"fig orchard\" OR \"fig orchards\" OR \"fresh fig\" OR \"dried fig\" OR \"dried figs\" OR \"fig harvesting\" OR \"fig harvest\" OR \"fig production\"",
+    "stage": "Yetiştirme & Bitki Koruma",
+    "region": "TR+EU",
+    "focus": "Yabancı ot & çapalama işinde makine & donanım: dünyada yalnızca 1 yayın; aynı gruptaki ürünlerde bu iş için ortanca 23 yayın",
+    "focus_en": "Weeding & hoeing — Machinery & hardware: only 1 publications worldwide; median of 23 for this task in the same crop group",
+    "crop_label_en": "Fig",
+    "query": "(\"Ficus carica\" OR \"fig fruit\" OR \"fig fruits\" OR \"fig tree\" OR \"fig trees\" OR \"fig orchard\" OR \"fig orchards\" OR \"fresh fig\" OR \"dried fig\" OR \"dried figs\" OR \"fig harvesting\" OR \"fig harvest\" OR \"fig production\") AND (weed OR weeding OR hoeing OR \"inter-row\") AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)",
+    "status": "published",
+    "suggested_by": "Teknoloji Boşluk Haritası (D adayı)",
+    "matrix_cell": "c28|weed|mech",
+    "d_candidate": true,
+    "report": "discoveries/2026-12-23-trg-084-incir.md",
+    "processed_at": "2026-12-23T06:06:36.044864+00:00"
+  },
+  {
+    "id": "TRG-085",
+    "production_system": "Sebze Yetiştiriciliği",
+    "crop_group": "Sebzeler",
+    "crop": "Sarımsak",
+    "crop_en": "garlic",
+    "crop_label_en": "Garlic",
+    "stage": "Toprak & Girdi",
+    "region": "TR",
+    "focus": "Ekim, dikim & aşılama işinde yazılım & yapay zekâ: dünyada 145 yayın var, TR kaynaklı yayın yok — pazar ve maliyet yapısıyla kesişimi",
+    "focus_en": "Sowing, planting & grafting — software & ai: 145 publications worldwide, none from TR — overlap with market and cost structure",
+    "query": "((garlic) AND (sowing OR seeding OR seeder OR transplanting OR transplanter OR planting OR grafting) AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)) AND (price OR market OR consumer OR economic OR cost OR profitability)",
+    "link_domain": "market",
+    "status": "pending",
+    "suggested_by": "TRG-042"
+  },
+  {
+    "id": "TRG-086",
+    "production_system": "Sebze Yetiştiriciliği",
+    "crop_group": "Sebzeler",
+    "crop": "Ispanak",
+    "crop_en": "spinach",
+    "crop_label_en": "Spinach",
+    "stage": "Yetiştirme & Bitki Koruma",
+    "region": "TR",
+    "focus": "Saha gözlemi (hastalık, verim izleme) işinde yazılım & yapay zekâ: dünyada 131 yayın var, TR kaynaklı yayın yok — işçilik ihtiyacıyla kesişimi",
+    "focus_en": "Field monitoring (disease, yield) — software & ai: 131 publications worldwide, none from TR — overlap with labour needs",
+    "query": "((spinach) AND (monitoring OR \"disease detection\" OR \"yield estimation\" OR \"yield prediction\" OR phenotyping OR scouting) AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)) AND (labor OR labour OR workforce OR worker)",
+    "link_domain": "labour",
+    "status": "pending",
+    "suggested_by": "TRG-043"
   }
 ]

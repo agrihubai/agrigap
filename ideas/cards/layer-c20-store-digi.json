@@ -1,0 +1,291 @@
+{
+ "id": "layer:c20:store:digi",
+ "created": "2026-12-23T06:06:32.895576+00:00",
+ "candidate": {
+  "id": "layer:c20:store:digi",
+  "type": "layer",
+  "crop": "c20",
+  "op": "store",
+  "layer": "digi",
+  "w": 5,
+  "tr": 0,
+  "es": 0,
+  "eu": 1,
+  "score": 0.985,
+  "regulations": [
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act"
+  ],
+  "target": "",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ],
+  "other_layer": "mech",
+  "other_w": 57
+ },
+ "query": "(pear) AND (precooling OR \"pre-cooling\" OR \"cold storage\" OR \"storage facility\" OR \"controlled atmosphere\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+ "published": false,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.6-flash",
+   "date": "2026-12-23",
+   "status": "rejected",
+   "reason": "unsourced_number: ['85%', '90%']",
+   "content": {
+    "relevant": true,
+    "relevance_reason": {
+     "tr": "Armut meyvesinin ön soğutma ve depolama süreçlerinde ezilme, iç bozulma ve sertlik kaybı gibi kalite sorunlarının takibi için yazılım ve yapay zekâ katmanı kritik öneme sahiptir.",
+     "en": "The software and AI layer is critical for monitoring quality issues such as bruising, internal disorders, and firmness loss in pear pre-cooling and storage processes."
+    },
+    "tr": {
+     "title": "Armut Depolamada Yapay Zekâ ve Tahribatsız Ölçüm Odaklı Depo Yönetim Çözümleri",
+     "finding": "Bu analize göre, armut ön soğutma ve depolama adımı için taranan yayınlarda yazılım ve yapay zekâ odaklı çalışmaların sınırlı olduğu (dünya genelinde 5 yayın), mevcut çözümlerin X-ışını derin anomali tespiti, akustik darbe yanıtı ve MRG ile ezilme hacmi analizi üzerinde yoğunlaştığı görülmüştür.",
+     "problem": "Armutların depolama sürecinde statik yükleme ve taşıma kaynaklı iç ezilmeler, sertlik kaybı ve görünmeyen iç bozulmalar yaşanmakta, bu durum ürün kayıplarına ve depolama süresinin kısıtlanmasına yol açmaktadır.",
+     "existing": [
+      {
+       "what": "Açıklanabilir derin anomali tespiti ile X-ışını görüntülerinden armutta iç bozulma tespiti",
+       "where": "Belçika (BE)",
+       "how": "Hat üzerinde tahribatsız X-ışını görüntüleri alınıp açıklanabilir derin öğrenme anomali tespit modelleri ile işlenmektedir.",
+       "pros": "Tahribatsızdır, hat üzerinde (inline) çalışabilir ve iç bozulmaları tespit eder.",
+       "cons": "X-ışını donanım gereksinimi ve yüksek veri işleme ihtiyacı bulunmaktadır.",
+       "source_dois": [
+        "10.1016/j.compag.2022.106962"
+       ]
+      },
+      {
+       "what": "Akustik darbe yanıtı (I-R) ile depolama süresince sertlik ve esneklik değişimi takibi",
+       "where": "İran (IR)",
+       "how": "Küçük bir çekicin meyveye teması sonrası mikrofonla kaydedilen akustik sinyal spektrumundan frekans ve sertlik katsayıları hesaplanmaktadır.",
+       "pros": "Tahribatsız sertlik takibine imkan tanır.",
+       "cons": "Fiziksel darbe gerektirmesi nedeniyle hassas meyvelerde mikro ezilme riski oluşturabilir.",
+       "source_dois": [
+        "10.22067/jam.v6i1.28765"
+       ]
+      },
+      {
+       "what": "Manyetik Rezonans Görüntüleme (MRG) ile statik yükleme sonrası ezilme hacmi analizi",
+       "where": "İran (IR)",
+       "how": "Statik yüke maruz kalan armutların 3D MRG taramaları yapılarak ezilen hacim analiz edilmektedir.",
+       "pros": "Ezilme dokusunu ve hacmini yüksek doğrulukla görüntüler.",
+       "cons": "Maliyetli ve ticari depolarda hat içi kullanıma uygun olmayan laboratuvar ölçekli bir yöntemdir.",
+       "source_dois": [
+        "10.1016/j.scienta.2017.10.011"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "X-Işını Anomali Tespiti ve Akustik Veri Füzyonlu Depo Kalite Yazılımı",
+       "how": "X-ışını derin anomali tespit çıktıları ile tahribatsız akustik darbe sinyallerinden elde edilen frekans verilerini tek bir yapay zekâ modelinde birleştirerek armut partilerinin depolama ömrünü ve iç bozulma riskini tahmin eden bir depolama yazılımı geliştirilir.",
+       "difference": "Mevcut çözümlerde ayrı ayrı uygulanan görüntüsel iç anomali ve akustik sertlik analizlerini füzyon mimarisiyle birleştirerek tekil sensör hatalarını telafi eder.",
+       "overcomes": [
+        "Ürün hasarı (ezilme, kopma)",
+        "İç bozulmaların gözden kaçması"
+       ],
+       "effect_assumptions": "İş gücü ve ürün kayıplarındaki azalma; sensör verilerinin kesintisiz akışına ve veri işleme yazılımının depo otomasyon sistemlerine entegre edilebilmesine bağlıdır.",
+       "regulation_fit": "AB Siber Dayanıklılık Yasası (eu-cra) kapsamında yazılım siber güvenlik standartlarına ve AB Veri Yasası (eu-data-act) çerçevesinde veri paylaşım kurallarına uygun olmalıdır. Yapay zekâ bileşenleri AB Yapay Zekâ Yasası (eu-ai-act) gereksinimlerine göre değerlendirilmelidir.",
+       "premortem": "En kritik varsayım depo ortamındaki akustik gürültünün sinyal kalitesini bozmamasıdır; ortam gürültüsü yüksek olursa hatalı sertlik tahminleri yapılarak ürün kaybı artabilir.",
+       "min_experiment": "100 adet armut numunesi üzerinde X-ışını ve akustik verileri eş zamanlı toplayarak iç bozulma tahmin doğruluğunun %85 üzerinde olduğunu doğrulayacak bir pilot test yapılması."
+      },
+      {
+       "title": "Ezilme Hacmi ve Yük Analizi Odaklı Akıllı Depolama Karar Destek Platformu",
+       "how": "MRG bazlı ezilme hacmi verileri ve statik yük modellerini kullanarak kasalanmış armutların alt katmanlarındaki ezilme riskini simüle eden ve ön soğutma/depolama sürelerini parti bazında optimize eden bir karar destek yazılımı sunulur.",
+       "difference": "Yalnızca anomali tespiti yapmak yerine, fiziksel yük ve ezilme riski modellerini iş akışına dönüştürerek depo yöneticisine yönlendirici aksiyonlar sunar.",
+       "overcomes": [
+        "Statik yükleme kaynaklı alt kasa ezilmeleri",
+        "Yanlış ön soğutma süresi planlaması"
+       ],
+       "effect_assumptions": "Maliyet ve fire avantajı, depo içi ortam sensörlerinin doğruluğuna ve tesislere ait geçmiş yük/hasar verilerinin erişilebilirliğine bağlıdır.",
+       "regulation_fit": "AB Veri Yasası (eu-data-act) uyarınca depolama ve iklimlendirme cihazı verilerine erişim hakları gözetilmeli, yazılım eu-cra siber güvenlik yükümlülüklerini karşılamalıdır.",
+       "premortem": "En kritik varsayım simülasyon modelinin farklı armut çeşitleri ve kasa tipleri için doğru çalışmasıdır; model genelleştirilemezse hatalı istifleme tavsiyeleri ürün hasarını artırabilir.",
+       "min_experiment": "Tek bir soğuk hava deposunda 1 tonluk palet diziliminde simüle edilen ezilme riski ile gerçek fiziksel sertlik/hasar ölçümlerini karşılaştırarak %90 uyum eşiğini doğrulamak."
+      }
+     ]
+    },
+    "en": {
+     "title": "AI and Nondestructive Measurement-Driven Cold Storage Management Solutions for Pears",
+     "finding": "According to this analysis, software and AI-focused studies for the pear pre-cooling and storage step are limited in the reviewed literature (5 publications globally), with existing solutions focusing on X-ray deep anomaly detection, acoustic impulse response, and MRI bruise volume analysis.",
+     "problem": "Internal bruising, firmness loss, and unseen internal disorders caused by static loading and handling occur during pear storage, leading to produce loss and restricted storage duration.",
+     "existing": [
+      {
+       "what": "Inline internal disorder detection in pears using explainable deep anomaly detection on X-ray images",
+       "where": "Belgium (BE)",
+       "how": "Nondestructive inline X-ray images are captured and processed using explainable deep learning anomaly detection models.",
+       "pros": "Nondestructive, capable of inline operation, detects internal disorders.",
+       "cons": "Requires specialized X-ray hardware and high computational data processing.",
+       "source_dois": [
+        "10.1016/j.compag.2022.106962"
+       ]
+      },
+      {
+       "what": "Monitoring firmness and elasticity changes during storage via acoustic impulse response (I-R)",
+       "where": "Iran (IR)",
+       "how": "Frequency and stiffness coefficients are derived from acoustic signal spectra recorded by a microphone after a small hammer impact on the fruit.",
+       "pros": "Enables nondestructive firmness tracking over time.",
+       "cons": "Requires physical impact which may pose micro-bruising risks to sensitive fruit.",
+       "source_dois": [
+        "10.22067/jam.v6i1.28765"
+       ]
+      },
+      {
+       "what": "Bruised volume analysis after static loading using Magnetic Resonance Imaging (MRI)",
+       "where": "Iran (IR)",
+       "how": "3D MRI scans of pears subjected to static loads are performed to analyze the bruised volume.",
+       "pros": "Visualizes bruised tissue and volume with high accuracy.",
+       "cons": "Costly and lab-scale method unsuited for inline commercial storage use.",
+       "source_dois": [
+        "10.1016/j.scienta.2017.10.011"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "X-Ray Anomaly Detection and Acoustic Data Fusion Storage Quality Software",
+       "how": "Develop storage software that fuses outputs from X-ray deep anomaly detection models with acoustic impulse frequency data into a unified AI model to predict storage shelf-life and internal disorder risk for pear batches.",
+       "difference": "Combines image-based internal anomaly analysis and acoustic firmness tracking—which are applied separately in existing work—into a single fusion architecture to offset single-sensor errors.",
+       "overcomes": [
+        "Fruit damage (bruising, tear)",
+        "Unnoticed internal disorders"
+       ],
+       "effect_assumptions": "Labor and product loss reductions depend on uninterrupted sensor data streams and integration capability with facility storage automation systems.",
+       "regulation_fit": "Must comply with software cybersecurity standards under EU Cyber Resilience Act (eu-cra) and data sharing provisions under EU Data Act (eu-data-act). AI components must be evaluated per EU AI Act (eu-ai-act) requirements.",
+       "premortem": "The most critical assumption is that ambient noise in storage rooms does not degrade acoustic signals; high background noise could lead to incorrect firmness predictions and fruit loss.",
+       "min_experiment": "Conduct a pilot test collecting simultaneous X-ray and acoustic data from 100 pear samples to validate internal disorder prediction accuracy above an 85% threshold."
+      },
+      {
+       "title": "Bruise Volume and Load Analysis-Focused Smart Storage Decision Support Platform",
+       "how": "Provide decision support software that uses MRI-based bruise volume data and static load models to simulate bruising risk in lower crate layers of stacked pears and optimizes batch-level pre-cooling/storage duration.",
+       "difference": "Instead of merely detecting anomalies, it translates physical load and bruise risk models into actionable operational recommendations for facility managers.",
+       "overcomes": [
+        "Lower crate bruising due to static loading",
+        "Suboptimal pre-cooling duration planning"
+       ],
+       "effect_assumptions": "Cost and loss reduction benefits depend on the accuracy of storage environmental sensors and accessibility of historical load/damage data from facilities.",
+       "regulation_fit": "Data access rights from storage and HVAC devices must adhere to EU Data Act (eu-data-act), while the software must meet eu-cra cybersecurity requirements.",
+       "premortem": "The most critical assumption is that the simulation model generalizes across different pear cultivars and crate types; failure to generalize could cause miscalculated stacking advice and increased fruit damage.",
+       "min_experiment": "Compare simulated bruise risks against actual physical firmness/damage measurements on a 1-ton pallet arrangement in a single cold storage facility to confirm a 90% correlation threshold."
+      }
+     ]
+    },
+    "proposals_meta": [
+     {
+      "type": "software",
+      "grades": {
+       "problem": "strong",
+       "evidence": "medium",
+       "regulation": "medium",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-cra",
+       "eu-data-act",
+       "eu-ai-act"
+      ],
+      "source_dois": [
+       "10.1016/j.compag.2022.106962",
+       "10.22067/jam.v6i1.28765"
+      ],
+      "novelty_query": "\"explainable deep anomaly detection\" AND \"pear\" AND \"acoustic\""
+     },
+     {
+      "type": "software",
+      "grades": {
+       "problem": "strong",
+       "evidence": "medium",
+       "regulation": "medium",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-data-act",
+       "eu-cra"
+      ],
+      "source_dois": [
+       "10.1016/j.scienta.2017.10.011"
+      ],
+      "novelty_query": "\"bruise volume\" AND \"pear\" AND \"storage\" AND \"decision support\""
+     }
+    ]
+   },
+   "relevance": {
+    "tr": "Armut meyvesinin ön soğutma ve depolama süreçlerinde ezilme, iç bozulma ve sertlik kaybı gibi kalite sorunlarının takibi için yazılım ve yapay zekâ katmanı kritik öneme sahiptir.",
+    "en": "The software and AI layer is critical for monitoring quality issues such as bruising, internal disorders, and firmness loss in pear pre-cooling and storage processes."
+   },
+   "sources": [
+    {
+     "doi": "10.1016/j.scienta.2017.10.011",
+     "title": "Analyzing the pear bruised volume after static loading by Magnetic Resonance Imaging (MRI)",
+     "year": 2017,
+     "countries": [
+      "IR"
+     ]
+    },
+    {
+     "doi": "10.1111/ijfs.13454",
+     "title": "Effects of 1‐methylcyclopropene on postharvest storage performance and the transcriptome of cactus pear fruit",
+     "year": 2017,
+     "countries": [
+      "CN",
+      "IL"
+     ]
+    },
+    {
+     "doi": "10.1016/j.compag.2022.106962",
+     "title": "Inline nondestructive internal disorder detection in pear fruit using explainable deep anomaly detection on X-ray images",
+     "year": 2022,
+     "countries": [
+      "BE"
+     ]
+    },
+    {
+     "doi": "10.1007/s10341-025-01480-x",
+     "title": "Effects of Spermidine, Putrescine, and Chitosan Coatings on the Postharvest Storage Life of Pear Fruits in Different Packaging",
+     "year": 2025,
+     "countries": [
+      "IR"
+     ]
+    },
+    {
+     "doi": "10.22067/jam.v6i1.28765",
+     "title": "ارزیابی انبارمانی سیب گلاب با روشهای صوتی و نفوذسنجی",
+     "year": 2016,
+     "countries": [
+      "IR"
+     ]
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "Ürün hasarı (ezilme, kopma)",
+     "en": "Produce damage (bruising, detachment)",
+     "n": 1
+    },
+    {
+     "tr": "Güvenlik & mevzuat",
+     "en": "Safety & regulation",
+     "n": 1
+    }
+   ],
+   "novelty": [],
+   "checks": {
+    "issues": [
+     {
+      "kind": "unsourced_number",
+      "detail": [
+       "85%",
+       "90%"
+      ]
+     }
+    ]
+   }
+  },
+  "audit": null
+ }
+}

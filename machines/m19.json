@@ -1,0 +1,1303 @@
+{
+ "machine": "m19",
+ "group": "irrigation",
+ "tr": "damla sulama",
+ "en": "drip irrigation",
+ "es": "riego por goteo",
+ "date": "2026-12-24",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Almanya'da kuraklık alarmı: Münih'te su kullanımı kısıtlandı",
+   "text": "",
+   "outlet": "DW.com",
+   "date": "2026-07-14",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbHZROGwxM09SSk9oNDFVTnJhcDVNTjZNRGlTUnJkLVVydUhMeGJ6b08ybDlnMzdIcHpDYmEyc09EaGVIdXRkR3dUV0VISWdScmttLVN1dVhwNnREQ1l0c3d5MU9Id2FHbzcyTXlmUDdGcWpuU2I4X2dWVm9pWFlCQ2NZRzhzOFd5Y3B5MjZYYW9EdDJBMWQ2dnRHSEJ3cnVna1hXNW1mVGNqVWVkSjV4OGpHMUoyWjFaMHhVdFc1V1Y3RDhRODFXcUZR0gHKAUFVX3lxTE80aHdTYk1JcU9ZSnFfNExtanBaUm0yZFoxQ1hfaGdWRHk0NXRLMDItWTVGczU4YnRfMy1wYnJNd3RqdVplNmZfVnZZOXJ2SFF1aDBYdWRsejd1N1N5TXhvRzhLdVhzVnYyT09qeEY1Y1lmOW50ZE1ENTZSZ2F5VThqc1dRWHZOQklMRzNwU1ZoS2VOMC1YYXB0QzZsdDl5WWZ6dGhXd2xYamdydkRKRi1oeFMtbjNVWFUtSEJHUXdLU1V5bEx0MTNPSUE?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Reuters, COP31 öncesi Türkiye'deki çiftçinin durumunu inceledi",
+   "text": "",
+   "outlet": "Gazete Oksijen",
+   "date": "2026-11-09",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3BNelp5RnpvMDBwU0s0cl94bmZKSVpmekFfUXAzZ004U1Rjb2VtSFJmQkhaOW5wSUVIVlhKbWtCemVvZDFQWGs3WE9na1llNjhVWU1seTlOdjI3VFgxd2hrRkVqMENyQkwwUVpIQUk3d1pfSFhnSGR4cUh5SDA1MGtscXg5WDZGdWFjQ0gyUmpwRXkwNTZmQU4zZi1XZ2hXY3JOeTlNMUtvbzdtbUtYR1BBbjA2LWJTT0J3bGM1T3dxMlhvLXc?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Damla sulamada en sık yapılan 7 hata: Bu yanlışlar suyu da verimi de kaybettirebilir",
+   "text": "",
+   "outlet": "TarımTR",
+   "date": "2026-08-07",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUnNicXoyYlRKbWVGWnNIdkNyUVd4c0Q4X2lPOExWUXU3UXZxeXFucDVmVFZ4M29LaWhYa3R0V3hKdVZ2Y2toQzJ5RFpOZzAtQ2p3OV9HcDZPTjZFcW5iU01sUmkxcWhialQ2dzVNZVdxZGduN1BHaUVjWTQ2R3dxTFRNT1NDYzFCN3FqUjdZcC15aVM0ZWN3eGpaMld0X0Q3U2U4M2hNWXRFT0k?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Su kısıtı olan bölgeye piyango: Tüm sulama sistemlerine yüzde 70 hibe!",
+   "text": "",
+   "outlet": "Tarımdan Haber",
+   "date": "2026-04-03",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenhTX1BaendGdFY5LUs4emVxMmE0d2pkamZLVFRWTG96T2FrYVVoSzNUQUtkRTJhUXFraGw3Y1FIdFlqc1FHUTcwREc0dzkzTVpjV1d2Z2d1ZTJ6bFFZcWI0OVp0Y3FNaHRNamIyRUE1QmwtYmk2QzZ2ZlUwdktaNTF3Ty1mTDd0YlNjOTlqWEUxY0t2TjBxcGNTVzFTWHNQdXRZ?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kuraklık alarmı! Araba yıkamak yasak",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-07-16",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOREgtY0NaMVVLTU1WZGpEb2hadEstOVRXeTgyY3VpMllpRTlWdnZBcFZ6azFHWnlpNFgtcTR3M0J5ci01RDlfT1RxUGJPZExIeWo3MkJfbFJ5S0pwZlgwQ3o5Smdsc3NCa2JoTlU3NmtldnJ0ODZwN3hMUTd0VF9BS0NYa04?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şanlıurfa’da TİGEM personel alımı yapacak",
+   "text": "",
+   "outlet": "Ajans Urfa",
+   "date": "2026-11-04",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWWN0UEZlVTdNYWRHU080TF8tNGdYNW5TZnhnSzBkdFE2YlFjVGR2ZGJQUmlvbl9GU0x2bjZHR2d6SGJhN1BON1hFbllUTWQtMVhTTUdBb1Izd0dzOFh1MjAzZ05mSGxhemdqenRWQnhBLVdkZ2JaUDdpVHdiRWM2ay1YTkd2bWdF0gGOAUFVX3lxTFB3NEVsanYxNDAwb2pZWE1RcnNnRW5CMGN0ZjIwZ21PQ1RiWFViQlF6Um85Vmt0T05HT00zVnJHeExUVTVJelQtZmd5OXdneFBNZ2dtZ2NkS0lYVHZVWWZoLWFOTmZPdDFpWXlwc0R3dnpNSkVjRnFtU1haV1VrZ3BkVFo1VWlIdGRSNjZPbHc?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya’da mısır ekiminde yeni yöntem tartışması! Avantaj mı sorun mu?",
+   "text": "",
+   "outlet": "Haber Dairesi",
+   "date": "2026-06-18",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQmZONkdkU3dVSUU5ZWVRbzNxMGp6WVQzNllZTFlpN25kZXBvMmJNZTdTaDJibDU5SVM0dVlRcHdhTG0zSm11Mm5FMW5EeGhvYnRXUnRNUVVaekZjVGtTSEI0QjdnTUYtbGpBazZwOEM4UFVndkcxYkduQi05aHZQRklfNFZ4YThwWEZwQU1PdDZUTy1fb0VvMHNpUmFtRVlCXzlIemFoTQ?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "1 dekar sulama kaç TL? 2026’da mısır, pamuk ve şeker pancarında maliyet hesabı",
+   "text": "",
+   "outlet": "TarımTR",
+   "date": "2026-09-25",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHhRNG8wZjZ6QU1zMy1nNWNEVFhBSFhRT3lGaVhrM3RTVmtFNjlPdG5mcG9WY3hLWVVsYmEtdnZkN3U1T2tvX2JnSGxRWDhxTUI1WlpkYnlVWkljYjBqTnp0SGFPMmZUN2xYc2RHWFRKbnhWLUxqSXdyQXIycHBXWU5jWm5nbDZEQ0NWZVd0eU9ya0EwZmRmQVpVZ1liQXZI?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Adana’da su krizinde çözüm kapalı sulama sistemleri: 'Devletin çözümü ‘Ekmeyin’",
+   "text": "",
+   "outlet": "Evrensel",
+   "date": "2025-10-14",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSTk4MzlUY2pmZjBxMjJkMkVkOHpxQVlwTEJoMG5UTU93UXpWdEdUWk9BNG9JNUNxWXp1ZHhzUVpyV1lUUk1rMEw3X0FoMmdIXzlHdmh5VHZFRlhFVW5uU3NPTW5xcWI0U3pPX3haT21sWEo2cjFveW03V2h6dUpwZHpYZERfelNSOGVfT0ljQ0dZZTgyUG9ZNFNuTTVZcE9QcjY3WmxmZk1FTHUxcnVyUGZR?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Büyükşehir'den çiftçiye hayat veren destek",
+   "text": "",
+   "outlet": "BURSA BÜYÜKŞEHİR BELEDİYESİ",
+   "date": "2026-04-05",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSmI3QktsRDV3Vm1GOHNvWUpFd2V4cWdiVjFMYVRVSVVmTWpDUUg1VEJjRWFMc1ZjMGpIXzFVN2RmYnltQ2NIb2plbHAxVm54UDZ6bTl3V184QWV3WVhNMzB2UVp3UFRMZFI3UktMMGxGczV2c2J4WWg3dU56UV9rWDA0bDk?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kırsal Kalkınma Tasarruflu Tarımsal Sulama Sistemlerine Yönelik Yatırımların Desteklenmesi (No: 2026/10)",
+   "text": "",
+   "outlet": "Alomaliye",
+   "date": "2026-04-03",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOC14ai1fX0FzdGlLazRVVUNjdFdHTlVXTWpJZHFFektwZlc3amJ4SXRhRnhuTmVqOUZDS1A4UmZ0Yk84QVlIX3FKVXAxbGJ1S3hwOURvek9pcHg4TTlaME4xSXhnbXE5bHVQSlhnZHdWeGtXZ3djaV9kOVJKTkZzYTR3MThkV1JDVFRocHYwOGhkQlpfLTlKMjB6T0ptUnFlZ3hTNGlDQ0FDYWRkUlVZSlFhYlJRRXlSLTRlbFRLUXgxcThqQ1RUU2VFcEF1c29lZkFFRklB?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Antalya'da 'bir damla suyumuz kalmadı' diyenlere yanıt: 'Hidrofor taktırın'",
+   "text": "",
+   "outlet": "Gazete Duvar",
+   "date": "2024-07-25",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONEZkdkMwRUh0dlNWTmhGeE9OQi1uNWgxYnZNNnhXTnA1RjFLa3RIaXdRVTJDaktHZnVvSmlSR3VUTGtTTDV5cFVFaXJBMDA5VGhnd3lLc1h0TjlCeWZtQWZ0SVpxR1VWeEpnbXNwaTI4XzQyOTNub28tbHFtUFNFTFRoQjA4WjlDTTZWQ2IzN1haS2c0SWg1NkZYdzRpd3FkODk5amRGUEI3N1EyZ3FCNXFtRmQ?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bodrum'un su sorunu... Ahmet Aras: Su yönetiminde kriz dönemi geri kaldı",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-07-31",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ1hSc0otY3BxU01JN09xMWcxWXZYQTJzZEdvZTdER1ZheVdIeG1SaWtRbS0wSVdEUUxmVWw5ODQyd0RLTFJPVDAydlR4TmY4a2h3WnQtQWFKVjVKZl81aXBLc092b01pdnhQQjBxZmY2S1VVSElTVy1talV1aWpjOVpkT2c0MEdCaTdhd09iTGc0eDFvdEdjczJCOXRqUHlhcjdGTHMxMXg?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Pamukta yüzde 38 kayıp kapıda: Çiftçi başka ürünlere yöneliyor",
+   "text": "",
+   "outlet": "Dünya Gazetesi",
+   "date": "2026-11-09",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTk5SU0swT3A0aVBaU2xseEpydXJQX3RERkZ1bHg4dVdzQmlPdGxwU0dYODB5Y1Q3dXpTQzF0eUtQWXFsY0lSNnNGZWtZWTM5RWxFWC1ORERTb2VMN21icHowOXJBQ1hIcFBrSGF3OHBMUlFFMFV2QVh6cUphQ1dobDl2UmdFUGc5UHV1emoyNFV6dDdsNnpZX2RFNEQzYUpBdkNOclNOUkk?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Prof. Dr. Sedat Gündoğdu: Plastik atık sorunu tarımsal üretimi ve gıda güvenliğini tehdit ediyor",
+   "text": "",
+   "outlet": "Evrensel",
+   "date": "2026-09-03",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcDVLMVhnZVVWWk1pVS1wdXhidkV4UG90U2NTVFZuYklZZ3pvdUk1eGVsQTc0blhhOUgyNzE0N0k3Q3lyNUhWRklvVFZHY1ZDRHRNYzVRd1ZnRHZNMlZSNWMtYUh5RU1fQ0ctYWpOSjRrUlhKdFkwXzVTcm9LVXN0NDBIbkVhdFNIakpYTE9zSDFFRzdQdHJZd1FKaWEwMW44Q2JSVm1WUmJBeFBHZnk1UUg3V3RpQUc2c25ZVGNjcy1aeGFXOURRcnZ0bzU?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Eğirdir köylerinde elma tepeleri",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2025-11-07",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcV9IbXhnODQxR1l1M1JlS1dZNUp5bUZtcF9zUmhLNkc0VHQwc2JLdDc5LWIwcDNIby0xSE1uckM3eXhhZGU1eGVVSkNoUVNLZ053TVpXWG0zNHlxSHJyOG5fRE1CZTlpYzB6cjlSNjNFUDd4OTF4ZEtIcmhJS0w5aQ?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tuzlu su arıtımı ile kuraklığa çözüm",
+   "text": "",
+   "outlet": "Odatv",
+   "date": "2025-08-23",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRTE4SDhSVkNYUi1udkliTEVaX193cGpNVmlucWVadXRnUE8yT1VCZ3lzS3ZlaDlzSmpIU2JqQmM5dEExUHRQdmpOazZoVHpVTUQ3M0ZQOE5OQjEyd3A4MHloaWo1UjRSZlB2TXN4NUZjNDdJdWVxdHZPNUIweV9iVGhMWQ?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarımda Doğru Sulamayı Biliyor Muyuz?",
+   "text": "",
+   "outlet": "Haber Hürriyeti",
+   "date": "2024-02-09",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSTI3YXpCWVU5emdONWk1SVgtUDI1M0tkaFFfZjRpOU9aa2h2dThqODJ6ODZIN2NQYkdpSHBLa0tCUVowSXZTRmFidmFuZU1XbmVvT3l6V05tWE1wMUNWQW5fM1I5OVRGV1hVMVNZNjIwZ2RxdUpHVmZUMDlqNmRGSGRtdUluMDloSUHSAY8BQVVfeXFMTU9EVXBBdm9lZlE5WV9pdmU3ZVQ0ZTI2VzBZdTRLT1UwMnJUVlB6cWd4Qm5rZElqMVN0UW12M3pRbnFPOWZtQjFwZlB3VklPUHVQZEV3WE1qcXJUZjdhbUx1bnBrckJQUjVfMXctbzlEVW56Y0tQNElJMzlOaFZ5ZjJQNURSRnVkRjRCZDVqb2c?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mersin’deki kuraklık için kriz planı var mı?",
+   "text": "",
+   "outlet": "Mersin Haberci Gazetesi",
+   "date": "2025-09-24",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORmNuMGdqMjlZX1VYWkpidzVGS3pkcDRfRkc2VTU5by1jODBhVjFILVNqTWtxaG5jdWJGWVdEbFJxS3RuTmRhQUhfTHdsRlBYLVZ4SGNPZGQ4X0hYeXZrMkVfMC1OVS1DdEFpcy1NRDdmMjlIS093cEtZVThpdUxhcmJrMjJzWkxXN3g5SzN3?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya’da kuraklık çanları: Göletler dolmuyor",
+   "text": "",
+   "outlet": "Haber Dairesi",
+   "date": "2025-03-09",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM1N6SzlSWUdoMk5UTFZhVzdBU21SR2lGTlVGM1oxZEhfNnFuNDdFdUdub0lXaVdDWkUwRS1ac1NkSmY4WXhPYTVKN284MUhGb0NOZzNfREhjMkl6dTgxNFBsc1p3SFpzN1JBM0lYNkZxSVR2TUVfSTZtVlpNcnZjbmtqUHFlTzNm?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Erzincan Toprakları Modern Tarım ile Daha Bereketli",
+   "text": "",
+   "outlet": "Erzincan Birlik Medya",
+   "date": "2025-04-26",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaklvRHFiOFpQTHFoaFNfMnFSOGVxYVA4LVNzMDFsZ2VGbV9DVENlS0pPVDNrcWNEVEdEenkweHhmNmRwZS0wbC1KM2M5cnhibUxITGgxYnNPeFRnVWV5NXBFQnVXMUZUamZFekxSZVFSbjdTZVZrWmpWV0p0bWlFdlE2b0xleERRd29fcGxhR2tIUQ?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Su kayıpları azaltılacak, gri su kullanılacak! Türkiye'nin 2035 su tasarrufu hedefleri neler?",
+   "text": "",
+   "outlet": "Türkinform",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS0pfTngybEdySW1yX3NrR2FRYlF0bVdRNmJsZFNHUFA2WElWQjNBR1hkSlpHS0RaMC1nalRQVVEtU1gzU2FWVWZ1bG1md2hSOUM5ZVplSGF1ZGt1cUY1Rko0el9YNTBnZlZxc1RHSnJ2Y3F5dHdEYVJJYVdrNUZwNUUwa21FdkJrM2VhY2RrX0p2S2lMREU5U250cXlaSTRBTkU4U0VkZnduREhQOHFYTjF5MUVMQQ?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'de pamuk üretiminde yüzde 38 düşüş bekleniyor",
+   "text": "",
+   "outlet": "Hey Haber",
+   "date": "2026-11-09",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSVJtVldDWmVjUUxLTE56bzNzVzVtUXFNTTJDRGhyaXEtYkFNQ3hYU0xtUTlnY3VLelo4cWR4RXB4NkpyRkdDRk51QmxOS296bjR2VnVDZm9GMUlKM3lnQkQtQXNMNDVxWks5ZjU5ekNwdW1Ca2E3SWVFZ0NyLTNMdEpkTG5fVHAtZVJ6eEVkbm8xNldzeXdZZWY2ZFNtOVk?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Damla Sulama Sistemi Nasıl Kurulur? Sistemin Parçaları, Filtre ve Damlatıcı Seçimi, Bakım",
+   "text": "",
+   "outlet": "Urfanatik",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ29NcV8wUUE0VVQ1Uy1iVFRSQ0ZIbTN0XzBoLUNwbWtxN2VndWFiMDNkaXFWcEhoTGY5RjR6bnlkQjJuTjY1SmJacWl2NGhuaXhBdjYyRHFMVERsVE5aaUN2MG5oRUNob2I2Tjd5SXJXR0EyT1RuN3FUdjBxM2tJZDQ5bm1OSFgyTUhjanVzS1I4SFJnVlVLRllMQkpnSGNWZTU1Q3dwWGF5SHFSYnBfSVF3?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarım Arazilerinde \"Akıllı Sulama ve Yapay Zeka\" Dönemi",
+   "text": "",
+   "outlet": "Bismil Haber",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNmM1RGtUSUE3Y2ZQeHdFSF9rQkNtQ3J4THA0ZzZLR3RHRmhJd2JXVlNRSnpnaDZ2d0hNOFBkNEU3UEk4bDgxaFBERnU5bTNrX3Y2djg3ZTJRdXlJeGI0a0plN0hlWkhWMF92d2hRMXg1XzVyaTdOWENxVl9jcDVYSWRvUWN6dThQRkNiUw?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kırsal kalkınmaya 12,5 milyar liralık dev destek: Sonuçlar açıklandı",
+   "text": "",
+   "outlet": "Yeni Şebinkarahisar Gazetesi",
+   "date": "2026-09-13",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUl9hR2M4UlR2WjJoNkdHZ1pmYnZvU0F2N3ltZkk2MkQzWU1XTThEeVlrUHlEWml4bjBESWZrLTBVemhtOXl3TVFDenFFSldZTmxMVWlCcjNsTXFhdUNpYWtCOWVyLW9UNzZJMHlIMWRkQ21jWFgtaHVBU05HQTdwQ29JYzliUmw0LVNLS2k0NGN2ajNrMW5nNGJTa1NBRk51ZkJ5OEMyZEhWQXpRbmJ4eEp30gG3AUFVX3lxTE8yNDN4cmhNdkJ5UGVWMHQzQlZmeHVIQUFDR0o1R19vTERtajMtWW0tS3VFRjVzTTRmdm5MQVlZNm9MbVQyNXFEUjlMQnNub1pDRk5uR3hiQ05JbGtLNl83Nmo1U2hZTnNtZGxtUGZzUUs0M1EzblhCakZ1UExpV2dXX3RmdWd3MWtxOW1ObTIxXzhTbFUyNkplZndiOUt3TDI5R2lnNmRQb2w4dURfQ0FkVlotcGRwMA?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Salihli’de 500 çiftçiye sulama desteği",
+   "text": "",
+   "outlet": "Sektör Gazetesi",
+   "date": "2026-09-17",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoRmNkUnN0N1ljcy05YjE3alpUNE5oeFI2Qlh2ZTFjS1VfdG1DVXhIUXJMWXZqNVJNZUZtcXRIVXBaTkE1SHJYZXhMYUNaSkRVV2Q0NVJUYkZpWG1ZR25TTTRiYTdYRDdhREdlN2phZnphaERHanc?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İzmir'de tarlada yeni dönem! Ne kadar su, o kadar ödeme",
+   "text": "",
+   "outlet": "Son Mühür Haber",
+   "date": "2026-09-14",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSkw4VUViSTJKeWUzUG5RMHJ3X2M3U3d0elJfaUhpNWE4M2k0M3ViREhoa2RVUHNpeG9ldk5tZXA5eWNTeDBNWF9lSEs0dGdYTFpncTNiV2tnRWtqemV3bV9Ec25pX21rV1l0NVBGXzVHaW1EYU1GODVjQkVIUVplQ2dEOA?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Susuz Tarım Mümkün mü? Dünyanın Geleceğini Değiştirebilecek Yöntemler",
+   "text": "",
+   "outlet": "Doğayı Dinle",
+   "date": "2026-05-30",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdU42Rk9CbkF2QzhuNkxZVnhaZjlYU2U2ODBnUFY3SENYaGxNd2VhYmhhR29haXF3anlWSHZ4cEVKSTNZNnkzU1c0TFlOTjlRMVdYTUl0NmpUNHROQ2VqX3RDYXk5WWUyTGxfNU9vVXNySkpFbkZkMnZFRV9iMGF4LXhwb1FfNC15aVE1LXJkd09LbXdobmlNbzJnV0RySUdZR2E4TDZkVUd3aERLU082Mll2UGF5QQ?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Investigadores chinos consiguen producir más uvas utilizando un 33 % menos de agua que el riego por goteo gracias a un sencillo sistema de mechas capilares",
+   "text": "",
+   "outlet": "EcoInventos",
+   "date": "2026-12-14",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DX3p6bEstNlY0TFBocmRYYVNqamlBaWQyOEtETG9rZGJkaV9wRWxNMVJNRUM2aElqcVFGckxTeHU4VFVKZGV3TmYzN2owUkJrVk9rZDFkQVIzNG5YdnFLdEN3QVI4b2hHYlpkSGlZR3czZXpMR2JCREZQVQ?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Caudal refuerza el papel del riego por goteo ante los meses de mayor demanda hÃ­drica, Noticia",
+   "text": "",
+   "outlet": "Infoagro",
+   "date": "2026-08-04",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV3YyTy1yUzZuaEFiVXdBY3hfZlhQQlJ3T1NuaE43UmMySlNkZ3YtRDY5RFRaUlozRXlOdExiaHV2SldIX3R3ZW1Ya0FQM044b1hzX0R0SkpzYm1rQUpRX1hSNzBNTGlUUkFubks5TVd6NVJjVi1iTGp5WUcwNGtHSW5mSldDV1IyUmdPYmg5a0N5VFFHVWh3ZjNnWVoyeFFzaTJ2WjVLMXh3TDN5d3hiSk9uVdIByAFBVV95cUxNS1RuQTI2YXNuQ1VSQnB1MXFFYjVId2JBaFFSV2I1by1LT3g3OE15UlAxREkyU1hzZ1BNNmlXczVZWURQc3QtZl8tdlZyT1Y0a0ZqOHhhd3U1WHNUZ3d4R21mN3l3RmR5TjY4dFpWRFhERkFsVlRDLVdKMG4tcHQ4N2tqVWNSaElrRDBobzRqWm5XRnAxclJMZjN1OG5JOThPVmlWUzRkRzVQaERzUVF6eXp6V3VmMGZpYi1EcWplWjE0Y2ZsWGF3Nw?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Riego y fertirrigación: elementos claves en invierno para evitar pérdidas de agua y nutrientes",
+   "text": "",
+   "outlet": "Portal Frutícola",
+   "date": "2026-05-25",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0NUQWt1cGNDd1g3SmNzeDdMczI2Y09JQzF2QmRjaU9uejhyQTZNYVlIVXNTdDFIMmUyUllzd1IyaGRXSlkxZ0k0WXRrU2JFbzZiNGRBTElEOHlTbnJNeU5FVVlxR3RSYnU3QjNoVVVOdEp4NTJmSDZud1J4aE52Yw?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "ASAJA Daimiel alerta del aumento de los daños por la plaga de conejos y reclama medidas urgentes",
+   "text": "",
+   "outlet": "Ayuntamiento Daimiel",
+   "date": "2026-07-15",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT2hsNG9uUm9yTGRUS0NUZ1VqUTRxbkx5dlVodmJjWW8wYk5rM2RxaEp5Zk5scC1aRDJMRWVlb2d1VGdDYWtkdU9CMTVfOS1sRVZvc1Iyc2c2aDB0NlJ0NDZoaG5IQzNNM2hyb2hTRks2ZVNDa3VXelliVUQ4S1FheXljbVY3UjE2azNmNkxvYVZmR0ZFMXlNU2JTeThsZS0wdGxwcFZjc3RxQTZGUThIWHd3c2kwTm8xZmx3S1YyaHM?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Constantin, agricultor: \"Para ser rentable con el riego por goteo, hay que pasar de 14 toneladas por hectárea\"",
+   "text": "",
+   "outlet": "El HuffPost",
+   "date": "2026-02-26",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNemV4ZTk2TmYxLUh5VG40OEdSTDVCNjlhUjlCMzVGWU1mdlB6YTJFNWh0b1hGSTZxR2w1QjRLdGdNMHJ3Qm8xTTVhckhPMk9yYWdCeWNOT0Zud1laLUF2ZVp0MjNxTHhrREJYVTVxM1c1QXhrY3o1elhpYWU1c0loWDFXWVY2ekdRczRBRkl0enF3cHdZZmYxVzlYTm92LUZpUWpEZU0wUGQzR2RjTXNVeEhlRHVDXzNmaDJqUk01MHY1WjhOeGlkOGZTRdIB3wFBVV95cUxOTmhZNUgwTUVlTklENGJCOTFEVklfYkp3LXJPSFFxeUwyNGY3RGpQZUM2bmUtLXROeDFFbmhxa2UxQ1ZIQS1VdkYyM3BEUWxVZ0RUV3RsbHR1b3F2UHFaMmFNRERqTTYzVlJOdi05amJQMENKVVljeXdobjE0NFlfYVFTcnBoNmluUkVic21kU3JnMXU0V0Y5ZDRwbFNITHpwLUhNenFrUlEtcmR0bDNwMGZBWEh2UE9FcllhMHNwWjBnd2ZHMWs4TUlXRGNqUkdOMTlkODZTRU1FN2t2RUFr?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Expertos en jardinería: \"Los aspersores convencionales podrían estar quedando obsoletos debido a su ineficiencia y elevado coste\"",
+   "text": "",
+   "outlet": "Clarin.com",
+   "date": "2026-07-29",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVjRPRmJLeW5vaDkwZGpoS0R2bVpZVG8wUjQzNmVZdW9Mcm11SHloQUZXdkVudkdKVW1oUVMzbzNLSElheEc3MWFBX2tIZkwzeGpMZi1zSXZJWEVJbXhmVi1kLXVLd1JGZ0FsYUxXMlp2cnlxZHI2RDI5eW54YzZwbm5XeXpkb3VzOG5PRnM5LXMtZ044emg3Q0RNUEVzTl9KdUpobkxib3B5TGxvVnZ2NUFnajRkTFFwRkNaUVRPWWNHaGlvMEZwaGxjc05uUTZNeFdvNndEUU5lV1U1cXhKQ0dpTnRtNzJVSmtjbF9mbUlWY21H0gH6AUFVX3lxTE85NXZldFJfalE4MHhURmNtaXp5eUtOZC1MMjhxeDZxR2t3V3puNWJtRkNtVEJkZWpmX2dYaHhLeXF1Uk4takkyRjhSSmRITE1PUWZHOFFQSkxxX0hYZzlnNFh0b3FvSlc1Q1BwbXNsMDB3RlZERVYwcjVlcm5FRzNVZzhHUE5fOVN1X0NwbUhvVVFNdXQtdXV3LTg1NUtRcDRETFVNX0pOSzN4WGdnZFNNSlRUa2xkdHNmX3I4bXhJMTFfVHBnME13a1V2VFVLdWxyQk5qcWo5aGhFRm5SZkh6UjVFSEFTUTg2bm92Rk9XcUg1RWZ0OFdQM3c?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Salinidad y sodio: el impacto del riego enterrado en los suelos",
+   "text": "",
+   "outlet": "Agroempresario",
+   "date": "2026-11-12",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbExkTmxYU1h5YktHX295Uk1PZ09OdjZORi05cEY0ZTBhRzBuMzkyUHY2dDZabjc5ZFJfdWRxektzX0sybTQ0ZENxVDZXQzNoV2ZDczdlcW5xZ0UwVnZVUF9lY1Z1cEZ1c2JsQl9zMUd3bFhlZndJVS1paUtYZ0pfdmNqVGxhOC1tdkhyR0l6eWY0TDFxbHpkOHM1RXBTdm05SkZLRzU2aHZ2VWdpTEE?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Riego por goteo subterráneo y eficiencia hídrica: claves para la rentabilidad en el cultivo de almendro",
+   "text": "",
+   "outlet": "Interempresas Media",
+   "date": "2025-09-02",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSk1LUDNCUjVMSGpnQ0p0d2xIYzlsZjQ2MXQ0ZWxrTkM4ZXJXNWJTYlBGVUIwclhGcEJILS1MdmZsbjFFSll0RnBKVEY3SThsRHkzdnVIMHhJYjV1SXIySk42VmVPLVRoVkl6eUtlenU5NkFiZmp4LVlmT0J2R3RIR0ZTanZFUXI0c1BWN0JkTVp6UFR5bzVsc1h4V2NkeUVBOWRYY21kSS1WX3JwM3o1RGl0REVLOC10V3pPRjhIMGlfd1lTWERmUW0xOHlyUFphSjZhdQ?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "¿Es viable el riego por goteo en el cultivo del arroz?",
+   "text": "",
+   "outlet": "Valencia Fruits",
+   "date": "2024-09-06",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSFVrd2tmeHJMWHQ2eExQVXZsSVY1MkRYdC1ibnpWS0VTNjJab1VTVHRQTDBVbDFob2lFdGRhTG1kWXcxQVBSNXdqeHZzVkpuUXZiaU9SbkxaZDl6elFXTVV5ZU10ZDNPa3hDX0FtYjZMMjFubXp1V1JoOURNb2JOV25zV3pZcms?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Cómo el riego localizado puede ayudar a la agricultura en zonas áridas",
+   "text": "",
+   "outlet": "Plataforma Tierra",
+   "date": "2025-04-01",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT1hmcUZ4V0pLQm5YTVh6SzhkdV84QWt4QS1IT3pCR21mM0xfbjVJWTYyalRkYjRkYVhuZ0E3blFUeHE0cldrVlI4NVNrNFZHemRQb2c5ZDUyZkN1VnNUazlGaGZRWEhZVi00YV9CalB0NWVTYlM5MnFNbkpyaUc2Q3NQMF8zV3BGVkRvRmdn?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Riego por goteo y fertirriego elevan hasta un 40% la producción de caña de azúcar",
+   "text": "",
+   "outlet": "El Nacional — La voz de todos",
+   "date": "2026-07-21",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSlRVdzBlSl80MHMzQ3paeWlObjFUS0hMT1gyUWtmaDc4c0ktMzNpTm1DMWMwNFVSa0lkMzhGRk9RM19iTFMxelBQVi05b2NrdUtPUWdieEdwQkMyUWhMTzkwZWtqbmg2NUtXT2JOM0txR3BWM3dibjJ0SVdVVklqc3FNbVBqRjdZRFlvLXhvZUJKTTNLanNzcF9WcXV0UUFNSkl2Smt30gGrAUFVX3lxTE5nSDhTZENqb21vZ1FsUUNmUm9VeHdzTmFfVVR3TmZmT2dKLTlZdV85U3lHZGtNc2hKYzlLRGh2U09fNUppY2lkT0lFSFZtNmp4WFJVS2pkSk1PTThFcVdIZXZWVjlyeW9CT21ORWxmRTFsNF8xMlI5R1dLRFRualZZOUZQYUROQl9qXzZFbWM2OVpJeS1HQnpwV2REOUlvU21fWGZxRjlVZ25nSQ?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "¿Tiene riego por goteo? Estas 9 prácticas pueden salvar su sistema",
+   "text": "",
+   "outlet": "CONtexto ganadero",
+   "date": "2025-06-17",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUxaQi1sMHpndzdTYXBBWVdkSDMyc1RfbndDWmZZNDJhY05la1dhZVpxR0RvSFdfWlZVUlRUcTdxRmhxei1veUtQOGZRWi04TFdBWUVnQWEzUDIxeDlPczhNeUdDSmJKbW9oSmQ1QXRZZnJ6cEVlYk9zUmJ2RXZrSUhFbTdVSkpnZHdtUkIzWjZ6R0luNXJtWUNWNTNxZnV0aEpLVzJwZURFUVBSWmc?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "“El riego por goteo subterráneo puede transformar radicalmente la agricultura de cítricos”",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2024-05-22",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdXpYLXBrN1ZUNFVmblRvS2FPLTNzRS1mNHo0TjJfR2JUeXJHek1uaTdWUElrWGtDMklUY2l5N1MxcDVGR2htNlFwOXR2akN1d3hsUUJhMG9NLUM4N3NDM2l3M1NjUEo0MDg2NnhfdmVpWTRtMjlYM1Z3SHNRN2Q0Nllaa09Ta25KQldLU3RGTDVod1p2am1NeTRyTGgtYVoyQnVnb0dGakwwYUwtYWhSZmJwcEVNdlFiU1JYYnZXT2h4NmxvZENleGZaSElLbF9NQmxn?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Recomendaciones para sostener la producción de carne y evitar pérdidas durante lo que queda del verano",
+   "text": "",
+   "outlet": "Campo en acción",
+   "date": "2026-02-25",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRS0wYzBJRkFZdmFRS2hLcVVlRlJGcEw3LWVwT0ZqQWllekRiT0VRNEdRalRLNFRULUJxQnlGdFdncGY2Vmw0NFdzZ3ZrdEFoS0F3ZUdPV2JTb3l6YndsbTUwUWx0MHB4QnVNbENCTExTNlRsOGM4OGpEZkJ1REhzVElQSHN3WG13T3Iwd0VReEtXZzMxNnlXOVN0WDdRYmNCVk5CMS0xVWxKalNNRmE5a1hjZXhLcU0wQjhOc0dmRVhCU1p0endsSXM3bWx0dDdRR0VRYTBuaGvSAc8BQVVfeXFMTkJwbWlUR2VuSXhXdVZqU0V0aW9FUWlxN2pyLXNXMUFlT1NTeXk1RVd2dl9pa3FQVG1OMklzUHFfbTRqa0xZZ0JWM2R2MkdwYTV6SWtrcDVkMHhhUy0yNDFmTkpzMXVxWklLdGFacm1IOGlXZ1RJUDhGUEc3WUZEYXkwT1BVLWRHelRMTzgtZVFQcnBZd0FiMGJTVmhsRlQ1eDdlUjk3QUNKUUxFcmI4UDNoVV9VcGtYTmZueDFITDRTeUdSOFEwb1lEd1c4SXcw?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Bajo caudal del Lempa agrava pérdidas de cultivos por la sequía en Usulután",
+   "text": "",
+   "outlet": "La Prensa Gráfica",
+   "date": "2026-09-02",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORVAzN1RCMTVjOXd3SVpxY01wcldNbnMxak41aW91MnFrR1RNVkdTV0N3WE14UkZoQnlHajhjZEl6bnNvbko1VXp0YTBIbWt3WHhDMDhiM1N1WXU3dEY2SFFlVFIwSThqdXJVWjJ5aHh2QWpCMzdvcWQwVVRObWoxY0MwS29iVFRTbnF2cUQ0Y0hFZVhGeVd3WkFXbExnZ3JEOFZ0TU1aQXd6WEtCY1gzd1RVQXEwM3ZwSmJ6WjMwelNQUmNwWnFncUtXMm9LOTdhakNN?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "China revoluciona el mercado mundial de la patata: produce 95 millones de toneladas con costes similares a Europa",
+   "text": "",
+   "outlet": "Agronews Castilla y León",
+   "date": "2026-12-02",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTE9yd04ydFZZeFRHbGlpLXRXR0tKZElLTW9vTUlTMmdyS0tzd1lIQ2VfUkJBNjF6ZTZIYjgwc1dkV1ZTQ1ZnVWpJUmdTVHNJRDZSYm0zRmIzZG43Ylh5ZGNtREk0aUR1bHBhdVBTdW12cEptcGVSaWphNDFXTkxOdTFMTkdQbl9VaVMzX0JKenFxMWU4b3lyVHZn?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mardin yöresinde Tarım ve Orman Bakanlığınca desteklenen damla sulama sistemlerinde performans değerlendirilmesi",
+   "text": "Bu çalışmada, Mardin yöresinde Tarım ve Orman Bakanlığınca Desteklenen Damla Sulama Sistemlerinde, 5 işletmeye ait damla sulama sistemlerinin performans değerlendirilmesi yapılmıştır. Ayrıca, Tarım ve Orman bakanlığınca desteklenen 25 işletmede damla sulama sistemlerinin sorunları ile ilgili anket çalışması yapılmıştır. Çalışmada ortalama damlatıcı debi değerlerinin 1.12 L/h ile 1.89 L/h arasında, yapımcı değişim katsayısı (CV) değerlerinin, 0.02-0.17 arasında, damlatıcı debi türdeşliği (EU) değerlerinin %77 ile %96 arasında, Christiansen eş dağılım katsayısı (CU) değerlerinin 99.25 ile 99.89 arasında, su dağılım türdeşliği (DU) değerlerinin %80.20 ile %97.97 arasında, istatistiksel eş dağılım değerlerinin (Us) %82.87 ile %98.08 arasında, sistem su uygulama randımanı (Ea) değerinin %80.20 ile %96.31 arasında, damlatıcı akış hızı değişimi (qv) değerlerinin %6.45 ile %33.33 arasında değişt",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7241828158",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Performance Evaluation of Drip Irrigation Systems Used in Tomato Fields of Ankara Province Ayaş District Farmers",
+   "text": "The performances of drip irrigation systems used by farmers engaged in tomato cultivation were measured in the study. For this purpose, the technical performance of some drip irrigation systems in the villages of Ankara province Ayaş district in the Central Anatolia Region was measured. To measure the performance of drip irrigation systems, 4 lateral drip points on each manifold and 4 dripper points on each lateral were selected. In the study, the Application Efficiency (Ea) 29,5-63,6%, Uniformity Coefficient (CU) 81,4-94,3%, Distribution Uniformity (DU) 62.8-91.4%, Emission Uniformity (EU) 58,4-87,7%, Actual Application Efficiency of Lower Quarter (AELQ) 33,4%- 61,2% and Potential Application Efficiency of Lower Quarter (PELQ) 52,5-78,9% was determined. According to the findings obtained in the research, it was determined that there were design problems in the system in all tested areas",
+   "outlet": "ÇOMÜ Ziraat Fakültesi Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.33202/comuagri.986718",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mısır ve Ceviz Arazilerinde Kurulu Damla Sulama Sistemlerinde Bazı Performans Ölçütlerinin Belirlenmesi",
+   "text": "This study was carried out to determine some performance criteria in drip irrigation systems in 15 farmer lands used in corn and walnut cultivation in Kırklareli province in 2017-2018. In drip irrigation systems under the field operations where the study is carried out, Irrigation corresponding distribution (CU), dripper variation coefficient (Cv), statistical corresponding distribution coefficient (Us), 79-99%, system water discharge homogeneity coefficient (Eua) ranged from 82-96%, 0.02-0.021, 79-99%, and 82 to 99%, respectively. Accordingly, it was found that some criteria were not suitable for the initial design, installation and operation of some of the tested drip irrigation systems. Some of these can be mentioned that the lateral lines are chosen too long than necessary, the materials used are not of sufficient quality, the filtration system is not chosen properly, the inappropria",
+   "outlet": "Soil Studies",
+   "date": "2020",
+   "url": "https://doi.org/10.21657/topraksu.680346",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Damla sulama projelerinde maliyet unsurlarının irdelenmesi",
+   "text": "Bu çalışma; narenciye bahçeleri için hazırlanan ve uygulanan damla sulama sistemlerini değerlendirmek amacıyla yapılmıştır. 2017, 2018 ve 2019 yıllarında toplam 276 proje verileri kullanılarak sistemin ilçelere, mahallelere ve köylere göre dağılımı, sistem parçaları ve bu parçalara dair performans çalışması yapılmıştır. 2017 yılında 84 adet, 2018 yılında 97 adet, 2019 yılında 95 adet olmak üzere toplam 276 proje incelenmiştir. Bu projelere bağlı olarak; 276 projeden 27 adet proje tam teşekküllü ( hafriyat işleri, işçiliği, motor ve filtre montajı vb.) olarak uygulanmıştır. Araştırma sonuçlarına göre; alan büyüklük sonuçlarında 0-50 dekar arasında ortalama dekara maliyet 336,40$, 101-200 dekar için 294,00$, 301-500 dekar için 199,40$ olarak hesaplanmıştır. Bitki sıra mesafesine göre 2018 yılında uygulaması yapılan projelerde bitki sırası 6 m olan 10 projenin ortalama maliyeti $249,19 olar",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7241471030",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kuzey Kıbrıs Türk Cumhuriyeti’nde kullanılan damla sulama sistemlerinde tıkanıklık düzeyi ve performans değerlendirmesi",
+   "text": "Çalışma, damla sulama sistemlerinin performans ve tıkanıklık düzeylerini belirlenmesi amacıyla 2018 yılında Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) ilçeleri olan Güzelyurt, Lefkoşa 3, Girne, İskele ve Gazimağusa bölgelerinde toplam 17 üreticiye ait tarımsal işletmelerde yürütülmüştür. Yapılan çalışma geniş kapsamlı olup ada genelinde damla sulama sistemini kullanan üreticiler örnek alan olarak belirlenmiştir. Çalışmada bölgeler; Güzelyurt “GY”, Lefkoşa “L”, Gazimağusa “GM”, Girne “G” ve İskele “İ” simgeleri ile gösterilmiş ve üretici ismi (1, 2, 3 ve 4) rakamla ifade edilerek konular oluşturulmuştur. Çalışma bölgesinde ki üreticilere ait damlatıcı yapım farklılık katsayısı değerleri çok düşük ve istenmeyen sınır değerlerinin altında çıkmıştır. Çalışmada damlatıcı türdeşlik değeri en düşük %60.2 ile GM4 üreticisinde, en yüksek değer %89.1 ile G1 üreticisinde elde edilirken, en düşük istatist",
+   "outlet": "Mediterranean Agricultural Sciences",
+   "date": "2021",
+   "url": "https://doi.org/10.29136/mediterranean.833614",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "İzmir İli Kemalpaşa İlçesinde Damla Sulama Sistemleri Kullanımının İncelenmesi*",
+   "text": "Bu çalışma, İzmir ilinin Kemalpaşa ilçesinde 2015 yılında yürütülmüştür. Çalışma damla sulama sistemi kullanan 88 tarımsal işletme sahibiyle karşılıklıgörüşme yolu ile anket yapılarak yürütülmüştür. Çalışmada, damla sulama sistemikullanan üreticilerin, sulama sistemi seçimi, kurulumu ve çalıştırılması ileilgili bilgi düzeyi belirlenmiş, yapılan yanlışlıklar, yaşanan problemlerortaya konulmuş ve yaşanan sorunların ortadan kaldırılması için bazı çözümönerileri getirilmiştir. Ayrıca damla sulama sisteminin en önemli avantajı olan enerji ve sutasarrufu ile ilgili teorik verilere uygulamada ne ölçüde yaklaşıldığısaptanmıştır.",
+   "outlet": "Tarım Makinaları Bilimi Dergisi",
+   "date": "2017",
+   "url": "https://openalex.org/W2785522453",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Damla sulama ile sulanan biber bitkisinde yaprak su potansiyeli",
+   "text": "Bitki hücre su durumu kimyasal potansiyel ya da su potansiyeli ile karakterize edilebilir. Sulama zamanı, bitki su içeriğine bağlı olarak saptanabilir. Sulama zamanının belirlenmesinde çeşitli yöntemler kullanılabilmektedir. Son yıllarda, bu amaçla geliştirilen yöntemlerin önemli bir bölümü bitki izlemeye dayalı göstergeleri kullanmaktadır. Yaprak su potansiyeli ölçümü de yaygın olarak kullanılan göstergelerden birisi haline gelmektedir. Yaprak su potansiyeli, bitki bünyesindeki suyun enerji durumunu ifade eden ve yapraklardaki suyun enerji durumunun aynı sıcaklıktaki saf suyun enerji durumundan ne kadar geri olduğunu gösteren negatif bir değerdir. Bu çalışmada, farklı sulama düzeylerine sahip suların yarı ıslatmalı sulama tekniği altında yetiştirilen biber bitkisinin fizyolojik özelliklerinden yaprak su potansiyeline olası etkileri araştırılmıştır. Araştırma, Antalya?da cam örtülü bir s",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7241424909",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Damla Sulama Sistemlerinin İşletilmesinde Güneş Enerjisinden Yararlanma Olanakları; Konya İli Örneği",
+   "text": "Sulamasistemlerinde enerji masrafları giderek artmaktadır. Son yıllarda hem çevreyikirletmeyen hem de maliyeti ucuz olan enerji kaynaklarından yararlanmayayönelik çalışmalar yapılmaktadır. Bu amaçla pompa birimini fotovoltaik ilkeyegöre çalıştıran güneş enerjili sulama sistemleri kurulmaya başlanmıştır. Buçalışmada, Konya ilinde güneş enerjisinden yararlanarak fotovoltaik (PV) ilkeyebağlı olarak üretilen elektrik ile çalıştırılan damla sulama sisteminin bazıteknik özellikleri belirlenmiştir. Projelenen bu sistemde 45 adet 180 W' lıkgüneş pili, 7 adet 200 Ah akü, 1 adet inverter, 1 adet şarj regülatörü, 7.5 kW'lık pompa kullanılmıştır. Ayrıca yöredeki fotovoltaik enerji olanakları araştırılarak,güneş enerjili damla sulama sistemleri için öneriler verilmiştir.",
+   "outlet": "Gaziosmanpaşa Bilimsel Araştırma Dergisi",
+   "date": "2017",
+   "url": "https://openalex.org/W2919039283",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Damla Sulama Desteklemelerinin Silajlık Mısır Üretimi Üzerine Etkisi: Edirne İli Örneği",
+   "text": "Bu çalışmanın amacı Edirne ilinde damla sulama desteği programının silajlık mısır üretimi üzerine etkileri belirlemek ve destekten yararlanan ve yararlanmayan işletmelerde silajlık mısırın ekonomik ve verimlilik analizini yapmak ve teknik etkinliklerini tespit etmektir. 2012 ve 2017 yılları arasında destek alan 22 silajlık mısır üreticisinin tamamıyla anket çalışması yapılmış olup, aynı sayıda ve benzer özellikte destek almayan üretici ile de anket çalışması yapılmıştır. Silajlık mısır üretimine ilişkin üretim masrafları, brüt ve net kârlar ortaya konulmuştur. Etkinlik analizinde veri zarflama yöntemi, etki analizinde eğilim skoru eşleştirme yöntemi kullanılmıştır. Üretim masrafları toplamı destek alan işletmelerde 1538.20 TL da-1, destek almayan işletmelerde 1597.09 TL da-1 olarak belirlenmiştir. Brüt kâr destek alan ve almayan işletmelerde sırasıyla 865.03 TL da-1 ve 483.18 TL da-1 ola",
+   "outlet": "Uluslararası Tarım ve Yaban Hayatı Bilimleri Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.24180/ijaws.754046",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çiftçilerin damla sulama ve toprak analizi tercihleri: Türkiye'de ayrık seçim deneyi",
+   "text": "Son yüzyılda, iklim değişikliği, dünyanın en önemli sorunlarından biri haline gelmiştir. Konumu itibariyle iklim değişikliğinden en çok etkilenecek ülkelerden biri Türkiye'dir. Tarım sektörü ise iklim değişikliğinden en çok etkilenecek sektörlerden biri olacaktır. Dolayısıyla, tarım sektöründe düşük miktarda enerji ve su tüketimi olan, yüksek verimliliklerin sağlandığı sürdürülebilir bir tarımsal üretim ekosistemi oluşturmak elzemdir. Ancak, Türkiye'deki tarımsal sisteme bakıldığında bunun tam tersi bir durumun söz konusu olduğu anlaşılmaktadır. Suyu daha az tüketen, bitki verimliliğine katkısı son derece yüksek olan damla sulama sistemlerinin kullanım oranı oldukça azdır. Damla sulama sistemi kullanımının yaygınlaştırılması amacıyla çeşitli hibe ve kredi desteği projeleri verilmektedir. Projeler incelendiğinde, damla sulama sistemi kullanımında birtakım artışların meydana geldiği tespit",
+   "outlet": "Hacettepe University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7241924347",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Manisa Yöresi Sulama Suyu Kaynaklarının Toprak, Bitki ve Damla Sulama Sistemi Yönünden Değerlendirilmesi",
+   "text": "Manisa ilinde tarımsal sulamada yaygın olarak kullanılan 5 yer üstü ve 30 yer altı suyu kaynağının kimyasal kalite analiz sonuçları değerlendirilerek toprağa, bitkiye ve damla sulama sistemine olası etkileri belirlenmiştir. Bu kapsamda su kaynaklarının katyon (Ca, Mg, Na, K), anyon (CO3, HCO3, CI, SO4), Fe, B içerikleri ile pH ve elektriksel iletkenlik değerleri yanında hesaplamayla belirlenen Yüzde Sodyum, Sodyum Adsorpsiyon Oranı, Düzeltilmiş Sodyum Adsorpsiyon Oranı, Kalıcı Sodyum Karbonat, Langelier Saturasyon İndeksi, Potansiyel Tuzluluk, Permeabilite İndeksi ve Sertlik parametrelerine ait değerler kullanılmıştır. Sonuçlar, yer üstü su kaynaklarının sorun yaratma potansiyelinin yer altı sularına göre daha fazla olduğunu göstermiştir. Salihli-Köseali ve Necati bey çiftlik ile Alaşehir-Kasaplı yer altı su kaynaklarının kullanıldığı yerlerde de diğer yer altı su kaynaklarına göre daha ",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2019",
+   "url": "https://doi.org/10.24925/turjaf.v7i10.1648-1656.2755",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Antalya Koşullarında Damla Sulama Yöntemi ile Sulanan Narın Sulama Programının Oluşturulması, Proje Sonuç Raporu",
+   "text": "ÖNSÖZ Dünyadaki hızlı nüfus artışı, mevcut doğal kaynakların hızla kirlenmesi, küresel ısınma ve iklim değişikliği su kaynakları üzerindeki baskıyı giderek artırmaktadır. Artan nüfusun gıda güvenliğini sağlamak amacıyla tarımsal üretimin sürdürülebilir bir şekilde artırılması ve mevcut sınırlı su kaynaklarının en verimli şekilde kullanılması gerekmektedir. Kullanılabilir su kaynaklarının sınırlı olması ve kullanımı üzerindeki diğer sektörler (evsel, kentsel ve endüstriyel) tarafından oluşan baskıların artması, suyun etkin kullanımının önemi daha da kaçınılmaz kılmaktadır. Küresel ısınma ve buna bağlı olarak yağış rejimlerindeki düzensizlik, ayrıca su kaynakları üzerinde giderek artan rekabet dikkate alındığında, tarım için ayrılan suyun giderek azaltılmak zorunda olduğu fark edilmektedir. Artan nüfusun gıda taleplerini yeterli derecede karşılanması ise gelecekte önemi artacak başka bir s",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W3202870563",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Damla Sulama Sistemlerinde Kullanılan Hidrosiklon Filtrelerde Basınç Kaybı ve Ayırma Etkinliğinin Hesaplamalı Akışkanlar Dinamiği (HAD) Yöntemi ile Belirlenmesi",
+   "text": "Bu çalışmada, damla sulama sistemlerindekullanılan hidrosiklon filtre içindeki toplam basınç kaybı ve partikülhareketine bağlı ayırma etkinliği değerlerinin, Hesaplamalı Akışkanlar Dinamiği(HAD) yöntemiyle ortaya konulması amaçlanmıştır. Bu amaçla, E.Ü. ZiraatFakültesi Tarım Makinaları ve Teknolojileri Mühendisliği Bölümü’ndeki PompaDeneme ve Araştırma Laboratuvarında basınç (yük) kayıp denemeleri temiz su kullanılarakgerçekleştirilmiş olan 2″, 2½″, 3″ ve 4″ giriş ve çıkış çapına sahip toplam 8adet hidrosiklon filtre kullanılmıştır. Laboratuvar denemelerindekullanılan her bir filtrenin tüm boyutları dikkate alınarak katı modellerioluşturulmuş ve farklı sınır koşulları için RNG k-ε Model, Realizable k-ε Modelve Reynolds Gerilme Modeli (RSM) türbülans modelleri dikkate alınarak akışanalizleri Hesaplamalı Akışkanlar Dinamiği (HAD) yazılımı ANSYS Fluent 16.2 yardımıylagerçekleştirilmiştir. A",
+   "outlet": "Tarım Makinaları Bilimi Dergisi",
+   "date": "2017",
+   "url": "https://openalex.org/W2789241371",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Farklı su kısıtı koşullarında yüzeyaltı damla sulama ile sulanan susamın verim ve kalite özelliklerinin belirlenmesi ve uygun lateral derinliğinin hydrus modeli ile değerlendirilmesi",
+   "text": "Yüzeyaltı damla (YAD) sulamanın uygun bir şekilde yönetilmesi, drenaj ve buharlaşma yoluyla su kayıplarını azaltırken, uygun damla sulama lateral derinliği ise su kullanım üretkenliğini arttıran önemli bir tasarım faktörüdür. Toprak bünyesi, toprak su dinamiklerini ve dolayısıyla optimum damla sulama lateral derinliğini ve sulama aralığını etkilemektedir. Toprak su bütçesi bileşenlerinin arazi koşullarında belirlenmesi zor olduğu için, HYDRUS-2D\\3D gibi toprak su modelleri bu amaçla kullanılabilmektedir. Bu çalışma, farklı lateral derinliklerinde (20, 30 ve 40 cm) kurulan YAD sulama ile uygulanan farklı sulama konularında (%100, %70, %40 ve 0) susam denemesi Antalya koşullarında killi tın-tın toprakta 2019 ve 2020 yıllarında yürütülmüştür. HYDRUS-2D\\3D modeli ile toprak nem dağılımını nasıl etkilediği değerlendirilmiş, optimum damla sulama laterali konumunu belirlemek için oluşturulan fa",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7241813598",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Iğdır İli Kayısı Yetiştiriciliğinde Enerji Kullanımı",
+   "text": "Tarımsal üretim aşamasında girdilerin belirlenerek enerji kullanım etkinliğinin belirlenmesi sürdürülebilir tarımın önemli bileşenlerinden biridir. Üretim periyodundaki enerji kullanım analizleri ile üretimin ekonomik sonuçlarını değerlendirilmek ve tarımda sürdürülebilirliği devam ettirmek amacıyla gerekli önlemleri almak mümkün hale gelmektedir. Bu araştırmanın amacı Iğdır ili Aralık ilçesinde yapılan kayısı yetiştiriciliğinde üretim periyodu sürecindeki enerji bilançosunu belirlenmektir. Bu amaç doğrultusunda ilçe genelinde tam sayım yöntemi kullanılarak 50 üreticiden anket yoluyla bilgiler temin edilmiş ve hesaplamalar yapılmıştır. Araştırma sonuçlarına göre il genelinde yapılan kayısı yetiştiriciliğinde toplam enerji girdisi 22 485.9 MJ ha-1, enerji çıktısı ise 48 600 MJ ha-1 olarak belirlenmiştir. Üretim sonunda enerji girdi/çıktı oranı ise 1.91 olarak tespit edilmiştir. Buna ilave",
+   "outlet": "Iğdır Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.21597/jist.520275",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Topraktan CO2 Salınımına Bir Bakış",
+   "text": "Bu çalışma, küresel ısınma ve iklim değişikliğinin temel etkenlerinden biri olan sera gazları arasında %82’lik katkısıyla en önemli yere sahip olan ve sanayi devriminden itibaren atmosferdeki seviyesi hızla artan karbondioksit (CO2) gazının topraktan salınım mekanizmalarını incelemektedir. Türkiye’de enerji sektörünün ardından en fazla emisyona yol açan tarım sektöründe CO2 salınımı, temel olarak topraktaki organik karbonun oksidasyonu sonucu açığa çıkmaktadır. Toprak nemi ve sulama uygulamaları mikrobiyal aktiviteyi artırarak salınımı yükseltirken; damla sulama ve kısıntılı sulama yöntemleri CO2 çıkışını en aza indirmekte, besin içeriği yüksek atık suların kullanımı ise salınımı artırmaktadır. Toprak sıcaklığındaki artış da mikrobiyal faaliyeti ve organik madde ayrışmasını hızlandırarak salınımı doğrusal şekilde yükseltmektedir. Tarımsal salınımın ana kaynağını oluşturan toprak işleme u",
+   "outlet": "Akademisyen Kitabevi eBooks",
+   "date": "2021",
+   "url": "https://doi.org/10.37609/akya.719.c25358",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Sera işletmelerinde ortaya çıkan tarımsal atıkların neden olacağı çevre sorunlarının belirlenmesi ve çözüm önerileri",
+   "text": "Amaç: Bu çalışmada, Antalya ili Kumluca ilçesinde bulunan sera işletmelerinde ortaya çıkan ve çevre üzerinde etkili olan kirletici faktörlerin (plastik örtü malzemeleri, kimyasal gübre ve ilaç kutuları, hasat sonrası atıklar ve damla sulama lateralleri) kullanım ömrü sonunda değerlendirilme şekli ve çevresel etkilerinin belirlenmesi amacıyla yürütülmüştür. Yöntemler ve Bulgular: Bu amaçla 122 adet sera işletmesinde anketler yapılmıştır. Elde edilen bilgiler yardımıyla sera işletmelerinin %97.5’inin yan duvar ve çatıda örtü malzemesi olarak polietilen plastik kullanıldığı belirlenmiştir. Örtü malzemesinin kullanım ömrü sonunda %4.92 oranında yakıldığı veya çöp kutularına atıldığı belirlenmiştir. Isıtma yapılan seralarda yakıt türü olarak odun ve kömür kullanıldığı, bu yakıtlardan çıkan atıkların ise %61.02’sinin çöp kutularına, %38.98’inin ise sera dışında açık alanlara atıldığı belirlenm",
+   "outlet": "Mustafa Kemal Üniversitesi Tarım Bilimleri Dergisi",
+   "date": "2019",
+   "url": "https://openalex.org/W2998072564",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Manisa-Akhisar Yöresi Biber (Capsicum annuum) Plantasyonlarının Beslenme Durumları",
+   "text": "Bu çalışma; Manisa-Akhisar yöresinde yoğun tarımı yapılan biber bahçelerinin beslenme durumlarının belirlenmesi amacıyla yapılmıştır. Bölgede ticari amaçlı yetiştiriciliği yapılan 3 farklı biber çeşidi plantasyonundan 0-30 cm derinlikten alınan toplam 30 adet toprak ve yaprak örneklerinde verimlilik ve besin elementleri analizleri yapılmıştır. Biber yetiştiriciliğinin yapıldığı plantasyonlara ait bahçeler, 2500-3000 m2 büyüklüğünde olup damla sulama yöntemiyle sulanmaktadır. Elde edilen bulgulara göre; genelde toprakların organik madde, toplam azot, alınabilir fosfor, demir ve mangan içerikleri ile bitki yapraklarının toplam azot miktarları yetersiz bulunmuştur. Bu bağlamda yöre üreticilerinin; gübreleme programlarında organik gübreler yanında azot, fosfor, demir ve manganlı gübrelemeyi de dikkate almalarının gerekliliği saptanmıştır.",
+   "outlet": "Tekirdağ Ziraat Fakültesi Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.33462/jotaf.478113",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Comparación de métodos para estimar pérdidas localizadas en riego por goteo",
+   "text": "Bedoya-Cardoso, M., & Ángeles-Montiel, V. (julio-agosto, 2017). Comparación de métodos para estimar pérdidas localizadas en riego por goteo. Tecnología y Ciencias del Agua, 8(4), 117-125. Se llevó a cabo una investigación experimental para comparar las pérdidas de carga producidas por la conexión de emisores sobre línea en laterales de riego por goteo. Las pérdidas por conexión (menores o localizadas) experimentales se obtuvieron como la diferencia entre la presión registrada cada 10 metros y las pérdidas por fricción en cada tramo, que se compararon con cuatro metodologías: la primera es la ecuación de la carga cinética y el coeficiente de pérdidas locales propuesto por Bagarello, Ferro, Provenzano y Pumo (1997); la segunda, propuesta por Howell y Barinas (1980); la tercera, propuesta por Keller y Bliesner (1990); finalmente, se propone una cuarta metodología, en la cual se modifica la ",
+   "outlet": "Tecnología y Ciencias del Agua",
+   "date": "2017",
+   "url": "https://doi.org/10.24850/j-tyca-2017-04-07",
+   "countries": [
+    "CO",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación de la eficiencia del método de riego por goteo",
+   "text": "La investigacion titulada, “EVALUACION DE LA EFICIENCIA DEL METODO DE RIEGO POR GOTEO”, mediante los analisis estadisticos, agronomicos y economicos de tres cintas de goteo (Lin, Streamline e Hydrodrip) con dos distancias entre laterales (1.00 m y 0.80 m), se realizo en la zona agroecologica con suelos franco-arenosos del Sector de Pilligloma, Parroquia Ignacio Flores, Canton Latacunga, Provincia de Cotopaxi. Sus coordenadas geograficas son 00° 54´ de latitud Sur y 78° 36´ de longitud Oeste, a una altitud de 2785 metros sobre el nivel del mar. Se aplico el diseno de bloques completamente al azar, con arreglo factorial de A x B (3 x 2) con 3 repeticiones, ademas se realizaron las pruebas de significacion de Tukey al 5 % para los tratamientos que resultaron significativos, donde se obtuvieron los siguientes resultados como son: para la variable Area bajo riego, el mejor tratamiento A1B2 (c",
+   "outlet": "",
+   "date": "2018",
+   "url": "https://openalex.org/W2941705429",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Drip irrigation efficiency in Brassica spp yield",
+   "text": "The effect of doses or sheets of water application by drip irrigation on the yield of Brassica oleracea var. capitata (col) and Brassica oleracea var. Italic (broccoli), at the Fruit and Oleric Research Center (CIFO) - Huánuco-Peru. The factorial design with 6 treatments and 2 repetitions was used, with three irrigations calculated at 80, 100 and 120% of the mean evaporative demand (ETo). Plant height, diameter, pellet weight and kilograms per hectare were evaluated. Appreciating a significant effect on the weight per plant, equatorial diameter, of the pellets and kilograms per hectare; coming to produce in the cabbage crop 49.66 t ha-1 in treatment T4 (Col-100) and in broccoli 11.14 t ha-1 in T1 (Broccoli-120). This indicates that for cabbage sheets no greater than 100% are required and for broccoli it is necessary to increase a sheet to 120% for the conditions of the inter-Andean valle",
+   "outlet": "Manglar",
+   "date": "2022",
+   "url": "https://doi.org/10.17268/manglar.2021.047",
+   "countries": [
+    "PE"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Caracterización hidráulica del riego por goteo en campo",
+   "text": "Se analizan y proponen métodos de evaluación para determinar en campo la ecuación en gasto del emisor, las pérdidas de carga en ramales y porta-ramal y la uniformidad de distribución. Se han ensayado con ocho ramales y una unidad en campo a diferentes presiones. Los resultados muestran que es posible determinar la curva de gasto y coeficiente de variación de manufactura con una precisión similar a la del método normalizado, pudiendo ser más representativa en la instalación real. En cuanto a la caracterización de pérdidas, la longitud equivalente presentó valores más independientes del caudal que el coeficiente K que multiplica al sumando cinético. En unidades, y ramales, es posible observar el efecto de la presión de entrada en la uniformidad y, así, seleccionarla considerando también el coste de energía. Se concluye que los métodos propuestos permiten caracterizar la respuesta hidráulic",
+   "outlet": "Ingeniería del agua",
+   "date": "2020",
+   "url": "https://doi.org/10.4995/ia.2020.12205",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "BANCO AUTOMATIZADO PARA PRUEBAS DE RIEGO POR GOTEO",
+   "text": "Desde hace decadas la escasez de agua dulce en el planeta se convirtio en uno de los principales problemas para el futuro, dado a eso se comenzaron a buscar e implementar nuevas formas y metodos para optimizar el uso del agua. Hoy en dia el agua empleada en la agricultura se extraer de pozos cuyas profundidades cada vez son mayores, lo que ha ocasionado que la calidad del agua que se usa haya cambiado dramaticamente en los ultimos anos. Algunos de los principales cambios se reflejan en la calidad del agua. En este trabajo se realizo una investigacion para habilitar un banco de prueba automatizado para el sistema de riego por goteo, con la finalidad de poder determinar la precision con que el volumen de agua es liberado en determinado tiempo y a determinado descenso de los depositos del banco. Pues el banco pretende utilizarse en investigacion del efecto de metales pesados en agua de rieg",
+   "outlet": "",
+   "date": "2018",
+   "url": "https://openalex.org/W2902292608",
+   "countries": [
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Producción de sorgo forrajero con riego por goteo subsuperficial",
+   "text": "espanolEn la Comarca Lagunera existe un inventario de 490 mil cabezas de ganado bovino, por lo que, la produccion de forraje es de suma importancia. Sin embargo, los forrajes son irrigados con riego por gravedad y bombeo siendo el agua el recurso limitante en la region por lo que debe aplicar con mayor eficiencia. El presente estudio se realizo en el campo experimental la Laguna (INIFAP), en el ciclo de verano 2019. El experimento se establecio en un diseno de bloques al azar con arreglo en parcelas divididas y cuatro repeticiones. La parcela grande fueron tres tratamientos de riego y la chica dos variedades de sorgo. Las variables a evaluar fueron: indice de area foliar, altura de planta, forraje verde, forraje seco y eficiencia en el uso del agua. El analisis estadistico se realizo con el programa estadistico SAS. Para la comparacion de medias se utilizo la prueba de Tukey (P ≤ 0.05). ",
+   "outlet": "Agrofaz: publicación semestral de investigación científica",
+   "date": "2020",
+   "url": "https://openalex.org/W3141678993",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Sistema de riego por goteo para palma de cocos",
+   "text": "El presente proyecto tiene como objetivo implementar un sistema de riego por goteo en cultivos de palma de coco, con el fin de mejorar la eficiencia en el uso de la mano de obra y reducir el consumo de agua, promoviendo así una producción más sostenible. Se plantea sustituir los métodos de riego tradicionales, que suelen requerir mayor volumen de agua y una labor manual intensiva, por un sistema automatizado de goteo de precisión. Esta modificación permitirá una aplicación eficiente del agua, lo que disminuirá las pérdidas por evaporación y escurrimiento, además de liberar recursos humanos para realizar otras labores de plantación. El diseño del sistema se llevó a cabo mediante un análisis del terreno y del suelo con el objetivo de definir la distribución más adecuada de los emisores de goteo. La implementación de la tecnología de automatización se realizó mediante el diseño y construcci",
+   "outlet": "Multidisciplinas de la Ingeniería",
+   "date": "2025",
+   "url": "https://doi.org/10.29105/mdi.v13i22.335",
+   "countries": [
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "PRODUCCION DE BIOMASA EN MAIZ CON RIEGO POR GOTEO",
+   "text": "La importancia del agua en la producción de alimentos obliga a utilizarla con mayor eficiencia, debido a que ésta forma parte crucial para el bienestar humano y el desarrollo socioeconómico. Los productos agrícolas y pecuarios están hechos en su mayor parte de agua, por lo tanto, su carencia constituye una de las principales fuentes de estrés en las plantas. Por lo anterior el objetivo de este trabajo fue determinar la dinámica de crecimiento de maíz sometido a siete niveles de humedad, seleccionando dos plantas al azar de cada tratamiento para determinar área foliar, altura de planta, biomasa acumulada y materia seca, donde se concluye que no existe diferencia significativa entre los siete diferentes niveles de humedad del suelo con la producción de biomasa en los muestreos de tres fases del cultivo; en las etapas de formación de espiga, fase lechoso masoso y fase ¾ línea de leche en la",
+   "outlet": "Editora Artemis eBooks",
+   "date": "2025",
+   "url": "https://doi.org/10.37572/edart_2803254514",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Riego por goteo subterráneo en cultivo de almendro: sistemas de riego de alta eficiencia productiva",
+   "text": "",
+   "outlet": "Tierras de Castilla y León: Agricultura",
+   "date": "2020",
+   "url": "https://openalex.org/W3170413233",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Implementación de un sistema automático de riego por goteo.",
+   "text": "El presente trabajo tuvo como objetivo el cultivó del tomate riñón variedad Daniela basado en agricultura hidropónica mediante un sistema automático de riego por goteo con control fuzzy. Se definió las variables de entrada (temperatura, humedad, pH, conductividad eléctrica del sustrato) y salida (agua de riego, solución nutritiva); para estudiar las características técnicas de los sensores y actuadores usados en estos sistemas; con el fin de monitorear y experimentar los cambios de las variables, conocer la eficiencia del controlador frente a las perturbaciones del ambiente y necesidades fisiológicas del cultivo. En la implementación se obtuvo los datos necesarios para conocer si el controlador difuso es óptimo o no. Con la experimentación se modificó las reglas de control fuzzy para obtener una mejor respuesta al sistema. El diseño determinó que el tipo de controlador es de lazo cerrado",
+   "outlet": "Americanae (AECID Library)",
+   "date": "2018",
+   "url": "https://openalex.org/W2987591317",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Small Farm Gravity Drip Irrigation System for Crop Production",
+   "text": "This study involves the construction, installation and testing of a small farm gravity drip irrigation system on a land area of 900m 2 (30mx30m). It was done using a network of polyvinyl chloride (PVC) pipes of three sizes (which served as the main, submain and laterals), control valves (located on the sub main) and micro emitters (which controlled uniform application of water and fertilizer directly into the root zone of the plant by gravity). The water application uniformity of the system was determined by measuring emitter flow rates at the times required to fill a container of 1 litre. Fertigation chamber was incorporated into the system for fertilizer application. The average discharge rate from the emitters was 5.5 l/hr. The average wetting diameter and wetting depth of 60 cm and 1.5 m respectively were achieved. The emission uniform of 85% and above compared favourably with micro ",
+   "outlet": "Greener Journal of Science Engineering and Technological Research",
+   "date": "2016",
+   "url": "https://doi.org/10.15580/gjsetr.2016.2.061416105",
+   "countries": [
+    "NG"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mitigation of methane gas emission in rice by drip irrigation",
+   "text": "Background: Rice farming faces major challenges, including water limitation, drought and climate change in the current scenario of agriculture. Among the innovative water-saving techniques, drip irrigation is a forerunner, with maximized water-saving potential, increased grain yield and methane mitigation. Methods: A field experiment was conducted comprising four different drip irrigation practices: (i) sub-surface drip irrigation (SDI) with 1.0 litre per hour (lph) discharge rate emitters (DRE) (SDI+1.0 lph DRE) (ii) SDI+0.6 lph DRE, (iii) surface drip irrigation (DI) with 1.0 lph discharge rate emitters (DI+1.0 lph DRE), (iv) DI+0.6 lph DRE and were compared with (v) a conventional flood aerobic irrigation (considered conventional). Results: The estimated grain yield of rice was found to be 23.5%, 20.3%, and 15.1% higher under SDI+1.0 lph DRE, SDI+0.6 lph DRE and DI+1.0 lph DRE practic",
+   "outlet": "F1000Research",
+   "date": "2019",
+   "url": "https://doi.org/10.12688/f1000research.20945.1",
+   "countries": [
+    "IL",
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Subsurface drip irrigation reduces CH4 emissions and ecosystem respiration compared to surface drip irrigation",
+   "text": "Sustainable irrigation expansion is pivotal to guarantee global food security. Fertigation techniques with surface or subsurface drip lines are among the most promising irrigation practices. Yet, the effect of surface versus subsurface drip fertigation on ecosystem respiration (CO2) fluxes remains largely unknown while there is not available information regarding CH4 emissions, even though this knowledge is essential to obtain a comprehensive overview of the carbon (C) footprint of these practices. To address this knowledge gap, a field experiment was set up in a maize (Zea mays L.) crop comparing surface and subsurface drip (buried at 30 cm depth) in combination with four fertilization treatments (unfertilized control, calcium nitrate and ammonium sulphate with or without the nitrification inhibitor DMPP). Our results showed that all fertilized treatments (except the unfertilized contro",
+   "outlet": "Agricultural Water Management",
+   "date": "2023",
+   "url": "https://doi.org/10.1016/j.agwat.2023.108380",
+   "countries": [
+    "DK",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "An empirical design theory for compact drip irrigation emitters",
+   "text": "With freshwater reserves rapidly diminishing, sustainable irrigation technologies such as drip irrigation must be widely adopted to meet the food demand of a growing global population. Drip irrigation uses a network of pressurized tubes with flow-regulating devices called emitters to minimize conveyance losses, saving up to 65% water compared to flood and furrow irrigation. However, its widespread adoption remains limited due to its high initial capital costs, up to 55% of which are driven by the emitters and tubes. The plastic material consumed by the emitters and tubes is a major driver of their cost. To directly address this cost barrier, this paper details a hydraulic design theory for compact emitters having a common commercial architecture: uniform depth labyrinths with symmetric, triangular teeth. The theory uses geometric symmetry, manufacturing considerations, and clogging const",
+   "outlet": "Irrigation Science",
+   "date": "2025",
+   "url": "https://doi.org/10.1007/s00271-024-00987-7",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A global meta‐analysis of nitrous oxide emission from drip‐irrigated cropping system",
+   "text": "Drip irrigation is a useful practice to enhance water and fertilizer nitrogen (N) use efficiency. However, the use of drip irrigation to mitigate nitrous oxide (N2 O) emissions in agricultural systems globally is uncertain. Here, we performed a global meta-analysis of 485 field measurements of N2 O emissions from 74 peer-reviewed publications prior to March 2021, to quantify the fertilizer-induced N2 O emission factor (EF) of drip irrigation and examine the influencing factors of climate, crop, soil properties, and source and rate of fertilizer N application. The results showed that drip irrigation reduced (p 0.05) affected by synthetic N fertilizer source despite a lower numerical value with enhanced efficiency than conventional fertilizers. The EF increased significantly (p < 0.001) with N addition rate in a binomial distribution. Using the IPCC default EF overestimated N2 O emissions ",
+   "outlet": "Global Change Biology",
+   "date": "2021",
+   "url": "https://doi.org/10.1111/gcb.15636",
+   "countries": [
+    "CA",
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of deficit irrigation practices on greenhouse gas emissions in drip irrigation",
+   "text": "",
+   "outlet": "Scientia Horticulturae",
+   "date": "2022",
+   "url": "https://doi.org/10.1016/j.scienta.2022.111757",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Characteristics of carbon emissions in cotton fields under mulched drip irrigation",
+   "text": "",
+   "outlet": "Agricultural Water Management",
+   "date": "2019",
+   "url": "https://doi.org/10.1016/j.agwat.2019.105992",
+   "countries": [
+    "CN",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Emission uniformity evaluation of installed drip irrigation system",
+   "text": "The main function of drip irrigation is to meet consumptive water use requirements of a crop within certain hydraulic and uniformity conditions. The emission uniformity distribution in drip irrigation systems is important in irrigation water management and could serve as the basis for optimizing water use efficiency and crop productivity. The water distribution uniformity was then evaluated using the method – EU field test. The experiment was conducted at Hi-Tech Horticulture of RAU, Pusa, Bihar. General rating for uniformity are 90% or greater 80% to90%, 70 to 80% and for Less than 70% - Excellent, good, fair and Poor respectively. The absolute emission uniformity was found 95.14% in the drip irrigation system under polyhouse. Hence the drip irrigation system in water distribution uniformity is excellent. Hence the drip irrigation system in water distribution uniformity is excellent. Th",
+   "outlet": "International Journal of Chemical Studies",
+   "date": "2018",
+   "url": "https://openalex.org/W3088515456",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Methodology for Determining the Emitter Local Head Loss in Drip Irrigation Systems",
+   "text": "Precise estimation of local head loss (hl) remains a challenge for the hydraulic design of drip irrigation. This study develops a robust protocol for estimating the emitter hl based on the Borda-Carnot principle. The method requires cross-sectional flow area measurements with and without emitter obstruction and a contraction coefficient, which is determined by the empirical relationship of the obstruction ratio. For comparison purposes, cross-sectional flow areas were also measured with a profile projector, which resulted in absolute deviations lower than 2.6%. Observed and predicted single-emitter hl deviation values were consistent with previous studies; the three examined emitting pipe types had deviation values of −6.67%, 21.6%, and 1.07%. Thus, the proposed methodology for estimating the cross-sectional area can be applied without compromising hl estimates using a single flat inline",
+   "outlet": "Journal of Irrigation and Drainage Engineering",
+   "date": "2020",
+   "url": "https://doi.org/10.1061/(asce)ir.1943-4774.0001516",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Problems and Prospects of Drip Irrigation In Tamil Nadu",
+   "text": "From the study it is concluded that after implementation of the scheme, 93% respondents stated that they have been provided irrigation facilities for farming to enhance agriculture productivity. Around 91.8% respondents admitted that due to the provision of irrigation facilities for farming, the production of commercial crops (89.5% respondents) have increased and 91.8% respondents stated that agriculture lands have been covered under cultivation.",
+   "outlet": "PRODUCTIVITY",
+   "date": "2022",
+   "url": "https://doi.org/10.32381/prod.2021.62.02.9",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Creating small farm entrepreneurs or doing away with peasants? State-driven implementation of drip irrigation in Chile",
+   "text": "This chapter examines the discursive social construction of the introduction of drip irrigation for small-scale family farmers and the relationships between small farmers and the state. The analysis is based on a case study in the Limari valley of Rio Grande, in the region of Coquimbo, Chile. Chile is well known worldwide for the attempt of the dictatorship to promote a neo-liberal political project through series of reforms toward a market-centric society. In so doing, the state lost its role of regulator to the benefit of markets, which were supposed to regulate social relations, resource allocation and financial systems in a process of globalisation of capital. The peasants delegitimise the entrepreneur's identity. The peasants consider the entrepreneur and the companies as profit-oriented with a capitalist rationality in which the territory is considered to be a means of obtaining in",
+   "outlet": "Routledge eBooks",
+   "date": "2017",
+   "url": "https://doi.org/10.4324/9781315537146-8",
+   "countries": [
+    "CL",
+    "FR"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Head loss in lateral lines of drip irrigation systems.",
+   "text": "The general objective of this work was to study the friction head loss (hf) and local head loss (hl) in irrigation lateral lines, consisting of two specific objectives: (i) Compare several explicit equations to estimate the value of the Darcy friction factor (f), arising from different approaches, for small diameter polyethylene pipes used in lateral lines of drip irrigation systems; and, (ii) Evaluate the influence of obstruction and Reynolds Number (Re) on Kinect head coefficient (k) in polyethylene pies with online emitters. For this, an experimental bench developed for studies of localized irrigation was used to control the system and collect the variables relevant to the study (flow, temperature, total head losses (ht) and (hf). The diameters (D) used in this study were 14.2192, 16.0026 and 18.6009 mm. Equations for estimating f available in the literature were evaluated for the dif",
+   "outlet": "UFPEL (Universidade Federal de Pelotas)",
+   "date": "2023",
+   "url": "https://openalex.org/W7119303128",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Nitrous oxide emission and denitrifier communities in drip-irrigated calcareous soil as affected by chemical and organic fertilizers",
+   "text": "",
+   "outlet": "The Science of The Total Environment",
+   "date": "2017",
+   "url": "https://doi.org/10.1016/j.scitotenv.2017.08.258",
+   "countries": [
+    "CN",
+    "NZ"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Influence of Simulated Tembotrione Drift on Growth and Yield of Drip-Irrigated Tomato",
+   "text": "",
+   "outlet": "Gesunde Pflanzen",
+   "date": "2023",
+   "url": "https://doi.org/10.1007/s10343-023-00891-8",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Impact of biochar on greenhouse gas emissions and soil carbon sequestration in corn grown under drip irrigation with mulching",
+   "text": "",
+   "outlet": "The Science of The Total Environment",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.scitotenv.2020.138752",
+   "countries": [
+    "CN",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Advances in designing drip irrigation laterals",
+   "text": "",
+   "outlet": "Agricultural Water Management",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.agwat.2017.12.015",
+   "countries": [
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Subsurface Drip Irrigation Reduced Nitrous Oxide Emissions in a Pomegranate Orchard",
+   "text": "—Soil fertilization is one of the major sources for nitrous oxide (N 2 O) emissions and soil moisture is among the most important factors affecting its production. Thus, one of the important mitigation strategies in semiarid or arid regions is through irrigation and/or fertigation management. The objective of this research was to evaluate the effects of different drip irrigation methods and N application levels on N 2 O emissions. Nitrous oxide emission flux and N 2 O concentration in soil profile were measured in a pomegranate field for two growing seasons under two irrigation systems [subsurface drip irrigation (SDI) at ~0.5 m depth and traditional surface drip irrigation (DI)], and three N application rates (50%, 100%, and 150% of current practice rate). Both years’ data showed that N 2 O emissions has a high and positive correlation with N fertilization events and application levels.",
+   "outlet": "International Journal of Environmental Science and Development",
+   "date": "2019",
+   "url": "https://doi.org/10.18178/ijesd.2019.10.3.1151",
+   "countries": [
+    "CN",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "needs": [
+  {
+   "type": "better_exists",
+   "driver": "environment",
+   "crops": [
+    "mısır",
+    "susam",
+    "badem",
+    "narenciye",
+    "pirinç",
+    "nar"
+   ],
+   "region": [
+    "TR",
+    "ES",
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S33",
+    "S36",
+    "S37",
+    "S42",
+    "S75",
+    "S76",
+    "S90"
+   ],
+   "tr": {
+    "title": "Yüzey Altı Damla Sulamanın (SDI) Çevresel Üstünlüklerine Rağmen Saha Riskleri ve Maliyet Nedeniyle Yaygınlaşamaması",
+    "statement": "Yüzey altı damla sulamanın (SDI) yüzey damla sulamaya göre buharlaşmayı, metan (CH4) ve N2O sera gazı emisyonlarını belirgin şekilde azaltmasına rağmen tarım alanlarında yeterince yaygınlaşamaması.",
+    "shortfall": "Yüzeye serilen damla sulama hatları yüksek buharlaşmaya ve sera gazı emisyonuna sebep olurken, gömülü sistemler teknik ve operasyonel bariyerlerle karşılaşmaktadır.",
+    "better_versions": "Yüzey Altı Damla Sulama (YAD / SDI) sistemleri.",
+    "why_not_adopted": "Toprak yüzeyinde tuz ve sodyum birikimi riski, toprak altındaki hatların tavşan ve kemirgenler tarafından zarar görmesi ve yüksek ilk kurulum/bakım maliyetleri.",
+    "requirement": "20-50 cm toprak altı serme derinliğini korurken kemirgen tahribatına ve tuz birikimine karşı dirençli, ekonomik yüzey altı lateral altyapısı sunulması."
+   },
+   "en": {
+    "title": "Subsurface Drip Irrigation (SDI) Lacks Widespread Adoption Despite Environmental Superiority Due to Field Risks and Costs",
+    "statement": "Subsurface drip irrigation (SDI) significantly reduces surface evaporation, methane (CH4), and N2O emissions compared to surface drip, yet struggles to gain broad market adoption.",
+    "shortfall": "Surface-laid drip lines suffer from higher evaporation and greenhouse gas emissions, whereas buried alternatives encounter technical and operational hurdles.",
+    "better_versions": "Subsurface Drip Irrigation (SDI) systems.",
+    "why_not_adopted": "Risks of surface salt and sodium accumulation, damage to buried lines by rabbits/rodents, and high initial investment and maintenance costs.",
+    "requirement": "Deliver cost-effective subsurface lateral infrastructure that maintains 20-50 cm burial depth while offering resistance to rodent damage and salt accumulation."
+   },
+   "strength": "strong",
+   "id": "m19-N1"
+  },
+  {
+   "type": "inadequate",
+   "driver": "environment",
+   "crops": [],
+   "region": [
+    "TR",
+    "global"
+   ],
+   "sources": [
+    "S15",
+    "S62",
+    "S77"
+   ],
+   "tr": {
+    "title": "Kullanım Ömrü Dolan Damla Sulama Laterallerinin Yüksek Plastik Atık ve Çevre Kirliliği Yaratması",
+    "statement": "Sezon veya kullanım ömrü sonunda tarlada ve seralarda kalan polietilen damla sulama borularının açıkta yakılması veya çöpe atılmasıyla oluşan tarımsal plastik kirliliği.",
+    "shortfall": "Mevcut damlatıcı ve boru üretimi yüksek miktarda plastik hammadde gerektirmekte (sistem maliyetinin %55'ine varan oran) ve kullanım sonrasında tarladan kolayca toplanıp geri dönüştürülememektedir.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Damlatıcı ve borulardaki plastik hammadde hacmini azaltan kompakt tasarımlar ile kullanım sonrası tarladan toplamayı ve geri dönüşümü kolaylaştıran yapısal şartlar."
+   },
+   "en": {
+    "title": "Agricultural Plastic Pollution Generated by End-of-Life Drip Irrigation Laterals",
+    "statement": "Polyethylene drip irrigation tubes used in greenhouses and open fields generate significant plastic waste as spent lines are burned, dumped, or left in fields.",
+    "shortfall": "Existing emitter and pipe manufacturing consumes large volumes of raw plastic (up to 55% of system costs) and lacks efficient post-use collection or recycling characteristics.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Adopt compact emitter/lateral designs that minimize plastic volume per meter and facilitate end-of-life field retrieval or recycling."
+   },
+   "strength": "strong",
+   "id": "m19-N2"
+  },
+  {
+   "type": "inadequate",
+   "driver": "other",
+   "crops": [
+    "domates",
+    "mısır",
+    "ceviz"
+   ],
+   "region": [
+    "TR"
+   ],
+   "sources": [
+    "S46",
+    "S47",
+    "S48",
+    "S50"
+   ],
+   "tr": {
+    "title": "Saha Kurulumlarında Hatalı Projelendirme ve Bileşen Seçimine Bağlı Düşük Dağıtım Türdeşliği",
+    "statement": "Tarlada uygulanan damla sulama sistemlerinin hatalı lateral uzunluğu, yetersiz filtrasyon ve düşük malzeme kalitesi nedeniyle hedeflenen eş dağılım ve uygulama randımanını sağlayamaması.",
+    "shortfall": "Mevcut sistem kurulumları sahada damlatıcı debi türdeşliğini (EU) %58,4 ile %77 seviyelerine kadar düşürmekte, su uygulama randımanını (Ea) %29,5-%63,6 aralığında tutarak su ve rekolte kaybına yol açmaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Lateral boru uzunluğu, sistem basınç düşümleri ve filtre kapasitesiyle tam uyumlu çalışacak hidrolik tasarım ve standart bileşen şartlarının sağlanması."
+   },
+   "en": {
+    "title": "Low Emission Uniformity in Field Installations Due to Poor Hydraulic Design and Component Selection",
+    "statement": "Field-installed drip irrigation systems fail to reach targeted emission uniformity and application efficiency due to incorrect lateral lengths, inadequate filtration, and low-quality materials.",
+    "shortfall": "Installed systems reduce field emission uniformity (EU) to between 58.4% and 77% and keep application efficiency (Ea) at 29.5%-63.6%, leading to water waste and yield losses.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Provide hydraulic design and standard component parameters that strictly match lateral lengths, system head losses, and filter capacity."
+   },
+   "strength": "medium",
+   "id": "m19-N3"
+  },
+  {
+   "type": "inadequate",
+   "driver": "other",
+   "crops": [],
+   "region": [
+    "ES"
+   ],
+   "sources": [
+    "S33"
+   ],
+   "tr": {
+    "title": "Toprak Yüzeyindeki Damla Sulama Hortumlarının Tavşan ve Kemirgenler Tarafından Fiziksel Olarak Tahrip Edilmesi",
+    "statement": "Kuraklık dönemlerinde toprak yüzeyine serilen damla sulama hatlarının ve damlatıcıların tavşan gibi zararlılar tarafından ısırılarak delinmesi ve su sızıntılarına yol açması.",
+    "shortfall": "Mevcut boru ve damlatıcı malzemeleri tarlada kemirgen zararlılarının mekanik tahribatına karşı korumasızdır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Yüzeyde kullanılan damla sulama borularının zararlı ısırmalarına karşı fiziksel dayanıklılığını artıran koruyucu malzeme veya katman standartları."
+   },
+   "en": {
+    "title": "Physical Damage to Surface Drip Irrigation Lines Caused by Rabbits and Rodents",
+    "statement": "During drought periods, surface drip lines and emitters are chewed and punctured by pests such as rabbits, leading to severe water leakage.",
+    "shortfall": "Current surface drip hose materials lack physical protection against mechanical damage caused by rodent bites.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Incorporate protective material or layering standards that enhance the physical resistance of surface irrigation lines against pest bites."
+   },
+   "strength": "weak",
+   "id": "m19-N4"
+  },
+  {
+   "type": "better_exists",
+   "driver": "climate_water",
+   "crops": [
+    "üzüm"
+   ],
+   "region": [
+    "ES",
+    "global"
+   ],
+   "sources": [
+    "S30"
+   ],
+   "tr": {
+    "title": "Kılcal Fitil Sisteminin Damla Sulamaya Göre %33 Daha Az Su Kullanmasına Rağmen Ticari Olarak Yaygınlaşamaması",
+    "statement": "Kılcal fitil sulama tekniğinin üzüm üretiminde damla sulamaya kıyasla %33 daha az su tüketerek yüksek verim sağlamasına karşın ticari ölçekte yaygınlaşmamış olması.",
+    "shortfall": "Standart damla sulama sistemleri kılcal iletim yöntemlerine kıyasla daha yüksek buharlaşma ve noktasal su kayıplarına yol açmaktadır.",
+    "better_versions": "Kılcal fitil sulama sistemi (sistema de mechas capilares).",
+    "why_not_adopted": "Kaynaklarda ticari ölçekte yaygınlaşamama nedeni açıkça belirtilmemiştir (yeni araştırma/prototip düzeyi).",
+    "requirement": "Basınçlı hatlar ile kılcal su iletim elemanlarını birleştiren, tarlada uygulanabilir ve ölçeklenebilir sulama altyapısının geliştirilmesi."
+   },
+   "en": {
+    "title": "Capillary Wick Systems Save 33% Water Over Drip Irrigation Yet Lack Commercial Adoption",
+    "statement": "Capillary wick irrigation yields higher grape production using 33% less water than standard drip irrigation, but has not achieved broad commercial deployment.",
+    "shortfall": "Standard drip irrigation systems suffer higher evaporation losses and localized inefficiencies compared to capillary transport mechanisms.",
+    "better_versions": "Capillary wick irrigation system (sistema de mechas capilares).",
+    "why_not_adopted": "Reasons for lack of commercial adoption are not specified in the sources (emerging technology/prototype stage).",
+    "requirement": "Develop scalable field infrastructure that combines pressurized supply lines with capillary water transport elements."
+   },
+   "strength": "weak",
+   "id": "m19-N5"
+  }
+ ],
+ "rejected": [],
+ "born_for": {
+  "tr": "Geleneksel salma ve karık sulamaya kıyasla su iletim kayıplarını en aza indirerek bitki kök bölgesine doğrudan hassas su ve besin maddesi uygulamak.",
+  "en": "To minimize conveyance water losses compared to traditional flood and furrow irrigation by delivering precise water and nutrients directly to the plant root zone."
+ },
+ "not_found": {
+  "tr": "Kılcal fitil sistemlerinin ticari yaygınlaşmama nedenleri ve geri dönüştürülebilir/biyo-bozunur boru hammadde maliyetleri kaynaklarda detaylandırılmamıştır.",
+  "en": "Detailed causes for the lack of commercial adoption of capillary wick systems and specific cost data for recyclable/biodegradable lateral polymers are not provided in the sources."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.6-flash",
+ "status": "ok",
+ "linked": []
+}

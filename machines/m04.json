@@ -1,0 +1,1013 @@
+{
+ "machine": "m04",
+ "group": "tillage",
+ "tr": "rotovatör",
+ "en": "rotary tiller",
+ "es": "fresadora agrícola",
+ "date": "2026-12-24",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Önce evlat acısı, şimdi yaşam savaşı",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-06-24",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY0NXZVdXWmZiVWN3eWpYNmFfMnNxV2RBQmxRREp1dmpqYVdQbW5wOTg3cXNKMkxUTDJBN1BnZklhakVmN3NrVE1oQ2Q4YlYtOVJZb1d5aFF6a2RMdHEtT2p2QUVTX1BqUmR0OXNMeGs4WFZEQVpPVkwxSmNmZDR4cGw4OGJ2WVB6dnpoVWcybDFxQmpoSHkxOEk1SjBtV2M?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "MEHMET DÖNMEZ VE HAYATI! Kaç yaşındaydı, ölüm nedeni, kaza nasıl oldu, aslen?",
+   "text": "",
+   "outlet": "Yeni Birlik",
+   "date": "2026-03-19",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSHJBUkJ2WHB1REl3QjlaTVc1NkItdEpRR2ZDLWIwaTlZcW5tM2E4UzBGd2V1WlRYNWRCSDdiMTBiTjRIZFNlV3lKNkpadkhWLTNiajhldXJmWmlxeFU0M0dFT0ZoVG5PYnM0VmxYVWNsS0NDU2R6OHl6S0hiQ2p0V19LQjZLQl9sam5IRENaclA3bGVLSTROYnM5TFRRUkJxMTUyMFBOYVJNYWwwS3NYb0VLTWpvc2pYdkE1NzJsaVBaOXNidVZr?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El «culebrón» de la Rotavator: una vecina de Bedia se queja del ruido los domingos a las 8 de la mañana",
+   "text": "",
+   "outlet": "Radio Nervión",
+   "date": "2024-05-29",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMERsRU1GWjRXbkVkOHhLUnlYa0d0YVBsOXFEVzhuZEFiMmJlaW9ZNm9iRkFJWExZUnJRTUdlc2RtcmZvQWNuZnJPYWJ6eWdWSHlPTFJnUnl1N01JQ2daRmJQdlNqRlEyRUVGSTVvSFFSX0Nzdk5NaUhJR1pfa1NtZjhhTGFrNk9TaS0tXy1uanBja3gwSnZhZURBNno5cHJ2cXRvSXRreGVsYllSRW5SRWRYd05qajVQVVNQTVBlYnQ0VHhaOVJxeVYzeFFPUWRqOHhyUA?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Herido un vecino en Camanzo tras sufrir un accidente con una fresadora",
+   "text": "",
+   "outlet": "La Voz de Galicia",
+   "date": "2024-04-23",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxON2lnaG9Ya2diOE9PNjVpS1l4ek5XU3pkUkFZdldMbFk2eG5jYTJyU2w1cjFud3FkMGhmN1VfRmNnSTdsdnBEYVRJTEMzaHZJdDBmWDR6Z3ZUZV9xQkx3N3VNazVJMEgwSUtTVzY3MWJZNUtTMkFHUDZwa0J5clhnSldYNUdMZ3duaUpCS0VsT1V6blEtZlM0OWh4TGRjMzVFemhveE5JWnk1RTZwcnZFU09Qek5ScTJRMG9UalZDSUZ5ZlRwWi1MbENDVWlnV1NtVHJjU3RjQjBYRmU2NlNmNWJnX1bSAYACQVVfeXFMT3ZpS005dW9JYUxzOXZ4NmFFMVFSbmJvc19qcU00QmNNZmZ6WFR5R09qSDZlR0hOaGlTRldBSmVKRzVJOFBzRi12ZmpyVFgwdVFUOVpteFhtSV9KbXJqSTVUUW5mVld1NWxkLWROX2xrZXRKeGZobjlzVWpmcHhEdWY0WWdxaXNldTRQLVd3Tkc4bXFOTlphYUhYWFYwSVRHYndoZnVaTEtZdHNObVpLNHBFVzU0c1RqQmljYWo4cXpXV25jZ2hrQWhTREc3TjFkMER6Q0pwVHJTMHJsaC1uZ0pnWXZoaFlYSGwxTVhxdHNVcmdZbkt6STlYdG9QMVM5bQ?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Farmer killed as rotavator runs over him in Saadh village",
+   "text": "",
+   "outlet": "The Times of India",
+   "date": "2026-10-07",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaURBbEdlWEp1UVhnRXRSZm1MdHpKV0dVY0d5YUpndnMxNXdGZDVfaVVUMHhiaDlrYUUwTHpaenQtMU93NUlmUm5pLWhFMFJnUmVmNGxGSEUyUHhzWXlKaHVkX0k1OE82S01SSkt1WVpVVWlhWkV5RDJRbEtCcHhzSjdSQnkyTHZXSHo5TUxCWkRGcjlDRW5mMzRKUHVvMjh3ZDE3WWY0MDVrU1lsZnVQTnFXa3M5dnZUTmJwY0lIemFIODFMMGVLMDNyd9IB0AFBVV95cUxNX2tlTWt0TmYyVlJvMG9iaGRIOW1GNGJhQnAwZ2s5LWU5UkI0a25OZThsNHlPSG1DU2xDZmdmQW5xTFh6WEFHUWZzSU1EYWplME1hOEpaZzFUc19PODFhMkx6NFlsLW1sN0didWhXbnNBWFpZSnVHWWNHNThHMGMxYnpiYmUzWHlFbG82TkFwX1BjTVhOYkRXTHVZajhwUHNha0hPazhxTFp1V3ZkaWRDTk9QOFNETXJfb2hCNUhTVGtHM0xBSmF0RWZBX0tiUUI1?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Rotavator Market Size, Share, Growth Forecast, 2034",
+   "text": "",
+   "outlet": "Fortune Business Insights",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12T3dHd1dKWVZDNWtwTkF0SEdWZS1jaXpHVmoxMW1GYUw4WGppdWl2NnJnQTRoYWtJdDFoMV9paVdqR1I5UjVZdDBaU2tVUG5ETU5vWlYyQy1ueklENnpUVC1VNVg3ZkxwZ3h4OU10OVE?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Man killed after getting trapped in tractor rotavator in Etawah: Fell off tractor, married six months ago",
+   "text": "",
+   "outlet": "Bhaskar English",
+   "date": "2026-11-27",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNjk3S3VHbzJhLUZIeTVDY3FRSXEyVllJc3hNQW53TVRWWDQyVXlUWUw0Vk5zekQzLXgyS3dRSTFHMlpmaVJReTl1OWdDV1FpZThHM2Fpc2EyX3V4Q3Y4ZWpDWmZKNHVKRk5PUmpBYlBld1J3bklKY0NNRVhROTA4dS15eTQ0WGNvZVFwdFZ5R1IyZXQya19ZVDBXMktsWjJhUTJFZFdUWDBfTVBNQjBoeVNKZWpRUTIwVjB4bDBQX19rYy1QX0HSAcsBQVVfeXFMTU5jSjlTMGlhQUZ3NUVYMDltWU5BWUtuYmRjalByZWUxQ2U2T0pTamdHQXFVenNUTlVGb19lQUJZZDBEaFNxR1c0YVpneG5oOVpTRG1aVXg0dGVxd1QzcU54WHRoN3gyQlV3VHN0cVR6akhIMm5kUjZSZWVCNzRIV0ZhVXJWU2tCMTBnQXJLNHpGMDlfWEpRTzRLcGJxMFZraVFoTEdjTEdhMTRrVVB3RWEwNWFjS19xTy1aX3Jyd2Q4R2UtQnFuRlNHRWM?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Man grievously injured in rotary tiller incident near Ġnejna Bay",
+   "text": "",
+   "outlet": "Times of Malta",
+   "date": "2026-02-07",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOFBZbWpoR0k5TS03aUhIT1VNNDYxSXFBekItdFBMdkFfNVZLTDN4d2daR2JyNVFkZmsyWGhhQWt4dlcxUjVfM3RCcDhoWERYY2NWaHU3clN6c3lRZDFNRUgxdUtOU2lQRDlvMFJCRG9kaVMydWxrQzVldXh5WExqT2p5RWg1SGs1X01YRUdZQzRFOF81Z0E?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Multimodal Imaging Guides Reverse Extraction of Retained Agricultural Blade in Mandibular Trauma",
+   "text": "",
+   "outlet": "Bioengineer.org",
+   "date": "2026-11-26",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlJ1ODZfZVF2RG9ZcU9PeU9acWt4a3JZSVNrakpoNTBiUmZWZ0xOTDBaQ3l6QlBIUUVCSEdGWmNfVlZiOHVXQkdYMW9ibmZGRDdvRkdEcGtnc08wclg2Vnp4a0NfOWh5LWh4SzFYVndwaDJMZFRHaVM2aERxQWVWUHkxeUc3c3NlamdkcTZqc1pZR214S0xmaDduQzV5UjNONmpxM2JuVVpVRzUzNnZ0VEFqRlp6WFd6U3dPTzNn?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Design and experimental study of tillage depth control system for electric rotary tiller based on LADRC",
+   "text": "",
+   "outlet": "Nature",
+   "date": "2025-01-11",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpTTlkb29nQ3UtLUxCOWZ1N0d5UDhNSEdydnpPRWZ1cjE2Q1FuWE9VTkpYemVqbU05VGt6VTBoSWZPUWJxaWU4Sl93QzJlUlJ5NHdFUW5wS3RiU1BYbWZN?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Top 5 Best Tractors for Rotavator Work in India",
+   "text": "",
+   "outlet": "Tractor Junction",
+   "date": "2026-08-25",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUhfclFQSW5aOVZ3T3NrcTRoU1p5RUxQdU9CT0c2NjZNaDE4ZWYxT2ljSnNTMUZRWjRybXM3SlJYNU81bDhVSUtad1NyOUtFOElkdnVPdE9HVDJnTFh0UDM2TC1SczBnanhYODJUU1pCWlVxRm9OWHZ3THppWkN3SHFfWFVBTXBfN0JiMndKbGlUUlVtRXF6eNIBoAFBVV95cUxObGhpbVJXaWhGSTBjNTgyM2laWExtdlZXNHZfYVFOT1lyVzhPSjBMS0NWTU01VWhaMVlOX3hMMlpvSHhhZFEtYzc5U0dDcUJzRGswY2hFeVBIWUF3eEFvelNfd0xIYUVKOUgyN2RCSzlsLXR1eFpjVEFlY1pPZXZNYTRXQlBPVHQyLXc0QktfVVBNMmlvUUdwR0JJVVVLZDd3?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "High-output Standen bed tiller slashes running costs",
+   "text": "",
+   "outlet": "Farmers Weekly",
+   "date": "2024-01-06",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMUtrdWlhdVRPZy14TmlvZ2JzSkxBWGZBZE56UzRmQXFwc1hLNlpBVDFFa2NvZm41UHprY1lIUERrZFFETXNqTVZHWHVxdjJ0Mnh6YTlYcVM1UUJvcmtyVmZzazVmNE1SM3BGMzJJRlhGX0JTNHlYdUVkZGdua25jYjM3XzdjNmJZUVdXeTVyUXVHOEczYS1BQi0zeUV2b19Tc1VvWklKRQ?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Man’s head severed and thrown 5 feet away by rotavator: Got caught in machine while ploughing field; wife c...",
+   "text": "",
+   "outlet": "Bhaskar English",
+   "date": "2026-10-19",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYWx5RFNvYk9oT1NUSnVCR2ZmeEM0cXFTbHhyRmxnOVFJbjhUZkZ1dG9kTllWUDVKWGxNc1lvNGhZOVZ1TmxRc3NxRnJmQVhMVHZQQmdJUk5vV3V3NFZOZ2I4TDY2ZXNUcW5LeXU0YW04MVd1dUYwNTktZklHQkNUUVlhVFhnVnRXVGduaUtyS0l2VzBFUTZOamtwV1hFSC14RDJSandFcmxUNlZyMGw2aUQ3b0hydnAwTmtWdnB3bW9LeG5wMV9hZUF6Y9IB0AFBVV95cUxOYlNTekt3bTc4VFExYmFyZ2ZXandSWTJZRUN5V2R6a2pKY0hheWJMN3BkVk9RVFNmeGhFWDJYUDg2TlByazJlNUphcWNXYWxRR1FYajNHRXZreldjMVJUZGlNc1pLS0FLRlhqMExZVmdDMGhUNEg5cHd1Y2ZndktzdmNVVEJwMjRjb0QwU0hjQzFZSWlsWTdBOTJQcnkwSllkQVRKSjlpeFotaDZQVGxDbFE1THlSemg2TVdrMmFsZUV1U1drZ2F0V1F5TDk0UUhF?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Cambodia - Scaling up integrated rice straw management for reducing black carbon emissions",
+   "text": "",
+   "outlet": "Climate and Clean Air Coalition (CCAC)",
+   "date": "2026-01-08",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd1p6VkNGWlZIM0JnLWVuWEJ3eWtLaFVHdUhrVk5VNVlDNkQtR3ljRUlFbkNMdkQwVG1YNVFFdTdVdHUxQzRPWkp3eXJQUGVJMzhQOW04dDFsdTlnX3k1QXR0eXVuZkVEaVFueWtpaENhcDhjWnpkbldHS2F5bEJGZjgxZU02TlJGSUt3QVlEcXFwRTlXbzBpb0d6ZWM3VGlydDZmaFdiaHhZcHJydGpjNkgyTWVkRFNMMDdz?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "11-year-old Mehmet, who was trapped in a soil processing machine, died, and his father had a nervous breakdown at his side.",
+   "text": "",
+   "outlet": "Haberler.com",
+   "date": "2026-03-19",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRTlKQWFTLW04bGVDRHl0d3B5RGQ5UEl0S3RjNjc5LVRqLWRJRi00SUtPdWJUZVNZYUlaTWJqcEJ2eFdwd1JHNjFJTHZ0Tk4xekgtMUhJRlhnMXBGM3ZBWm5UU1ZVd2VEc0lYTHFuajFhYng0QndYMnE1RDUyakpIUlhJazM?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Mahindra Launches New Rotavator Series For Heavy-Duty Tillage",
+   "text": "",
+   "outlet": "Motoring Trends",
+   "date": "2026-02-27",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSm9WY0pOZ1VDZmh6SHJMbVRwaHdITktWbmhyalhWUzhlaldXYk9HLXNPdWdJejZNYzZMZ1lST0ZVUE1mZEp5VUpDLXF0b2c0SHROZmc1czV3WFpiaXJZN3JpSXZ2VkVKczMtS3ZUbFlkZzQ4bDFzVWFzOHkxWElnRlllem1sRURmVDJ3VlpfZGN0SkJvcGpLaDVfczRLNVlPUmdDNDRxUTZiRzFBQ2c?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Minor dies after getting trapped in tractor rotavator: It took an hour to retrieve his body; had gone to he...",
+   "text": "",
+   "outlet": "Bhaskar English",
+   "date": "2026-11-02",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcVV0T0hwSUI5ZldocXhSQXlHRFhXeXh0Z3haU0s3UENGczA3YjZzU0JNN1EzYS1qVk1YbWpiaFJpdHVwZnp4TE9qM3g1UG1xVXUtSnA0NjZyR2o0Ukpob0xVdHNzRmJqckVMY1RSdkdMYWJKa3lRQTJMUDVhUVF2cXRfdGVvMk4yblRUMXBoSDZudjNUN3ZiaTVHZGg4RVJBTmV5cEg0VjJFWDFFTWNpNU5uU3JaYzlHSzhRb2IxTdIBxAFBVV95cUxQelRnNWkxQTFNaEVYcDNVS1BfSjBUU2hLR2hraFQzdjhvUFN4TkVZUzBkN1V3bnhldFdZMThZRWs5aEVITkhZMGNPTE1fdGtKRWtkcVNmV3NoY29CQ1dodU5UM1NaWVFHbE1sN3BBUWJ3X2FYVzRVUlRCUi1HT0Nydkp0X2dtWkx3aTVCQ0FoM2V3T0g4X0NxblVoQXVzU1FxNDU0VjBFWVhmOWFfLTUxV2poYjV1YUJYc1F5Y1N2QjhIeXJQ?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Analysis of the interaction mechanism between straw soil rotary tillage blade during rotary tillage process",
+   "text": "",
+   "outlet": "Nature",
+   "date": "2025-01-03",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EUzQ5VEY1Tzg5Ulp2SERoNXZocjdkVk8wTjJsT1FyWUxhbllVdGtZclpjeHBxY1I0NVl4Z1JZQ0d2dVY4NlJma0R6Tk9hYjRnbXBpRlR3WC1KQUk3U1BN?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Man's head severed in rotavator accident: Body mangled as he tried to climb onto tractor while ploughing fi...",
+   "text": "",
+   "outlet": "Bhaskar English",
+   "date": "2026-11-22",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX2NuOUZzbklaeWgyUWRwZGlzaE00MkNkNGxRaE0xX3VfSjZMLThuVFJHVF9xNThjdHpSWE5vMU4ta3dyMDQxNTJYZU5ZeW1MZEc0ZHNIWkR4aUlDaFd1bVdQNVcwYVZlaWRSNWtaeXVmZnJKMHBSbkx6X3VZa3czd29PXzgyVW84MGZQVDVjcWwwc2htRUhSX0NGeEVRVnFTdDBBQW1iam0tVWNua3hSLVhnUzVncVBFTUpSQVN0bXfSAcYBQVVfeXFMTUdEV1ZNeENjZDVRZWgtOHZNa29zS05MQl96bnplOEpaMVZCNFNnVjMzMk5CRXhYTVV5M3IxeXBzaDRYTW9mVjRtSGZOLTNZcGlic2NHWlZnR0FIeTFucTV0ODItbTFWbzQzX2ExdHUwdS1FSXJNbHVUSnV5N1YweEhLWWFUUnQxLUU2aFI4VlRBeF9VNmllb3pDZWJmanRhSWs5RnowTUllRTd0SThCTkYwRDJuVkhLTERIeXZtelZoS0t2NTBB?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Design and assessment of tractor-driven chopping tilling and mixing machine for in-situ management of paddy straw",
+   "text": "",
+   "outlet": "Nature",
+   "date": "2024-07-27",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nUHB3bG5xTE5WS0R2cTZadXVSWEpockExMXNqQW14dm9hUnFHcnJEZVl4ckpySXBQdUNKcDl0R0swTDNKVHhuUGVuNmhuMGNCa01BSWxIU1pTZnBqeVlV?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "13-year-old boy dies after getting trapped in rotavator: Accident took place after falling from tractor dri...",
+   "text": "",
+   "outlet": "Bhaskar English",
+   "date": "2026-06-12",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeC1CbHFsWDRzbzhJLWlCVGczaTBwd09OUVdNcm9WTTh5bFMwNnhwRndLWkQxaEI1SlFJVVRVM093UDBvUzgweVBIUEFqdmdQaFJXVWgxcWoydlgwcEZkWFlNNVBKZHB4U2FWblRYekJxSGVNSGpDQUFXSXdLV0w4NkF1dm0zMGlyV0hNa2FrQ3dtdzBFS201RlFON0ZwUXlRUEllN0N30gGrAUFVX3lxTE16RUtCdzZsdGZaeFJteF9PYkNNaEFwckZrNmE2dmdQQnp3ZzFaejBOV05zaXBEemFuOTR1TVQxb1UwX25GMEtQQ3RwT2RwcnY3SzhlQVdBTnhlM1JtOFU5cW81UHlsUmcyb28xdWdmMkFaamNWbHk5NkhKUHZiR3BPUHkzX3Byc3lUM3BPQVdoZVVaZGNnNTBXeUFyRndKR1FRWWpZa3BVaW9UWQ?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Rotavator runs over two brothers, killing them: They were playing outside their home in Lakhimpur Kheri; fa...",
+   "text": "",
+   "outlet": "Bhaskar English",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYmlYOUVLSW5PLS1qczVvakVscEt3ZmlsRGpNRllORUFNWWpYczNpb1B2OG1nMVB5NXlXVUdLTERPMTZNeTFNbU1sX3NYQ0MzYkxEZGVDUEM1VDJxdnMwMjRMd0JVRTFudXljYkNBVU1mS2F2amROMUhaN1R1Q1Y0T1BDZXNCRWdvaVpKNGdxbENEXzZFSVJXN1ZKemVlaGR6TEpYa29jTzgwX0NfREcxNVBmc0p1WUpCcl85SzFWdWpNdEYzdHRDZFotSklOZ2fSAdQBQVVfeXFMT1Z2YkxmUmFjN2hSRG15QW80UHFET1R6eTdRZlU2LUV0TnlrU3BwQ2JSdVhLNjB2WVQ3a2lrSUZxR2hVMThrSzZpdWdIUHQ4Tkh2NFdwZ2JseV93SDN3eE5aX0hvNUdKWWliRUtTZFRPUk9pbUhVSlI2YjVIWHd5c2dBeVVZbjlLb29DTjl2Rm5QNUhueVZzaEo3Rkp2NFJwYnRYaGJSS3R0RHR5bWxMVVFHY0RXVHB4YzJfc2Z5WFZ4VVhHMEh4VUE2RVJHQ201cVNLdTQ?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Burglary conviction for man who took rusty old rotavator from 'derelict' home",
+   "text": "",
+   "outlet": "Leicester Mercury",
+   "date": "2024-10-27",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZklNNWk4U1ZzaVpiSGFFZHFOYnhreE54TEVKY3JpNnR6bTBrdmplRW42MEJudWZ4aWEtZ0VDeVh4QUJlQjFEWWZVR2ZHY0dCS082TV9MSWpsSHNCMlRNZFMteDMxU0tMT2Z3ZzlQek5EaDN6RUFXU2JONmdZSFhQTENKMjhaNV9KR2JVTEhTU2FTTG1kU3fSAZsBQVVfeXFMTThLN0ZiN0VOeFJnSFJ2UHIzU2gxVFFKQkJ1T2hXMWFtd0JxSFBtanh4VG5iM0pxOHFfV0RMQTBLMnJLMTgxa2JmNllNeEVGOEJjUkE5bm1lcHNCV3Foay1JSnZSMkZlcDFMNkxfTmRsYmlnR2dJdU1sd2xKYlUxdG9vTEFpN0JCNUh6bFQyZHpHbVdRYnFuVU9LVVU?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Why I chose the Mahindra Jivo 305 4WD mini tractor among other options",
+   "text": "",
+   "outlet": "Team-BHP",
+   "date": "2024-09-06",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd2ktdXRzMC1JeGVFMF9EenlWSU1nUHBXdWdiYWNBWnN2RHZiNVE0NURJMHRMcUFYci1oUVo2eHhYX2szUzFVaHJReXdmSnc3bDNvT3pzeWpBMklMb2JaYzZNTmJaZjg5ZzFRLUM4c3VjRjhCdGFnTXg4M0k4Yy04eVBIQnhCRXhXSlZZbmZfdjZGSkxFT2lDSkJtSmPSAaIBQVVfeXFMTWVlZVhVVFpsQjAwSUNTR2w0MTNuQWhOWVJuTkdzTDJaUk1ZSllySG1kRUdmVWlJM25ONG1UVF9fUEZWMTY3a014b0t6OVFveVZ4WGFHVzRyQThPOXRIcjN1UE1UWHlNNFVSbEZmLVlYY3BkU2FieHJKbGhoMm1Xc0wyamR0bG9YdmNaN3pPUk4wU2w1Nnl2NlZ1NkdZdmp5Yk9n?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Mahindra unveils new rotavator series to deepen farm mechanisation push",
+   "text": "",
+   "outlet": "ET Auto",
+   "date": "2026-02-28",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOelRJRlZkUm9pejlJWVBWRzhvaXVRa2lmZFFhQ3p0WVYxTGRGSDlwZWI1YnlIbi05RFMxSHZnWDVwdGVzMko4b3I1UGluUDlwY1oxVnpxa3E4dklsY09hakVWWEFQWHRmZ0ZjRktaVGhjRFpkc3NSQUpiVUJmdTQ4ejA4eE0xbjN0eGF2VTJuTGxjMDV1Wk1RZEp2eHdab2ZHV09vbnNFdmhZWE9kT1lZOUNzTVgzTXpXTGVaVDhHUWxMQ3NLZ3hYYUxGM1MyUE9YQ0VZ0gHYAUFVX3lxTE9CZVRQdlY0MzNhbzJ1QVpZVUVBamkwWW02UkZWOGxDUHp3UEI0TS1uS3FmU01qaU90bFdrN1hEaWRqOWVUaC0xdFllRHpKdDhfME9jMVZjRkdrVDk3ZmQ2dzNWQUl5WE4tRnhVVFZ1T2NpejdsX1BHM2FHQW41OU55ZHdSLVZ6RndjUXhIMW9hWFk4azdrUWNla2RIUUxjczlvSzhEWEZONnM2Q01GNlZqQUNTYU13ZzlXci1RSTA2b3RESm1KYXQ2ZnR4a1N2OEl1SE5OMldDOQ?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Young man dies trapped in rotavator in Vidisha: Body torn apart while trying to remove cloth stuck in machi...",
+   "text": "",
+   "outlet": "Bhaskar English",
+   "date": "2025-11-10",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNaG1EaDVOeTBERkItM2JSc01aVG5wQU1kVk1sNjJscXB5MjNxdS1uQlBfSEY4NklSUFY1R1dhMGl0UllJYXVtUjVMR09UN0ZMUDBHWTZwRW1XRVItVkJBN05GbWpsMnpONV9LeVo0UmdMMHlVazVLZVFZTUQ1bEFJT00tcXpGVlVkWDJpU1NpdDNuOE9kVnJXdHdNRlZ5LTVyUG5JOElGVGRLak5LY0NEMjZHNkFWTHNOVkktNms3aGVRcjIzS1h0dUlIamItQ3dvX05YNEFGdWJRMFRqVzY3ZUhuTVF0RTM5WEs4eFBBY0tzbmlmcTF2d1F4RnFoQTU3cVFDSFhZd1ZzTWdiREZseTJlYV9vb2tqNTBRNjBtZF91c2czZ0HSAasCQVVfeXFMUGoybWZVZ3dQZ245X3B1aEEwbWpGeE9vM1k5OEpmUDdzZHNlMElWT0xYRzRPeXZpUWROU2txeGZGNXFmWDVyOUhIeDFzX2R1dVhvdWlXM2VYdmpsTmdSR0MwdmRuamR5NXV4VFpmMHF0OG1MaHk1Rjc2c0hWSWQxWG03R2ludkdCdWdqYjlBWlU1NmZNM2hpT1JoM0tuNEllM013b09rNjV3N3p1MFk1ZloxaUxnak5oTFJyTk0zb3JiSjJBVlFVME1tRnpWaWZ4MHZWR0V2aFJQenZ5VS1GaG5NSXI2LWhnMlRFWVJITHgtQV9XUHU3Tk1PdTRJaEE0aFduX19pMm5DSzBOMmZBb0xUVnc5Nzk0Y1dUbVltWjB2R0tXYU9aU0VHcjA?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "More farmers fielding machines to fight labour shortage in Karnataka",
+   "text": "",
+   "outlet": "Deccan Herald",
+   "date": "2025-04-21",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ2tLdFJKcmhHRmZGelhuXzh0VDRfR2d6TEZXVVhNRU9GZjFYZ0g2QWVoREM0R1hRMWNkY0pxVmZkRDBuemRVZVZsMWx4enRrOFhSSXB1Z0tnUlRnOGowZVlET180cGgwWkhvRk9OM2RVcGZQS0ZiM3YwRVVvU3ZuTUZ6Zk44aVdnaXFQVm10UlNFYW1XeElGY0EyQlZ4VnRmS2IzQm5aZHR5X3BS?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Teenager dies after being trapped in rotavator in Prayagraj | Hindustan Times",
+   "text": "",
+   "outlet": "Hindustan Times",
+   "date": "2025-12-04",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd2JxeFh3c1VlR3FwSldfeEtRQW5ZTExhbEc2Wjd4N0E5S1JhUXNIcnVEd2llUmFDeWFvX2FwRkNUY0FlVnZLMllTcEZRYXVMS254SEhiWmI4VHVVbFg4Uy00QVV3MVpLWHZQaTJXcmVZMTNiZy1DdWNDeTBkWm5OMXBidWsxdmxLNjhVd2RJNVdocUxWZHdaSXVFUnBBdFlBNVpmclZENE43OW03X3gwdE9weEJjZWM4OFFwYVpkX2tTeTTSAcgBQVVfeXFMTzg1eElEbHEyTEUzV053bThPU3ZqMUpCbGFwR2lMUVNPWm9xUXA2Nk9uSnFVbkVkWGFrVFgzN3ZRR1BqOHI4MEQ2RWtIeWlxWVR2MzNPM0lyWTk4d2FHRTVlOTNzYzJueTBOX3RvSkJjVm9aYUVSNnpFRm96Zmc2WklTWGF1S1ZPMF9VQXJVVGUweDVtaXREaXpQMUJaY3dURmxLZzQxOGhZXzNwMnc3aGJ1Y1k0VGdsc2E0TmlsX2dxem9rTWpad1Y?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "61 year old man injured in accident in Mġarr",
+   "text": "",
+   "outlet": "TVMnews.mt",
+   "date": "2026-02-07",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5dzVLRHluSmR5UUhjeHdNaDItUFFESU0wN0V5aERzc0RHc3hDdmpMeVBJanVNRUtkS2NhT2xETVlYcGh1ZzhnRnUxMk9qNnpLQU9MSFNJWDI5RVFLaWZ0NFBLYjVQRHFiZmVqWEJrWDhNRDc1Z291TnJqUzA?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Farmers learn climate-smart farming practices under Khet Bachao Abhiyan at ICAR-MGIFRI, Motihari, Bihar",
+   "text": "",
+   "outlet": "Indian Council of Agricultural Research",
+   "date": "2026-06-16",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObWZ1czI1cjk5YUhlQ3ZpV2JldG9xb0xBcUpWcVBublZKZFkyelpvYWR2cXozM0p0VF95UlZUOUltZWJlYU8zWWhVa0VIdWlPMlNuVVVuZWR0NUxWcnZGQV9IaTZQeWw4bUg5SlFzdW5aN3JVYmZNcTZLU1JfLTRrdkVsYXJlNnN2cmVWZDhrTmZ6WGJKTk94d3dyTFprT3RXSmFCWkpVRGpYUmxnc1Y2Mk1OUENaOGk5eTl2M1d3?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Mishap Averted: Ara–Sasaram passenger train hits rotavator in Bihar’s Bhojpur",
+   "text": "",
+   "outlet": "The Avenue Mail",
+   "date": "2025-12-23",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS0ZrZDM3Z21HdnhIbmVpU0l6TXAwUTE2LWlaZUVWS0VieWhGdC0yYXo4bDV0dnhnUHkxUGJUUlM2WGhoTTRWUU83YWMtVkF4THFDSkpIWHQ1MWlIckcwTVpJTlRPdWZVZFVDV0M0cGQ2cHB5U2hPM1hRWXc1RHZKaFJhTGctenU4MnVMUmFyNHphdmMyUXdvdFc2bENxVGM?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Youngster Crushed To Death By Rotavator In Khammam",
+   "text": "",
+   "outlet": "INDToday",
+   "date": "2025-11-15",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LaGZJWENVZVZtODNLNFdtdmJhRklLN1N3V1ZkQXpMeWowdUJvSGc1bzRGUTd1OUQwREhkd09PTTVGR05hd19TenJVXzF4ZDYyLTBQRWNlZXlMeDI4T0QwLWgzX1BuZG9DLXZ2MC1pODgzVzZhUWRENWdVY1U?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Integrated rice straw management to cut carbon emissions",
+   "text": "",
+   "outlet": "Khmer Times",
+   "date": "2025-08-13",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb01aa2dvaE5YRU41NS1XTUJCdi0za3NhZEhSQndkZjZ6VEpOSkY5YzFhTnVQdkNwM0R3Z0JmZUxtSWpSR3NiVkxwdXNxclF3X1FydThELUtRVTdOMmYzaFo2OEFpVDk0SWtmXzZucGhLUW9ic2RHUmx4b25fblRZSkdlWVpxNXczY29McWVseDliVWdzSmdHNmFTSkw?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Mahindra Relaunches Rotavator Range with Redesigned Mast and New Look",
+   "text": "",
+   "outlet": "Autocar Professional",
+   "date": "2026-02-27",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM2JwSDJkQVU2cmpORTh1ZENsMEZyem4wUDZVbFNZRmVtQTFTTEJFQkN3S1plZVZZQmhNeDdBbEpMNnhlOVlXazV1Wk1DWmJKdHJTTTBCelVKZUYyb21aRUE2YzJjTjlFUjdCRjZjdnZqUDZBQ2VzekNhR0Nfbk5Sa2l0YkZVQTNvV2ZJYVJHUGwxMnp5dlJYbnpzTERPdmNjWVBnMFpia1A2c0nSAbMBQVVfeXFMT18wM1NpaGZPblljM0U2T0FjRG9kYkEwanlycFlEZUtCcnFnc2J2T2xadlJUNTZxLVVJc20waU00alBSZlI5cGJmbXNnYkxLVlc3RVBFc2N6WUZqbjVhNjhVTy1EQzBvVnAxQlFab1pMMnZuQk04R256VHRBZ3Y3MjUwTFdlZU13cnM2blRvVG9iSU1OLVVOYlNSbTZtX3YyLU85eFoweGhpalBOV3RQajA0eGc?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kuru tarımda farklı toprak işleme sistemleri ile buğday üretiminin enerji kullanım etkinliği analizi",
+   "text": "In this study, the four different tillage systems (1 (no-tillage (DE) (no till planter); 2) conservational tillage system (KT) (chisel+ disc harrow+planting); 3) reduced soil tillage system (RT) (rotovator+planting); 4) conventional soil tillage system (GT) (mouldboard plough+ disc harrow+planting)] were compared in terms of energy use efficiency under dry farming condition for Bezostaja-1 wheat cultivar in Sivas province. Energy ratio, specific energy, energy productivity, net energy and energy profitability were taken into consideration as energy parameters. The highest energy input was obtained as fertilizer, seed, and fuel +oil energies in all tillage systems for wheat farming, respectively. According to results; the highest and lowest energy values are obtained in AT (4.87) and GT (4.53) systems respectively, while the highest specific energy value was obtained in the GT (3.25 MJ kg",
+   "outlet": "ANADOLU JOURNAL OF AGRICULTURAL SCIENCES",
+   "date": "2019",
+   "url": "https://doi.org/10.7161/omuanajas.418694",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S35"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "AZALTILMIŞ TOPRAK İŞLEME YÖNTEMİNDE YAKIT TÜKETİMİ VE ÇİZİYE GÖMÜLEN ANIZ DEĞERLERİNİN DERİN MAKİNA ÖĞRENME YÖNTEMLERİ İLE MODELLENMESİ",
+   "text": "Dünya da olduğu gibi Türkiye genelinde de topraklar yoğun ve bilinçsizkullanımı sonucunda kalitesini kaybetmeye başlamış ve verimde önemli azalmalargözlenmiştir. Bu nedenle ülkeler birim alandan maksimum ürün elde etme yerineoptimum verim hedeflemeye yönelmişlerdir. Optimum verimden kasıt minimum enerjigirdisi ile toprakların verimliliğini azaltmayacak tarımsal üretimsistemlerinin kullanılması ile üretimin gerçekleştirilmesidir. Gelenekseltoprak işleme yönteminde yoğun toprak işleme ekipmanlarının kullanımı sonucuverimli üst toprak katmanı su ve rüzgâr erozyonuna maruz kalarak kaybolmaktadır. Bu nedenle günümüzde azaltılmış toprak işleme uygulamalarının kullanımı önplana çıkmaktadır. Azaltılmış toprak işleme yöntemlerinde yakıt tüketimin dahaaz olması ve etkili bir anız yönetimi ile üretim yapılabilmektedir. Tarımsal üretimdebilgisayar destekli modellemeler üretime başlamadan önce ve üre",
+   "outlet": "Ataturk University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7239650413",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S36"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Ağır bünyeli topraklarda çapa bitkileri için tohum yatağı hazırlama üniteli ekim makinası geliştirilmesi",
+   "text": "Bu çalışmada, ağır bünyeli topraklarda tohum yatağını hazırlayan ve aynı zamanda sırt oluşturabilen kombine bir makinanın tasarımı ve prototip imalatı amaçlanmıştır. Makina, lister, toprak frezesi ve pnömatik ekim makinasının tasarlanan şasiye montajlanmasıyla oluşturulmuştur. Denemeler, sonbaharda pullukla sürülmüş ve sürülmemiş parsellerde yürütülmüştür. Aynı zamanda geleneksel yöntemle ekim (pulluk+diskaro+ekim makinası) yapılmış ve her bir yöntemde elde edilen filiz çıkış oranları kıyaslanmıştır. Denemeler iki farkı zamanda yapılmıştır. Tarla filiz çıkış oranı sonbahar toprak işleme yapılan parsellerde prototip makina ile ekimde %73.04 ve toprak işleme yapılmayan parsellerde prototip makina ile ekimde %76.05 olduğu belirlenmiştir. Bu değer geleneksel ekimde ise %31.43 de kalmıştır. Geleneksel ekimde prototip makinalı ekime göre 2.51 kat daha fazla yakıt tüketilmiştir. Prototip makina",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7241873906",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S37"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yerli Yapım Çift Çeker Bir Traktörün Güç İletim ve Hidrolik Sisteminin Performansının Belirlenmesi",
+   "text": "Bu çalışma ile yerli bir traktör firması tarafından geliştirilen powershift mekanizmasına sahip traktörün tarla testleri yapılarak sistemin performansının ortaya koyulması amaçlanmıştır. Denemelerde kullanılan traktör 140 BG’ne sahiptir. Denemeler çizel, dipkazan, diskaro, pulluk, rotovatör ve pülverizatör ile yapılarak; tork metre, manyetik sensör, load pin, basınç sensörleri, yakıt sayacı kullanılarak kuyruk mili torku, patinaj, çeki kuvveti, yakıt sarfiyatı ölçüm düzenekleri oluşturulmuştur. Testlerden önce bu ölçüm düzeneklerinin kalibrasyonları yapılmıştır. Ölçüm sonuçlarının ortalaması, maksimum ve minimum değerler, varyasyon katsayısı, standart sapma ve tek yönlü varyans analizi gibi parametreler ile sonuçlar istatistiksel olarak değerlendirilmiştir. Çalışmalar traktörün 1000 rpm devrinde ve M3 viteste gerçekleştirilmiştir Çalışma kumlu-tın bünyeli, %19.2 nem içeriğine sahip ve 2.",
+   "outlet": "ANADOLU JOURNAL OF AGRICULTURAL SCIENCES",
+   "date": "2026",
+   "url": "https://doi.org/10.7161/omuanajas.1698040",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S38"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Significant Law Amendments To Prevent Road Accidents In Rural India – Motor Vehicle Act",
+   "text": "India is an agricultural country consisting 67% of rural area geographically. Agriculture and its confederated conditioning act as the main source of livelihood for further than 80% population of pastoral India. It provides employment to roughly 52% of labour. Its donation to Gross Domestic Product (GDP) is between 14 to 15. The Government has introduced several schemes and programs that support the lesser robotization of Indian Agriculture, in the light of its commitment to transfigure the husbandry sector and double growers’ income by 2022-23. The Sub Mission on Agricultural Mechanization of (SMAM) is an important action of the Government, in this direction. The country is developing day by day and inventions also take place with a growing country, we also developed it by using innovative products which are discovered for our ease. We’ve to remain in sync with inventions to remain up w",
+   "outlet": "Asian Journal of Multidisciplinary Research & Review",
+   "date": "2022",
+   "url": "https://doi.org/10.55662/ajmrr.2022.3301",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S39"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Tillage Operation with a Tractor Drawn Rotavator Using an Embedded Advisory System for Minimizing Fuel Consumption",
+   "text": "",
+   "outlet": "Journal of Biosystems Engineering",
+   "date": "2023",
+   "url": "https://doi.org/10.1007/s42853-023-00207-8",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S40"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of Hard Chroming on Wear Loss of Rotavator Blade",
+   "text": "Rotavator is the most important equipment which has been increasingly used in agricultural fields. To decrease the human effort and total time required in soil bed preparation. During the working condition, the rotary tilleris subjected to extreme abrasive wear. This problem is faced all over the world. Which considerably affects the service life of the tiller blade. Due to the abrasive wear, the rotavator blade requires frequent replacement resulting in increasing machine downtime and maintenance costs. So, it is necessary to improve the service life of the tiller blade. In the present research work laboratory test was conducted on rotavator blade specimen. Hard chroming is used as a surface modification technique, experimentation was conducted to evaluate the effect of chromium coating on the mechanical properties of the base material. The addition of chromium increases the surface har",
+   "outlet": "International Journal for Research in Applied Science and Engineering Technology",
+   "date": "2022",
+   "url": "https://doi.org/10.22214/ijraset.2022.47053",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S41"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Research Status and Developing Trend Analysis of Rotary Tiller",
+   "text": "Rotary tiller is a common soil preparation machine. It has the advantages of strong soil crushing ability, fine topsoil and ground leveling after ploughing. It can reach the ready-to-sow state after one tillage. It is widely used in the production of rice and wheat in the north and south of China, the planting of potato and greenhouse cultivation. With the continuous changes in the existing soil tillage structure, as well as the prominent problems of soil compaction and the upward movement of the plow bottom, there is an urgent need for major innovation and development in tillage and soil preparation tools. This article describes in detail. The structure of the three types of rotary tillers, analysis of their work characteristics and problems in their operations, and an explanation of the research status of rotary tillers, and on this basis, discusses and analyzes the development trend a",
+   "outlet": "Hans Journal of Agricultural Sciences",
+   "date": "2021",
+   "url": "https://doi.org/10.12677/hjas.2021.116077",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S42"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of Electro-spark Coating on Wear Loss of Rotavator Blades",
+   "text": "Rotavator has been increasingly used in agricultural fields. Under abrasive conditions for ground engaging tools, rotavator blades require frequent replacement resulting to increasing machine downtime and maintenance cost. Electric spark coating (ESC) technique was evaluated on two different commercially available blades with tungsten carbide, Stellite-21 and chromium carbide coating materials to improve their life. Coating materials were applied with three different thicknesses on the blades. Wear loss of the second blade with tungsten carbide 4th mode treatment was about 0.80 % per hour less than the other treatments for both blades. Hardness (58.33 HRA) of the second blade with chromium carbide 4th mode treatment was highest among all treatments and blades. The build-up height with chromium carbide 6th mode treatment was 160.8 µm.",
+   "outlet": "Journal of Agricultural Engineering (India)",
+   "date": "2018",
+   "url": "https://doi.org/10.52151/jae2018553.1657",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S43"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Tilling tests of rotary tiller and power harrow after subsoiling",
+   "text": "Soil preparation is one of the most energy-consuming activities in plant production. To reduce the operating cost and the soil compaction effect, researchers have tried to decrease the number of machinery passes required for soil preparation, including using a rotary tiller and a power harrow as potential devices to incorporate with a subsoiler. In this study, field tilling tests were conducted using a rotary tiller and a power harrow under with- and without-subsoiling beforehand. The results in the field without subsoiling beforehand showed that both the rotary tiller and power harrow had mean negative drafts of −4.31 and −1.98 kN, respectively. The rotary tiller showed mean negative slip of −1.09% while the power harrow showed mean positive slip of 2.40%. The negative slip implied an amount of surplus thrust to push a tractor moving forward. The rotary tiller generated upward vertical ",
+   "outlet": "Journal of the Saudi Society of Agricultural Sciences",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.jssas.2020.05.002",
+   "countries": [
+    "TH"
+   ],
+   "via": "OpenAlex",
+   "id": "S44"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Modeling Design and Evaluation of Rotary Tiller Based on Multidisciplinary Optimization",
+   "text": "",
+   "outlet": "Mechanisms and Machine Science",
+   "date": "2019",
+   "url": "https://doi.org/10.1007/978-981-32-9941-2_55",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "OPTIMIZATION OF TRIBOLOGICAL PARAMETERS IN THE DESIGN OF ROTARY TILLER BLADES",
+   "text": "The argument of this paper is rotary the tiller blade, which undergoes severe surface wear during tillage of agricultural land. The study was conducted by comparing on H-shaped blades, of two different manufacturers, used in rotary tillers, mainly in the fields of Myzeqe, Lushnje. Our tests included the measurement of the abrasive wearing as weight loss of material of each blade to the end of lifecycle - recorded after every 10 hectares cultivated surface in field conditions. We experimented in laboratory the blade wearing through 'pin on disk’ test. Another tribological parameter measured in the laboratory was the hardness in Vickers on cutting edge of the blade, before and after wearing. To make the targeted optimization, we initially computed a stressed situation on the blade cutting edge, and then processed through the SOLIDWORKS software, which generates a map of more stressed areas",
+   "outlet": "Mechanization in agriculture & Conserving of the resources",
+   "date": "2017",
+   "url": "https://openalex.org/W2958821084",
+   "countries": [
+    "AL"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "ENERGY CONSUMPTION EVALUATION OF ROTARY TILLER USING DYNAMIC MODELLING",
+   "text": "Tillage is the most energy-intensive soil operation. In the actual energy situation is important to explore and analyze the physical laws of soil cultivation processes, that demand large energy quantities, at the border of technical- and agricultural sciences. We studied the physical phenomenon’s occurring during the work with a rotary tiller and approximated the energy requirements with a computer simulation using Matlab Simulink environment. The model used was a simplified solid model of an FPP-1,3 type rotary tiller, used previously in real experiments to determine fuel consumption at various working parameters. The results obtained with the dynamic simulation were compared with the real measurements.",
+   "outlet": "INMATEH Agricultural Engineering",
+   "date": "2022",
+   "url": "https://doi.org/10.35633/inmateh-68-17",
+   "countries": [
+    "RO"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Optimization of the Kinematic Parameter and Fuel Consumption for the Side-Shift Offset Rotavator Using L and J–Shape Soil Cutting Blades",
+   "text": "The cover cropping in orchards is an advantageous method of weeding which suppresses the weed growth as well as adds additional income. The side-shift offset rotavator was used to prepare a weed free seed bed in orchard field. Certain machine and soil parameter which governs the quality of a seedbed were selected as independent factors, it included: type of cutting blade; kinematic parameter and soil moisture content. While the soil particle size, weeding efficiency and fuel consumption was considered as the dependent parameters. In optimization process, it was observed that the L–shape blade gives 86.84% finer soil particle, but consumes 19.53% higher fuel than the J–shape blade at optimized soil moisture content and lambda ratio of 16.40% and 8.83 respectively. The regression model for mean mass diameter and fuel consumption has the coefficient of determination (R2 value) of 0.8716 and",
+   "outlet": "International Journal of Current Microbiology and Applied Sciences",
+   "date": "2018",
+   "url": "https://doi.org/10.20546/ijcmas.2018.708.227",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Substantiation and Analysis of Vertical Shaft Rotary Tillers for PreSowing Soil Preparation",
+   "text": "The improvement of pre-sowing soil preparation technologies remains one of the important directions in agricultural engineering. In recent years, special attention has been paid to vertical shaft rotary tillers due to their ability to simultaneously perform soil loosening, crushing, leveling, and compaction operations. However, existing rotary tillers are characterized by high energy consumption, excessive metal intensity, and insufficient adaptability to local soil and climatic conditions. This study presents an analytical review of existing vertical axis rotary tillers developed in Germany, Turkey, China, Russia, and other countries, as well as patent solutions related to the optimization of rotary working bodies. The technological and constructive parameters of rotary tillers, including rotor rotational speed, blade geometry, and working depth, were comparatively analyzed. The influen",
+   "outlet": "Agroengineering Solutions",
+   "date": "2026",
+   "url": "https://doi.org/10.35938/ay-2026-3-00002",
+   "countries": [
+    "UZ"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design of a Rotary Tiller Plowing Depth Intelligent Detection Device",
+   "text": "",
+   "outlet": "Mechanisms and Machine Science",
+   "date": "2025",
+   "url": "https://doi.org/10.1007/978-3-031-81673-4_54",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Testing and Evaluation of Rotavator",
+   "text": "This book having testing and evaluation of Rotavator, as Rotavator is a tillage machine designed for preparing land suitable for sowing seed (without overturning of the soil), for eradicating weeds, mixing manure or fertilizer into soil, to break up and remove pastures for crushing clods etc. Rotavator is the better implement which does the operation like tillage, pulverizing and leveling of land at a time. Hence, the study was conducted to evaluate rotavator in terms of working width, depth of cut, fuel consumption, wheel slip, theoretical field capacity, effective field capacity, field efficiency and properties like soil moisture content, bulk density, cone index and infiltration rate were determined. Also the survey on rotavators in Mendarda taluka was conducted to study the status of rotavators in terms of number of rotavators, year of purchase, acreage of use etc.",
+   "outlet": "",
+   "date": "2018",
+   "url": "https://openalex.org/W2989019009",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Optimization Design of Bionic Cutters for Rotary Tillers Based on Digital Twins",
+   "text": "In view of the lagging development of agricultural machinery in the red soil hilly and mountainous areas and the common problems such as broken gears and broken blades of rotary tillers during the tillage process, the front claws of the gryllotalpa orientalis were taken as the research object. Combined with agronomic requirements, a virtual model was constructed with the help of digital twin technology to conduct simulation analysis on the crawler self-propelled rotary tiller with the optimized cutter bionic to the front claws of the oriental mole cricket. A comprehensive solution for this automated equipment was proposed. Adhering to the concept of the integration of art and science in industrial design, taking light weight, high efficiency, reliability and applicability as the core principles, digital twins were utilized to achieve design optimization, and a small rotary tiller matchin",
+   "outlet": "Advances in transdisciplinary engineering",
+   "date": "2025",
+   "url": "https://doi.org/10.3233/atde241330",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Research on the influence of cutter roll optimization of rotary tiller on its Operation performance",
+   "text": "Rotary tillers often have shallow plowing depth and serious leakage problems in the specific working process, resulting in a decrease in the rate of soil breaking and stubble breaking, causing damage to mechanical devices. In this paper, we conducted a field test on the popular self-propelled rotary tiller to obtain the changes in the operating Indexes of various types of knife roller operation with time under three types of tillage environments; we conducted a force analysis and finite element analysis on the IT245 rotary tiller to obtain the stress effect and deformation of the rotary tiller during the operation of the cutter roll; we aimed to study the operating performance and working mechanism of the rotary tiller through test and simulation to explore the path of optimizing the cutter roll.",
+   "outlet": "Journal of Physics: Conference Series",
+   "date": "2023",
+   "url": "https://doi.org/10.1088/1742-6596/2419/1/012016",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development of A Hydraulically Controlled and Independently Adjustable Furrower for Tractor-Attached Rotary Tillers",
+   "text": "https://orcid.org/0009-0008-5103-8670 christian.mingala@isu.edu.ph1 Agriculture Department, Isabela State University – Angadanan, Angadanan, Isabela, Philippines1 Agricultural and Biosystems Engineering Department, College of Engineering, Isabela State University, Echague, Isabela, Philippines2 A tandem rotary tiller-furrower was developed to combine soil pulverization and furrow formation into a single field pass. The implement features four stainless-steel double-moldboard bottoms in an adjustable and removable bolted configuration. Furrow depth is adjusted via a dynamic hydraulic depth control unit. It was evaluated on a 3-hectare dry clay loam field using a 50-hp tractor arranged in a two-factor Randomized Complete Block Design, to examine the operational interaction between two furrow depths and three forward speeds. Field evaluation demonstrated structural integrity, consistent 60 ",
+   "outlet": "International Multidisciplinary Research Journal",
+   "date": "2026",
+   "url": "https://doi.org/10.54476/ioer-imrj/517374",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Modification of Rotavator and Bed Re-Maker",
+   "text": "India is an agriculture country from eairlier. In Indian farming, the preparation of seedbeds for deep tillage using additional machinery and tillage tools are increased. Rotary tiller or rotavator is one of the tilling machine most suitable for seedbed preparation. In a Rotary tillage machine blades are critical parts which are engaged with soil to prepare the land and mix to fertilizer. The present working model with tillage blade is analyzed to new design constraints with change of its geometry for the maximum weed removal efficiency by presenting its practical results. There is need to utilize and increase fertility of available land to increase productivity of crop. In this machine added the extra part such are adjustable wheel, bed re-maker shape, height of silencer, clearance between two blades etc. due to that the problems in existing model had overcome. So the usual maintenance ",
+   "outlet": "International Journal for Research in Applied Science and Engineering Technology",
+   "date": "2018",
+   "url": "https://doi.org/10.22214/ijraset.2018.4128",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and Testing of a Rotary Tiller-Type No-Till Cotton Planter with Seeding Belt",
+   "text": "To address issues such as plastic film residue and poor seed depth stability during cotton sowing operations in Xinjiang, a new type of no-till cotton seeder has been proposed and designed. The seeder is mainly composed of a rotary tillage device, a furrow opener and fertilizing device, a sowing mechanism, a compaction mechanism, and mechanical transmission parts. The structure and working principle of the cotton seeder are expounded on; the key parts, such as the rotary tillage mechanism, furrow opener, and compaction system are analyzed; and the key factors of the best size of each part are determined. The single-factor simulation design was carried out using the EDEM discrete element simulation technology, with the machine’s forward speed, rotary tillage speed, furrow opening depth, and compaction depth as the test conditions and the sowing quality as the evaluation standard. The corr",
+   "outlet": "Agriculture",
+   "date": "2026",
+   "url": "https://doi.org/10.3390/agriculture16151617",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Field performance evaluation of L-shaped blade rotary tiller cum inter row weeder",
+   "text": "Weeding is one of the most difficult tasks on an agriculture farm, especially so in the humid tropical regions. Due to lack of suitable technology weed pose a major problem in Indian agriculture. A self-propelled rotary tiller machine was designed and developed for weeding purpose without damaging of plants. It comprises of 'L-shaped' blades mounted on flanges that was affixed to a shaft driven by a 5 HP diesel engine. The field performance evaluation of machine was calculated based on theoretical field capacity, effective field capacity and field efficiency and was found to be 0.26 ha/h, 0.19 ha/h and 73 per cent, respectively. The mean mass diameter and power requirement was minimum 1.64 mm and 1.05 kW at -ratio of 5.65 and was maximum 2.24 mm and 1.25kW at -ratio of 3.26, respectively. The 16 per cent less power required when the operating speed was 0.64 m/s. The average weeding effic",
+   "outlet": "INTERNATIONAL JOURNAL OF AGRICULTURAL ENGINEERING",
+   "date": "2018",
+   "url": "https://doi.org/10.15740/has/ijae/11.1/64-72",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Review on Problem Identification in Rotor Pipe (Shaft) 5-feet Raj Rotavator",
+   "text": "The intent of the paper is to study the various problem in the rotor shaft assembly of 5- the feet raj rotavator. These rotavators mainly have the progressive cutting sequence which was considered for analysis. The study was carried out on different papers and identifies the various forces acting on a Rotor shaft of a rotavator that can cause the failure in the rotor shaft of a rotavator. This paper mainly presents the various problem that were identified in an existing rotor shaft of a raj rotavator that lead to its failure. And the proposed methodology is suggested to execute the prevention of the problem identified in the rotor shaft of the rotavator. Keywords: Rotavator, Rotor Shaft Flange, Rotor Shaft assembly, Rotavator Blades.",
+   "outlet": "International Journal for Research in Applied Science and Engineering Technology",
+   "date": "2022",
+   "url": "https://doi.org/10.22214/ijraset.2022.41885",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Performance Evaluation of Mulching Machine as an Attachment to a Rotavator",
+   "text": "Mulching is done to conserve moisture, improve the fertility & health of the soil, reduce weed growth, and enhance the Beauty of the area. Before the laying of mulch sheets, suitable seedbed preparation is major tasks before the farmers. Traditionally, seedbeds are prepared with help of draught animals or machines and then mulching is done by manually which is very time and energy consuming. However, each of these operations are done individually, resulted more time and energy requirement to complete the whole operation. Thus, a machine was developed which performs all required operations for mulching in a single pass to save operational time and energy. The performance of the machine was evaluated by determining effective field capacity, field efficiency, fuel consumption, energy requirement and mulch sheet covering percentage. Machine was tested at three levels of forward speed as 1.0-",
+   "outlet": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+   "date": "2023",
+   "url": "https://doi.org/10.55041/ijsrem24634",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Kinematic and Energy Optimization of Blade Arrangement and Rotor Phasing in Vertical-Axis Rotary Tillers",
+   "text": "This study presents a compact analytical methodology for selecting the number of blades, rotor spacing, phase shift, and kinematic indicator of a multi-rotor vertical-axis rotary tillage tool. The trajectory of the blade tip is represented by a trochoid, the feed per blade is directly related to the kinematic indicator, and the total power spent on soil cultivation is divided into components related to soil cutting and discarding. The overlap of rotor working zones is further linked to the number of knives by the condition that only one knife is located simultaneously in the overlap zone of adjacent rotors rotating in opposite directions. For the calculated variant of a four-rotor structure with a width of 1.8 m at R = 0.25 m, p = 0.46 m, and a 40 mm overlap, the model allows for the installation of three knives on each rotor with a permissible phase deviation of ±13.9°. With equal feed ",
+   "outlet": "Agro ilm",
+   "date": "2026",
+   "url": "https://doi.org/10.67048/qxju2026ai132iss82m1421",
+   "countries": [
+    "UZ"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Performance Evaluation Of Rotavator Based On Different Soil Moisture Content",
+   "text": "Rotary tillage implements are now being projected as important equipment that results in production of fine tilth soil. Preparation of an optimum seedbed condition by minimizing the time, cost and energy requirements has assumed considerable significance for the paddy-wheat farming system widely practiced in northern part of India. In order to study the effect of various parameters on the performance under actual field conditions, a rotary tiller was selected. Moisture content (11.27%, 17.04 % and 22.87%) was recorded in the different field conditions. The rear shield position was adjusted at full down, full up and middle positions and three different Forward speeds of the tractor 2.5 km/hr, 3.0 km/hr and 3.5 km/hr and three types depth of cut 5cm, 8cm and 12cm. were used for the study. The study was undertaken to examine the influence of Forward speed, depth of cut at different moisture",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2016",
+   "url": "https://doi.org/10.5281/zenodo.60746",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Research on an intelligent vibration detachment system for rotary tiller based on soil surface roughness dynamic characteristics",
+   "text": "",
+   "outlet": "Computers and Electronics in Agriculture",
+   "date": "2024",
+   "url": "https://doi.org/10.1016/j.compag.2024.109214",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Comparative Field Performance of Rotavator and Rotary Plough",
+   "text": "The study was conducted to compare the field performance of rotavator and rotary plough in light, medium and heavy soil taking machine type and soil type as independent parameters and wheel slip (%), fuel consumption (l/h), bulk density of soil (g/cm3, before and after operation of machine), depth of cut (cm), width of cut (cm), field capacity (ha/h) and pulverization index (mm) as dependent parameters. It was found that field capacity of rotary plough was 6.1%, 12.06% and 45.7% lower than the rotavator in light, medium and heavy soil, respectively. The use of rotary plough led to 23.56% and 26.71% higher fuel consumption as compared to commercially available rotavator in light and medium soil, respectively. The pulverization index for rotary plough was 21.3%, 34.85% and 43.46% higher than that of rotavator in light, medium and heavy soil, respectively. Rotavator made smaller size of soi",
+   "outlet": "Agricultural Research Journal",
+   "date": "2016",
+   "url": "https://doi.org/10.5958/2395-146x.2016.00012.0",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "RESEARCH AND DEVELOPMENT OF ROTAVATOR FOR CULTIVATION ON SWAMP TIDAL LAND",
+   "text": "The development of sub-optimal agricultural land of tidal swamps is a strategic programme in responding to increase agricultural production. This study researched and developed crawler power tiller equipped with rotary tiller that it will be able to work effectively in specific conditions of tidal swamp fields. The prototype of the machine – rotavator -powered by engine 60 HP / 2600 rpm works at 250-400 rpm with a working width of 180 cm was easily move and reliable operation on most of any condition land with a water hight up to 30 cm. Modification carried on this machine proper to the tidal land characteristic that generally a lot of vegetation. The type of rotary implements is needed both to cultivate the soil and also chop the vegetation. Research were carried out through reverse engineering bycomponent modification and testing, both functional and performance tests in the field. Mod",
+   "outlet": "",
+   "date": "2021",
+   "url": "https://openalex.org/W3213237453",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S64"
+  }
+ ],
+ "needs": [
+  {
+   "type": "inadequate",
+   "driver": "precision_data",
+   "crops": [],
+   "region": [
+    "global",
+    "EU",
+    "TR"
+   ],
+   "sources": [
+    "S10",
+    "S50",
+    "S53",
+    "S62"
+   ],
+   "tr": {
+    "title": "Arazi Engebelerinde İşleme Derinliği Kararsızlığı ve Sığ İşleme Sorunu",
+    "statement": "Rotovatörlerin çalışma sırasında değişen toprak sertliği ve yüzey pürüzlülüğüne bağlı olarak sürüm derinliğini kaybetmesi, sığ işlemeye ve anız/kesek kırma kaçaklarına yol açmaktadır.",
+    "shortfall": "Geleneksel mekanik derinlik ayarları, toprak sertliği değiştikçe rotorun sığ kalmasını engelleyememekte ve yüzeyde işlenmemiş sızıntı/kaçak alanlar bırakmaktadır.",
+    "better_versions": "LADRC tabanlı elektrikli derinlik kontrol sistemleri (S10), akıllı işleme derinliği algılama sistemleri (S50) ve yüzey pürüzlülüğüne duyarlı titreşimli deşarj sistemleri (S62).",
+    "why_not_adopted": "Sensör ve elektronik kontrol ünitelerinin zorlu arazi koşullarındaki ek maliyeti ve güvenilirlik kaygıları.",
+    "requirement": "Değişken toprak sertliği ve engebelerde rotovatör işleme derinliğini anlık tespit edip sabitleyen sensör veya aktif derinlik kontrol düzenekleri."
+   },
+   "en": {
+    "title": "Tillage Depth Instability and Incomplete Tillage Issues on Uneven Terrain",
+    "statement": "Fluctuations in rotavator tillage depth caused by varying soil hardness and surface roughness lead to shallow plowing and incomplete stubble/clod breaking.",
+    "shortfall": "Traditional mechanical depth adjustments fail to prevent the rotor from floating shallow when soil hardness varies, leaving untreated leakage zones on the field surface.",
+    "better_versions": "LADRC-based electric tillage depth control systems (S10), intelligent tillage depth detection devices (S50), and surface roughness-based dynamic vibration detachment systems (S62).",
+    "why_not_adopted": "Extra costs and reliability concerns of sensors and electronic control units under harsh field conditions.",
+    "requirement": "Active depth control mechanisms or sensors that detect and maintain constant rotavator tillage depth across varying soil hardness and uneven terrain."
+   },
+   "strength": "strong",
+   "id": "m04-N1"
+  },
+  {
+   "type": "inadequate",
+   "driver": "safety",
+   "crops": [],
+   "region": [
+    "TR",
+    "ES",
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S1",
+    "S2",
+    "S4",
+    "S5",
+    "S7",
+    "S8",
+    "S9",
+    "S13",
+    "S15",
+    "S17",
+    "S19",
+    "S21",
+    "S22",
+    "S26",
+    "S28",
+    "S29",
+    "S32"
+   ],
+   "tr": {
+    "title": "Döner Bıçak Mekanizmasında Ölümcül Takılma ve Yaralanma Riski",
+    "statement": "Kullanıcıların ve çevredeki kişilerin rotovatörün dönen bıçaklarına takılması veya traktörden düşerek makinenin altında kalması sonucunda ölümlü ve ağır yaralanmalı kazalar yaşanmaktadır.",
+    "shortfall": "Mevcut rotovatörler, tıkanıklık temizleme esnasında veya düşme/kaza durumunda rotor dönmesini anında durduracak koruyucu aksam ve acil güvenlik koruma düzeneklerinden yoksundur.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Operatörün dönen aksama temasını önleyen fiziksel bariyerler ile kaza veya tıkanıklık müdahalesi esnasında rotor hareketini anında kesen acil durdurma ve güvenlik sistemleri."
+   },
+   "en": {
+    "title": "Fatal Entanglement and Injury Risk in Rotating Blade Mechanisms",
+    "statement": "Fatal and severe injury accidents occur when operators or bystanders get caught in rotating rotavator blades or fall from tractors beneath the operating implement.",
+    "shortfall": "Current rotavators lack protective guarding and emergency safety mechanisms to instantly halt rotor rotation during blockage clearing or accidental falls.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Physical barriers preventing operator contact with rotating components and emergency stop safety systems that instantly halt rotor movement during accidents or maintenance."
+   },
+   "strength": "medium",
+   "id": "m04-N2"
+  },
+  {
+   "type": "better_exists",
+   "driver": "energy_cost",
+   "crops": [
+    "buğday",
+    "pamuk"
+   ],
+   "region": [
+    "TR",
+    "global"
+   ],
+   "sources": [
+    "S35",
+    "S36",
+    "S37",
+    "S48",
+    "S49"
+   ],
+   "tr": {
+    "title": "Kuru Tarım ve Ağır Bünyeli Topraklarda Yüksek Yakıt Tüketimi ve Güç İhtiyacı",
+    "statement": "Rotovatörlerin yüksek toprak işleme direnci, özellikle kuru tarım ve ağır bünyeli topraklarda yüksek yakıt tüketimine ve toprak yapısının bozulmasına neden olmaktadır.",
+    "shortfall": "Standart L-tipi bıçaklı rotovatörler, J-tipi bıçaklara göre %19.53 daha fazla yakıt tüketmekte; geleneksel ayrı rotovatör kullanımı ekim birleşimi olmadan 2.51 kat daha fazla yakıt harcamaktadır.",
+    "better_versions": "J-tipi bıçak konfigürasyonları (S48), lister ve pnömatik ekim ünitesi ile kombine rotovatör sistemleri (S37) ve dikey milli rotor tasarımları (S49).",
+    "why_not_adopted": "Kombine makinelerin ve optimize edilmiş farklı bıçak/rotor geometrilerinin yüksek imalat karmaşıklığı ve satın alma maliyetleri.",
+    "requirement": "Farklı toprak tiplerine göre yakıt tüketimini düşüren bıçak geometrisi (J-tipi vb.) veya tohum yatağı hazırlığı ile ekimi tek pasa indiren kombine şasi tasarımı."
+   },
+   "en": {
+    "title": "High Fuel Consumption and Power Requirement in Dry Farming and Heavy Soils",
+    "statement": "High soil resistance during rotavator operation leads to excessive fuel consumption and soil structure degradation, particularly in dry farming and heavy clay soils.",
+    "shortfall": "Standard L-shaped rotavator blades consume 19.53% more fuel than J-shaped blades, and conventional separate rotary tillage consumes 2.51 times more fuel compared to combined tillage-seeding prototypes.",
+    "better_versions": "J-shaped blade configurations (S48), combined rotavator-lister-pneumatic seeder systems (S37), and vertical-axis rotor designs (S49).",
+    "why_not_adopted": "High manufacturing complexity and acquisition costs of combined machinery and optimized blade/rotor geometries.",
+    "requirement": "Blade geometries (e.g., J-shape) that reduce fuel consumption according to soil type or combined frame designs that integrate seedbed preparation and seeding into a single pass."
+   },
+   "strength": "medium",
+   "id": "m04-N3"
+  },
+  {
+   "type": "better_exists",
+   "driver": "soil",
+   "crops": [],
+   "region": [
+    "global",
+    "TR",
+    "EU"
+   ],
+   "sources": [
+    "S41",
+    "S43",
+    "S46",
+    "S52"
+   ],
+   "tr": {
+    "title": "Şiddetli Toprak Aşınmasına Bağlı Yüksek Bıçak Aşınması ve Duruş Maliyetleri",
+    "statement": "Aşındırıcı toprak şartlarında çalışırken rotovatör bıçaklarının hızlı aşınması ve kırılması, makine duruş sürelerini ve bakım maliyetlerini yükseltmektedir.",
+    "shortfall": "Standart rotovatör bıçakları şiddetli aşınma koşullarında her 10 hektarlık çalışma sonrasında belirgin kütle kaybına ve kırılmaya uğramakta, sık bıçak değişimi gerektirmektedir.",
+    "better_versions": "Sert krom kaplama (S41), elektro-kıvılcım tungsten/krom karbür kaplama (S43) ve danaburnu (gryllotalpa orientalis) ön pençesinden esinlenilmiş biyonik bıçak tasarımları (S52).",
+    "why_not_adopted": "Özel yüzey kaplama ve biyonik imalat tekniklerinin ek üretim maliyeti getirmesi ve ticari modellere henüz standart olarak yaygın entegre edilmemesi.",
+    "requirement": "Aşındırıcı topraklarda saatlik aşınma oranını düşüren (saatte %0.80'e varan aşınma azalması sağlayan kaplamalar gibi) ve kırılmayı önleyen aşınmaya dirençli bıçak yapısı ve kaplama standartları."
+   },
+   "en": {
+    "title": "High Blade Wear and Downtime Costs Due to Severe Soil Abrasion",
+    "statement": "Rapid wear and breakage of rotavator blades under abrasive soil conditions increase machine downtime and maintenance costs.",
+    "shortfall": "Standard rotavator blades suffer significant mass loss and breakage after every 10 hectares of operation in abrasive soils, requiring frequent replacements.",
+    "better_versions": "Hard chroming (S41), electro-spark tungsten/chromium carbide coating (S43), and bionic blade designs inspired by mole cricket front claws (S52).",
+    "why_not_adopted": "Special surface coating and bionic manufacturing techniques add production costs and are not yet widely integrated as standard features in commercial models.",
+    "requirement": "Wear-resistant blade structures and coating standards that reduce hourly wear rates (such as coatings achieving up to 0.80% per hour less wear loss) and prevent breakage in abrasive soils."
+   },
+   "strength": "medium",
+   "id": "m04-N4"
+  },
+  {
+   "type": "inadequate",
+   "driver": "environment",
+   "crops": [],
+   "region": [
+    "ES",
+    "EU"
+   ],
+   "sources": [
+    "S3"
+   ],
+   "tr": {
+    "title": "Yerleşim Yerlerine Yakın Arazilerde Yüksek Çalışma Gürültüsü Kirliliği",
+    "statement": "Yerleşim birimlerine bitişik tarım arazilerinde yapılan rotovatörlü toprak işleme operasyonları, çıkardığı yüksek mekanik ses nedeniyle gürültü kirliliğine ve çevre rahatsızlığına yol açmaktadır.",
+    "shortfall": "Mevcut mekanik aktarmalı ve içten yanmalı motorlu rotovatörler, sabah erken saatlerde çalışma esnasında çevre sakinlerini rahatsız edecek düzeyde gürültü oluşturmaktadır.",
+    "better_versions": "Elektrikli rotovatör tahrik sistemleri (S10).",
+    "why_not_adopted": "Elektrikli traktör ve ekipman altyapısının henüz ticari olarak yaygınlaşmamış olması.",
+    "requirement": "Meskûn mahallere yakın parsellerde çalışırken dışarıya yayılan gürültü seviyesini düşüren ses yalıtımlı veya alternatif düşük gürültülü aktarma sistemleri."
+   },
+   "en": {
+    "title": "High Operational Noise Pollution in Fields Near Residential Areas",
+    "statement": "Rotary tillage operations in agricultural plots adjacent to residential areas generate high mechanical noise, causing noise pollution and public complaints.",
+    "shortfall": "Existing mechanical-drive and internal combustion engine rotavators produce excessive noise during early morning field operations, disturbing nearby residents.",
+    "better_versions": "Electric rotary tiller drive systems (S10).",
+    "why_not_adopted": "Limited commercial availability and infrastructure for electric tractors and implements.",
+    "requirement": "Sound-dampened or low-noise drive transmission systems that reduce noise emissions when working near populated areas."
+   },
+   "strength": "weak",
+   "id": "m04-N5"
+  }
+ ],
+ "rejected": [],
+ "born_for": {
+  "tr": "Tek seferlik toprak işleme ile toprağı ufalamak, tesviye etmek, yabancı otları temizlemek ve gübreyi toprağa karıştırarak ekim yatağı hazırlığında insan emeğini ve süresini azaltmak.",
+  "en": "To reduce human effort and time required for seedbed preparation by performing tillage, pulverization, leveling, weed eradication, and fertilizer mixing in a single pass."
+ },
+ "not_found": {
+  "tr": "Rotovatör kullanımından kaynaklanan uzun vadeli taban taşı (pulluk tabanı) oluşumunu ve toprak sıkışmasını önleyen mekanik tasarım standartları hakkında kaynaklarda sınırlı bilgi bulunmaktadır.",
+  "en": "Limited information is available in the source package regarding mechanical design standards to prevent long-term plow pan formation and soil compaction caused by rotavator usage."
+ },
+ "counts": {
+  "news": 34,
+  "paper": 30
+ },
+ "model": "gemini-3.6-flash",
+ "status": "ok",
+ "linked": [
+  {
+   "id": "c09-P5",
+   "crop": "c09",
+   "crop_tr": "Lahana",
+   "crop_en": "Cabbage",
+   "strength": "weak",
+   "machine": true,
+   "tr": "Organik Beyaz Lahana Üretiminde Merdane ile Bastırma Yönteminin Verim Kaybına Neden Olması",
+   "en": "Yield Losses Caused by Roller-Crimping Cover Crops in Organic White Cabbage Production"
+  },
+  {
+   "id": "c37-P6",
+   "crop": "c37",
+   "crop_tr": "Pamuk",
+   "crop_en": "Cotton",
+   "strength": "weak",
+   "machine": true,
+   "tr": "Geleneksel toprak işlemede yüksek toprak nemi kaybı ve aşırı yakıt/enerji tüketimi",
+   "en": "Accelerated soil moisture loss and excessive energy consumption under conventional tillage"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T16:30:43+00:00",
+ "generated": "2026-12-24T16:12:00+00:00",
  "groups": {
   "tillage": {
    "tr": "Toprak işleme",
@@ -160,7 +160,7 @@
    "group": "greenhouse_post",
    "tr": "sera arabası",
    "en": "greenhouse trolley",
-   "date": "2026-12-22",
+   "date": "2026-12-24",
    "status": "too_few_sources",
    "needs": 0,
    "types": {
@@ -235,12 +235,12 @@
    "group": "irrigation",
    "tr": "damla sulama",
    "en": "drip irrigation",
-   "date": "",
-   "status": "queued",
-   "needs": 0,
+   "date": "2026-12-24",
+   "status": "ok",
+   "needs": 5,
    "types": {
-    "inadequate": 0,
-    "better_exists": 0,
+    "inadequate": 3,
+    "better_exists": 2,
     "new_need": 0
    },
    "linked": 0
@@ -250,15 +250,15 @@
    "group": "tillage",
    "tr": "rotovatör",
    "en": "rotary tiller",
-   "date": "",
-   "status": "queued",
-   "needs": 0,
+   "date": "2026-12-24",
+   "status": "ok",
+   "needs": 5,
    "types": {
-    "inadequate": 0,
-    "better_exists": 0,
+    "inadequate": 3,
+    "better_exists": 2,
     "new_need": 0
    },
-   "linked": 1
+   "linked": 2
   },
   {
    "machine": "m29",
@@ -318,7 +318,7 @@
     "better_exists": 0,
     "new_need": 0
    },
-   "linked": 3
+   "linked": 5
   },
   {
    "machine": "m09",
@@ -648,7 +648,7 @@
     "better_exists": 0,
     "new_need": 0
    },
-   "linked": 0
+   "linked": 1
   },
   {
    "machine": "m10",

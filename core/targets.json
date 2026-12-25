@@ -740,9 +740,11 @@
     "focus_en": "Harvesting — machinery & hardware: 123 publications worldwide, none from TR",
     "crop_label_en": "Spinach",
     "query": "(spinach) AND (harvesting OR harvester OR harvest OR picking) AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor) NOT (\"energy harvesting\" OR \"energy harvester\" OR \"energy harvesters\" OR \"pick and place\" OR \"pick-and-place\")",
-    "status": "pending",
+    "status": "published",
     "suggested_by": "Teknoloji Boşluk Haritası",
-    "matrix_cell": "c15|harvest|mech"
+    "matrix_cell": "c15|harvest|mech",
+    "report": "discoveries/2026-12-25-trg-044-ispanak.md",
+    "processed_at": "2026-12-25T06:01:48.217953+00:00"
   },
   {
     "id": "TRG-045",
@@ -757,8 +759,10 @@
     "focus_en": "Drought stress and crop losses in mechanised harvesting — overlap with water use and water pollution",
     "query": "(chickpea AND (drought OR \"mechanical harvesting\" OR \"harvest loss\" OR \"combine harvester\")) AND (water OR irrigation OR wastewater OR leaching OR salinity)",
     "link_domain": "water",
-    "status": "pending",
-    "suggested_by": "TRG-018"
+    "status": "published",
+    "suggested_by": "TRG-018",
+    "report": "discoveries/2026-12-25-trg-045-nohut.md",
+    "processed_at": "2026-12-25T06:01:52.937086+00:00"
   },
   {
     "id": "TRG-046",
@@ -1454,5 +1458,56 @@
     "link_domain": "labour",
     "status": "pending",
     "suggested_by": "TRG-043"
+  },
+  {
+    "id": "TRG-087",
+    "production_system": "Sebze Yetiştiriciliği",
+    "crop_group": "Sebzeler",
+    "crop": "Marul",
+    "crop_en": "lettuce",
+    "stage": "Hasat Sonrası & Biyo-Atık",
+    "region": "TR",
+    "focus": "Tasnif, paketleme & izlenebilirlik işinde yazılım & yapay zekâ: dünyada 86 yayın var, TR kaynaklı yayın yok",
+    "focus_en": "Grading, packing & traceability — software & ai: 86 publications worldwide, none from TR",
+    "crop_label_en": "Lettuce",
+    "query": "(lettuce) AND (grading OR sorting OR packaging OR packing OR labelling OR labeling OR traceability) AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+    "status": "pending",
+    "suggested_by": "Teknoloji Boşluk Haritası",
+    "matrix_cell": "c08|pack|digi"
+  },
+  {
+    "id": "TRG-088",
+    "production_system": "Sebze Yetiştiriciliği",
+    "crop_group": "Sebzeler",
+    "crop": "Kavun",
+    "crop_en": "\"Cucumis melo\" OR muskmelon OR cantaloupe",
+    "stage": "Yetiştirme & Bitki Koruma",
+    "region": "TR+EU",
+    "focus": "Budama, seyreltme & uç alma işinde makine & donanım: dünyada yalnızca 4 yayın; aynı gruptaki ürünlerde bu iş için ortanca 25 yayın",
+    "focus_en": "Pruning, thinning & topping — Machinery & hardware: only 4 publications worldwide; median of 25 for this task in the same crop group",
+    "crop_label_en": "Melon",
+    "query": "(\"Cucumis melo\" OR muskmelon OR cantaloupe) AND (pruning OR thinning OR deleafing OR \"de-leafing\" OR topping OR \"canopy management\") AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)",
+    "status": "published",
+    "suggested_by": "Teknoloji Boşluk Haritası (D adayı)",
+    "matrix_cell": "c06|prune|mech",
+    "d_candidate": true,
+    "report": "discoveries/2026-12-25-trg-088-kavun.md",
+    "processed_at": "2026-12-25T06:01:43.598480+00:00"
+  },
+  {
+    "id": "TRG-089",
+    "production_system": "Sebze Yetiştiriciliği",
+    "crop_group": "Sebzeler",
+    "crop": "Ispanak",
+    "crop_en": "spinach",
+    "crop_label_en": "Spinach",
+    "stage": "Hasat & Mekanizasyon",
+    "region": "TR",
+    "focus": "Hasat işinde makine & donanım: dünyada 123 yayın var, TR kaynaklı yayın yok — pazar ve maliyet yapısıyla kesişimi",
+    "focus_en": "Harvesting — machinery & hardware: 123 publications worldwide, none from TR — overlap with market and cost structure",
+    "query": "((spinach) AND (harvesting OR harvester OR harvest OR picking) AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor) NOT (\"energy harvesting\" OR \"energy harvester\" OR \"energy harvesters\" OR \"pick and place\" OR \"pick-and-place\")) AND (price OR market OR consumer OR economic OR cost OR profitability)",
+    "link_domain": "market",
+    "status": "pending",
+    "suggested_by": "TRG-044"
   }
 ]

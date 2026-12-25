@@ -1,0 +1,395 @@
+{
+ "id": "transfer:c08:pack:mech",
+ "created": "2026-12-25T05:58:46.747604+00:00",
+ "candidate": {
+  "id": "transfer:c08:pack:mech",
+  "type": "transfer",
+  "crop": "c08",
+  "op": "pack",
+  "layer": "mech",
+  "w": 182,
+  "tr": 1,
+  "es": 5,
+  "eu": 33,
+  "score": 2.262,
+  "regulations": [
+   "eu-machinery-2023-1230",
+   "tr-makine-emniyeti-2026",
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act",
+   "eu-ppwr"
+  ],
+  "target": "TRG-027",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ]
+ },
+ "query": "(lettuce) AND (grading OR sorting OR packaging OR packing OR labelling OR labeling OR traceability) AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)",
+ "published": true,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.6-flash",
+   "date": "2026-12-25",
+   "status": "ok",
+   "reason": "",
+   "content": {
+    "relevant": true,
+    "relevance_reason": {
+     "tr": "Paketteki kaynaklar marul tasnifi, görsel konumlandırma, kusur tespiti, konveyör iletimi ve ambalajlama donanımları üzerine odaklanmaktadır.",
+     "en": "The sources in the package focus on lettuce grading, visual positioning, defect detection, conveyor transport, and packaging hardware."
+    },
+    "tr": {
+     "title": "Marul Tasnif, Paketleme ve İzlenebilirlik Donanımları",
+     "finding": "Bu analize göre taranan kaynaklarda marul tasnif ve paketleme süreçlerinde robotik kollar, YOLOv5 sap konumu tespiti, HSV renk sınıflandırması ve kaydırak konveyörlerin mekanik entegrasyonu incelenmiştir.",
+     "problem": "Marul paketleme hatlarında HSV tabanlı renk sınıflandırmasının ışık değişkenliğine duyarlılığı, marulların ambalaj makinesine giriş açısının düzensizliği ve yüksek döngü süreleri (marul başına 26,73 s ile 37,03 s arası) verimliliği kısıtlamaktadır.",
+     "existing": [
+      {
+       "what": "HSV renk sınıflandırmalı ve pnömatik tutuculu 4 eksenli robot kol",
+       "where": "Kontrollü Çevre Tarımı (CEA) seraları",
+       "how": "ESP32 ve OpenCV altyapısıyla marul çeşitleri HSV renk eşik değerleriyle ayrıştırılmış, 0,8 N kavrama kuvvetinde pnömatik tutucu ile taşınmıştır.",
+       "pros": "%96,3 sınıflandırma doğruluğu elde edilmiş, yaprak hasarı veya ürün düşürme gözlenmemiştir.",
+       "cons": "Ortalama döngü süreleri marul çeşidine göre 26,73 s ile 37,03 s arasında değişmekte olup HSV yöntemi ışık ve renk değişkenliğine duyarlıdır.",
+       "source_dois": [
+        "10.47278/journal.abr/2026.043"
+       ]
+      },
+      {
+       "what": "YOLOv5 tabanlı görsel konumlandırma ve Model Öngörülü Kontrol (MPC) sistemli robotik kol",
+       "where": "Meyve ve sebze ambalaj montaj hatları",
+       "how": "YOLOv5 ile marul sapı tespiti yapılarak en uygun kavrama noktası ve açı çıkarılmakta, MPC kontrollü robot kol marulu ambalaj makinesine uygun açıya getirmektedir.",
+       "pros": "Tek kare görüntü işleme süresi 0,014 saniyedir ve marulun ambalaj makinesine giriş duruş açısını standartlaştırır.",
+       "cons": "Sadece sap tespiti ve kavrama duruşuna odaklanmakta, yapraktaki sararma veya çürüme gibi kalite sınıflandırmalarını kapsamamaktadır.",
+       "source_dois": [
+        "10.25165/j.ijabe.20231604.7908"
+       ]
+      },
+      {
+       "what": "Görsel denetim ve derin öğrenme modelleri ile yaprak düzeyinde kusur tasnif robotu",
+       "where": "Restoran, süpermarket ve birincil işleme tesisleri",
+       "how": "Görüntü işleme, kusur tespiti (sararma, çürüme, böcek hasarı) ve yol planlama entegrasyonu ile yaprak sebze tasnifi yapılmaktadır.",
+       "pros": "Ortalama tasnif döngü süresi yaprak başına 1,02 saniye, genel tasnif doğruluğu %95,42 ve hasar oranı %1,23 veya daha düşüktür.",
+       "cons": "Tüm marul başı oryantasyonu ve doğrudan izlenebilir ambalaj birleşimi içermemektedir.",
+       "source_dois": [
+        "10.1145/3828836.3828896"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "YOLOv5 Sap Tespiti ve MPC Kontrollü Hassas Robotik Tasnif Donanımı",
+       "how": "YOLOv5 tabanlı sap konumlandırma (0,014 s tespit süresi) ve derin öğrenme kusur tespit algoritmaları, 0,8 N limitli pnömatik tutucuya sahip MPC kontrollü robotik kola entegre edilir. Donanım, izlenebilirlik verilerini AB Veri Yasası ve Siber Dayanıklılık Yasası uyarınca dış sistemlere aktarır.",
+       "difference": "Işık değişkenliğine duyarlı HSV renk eşiklemesi yerine YOLOv5 ve MPC kullanarak marul duruş açısını otomatik hizalar ve yaprak hasarını engeller.",
+       "overcomes": [
+        "HSV eşiklerinin ışık ve renk değişkenliğine duyarlılığı",
+        "Ambalaj makinesine girişte marul duruş açısının düzensizliği",
+        "Uzun döngü süreleri"
+       ],
+       "effect_assumptions": "İş gücü ve zaman tasarrufu, ortalama tespit süresinin 0,014 s seviyesinde kalmasına ve yaprak hasar oranının %1,23 veya altında tutulmasına bağlıdır.",
+       "regulation_fit": "AB Makine Tüzüğü (eu-machinery-2023-1230) ve Makine Emniyeti Yönetmeliği (tr-makine-emniyeti-2026) güvenlik standartlarına, eu-data-act ile veri erişimine ve eu-cra ile siber güvenlik kurallarına uyumludur.",
+       "premortem": "En kritik varsayım, nemli veya çamurlu marul kök alanlarında YOLOv5 modelinin sap sınır hatlarını kaçırması ve hatalı kavramanın yaprak ezilmesine yol açmasıdır.",
+       "min_experiment": "1200 numunelik veri seti ve bant sistemi üzerinde 0,8 N kavrama kuvvetiyle MPC kontrollü robot kolun %95,42 üzerinde tasnif doğruluğu ve 1,02 s civarı döngü süresiyle denenmesi."
+      },
+      {
+       "title": "Stabil Eğimli Kaydırak Entegreli ve Modifiye Atmosfer (MAP) Uyumlu Ambalaj Hücresi",
+       "how": "Marul iletimi için doğrulanan 32° eğim açısı ve 0,1 m/s hız parametreli kaydırak mekanizması, aktif MAP birimi ile birleştirilir. Tasnifi biten ürünler kompostlanabilir etiketlerle işaretlenerek MAP ambalaj ünitesine iletilir.",
+       "difference": "Mekanik iletimdeki devrilme ve sürtünme risklerini optimize edilmiş kaydırak açısıyla çözerken, ambalaj etiketlerinde doğrudan PPWR gereksinimlerini karşılar.",
+       "overcomes": [
+        "İletim esnasında dikim plakasının veya marulun devrilme ve mekanik sürtünme sorunları",
+        "MAP öncesi yaprak dokusunun sertlik ve gevreklik kayıpları"
+       ],
+       "effect_assumptions": "Kalite ve raf ömrü artışı, MAP uygulamasının marul yaprağı sertliğini ve gevrekliğini muhafaza etmesi (P=0.01) ile 32° eğim ve 0,1 m/s hızda iletim stabilitesinin sağlanmasına bağlıdır.",
+       "regulation_fit": "AB Ambalaj Tüzüğü (eu-ppwr) uyarınca 2028 etiket kompostlanabilirlik zorunluluğuna ve AB Makine Tüzüğü'ne (eu-machinery-2023-1230) uyumludur.",
+       "premortem": "En kritik varsayım, marul başlarının kütle değişkenliği nedeniyle 32° eğimli kaydırak üzerinde sürtünmenin değişmesi ve ürünün takılması veya devrilmesidir.",
+       "min_experiment": "27 denemelik test protokolü ile 32° eğim ve 0,1 m/s hızda marul başlarının devrilmeden ve yaprak kırılması yaşamadan MAP ambalaj ünitesine aktarılmasının doğrulanması."
+      }
+     ]
+    },
+    "en": {
+     "title": "Lettuce Grading, Packing and Traceability Hardware",
+     "finding": "According to this analysis, reviewed sources examined the mechanical integration of robotic arms, YOLOv5 stalk positioning, HSV color classification, and slide rail conveyors in lettuce grading and packaging processes.",
+     "problem": "In lettuce packaging lines, the sensitivity of HSV-based color classification to lighting variability, irregular lettuce entry angles into the packaging machine, and high cycle times (between 26.73 s and 37.03 s per lettuce head) restrict efficiency.",
+     "existing": [
+      {
+       "what": "4-axis robotic arm with pneumatic gripper and HSV-based color classification",
+       "where": "Controlled Environment Agriculture (CEA) greenhouses",
+       "how": "Lettuce cultivars were separated using HSV threshold values via ESP32 and OpenCV pipeline, and conveyed using a pneumatic gripper at 0.8 N gripping force.",
+       "pros": "Achieved 96.3% classification accuracy with no visible leaf damage or specimen drops.",
+       "cons": "Mean cycle times ranged from 26.73 s to 37.03 s depending on cultivar, and the HSV method is sensitive to lighting and color variability.",
+       "source_dois": [
+        "10.47278/journal.abr/2026.043"
+       ]
+      },
+      {
+       "what": "Robotic arm with YOLOv5 visual positioning and Model Predictive Control (MPC)",
+       "where": "Fruit and vegetable packaging assembly lines",
+       "how": "Identifies lettuce stalk using YOLOv5 to extract optimal grasp point and angle, while an MPC-controlled robotic arm adjusts lettuce to the required angle for the packaging machine.",
+       "pros": "Single-frame image processing time is 0.014 s and it standardizes the input attitude of lettuce entering the packaging machine.",
+       "cons": "Focuses solely on stalk detection and grasping attitude, without incorporating quality grading like yellowing or rot on leaves.",
+       "source_dois": [
+        "10.25165/j.ijabe.20231604.7908"
+       ]
+      },
+      {
+       "what": "Leaf-level defect sorting robot using machine vision and deep learning models",
+       "where": "Restaurants, supermarkets, and primary processing environments",
+       "how": "Executes leaf vegetable sorting through integrated machine vision, defect detection (yellowing, rot, insect damage), and path planning.",
+       "pros": "Average sorting cycle time is 1.02 s per leaf, overall sorting accuracy is 95.42%, and damage rate is 1.23% or less.",
+       "cons": "Lacks full lettuce head orientation adjustment and direct traceable packaging integration.",
+       "source_dois": [
+        "10.1145/3828836.3828896"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "YOLOv5 Stalk Detection and MPC-Controlled Precision Robotic Sorting Hardware",
+       "how": "YOLOv5-based stalk positioning (0.014 s detection time) and deep learning defect detection algorithms are integrated into an MPC-controlled robotic arm featuring a 0.8 N limited pneumatic gripper. Hardware outputs traceability data according to EU Data Act and Cyber Resilience Act.",
+       "difference": "Replaces light-sensitive HSV color thresholding with YOLOv5 and MPC to automatically align lettuce posture and prevent leaf damage.",
+       "overcomes": [
+        "Sensitivity of HSV thresholds to lighting and cultivar color variability",
+        "Irregular attitude of lettuce entering packaging machines",
+        "Long cycle times"
+       ],
+       "effect_assumptions": "Labor and time savings depend on keeping average detection time at 0.014 s and leaf damage rate at or below 1.23%.",
+       "regulation_fit": "Complies with EU Machinery Regulation (eu-machinery-2023-1230) and Turkish Machinery Safety Regulation (tr-makine-emniyeti-2026) safety standards, data access via eu-data-act, and cybersecurity rules under eu-cra.",
+       "premortem": "The most critical assumption is that YOLOv5 fails to delineate stalk boundaries on muddy or wet outer leaves, leading to improper grasping and leaf crushing.",
+       "min_experiment": "Testing the MPC-controlled robotic arm on a 1200-sample dataset and conveyor system with 0.8 N gripping force to achieve >95.42% sorting accuracy at ~1.02 s cycle time."
+      },
+      {
+       "title": "Stable Inclined Slide Rail Integrated and Modified Atmosphere Packaging (MAP) Compatible Cell",
+       "how": "Combines a slide rail mechanism configured at 32° inclination angle and 0.1 m/s speed (proven for hydroponic conveying) with an active MAP unit. Graded heads are labeled with compostable stickers and conveyed into the MAP unit.",
+       "difference": "Resolves mechanical tipping and friction risks using an optimized slide angle while directly addressing PPWR requirements for adhesive packaging labels.",
+       "overcomes": [
+        "Tipping and mechanical friction issues of planting plates or lettuce during conveying",
+        "Loss of leaf texture brittleness and stiffness prior to MAP"
+       ],
+       "effect_assumptions": "Quality and shelf-life gains depend on MAP preserving leaf stiffness and brittleness (P=0.01) and maintaining slide stability at 32° inclination and 0.1 m/s speed.",
+       "regulation_fit": "Complies with EU Packaging Regulation (eu-ppwr) 2028 compostable label mandate and EU Machinery Regulation (eu-machinery-2023-1230).",
+       "premortem": "The most critical assumption is that mass variability among lettuce heads alters friction on the 32° inclined rail, causing products to stick or tip over.",
+       "min_experiment": "Executing a 27-trial test protocol at 32° inclination and 0.1 m/s speed to confirm lettuce delivery to the MAP unit without tipping or leaf breakage."
+      }
+     ]
+    },
+    "proposals_meta": [
+     {
+      "type": "machine",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-machinery-2023-1230",
+       "tr-makine-emniyeti-2026",
+       "eu-data-act",
+       "eu-cra"
+      ],
+      "source_dois": [
+       "10.25165/j.ijabe.20231604.7908",
+       "10.1145/3828836.3828896",
+       "10.47278/journal.abr/2026.043"
+      ],
+      "novelty_query": "lettuce sorting AND robotic arm AND model predictive control AND visual positioning"
+     },
+     {
+      "type": "machine",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-ppwr",
+       "eu-machinery-2023-1230"
+      ],
+      "source_dois": [
+       "10.13031/aim.202000890",
+       "10.1016/j.inpa.2020.12.005"
+      ],
+      "novelty_query": "lettuce packaging AND slide rail conveyor AND modified atmosphere packaging"
+     }
+    ]
+   },
+   "relevance": {
+    "tr": "Paketteki kaynaklar marul tasnifi, görsel konumlandırma, kusur tespiti, konveyör iletimi ve ambalajlama donanımları üzerine odaklanmaktadır.",
+    "en": "The sources in the package focus on lettuce grading, visual positioning, defect detection, conveyor transport, and packaging hardware."
+   },
+   "sources": [
+    {
+     "doi": "10.1016/j.compag.2021.106443",
+     "title": "Segmentation of abnormal leaves of hydroponic lettuce based on DeepLabV3+ for robotic sorting",
+     "year": 2021,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1016/j.biosystemseng.2020.03.022",
+     "title": "Real-time robotic weed knife control system for tomato and lettuce based on geometric appearance of plant labels",
+     "year": 2020,
+     "countries": [
+      "US"
+     ]
+    },
+    {
+     "doi": "10.1109/iicaiet70567.2026.11805408",
+     "title": "Automated Lettuce Grading and Sorting in Postharvest Manufacturing Setup",
+     "year": 2026,
+     "countries": [
+      "PH"
+     ]
+    },
+    {
+     "doi": "10.47278/journal.abr/2026.043",
+     "title": "MACHINE VISION-GUIDED FOUR-AXIS ROBOTIC ARM FOR LETTUCE SORTING IN CONTROLLED ENVIRONMENT AGRICULTURE (CEA)",
+     "year": 2026,
+     "countries": []
+    },
+    {
+     "doi": "10.1145/3828836.3828896",
+     "title": "Research on Machine Vision based Robot Arm Automatic Sorting Leaf Vegetable System",
+     "year": 2026,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.3390/agriculture13081614",
+     "title": "Lettuce Plant Trace-Element-Deficiency Symptom Identification via Machine Vision Methods",
+     "year": 2023,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1016/j.inpa.2020.12.005",
+     "title": "Effect of modified atmosphere packaging on the mechanical properties of lettuce during shelf life in cold storage",
+     "year": 2021,
+     "countries": [
+      "IR"
+     ]
+    },
+    {
+     "doi": "10.13031/aim.202000890",
+     "title": "Angle and speed determination of slide rail to convey hydroponic lettuce for robotic harvesting",
+     "year": 2020,
+     "countries": []
+    },
+    {
+     "doi": "10.25165/j.ijabe.20231604.7908",
+     "title": "Intelligent sorting method for assembly line based on visual positioning and model predictive control of robotic arm",
+     "year": 2023,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1007/s12393-020-09238-9",
+     "title": "Plasma-Functionalized Water: from Bench to Prototype for Fresh-Cut Lettuce",
+     "year": 2020,
+     "countries": [
+      "DE",
+      "GB",
+      "IE"
+     ]
+    },
+    {
+     "doi": "10.1016/j.ijfoodmicro.2018.04.034",
+     "title": "Characterization of spoilage markers in modified atmosphere packaged iceberg lettuce",
+     "year": 2018,
+     "countries": [
+      "BE"
+     ]
+    },
+    {
+     "doi": "10.1117/12.3019966",
+     "title": "Monitoring system in plant factories for automated mass data labeling of diseased plant",
+     "year": 2024,
+     "countries": [
+      "JP"
+     ]
+    },
+    {
+     "doi": "10.1093/jee/toab125",
+     "title": "In-Field Evaluation of Drone-Released Lacewings for Aphid Control in California Organic Lettuce",
+     "year": 2021,
+     "countries": [
+      "US"
+     ]
+    },
+    {
+     "doi": "10.1016/j.compag.2023.108235",
+     "title": "Fusing vegetation index and ridge segmentation for robust vision based autonomous navigation of agricultural robots in vegetable farms",
+     "year": 2023,
+     "countries": [
+      "AU",
+      "CN"
+     ]
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "İşçilik & ergonomi",
+     "en": "Labour & ergonomics",
+     "n": 3
+    },
+    {
+     "tr": "Hız & kapasite",
+     "en": "Speed & capacity",
+     "n": 2
+    },
+    {
+     "tr": "Doğruluk & hata payı",
+     "en": "Accuracy & error rate",
+     "n": 2
+    },
+    {
+     "tr": "Ürün hasarı (ezilme, kopma)",
+     "en": "Produce damage (bruising, detachment)",
+     "n": 1
+    },
+    {
+     "tr": "Bitki ve ürün değişkenliği",
+     "en": "Plant and produce variability",
+     "n": 1
+    },
+    {
+     "tr": "Maliyet & yatırım",
+     "en": "Cost & investment",
+     "n": 1
+    },
+    {
+     "tr": "Güvenlik & mevzuat",
+     "en": "Safety & regulation",
+     "n": 1
+    }
+   ],
+   "novelty": [
+    {
+     "query": "lettuce sorting AND robotic arm AND model predictive control AND visual positioning",
+     "count": 1,
+     "seen": false
+    },
+    {
+     "query": "lettuce packaging AND slide rail conveyor AND modified atmosphere packaging",
+     "count": 0,
+     "seen": false
+    }
+   ],
+   "checks": {
+    "issues": []
+   }
+  },
+  "audit": null
+ }
+}

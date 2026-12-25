@@ -1,6 +1,32 @@
 {
- "generated": "2026-12-23T06:06:32.899321+00:00",
+ "generated": "2026-12-25T06:01:40.000996+00:00",
  "cards": [
+  {
+   "id": "layer:c10:prune:digi",
+   "file": "layer-c10-prune-digi.json",
+   "type": "layer",
+   "crop": "c10",
+   "op": "prune",
+   "layer": "digi",
+   "status": "irrelevant",
+   "published": false,
+   "created": "2026-12-25T06:01:39.997156+00:00",
+   "title_tr": "",
+   "title_en": ""
+  },
+  {
+   "id": "transfer:c08:pack:mech",
+   "file": "transfer-c08-pack-mech.json",
+   "type": "transfer",
+   "crop": "c08",
+   "op": "pack",
+   "layer": "mech",
+   "status": "ok",
+   "published": true,
+   "created": "2026-12-25T05:58:46.747604+00:00",
+   "title_tr": "Marul Tasnif, Paketleme ve İzlenebilirlik Donanımları",
+   "title_en": "Lettuce Grading, Packing and Traceability Hardware"
+  },
   {
    "id": "layer:c20:store:digi",
    "file": "layer-c20-store-digi.json",

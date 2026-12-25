@@ -1,0 +1,95 @@
+{
+ "id": "layer:c10:prune:digi",
+ "created": "2026-12-25T06:01:39.997156+00:00",
+ "candidate": {
+  "id": "layer:c10:prune:digi",
+  "type": "layer",
+  "crop": "c10",
+  "op": "prune",
+  "layer": "digi",
+  "w": 4,
+  "tr": 0,
+  "es": 0,
+  "eu": 3,
+  "score": 0.964,
+  "regulations": [
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act"
+  ],
+  "target": "",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ],
+  "other_layer": "mech",
+  "other_w": 45
+ },
+ "query": "(broccoli OR cauliflower) AND (pruning OR thinning OR deleafing OR \"de-leafing\" OR topping OR \"canopy management\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+ "published": false,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.6-flash",
+   "date": "2026-12-25",
+   "status": "irrelevant",
+   "reason": "Brokoli ve karnabahar yetiştiriciliğinde budama ve uç alma işlemleri ticari baş (taç) gelişimini olumsuz etkileyeceği için agronomik olarak uygulanmamaktadır; ayrıca taranan kaynak paketindeki tüm yayınlar malzeme bilimindeki 'karnabahar' benzeri mikro yapıları (ZnO, SZYY kaplama) inceleyen yanlış eşleşmelerdir.",
+   "content": null,
+   "relevance": {
+    "tr": "Brokoli ve karnabahar yetiştiriciliğinde budama ve uç alma işlemleri ticari baş (taç) gelişimini olumsuz etkileyeceği için agronomik olarak uygulanmamaktadır; ayrıca taranan kaynak paketindeki tüm yayınlar malzeme bilimindeki 'karnabahar' benzeri mikro yapıları (ZnO, SZYY kaplama) inceleyen yanlış eşleşmelerdir.",
+    "en": "Pruning and topping practices are not agronomically applicable to broccoli and cauliflower as they impede commercial curd/head development; furthermore, all scanned sources in the packet are false positives from material science describing microscopic 'cauliflower-like' structures (ZnO, SZYY coatings)."
+   },
+   "sources": [
+    {
+     "doi": "10.1007/s11837-026-08208-6",
+     "title": "ZnO Micro-Cauliflowers on Aluminium Substrates",
+     "year": 2026,
+     "countries": [
+      "JO"
+     ]
+    },
+    {
+     "doi": "10.1016/j.apsusc.2013.02.135",
+     "title": "Inverted fractal analysis of TiOx thin layers grown by inverse pulsed laser deposition",
+     "year": 2013,
+     "countries": [
+      "HU"
+     ]
+    },
+    {
+     "doi": "10.1016/j.surfcoat.2020.126253",
+     "title": "MgAl-LDH/graphene protective film: Insight into LDH-graphene interaction",
+     "year": 2020,
+     "countries": [
+      "IT",
+      "PK",
+      "SE"
+     ]
+    },
+    {
+     "doi": "10.1111/ijac.15094",
+     "title": "Optimization of spraying parameters and deposition mechanism of Sr 0.9 (Zr 0.9 Yb 0.05 Y 0.05)O 2.85 TBCs by SPS",
+     "year": 2025,
+     "countries": [
+      "CN"
+     ]
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "Eğim & arazi yapısı",
+     "en": "Slope & terrain",
+     "n": 1
+    }
+   ],
+   "novelty": [],
+   "checks": {
+    "issues": []
+   }
+  },
+  "audit": null
+ }
+}

@@ -1,0 +1,1393 @@
+{
+ "crop": "c12",
+ "tr": "Soğan",
+ "en": "Onion",
+ "date": "2026-12-25",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hindistan'da soğan ekspres treni nasıl ortaya çıktı?",
+   "text": "",
+   "outlet": "BBC",
+   "date": "2026-09-06",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fY3dvdjdUcW1WclZTekhqY3Joby16MXI1enpTX3VXVVhUeklSRUdFbldsRVZRWHpqVHBDUVVTbkl5NXFZemg2dm5Rajg4QXl4RGNtRHlkdnhxLWpt0gFiQVVfeXFMT1laTlRrR3ViczlpQWZKd0hyWmd3TVBQSTROdVQxWmJpN1FxSUJWcDZMcEVlY0tCZmpHb2tzcV9jczgxOWNqQlhBYjJDZ084NmI1dlVwbHV5VFh4dnRBd1JDMUE?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Beypazarı'nda tarlada hasat edilen yeşil soğan 35 TL'den alıcılara ulaştırılıyor",
+   "text": "",
+   "outlet": "Haber Ankara",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUTAxRGdELUlDTG9tYjhpY21MYzRhRzUtU2txMEIwTU85NkJmSTQ4RGRkeWpQb3Zxa0RKZkZwb1dxeEJJRTJKRktXVGpvM0NFaXJYMUFNZWRrV3djeDlXUGE0UW5BMTZtMWdGa1d3WmxvakZoV0ROcC1hUW81RGpxa0NvWHJQY1NpUWJGUWxIeC1YUE45Zkd0azFqTVczdDlJYWlIY2NNNVVoWk9fUjQ3QTh4Yll6YWEybUViazdGVjByZGJ1YnJsUktBc09wZw?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye’nin soğan ambarında hasat başladı",
+   "text": "",
+   "outlet": "halk54.com",
+   "date": "2026-09-05",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05dWcwQmdZd3NqSUkwMjVMY1I3b1RlUHQ4cm93czRfSjBzbWcxNUZDY2FmaFktTFgycldvdHlUMHNBLUkxMWFwSGlJb2drS1NXbWVsVnQ0TzFvMEI0dURqb1FtdzJqTllha2g4N1FGbUg?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hollanda Soğan Piyasası: Kuraklık Kaynaklı Fiyat Desteği ve Kalite Riskleri",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-08-18",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM1h2YTF3MHFEY1VwRklBbXJXX2hvM09JTGhReUM0MVYzYVFVdG1UaV9xMUlLXzZnLU9rOHcySFF4RExDRm44dUtkMVZIdmpYT0NnU1UwR0NFNVA5ZWk2a2pSVWMzOWxYSEl2WGo3R1lQY0Q0WVdndnk5al90aW9mc2hWdGxRTUpGNWZwZHRDZm5lbHVEMDQyU21kMzJwUkF4Y3AzZmtKZnBHZk1SLTdscjM2cEJWcjRsY01rZXJ2WQ?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kayıp olarak aranıyordu, cinayete kurban gittiği ortaya çıktı: Cesedin üzerine yeşil soğan ektirmişler!",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-10-19",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOclBjZVRUMkVkcEg2OVlIYmZiSXViVDY5N3FwNWFBS1dPZFBxMGktM1oxZ3NfS19jWlNXXzZ6eGpxOHZ4Vk45all6R3B1M0ZuN0M0MUt4RzlxcWR4WUVhNjRzNXg0YWlXRXJoRUM3MjVwSHlMSlUzaGt0SHkzaHNJeUtaOE03QzJVR0k1a2xsVVJGTWxRUEdLdGwydFQ3SDZNRmpmcGZCRkZZNU50djJNbmxtZ2tNZHQtR2dLZFFiRFBjTHhnTzVHTWNlRTd5djE1aW9LNE52WG1qWnFqaThj?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yıldızlar SSS Holding önünde oturma eylemini sürdüren işçi: \"Soğan ekmeğe muhtaç kaldık\"",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-07-28",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbkVYLUpWZWRjd0RYVGhLRm1YVGRpNFdZWWFGaFROLXVjWElYTlF2TURpMVhMSXF2cFNLcmtLM3lGb0lLRm85aVF6bnZFLTdLUV8tTEpadGRiQVc4Zk5xcXVBVWd6Zld0eGx3NUJTVmhBaFhZNHI0T2NMSU14VlRkYjdxRkpka3lRcmtqclRmR2F5QUJaVFM1eVRfNEVCdGpfcUk3SU1EclotWUNNS0RmQ19LcS1jdjNmYkZPU01yYw?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "SO-DER: Kuru soğan üretimi biterse ne ithalat ne de fiyat regülasyonları açığı kapatabilir",
+   "text": "",
+   "outlet": "Bloomberght",
+   "date": "2026-07-13",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY0dPYjd1TmpEcjR0U1VWdHhQb1lHY2paS1hYTnlqc1I2bXhxX3lTUnhkRkdRUmNWS3NJX0N0QkQ4NDAtNmoxS0M3OEtyVU5rLUxJSzQxR2JFT3RveDFkdXFOM2RlSjZHS0VFdlV1NWNuUTlYdTM5MUdjc3JEMFRTR1VYSE5oRUQ1NzJ6VWJOb09QOHlLRFJQMFpoQmdJa3FpQ0Z5RFBFUG55dWRYSkpqN3dKbTN3elJvT05qVmVFZHJVc0k?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Geçen yıl makine desteği gelmişti, şimdi hasat zamanı",
+   "text": "",
+   "outlet": "Kayseri Olay Haber",
+   "date": "2026-10-07",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaFp0T0NuakNYbGpfM0hFaGdjZEljTEI0SnJIZFVJSEoyU2p4ajlzU2dKRW1lcVYzd2M5QmtCN29weVR6MklLaHZ4MVhQMk9hQXNEWHRQQ1l5OXJLMGJITmNhbjBTRnhwWE1ZalJOUkZ3cm1aV2Uxa3lZUFVDUExTY3NxTzZDaElhbjlQSnpseDYxdw?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kuru soğan ve yağlık ayçiçeğinde “ucuz ithalat” kararı",
+   "text": "",
+   "outlet": "Tarım Dünyası",
+   "date": "2026-08-27",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeXlDdzRyNEphUExFVllDZVBfVFBmS241Y2prSXFpR0dQWk91VnVjV0FMVC1UcWhPMmh0M2FzRXRKWEttODdVMUhZVEdpRnN2Wk84SlRxZ2l3YzBCZDdTZy1DcUVzbHl1Z2lReTk2d0RHc2dHaG5xS0lvaWV3WFlXOU9vMHFnaW1hWWc?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çiftçiler 2 yıl zarar edince bu yıl daha az ekti! Soğan fiyatı 1 ayda 15 TL'den 70 TL'ye çıktı",
+   "text": "",
+   "outlet": "Milliyet",
+   "date": "2026-07-14",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSDZMeWtoRjdXT1ZYTFpQdU5VQmNOTmQzVE9uTmhuZzJ0ZDgzVmdZWXoyeFFrLWZqbTc2bFhIYzY2LVlSdW9uQVl2U3J4dEFiaXlOVmw5VkMwTGlDT2x5TEZQZm01RzYyWEc5d3lsUGRSLUxRYXJKdXFrMUM4S0dXR1QwT2ZicmlCNEh4MWQ3b3BqNnlpN2lpRG9Iejg3UDZoRzVNWjRjVUltUHJDZHZVNUt5UXlnd2Z3cXlpalc1S0FJaXdwdFVrR3JMT1k2NWw5?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Coğrafi işaretli Tekirdağ soğanında hasat başladı",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-08-31",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaFdneDR1YlJfamJsbzlFU3RBbjRFX2J5UDcyUng3VHRsOEV6N3FIenp4eTRieW8tQzg4SVZ0SzZKdjY0TnJjd3hNeC1lME02bllnWnN3VjI5YjJVOXIzV0drYjdrSGdWeUtrWGJvQkt1QkJ4dDRSUW4yejRldWIwMmJGVHNsY2VPcEFYNm1fdVZsQ3Nmendr0gGbAUFVX3lxTE04XzdVSmx5blNFR3J6cTFrcjM2ak01NzNOTmpVR2t4R3BXMXlMNjJta3JlNnpTQzNSUFk5LUhreXY3Yk9haEE5aFhfU2FEdHl6VFRKNVVTR2xobWpNSW1YUTRDeEx1NEo0WlZUNmlYMFdqZGFxai1QMFQ4OUhlNzlacjdLajVzdi1BdmlPRmhZVUFUVFBrRm9pSEpj?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Soğan kıymete bindi! Karaman’da hasat 15 gün erken başladı",
+   "text": "",
+   "outlet": "Karaman Gündem",
+   "date": "2026-08-19",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQk9RODFUZ0tHWDdLbjVuUktoZnlocEswVUI2ekNQM0U4cU9lQXE1cFA4T04xY0haWnlWSTdHM2lkeXBFU2pHWkRSSkZtZzVpWlJBUnhmV081RWxqcGxnOU9wODRkUGR5bTU2Wm1fUFRzV0ZoUHF3Um01Q0ZwQ01RMkF1anVKWTBBc3EtcE4yeGlfOTNWRjgzQQ?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Soğan tarlada 32 lira; \"Soğan para etmezse tarlalar elden gidiyor\"",
+   "text": "",
+   "outlet": "Gıda Bülteni",
+   "date": "2026-07-23",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNjVYMUlUU0h3TkE3cjQ2Z3RHSTlONVRDNlZCcmMwOW92QzRwdTNreHdLMm5jNXdoWVRQQW1IcmxJUzA4bUlYUEJqYnZFMHh2NEJoeXFDTG1IU1VBdHM3bmJhMVl3TjNHcEhpUkhRejhsUHVTZTlxczh0R2xnUlhQVndfaVpHWHd6QkQ5dFBnQWtqdFhoMHh6NTN6Skd4ZGJ0ZXVyVg?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Gürkan Akgüneş | Soğanın acı hikâyesi...",
+   "text": "",
+   "outlet": "T24",
+   "date": "2026-07-26",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BOFRpZXpCT3VTcGx4T3gzc19YQnVCYkJmNlpQaTBQVlRoS3VvLWREWm1oc0Jlb2IxdmNPUWxvR2V5YWxiYk0ya0ZwejRFNmMwV3VuS3lELVFZUl9KQUZ4amJzQkt1ZUxWa2E2YnVQTXUzZHBkSnJJ?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "2 yıl zarar ettirdi bu yıl yüzleri güldürdü! Karaman’da yazlık soğan hasadı başladı",
+   "text": "",
+   "outlet": "KARAR",
+   "date": "2026-08-21",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRzR4VUdzVjdWallaVmVrLTl1a2QwSU1wRjVIejZkdE5Lb0FILV9zcGtaZEZrajQ5cnVaWkRfaVpUQ1NqTkM2WWRpMjhoblgzU3V3YVI3WjhHSmUxRUdtN3I4bDJqdTQwVWV0TzVqWmlYcV9wT0hUUkhrUENwamxCbDNzQWIya2hjcE9PY0hiYzNPdGlac0lLOWNjVmNfY1g2aEFzMzRfZktRVEpBWFlXeEpB?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'nin soğan deposunda hasat başladı: Fiyatlar belli oldu",
+   "text": "",
+   "outlet": "Dünya Gazetesi",
+   "date": "2026-06-03",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFF6SzV1SnlIbXc1X1JGaWtHQmNIOEZLTVRWZUJzUWFZUk9WNHlYLTg5MS12akVEVXg0M3VUQTVZTmtTX3N6MGhlUmJEWGE1SXdsZWM4bVlMVlU0c1RoNi1IbUNRNjNNSmhCQ3pqSWE2V0pwZGllMmZRQWNNQ3RCUExpcHFxTDVpQXl3ekd5YmlWdjFTd0dlQWdhRzBBNjI0Smg4X09kOXNOMWZ4X1M4UW10VEE1Zw?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Polatlı Ovasında hasat başladı: Ekiliş alanı 75 bin dekardan 25 bine geriledi!",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-09-05",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb1VmbnRpZkNTY3ZVSmN0UFhhY2hUa0VuTjRkak5VZ3Y4b2FZdzJXeURJQ1JQWlByM2FEdzlqbktvWWFWcExoZHQtblFWTHJQYTF4YmppVUo2REd5X3d0WkI3WkEtLUFjNmEzc0t4NHhmbGdZQVZidEtoQ2lJMUFwd3g3REdfWUpuT1c5YktoNzFGSDNEVzBqUXVRQWJvNnBONXNKdXN2QWxaZXZlSW1SR09pamZuVC1lN0lMYg?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yozgat’ta soğanda görülen\" pembe kök\" hastalığı mikrobiyal uygulamayla önlendi",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-09-25",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ25iR0FQTjhENklVb0o2SUJMeEQycnUzbFNYc0ZWekwwenBSWVVHTXBXdlJrNHdybklHZGdXc2tTVGxpQjJvSTZSUnRWN3lwM0xqa2g1Sl9qWjl2aGZ5TEpKRGJOUmNRNnpsdWVNQ2NsSjFXa1NsVy1JRDBsYUd5Qlh6czBIX01scnA0NGlQQzZFUkgwa0xwSERSY3dScHNWcVluLWlXV3hfQmRzQVJqSkNHOA?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tarlada kilosu 15 TL'den kapışılıyor: 6 ay bozulmayan o lezzette hasat başladı - Son Dakika Yaşam Haberleri",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-09-19",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMXptblFBby10NjdKVGhWRjhEVGc3Wk1qU2g0dDRfeS1QN0I0aVc1M29xRG44ZVpGdWpiT2VGd29YNF9HdHMzeGtQeUY4VkdnX1pmNllrMlAzQ2xMLUxJcUFsVDA1M1E1azZpa3ZRbzV6TTNDc29JWVJucFdMV1R0QWRTOWh4Y1AzdXZ1YVQ1NndPdTNWZGppT1hOcFo1N3lIdnF6LVdyLURUcUJDTmFjZVFwd3VNOXNWa01qakJ3?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Suluova'da hasat heyecanı: Tarlada 15 TL, pazarda 40 TL! - Son Dakika Yaşam Haberleri",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-07-05",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZXFjaWJQRTAyS1VTUWZXYjB2UDFJaEJMUXpCbXpPWjVCUGxsbUlzeElzQklvekdRMU1rWjJnWGZxSV9Zbnl4QzhsdHZ5NzF6TDZJaVIxaWstVkt3NU5IdHIxOWNtdFVhTERIQTdEVGEzanJULXpRTGJPUFhGMWRTVVY2cExoNmdBSUpMYjgtUmlUOXBJOWJCbXFBY3I5QQ?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Soğan neden pahalı; soğan ithalatı çözüm olur mu?",
+   "text": "",
+   "outlet": "Gıda Bülteni",
+   "date": "2026-07-15",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOHByWHRSUE1vby0tRDRjQTB1MWRCNlBIWjNxWEVNRHRqTVlyUkdqaTJjRUNOXzlUd2ZXcDNGaDd4Qkc5Tkk1M2ZzQTJkQnl6WHBOMS1xaGRBMVRBNTN5RTBRbHJndEY2Qm9tR016STQxLUdQVkRNa0JOdVljOEQzZHk1LXZrT3dIYWhfUDdEcw?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Binbir emekle toplanıyor. Ağzını dikip satışa hazırlıyorlar",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-04-13",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSk5QTmVOcERrXzM5dkg3eXBTemZvalFoa0RTUVlfM212YVQzbE1Hb3Q3cmZIcktKSHY5c2F2a2VNVmxtcDM4Q3M5X2ZGbnJyZ093MEl3aUpEZzNheUprODRoS2w1bFMxYjBjVmlZUnVCZ05iSUt3aVBUNnJFdDZsX0Nwc2Rmbmh0RFFPVmFkc2UxRnp6RnhkU1kweFpsYXVmWmVJblVwODEyYk5EYlR5cw?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hasat başladı, tarlada kilosu 25 TL. Araziler yeşilden kırmızıya döndü",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-06-03",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZVdveGxnMGE4THJKZDVCcmM4RGVLZkhWYWRTb2hFMVVabWJBRDNRRk1hcFBMblIwNTJGUEpEYzFsQlBHTzY5cklHaGpzaEV2a0tKWDh4SEFEQWFpRmozc1NHQjF4TFJfd3hCWWNWQ1d0dlJIdEo1bWNqMHdfU0xwOVg2SWJ3cmZsX2tHMG1XTFhjMDhmQnQ1anp5Nk14eFhCal9mdzZSLXVfMFE4YnpSR3Q5M2laZ1hrYVBOd2Vn?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Köyde soğan hasat makinesi yaptı, siparişlere yetişemiyor",
+   "text": "",
+   "outlet": "Çorum Haber Gazetesi",
+   "date": "2026-04-27",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTDNRRnRfTkJ6akVOMy1zQXFtcmhnTVAyTkg4THB6NkRGOTNPSEZjMnJnNHFFWWp3cWVCMmc0M3AzVGVZM1ZUQlBpa2QxcVQ3SzNhTDNaalRhY2dMUmt4TFB3VVVIUTcxR3hIV0M2bEhjcmxlaFRqUTk1WXAzYUVKaGhWM24xZw?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yılda sadece 4 ay yapılıyor, yiyen hastalık yüzü görmüyor: Gaziantep’in kış şifası!",
+   "text": "",
+   "outlet": "KARAR",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWdhY3pVZVRFUllnWTV2bEIxNk05M1ZPaUhIY1FpaF9DeHRwM0NVcE9WMk9kanA2em8zX25ZR3VvNnhpbXpId0tCT3ZiWFpJS0F5Vk1HSm00aHdiQkZZeGpEMldvX0dJVGh2QXZsMjBYZk1UdmFKTTNXLWZsOFdnY2F6Mjc5R1dqSGNwUTVHQVpUNURqQXRHQXB5QWFZbXVsdEw3cnhmLXV2dk9nZWRnUVBxQWI?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hasat başladı, tarlada fiyatı resmen uçuşa geçti. 10 gün önce kilosu 18 TL'ydi şimdi 30 TL",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-06-11",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUUg2eThCeVN1YnFFbkctRkdxLWhLYU1jREpVU1RRa1NJWkQ4eVFwZmNESVVBSVpFS0RQeGp0M0s1TFBJSlA3SWoyQ01YbV9xcWtRN096dHRqU0NCVG44VGZQak1yWWhKT1NkQy1ZSkR2NWQzVENQcUJDQUtxSEdvV3dqUkdpWU5kRHgtc2x6MXBMS0pEcHBrLXBqX1JISVZuMktPXzNHQU45cmxndlh3dWIxYnV4MDh5XzQ5d3RDWTF5SS1Md2Q0YzdqaEhrM29hYWZVWnk3Yw?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kuraklık ekim alanını düşürdü ama üretim durmadı! Günde 200 ton çuvallanıyor!",
+   "text": "",
+   "outlet": "Posta",
+   "date": "2026-09-05",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWg5VWlFNklOZ0poWm15LXN4aVFMTnJvMm5GNzFLbXRDNHNKc0dWUE5hZGJqcUJ4dS1HOXA5b2d4N2ZXWEFuMHVvUW1YeURXcS1lVVJLeU4tcndqVjlkY2FHSENRd21YRlM3Um1aZG5qeHRkSjNZX3JNZzFqYTJxeFRXM3gtSG9uRHc0TVZNZHRpcFdPX0Z6OWlPVFBvdUp0cHRERlVvQ3VQSkVsaUE4MkQwT211UQ?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Gümrükte 15 günlük soğan krizi",
+   "text": "",
+   "outlet": "Odatv",
+   "date": "2026-07-29",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9abHBDbU9SRVJIT1BleFN5MU1DYlpQVmRxOW9md3JHV2tiSEJ1b2FndDhuWmw5YlhqR0FRWnhsUGFhdUtjMUFXaUgxVjBSTW5MejBKTU8tbE5uaVE4TmhDcG1HZHk2UjFkVkVLTGk0VFJIUmlNT0hZY2hR?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Köprüalan’da soğan hasadı incelendi",
+   "text": "",
+   "outlet": "Çorum Haber Gazetesi",
+   "date": "2026-08-19",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01TzlkOWRpejNGQ2pZeE1qSHJkMUY4cHV1Ui1DSjVWZWFQa2xaZU8zWFBPRlRyaVJ0ekNtVkRrNGQ2ZzIzUS1kbUk5OFp3MXgwcThzd0hFRVVkdk5aUWZhaDRKUEhJWklQ?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yozgat'ta tonlarca mor kuru soğan depoda kaldı: \"Şu anda '4 lira' diyorlar, marketlerde 30-40 liraya satılıyor\"",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-03-10",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUHhYbEJWLXJlSkpjSmRkcXVORm51cU1rN1BNRk1ja282X0JCX0dDS3REcnBsdElnODZ6WG5oajY1OU1Dc01VQXBweUVMM0FwS1o0NHZ2cE4wUmdXNE84QjhXLXlpVlpLeERZY3BXeW56cnhOMklwNllRaGozcGR4dHBZa1RZUUl4RUhWUFRfdzA0YzRORWlnR3ExandxeWtBbTM0SEJNZjRUdmZGR1U4b2FoSzhDMnZIT1AzOGhiY08zRWRzajJ6RWptSFRqX20xX05SZlFvZlM4b29C?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Ruina en la cebolla: pérdidas millonarias y agricultores que tiran toneladas por falta de precio",
+   "text": "",
+   "outlet": "El Debate",
+   "date": "2026-07-21",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUWFseFV5TThzRzlveDNoY3JYeTlxckFTY2JQa0NQbFRZZ0hmZUh4ZHhTZ0Y4YzlNNDlIanJuYlNJVktOOFFON3Ftcko5OXRPcHFCcXlXOVRqS1VuSlpOeUdIaU0yZnNxQzNBOTdPTDBJWks1bzNCa0NUUVBGZXpIWGFGZ20yUGd4SGxUMGNLLXc3YTdNdUdQelJIcmhUNUU1OVNvbGVqem1NdTBvQ2xxa3dzOFBtd2tTYnVpb3hBTzhtd1VDYl9ycWoyQVBvenlH0gHWAUFVX3lxTE9jYk9NY2NJYjFldTJxNUJiQ0xjSTd4eTZudW5XRUVOTVgxdE1PREMwVldNN2VLc0o0QWJ2YkxUaG83NkRWcXBzeTFPQTNuQWdxZW8yY0VXbGx1eXZHUldWcnJxZjAzdUxWZkVBUlN3dHlMZk4ybVFYeTMtakpub3M4WFU3eEJpdm1aa1Jmdl84R1RqSE9qMy1LU0QwZVYtNE1pWVJKM3RTejhvVHJnemhiOVV1YXZrNnN5ZVI5ZGF3UVhZUXZZOWJlMVByTGthWHYxYjR2Y1E?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Agricultores dejan miles de kilos de cebolla en el campo por precios de entre 0,09 y 0,12 €/kg",
+   "text": "",
+   "outlet": "Agronews Castilla y León",
+   "date": "2026-07-16",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVjlWUGMwYmpwY1loZnRkY2YtYU16eUxsXzQ5aW1sUGVVcGlIQUNYOUx4MUQtNTM2ZHhOd2ZxQWFtWi14Mzd3QUdOZ1FuUTIzemUzOXNlTTN4dHNwdnRlbFdrNHB2dHBLbm9JRFIxYnQxOVhQQnZMMWp1cy1PY05tLXB1Z1hlX0hkWm1UWjlub05MQ0E?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los agricultores de cebolla al límite por el desplome de los precios",
+   "text": "",
+   "outlet": "Revista Campo",
+   "date": "2026-07-10",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DT1lTbkdZMWVyVERGRGF2OHVsNWlTZFBpRGYyNktGUW9hcEN3SE9KV0ZFQUlhYWlhM3VpMnVsMGJpMTBLZURsa0J4QmtTa0c3eVpLV2J4dnYxeDVJNkRzWlZFYk1tNWFzZVpTcnJIQmFmWkRRb0ViNVJvNHQtd1k?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Miles de kilos de cebolla a la basura: el calvario de agricultores de Lebrija a los que ofrecen 9 céntimos por kilo",
+   "text": "",
+   "outlet": "lavozdelsur.es",
+   "date": "2026-07-16",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNZ0tQRUpXMnpxTGZ0UnJ5TXVFNUcycVczTk1uampHdlN0T1luUUV0Mi1VemtyNkdTV2d1NzIxTFZEVGluX0kwWHl5RF8zeFU2cFpvbnV2c1FpRU1YUmtVb1BmMTZUV0VnMTR5bkZxVEtpNHloQ05PdjE3NThLNnBKZnpwSFF6ZkI1UXphdzBpT1Q0SllnM2pRMnRKQm83NnVnS28zSUx5TzZqR1MtM19lNmpiV1hhWmw3SXB3YkQ2Vl91SHJEdjg5dDMycEppUVpENDVWUGl6ZlV3SE41TW5MY202RFc0ekZzXzVjMVNLRlBPeXcwRjJlNUd4SF8wSnlyNXRj?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Brasil: La cosecha de cebolla del Sur se aproxima con El Niño como principal preocupación",
+   "text": "",
+   "outlet": "ARGENPAPA",
+   "date": "2026-10-07",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSlRhQ0kzWFMzUjNrVldReEJLWGQwQ2l0d2xGSF9hQklOai1PRlhoYjkwdWp2UVVyXzVUM3djMms0QzVaWW5vUDF5emxYdldJUkd6dWZaMGtsNmNLbDBFNmFoQ1NmYmRzNzYtaWdWN29HcTdHRGNSLTFma0dRTEFyRG85ZGl5Y1dwR1QxTzg4VHdWUlNlSUJ5WDVZLTdUbWFGckxsZktzYzlYU0tHZllYc0czNU1ELVpLc1N1NjRGZTlVR0VHZXhrLXlISQ?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Papa y cebolla alcanzan un valor de producción estimado de G. 69.441 millones",
+   "text": "",
+   "outlet": "El Nacional - El diario de los lectores influyentes",
+   "date": "2026-11-04",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYnJNUENCYUVZckhUa2lfS0d4TjVRRFhnN1A2ZUY4eUFvR08zM0haU185ZjEzNUZYVmRlLVY1NU03RURVUkREOTZQeG1MUVUtTEVYbkNlUHg5dFdxWTNvY1lhb1NPTEFHLVdDQmpQWHR0a0duYVo2OW50QzNHa2dCdVlqczN5WW1UWGtfTUNobi02SkRobmM1WXZMQktocm05TGZKeE1wd1pPdnPSAbABQVVfeXFMTnJrX0Z0Y2pwU0xxQmMtT09YaWJBV0ZYQjUwdUpDbGlGQkJ1aW80YXlfYjZweHRtcW8wS3dMd0FPczFWcE4tYTBxZFpQQ3MtVW1MR2RZV3YyYnF3OC1jdkc2VWpyWGFITGZUekxLM2JFZVVya0lsYnoxSmJCWmRhUEVKVGZXcFRTMVhYUGlENmRTN2ZJaFFEQmZxUFZCaHlSaFBXbDdLSnVsUG9vcWJSdUo?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Cebollas a 0,03 €/kg y patatas a 0,17: AVA-ASAJA cifra en 18 millones las pérdidas de la huerta valenciana",
+   "text": "",
+   "outlet": "Agronews Castilla y León",
+   "date": "2026-07-17",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSkFTYm02OFZlSGZuSWp0aTRFd3dnMXN4WDR1MmJnRG1WWHczUnBpQWlRMFZ0clE2V01DTzMycGNFUlVMUGZ2dFl4Y0lfN2NQTXAxWGRlNzYtN1NJWVhWSFRLaHlwd18yLWNhTDRoUU5xUUQyalJSNWVDMjFMN3BkUkdfNWZ4eUNOSUhnRWcxaEM1N0c1Uy1yRmlVQQ?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Preocupación en Molinos: una fuerte granizada dañó cultivos de cebolla y temen pérdidas en la cosecha",
+   "text": "",
+   "outlet": "El Tribuno",
+   "date": "2026-11-13",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdml6RkNpX3l4cmhhUDlpUmlVV3VNTXRPTW5Md1pkdjhHVUVFcWxfUnlrS3RFckpmNXFmV3pMODRDdzdjbWNnYkpESV81SUQ4YW11cUtQenBqajZuWWhRTTdRNU9wZllySlZvelVheWh4TE1kVi03dGQwMXVyRGpZbWNnOWM4ZHk0OE1pNVN2dWVNZ2o5ak52N0hKbWFNbGIzUDM3QmR1UzIwVEJjSV9ZR0t3bEc1QU9BVlJXNk9jaGU0eU16SWZ2OHR4dWdXbDRhRjdfU3JPQzNqZ0dHOUJhVlhzQ1c2ZUc4Tjg2MNIB8gFBVV95cUxQWHREVFpyR1RnUDJvbndKZmpoQWd1Qk43b191MkNKaXAzMmpBMXF3cTZFcGZGblEwVXhVTHJ0U0lWR05RcFRHUDFmNGlRREdNMEhFUFUwS3Nfd0RwVDJja1pnQUVuaENtSXhMX05QcnRKVk5UWEZGcDNObFpLQ0VybjAyNm9na1ZhY0pjUXppREpVbi1idHVUMWlFR0RKc2hlN09QaWVDY2JrcFVxVUVrYnNXcDRoSktmNXlLU2lJeXI4Q09leDNJYTBlMFFsRWpQTkI1UUxEU0ZZcnpfM0lwZHpVWS0xZTk4WTdGRnZ6cnd4UQ?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Productores de papa y cebolla en Honduras llaman a frenar el contrabando",
+   "text": "",
+   "outlet": "Infobae",
+   "date": "2026-09-09",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd1UwUk01QkpFd3NYdXlXNUdrQTZKRkNCRUhUdUYtUFpxNkJuU1U3MVM3dUR4bmNObFFCaFFkUEk4dW9WcHNaWmRjRHhEcGZrZV9LSEZ6Vi05MGZIUDNtTEJ5SjF3Q3k0RElab2lzdnE4WmhVUUxLOThFeGlFNWZydVd5bU1fMjlTVzlCYlV6aEkxampaRzRKSVVsR2xnSmY2NHhZX3ZpRUFSYTk3NjdFTUpOUE9lcG160gHTAUFVX3lxTE1zQndKOVY0eEJ1ZEhQYUcweklTOWFZOW1qeW1sQlhaZmQyRXZCNlNCWUpQWXVvMkpIb0FXSW02RU9yQmhJTFF1SW05SERnR3U1VmJrWUxhbWRMMUh4SVFGZXBMNlVtRDdTYXV4RW0yREluejVYbE44Tk9VcThQVHZORW0wcFVoN3lheHdZb09IaEdlNVVFdkhCY0JqTG11YkdvenlYYm9PQXpaTF92aEdvNGVCNFc4bUcyV3dlS2NKcFdobnhORU81VW0yYWd5TG1JNmc?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Una mano para los agricultores: MAG lanza ayuda en equipos para quienes siembran en parcelas pequeñas",
+   "text": "",
+   "outlet": "La Teja",
+   "date": "2026-10-22",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORF9jc3k0ekNQbTcxSWhkcmgwanZaTmdCQnF2T2x5MS1ETG1aUUw3WVFwTTJMRExndV80YmxBNlh2ZTNsU29yel92NnRVQk5LWTJ0Q0NyT2VIX1JmRFpUa0xqY1JIajUwZTd3MXdLckFrRDVNRDUxeW1oTno1MEUtbUphdXV4RVhnUERHakhwWnJVMVlkZnYteEI4SG9LQXhSQUZabm4tam1ZSktkaDlMd2NVcVU?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cebolla mantiene su protagonismo entre los cultivos hortícolas",
+   "text": "",
+   "outlet": "Diario de Castilla y León",
+   "date": "2026-03-30",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRWp6amVITzB6Uk5kazBIS3g1cGRwY1NuOUdiZ3lIUnpyVEI4UmE3UUZBaVhCSUQ2LTBzc0NZWUpPZ0F4bkFHc0NORHZPWUtHRkFEZ05UOHlrVV9OQWNWSGFJeGhXWTdGU2wwb3pYZGFkemw4Z0w0RGpmVVMzMUVYOUh6b2pxcWFFSnNrNUlTM1lEamNSTGR4SkM4cExnZW1MU3VnaXRlVzYwNTFkQUtFUHlQZ2RaVENiSTJN0gHAAUFVX3lxTFBOOWJRUnZTc0tNdWQ5cDNlZUZtZ3ZDZEhqdkhrenRJRkliVHF2NjdfOHJ5YTZwYkc5Q25WeUVRVVpfc3JiSUlPSTVtX1oyRk16RURfdlo0ck1rU3F1NG8wc0tSekZEX1dIdU9lZFl5ckxQYzc3WlM0Nm1zLTVvT3U3eWljc3VkY0YxbW9qUDNhQTJWN0NDNklXOHo5cEVRUVRNdHBzMWM2UlpOTnlwY2gyenVfVVJ4NmVlMmVBSU85SQ?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los precios en origen de la cebolla se desploman hasta los 9 céntimos/kilo",
+   "text": "",
+   "outlet": "AgroCLM",
+   "date": "2026-06-12",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeUE4VGJPVUZYdkxfUFAzS2RiUXNqdkd6MUhWd1dCdVg2YXdVckNxV3FOcHlQT09EM04wYnd0SnlMVVcybm5IRUlKbzlJU0V6djVGNExETEVxeUN0UUxiVFF6SXVmQ3BHOUpLVWFkMzE4cWk3cXBraTdJZUxoYndfbDRkZGE2ZTFQRG13RUw3NHQzWTUxUUhzQ0ZmUDdnbzdnT0VXei0zYzVLemg5TzJz?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El Cabildo de Gran Canaria y los agricultores de Gáldar se unen para proteger la cebolla tradicional",
+   "text": "",
+   "outlet": "La Provincia",
+   "date": "2026-04-01",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbFo5R25oU2xRd3NNZnV0aUdjVjRfa2FZZ3hGLUJrQXN6TWxuNVVyTDZsZ2cwajZPQVRzWVMtQ3NMOVRwNk1PRzM0R1RvSmszRDltRkROSVE2R3hfYlJGOHBTTDNDUm9aYVFGa0xQNFc3Q3lUdjdXS04wZVVtd1F1Uy1ENFVSSXBfVXJqYXRKTmVvc2NjeWlPYkQyTklhR0w2anFGTkhFZXhFUdIBrwFBVV95cUxPd1JLaUJheTNLMUkzeTlrdWZSWmFWYWNXWVdOcFpTR0o2bDVGOEhZcy1VMnVzYWNJamdnOXhYdVB5X29zWTB3UUYwV0QxMkRIcnJrdVdyc1VMQVBCcng0TGFvX1JGajJYRHMwTEN2NjRtNjNqWkdGSmRRbzhqdDZNTWxCSzZfd3Y0REtNRDV5ckR6OXVZX2NzYlhtSXJ2LWJFbzVEaU9HTE5MMlJUNHpr?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Luis Fernando Rubio (Procecam): “El aumento del 30% de la cosecha de cebolla ha desplomado los precios”",
+   "text": "",
+   "outlet": "Valencia Fruits",
+   "date": "2025-04-01",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGtCb0xMcHlYMWpPY19zN3FDZi1Oa0JVT0hkYzF1TWRHajd3bGhZLXhCblN2T1h2SWdSYXc4MktoMXUtdGxOTTlqOFR0MVhobmZUd1I4T2hMMkJ2anpDQzc3VWllVEZ4TkJuSWxHNWd5V2hGVmZ6bmxsMnBWd0RJNjJNVl9SYkFBMEZicFdiMXZUMVM4UFNodUFJd2pETUJkMEpGVGNUWGk?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Dujo ensalza la calidad de la cebolla de Palenzuela",
+   "text": "",
+   "outlet": "Diario Palentino",
+   "date": "2026-10-12",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYmRMZ1U0ckxEZDlySmJQcVRyUmFmRVVuYWZGcTRtXzdwUWQ2NzdrSURpeVhZSTIwWV9YeHlPd3JwYUpiMnlpRGdpUWlwTmNaY0tTTkdiNXNFbGxjdWlXei1mMldqQTVSWWhHQU9YWWl4UF9lNWdHR0VWZzVtMGtvOXM3TWlFYjgzUGVzUGQ1STVya0Jyb0RhRV9wT1FHRENNTEVYVm9JU0FybWkwdWdmeDVHTENxV1BnRXlCdlozbFV2Y2ZJTGswZWJmZkg5NWM?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "KURU SOĞAN ÜRETİM ve PAZARLAMA SORUNLARI(Amasya İli Merzifon İlçesi Örneği)",
+   "text": "",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2018",
+   "url": "https://openalex.org/W7241277358",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye'de kuru soğan üretimi ekonomisi",
+   "text": "Bu çalışmasının amacı, kuru soğan üretiminin ekonomik yapısını ve üreticilerin karşılaştığı temel sorunları ortaya koymaktır. Türkiye'nin önemli kuru soğan üretim merkezleri arasında yer alan Ankara, Amasya, Çorum, Hatay ve Tokat illerinde kuru soğan üretiminin yapısal ve ekonomik özelliklerini analiz etmek; üreticiden tüketiciye kadar olan süreçte karşılaşılan sorunları belirlemek ve iyileştirme önerileri sunmaktır. Türkiye kuru soğan üretiminde ele alınan illerin payı %65.79'dur. Araştırmada kullanılan birincil veriler, bu illerde yer alan kuru soğan yetiştiriciliği yapan işletmelerden ile pazarlama kanalında yer alan aktörlerden yüz yüze görüşme tekniği ile elde edilmiştir. Çalışma 2023 üretim sezonu verilerini kapsamaktadır. İşletmeler ortalamasında kg kuru soğan üretim maliyeti 5.24 TL, satış fiyatı 7.48 TL ve kâr marjı 2.24 TL'dir. İşletmelerde nispi kâr 1.43 olarak hesaplanmıştır.",
+   "outlet": "Isparta University of Applied Sciences - AVESIS",
+   "date": "2026",
+   "url": "https://openalex.org/W7238552953",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Soğan Yetiştiriciliğinde Soğan Sak Nematodunun (Ditylenchus dipsaci) Mücadelesi için Gerçekleştirilen Rotasyon Uygulamalarında Nematod Popülasyonlarının Değişimi",
+   "text": "Soğan bitkisi gerek ekonomik değeri gerekse insan beslenmesi açısından önemli bir bitki türüdür. Soğanda verim kaybına neden olan etmenlerin en önemlilerinden biri soğan sak nematodu (Ditylenchus dipsaci)’dur. Konukçu sayısı 500’den fazla olan soğan sak nematodu birçok ülkede karantina listesinde bulunmaktadır. Soğan bitkisinin tohum çimlenmesi aşamasında soğan sak nematodunun enfeksiyonunun gerçekleşmesi durumunda tohumdan yetiştiricilikte önemli kayıplara neden olmaktadır. İlerleyen bitki gelişim aşamalarında nematod zararı yapraklarda ve soğanlarda şekil bozukluğu, çürümeler ve verim kaybı olarak kendini göstermektedir. Nematod mücadelesinde kullanılan kimyasal yöntemler çevrede oluşturdukları riskler nedeni ile yerini giderek çevre dostu mücadele yöntemlerine bırakmaktadır. Bu bağlamda, özellikle rotasyon uygulamalarının önemi artmaktadır. Bu çalışmada Karaman İlinde soğan sak nemato",
+   "outlet": "Tekirdağ Ziraat Fakültesi Dergisi",
+   "date": "2026",
+   "url": "https://doi.org/10.33462/jotaf.1571085",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Soğan Islahında Generasyon İlerlemesi ve Tohum Üretim Sürecini Hızlandırma Teknikleri",
+   "text": "Soğan (Allium cepa var. cepa L.) insanlar tarafından kültürü yapılan ilk tarım bitkilerindendir. Ülkemiz, soğanın birincil gen merkezlerinden birisidir. Binlerce yıldır Anadolu’da soğan tarımı yapılmaktadır. Soğan, iki yıllık bir sebze olup ilk yıl tohumdan soğan oluşumu gerçekleşir ertesi yıl ise soğandan tekrar tohum oluşumu sağlanarak yaşam döngüsü tamamlanmaktadır. Soğanın anavatanı olan ve aynı zamanda önemli bir üretici olan ülkemizde çeşit ıslah çalışmaları yeterli düzeyde değildir. Bunun en önemli nedeni, tek yıllık sebzelere göre soğanda ıslah sürecinin, neredeyse iki kat daha fazla sürmesidir. Islah kuruluşlarının; uzun süren, yüksek maliyetli ve yoğun işgücü gerektiren soğan ıslah programları oluşturmaları hiçte kolay olmamaktadır. Bu nedenle soğan ıslah programlarında tohum üretim süresinin kısaltılması büyük önem taşımaktadır. Son yıllarda soğan ıslah programlarında farklı a",
+   "outlet": "Iğdır Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.21597/jist.1028688",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kuru Soğan Üretim Tercihini Etkileyen Faktörler: Amasya İli Merkez İlçe Örneği, Türkiye",
+   "text": "Türkiye, yüksek verim ve uygun coğrafi koşullara sahip olmasına rağmen soğan üretiminin çeşitli zorlukları bulunmaktadır. Bu zorlukları ortaya koymak amacıyla, araştırmada Amasya ili Merkez ilçesinde soğan üreticilerinin üretim tercihlerini etkileyen faktörler incelenmiştir. Üreticilerin, soğan üretim tercihlerini etkileyen faktörleri ortaya koymak amacıyla logistik regresyon analizi uygulanmıştır. Araştırmada elde edilen bulgular, araştırma alanında tarımsal üretimin genellikle deneyimli üreticiler tarafından gerçekleştirildiğini ve genç kadınların tarımda aktif olabileceğini göstermektedir. Soğan üreticilerinin üretim alanlarını azaltmalarına etki eden başlıca faktörler; aile iş gücü yetersizliği, yüksek girdi maliyetleri, düşük ürün fiyatları ve sulama sorunları olarak tespit edilmiştir. Bu sorunların çözümü için genç ve kadın üreticilere yönelik teşviklerin artırılması, tarımsal meka",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2025",
+   "url": "https://doi.org/10.24925/turjaf.v13i11.3196-3204.8444",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Hatay ili soğan alanlarında yabancı otlarla mücadele yöntemleri üzerine araştırmalar",
+   "text": "Amaç: Hatay ili soğan üretim alanlarında sorun olan yabancı otlara karşı kimyasal mücadele uygulamaları, mekanik mücadele ve kimyasal + mekanik mücadelenin etkinliklerini belirleme çalışmaları Kırıkhan ilçesinde 2015 ve 2016 yıllarında yapılmıştır. Yöntem ve Bulgular: Denemeler Tesadüf Blokları deneme deseninde 3 tekerrürlü olarak kurulmuştur. Çalışmada yabancı ot mücadelesi yapılmayan kontrol parselini de içeren 9 uygulama (çıkış öncesi Pendimethalin 450 g/l (300 ml/da), çıkış sonrası Tepraloxydim 45 g/l (100 ml/da), Quizalofop- P-ethyl 50 g/l (100 ml/da), Bentazone 480 g/l (200 ml/da), Oxyfluorfen 480 g/l (40 ml/da), Linuron 47.5 g/l (100 ml/da), Linuron 47.5 g/l (100 ml/da) + Çapa ve sadece Çapa) ele alınmıştır. Genel Yorum: Yabancı otlara karşı herbisitlerin etkileri ve soğan verim değerleri genel olarak incelendiğinde 2015, 2016 ve 2015-2016 yılları ortalamasından elde edilen en yük",
+   "outlet": "Mustafa Kemal Üniversitesi Tarım Bilimleri Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.37908/mkutbd.616591",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Ankara (Polatlı) soğan depolarında tespit edilen fungal depo çürüklüğü etmenleri",
+   "text": "Ankara ilinde Türkiye kuru soğan üretiminin %21’i yapılmakta, bu üretimin büyük bir kısmı Polatlı ilçesinde gerçekleştirilmekte ve depolanmaktadır. Fungal patojenler soğan yetiştiriciliğinde hem tarlada hem de depo da önemli ürün kayıpları meydana getirmektedirler. 2014-2015 yılları arasında yürütülen bu çalışmada Polatlı ilçesinde kapasitesi 200 ton üzerinde olan 5 depoda örneklemeler yapılarak soğanlarda depo çürüklüğüne neden olan fungal etmenlerin, çıkış oranları ve patojenisiteleri belirlenmiştir. Çalışma sonucunda depolarda çürüklük belirtisi gösteren soğan örneklerinden yapılan izolasyonlarda Alternaria alternata %5.59, Alternaria porri %6.29, Aspergillus niger %17.48, Aspergillus ochraceous %2.09, Botrytis allii %4.19, Fusarium equiseti %4.89, Fusarium oxysporum %3.49, Fusarium solani %7.69, Fusarium verticilloides %13.28, Gliocladium roseum %4.89, Paecilomyces sp. %1.39 ve Penic",
+   "outlet": "Bitki Koruma Bülteni",
+   "date": "2016",
+   "url": "https://openalex.org/W2463817073",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tohum uygulamalarının soğan (Allium cepa L.) tohumunun bazı fiziksel ve mekanik özelliklerine etkisi",
+   "text": "Sogan (Allium cepa L.), ulkemizde ticari anlamda on plana cikan onemli bitkilerden birdir. Genis alanlarda mekanizasyon uygulamalari ile daha kaliteli tohum uretimini arttirmak amaciyla cesitli calismalar yapilmaktadir. Tohum uygulamalari (film kaplama ve pelletleme) ozellikle amorf, hafif ve kucuk boyuttaki tohumlari buyuk, agir, puruzsuz bir yuzeye ulasmasini saglamak amaciyla yapilmaktadir. Bu calisma da, sogan tohumuna ait(uygulama oncesi ve sonrasi) bazi fiziksel (sekil, boyut, yuzey alan, bin tane agirligi) ve mekanik (statik ve dinamik surtunme katsayisi) ozellikler belirlenmistir. Tohum uygulamalarinin ardindan sogan tohumun fiziksel ozelliklerinin yaklasik 1,5 kat buyudugu ve bin dane agirliginin yaklasik 2,5 kat arttigi saptanmistir. Tohumlarin mekanik ozellikleri bakimindan, tasima ve depolama icin kullanilan farkli yuzeylerdeki davranislari incelenmis ve tohum uygulamalari so",
+   "outlet": "",
+   "date": "2019",
+   "url": "https://openalex.org/W2969629941",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "TÜRKİYE’DE SOĞAN VE PATATESTE EKİM ALANI - FİYAT ARASINDAKİ NEDENSELLİK İLİŞKİSİ: HATEMİ- J ANALİZİ",
+   "text": "Tarım ürünleri içerisinde soğan ve patates, Türkiye’de üretim ve fiyat açısından şiddetli dalgalanma gösteren ürünlerdir. Bu durum üretici gelirini doğrudan etkilemektedir. Diğer yandan da; bu iki ürün, ortalama bir hane halkının temel tüketim malı olup, bunların fiyatındaki dalgalanmalar özellikle düşük gelirli hanelerin tüketim harcamalarını etkilemektedir. Bu bağlamda; soğan ve patatesin fiyat-ekim alanı-üretim miktarı arasındaki ilişkilerin belirlenmesi çok önemlidir. Bu çalışmada da; Türkiye’de soğan ve patatesin ayrı ayrı ve çapraz olarak ekiliş– fiyat ilişkisi ortaya konulması amaçlanmıştır. Bu amaçla çalışmada 1985-2018 yıllar arası incelenmiş ve Hatemi- J Nedensellik Analizi yapılmıştır. Çalışmada, soğan ve patateste ekim alanı ile fiyatın karşılıklı olarak birbiri üzerinde etkili olduğu saptanmıştır. Soğan ve patates arasında çapraz ilişki incelendiğinde de; soğanın ekim alanı ",
+   "outlet": "Hukuk ve İktisat Araştırmaları Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.53881/hiad.844219",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "SOĞUK PLAZMA UYGULAMASININ SOĞAN KABUĞUNUN KALİTE VE ANTİOKSİDAN ÖZELLİKLERİ ÜZERİNDEKİ ETKİLERİ",
+   "text": "Son yıllarda üretilen gıda atıkları, özellikle değerli bir besin ve fitokimyasal kaynağı olduğunda ekolojik ve ekonomik olarak gıda endüstrisinde ciddi bir sorun oluşturmaktadır. Meyve ve sebze yan ürünleri, gıdalarda fonksiyonel özellikleri geliştirme potansiyeli ile umut verici bileşik kaynağı olabilir. Soğan kabuğu atık olarak çıkarılan fenolik asitler açısından zengin, yüksek diyet lifine sahip ve kuersetin gibi önemli bir antioksidan kaynağıdır. Dolayısıyla, soğan kabuklarının çeşitli gıda prosesleri kullanılarak değerlendirilmesi fenolik ve antioksidanların geri kazanımı ile sürdürülebilirlik açısından önemlidir. Soğuk plazma uygulaması, özellikle yan ürünlerin işlenmesinde kullanılabilecek gıda yüzeylerinin dekontaminasyonu için oldukça ilgi çeken, ısıl olmayan yeni nesil bir gıda teknolojisidir. Farklı elektronlar, iyonlar ve reaktif nötr türler içeren iyonize bir gaz olan soğuk ",
+   "outlet": "İstanbul Gelişim Üniversitesi - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7238644231",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kuru Soğan Üreticilerinin Üretim ve Pazarlama Süreçlerinin Değerlendirilmesi (Amasya İli Merkez İlçe Örneği)",
+   "text": "Kuru soğanın anayurdu Küçük Asya bölgesidir. Dünya yaş meyve ve sebze üretiminde Kuru soğan ikinci sırada bulunmaktadır. Türkiye’de yoğun olarak kuru soğan üretiminin İç Anadolu, Orta Karadeniz, Akdeniz’in Doğusu ve Marmara Bölgesi’nde olduğu görülmektedir Türkiye’de kuru soğan üretiminin en yoğun yapıldığı illerden birisi olan Amasya, Ankara ilinden sonra üretim bakımından kuru soğan üretiminde ikinci sırada yer almaktadır. Amasya ilinde soğan üretiminin önemli bir kısmı ise Merkez İlçede yapılmaktadır. Amasya ili Merkez ilçede kuru soğan üretiminin mevcut yapısının belirlenmesi amacıyla yapılan bu çalışmada veriler bölgede kuru soğan yetiştiren işletmeler ile yüzyüze yapılan anketlerden elde edilmiştir. Anket verileri 2018 yılı üretim dönemine ait olup, anketler 2019 yılı Ocak- Şubat aylarında gerçekleştirilmiştir. Araştırma sonucunda dekara en yüksek verim 4.85 ton olarak belirlenmişt",
+   "outlet": "Gaziosmanpaşa Bilimsel Araştırma Dergisi",
+   "date": "2021",
+   "url": "https://openalex.org/W3154603455",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Taze Soğan Yetiştiriciliğinde Prolin ve Deniz Yosunu Uygulamasının Verim ve Bitki Gelişimi Üzerine Etkileri",
+   "text": "Bu çalışma,aminoasitlerden prolin (PR) ve biyostimülan özelliklere sahip deniz yosunu (DY)uygulamalarının taze soğan (Allium cepa L.) bitkisinin büyüme vegelişimi üzerindeki etkilerini incelemek amacıyla gerçekleştirilmiştir. Çalışma, Van Yüzüncü Yıl Üniversitesi'ne ait ısıtmasız cam serada, tesadüfblokları deneme deseni kullanılarak yürütülmüş ve bitki boyu, kök uzunluğu,gövde çapı, yaprak sayısı, toplam yaş ve kuru ağırlık ile SPAD değeri gibitemel büyüme parametreleri değerlendirilmiştir. Denemesonuçlarına göre, bitki boyu açısından en yüksek değer (29,24 cm) PR2+DY1 (100ppm prolin + 3 g/L deniz yosunu) kombinasyonunda elde edilmiştir. Bu sonuç,bireysel uygulamalara kıyasla kombinasyonun büyüme üzerindeki sinerjik etkisiniortaya koymaktadır (p < 0.001). Kök uzunluğu bakımından en yüksek değerler,PR1+DY2 (50 ppm prolin + 5 g/L deniz yosunu, 17,02 cm) uygulamasındagözlenmiştir, bu da bu",
+   "outlet": "Van Yüzüncü Yıl University Academic Data Management System",
+   "date": "2025",
+   "url": "https://openalex.org/W7239481328",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "SOĞAN DİLİMLERİNİN KURUTULMASI ESNASINDA RENK DEĞİŞİMİNE ETKİ EDEN FAKTÖRLERİN YANIT YÜZEY YÖNTEMİ İLE BELİRLENMESİ",
+   "text": "Kurutulmuş soğan, gıda sanayiinde özellikle yemekçilik sektörü ile hazır çorba, soslar, salata ve marine edilmiş çeşitli gıdalarda kullanım potansiyeli olan bir gıda maddesidir. Bu nedenle kurutma koşullarını optimum hale getirmek (fiziksel ve kimyasal kayıpları en aza indirerek), ürün kalitesinin arttırılabilmesinde önem teşkil etmektedir. Bu çalışmada, konveksiyonel, mikrodalga ve vakumlu fırında kurutulan soğan dilimlerinin, tüketici açısından en önemli kalite kriterlerinden biri olan renk üzerine, bazı bağımsız değişkenlerin etkisi incelenmiştir. Bu amaçla, her bir kurutma yöntemi için, yanıt değer olarak kabul edilen toplam renk değişimi (ΔE) değeri üzerine, kurutma sıcaklığı/gücü (°C veya W), tuzluluk (%) ve dilim kalınlığının (mm) etkisi tarama ve optimizasyon basamakları ile araştırılmıştır. Konveksiyonel, mikrodalga ve vakum altında kurutma için belirlenen optimum koşullarda soğ",
+   "outlet": "GIDA / THE JOURNAL OF FOOD",
+   "date": "2017",
+   "url": "https://doi.org/10.15237/gida.gd17059",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "TAZE SOĞAN YETİŞTİRİCİLİĞİNDE PROLİN VE SALİSİLİK ASİT UYGULAMASININ VERİM VE BİTKİ GELİŞİMİ ÜZERİNE ETKİLERİ",
+   "text": "Buaraştırma, fenolik bileşiklerden salisilik asit (SA) ve aminoasitlerden prolin(PR) uygulamalarının taze soğan (Allium cepa L.) bitkisinin büyüme vegelişimi üzerindeki etkilerini incelemek amacıyla yürütülmüştür. Çalışma, Van YüzüncüYıl Üniversitesi’ne ait ısıtmasız cam serada, tesadüf blokları deneme deseninegöre planlanmış olup, bitki boyu, kök uzunluğu, gövde kalınlığı, yaprak sayısı,toplam yaş ve kuru ağırlık ile SPAD değeri gibi temel büyüme parametreleri değerlendirilmiştir. Bitkiboyu açısından, PR2+SA1 uygulaması (27,26 cm) en yüksek değeri vermiştir ve bu kombinasyon,bireysel uygulamalarla karşılaştırıldığında önemli bir gelişme sağlamıştır (P<0,001). Kök uzunluğu açısından, PR1 uygulaması (16,57 cm) ve SA2 uygulaması (16,03 cm)en yüksek değerleri sağlamıştır. Bu durum, prolin ve salisilik asitin kök gelişiminidestekleyici etkilerini gösterdiğini düşündürmektedir. Gövde çapında,",
+   "outlet": "Van Yüzüncü Yıl University Academic Data Management System",
+   "date": "2025",
+   "url": "https://openalex.org/W7132592486",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Soğanlı Süs Bitkilerinde Penicillium Soğan Çürüklüğü (Penicillium corymbiferum) Hastalığına Karşı Bazı Fungisitlerin in vitro Etkililiğinin Belirlenmesi",
+   "text": "ÖzPenicillium soğan çürüklüğü (Penicillium corymbiferum), depo koşullarında soğanlı süs bitkilerinde verim kayıplarına neden olan önemli hastalıklardan biridir. Hastalık mekanik olarak zarar gören soğanların dış yüzeyinden giriş yaparak uygun nem ve sıcaklıkta hızla çoğalmaktadır. Son yıllarda özellikle marketlere pazarlanan çiçek soğanlarında Penicillium soğan çürüklüğü hastalığının sorun meydana getirdiği gözlemlenmiştir. Ülkemizde soğanlı süs bitkilerinde bu hastalığa (Penicillium corymbiferum) karşı ruhsatlı bir fungisit bulunmamaktadır. Bu çalışmada ülkemizde soğanlı süs bitkisi üretimi yapan firmaların fungisit ihtiyacını karşılamak amacıyla, 7 farklı fungisit (thiram, iprodione, tolchlofos methyl, carbendazim, imazalil, kresoxim methyl ve azoxystrobin) 1, 3, 10, 30, 100 ve 300 μg/ml ya da μl/ml dozlarında kullanılarak in vitro koşullarda Penicillium corymbiferum'a karşı etkililiği",
+   "outlet": "Wheat Studies",
+   "date": "2020",
+   "url": "https://openalex.org/W3132161482",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çukurova soğan ( Allium cepa L. ) yetiştiriciliğinde fungal sorunların saptanması ve yaygın türlerin bazı fungisitlere duyarlılığının belirlenmesi",
+   "text": "Adana ilinde 2019-2020 yılında gerçekleştirilen bu çalışmada, fide, baş bağlama ve hasat dönemine yakın soğan alanlarında sorun olan fungal patojenlere yönelik sörvey çalışması gerçekleştirilmiştir. Sörvey alanlarından laboratuvara getirilen infekteli bitkilerden elde edilen altı adet fungusun (Stemphylium globuliferum, Stempyhlium vesicarium, Botrytis cinerea, Fusarium equiseti, Alternaria infectoria, Penicillium glabrum) bazı fungisitlere in vitro ortamında duyarlılıkları belirlenmeye çalışılmıştır. Sörveyler sonucunda Phytium Kök Çürüklüğüne bağlı etmenlere önemsiz derecede rastlanılmış ve diğer sörveylerde sırasıyla Peronospora destructor, Botrytis spp. ve Puccinia porri fungal patojenleri ön plana çıkmıştır. Üretim alanlarındaki infekteli bitkilerden izole edilen izolatların fosetyl-Al, mancozeb+metalaxyl-M, mancozeb+mandipropamid, mancozeb, mancozeb+dimethomorph, maneb, ametoctradi",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7241170262",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Hatay ili soğan üretim alanlarında görülen yabancı otların yaygınlık ve yoğunlukları ile mücadelesine yönelik çalışmalar",
+   "text": "Hatay ili (Altınözü, Antakya, Arsuz, Belen, Dörtyol, İskenderun, Kırıkhan, Kumlu, Reyhanlı, Samandağ ve Yayladağı ilçeleri) soğan (Allium cepa L.) tarlalarındaki yabancı ot türlerini, yaygınlıklarını ve yoğunluklarını belirlemek amacı ile surveyler 2015 yılında yapılmıştır. Bu amaçla her 5 km'de bir rastlantısal olarak durularak en yakın soğan tarlasındaki yabancı ot türleri ve yoğunlukları (bitki/m2) belirlenmiştir. Ayrıca, soğan verimi ve soğan üretim alanlarında sorun olan yabancı otlara karşı kimyasal mücadele uygulamaları, mekanik mücadele ve kimyasal + mekanik mücadelenin etkinliklerini belirleme çalışmaları Kırıkhan ilçesinde 2015 ve 2016 yıllarında yapılmıştır. Denemeler Tesadüf Blokları deneme deseninde 3 tekerrürlü olarak kurulmuştur. Çalışmada yabancı ot mücadelesi yapılmayan kontrol parselini de içeren 9 uygulama (çıkış öncesi Pendimethalin 450 g/l (300 ml/da), çıkış sonrası ",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7240399304",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yozgat ilinde yetiştirilen önemli tarla bitkilerinin üretimi ve karşılaştırmalı maliyet, gelir ve kâr analizi",
+   "text": "Amaç: Bu çalışmanın amacı, Yozgat ilinde yetiştirilen önemli tarla bitkilerinin üretim ve verim durumları ile, masraf, maliyet, gelir ve kâr analizinin yapılarak, Türkiye ortalaması ve diğer araştırma sonuçları ile karşılaştırmaktır. Tasarım/Metodoloji /Yaklaşım: Çalışmada, incelenen tarla bitkilerinin yetiştirildiği Yozgat ili Merkez ilçesi incelenmiştir. Çalışmanın ana materyalini, hem birincil veriler ve hem de ikincil veriler oluşturmuştur. Birincil veriler, Yozgat ili Merkez ilçesinde üreticilerle yüz yüze görüşmeler sonucu doldurulan “Ürün Maliyet Çizelgesi”nden oluşmaktadır. Ürün Maliyet Çizelgesi İl Tarım ve Orman Müdürlüğünden temin edilmiş olup, 2023 yılına ait verileri kapsamaktadır. İkincil veriler ise, Türkiye İstatistik Kurumundan elde edilen “Bitkisel Üretim İstatistikleri”, “Tarım Ürünleri Fiyat İstatistikleri” ve “Tarımsal Girdi Fiyat Endeksi”nden oluşmaktadır. Çalışmada",
+   "outlet": "Tarım Ekonomisi Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.24181/tarekoder.1640889",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tarımsal alanlarında sorun olan bir yabancı ot itüzümü'nün (Solanum nigrum L.) ekolojisi ve biyolojisi üzerinde çalışma",
+   "text": "Kara gece gölgesi (Solanum nigrum L.) birçok mahsulde sorunlu bir ot haline geldi. dünya çapında. Bu bitkinin pek çok potansiyeli vardır, ancak yaygın bir yabani ot olarak bilinir. pamuk, patates, soğan, ayçiçeği gibi mahsulleri ve birçok mahsulü küresel olarak ve Türkiye de. Ayrıca, yabancı ot, rekabete göre mahsulün kalitesini düşürür ve mahsul kalitesini hasat edilen ürünleri kirletmek. Yabancı ot bitkilerinin çimlenmesi ile ilgili çalışmalar yabancı ot biliminde önemlidir, yabancı ot tohumlarının çimlenme ve altında yerleşme yeteneği farklı nem stresi koşulları veya toprağın yüksek tuz içeriği bir yabani otun mahsullerin büyümesini sınırlar. Tohum çimlenmesini etkileyebilecek faktörler çoğunlukla yabancı ot türlerine bağlıdır. Ayrıca, yabani otlar, nem veya tuz altında çimlenme ve yerleşme kabiliyetine sahiptir. diğer mahsul bitkilerinin büyümesinin esas olarak kısıtlandığı stres koş",
+   "outlet": "Niğde Üniversitesi Açık Erişim Sistemi",
+   "date": "2022",
+   "url": "https://openalex.org/W7219544275",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Marketing Problems of Onion Producers and Determining The Factors Affecting The Problem (Case Study in Amasya Central District)",
+   "text": "Türkiye kuru soğan üretimi ve ekim alanı açısından önemli bir yere sahip olan Amasya ili verimde Türkiye’de 2. sırada yer almaktadır. Bu araştırmada dekar başına alınan kuru soğan miktarı Türkiye ortalamasının çok üstünde olan Amasya ilindeki üreticilerin üretim ve pazarlama sorunları incelenmesi amaçlanmıştır. Bu amaç için Amasya ili merkeze bağlı köy/mahallerinde kuru soğan üretimi yapan 90 üretici ile görüşülmüştür. Üreticilerin yaş ortalaması 46 iken, ortalama 23 yıldır kuru soğan üretimde bulunduğu belirlenmiştir. Üreticilerin en büyük sorunun pazarlama olduğu saptanmış ve bu sorunu yaşamalarına sebep olan faktörler sıralı probit modeli ile analiz edilmiştir. Üreticilerin pazarlama sorunu yaşamalarını: üreticilerin eğitim durumu, üreticilikteki deneyimi, pazarlama kooperatifine üye olma isteği ve ürünü satış yerinin etkilediği ekonometrik olarak belirlenmiştir. Araştırma sonuçlarına",
+   "outlet": "Wheat Studies",
+   "date": "2022",
+   "url": "https://openalex.org/W4283653083",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "La riada de Cebolla del 8 de septiembre de 2018",
+   "text": "IntroducciónHace aproximadamente un año, el 8 de septiembre de 2018, sobre las 16 horas locales, en la localidad toledana de Cebolla, situada en el cauce medio del río Tajo, se produjeron unas inundaciones súbitas que, afortunadamente, no causaron pérdidas humanas, pero sí importantes daños materiales. Analizamos la situación meteorológica responsable de tales acontecimientos: una depresión aislada en los niveles altos (dana), la cual llevaba asociada una línea seca convectiva en el sector cálido, fue el entorno donde se desarrolló una supercélula, cuyo recorrido cuasiestacionario coincidía, lamentablemente, con el cauce, aguas arriba, del arroyo que atraviesa la localidad. Haremos una breve descripción hidrológica con la acumulación de agua medida con el radar meteorológico y una reflexión acerca del debate abierto en diversos foros sobre la necesidad de ir avanzando en un mayor conocim",
+   "outlet": "Arcimis (State Meteorological Agency)",
+   "date": "2020",
+   "url": "https://openalex.org/W7224064667",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación de las propiedades antiinflamatorias, antioxidantes e hipolipidémicas de cebolla procesada como ingrediente funcional \"in vitro\" y en modelo animal",
+   "text": "Los avances científicos han evidenciado el papel fundamental de la dieta en la salud, existiendo un creciente interés del consumidor en la relación entre la dieta y la salud. Estudios epidemiológicos realizados durante las últimas décadas demuestran la conexión que existe entre el tipo de alimento consumido y su composición, con la mejora o el mantenimiento de un estado saludable del individuo. Los alimentos funcionales presentan efectos específicos beneficiosos para la salud humana más allá de la nutrición básica. En este sentido, se están descubriendo propiedades funcionales en muchos alimentos de origen vegetal, dentro de los cuales se encuentra la cebolla, con potencial como alimento funcional. La composición nutricional de la cebolla es muy compleja, presenta diversos fructooligosacáridos como carbohidratos de reserva, y se caracteriza por presentar cantidades significativas de vita",
+   "outlet": "Library Open Repository (Universidad Complutense Madrid)",
+   "date": "2017",
+   "url": "https://openalex.org/W2788717095",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Prácticas de riego y retornos a escala de cuenca: comunidad de regantes, agricultores e investigadores cooperando en un Fab-Lab",
+   "text": "Entender la hidrología del riego y la relación entre precipitaciones y escorrentía a escala de cuenca es crítico para poder evaluar el impacto de prácticas de conservación de agua, que pueden ser implementadas a escala de organización o de parcela. Este trabajo se centra en una experiencia Fab‐Lab en la Zona Regable del Genil‐Cabra, que reúne a comunidad de regantes, agricultores, e investigadores para explorar y evaluar medidas de mejora de conservación del agua. Durante 11 años (2011‐2022), el Fab‐Lab monitorizó una cuenca de 303 ha en riego, distribuida en 7 fincas de tamaño pequeño o medio, que usan riego por goteo y aspersión, y con diversos cultivos: olivar, cultivos herbáceos (algodón, girasol, trigo), y cultivos hortícolas (ajo, cebolla, melón). Esta cuenca está equipada con contadores de agua en los hidrantes de riego, tres pluviómetros, y una estación de aforo de escorrentía en",
+   "outlet": "Congreso Nacional de Riegos",
+   "date": "2024",
+   "url": "https://doi.org/10.17561/xxxix_cnr.f-04-2023",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Viabilidad técnica y económica de los servicios de asesoramiento al regante (SAR), así como su repercusión socioeconómica y medioambiental. Aplicación a un caso en España",
+   "text": "La finalidad de un Servicio de Asesoramiento al Regante (SAR) es ayudar a los agricultores a conseguir un uso eficiente y racional de los medios de producción, y especialmente del agua y la energía, suministrándoles un adecuado apoyo científico y técnico para optimizar su manejo, contribuyendo a que la agricultura sea una actividad sostenible económica, social y medioambientalmente. Esto conlleva por tanto, beneficios de índole económico (reducción de los costes de producción) y medioambientales (disminución del consumo energético, conservación de los recursos hídricos y reducción del impacto ambiental en las aguas y suelos). Las informaciones de un SAR ayudan a establecer una programación del riego para ajustar mejor el agua aplicada a la demanda de los cultivos, y puede reducir el uso consuntivo de agua y energía, mejorar la eficiencia del uso del agua y aumentar el margen bruto de las",
+   "outlet": "RUIdeRA - Institutional University Repository (University of Castilla-La Mancha)",
+   "date": "2016",
+   "url": "https://openalex.org/W2810700577",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Impacto de aguas desalinizadas y boro en la fertilidad edáfica y en las comunidades microbianas de suelos mediterráneos",
+   "text": "La agricultura es clave para el progreso de la sociedad. Sin embargo, su estabilidad está amenazada por la escasez de agua, que se ve agravada por los efectos del cambio climático. El déficit hídrico y la pérdida de carbono orgánico en el suelo son los principales problemas que afectan negativamente a la sostenibilidad de la agricultura en la región mediterránea. En las últimas décadas, el agua desalinizada de mar ha adquirido un importante protagonismo como fuente alternativa de agua a pesar de los potenciales problemas agronómicos que puede conllevar su alto contenido en boro (B). Reconocido micronutriente para las plantas, el boro juega un papel fundamental en numerosas funciones fisiológicas, pero su concentración en el suelo puede generar problemas de toxicidad y ser perjudicial para los cultivos. Hoy en día, aún existe un desconocimiento sobre el impacto de la toxicidad por B sobre",
+   "outlet": "Hispana",
+   "date": "2023",
+   "url": "https://openalex.org/W7206851389",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Analytical approaches for the screening of antimicrobials and their by-products in agri-food systems",
+   "text": "La presente tesis se basa en el desarrollo de metodologías analíticas para la determinación de antimicrobianos (AMs) y sus productos de transformación en el sistema agroalimentario. En este contexto, se han optimizado y validado métodos analíticos para el análisis simultáneo de 6 familias de antibióticos, 1 derivado de Penicillium stoloniferum y 2 grupos de antifúngicos en aguas (influente y efluente de plantas de tratamientos de aguas, agua de estuario y agua de mar), estiércol, suelo, vegetales (lechuga, tomate, zanahoria y cebolla) y lombrices de tierra. Dichos métodos han sido posteriormente aplicados para estudiar la magnitud del problema de la contaminación por AMs en la Comunidad Autónoma Vasca. Por otro lado, también se han realizado estudios controlados de degradación de AMs en suelos para esclarecer la formación de nuevos derivados de AMs, así como experimentos de exposición a ",
+   "outlet": "Communities in ADDI (University of the Basque Country)",
+   "date": "2025",
+   "url": "https://openalex.org/W7125359648",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "ANÁLISIS DE LOS BENEFICIOS ECONÓMICOS DE UN SERVICIO DE ASESORAMIENTO AL REGANTE (SAR)",
+   "text": "Un Servicio de Asesoramiento al regante (SAR) tiene como objetivo principal la optimización del uso del agua en la agricultura, dando respuesta a las demandas tecnológicas de los regantes. El objetivo de este trabajo es analizar y cuantificar, para una parcela tipo de cebolla, los beneficios económicos de un Servicio de Asesoramiento al Regante (SAR), a través de un análisis comparativo de distintos manejos del riego en parcela. En el año 2015, en una parcela de cebolla ubicada en una Comunidad de Regantes (CCRR) de la provincia de Albacete se realizó el seguimiento del desarrollo fenológico del cultivo, y de la humedad en el suelo, que junto con los datos edáficos y climáticos permitió planificar la programación de riegos. Se plantearon cuatro escenarios comparativos: E1 (datos reales de manejo de riego en parcela), E2 (simulación tomando como referencia las recomendaciones semanales de",
+   "outlet": "Congreso Nacional de Riegos",
+   "date": "2016",
+   "url": "https://doi.org/10.21151/cnriegos.2016.d07",
+   "countries": [
+    "BR",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Diseño y desarrollo de arquitectura de aplicación multinivel para Android",
+   "text": "Uno de los grandes problemas a la hora de desarrollar un software es la inevitable filtración de lógica de negocio en la interfaz de usuario. Esto provoca que el software no pueda ser probado con un conjunto de tests automatizados porque cambios en la lógica provocan la mayoría de veces cambios en la interfaz. La utilización de buenas prácticas y arquitecturas a la hora de diseñar una solución software fomentan la separación de funcionalidades. Se ha realizado un estudio previo de las arquitecturas, hexagonal y de cebolla, cuyo objetivo es no depender de la interfaz de usuario, de forma que la lógica de negocio sea comprobable a través de test independientes de la interfaz de usuario o fuentes externas. Tras analizar los aspectos más importantes de estas arquitecturas se han aplicado en el proceso de digitalización de la empresa IluminaciónFM. En este sentido en el presente trabajo se ha",
+   "outlet": "Biblos-e Archivo (Universidad Autónoma de Madrid)",
+   "date": "2015",
+   "url": "https://openalex.org/W2519658125",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "INFLUENCIA DE LAS PROGRAMACIONES DE RIEGO EN PARCELA SOBRE EL FUNCIONAMIENTO DE UNA RED COLECTIVA DE RIEGO",
+   "text": "1) Introducción. Objetivo del trabajo. En regiones semiáridas como Castilla-La Mancha, el regadío llega a ser una actividad necesaria para mantener la rentabilidad de muchas explotaciones. Sin embargo, un manejo incorrecto de los sistemas de riego conlleva repercusiones negativas, tanto económicas como medioambientales. Este aspecto adquiere gran relevancia en el caso de redes colectivas de riego, donde es imprescindible mejorar la eficiencia del uso del agua y de la energía como actividad encaminada a garantizar la sostenibilidad del regadío. Esto puede conseguirse implementando estrategias de mejora en la gestión de los recursos hídricos y energéticos en zonas regables. Para la gestión de este tipo de zonas, se plantean distintas alternativas de manejo, como el riego por turnos o a la demanda, siendo los agricultores los que planifican la programación del riego en parcela de forma indi",
+   "outlet": "Congreso Nacional de Riegos",
+   "date": "2015",
+   "url": "https://doi.org/10.4995/cnriegos.2015.1458",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Diseño, desarrollo, estabilización y evaluación funcional de productos nutraceúticos enriquecidos en compuestos organosulfurados del género Allium",
+   "text": "Las enfermedades crónicas no transmisibles, entre las que se incluyen las patologías cardiovasculares, metabólicas, inflamatorias y neoplásicas, constituyen actualmente la principal causa de morbilidad y mortalidad a nivel mundial, representando un desafío prioritario para los sistemas sanitarios y una carga socioeconómica creciente. En las últimas décadas, la investigación nutricional ha puesto de manifiesto que determinados patrones alimentarios, especialmente aquellos ricos en alimentos de origen vegetal, se asocian con una menor incidencia de enfermedades crónicas y con una mejora del estado inflamatorio y metabólico general. Los productos de origen vegetal contienen una amplia variedad de fitoquímicos con potencial bioactivo, entre los que destacan los compuestos organosulfurados (OSCs) presentes en especies del género Allium. El ajo y la cebolla han sido tradicionalmente utilizados",
+   "outlet": "Institutional Repository of the University of Granada (University of Granada)",
+   "date": "2026",
+   "url": "https://openalex.org/W7171482294",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Exploring Cell Wall Dynamics in Crops: Fruit Quality, Abiotic Stress Response and Machine Learning Modelling",
+   "text": "The food industry is increasingly challenged by climate change, shifting consumer demands, and the urgent need for sustainable agricultural practices. Addressing these issues requires a more comprehensive understanding of plant biology to develop crop varieties that are resilient, productive, and nutritionally enhanced. Some crops, such as tomato and onion, are highly produced and consumed, particularly in the Mediterranean diet, where they play a significant role. Their rich content of bioactive compounds makes them especially interesting for human health. Abiotic stresses like heat, salinity, and drought are major threats to agricultural productivity. The dynamics of the plant Cell Wall (CW) are fundamental to regulating growth, fruit quality, and abiotic stress tolerance. Elucidating these processes offers valuable avenues for crop improvement, particularly through the exploitation of",
+   "outlet": "",
+   "date": "2025",
+   "url": "https://doi.org/10.20868/upm.thesis.89844",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Enfermedades causadas por nematodos fitoparásitos en España",
+   "text": "Esta monografía sobre los Nematodos fitoparásitos que causan enfermedades en España constituye la primera recopilación en un solo volumen de este grupo de patógenos de plantas. Con ello, la Sociedad Española de Fitopatolgía (SEF) ha querido proporcionar información actualizada sobre las principales enfermedades que causan los nematodos en cultivos de importancia económica en nuestro país en base al conocimiento generado a lo largo de los años por nematólogos expertos miembros de la Sociedad. La monografía está estructurada en dos partes, en la primera, que abarca los capítulos del 1 al 7, se describe aspectos generales de los nematodos fitoparásitos como su morfología, biología y ecología, técnicas para su detección y diagnóstico, los mecanismos de patogénesis, la resistencia vegetal, la dinámica de las poblaciones, la epidemiología y los umbrales de daño, las estrategias de control y lo",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2020",
+   "url": "https://doi.org/10.5281/zenodo.3860198",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Soil and water losses along the cultivation cycle of onion in Irati, Brazil",
+   "text": "",
+   "outlet": "CATENA",
+   "date": "2021",
+   "url": "https://doi.org/10.1016/j.catena.2021.105439",
+   "countries": [
+    "BR",
+    "DE",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "On the gathering of Tor onion addresses",
+   "text": "Exploring the Tor network requires acquiring onion addresses, which are crucial for accessing anonymous websites. However, the Tor protocol presents a challenge, as it lacks a standard method for finding these complex links composed of either 16 or 56 base32-coded characters and featuring the unique “.onion” top-level domain. This study delves into the existing literature analyzing onion services and categorizes the various strategies employed to gather their addresses. The success of each approach is measured by the number of addresses obtained, while the relevancy of the work is evaluated by comparing the number of services uncovered to Tor’s official count. The results indicate that the most used techniques are Tor crawling and repositories, whereas the most effective methods are relay injection, repositories, and Tor crawling. This paper also estimates the representativeness of liter",
+   "outlet": "Future Generation Computer Systems",
+   "date": "2023",
+   "url": "https://doi.org/10.1016/j.future.2023.02.024",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of Onion Residue, Bovine Manure Compost and Compost Tea on Soils and on the Agroecological Production of Onions",
+   "text": "Organic solid wastes are rarely considered when planning for rural production in Argentina. Onion production in the low valley of Río Colorado (Buenos Aires) generates between 12,000 and 20,000 Mg year−1 of vegetal wastes (i.e., leaves, stems, skins, roots) from harvesting, cleaning and classification of bulbs, causing many problems with their management. The aim of this work is to study the effect of different doses of onion residue-bovine manure compost and onion residue-bovine manure compost tea on the soil physicochemical properties, microbial activity and agroecological onion production in sandy soil. Results showed that the highest dose of compost caused the highest effects on soil pH, electrical conductivity and nutrient content. Soil enzymatic activities were already high in the soil before the compost was applied, which may have contributed to the small effect caused by any dose",
+   "outlet": "Agriculture",
+   "date": "2021",
+   "url": "https://doi.org/10.3390/agriculture11100962",
+   "countries": [
+    "AR",
+    "ES",
+    "GB"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A certificateless approach to onion routing",
+   "text": "",
+   "outlet": "International Journal of Information Security",
+   "date": "2016",
+   "url": "https://doi.org/10.1007/s10207-016-0337-x",
+   "countries": [
+    "ES",
+    "IT",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Onion Routing Key Distribution for QKDN",
+   "text": "The advance of quantum computing poses a significant threat to classical cryptography, compromising the security of current encryption schemes such as RSA and ECC. In response to this challenge, two main approaches have emerged: quantum cryptography and post-quantum cryptography (PQC). However, both have implementation and security limitations. In this paper, we propose a secure key distribution protocol for Quantum Key Distribution Networks (QKDN), which incorporates encapsulation techniques in the key-relay model for QKDN inspired by onion routing and combined with PQC to guarantee confidentiality, integrity, authenticity and anonymity in communication. The proposed protocol optimizes security by using post-quantum public key encryption to protect the shared secrets from intermediate nodes in the QKDN, thereby reducing the risk of attacks by malicious intermediaries. Finally, relevant ",
+   "outlet": "IEEE Symposium on Computers and Communications (ISCC)",
+   "date": "2025",
+   "url": "https://doi.org/10.1109/iscc65549.2025.11325762",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Carbon nano-onions: Individualization and enhanced water dispersibility",
+   "text": "",
+   "outlet": "Carbon",
+   "date": "2023",
+   "url": "https://doi.org/10.1016/j.carbon.2023.118760",
+   "countries": [
+    "AT",
+    "DE",
+    "ES",
+    "FI",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Carbon Nano-onions: Potassium Intercalation and Reductive Covalent Functionalization",
+   "text": "Herein we report the synthesis of covalently functionalized carbon nano-onions (CNOs) via a reductive approach using unprecedented alkali-metal CNO intercalation compounds. For the first time, an in situ Raman study of the controlled intercalation process with potassium has been carried out revealing a Fano resonance in highly doped CNOs. The intercalation was further confirmed by electron energy loss spectroscopy and X-ray diffraction. Moreover, the experimental results have been rationalized with DFT calculations. Covalently functionalized CNO derivatives were synthesized by using phenyl iodide and n-hexyl iodide as electrophiles in model nucleophilic substitution reactions. The functionalized CNOs were exhaustively characterized by statistical Raman spectroscopy, thermogravimetric analysis coupled with gas chromatography and mass spectrometry, dynamic light scattering, UV-vis, and ATR",
+   "outlet": "Journal of the American Chemical Society",
+   "date": "2021",
+   "url": "https://doi.org/10.1021/jacs.1c07604",
+   "countries": [
+    "AT",
+    "DE",
+    "EC",
+    "ES",
+    "PT",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Soil losses due to leek and groundnut root crop harvesting: An unstudied regional problem in Turkey",
+   "text": "Soil loss from root crops is an increasingly significant problem studied for some species, such as potatoes, sugar beets, carrots, celery, and onions. It reduces soil fertility and, subsequently, soil productivity. For leek (Allium porrum) and groundnut (Arachis hypogaea), however, there is little information to date. More research on this topic could help farmers reduce the process of soil degradation. In some countries, such as Turkey, the production of these crops is perennial to supporting rural communities and ensuring food security. Therefore, it is important to quantify soil losses from leek and groundnut crops in Turkey. This study investigated the factors affecting soil losses and the cost of nutrients lost with the transported soil by analyzing randomly selected plants from 45 harvested leek and groundnut plots. Our results showed that soil losses reached 3.99 Mg ha−1 per harve",
+   "outlet": "Land Degradation and Development",
+   "date": "2022",
+   "url": "https://doi.org/10.1002/ldr.4262",
+   "countries": [
+    "ES",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Wheat bread supplemented with onion peel extract and onion powder ameliorates dyslipidaemia and inflammation in alloxan-induced diabetic rats",
+   "text": "Recurrent hyperglycaemia and dyslipidaemia are primary challenges in diabetes management. This study investigated the hypolipidaemic and anti-inflammatory effects of wheat bread supplemented with 2% and 4% ethanolic onion (Allium cepa L.) peel extract (OP) and 4% and 6% onion bulb powder (OB) in alloxan-induced diabetic rats. After 42 days of supplemented bread consumption, diabetic rats demonstrated significant reductions in blood glucose, insulin, and liver enzymes, including alanine aminotransferase (ALT), aspartate aminotransferase (AST), and γ-glutamyl transferase (GGT). Additionally, the levels of triglycerides, total cholesterol, very-low-density lipoprotein cholesterol (VLDL-C), and low-density lipoprotein cholesterol (LDL-C) significantly decreased, while high-density lipoprotein cholesterol (HDL-C) levels improved. Notably, breads containing 4% OP and 6% OB significantly reduce",
+   "outlet": "Acta Alimentaria",
+   "date": "2025",
+   "url": "https://doi.org/10.1556/066.2025.00161",
+   "countries": [
+    "BE",
+    "DE",
+    "FI",
+    "KR",
+    "MT",
+    "PK",
+    "TR",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Harmful Diptera Pests in Garlic and Onion and Their Management",
+   "text": "Garlic (Allium sativum) is a hardy perennial member of the onion family presumably native to Central Asia; however, it has long been naturalized in southern Europe and throughout the world. Onion, on the other hand, is used all over the world, and its consumption depends mostly on the income level of consumers. It is an indispensable vegetable in the kitchen of many homes. Onions take third place in vegetable production after potato and tomato in Turkey. Mites, nematodes, and insect species cause damage to these plants, reducing considerably their yield. Among these pests, the most destructive are Delia platura Meigen (Diptera: Anthomyiidae) and Delia antiqua Meigen (Diptera: Anthomyiidae). The crop losses can sometimes reach up to 100%, depending on the crop and density of the pest. There are different methods to control these pests that vary by the pest type and the crop being applied.",
+   "outlet": "IntechOpen eBooks",
+   "date": "2022",
+   "url": "https://doi.org/10.5772/intechopen.106862",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Garlic, Onion, and Cinnamon Essential Oil Anti-Biofilms’ Effect against Listeria monocytogenes",
+   "text": "Biofilms represent a serious problem for food industries due to their persistence in processing surfaces, from which they can cause food spoilage or, even worse, lead to foodborne diseases. Microorganisms immersed in biofilms are more resistant to biocides. The search for natural effective alternatives for the prevention and the control of biofilms has increased lately. The aim of this research was to test the antibacterial and the anti-biofilm activities of cinnamon, onion, and garlic essential oils against Listeria monocytogenes. The methodology highlighted first the effect of these essential oils on L. monocytogenes using disc diffusion and minimum inhibitory concentration (MIC) methods and then on initial cell attachment and six hours preformed biofilms. The inhibition of biofilms was assessed by crystal violet assay. Sulfides were the most abundant compounds present in onion and gar",
+   "outlet": "Foods",
+   "date": "2020",
+   "url": "https://doi.org/10.3390/foods9050567",
+   "countries": [
+    "ES",
+    "TN"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Knowing your onions: using transparent soil and high throughput fluorescence microscopy to identify and characterize the infection of onion with the major phytopathogen Aspergillus niger",
+   "text": "Aspergillus niger is a major fungal phytopathogen of agricultural crops, particularly onion (Allium cepa L.) where it is the causative agent of post-harvest black mold contamination of mature onions. Post-harvest fungal pathogens in onion leads to reported losses in marketable crop of between 15 and 30%, but can be as high as 80% in warm climates. However, the relationship between A. niger and the A. cepa seedling is poorly understood as the disease is not commonly observed to manifest above the soil line during plant growth. Here, we present the first timelapse microscopy data of A. cepa seedlings being colonized by soil-dwelling A. niger using high throughput fluorescence microscopy and artificial transparent soil. Our model system mimics the natural environment in terms of soil structure, hydration, essential plant nutrients and light cycles. Using a specimen carousel to image up to t",
+   "outlet": "Imaging, Manipulation, and Analysis of Biomolecules, Cells, and Tissues",
+   "date": "2023",
+   "url": "https://doi.org/10.1117/12.2646301",
+   "countries": [
+    "ES",
+    "GB"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of green manure on nematode populations in onion production",
+   "text": "Allium cepa L. (Asparagales: Amaryllidaceae) is an essential crop for human nutrition. Besides its nutritional properties, it holds an important place due to its immune-boosting effects. The effect of green manure treatments with three biofumigant plant species for controlling plant-parasitic nematodes, which cause economic losses in onion production, has been investigated. Forage turnip, Brassica rapa L. (Brassicales: Brassicaceae), brown mustard, Brassica juncea (L.) Hook.f. & Thomson (Brassicales: Brassicaceae) and common vetch, Vicia sativa L. (Fabales: Fabaceae) were grown before onion production and incorporated into the soil in May-June in the study undertaken in a grower field in Karaman Province in 2021-2024. Total plant-parasitic nematode numbers were between 0-270.9 nematodes/100 g dry soil in green manure treatments. Ditylenchus dipsaci (Kühn, 1857) Filipjev, 1936 (Rhabditida",
+   "outlet": "Turkish Journal of Entomology",
+   "date": "2026",
+   "url": "https://doi.org/10.16970/entoted.1831877",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "researcher",
+    "media"
+   ],
+   "sources": [
+    "S10",
+    "S17",
+    "S47",
+    "S50",
+    "S54"
+   ],
+   "tr": {
+    "title": "Türkiye'de yüksek girdi maliyetleri ve geçmiş yıl zararları nedeniyle ekim alanlarının daralması ve fiyat dalgalanması",
+    "statement": "Üreticilerin üst üste zarar etmesi, yüksek girdi maliyetleri, sulama sorunları ve aile iş gücü yetersizliği nedeniyle soğan ekim alanları hızla daralmış (Polatlı Ovası'nda 75 bin dekardan 25 bin dekara düşmüş), bu durum piyasada arz açığına ve soğan fiyatlarının 1 ayda 15 TL'den 70 TL'ye fırlamasına yol açmıştır.",
+    "existing": "Çiftçilerin ekim alanlarını azaltması veya soğan üretimini bırakması.",
+    "shortcoming": "Üretici gelirinde şiddetli dalgalanmalara neden olmakta ve tüketici tarafında ani ve fahiş fiyat artışlarına yol açmaktadır.",
+    "doubt": "",
+    "impact": "Polatlı Ovası ekiliş alanı 75 bin dekardan 25 bin dekara geriledi. Fiyatlar 1 ayda 15 TL'den 70 TL'ye yükseldi. Amasya'da 2023 yılı kg üretim maliyeti 5,24 TL, satış fiyatı 7,48 TL olarak hesaplandı."
+   },
+   "en": {
+    "title": "Shrinking cultivation area and price volatility due to high input costs and past losses in Turkey",
+    "statement": "Consecutive years of losses, high input costs, irrigation issues, and family labor shortages led farmers to sharply reduce onion cultivation areas (e.g., falling from 75,000 to 25,000 decares in Polatlı Plain), triggering supply deficits and causing prices to jump from 15 TL to 70 TL within a single month.",
+    "existing": "Farmers reducing planted acreage or halting onion production.",
+    "shortcoming": "Causes severe income fluctuations for producers and leads to extreme price spikes for consumers.",
+    "doubt": "",
+    "impact": "Polatlı cultivation area dropped from 75,000 to 25,000 decares. Prices rose from 15 TL to 70 TL in 1 month. In Amasya (2023), production cost was 5.24 TL/kg vs a sales price of 7.48 TL/kg."
+   },
+   "strength": "strong",
+   "id": "c12-P1"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "federation",
+    "media"
+   ],
+   "sources": [
+    "S31",
+    "S32",
+    "S33",
+    "S34",
+    "S37",
+    "S42",
+    "S44"
+   ],
+   "tr": {
+    "title": "İspanya'da rekor rekolte artışı sonrası soğan fiyatlarının çökmesi ve ürünün tarlada bırakılması",
+    "statement": "İspanya'da (Valensiya, Lebrija, Castilla-La Mancha) soğan rekoltesinin %30 artmasıyla birlikte tarlada alım fiyatları 0,03-0,09 €/kg seviyesine kadar gerilemiş, çiftçiler toplama ve nakliye maliyetini karşılayamadıkları için binlerce ton soğanı tarlada çürümeye terk etmek veya çöpe atmak zorunda kalmıştır.",
+    "existing": "Çiftçilerin tarladaki ürünü sürerek imha etmesi veya toplamayı bırakması.",
+    "shortcoming": "Çiftçilerin üretim maliyetlerini karşılamasını sağlayamamakta ve milyonlarca euro zarara uğramalarına engel olamamaktadır.",
+    "doubt": "",
+    "impact": "Valensiya tarımında 18 milyon euro zarar; tarlada alım fiyatları 0,03-0,09 €/kg seviyesine kadar düşmüştür."
+   },
+   "en": {
+    "title": "Collapse of onion prices and crop abandonment in Spain following a record harvest increase",
+    "statement": "In Spain (Valencia, Lebrija, Castilla-La Mancha), a 30% increase in onion harvest caused farmgate prices to collapse to 0.03-0.09 €/kg, forcing farmers to abandon thousands of tons of onions in the field or discard them due to an inability to cover harvesting and transport costs.",
+    "existing": "Farmers plowing under or leaving unharvested crops in the field.",
+    "shortcoming": "Fails to cover production costs and prevent farmers from incurring millions of euros in financial losses.",
+    "doubt": "",
+    "impact": "18 million euros in losses in Valencian horticulture; farmgate prices dropped to 0.03-0.09 €/kg."
+   },
+   "strength": "medium",
+   "id": "c12-P2"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "researcher",
+    "media"
+   ],
+   "sources": [
+    "S30",
+    "S52"
+   ],
+   "tr": {
+    "title": "Soğan depolarında görülen fungal depo çürüklükleri ve depodaki ürünün pazarlanamaması",
+    "statement": "Polatlı ve Yozgat gibi ana depolama merkezlerinde depolanmış kuru soğanlarda Aspergillus niger (%17,48), Fusarium verticilloides (%13,28), Fusarium solani (%7,69) ve Alternaria türleri gibi fungal patojenler yüksek oranda depo çürüklüğüne yol açmakta; pazarlama zincirindeki aksamalarla birleştiğinde tonlarca soğan depoda kalmakta veya tüccar tarafından çok düşük fiyata (4 TL) alınmak istenmektedir.",
+    "existing": "Ürünleri geleneksel depolarda tutarak uygun alıcı bekletmek.",
+    "shortcoming": "Yetersiz depolama koşulları ve fungal etmenler nedeniyle ürünlerin çürümesini ve değer kaybetmesini önleyememektedir.",
+    "doubt": "",
+    "impact": "Polatlı depolarında fungal izolasyonlarda Aspergillus niger %17,48, Fusarium verticilloides %13,28 çıkış oranına ulaştı; Yozgat'ta tonlarca soğan depoda kaldı."
+   },
+   "en": {
+    "title": "Fungal storage rots in dry onion warehouses and unmarketable stored stock",
+    "statement": "In major storage hubs like Polatlı and Yozgat, fungal pathogens such as Aspergillus niger (17.48%), Fusarium verticilloides (13.28%), Fusarium solani (7.69%), and Alternaria species cause high rates of storage rot; combined with marketing barriers, tons of onions rot in storage or receive low purchase offers (4 TL).",
+    "existing": "Holding produce in traditional warehouses while awaiting buyers.",
+    "shortcoming": "Fails to prevent bulb decay and severe financial losses under inadequate storage conditions.",
+    "doubt": "",
+    "impact": "Fungal isolation rates in Polatlı storage facilities reached 17.48% for Aspergillus niger and 13.28% for Fusarium verticilloides; tons of onions remained unsold in Yozgat storage."
+   },
+   "strength": "medium",
+   "id": "c12-P3"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S48",
+    "S90"
+   ],
+   "tr": {
+    "title": "Soğan sak nematodunun (*Ditylenchus dipsaci*) yol açtığı biçim bozuklukları, çürümeler ve verim kayıpları",
+    "statement": "Karantina listesinde yer alan ve 500'den fazla konukçusu bulunan soğan sak nematodu (Ditylenchus dipsaci), tohum çimlenmesinden itibaren soğanlarda biçim bozukluklarına, çürümelere ve ciddi verim kayıplarına neden olmaktadır. Kimyasal mücadelenin çevresel riskleri alternatif yöntemlerin kullanımını zorunlu kılmaktadır.",
+    "existing": "Yem şalgamı, kahverengi hardal ve fiğ gibi biyofümigant bitkilerle yeşil gübreleme ve ürün rotasyonu (münavebe) uygulamaları.",
+    "shortcoming": "Rotasyon ve yeşil gübreleme nematod popülasyonunu düşürse de topraktaki patojen varlığını tamamen yok edememekte ve dönemsel kayıp riskini bitirememektedir.",
+    "doubt": "",
+    "impact": "500'den fazla konukçusu olan nematod, Karaman ve Türkiye geneli soğan tarlalarında verim kaybı ve biçim bozukluğuna yol açmaktadır."
+   },
+   "en": {
+    "title": "Bulb deformation, rots, and yield losses caused by the onion stem nematode (*Ditylenchus dipsaci*)",
+    "statement": "The quarantine pest onion stem nematode (Ditylenchus dipsaci), which has over 500 host species, causes bulb deformities, rots, and severe yield losses from seedling germination onward. Environmental risks associated with chemical controls necessitate alternative approaches.",
+    "existing": "Crop rotation and green manure applications using biofumigant plants (forage turnip, brown mustard, common vetch).",
+    "shortcoming": "While rotation and green manure reduce nematode populations, they do not completely eradicate the pathogen from the soil, leaving residual yield risk.",
+    "doubt": "",
+    "impact": "Affects onion fields across Karaman and Turkey, resulting in severe bulb deformities and yield reductions."
+   },
+   "strength": "medium",
+   "id": "c12-P4"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR",
+    "global"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S87"
+   ],
+   "tr": {
+    "title": "Soğan ve sarımsak alanlarında Diptera zararlılarının (*Delia platura* ve *Delia antiqua*) yol açtığı yıkıcı kayıplar",
+    "statement": "Soğan ve sarımsak yetiştiriciliğinde en tahripkar zararlılardan olan Delia platura ve Delia antiqua (soğan sineği), ürün çeşidi ve zararlı yoğunluğuna bağlı olarak tarladaki ürün kayıplarını %100'e kadar çıkarabilmektedir.",
+    "existing": "Çeşitli kimyasal ve kültürel zararlı yönetim yöntemleri.",
+    "shortcoming": "Zararlı popülasyonunun yüksek olduğu dönemlerde ürün kayıplarını ve zararı tam olarak önleyememektedir.",
+    "doubt": "",
+    "impact": "Zararlı yoğunluğuna ve bitki evresine bağlı olarak soğan tarlalarında %100'e varan ürün kaybı."
+   },
+   "en": {
+    "title": "Destructive crop losses in onion fields caused by Diptera pests (*Delia platura* and *Delia antiqua*)",
+    "statement": "Among the most destructive pests in onion and garlic crops, Delia platura and Delia antiqua (onion fly) can cause up to 100% crop losses depending on pest density and crop growth stage.",
+    "existing": "Various chemical and cultural pest management strategies.",
+    "shortcoming": "Fails to completely avert severe crop damage during peak pest population densities.",
+    "doubt": "",
+    "impact": "Crop losses reaching up to 100% depending on pest density and crop stage."
+   },
+   "strength": "weak",
+   "id": "c12-P5"
+  },
+  {
+   "category": "other",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S49"
+   ],
+   "tr": {
+    "title": "Soğanın iki yıllık yaşam döngüsü nedeniyle çeşit ıslah çalışmalarının uzun, maliyetli ve iş gücü yoğun olması",
+    "statement": "Soğanın iki yıllık (bienyal) bir sebze olması nedeniyle tohumdan tohum alma ve ıslah süreci tek yıllık sebzelere kıyasla neredeyse iki kat daha uzun sürmektedir. Bu durum ıslah kuruluşları için yüksek maliyet, zaman kaybı ve yoğun iş gücü gerektirmekte, yerli çeşit geliştirme programlarını kısıtlamaktadır.",
+    "existing": "Generasyon ilerletme ve tohum üretim sürecini hızlandırma teknikleri üzerine araştırmalar.",
+    "shortcoming": "Geleneksel ıslah süreçlerinin gerektirdiği uzun zaman ve yüksek bütçe ihtiyacını tamamen ortadan kaldıramamaktadır.",
+    "doubt": "",
+    "impact": "Islah sürecinin 2 kat daha uzun sürmesi nedeniyle yerli soğan çeşidi geliştirme çalışmaları kısıtlı kalmaktadır."
+   },
+   "en": {
+    "title": "Protracted, costly, and labor-intensive breeding process due to onion's biennial life cycle",
+    "statement": "Because onion is a biennial vegetable, the seed-to-seed generation progress and breeding cycle take nearly twice as long as annual crops. This creates high costs, long delays, and heavy labor burdens for breeding institutions, hampering domestic variety development programs.",
+    "existing": "Research into generation advancement and seed production acceleration techniques.",
+    "shortcoming": "Does not fully overcome the extended timeframe and substantial financial budget required by conventional breeding routines.",
+    "doubt": "",
+    "impact": "Doubled breeding period severely constrains national commercial onion variety development."
+   },
+   "strength": "weak",
+   "id": "c12-P6"
+  },
+  {
+   "category": "soil",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S85"
+   ],
+   "tr": {
+    "title": "Soğan ve yumrulu bitkilerin hasadı sırasında köklerle taşınan toprak nedeniyle tarım arazilerinde yaşanan toprak ve besin kaybı",
+    "statement": "Türkiye'de soğan, pırasa ve yer fıstığı gibi kök ve yumru bitkilerinin sökümü ve hasadı esnasında bitki köklerine yapışan verimli üst toprak tarladan taşınmakta, bu durum toprak verimliliğinin azalmasına, besin elementi kaybına ve arazi bozulmasına yol açmaktadır.",
+    "existing": "Toprak yapısını ve korumasını hedefleyen genel tarımsal uygulamalar.",
+    "shortcoming": "Hasat esnasında bitki köklerinde kalan toprağın tarlaya geri kazandırılmasını sağlayacak özel mekanik/ekipman çözümlerinin yetersizliği.",
+    "doubt": "",
+    "impact": "Kök bitkileri hasadında hektar başına 3,99 tona varan toprak kaybı ve buna bağlı besin maddesi maliyeti."
+   },
+   "en": {
+    "title": "Soil and nutrient losses from agricultural fields during onion and root crop harvesting",
+    "statement": "During the harvest of root and bulb crops such as onion, leek, and groundnut in Turkey, fertile topsoil adhering to harvested roots is removed from fields, causing soil degradation, loss of organic matter, and reduced soil fertility.",
+    "existing": "General agricultural management practices aimed at soil conservation.",
+    "shortcoming": "Lack of specialized mechanical harvesting techniques to strip and return root-adhered soil back to the field during extraction.",
+    "doubt": "",
+    "impact": "Soil losses reaching up to 3.99 Mg ha-1 per harvest along with associated nutrient replacement costs."
+   },
+   "strength": "weak",
+   "id": "c12-P7"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "İspanya ve Türkiye'de soğan tasnif ve paketleme tesislerinde kullanılan otomasyon ve robotik ayıklama teknolojilerinin teknik ve ekonomik performans verileri kaynaklarda bulunmamaktadır.",
+  "en": "Technical and economic performance data regarding automated sorting and robotic grading equipment in onion packing houses in Spain and Turkey were not found in the source package."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.6-flash",
+ "status": "ok"
+}

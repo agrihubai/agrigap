@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T16:26:03+00:00",
+ "generated": "2026-12-25T16:20:33+00:00",
  "order": [
   "c40",
   "c43",
@@ -208,6 +208,32 @@
    "model": "gemini-3.6-flash"
   },
   {
+   "crop": "c12",
+   "tr": "Soğan",
+   "en": "Onion",
+   "date": "2026-12-25",
+   "status": "ok",
+   "problems": 7,
+   "rejected": 0,
+   "machine": 1,
+   "news": 45,
+   "papers": 45,
+   "model": "gemini-3.6-flash"
+  },
+  {
+   "crop": "c13",
+   "tr": "Sarımsak",
+   "en": "Garlic",
+   "date": "2026-12-25",
+   "status": "gemini_failed",
+   "problems": 0,
+   "rejected": 0,
+   "machine": 0,
+   "news": 45,
+   "papers": 45,
+   "model": ""
+  },
+  {
    "crop": "c14",
    "tr": "Patates",
    "en": "Potato",
@@ -218,6 +244,19 @@
    "machine": 2,
    "news": 45,
    "papers": 45,
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "crop": "c15",
+   "tr": "Ispanak",
+   "en": "Spinach",
+   "date": "2026-12-25",
+   "status": "ok",
+   "problems": 7,
+   "rejected": 0,
+   "machine": 4,
+   "news": 48,
+   "papers": 42,
    "model": "gemini-3.8-flash"
   },
   {

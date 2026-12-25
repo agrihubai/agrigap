@@ -1,0 +1,1375 @@
+{
+ "crop": "c15",
+ "tr": "Ispanak",
+ "en": "Spinach",
+ "date": "2026-12-25",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kadirli’de hasat mesaisi başladı: Toprağından arınsın diye çaya götürülen ıspanak, iç piyasaya hazırlanıyor",
+   "text": "",
+   "outlet": "KARAR",
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYlhrb2JUUDgwZUJLTGhqd3JIdWZOY3RYb3pjblFaWWQxQ0Z6bnRuaXNKdjQ2c09JMFhXbVB0akNFTlRCM1VmZklac09BaS1FeXVoeW5OdEZzSHZlQzd2ZmZnZ19ma29nZWpMZldhdzVYUFUxa3F6SktQSGZ5MXA5Z242dWRmd3F4a1JxMnhsYWxyVW50UmZ4MGZtZTliMVdxekpMX0twcHBEaTlnd2pSX0N2eUxYMXJt?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa'da ıspanak üretiminde biyolojik mücadele! Pestisit'siz ilk hasat yapıldı",
+   "text": "",
+   "outlet": "Bursada Bugün",
+   "date": "2026-11-11",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQzZnX3pYTEJ3dzNVM0E5SXhqV0pnYlY2dW1YaWl3Z3A4VUVQN2N5bWJwV3hxbWV4c2twZVBaUDNTaG9kelUzWFZnNkpLSXJRNE43dF82ak5RUGxmd0JxTzczY2VMWTlscmpXT0xMVVFmemdrMThzcDZudmRLLVZvdHB4ZEdmNW43N0k3OWFfdzl5bk55TzhHelR4N1VLWTNVZ0tVdVJXazE5dm5TOTdndmtVanR1dWM2eVM5LUw3bVctb3PSAcYBQVVfeXFMT0lPUDdnMkwweGhYVjFaalZvcnBNT2RYNzBfaEpNTkVTMUdidDVXX2ZZRGdBMWcyeDRRRk12aDk5dlh4LTE2dHM4cjdZM2FfM0t3N2hIWi1RbDdMSEpuNUljdGNlcC16bUJEaVFHMjRPMFg5VXp2TWNuWHdVazhUT3gtMXBubVNQcHd1SXk1TE9DdG5WR2hjWWVLY3ZudjRvRzVjUi1waFd2LUczNTFFUXdMZUg3b2NTTzNhVVAyenZTUzdpYmN3?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Adana Kozan'da Turp ve Ispanak Hasadı Başladı",
+   "text": "",
+   "outlet": "Mersin Haber",
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaS1QNnFoc2pnVmlOdnA4ck5CNTdoa0wtSmVLYzJkMkliUDhzNmY4NlVZUThuX0x1ckRnMXQ2cmd1Z3o3dERPdzZRdkNlSlVJN0RIdmVjRDM3QUtjMF8xNmJGUFJhLWRGUm5xTXJVU2V3S2pfbzNuZ3RUeEVuNEN1eGQ3LXpTeko4ZmhxS1dR0gFXQVVfeXFMT1VCbF94YVAxM200cW5zZUtTS0tGaHlXTllOcFR4ZGl3X0lvaEFZemhTejFoX2xCY01qQ3pWN1d1Mm1hblNySTVhOEJRbkpaMzg0UE5BQkFz?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'de bahçesine bir kere eken 15 kez hasat ediyor: Zengin ediyor",
+   "text": "",
+   "outlet": "Sözcü Gazetesi",
+   "date": "2026-09-23",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUWJWLTRDVEZLTm9tNklHUldvbC1Ycm95MW1QVXdqbnBCRGVUR1d4bGVmMVFZSHhGcHhxWkRTb0JIcUpVenY3VUlwUWtnbEJmWHQ3ZXRNaVY2T1VUM002cnBuOTUxLVBmUE5oY1dtUXY0Q0d0WTFUSWl1cXlDQi1adlNSRmkyM1R4dGVCSDJyZTVtSGJFalVoRHQ2eENjVGN6SjJCRTRwbm15R3JWNmhWQVFJM3VHQQ?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Suların çekildiği baraj tabanında gübresiz, ilaçsız mucize hasat: Kazdağları eteğinde yetişen ıspanak kapışılıyor",
+   "text": "",
+   "outlet": "KARAR",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUHFiRWRQS3FnYXpjNnVWWHBmYi1tRVVHZDhIbXBBUTRIdFh0bngxTkhSUnk1TUlHVmRYaDd2cGJ5S09hOTFIT2ZMcGstYm40dmlMYWRBMjlTb29ELWVMVk5KMW52OElyMXdKMnVlTlh5YjRnaTNxYm9JTHZLaUFUdUdHTkhKYTBLT2p4UXZ4MTgwLW9XNWZLVzNqWkxwYzBsNXlJcmlEZHl0b3NXdVE?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bir kere dikince 20 kez hasat veriyor: Bahçesinde olan paraya para demiyor",
+   "text": "",
+   "outlet": "Sözcü Gazetesi",
+   "date": "2026-04-18",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNzJiMl9UR1VMekxQSEdMNTFDWl9xRDg0b0s5RVkxNzVCRUtFQmdlR2RhWXlRSjI5a0pGanZjOGYtb2s0SGxpRGJScHkxeE4zclhLbURrWk5kMTk1TmxQYjZBdUVsQUdDY1cwLUJrVzIwbW96VGZIQ1BJa25Id3lIRWhJSC1pU3FITEtUMXVQQXpZbVpoajY5VUxsY1hTRE56UFJr?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çukurova'da Üretilen Turp, Ispanak ve Pırasa Malatya İçin Hasat Ediliyor",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2024-03-29",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMXZEb0QzNE5xbEJFdEd1WHQxc0UyeWJCNENLV3NrZS1wS2g5VW0zdHJfazlMM1ctUmthbWI2cHhlXzlGYzRZN21iT1ltZS1jdC1TMVJrNnpHQXRJZHpNX0hHSDhxVUZGanRvejdfSzV6bFR5Q3dVQUZ6d25ITHUwMjBZaHVrYzhUQkpUOVhfZ2stNEVidTd6eFJRdTZQU2htSFHSAZwBQVVfeXFMT3dLWTZkZWNwUWhKVVcxamVXY3E2dTM3c3pVOGZITmczTDhudDJRYlVHenNlbHlTTHdFbzBYZUVVbWM5dVoyUHFsbW1UbHRORFp3cVFCQU1salhnQ2VDMDJVY25XWVozc2pzVXZpYkdLMU5Lb2NKMmhpLWtqOWtJSTNzX0ZHQTVYSmhmeWpPQVh1Uk9UQjFuUTBuOWxV?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kadirlili çiftçi ıspanağını satamayınca tarlasını halka açtı",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-11-10",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdGxIa21uMGxqQ2FoVzlacXV4YmZXZGR4ZmEwbTREa1RxS2F4UV9kOXJ2QU9KOTFETDRHZWFCdVFsOHA0cWJnYUdNM2JNbWpMNXV6VjZmZ0xtcnpqd0tjNmhubi1NRzBrQmxUczR2WDg1bGI3Mm8wNjA4RkxWMk51WW40XzdGaVJ6VUU0US1FR0E4MXNFQlZtbjNlWFRnZw?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bakanlıktan Ispanak uyarısı! Ispanak zehirleyebilir!",
+   "text": "",
+   "outlet": "Gıda Bülteni",
+   "date": "2026-01-18",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTTExYzkxLWxmMEpweEUyRWt4N3dpbTZwRDMzUWtsRkJIblI4di1UclNEcmtxdWF4QUJ4d3NWNTZvb0V5NTZaZFlOdDhsZ1ptdnNtUjY2WVN2bUtWSlF4bENkdVRSSlFNU2N2NTdHQ29PejRkeUg1TUtRSWJlTlZISjNhYUJIcmkzdm5j?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ispanak gerçekten sağlıklı mı? Araştırma sonuçları şaşırttı",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2024-11-09",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUVkwSjlnSnhHVm9xR0VMVms3SHJPc2FLQjlPYkg3eWFHZGhjbmtWNGlDdEpCV1dGOXU1WHJaR3oyZzkxWHVobU16aUN0aHNNVk45QnNRTHFCaTRGaU9SYXR3UDZSNXN0dXpiekpBbW90cWY2aGd1UGJmUHRIMG1teUlNLV9vM01KWWwyZTI2cGpMN0ViR2tuTzhDQ1pZcG1JWXZmVEM2OTZRNnJzNFl3N2VJal90R2I5OHBNUWpKZDZLOFB1SFVKRXdhX0kzdw?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ispanak Nasıl Hasat Edilir?",
+   "text": "",
+   "outlet": "Lezzet.com.tr",
+   "date": "2025-11-28",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10VGxyVWpzWkJlSGhHUUtzS3JGOXBzbVRWQnFUTU12U3Bib2FCTXZOQkVhQVNBMHkxcVRpWDNLTlloR1Jja1J0N2VWUkJ3NVNNSEpBVk45NHdTTjlmazJHdHAtMlpVM3kyZ3pvRVMyTlY4Y3BIcTRVNlZlQdIBgAFBVV95cUxNUjlOQUxYOFhId1NvZ3J5YnpwX0tKZnpDQnRET0hBM2xmWFZmalByejNleFJjMFM3ZjBBbnVDb1dOQ1Foc19QQTNSaWFKU1Y2SEd5aDdlXzRadWMtbVpXWGEzOGNuMUI2OWg0UC1mampfTVZNd1p3a25tU1hqbnFJSw?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Malatya İçin Ispanak, Turp ve Pırasa Hasadı",
+   "text": "",
+   "outlet": "Malatya Haber",
+   "date": "2024-03-29",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SQmlSMGVaM0lUb1dseXZkX3hzM3ItV05KdkxMeW80Ujl4WUdSMHdpVC1Wa1d5b1NXUTFod2pfT2hRMjNFSTJaODlxRDg5M2V0bWMzNTVtZUFyd1ZWdUpvVTlSc0VZMXNRMF9ReDdJV0RyN3M2enc?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Güzelavrat otu, ıspanak yapraklarının arasına karışıp zehirliyor! Kökleri yoksa almayın! Ciddi vakalarda nöbet ve koma gelişebilir",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2025-12-05",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY1FJSV8zZzhWVUJqZGlyNThlaEVoMnRhZW1GZUQ2Qlh4bXFINHFXeTNEd3BwSmk3aFA1OVRjZ3A4OVJuNmF1MnVqZF9mckZMSTRyMElZUVR4UUNkNmJKX3ZHTkJZOE1UbnBBbHhrNVNHcTBGUk94Z0dqMzdMQWNLUmNaTEJLRE9XNmV2cVAxUFF3RUg5bG9XeU14Sm9yVFdxRDdPaVBpNmhDREZUZTJJVnRuY05lTDkxUGctVTNrT2NOSTBicFAzMm9pQU1tSFkzS3dFMjFEY2lLeDl0dGhyQTM5ZHFXTzJibFJUYVhB?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Menemen'de hasat başladı: Tarlada 6, pazarda 40 lira!",
+   "text": "",
+   "outlet": "Yenigün Gazetesi",
+   "date": "2025-11-12",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV0U4LTRKVkd3Ujh3MDY3TnJ3RTNSTlZOeU1VX3plRVR5ZE9Ub0lkWUJaSTc1eGZ4NHQ3c3RUTmp3N2dqRHNoUnpZYkxGbnlkMk04YmdXNW5jaEl6TUJOMUxIM3RJYmM1anZPeU5pTDBoX1FEZXEzNXE3Wml4dWtDYXFoZHlfdkViZGl6UnIzZnJ0dXhscUlJSURXNDgwZw?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Böbrek taşına neden oluyor! Yüksek oksalat kaynağı: Yıllarca faydalı diye tabak tabak yedirdiler ama fazlası zarar",
+   "text": "",
+   "outlet": "Posta",
+   "date": "2025-01-17",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVWcySGFOZzJ1WnA0cXppa2pzUnk3OTQ2SFJsNE1EZjJFWl9Ud0g3cVlXekh1ZmY2dlBTLXZZRGlLaUlxd01SaktSVzRxWkswbURaSm0ySldoN0hQZWE1enhVTjJOcTlhUm11SXZRdnhSOTdYVmd6UkJSZnhzd1Fod1lFZU5Iby1OdmpzVGI0N0k5REgzd0FuZFdESHVtM203Ukhzb0o3ZWZZTWtyVVpMdEx3TzZLY1VfS2tXc0lXZzdkc2xYek80T0lqMHJTZi04Zmg4WE1pNFNXVnBKV3hqcDN6TFQtV1NJTHc?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Dondurulmuş ıspanak zararlı mı? Uzmanlardan dondurulmuş ıspanağa ‘tüketmeyin’ uyarısı",
+   "text": "",
+   "outlet": "www.yasemin.com",
+   "date": "2024-04-03",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdWdzNWpTancwdF95cGZhRXEtWjVXSnVOdGpMMktxZEZlZkk3VDQyOHNzck9lUTNMdEVILVBqV2R3QnVzSDBJenVSZXhBN0dZTFJTTWYyNVZsREVJOGZZaUZmSzdNbFlJeVQ5YkNkV1UxeE1mMFFqMGVfRE5oVGkxblJEbTlQWHpuVnZGYTBHeldyMDcwSDNoWVJwYnEyZGhOR2JLRVU1OV9Od2E5M0Y1U1l6OHhsTDNydzFhdm94N25Ddw?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kadirli'de tarlalarda ıspanak hasadı mesaisi başladı",
+   "text": "",
+   "outlet": "Risale Haber",
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd3YydHBtXzZ2N0hNOHpzYlE0b1N1dkF4NU56Mm53ZzRtWFo2SVIxckJiZm50QVN1bG1hN3RfdHdyTDhndFJrTllRcWNFTnFfT1YtUHR3MnF4Nk9nXzFSLUhsUV94LXVwX3Y0VDVDT2p1Vlo3SXlvbmRVMlNhZ1FNZGV6QXFRZ0t5SVVXTWxDc0ROTFnSAaMBQVVfeXFMUG5KbnZWYWpyOG1MQVk0c1dQNDFZZWZ4THVjR0JER3dxZmVURjVjX2E3SEN2Q1djbkNuODNhdXFHQ3hLTVNuZER0ZEs0dmVHYURqVE9SRTM0NUFDVjVabG5yZTYwaTJnaXVUSjhwckZYS0Y2czZqY0R1QlBKMTh1d1c1Vm9nSV80U2w4dS1vdDZmb1lMbzRmV1dOT1dWMXpGOVlQaw?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tokat’ta Bin 500 Dönümde Ispanak Bereketi: Hem Çalışıyorlar Hem Eğleniyorlar",
+   "text": "",
+   "outlet": "Tokat Haber",
+   "date": "2025-09-03",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUExsUnpTdmxBZ0xCX1lSSWJSMnZSaHY2WDV5Z2F4VW1BSEtwT2U3djdBWjhLQWdaeW1iWE5zVDAtUmdSLVJjUHlYS05IcnVKdGpGUVZfbXg4bkt6UlBXV1k2RkNEX2ZhU1V6bjhRbm5FVjE5X2pKbjlYOF8wV2JaQXZTV3BZVVZZNWl2c0lQelUta19GZUJWYmVOWWstdWFuVTdPMldBSQ?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kış sofralarının vazgeçilmezi turp ve ıspanakta hasat başladı",
+   "text": "",
+   "outlet": "İş'te Mersin",
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeU04LUtod3M3ZUxtWmwzLUE5OEtwMlVwUzd3Q05sN29nWVZmT2hCbDFaSU5WWWJPckRrTVNHQmpTTnlSdTE5ZW1OVlBKTXIyWkxGcS12WHcxb1ZTdUF4WnZQVUh3THZTZzFCWE1YQXEzalp2cDlnRFJRMnRNVHUycmtqdjVDZkFiZno1U3Q2Q2RoeUV0em9iN2o2TUxUMllaV3VKZ0FR0gGrAUFVX3lxTE84NTR0X3BnX0VqLXREUHR5Y2FuaUgzSlkyYjhvXzJSNlhSenVYdXFVazU5VkQ0MlhEM2VLZGJnQ2ROMXJTMm04SmFtZmg0bV9nVHVJV083ZmxyVmRPbExHZ2hyb2FIQjRXYTh3aHpENjdSeWp6enl3dFVwVktIT280LU94Y3R4bF9rbk80UURpZXZsMjNFMEdUaktOT196RDBGWWpiUDdGVFhKOA?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kışın şifa kaynağı ıspanak: Tarlada 6 pazarda 40 TL",
+   "text": "",
+   "outlet": "YeniSöke Gazetesi",
+   "date": "2025-11-12",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN3djRVRDajV5MnVIWnZGVlpfTlpyQ3FBeERWWTZZY0hIcTZKUjFSbEgwaE15RDFvLUQxRXk5djhKd19jNDVHdDJxR3lxWHU2Y2JSM2toa0VVR2ZmMklUandhZzViRVRGS1A4QUstdmVsTktUaEp3dUJFYm5OalJOS19pWWlXbFZrZWlla0h1T3lOV2tWb2lkVS13?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ispanak sağlıklı mı? | Uzmanlar bu sebze için tehlikeli uyarısı yaptı!",
+   "text": "",
+   "outlet": "Ege Telgraf",
+   "date": "2024-11-09",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNGd1T1BoclE3VkFoVW9ieVF0RXE1WUk1OVVpaHhiRnppZ1NENFdXQk56V2RZbVYwOVVmME4zYzJuLS1iclpYV2VBTXExa3JQdzRGeFA0V1lTbS1leEVSa2RVREd0amp1U2JTZnJHNmJfVk00Vjl4dWVhUExiS1lfOFd6LWViVkF6TGpyUTNFRU45c0xLNjJjbA?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Rijk Zwaan aporta soluciones frente a plagas, mano de obra y desperdicio",
+   "text": "",
+   "outlet": "A en verde",
+   "date": "2026-02-14",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX1hHR21HVnpYZ3hubUhfYmlTajZKaXAxNmlJTTZrMmtpa0s2NXhXQkRnTVl1WUd1R0hwdGZ1MGt0TDM4X05xUEJSemIwb0N2TkY4ZU9QcHp5N0NLMS1kZG9uY1RXUW1CUWpqS0NMb1ZrUDlpME94MFY4UFpjeGU1NV9iYUVOOVNoT1UyNmxHTlF0S1RIQXRXeDBXNzY?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "¿Es seguro comer frutas y verduras? Esto dicen expertos, ferias y agricultores tras contaminación del río Mapocho",
+   "text": "",
+   "outlet": "Meganoticias",
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbE8xX0J1Z2I0blR0dy00R0V2ZFNVTVBaTWtLLVNWMWlwa09pclRFdVdWUHZyMlR2azY5YzFQRllaSU9mRkxmNWFVWWt5aEd6U2lnZk1DUG9XT1hwLVVvR2I2Q0FVbkNIYTdKNWdFMVc5c2MyZ21vLV92T3NxdlVtUy1WSk94Z1RfbmpCWFprcUtudGlNdnE0blZmaU01bFlEMGR0aUNhWFUyMlozLWpQMWNsVjJycHBWVnF2bFBWcnlfR2tkeUpGWHA2Y9IB0AFBVV95cUxPU004X1BqanFpcXNjVFI4WnFObGdoNm9OZU1wb1ZwQ1dCQnZ3M29hTV9Wa05NX1FQeFZQbWRjN2c2d1o0dkNrOE05bjJYRkRDMExmZmNPRWhHSFFWNGEwcG9sWDk5OXd4RnFvLWdMOVgtNHFtdnM1ZEJCbllWbW1FYl9LbzhUVnkxbFp6cTYzcHV5Mkh2WXZUNS13akJQX3RzU2RHM1ZNcGdTWlI0T1gwb2NONkVvNW54QlhSeFplV0tHTFFJQU16T1NIZjRPS2tj?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los agricultores de Binh Hoa cambian de cultivo, aumentando así sus ingresos.",
+   "text": "",
+   "outlet": "Vietnam.vn",
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR2k0QTd0Nm5Fbml3dFpqRmdPNVBsVFhUTWRub2NIbkZ1WURmc24wa0dNU3F0bzJqZzc2WXo1NVZNWUhKWjF2NjNwSzM2dzJNLVFtLXNEOXgwX2pGOFVYckdoYTNrYjU5c2tSNjF5aUdmQi1fcVhGTnllTjZvekJOU1luYXk?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Espinacas tratadas hoja a hoja para garantizar su calidad",
+   "text": "",
+   "outlet": "Hoy",
+   "date": "2026-01-02",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOTFiSXdNWWxDWHZoTGh2ZU9keXRCS3picjRrLXBHT04zdEQxRmpvZUxuU01mXzNITEdjck94cUFJN2N1M0lWZmNOUDJ1OFdEZDNsMGRfbFJyQzFCM3RXcDVVb0ZOdG9UZ1lEbTVYdDBWM0NlcGw2RVVCTjBla1RIc1o4X1h3b0p2NDJPQWdRSFRFMERWM1ZBNXZ4SWNkeDVEand2STdQX0XSAa4BQVVfeXFMUFQydzM1cnJBODRpZWp6LW9GZzNyTEplc20zU085S0tzeFBVRmxINTQtclMwb2ZQQUg0THl6UlcxTlZGMGVGSmJBb2t0U3BYem11OUlkaGF5QmxGVHJjakg4dlNPcEo0VkNhbXR4dWVnVkQ4NXVsQ3dIRUNnUmFocndNTnJmMjA1aFk5MFoyRW1kR2JiWHd4cnpQeVdrM0tXVjV0cm56VEg0b2MxQUVR?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Soria, centro de producción estival para Florette",
+   "text": "",
+   "outlet": "Heraldo-Diario de Soria",
+   "date": "2025-09-15",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMjZha2lySGZERUYtUEhndEZNMUlUajluOHpBc2s4cWJQSUZ2QkV0V25EQnJkM0hYcmxHZW40Yy1uWlR2SS1wQ0hQQm4ydGtSdnpTWkd0VWtEUzF5Q0RSUXptQklSYjMxXzRVVVVVQXZTZTc4WnllZHlMVzF2Z0syQkljTU9jODJyU0tFU0NoQzczc1d2ejcxSU84bTdwUzdqOV96MkttN1BRd3c1R1HSAbMBQVVfeXFMTkhveXhVbVEwOXZRWnc2bkZWeWE1RU5Wa1Zfbi1hRldDdzg1cnVoT2RBUS1IWFBaY3FxSEJqX1pTd3NmRFU1UXItZTBQTDhGSUdvcTlMSTRPbHBPUlIwQmpCbGM3UlREdTM5NjFLWjVNcS1GOGpPX01uMkdKU0xVcU1aeDB0SkdXd3UtSzE1Z25YcXp4MEEtczZCN2RQdzR5anNHSXJQNmZ1Z3RrNWM2aXEyYms?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La mujer comentó que la espinaca colombiana es tan grande y fresca que parece de caricatura",
+   "text": "",
+   "outlet": "Facebook",
+   "date": "2026-06-28",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbjd5ZFVxMndNd2tRVnM3V1gwMW1vdld4SzBJVDJYVG1BZjQ2dk53SDRWSnpDU0VIU2pyWXU2VXpoWUJFcklteW5qUy1wdWZ5bUxCU1paT2h4U1NicnV2ZGRad05RdG9XZHpNWEQxcW16TjhrZ01jUDVNU0oxMks4SW5WUXB6aDlCOGlwRGZtM3JXTk9MazRuZExNZTBxdTJsYmlJSlNaZHZ0UWNXR3FFZlpTM3ZxZEtfVTNodnRQOU1YNDIzbHdUbDJvS2RFNkcyZTY1ZTZmSVlpLUFfYnhnYjJTQ3U?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Verduras en cajones de madera: tres opciones para armar una huerta en espacios chicos",
+   "text": "",
+   "outlet": "Radio Mitre",
+   "date": "2026-11-15",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOFg0Z0xpdUpqczZpaEZHS0FBZ0Z2YWtzbGdZNW5RckdhamNqbkxKTDZqSnJESjV6SFJaZW4tN3ZhcUlmRTdaWllfSktucEEtVTVnZ1lweVhYRFowR2g2bUdxOXJiMWtRVDBCcXViaVd5bEVOanhPR1lYXzNrbzEtWlR6eURVcmZZV29TazduZVBoTi1lQ2NMWm50SHQyd1BfS0RLWTNJMEtyRWlhYzhfY29iSWFEN1NiMnJKeUhMNmgtVnNUdlhnaFZHUHc?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El Niño también impacta en Mendoza: la primavera lluviosa ya empieza a complicar a las fincas",
+   "text": "",
+   "outlet": "Infocampo",
+   "date": "2026-10-29",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSnZuMlRHeHhZandrT3hIM09uQjM5MkZFUFNKbkpCVHNiU29DcGtmQm5NazdlQ0wxeFNUU0lrTlBhZTVIMC1tOVN2MGdLZUZVQlc4bC1OTDhScTFnMkRUNG90VDVVQ21qWkpLN0F6UUNnV0J1bVVKUVRqSWp0Wm9WYV9JTDNwUVQwUEZRZlVCWEVUUWN1R2RvbF92NGdIWFZ3amZXSnpTV2x6clBZSlhvNGhfNE9BbjFISHNKWmRXRQ?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Maimará: duras pérdidas por heladas y falta de asistencia a agricultores",
+   "text": "",
+   "outlet": "Jujuy Al Momento",
+   "date": "2026-09-10",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSTlXUHU5OGYxRlhYRHRycXUxYko2cFFESkdpc0NidHRPZFpDRERPUEpYSGI4WXQ4LUE5bXU1OGEzYnNYQm9SYUxZS0hEQ0RyakhGN3hOaXMyMEtJWVR2aE84LUhyOUF5Y0xlN2pqUERWeXE2dk52X085ZG1DYlJIdWg4UkplTkVpU2xaX1E1cUZta3Q1WXBJLVJ2Q0EyNlBiTFdFM1B4MFlXNFZDMVE?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La espinaca y sus valores estéticos y morales esenciales",
+   "text": "",
+   "outlet": "LaRepublica.co",
+   "date": "2026-07-19",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdXhYSEpYamlMa0xjRjNLWnkyZDJsYWgzYXNsZzZmemZsUnlUcnVGbjlsWGhDeWNLMWlrZ01mUW9nTVQ2eTNfeExIdDF0WDE2b0RBUUZnOEZxMy0wYkoxd2R3R3NiUGJFLUp4QmtXN3FpYTNNX0ozU0xBNTRWOVE1c0kzUFYyNUMwSUp3LU1YbjZ4ZzgzZ0x3QzlDdGpoMGxUMDlreGI5ckV0UjlkYm9Cc3FfV1k4WDRsenhMTtIBvAFBVV95cUxQN2Z6SDJCWWd1eHNjcVpLa1I3a0FTTFpIZDBRU1ZfR3NRMzY0WWMxZUw4Mk5ZRUNIa3ZPX016eXQzSUE2MVdPTXozQ1lMSnpBSWNYbGx6Zk9vaGRCazBXbmpSWC1Fd09lRTVGREFTanFIMUV2X0RiTjFvS1VGVHUzSndNTlVaZnVZcWlOb0MtNkc3YlltZXNuNDJDWXlJVzB2dHJ5enNsaDVkdVZZV0tXemxHcXpJbkR4Tk00Xw?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Así puedes ayudar a los agricultores españoles: cómo comprarles directamente a ellos",
+   "text": "",
+   "outlet": "pronto.es",
+   "date": "2025-05-31",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQek9zZFB3Y0RBdXR1UC1pTFRscjl0a1hHdE9PWUVPYzA4aHBNVnBRM1gzWFE4bXduYW44aFBLUHctc0UyTWI2WEw0blhZOGNNVDFXd09HX0tjYm90UG1HMjlvdlp1YmV3eGFtcHlDZnhHUVVlSEhxRkRiSWRQMXkwczhoU0VhdTRYX2RpRmFVMlU0X1BuZDhadHNid2dUQnNNd0g0Z3hoVmFkZlVWVUt3?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "De la tierra al plato: una cadena productiva que enseña y alimenta en la Universidad del Comahue",
+   "text": "",
+   "outlet": "Diario Río Negro",
+   "date": "2026-04-13",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYTJyejhjdDlQTGd5ZElwWHlLX2RzdGltSGZzUTNueGg4U3VJbGxZQVhDOTJfV01jb1dJeXhzcDRXWVpOTy01alYtZkEyRFZmT3dGZ2RReU5KUGRRcXNLa1hja0tnOHdFbTBNUHVEM3lqZ1B0Q3pDV1g3WFJPbmRQWGpXWllCQmlOQWxYSFZ4aklWVWhnQ3doWUpVQ2N1dmpHWlg5TjhTMFlwOTczQkZBVVQzMDBzV2h2RzRQOTQyYXItaGVGMS1vd1A3UXZkZ9IB1gFBVV95cUxPM1ZDbnotN0RiMzdkSFE5VEpEdVdmVGtXWERvT3hiYi1pXzZlN2R6YWd0U3k3bnJTM0dsR05ibURyM00zYzlDRkwwYlFybDRnNjNCYXM3aEp0bWU2QWZsQW1OQmg2OEZ3OXV2MW91UzItSTAxTXNJVmRPbWxpVHk4cHBnZVFfYXc4cTN0cFM5Uk54eGdlYmRuTFo3QlB4Vkp0Z0VHVWN4eWZKM1hkakRhc3FXcHRqSDMyY1lyUEVrRGVJcUdnN3ZTRV9MY2pHYzhMNzJKY193?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Tremenda helada golpeó a cultivos: agricultores jujeños sufren pérdidas y piden ayuda",
+   "text": "",
+   "outlet": "Qué Pasa Jujuy",
+   "date": "2026-09-10",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNejJvSl8wZFBUYjRVQVJEZFBpWTVDU3lVTS1ucHRxWFNRSFRqbHk0Z1E1V0tCWnhfaWI1bUQ5UHE0cFl6bktHOWREaV9XenZsTGlvb1c1eFZoZzhaaTZUejZPRGhvbVF6ZW1qTXUzdy02dFNtd1ZJY2JsVE5yV3ZfZGVsOFgxcWFfS0Yzb01SamdtYnNKY1dJcA?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Photographer captures busy spinach harvest across countryside",
+   "text": "",
+   "outlet": "The Argus",
+   "date": "2026-06-20",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdl9OdE9wU3UwUTBYU3lLc2hkYXpOaHljbVFadDM5MnZma0hKNFBaSzdseGxVZERIbnlUenotMldSdklLcGFoQXJObmZmWm4zR3BSVE5jQTFBUkVnbE9vTXVvVXF1eGhkRTZ5Sl9EWFFWNEJKdlg0X0lWZXo2T0hScjNldE0wLWxLUU5ZZG1ZV0JxOF9MZklPek1n?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Plant these 5 vegetables now for a bountiful autumn harvest before it’s too late – from spinach to turnips",
+   "text": "",
+   "outlet": "House Beautiful",
+   "date": "2026-08-18",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeVAxOGU3ZHJmbkdSejA5b3BPSEtNZ2NYc01nR1QzZllFZFduckVpaEtSb3NLajBLb1RUZXNNRHNPVTA1dzBwYXFyWEZHQVlvS194VTZGV09oTXJQQnZpMG5BUWlkWWxCQTh0Wm1BTGNhWTB1d2lxaHA2Q2djTUtNTWNFdDlJd0hSQjJWWGM2OWZsQWJUUnF5OU1laXpvQVhsOHc?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "How to Harvest Spinach for a Continuous Supply of Leafy Greens",
+   "text": "",
+   "outlet": "Martha Stewart",
+   "date": "2026-07-07",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Ta1VrZHdmMXllbTFiTGwtbWpzcTFVNmQyQUx6RlJHZVdLM2J4M0hwT18tRjJuYnphOE5rcERtXzZkNkItVEdlODE4eWt5Wm12Z0E5VGpMUzByV2NpYVJqMVh4dDF3TzZhMk1XaXJ3?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "How to Grow Spinach and Lettuce in Fall: Easy Planting & Harvest Tips",
+   "text": "",
+   "outlet": "The Old Farmer’s Almanac",
+   "date": "2026-09-04",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3dDNiT1piNVN1dkszVWhoVGZtVXMtNl95UVNRTmMwZDNFRmVucG9sT1BEdE1tYnN1ZEJUVDFiOVNPTExXSE83dzNYRWp2eDBnbDE0enBsOS15SmNkMmdEX2paVQ?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Lege supermarktschappen spinazie: wat is er aan de hand?",
+   "text": "",
+   "outlet": "FavorFlav.com",
+   "date": "2026-09-22",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWTRETF9CMmFSQVN1bThwY0hYalZHeV9PeG5TRVI5THl4TkhNa1ZYWFQ1a2xtQ3QxWmtlUkVCWDNrVmJkeEltM2xZYUFHajVKeWt2QkJta3VVem00eW1ldy1fX0s0bjdWM3FSTFlXbFhfSFIwREs4UlBjUVR4MWs4UHBITWRYVEda?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Spinach Capital Misses Bond Payment After Floods",
+   "text": "",
+   "outlet": "Briefs Finance",
+   "date": "2026-08-12",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaHV5MGNPWi1wUlk4Tm5lbTNoMkJFQ0lKUWxLbnlRdlJVWkliU2E3TzNaTWd6Nkc5OERSc0JtejA3WW90RGpwQk9hRnBjVHN1dlR4LTR5R3RYLXJ2REg1ajVxWmxLMzBfc012RFd6eXJuRFcxUFJRWE9HbXIzMHNCSFRzU3lmMDdxb1ZiQ29YSHNQZw?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Recipe of the month — Stupendous Spinach Toast",
+   "text": "",
+   "outlet": "University of Waterloo",
+   "date": "2026-05-20",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdDNmZDU2STQ5SUJieTVHcUE4d25lYmhlSGlrdkk3LXpQcG5ESndTYVZJaWpETFhTQnlwOHlZdER5dXhaYjNkRWwxMmpWa0JWVUJ0NWk4Z2w4OTRBRkF1cnN3SU1LcEJWTEtKYS1FSms0SGtMTDFCSVV6NFlSeFRoT3hGbE4xOWhFTnlXaTZlbEtBTFhNdnFJ?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Agricultural workers' grueling radish and spinach labor in cold water",
+   "text": "",
+   "outlet": "Haberler.com",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSm5zR0EwNlcyQzZERWRDYk4tVk5DcnFBOFRlUmRRYnZvVDJQVG1NdE9KbVN1MGhGQkVlNGtOYmMtVWJ1aEhuZDlfN3ZGc0ZRTHJvMDl3QUM2Nk5fVzJ2TjM5akNUQzFIbEpid1lhWHdiVEwyWHl3N2ZxeXhETkJyUGE2eXhiN3Rl?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Alligator Weed Threatens Farms as Saga Tests Water Spinach Solution",
+   "text": "",
+   "outlet": "JAPAN Forward",
+   "date": "2026-05-15",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nNjZrWkRMN0pxeENhWUFXUGtoaER2QmlteS01V3RCdzNTdnFhakxCdXZKSWNJZ2Q4bW5RRUZmbXNGbmh1aVBmLUxyQVNlSTFjSVUwLXJZbnk5Yy0wSmRCU2d1TFZPeXV2VWxOS3ZOTmhjRlI4?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Protect your spinach crops from extreme heat this summer",
+   "text": "",
+   "outlet": "Food For Mzansi",
+   "date": "2026-10-12",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTHRpR3VQSnYxVUNRN0V4X0NLcnJUaGk3S0VoMkJDWVlVN3BXbm9pcy16UnR2ekF5S1NEWUp4ZnF4QTFPVGFBRHl4Zm5ORmFOLUNXWFJpQ05lRE05VXIyQ3ljbHh4T3VfY1ZHeWhBT2lCa2N3QkRCRG9BQ1FrUmVFMDF2MjhuOGNhYUNHdzNIX091Ukk?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Ontario Spinach is a Relatively Small Crop for the Province",
+   "text": "",
+   "outlet": "Farms.com",
+   "date": "2026-07-27",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXRPbDZoSko5LVVBbDNhYlc2NDBYVTRWeG14eDVMcl83N3JsSVJZQmVhWHIzZVZMZE9lM3NBeVctbzhwM3pjZjYyTVZ2SkNFSzVEMUVFVjNyR1BjQ1FRejlpOGNfZHRTTlVGeF9qQUl4QWJnWlQxRWE0NFN0WHJaODQ0Nk4taUFMQ1FETURFa1pJVnUtUVZlNlh1LS1ycmV6dXI5NVU3N0s?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Ispanak Üretim Alanlarında Sorun Olan Önemli Fungal Yaprak Hastalık Etmenleri",
+   "text": "",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2018",
+   "url": "https://openalex.org/W7240434150",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kentsel arıtma çamurunun ıspanak bitkisinin gelişimi ve mineral besin elementi içeriğine etkisi",
+   "text": "Artan dünya nüfusuyla birlikte birçok sorun da ortaya çıkarmaktadır. Bunlardan bir tanesi de kentsel arıtma çamuru ve bunun bertaraf meselesidir. Bu tez çalışmasında, artan düzeylerde uygulanan kentsel atık su arıtma çamurunun ıspanak bitkisinin (Spinacia oleracea cv. Matador) gelişimi ve besin elementi içeriğine etkisini belirlemek amacıyla sera koşullarında bir deneme yürütülmüştür. Denemede atık çamur uygulaması AÇ0: 0, AÇ1: 10, AÇ2: 20, AÇ3: 30, AÇ4: 40 ve AÇ5: 50 g kg-1 dozlarında, tohum ekiminden önce uygulanmıştır. Deneme sonucunda bitkilerin yaş ve kuru ağırlıkları ile N, P, K, Mg, Ca, Fe, Cu, Zn ve Mn konsatrasyonları belirlenmiştir. Araştırma sonuçlarına göre, arıtma çamuru ıspanak bitkisinin yaş ve kuru ağırlığını ve Mg hariç N, P, K, Ca, Fe, Cu, Mn ve Zn konsatrasyonlarını önemli derecede etkilediği belirlenmiştir. Arıtma çamuru uygulaması bitkilerin yaş ve kuru ağırlığını ko",
+   "outlet": "Isparta University of Applied Sciences - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7238549123",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Ege Bölgesi’ndeki Ispanak Üreticilerinin Zirai İlaç Kullanımına Yönelik Tutumlarının İncelenmesi",
+   "text": "Dünya 2021 yılı ıspanak üretim miktarı 32,294,452 ton olup, Türkiye’nin dünya ıspanak üretiminden aldığı pay %0.68’dir. Araştırma kapsamında yer alan İzmir, Aydın ve Manisa illerinde ise 2022 yılında Türkiye ıspanak üretiminin %28.96’sı gerçekleştirilmiştir. Bu araştırmanın temel amacı ıspanak üreticilerinin zirai ilaç kullanımına yönelik tutumlarının ortaya konulmasıdır. Araştırma verilerini İzmir (32 üretici), Aydın (17 üretici) ve Manisa (16 üretici) illerinde bulunan 65 ıspanak üreticisiyle yüz yüze yapılan anketlerden elde edilen veriler oluşturmaktadır. İncelenen işletmeler işletme büyüklüğüne ve illere göre gruplandırılarak gruplar arasındaki farklılıklar istatistiksel olarak test edilmiştir. Araştırma sonuçlarına göre ıspanak üreticilerinin zirai mücadelede ruhsatlı ilaçları kullanmaya ve ilaçları ruhsatlı olduğu dozda kullanmaya önem verdikleri saptanmıştır. Bununla birlikte üre",
+   "outlet": "ANADOLU JOURNAL OF AGRICULTURAL SCIENCES",
+   "date": "2024",
+   "url": "https://doi.org/10.7161/omuanajas.1392705",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kentsel Arıtma Çamurunun Ispanak Bitkisinin Gelişimi ve Mineral Besin Elementi İçeriğine Etkisi",
+   "text": "Artan dünya nüfusuyla birlikte birçok sorun da ortaya çıkarmaktadır. Bunlardan bir tanesi de kentsel arıtma çamuru ve bunun bertaraf meselesidir. Bu çalışmada, artan düzeylerde uygulanan kentsel atık su arıtma çamurunun ıspanak bitkisinin (Spinacia oleracea cv. Matador) gelişimi ve besin elementi konsantrasyonuna etkisini belirlemek amacıyla sera koşullarında bir deneme yürütülmüştür. Denemede atık çamur uygulaması AÇ0: 0, AÇ1: 10, AÇ2: 20, AÇ3: 30, AÇ4: 40 ve AÇ5: 50 g kg-1 dozlarında, tohum ekiminden önce uygulanmıştır. Deneme sonucunda bitkilerin yaş ve kuru ağırlıkları ile N, P, K, Mg, Ca, Fe, Cu, Zn ve Mn konsantrasyonları belirlenmiştir. Araştırma sonuçlarına göre, arıtma çamuru ıspanak bitkisinin yaş ve kuru ağırlığını ve Mg hariç N, P, K, Ca, Fe, Cu, Mn ve Zn konsantrasyonlarını önemli derecede etkilediği belirlenmiştir. Arıtma çamuru uygulaması bitkilerin yaş ve kuru ağırlığını ",
+   "outlet": "Ziraat fakültesi dergisi",
+   "date": "2024",
+   "url": "https://doi.org/10.54975/sduzfd.1597576",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Ispanak (Spinacia oleracea L.) bitkisinin verim ve gelişimi üzerine nitrifikasyon inhibitörlü gübrelerin etkisi",
+   "text": "Azot, tarımsal verimliliği etkileyen en önemli bitki besin elementlerinden birisidir. Bununla birlikte, tarımsal üretimde kullanılan azot kaynaklarının en büyük sorununu ise nitrat formunda yıkanma ve amonyak gazı halinde buharlaşma kayıpları oluşturmaktadır. Bu sebeplerden dolayı, olası azot kayıplarını azaltmak ve nitrat direktifine göre azotlu gübrelerden daha fazla yararlanabilmek amacıyla, günümüzde azot inhibitörlü gübreler DCD (Dcyandiamide) ve DMPP (3,4 - dimethylpyrazole phosphate) kullanılmaktadır. Bu amaç doğrultusunda, Tekirdağ ili çiftçi koşullarında uygulaması gerçekleştirilen çalışma ile azot inhibitörlü gübrelerden DCD (Dcyandiamide) ve DMPP (3,4 - dimethylpyrazole phosphate) ile geleneksel tarımda kullanılan amonyum sülfat gübresi kullanılmış olup, ıspanak bitkisinin verim ve gelişimi üzerine bu gübrelerin etkisi araştırılmıştır. Araştırma, tesadüf blokları deneme deseni",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7241284084",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tuz Stresindeki Ispanakta Vermikompost ve Su Yosununun Bazı Fizyolojik Unsurlara Etkileri",
+   "text": "Tarım yapılan toprakların önemli bir kısmında tuzluluk nedeniyle ürün kayıpları olmaktadır. Tuz oranını düşürmek amacıyla yapılan uygulamaların önemli bir kısmını, organik ve biyolojik gübreler oluşturmaktadır. Bu çalışmada, tuz stresinin ıspanaktaki etkilerini belirlenebilmesi amacıyla, 1:1 oranında bahçe toprağı + vermikompost , 1:1 oranında bahçe toprağı + su yosunu, kontrol grubu olarak sadece toprak doldurulan 2 litrelik saksılara Matador ve Catrina ıspanak tohumlarının ekimi yapılmıştır. Tuz uygulaması ise 50 ve 100 mmol dozları olarak gerçek yaprakların çıkışı esnasında seyreltme yapıldıktan sonra uygulanmış ve saf su ile sulama yapılmıştır. Deneme 3 tekrarlı ve her tekrarda 3 saksı olacak şekilde tesadüf blokları faktöriyel deneme desenine göre dizayn edilmiştir. Çalışmada yaprak membran zararlanma indeksi ve yaprak oransal su içeriği, K, Ca, CAT ve APX değerlerine bakılmıştır. K",
+   "outlet": "Türk Tarım ve Doğa Bilimleri Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.30910/turkjans.1020090",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Antalya İli’nde Yetiştirilen Yaprağı Yenen Sebzelerdeki Zararlılar Üzerine Çalışmalar",
+   "text": "Yaprağı yenen sebzeler, insan sağlığı açısından önemli besin kaynaklarıdır. Ancak, bu ürünlerin üretimi sırasında zararlılar nedeniyle büyük ekonomik kayıplar yaşanabilmektedir. Antalya ilinde yaprağı yenen sebzelerde görülen zararlılarla ilgili bir çalışma bulunmamaktadır; bu nedenle, 2015-2016 yılları arasında marul, maydanoz, tere, roka, dereotu ve ıspanak tarlalarında sorun olan zararlı türlerin tespiti üzerine bir çalışma yürütülmüştür. Araştırma sonuçları, Frankliniella occidentalis Pergande (Thysanoptera: Thripidae) ve Helicoverpa armigera (Hübner) (Lepidoptera: Noctuidae) türlerinin, dereotu hariç tüm sebzelerde tespit edildiğini göstermiştir. Ayrıca, Spodoptera littoralis Boisduval (Lepidoptera: Noctuidae) türü marul ve ıspanak bitkilerinde nadiren gözlemlenmiştir. Agrotis spp. zararlısı ise yalnızca marulun ilk dikim döneminde köklerinde zarar yapmıştır. Liriomyzae spp. (Dipter",
+   "outlet": "Uluslararası Tarım ve Yaban Hayatı Bilimleri Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.24180/ijaws.1589266",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Afyonkarahisar'da Çiğ Sebzelerde Helmint Kontaminasyonunun Tespiti",
+   "text": "Bu çalışma, Ekim 2018-Eylül 2019 tarihleri arasında Afyonkarahisar'da yetiştirilen çiğ sebzelerin helmint yumurta kontaminasyonunu araştırmayı amaçlamaktadır. Sebzeler işlenmeden tarladan toplandığı haliyle semt pazarlarına satış için getirilmiştir. Marul, maydanoz, havuç, yeşil soğan, ıspanak, tere, roka, nane, dereotu ve semizotu olmak üzere toplam 508 adet sebze örneği rastgele seçilmiş ve uygun koşullarda laboratuvara getirilmiştir. Uygun yıkama prosedüründen sonra, ışık mikroskobunda helmint yumurtalarını incelemek için sedimentler incelenmiştir. Elde edilen sonuçlara göre, bir marul ve bir dereotu olmak üzere iki (%0.39) sebze örneğinde Taenia/Echinococcus yumurtaları bulunmuştur. Ayrıca, Toxocara spp. bir marul ve bir nane olmak üzere iki (%0.39) sebze örneğinde yumurta bulunmuştur. Ayrıca, bir adet (%0.2) roka örneğinde Toxascaris leonina yumurtaları bulunmuştur. Buna karşılık, d",
+   "outlet": "Kocatepe Veterinary Journal",
+   "date": "2022",
+   "url": "https://doi.org/10.30607/kvj.1158402",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Balkon sebzeciliğinde verimlilik",
+   "text": "Araştırma, Ankara kenti koşullarında hane bazlı yoğun olarak tüketilen farklı sebze türleri açısından balkon sebzeciliğinin potansiyelini belirlemek amacıyla yürütülmüştür. Bu amaçla balkon sebzeciliği yoluyla farklı sebze türlerinin yetiştiriciliği sırasında ekim-hasat dönemi arasındaki süreçte verim ve maliyet analizi yapılmıştır. Araştırma Ankara İli, Çankaya İlçesi Kavaklıdere Mahallesi'nde bulunan bir evin doğu batı doğrultusuna güney cepheden bakan yaklaşık 120 m2 alana sahip terasında, 3,42 m2 yüzey alanına sahip yetiştirme kasalarında 2021 Mart-2022 Ocak arasında Bahar ve Güz dönemlerinde yürütülmüştür. Bahar döneminde domates (yer ve sırık çeşitleri), biber, hıyar, börülce ve marul; güz döneminde ıspanak, turp, dere otu ve pazı türleri yetiştirilmiştir. Araştırma süresince çıkış, çiçeklenme ve meyve bağlama tarihi, yaprak ağırlığı, boyu, eni ve sayısı, meyve boyu, çapı ve ağırlı",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7241773042",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Determination of Atropine Amounts in Different Development Stages of Datura stramonium L. (Thorn apple) Depending on Poisoning Cases in Spinach",
+   "text": "Ispanak (Spinacia oleracea); Amarantahacea familyasından etli koyu parlak yeşil yaprakları tüketilen önemli bir serin iklim sebze türüdür. Ispanak sıcak bölgelerimizde yaz sonlarında ve kışın, soğuk yörelerimizde ise kış ve ilkbahar döneminde üretilir. Ispanağın en önemli bitki koruma problemlerinin başında da yabancı otlar gelmektedir. Bu yabancı otlar sadece rekabet yoluyla zararlı olmamakta, aynı zamanda yaprağı tüketilen bu sebzenin hasadına bazı zehirli yabancı otların karışması sebebiyle önemli problemlere yol açabilmektedir. Bu bağlamda son yıllarda kamuoyunda gündeme gelen bazı zehirlenme vakalarının arttığı bilinmektedir. Yapılan birçok bilimsel vaka sunumu çalışmasında da zehirlenmelerin atropinden kaynaklandığı ortaya konulmuştur. Ispanakla ilgili kamuoyunu meşgul eden bu konunun yabancı otlardan kaynaklandığı öne sürülmekte ve birçok yabancı otun adı geçmesine karşılık atro",
+   "outlet": "Turkish Journal of Weed Science",
+   "date": "2021",
+   "url": "https://openalex.org/W4225724783",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Manisa'da Yetişen Bazı Tarım Ürünlerinin Pestisit Kalıntıları Açısından Değerlendirilmesi",
+   "text": "Gıdaların kaynağı bitkisel üretimdir; hayvansal üretim için gerekli olan yemlerin de bitkisel üretim kaynaklı olması nedeniyle, bitki sağlığı ve sürdürülebilir tarım büyük önem taşımaktadır. Bitki sağlığı, sadece birincil üretimdeki kayıpları azaltmakla kalmaz, aynı zamanda gıda aşamasında böceklenme, bakteriyel veya fungal etmenlerden kaynaklanan küflenme ve toksin gelişimi gibi insan sağlığına zararlı olabilecek durumların ortaya çıkmasını engeller ve gıda güvenliğini sağlar. Bu tez çalışmasında, Manisa ilinde yetiştiriciliği çok yapılan 6 üründe pestisit kontrolü için alınan numune sonuçları Türk Gıda Kodeksi Pestisit Kalıntılarının Limitleri Yönetmeliği ve gıda güvenilirliği açısından değerlendirilmiştir. 2016-2023 yılları arasında Manisa ilinde değişik noktalardan alınan üzüm, asma yaprağı, domates, ıspanak, çilek, kiraz ürünlerinde yapılan 1742 adet analiz sonuçları incelenmiş ve p",
+   "outlet": "Manisa Celal Bayar University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7240324616",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Akdeniz Bölgesinde Yetiştirilen Sebzelerin Nitrat Düzeylerinin Tespiti ve Validasyonu",
+   "text": "Bu çalışmada, validasyon, sadece marul örneklerinde nitrat etken maddesinin kalıntı analizi için 24 ve 200 mg/kg seviyelerinde zenginleştirme ile yapılmıştır. Analizler ise marul, ıspanak, baş salata ve roka örneklerinde yüksek performanslı sıvı kromatografi (HPLC) kullanılarak gerçekleştirilmiştir. Matris etkisini elimine etmek için, matrisli kalibrasyon yani marul örneklerine ait kalibrasyon kullanılmıştır. Metodun validasyonu; kesinlik, tekrarlanabilirlik, tekrarlanabilirlik limiti, tekrar üretilebilirlik, tekrar üretilebilirlik limiti, doğruluk, kalibrasyonun doğrusallığı, geri alım gibi kriterler ile gerçekleştirilmiştir. Kalibrasyon eğrisi, 0,2-40 mg/kg aralığında lineer olarak bulunmuştur. Örneklerden geri alım %97,3-100,2 arasındadır. Tekrarlanabilirlik değerleri, iki konsantrasyon için sırasıyla 1,89 (matrix+24 ppm) ve 3,65 (matrix+200 ppm), tekrar üretilebilirlik değerleri ise ",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2019",
+   "url": "https://doi.org/10.24925/turjaf.v7isp1.32-39.2681",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estrategias de intervención en precosecha y postcosecha para mejorar la calidad y prolongar la vida útil de \"hojas jóvenes\" en IV gama",
+   "text": "Los nuevos hábitos de consumo y la mayor preocupación por una alimentación sana y saludable han impulsado el lanzamiento a nivel mundial de las ensaladas de ‘hojas jóvenes’, como una combinación de hojas de variedades seleccionadas por su pequeño tamaño, de textura tierna, apariencia exótica y que suponen una fuente natural de constituyentes beneficiosos para la salud. A pesar de ser considerados productos de alto valor añadido, no satisfacen las expectativas del mercado por ser un producto muy perecedero cuya calidad es difícil de mantenerse durante la conservación. La investigación descrita en esta tesis tiene como objetivo profundizar en el conocimiento de algunas de las causas precosecha y postcosecha que contribuyen a la pérdida de calidad de las ensaladas de ‘hojas jóvenes’. En estos trabajos se han estudiado los mecanismos de acción con una investigación básica relacionada con la ",
+   "outlet": "Digitum: Institutional Repository of the University of Murcia (University of Murcia)",
+   "date": "2016",
+   "url": "https://openalex.org/W2539120506",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación del efecto de los inhibidores de la nitrificación derivados de dimetilpirazol y la nutrición amoniacal sobre la fisiología de las plantas",
+   "text": "Los inhibidores de la nitrificación (IN) pueden ser bien productos biológicos producidos por las plantas o de síntesis química, estos últimos son añadidos a los fertilizantes granulados, solubles o líquidos y del mismo modo que los biológicos, son capaces de inhibir el crecimiento de los microrganismos nitrificantes. Los inhibidores procedentes de la síntesis química se han venido utilizando desde hace décadas en la agricultura y han sido desarrollados para tratar de disminuir las pérdidas de N de los agrosistemas (lixiviado de nitrato y emisiones de óxidos de nitrógeno), aumentando la eficiencia del uso del N de los fertilizantes aplicados a los cultivos. Actualmente la diciandiamida (DCD) y el 3,4-dimetilpirazol fosfato (DMPP) son los IN comercializados más utilizados y estudiados. Un nuevo producto ha sido desarrollado recientemente, el ácido 2- (N-3,4-dimetil-1H-pirazol-1-il) succíni",
+   "outlet": "Academica-e (Universidad Pública de Navarra)",
+   "date": "2018",
+   "url": "https://openalex.org/W2922503507",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Combined use of passive and active sensors in the characterization of herbaceous crops",
+   "text": "La digitalización está revolucionando la agricultura, transformándola de prácticas tradicionales a sistemas de producción más eficientes y sostenibles. Esta transición implica la integración de diversas tecnologías, como el IoT, la inteligencia artificial, el big data y, de manera muy importante, la teledetección. La implementación de estas herramientas permite recopilar y analizar grandes volúmenes de datos sobre cultivos, suelos y condiciones ambientales, facilitando la toma de decisiones informada. Esto se traduce en una gestión optimizada de recursos como agua y fertilizantes, la detección temprana de plagas y enfermedades, y una mejora general en la productividad y la rentabilidad. En este contexto, la teledetección espacial emerge como una herramienta indispensable para la monitorización agrícola tanto a pequeña como a gran escala. Para ello, los satélites van equipados con sensore",
+   "outlet": "Universidad de Córdoba Insitutional Repository (Universidad de Córdoba)",
+   "date": "2025",
+   "url": "https://openalex.org/W7112323103",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Factores determinantes del crecimiento y/o estado fisiológico de L.amonocytogenes en alimentos vegetales frescos y posibles estrategias de control",
+   "text": "Listeria monocytogenes es una bacteria que representa un riesgo significativo para la seguridad alimentaria, especialmente en productos listos para el consumo, como frutas y hortalizas. Su notable resistencia ambiental la convierte en una amenaza persistente en los entornos de procesamiento. Su capacidad para contaminar productos hortofrutícolas en fases de pre y postcosecha, lo que representa un riesgo para la salud pública al causar listeriosis, una infección grave que afecta principalmente a poblaciones vulnerables. El objetivo de esta tesis fue estudiar los factores que influyen en el crecimiento de L. monocytogenes en productos vegetales frescos y desarrollar estrategias para su control en la industria de procesado de frutas y hortalizas. Además, se evaluaron diversas intervenciones post-proceso para reducir la proliferación de esta bacteria durante la vida útil de los alimentos. La",
+   "outlet": "Hispana",
+   "date": "2024",
+   "url": "https://openalex.org/W7207019427",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Compostaje descentralizado de residuos orgánicos domiciliarios a pequeña escala: estudio del proceso y del producto obtenido",
+   "text": "Las más recientes políticas europeas en materia de residuos contemplan un sistema jerárquico de opciones de gestión, en el cual las acciones de prevención constituyen la más alta prioridad. Desde los años noventa el compostaje \"in situ\" a escala doméstica o comunitaria (autocompostaje) se está afirmando como vía de reducción de la generación de residuos en origen, presentando claras ventajas en términos medioambientales, económicos y sociales. Sin embargo, la literatura científica sobre los aspectos operativos del compostaje a pequeña escala cuenta todavía con un número exiguo de publicaciones. El objetivo de la presente tesis doctoral es profundizar en el estudio de aspectos operativos de las técnicas del compostaje a pequeña escala para favorecer su sostenibilidad y difusión como instrumento de prevención de residuos. En la primera parte de la tesis se realizó un \"estudio de potenciali",
+   "outlet": "Academica-e (Universidad Pública de Navarra)",
+   "date": "2017",
+   "url": "https://openalex.org/W2911758235",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Salt tolerance of spinach as related to seasonal climate",
+   "text": "Three sets of experiments with spinach (Spinacia oleracea L., cv. Racoon) were conducted under saline water irrigation during different time periods between December 7, 2012-June 15, 2013 to understand the impact of increased temperature on salt tolerance in cool season crops. The first experiment consisted of 4 different salinity levels: 0, 4, 7, 9 dS/m and the two subsequent experiments each had 6 different levels of saline water: 0, 4, 7, 9, 12, and 15 dS/m. Irrigation water salinity up to 9 dS/m did not cause any yield loss in spinach during the first set of experiments, indicating that this cultivar is considerably more salt tolerant than spinach varieties reported in the literature. Severe salinity caused yield loss and decreased all gas exchange and vegetative parameters. It was found that spinach was considerably more salt tolerant under cool season late winter conditions than un",
+   "outlet": "Horticultural Science",
+   "date": "2016",
+   "url": "https://doi.org/10.17221/114/2015-hortsci",
+   "countries": [
+    "TR",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Comparison of industrial precooling systems for minimally processed baby spinach",
+   "text": "",
+   "outlet": "Postharvest Biology and Technology",
+   "date": "2015",
+   "url": "https://doi.org/10.1016/j.postharvbio.2014.12.003",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "SENSORY AND QUALITY ATTRIBUTES OF CAKE SUPPLEMENTED WITH SPINACH POWDER",
+   "text": "The aim of this study is to investigate the production of functional cakes with enriched nutritional value and flavor with the addition of spinach powder (SP) to the formulation as a replacement for the wheat flour at different ratios. The addition of SP resulted in a significant decrease in the moisture content (26.63 - 28.96% for the batters and 12.75 - 22.33% for the cakes) and water activity (0.902 - 0.880 for the batters and 0.722 - 0.822 for the cakes) values (P<0.05). The addition of SP caused a significant change in the color of the batters and cakes. The vitamin C content of the batters and cakes increased depending on the amount of SP (P<0.05). The highest weight loss (14.83%) and cooking yield (89.40%) values were observed for the plain cake and cake with 10% SP, respectively, where this cake had the highest sensorial acceptability by the panelists.",
+   "outlet": "GIDA / THE JOURNAL OF FOOD",
+   "date": "2019",
+   "url": "https://doi.org/10.15237/gida.gd19047",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Leafy vegetables: Fresh and fresh-cut mature spinach",
+   "text": "",
+   "outlet": "Elsevier eBooks",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/b978-0-12-804599-2.00046-6",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Optimisation of the performance of a citrus extract for biofunctionalization of spinach",
+   "text": "Lemon ( Citrus × limon ) residues from agro-industrial processes represent a significant environmental challenge due to their high organic load and acidic pH. This study explored different extraction techniques and processing methods to obtain a stable bioactive- and mineral-rich extract from lemon peels and evaluated its biofunctional potential on spinach ( Spinacia oleracea L.). Its effect was compared to Zn by priming the extract. Vacuum-dried and ultrasound-assisted aqueous extract (V-AQ) demonstrated stability, high levels of Fe, Zn, Mn, Ca, and bioactive compounds. Foliar application of V-AQ extract enhanced spinach growth, relative water content, and mineral accumulation, while increasing aquaporin gene expression ( PIP2;1 ). Zn-primed extract did not induce into strong physiological effects, highlighting the importance of the extract matrix for full food functional activity. Over",
+   "outlet": "Applied Food Research",
+   "date": "2026",
+   "url": "https://doi.org/10.1016/j.afres.2026.102095",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Off-odor compounds responsible for quality loss of minimally processed baby spinach stored under MA of low O2 and high CO2 using GC–MS and olfactometry techniques",
+   "text": "",
+   "outlet": "Postharvest Biology and Technology",
+   "date": "2017",
+   "url": "https://doi.org/10.1016/j.postharvbio.2017.03.018",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Freshness and spoilage indicators of spinach for waste valorization: a review",
+   "text": "",
+   "outlet": "Bioresource Technology Reports",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/j.biteb.2025.102171",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Response of spinach plants to different doses of two commercial nanofertilizers",
+   "text": "",
+   "outlet": "Scientia Horticulturae",
+   "date": "2022",
+   "url": "https://doi.org/10.1016/j.scienta.2022.111143",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Determination of Tolerant Genotypes Against Flood Stress in Spinach",
+   "text": "Abiotic stress factors generate negative effects on agricultural production daily. With the effect of global warming, the floods that have increased recently not only affected human life negatively but also caused great losses in plant development. For this reason, developing tolerant plants against flooding stress is the most critical approach reducing yield and quality losses. The present study aimed to determine the genotypes that are tolerant of flooding stress by using the agro-morphological and physiological characteristics of the commercial varieties and S5-level spinach breeding materials. In the study, 13-day flood stress was applied to 48 hybrid cultivars and 23 spinach genotypes at the S5 stage during the seedling period. As a result, in addition to the adverse effects of flood stress on plant growth, it was determined that the tolerance was different between genotypes. In the",
+   "outlet": "Kahramanmaraş Sütçü İmam Üniversitesi Tarım ve Doğa Dergisi",
+   "date": "2023",
+   "url": "https://doi.org/10.18016/ksutarimdoga.vi.1082694",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Seasonal induced changes in spinach rhizosphere microbial community structure with varying salinity and drought",
+   "text": "",
+   "outlet": "The Science of The Total Environment",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.scitotenv.2016.11.151",
+   "countries": [
+    "TR",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Comparative performance analysis of ohmic thawing and conventional thawing of spinach puree",
+   "text": "Nowadays dietary habits of consumers have changed to more quick and easier but at the same time healthier meals. Therefore, ready‐to‐eat food production and home processing of such foods are gaining importance. Spinach is one of the main ingredients used in ready‐to‐eat baby foods, and it is produced in chopped, blanched, juice, and powder forms. Commonly ready‐to‐eat meals are sold frozen. Therefore, thawing process becomes an important processing step. Conventional thawing (CT) methods require a long process time and high‐energy consumption. In the present study, frozen blanched spinach puree samples were thawed by ohmic thawing (OT) (10 V/cm, 15 V/cm). The thawing at 4°C (refrigerator thawing) was selected as the control thawing method. The energetic and exergetic evaluations were compared. Accordingly, thawing times were shortened by about 70–80% with OT. The energy loss during the C",
+   "outlet": "Journal of Food Process Engineering",
+   "date": "2022",
+   "url": "https://doi.org/10.1111/jfpe.14015",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Estimation of the Impact of Climate Change on Spinach Cultivation Areas in Türkiye",
+   "text": "Climate change is one of the most important problems that needs to be dealt with in Türkiye and worldwide. One of the sectors that will be most affected by climate change is the agriculture sector. For this reason, it is very important to adapt to changing climatic conditions, take the necessary precautions, and ensure sustainability in the agricultural sector today. The land suitability for spinach (Spinacia oleracea L.) cultivation, a vegetable that is rich in nutrients, has never been investigated in Türkiye. Therefore, it is important to investigate the suitability of spinach cultivation areas in Türkiye in the case of possible climatic changes in future years. The most important original value of this research is that three separate climate change prediction models were used, as opposed to using only a single climate change prediction model, to determine the land suitability for spi",
+   "outlet": "Sustainability",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/su152115395",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Do exogenous melatonin and nitric oxide mitigate the adverse effects of flooding stress in spinach?",
+   "text": "",
+   "outlet": "Scientia Horticulturae",
+   "date": "2024",
+   "url": "https://doi.org/10.1016/j.scienta.2024.113081",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Disinfection of Clostridioides difficile on spinach with epigallocatechin-based antimicrobial solutions and sodium hypochlorite",
+   "text": "",
+   "outlet": "International Journal of Food Microbiology",
+   "date": "2023",
+   "url": "https://doi.org/10.1016/j.ijfoodmicro.2023.110301",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of Osmotic Stress (NaCl and PEG) on the Germination of Various Spinach Varieties",
+   "text": "Abiotic stress, which is caused by changing environmental conditions, poses a serious problem for agricultural production and food safety worldwide. This study aims to investigate the impact of salt and drought stress on the germination and early seedling stages of different spinach varieties. The research aims to determine the responses of these two stress factors during the seed germination stages by examining various levels of salinity (50 mM to 300 mM) and drought (-0,2 to -1,3MPa). The study examined parameters such as germination percentage, time, speed, and index. The research findings indicate that increased stress concentrations generally reduce parameters such as germination percentage, daily germination rate, germination speed, and germination energy, while prolonging the germination period. Among the varieties, Ulak demonstrated high performance in most parameters, while Catr",
+   "outlet": "Selcuk Journal of Agricultural and Food Sciences",
+   "date": "2026",
+   "url": "https://doi.org/10.15316/selcukjafsci.1888702",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Use of Mulches for Managing Field Bindweed and Purple Nutsedge, and Weed Control in Spinach",
+   "text": "Field bindweed (Convolvulus arvensis L.) and purple nutsedge (Cyperus rotundus L.) are among the most noxious weeds of the world that infest several field crops and cause huge yield losses. Spinach (Spinacia oleracea L.) is an important leafy vegetable that is heavily infested with weeds. Two studies were conducted to assess the organic and inorganic mulches for control of field bindweed and purple nutsedge, and weed control in spinach. In the first study, the efficacy of mulches was evaluated to control field bindweed and purple nutsedge during spring and summer seasons. Mulches tested were: thick and thin black plastic, craft paper, card-board, woodchip and wheat straw mulches.A second experiment was conducted for nonchemical weed control in spinach. Treatments included: two controls i.e., non-treated (no mulch; weedy-check) and weed-free, and three mulches, i.e., thin plastic, craft p",
+   "outlet": "International Journal of Agriculture and Biology",
+   "date": "2019",
+   "url": "https://doi.org/10.17957/ijab/15.1394",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Food-inspired peptides from spinach Rubisco endowed with antioxidant, antinociceptive and anti-inflammatory properties",
+   "text": "Rubiscolin-6 (amino acid sequence: YPLDLF) is a selective δ-opioid receptor peptide isolated from spinach Rubisco. Its synthetic analogue, peptide YPMDIV is the most potent described so far for its increased opioid activity, thus in this work it was considered as lead compound for the design of twelve new analogues e.g. LMAS1-12. Firstly all the novel compounds have been tested for their antinociceptive and anti-inflammatory capacity in vitro and in vivo in order to evaluate their ability to maintain or loss the original activity. Among them peptides LMAS5-8 gave the best results, thus their antioxidant properties have been investigated along with their enzymatic inhibitory ability. Peptide LMAS6 shows a strong antioxidant (154.25 mg TE/g CUPRAC) and inhibitor activity on tyrosinase (84.49 mg KAE/g), indicating a potential role in food industry as anti-browning agent, while peptides LMAS",
+   "outlet": "Food Chemistry: X",
+   "date": "2023",
+   "url": "https://doi.org/10.1016/j.fochx.2023.100640",
+   "countries": [
+    "HU",
+    "IT",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Time of day for harvest and delay before processing affect the quality of minimally processed baby spinach",
+   "text": "",
+   "outlet": "Postharvest Biology and Technology",
+   "date": "2015",
+   "url": "https://doi.org/10.1016/j.postharvbio.2015.07.002",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Comparison of spinach cultivation in floating hydroponic system and soil in glasshouse and open field conditions",
+   "text": "The objective of this study was to investigate the effect of glasshouse and outdoor conditions on the growth of spinach plants in floating hydroponic culture and soil. In the floating hydroponic culture, the plants were grown in a plastic tank (120x50x30 cm) and a volume of 80 L in a glasshouse and open field. Each seed was inserted at 13x5 cm in rock wool in styrofoam and then placed in the nutrient solution. There was no significant change in EC values measured in the glasshouse and outside, and the pH of the solutions in the outdoor environment was higher (except in late December) than those in the glasshouse. The earliest and late harvests were made in floating hydroponic culture in the glasshouse and outdoor cultivation at 64 and 97 days, respectively. The highest yield was 1.54 kg m-2 in open field cultivation, it was followed by 1.45 kg m-2 in the greenhouse and 1.32 kg m-2 in the",
+   "outlet": "Mediterranean Agricultural Sciences",
+   "date": "2022",
+   "url": "https://doi.org/10.29136/mediterranean.1061475",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Comparison of Ultraviolet A, B and C Treatments in Preserving the Quality and Nutritional Integrity of Fresh-Cut Spinach",
+   "text": "This study evaluates the effects of ultraviolet (UV) radiation (UVA, UVB, and UVC) on the postharvest quality and nutritional stability of fresh-cut spinach during cold storage. Spinach samples were exposed to UV treatments for 0, 5, or 10 min and stored at 4 ± 1 °C with 85 ± 5% relative humidity for up to 10 days. Weight loss, dry matter content, total soluble solids, electrical conductivity, pH, respiration rate, color parameters, ash content, and mineral composition were assessed. The results showed that UVB-treated spinach had the lowest weight loss (0.52%), compared to UVC-treated (0.75%) and control (0.82%) samples. The dry matter content was highest in UVB-treated samples (9.56%) and lowest in UVC-treated samples (8.62%). UVC exposure increased electrical conductivity (112 µS cm-1), indicating greater ion leakage. UVA and UVB treatments preserved the chlorophyll content (SPAD valu",
+   "outlet": "Foods",
+   "date": "2025",
+   "url": "https://doi.org/10.3390/foods14081374",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Functional relationships between aboveground and belowground spinach (Spinacia oleracea L., cv. Racoon) microbiomes impacted by salinity and drought",
+   "text": "",
+   "outlet": "The Science of The Total Environment",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.scitotenv.2020.137207",
+   "countries": [
+    "CN",
+    "TR",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Study of the microbiome for the use of agricultural compost adapted to the biological control of diseases in lettuce and spinach",
+   "text": "[ENG] This doctoral dissertation has been presented in the form of thesis by publication. In the Mediterranean area, both lettuce and spinach baby-leaf are economically important crops. This type of horticultural crop can be compromised by various plant pathogens such as Fusarium oxysporum, Alternaria spp., Stemphylium botryosum, Pythium ultimum or Pythium irregulare among others, which causes inadequate crop development, with consequent economic losses. The inadequate management of waste in general and the agricultural and agro-industrial waste generates environmental and economic problems. The recycling of these organic wastes into compost is a useful tool within a circular and sustainable economy, where composts can contribute to improve the quality of crops due to their agronomic characteristics and their added value as compost that is suppressive against different pathogens, which c",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2023",
+   "url": "https://doi.org/10.31428/10317/12638",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Sustainable production of baby leaf lettuce and spinach through the use of compost and its extracts",
+   "text": "[ENG] This doctoral dissertation has been presented in the form of thesis by publication. In recent years there has been an increase in organic waste from the agroindustrial, which generates a number of environmental and economic problems. These organic wastes together with other wastes or by-products, through composting, result in compost and compost extracts, which can be used as a source of nutrients for the plants improving the productivity of the crops. In addition to the biofertilizing properties, compost has properties that improve the quality of the crops, as well as suppressive characteristics against phytopathogens, thus allowing a more sustainable agriculture, since its use allows reducing the use of chemical fertilizers and pesticides. On the other hand, minimally processed vegetables are a group of foods for which there is currently great consumer interest, resulting in a hi",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2020",
+   "url": "https://doi.org/10.31428/10317/9221",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Degree of seedbed compaction and response of spinach (Spinacia oleracea L.) under different traffic treatments",
+   "text": "Soil compaction has negative impacts on plant productivity. Degradation of soil structure as a result of soil compaction can inhibit the development of plant roots and make it difficult for plants to take up water and nutrients. This can negatively affect plant growth and productivity. Compaction restricts plant root growth by increasing mechanical resistance, reducing oxygen uptake, and thus reducing crop yields as it inhibits plant development. In this study, the effects of soil compaction due to machinery traffic on the physical structure of soil, morphological characteristics and yield of spinach were investigated in Tokat, where vegetable farming is intensively practised. In the study, four different tractor traffic treatments [C – zero tractor traffic (control), T1 – 1 tractor traffic, T3 – 3 tractor traffic, T5 – 5 tractor traffic] were used. As traffic increased, the penetration ",
+   "outlet": "Horticultural Science",
+   "date": "2025",
+   "url": "https://doi.org/10.17221/143/2024-hortsci",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Foliar Applications of Humic Substances Together with Fe/Nano Fe to Increase the Iron Content and Growth Parameters of Spinach (Spinacia oleracea L.)",
+   "text": "Iron deficiency, which severely decreases the plant yield and quality, is one of the major problems of calcareous soils. Foliar applications of humic substances and/or Fe fertilizers are environmentally friendly methods to cope with Fe deficiency. The aim of this study was to investigate the combined effect of Fe/nano Fe and humic/fulvic acid-based biostimulant foliar applications on the Fe content and plant growth parameters of spinach. Treatment solutions were prepared either by mixing a common Fe fertilizer, FeSO4·7H2O, with different commercial biostimulants (Fulvic-based: Fulvagra®, Fulvagra®WSG; Humic-based: HS300®, Humin Fe® and Liqhumus®, Grevenbroich, Germany) or by mixing nano ferrihydrite with different ratios of fulvic substance (FA-50, FA-75, and FA-100) and humic acid (Nano Iron). Growth parameters (plant fresh and dry weights, plant dry matter, root fresh and dry weights, ",
+   "outlet": "Agronomy",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/agronomy12092044",
+   "countries": [
+    "RU",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "It’s Not Too Late—5 Fast-Growing Crops You Can Still Plant Even in August",
+   "text": "",
+   "outlet": "The Spruce",
+   "date": "2026-08-03",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hSmR1WEpSMFljTUtfNk8wbkNiNG8yVEZpUXZTZWRyWUVHcnpOTlBGVzRQV0VWRXNvNTNrSHVMNlJUTHJEQVNlaVVsWTdBaDNKaFdaTmU0Zi1tN2x4OHJ4b0RRZzFmd2IwMWNybHdwRXlwOEJ0X3l4Vkt0RnA?oc=5",
+   "via": "Google News",
+   "id": "S88"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "How to Grow Spinach at Home for a Fast, Fresh Harvest",
+   "text": "",
+   "outlet": "Martha Stewart",
+   "date": "2026-04-29",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52VnRWYXpRaXdaZ2d5TkpMZHFLT1lZZmpjVzdNeDNYbHFqTENvcEF4eGpaWjVyMVBGbVltNnhUUjlxUkI0NDFtWFlPQXd2aTMzSVN6SmdZRUcwODVlVFMzYzZ4Y2ZabE9URHc?oc=5",
+   "via": "Google News",
+   "id": "S89"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Pilot Plot Trial: TEP UNDIP and Senggi Farmers Harvest Water Spinach and Red Amaranth",
+   "text": "",
+   "outlet": "Universitas Diponegoro",
+   "date": "2026-11-02",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUUplb0dFZ3dHQ1M2Q2hDaVRRWTktSXowRkgtWm5WOHFzZHVuUHZjWjF4VmkxdF9mcTNvbnVhdTF3Ui1kcURPTmV3Wk40MTFETm1pTmp6YXRhVGlmSVRpMW10T1gzR01kRkt2cW53a0hiZVV6cE94OXZPeU1WVkZkcEFPM2Jlb1lxZWRhc2taVFlRV0ppYnp6U3RUbmxjTkV2VDEtMTA0MVhNSGR4aXZESG4xMUFDVlFLMF9PWlhiM1dxQWpuY2pWNll4Q1U?oc=5",
+   "via": "Google News",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "quality_safety",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher",
+    "media",
+    "government"
+   ],
+   "sources": [
+    "S9",
+    "S13",
+    "S55"
+   ],
+   "tr": {
+    "title": "Hasada zehirli yabancı otların karışması ve atropin zehirlenmesi riski",
+    "statement": "Ispanak tarlalarında bulunan zehirli yabancı otların (özellikle Datura stramonium / şeytan elması ve güzelavrat otu) yaprak benzerliği nedeniyle hasat sırasında ürüne karışması, tüketicilerde atropin kaynaklı zehirlenmelere, nöbet ve koma gibi ağır klinik tablolara yol açmaktadır.",
+    "existing": "Tüketicilere köksüz yaprak satın almama uyarısı yapılması ve bakanlık düzeyinde uyarı bültenleri yayımlanması.",
+    "shortcoming": "Görsel yaprak benzerliği ve demetleme süreçleri nedeniyle tarlada veya ayıklamada zehirli yabancı otların gözden kaçabilmesi; tüketici farkındalığına dayalı önlemlerin yetersiz kalması.",
+    "doubt": "",
+    "impact": "Kamuoyuna ve bakanlık uyarılarına yansıyan ciddi gıda zehirlenmesi ve hastaneye yatış vakaları."
+   },
+   "en": {
+    "title": "Contamination of spinach harvest with poisonous weeds and atropine poisoning risk",
+    "statement": "Poisonous weeds found in spinach fields (specifically Datura stramonium / thorn apple and deadly nightshade) mix into the harvested crop due to leaf similarity, leading to atropine poisoning, seizures, and coma among consumers.",
+    "existing": "Issuing public advisories from the ministry and advising consumers to avoid rootless spinach leaves.",
+    "shortcoming": "Toxic weeds can be easily overlooked in the field or during sorting due to visual leaf resemblance; consumer-dependent checks are insufficient.",
+    "doubt": "",
+    "impact": "Documented food poisoning and hospitalization cases reported in media and official ministry warnings."
+   },
+   "strength": "strong",
+   "id": "c15-P1"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": true,
+   "region": [
+    "ES",
+    "EU"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S58",
+    "S64",
+    "S68",
+    "S80",
+    "S82"
+   ],
+   "tr": {
+    "title": "Taze kesilmiş (IV. gama) ıspanakta hızlı bozulma, ağırlık kaybı ve koku kusurları",
+    "statement": "Taze kesilmiş ve yıkanmış bebek ıspanak yaprakları hasat sonrasında son derece çabuk bozulmakta; düşük O2 ve yüksek CO2 içeren modifiye atmosfer depolamasında koku kusurları (off-odor) oluşmakta, iyon sızıntısı ve ağırlık kaybı raf ömrünü kısıtlamaktadır.",
+    "existing": "Endüstriyel ön soğutma sistemleri, modifiye atmosfer paketleme (MAP) ve UV radyasyon uygulamaları.",
+    "shortcoming": "MAP koşullarında fermentatif koku bileşikleri açığa çıkabilmekte; UVC uygulaması dokuda iyon sızıntısını 112 µS cm-1 değerine yükselterek membran zararına yol açmaktadır.",
+    "doubt": "",
+    "impact": "Soğuk muhafaza süresince yapraklarda solma, renk kaybı ve tüketici kabulünü düşüren koku oluşumu gözlenmektedir."
+   },
+   "en": {
+    "title": "Rapid senescence, weight loss, and off-odor formation in fresh-cut baby spinach",
+    "statement": "Fresh-cut baby spinach leaves deteriorate rapidly after harvest; modified atmosphere packaging with low O2 and high CO2 induces offensive off-odor volatile compounds, while moisture loss and ion leakage restrict shelf life.",
+    "existing": "Industrial precooling systems, modified atmosphere packaging (MAP), and UV radiation treatments.",
+    "shortcoming": "Improper MAP atmospheres produce fermentative off-odors, while UVC exposure elevates electrical conductivity to 112 µS cm-1, signaling cell membrane leakage.",
+    "doubt": "",
+    "impact": "Cold storage triggers rapid wilting, discoloration, and aroma degradation, shortening retail viability."
+   },
+   "strength": "medium",
+   "id": "c15-P2"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S8",
+    "S14",
+    "S20"
+   ],
+   "tr": {
+    "title": "Tarladan pazara aşırı fiyat makası ve pazar bulamama sorunu",
+    "statement": "Menemen ve Söke gibi üretim merkezlerinde ıspanak tarlada 6 TL'ye alıcı bulurken pazarda 40 TL'ye satılmakta; aradaki yüksek kâr makası ve alıcı yetersizliği nedeniyle Kadirli'de üreticiler ürününü satamayıp tarlasını halka bedelsiz açmak zorunda kalmaktadır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Tarlada kilogramı 6 TL olan ürün semt pazarlarında 40 TL'ye satılmakta; satılamayan tarlalar bozulmaya terk edilmektedir."
+   },
+   "en": {
+    "title": "Severe farm-to-retail price gap and marketing failure",
+    "statement": "Spinach sells for 6 TL at the farm gate in Menemen and Söke while reaching 40 TL in retail markets; severe price disparities and lack of buyers force some farmers (e.g., in Kadirli) to abandon sales and open fields to the public for free.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Farm-gate price of 6 TL/kg contrasts with 40 TL/kg market retail price; unsold crops remain unharvested in fields."
+   },
+   "strength": "medium",
+   "id": "c15-P3"
+  },
+  {
+   "category": "labour",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S1",
+    "S17",
+    "S42"
+   ],
+   "tr": {
+    "title": "Ispanağın dondurucu akarsularda elle yıkanması ve ağır işçilik koşulları",
+    "statement": "Kadirli ve Çukurova bölgesinde hasat edilen ıspanakların kök ve yapraklarındaki çamurdan arındırılması amacıyla çay ve akarsu kenarlarına taşınarak buz gibi suda saatlerce elle yıkanması, tarım işçileri için yıpratıcı ve dondurucu çalışma şartları oluşturmaktadır.",
+    "existing": "Ispanakları çuvallarla akarsu kenarına taşıyıp soğuk suda elle yıkama ve çalkalama.",
+    "shortcoming": "Mekanize yıkama altyapısının tarlada bulunmaması işçileri kış koşullarında doğrudan dondurucu akarsu suyuna maruz bırakmaktadır.",
+    "doubt": "",
+    "impact": "Hasat edilen tonlarca ıspanağın iç piyasaya sunumu öncesinde dondurucu kış şartlarında saatlerce elle yıkanması gerekmektedir."
+   },
+   "en": {
+    "title": "Manual post-harvest washing in freezing river water and grueling labor conditions",
+    "statement": "In the Kadirli and Çukurova regions, harvested spinach must be hauled to rivers and streams to be manually washed and rinsed in freezing water for hours to remove mud and soil, creating arduous and hazardous working conditions for laborers.",
+    "existing": "Transporting crated/bagged spinach to stream beds for manual rinsing in cold water.",
+    "shortcoming": "Lack of field-level mobile mechanized washing units exposes workers directly to sub-zero stream conditions during winter.",
+    "doubt": "",
+    "impact": "Tons of harvested spinach require manual rinsing in icy rivers before shipment to internal markets."
+   },
+   "strength": "medium",
+   "id": "c15-P4"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "ES",
+    "EU",
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S46",
+    "S84",
+    "S85"
+   ],
+   "tr": {
+    "title": "Taze yaprak ıspanak üretiminde fungal yaprak ve kök patojenleri baskısı",
+    "statement": "Akdeniz kuşağında bebek yaprak (baby-leaf) ıspanak üretiminde Fusarium oxysporum, Alternaria spp., Stemphylium botryosum, Pythium ultimum ve Pythium irregulare gibi fungal patojenler yaprak bozulmalarına ve kök çürüklüklerine yol açarak ciddi ürün kayıplarına neden olmaktadır.",
+    "existing": "Kimyasal fungisitler, organik atıklardan üretilmiş kompostlar ve kompost ekstraktları.",
+    "shortcoming": "Pestisit kalıntı sınırlamaları kimyasal kullanımını kısıtlamakta; biyolojik baskılayıcı kompostların etkisi ise ortama ve mikrobiyom dengesine göre değişkenlik göstermektedir.",
+    "doubt": "",
+    "impact": "Ekonomik öneme sahip bebek yaprak ıspanak tarlalarında verim ve pazar kalitesi kaybı yaşanmaktadır."
+   },
+   "en": {
+    "title": "Fungal leaf and root pathogen pressure in baby-leaf spinach cultivation",
+    "statement": "In the Mediterranean region, baby-leaf spinach crops are severely impacted by fungal pathogens such as Fusarium oxysporum, Alternaria spp., Stemphylium botryosum, Pythium ultimum, and Pythium irregulare, causing stunted growth, leaf blemishes, and economic losses.",
+    "existing": "Chemical fungicides, suppressive compost applications, and compost extracts.",
+    "shortcoming": "Pesticide residue restrictions limit chemical sprays, while biological disease suppression through compost varies depending on specific microbiome conditions.",
+    "doubt": "",
+    "impact": "Commercial baby-leaf spinach crops suffer yield drops and unmarketable leaf defects."
+   },
+   "strength": "medium",
+   "id": "c15-P5"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "TR",
+    "global"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S71",
+    "S75"
+   ],
+   "tr": {
+    "title": "Aşırı yağış ve taşkınlara bağlı göllenme stresinin ıspanak gelişimini baskılaması",
+    "statement": "İklim değişikliğiyle sıklığı artan ani taşkınlar ve su baskınları sonucu ıspanak tarlalarında oluşan göllenme (flooding stress), fide döneminde bitki köklerinin oksijensiz kalmasına yol açarak morfolojik ve fizyolojik gelişimi ağır biçimde sekteye uğratmaktadır.",
+    "existing": "Tolerant genotip seçimi, ekzojen melatonin ve nitrik oksit uygulamaları.",
+    "shortcoming": "Mevcut ticari çeşitlerin birçoğu su baskınına karşı yetersiz tolerans göstermekte ve açık tarlada uzun süreli su altında kalmaya dayanamamaktadır.",
+    "doubt": "",
+    "impact": "13 günlük göllenme stresine tabi tutulan 48 hibrit çeşit ve 23 ıspanak genotipinde bitki gelişim parametrelerinin ciddi gerileme gösterdiği belirlenmiştir."
+   },
+   "en": {
+    "title": "Flooding stress from extreme weather suppressing spinach growth",
+    "statement": "Floods and soil waterlogging exacerbated by climate change induce root hypoxia in spinach seedlings, severely arresting agro-morphological and physiological plant development.",
+    "existing": "Screening for tolerant genotypes, exogenous melatonin and nitric oxide applications.",
+    "shortcoming": "Most commercial cultivars lack sufficient tolerance to prolonged soil saturation during open-field flood events.",
+    "doubt": "",
+    "impact": "A 13-day flood stress trial on 48 hybrid cultivars and 23 spinach genotypes confirmed severe reductions in plant vegetative growth."
+   },
+   "strength": "medium",
+   "id": "c15-P6"
+  },
+  {
+   "category": "soil",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S86"
+   ],
+   "tr": {
+    "title": "Tohum yatağında traktör trafiği kaynaklı toprak sıkışması ve verim kaybı",
+    "statement": "Sebze tarımının yoğun olduğu Tokat gibi bölgelerde, tohum yatağı hazırlığı ve bakım süreçlerindeki traktör trafiği penetrasyon direncini artırmakta; kök gelişimini kısıtlayarak oksijen ve besin alımını engellemekte ve ıspanak verimini düşürmektedir.",
+    "existing": "Geleneksel traktör trafiği uygulamaları.",
+    "shortcoming": "Farklı traktör geçiş sıklıklarının (T1, T3, T5) tohum yatağında oluşturduğu mekanik direnç bitkinin kök uzamasını ve gelişimini baskılamaktadır.",
+    "doubt": "",
+    "impact": "Toprak sıkışmasının artan trafikle birlikte mekanik direnci artırdığı ve morfolojik gelişim ile verimi gerilettiği saptanmıştır."
+   },
+   "en": {
+    "title": "Seedbed soil compaction from tractor traffic inhibiting root growth and yield",
+    "statement": "In intensive vegetable production regions such as Tokat, repetitive tractor traffic during seedbed operations increases penetration resistance, restricting root expansion, oxygen uptake, nutrient absorption, and ultimately reducing spinach yield.",
+    "existing": "Standard tractor traffic regimes.",
+    "shortcoming": "Varying traffic frequencies (T1, T3, T5) degrade soil physical structure and create severe mechanical impedance against root growth.",
+    "doubt": "",
+    "impact": "Increased tractor compaction measurably elevates soil penetration resistance and stunts vegetative growth."
+   },
+   "strength": "weak",
+   "id": "c15-P7"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "Kaynaklarda İspanya'daki hasat mekanizasyonu zorluklarına, tarlada zehirli yabancı otları optik olarak ayrıştıran hasat makinelerine ve güncel detaylı dekar başı üretim maliyet verilerine ulaşılamamıştır.",
+  "en": "The sources do not provide detailed field data on harvest mechanization challenges in Spain, field-level optical sorting machinery for poisonous weeds, or itemized production cost breakdowns per hectare."
+ },
+ "counts": {
+  "news": 48,
+  "paper": 42
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

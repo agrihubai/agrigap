@@ -1,0 +1,1146 @@
+{
+ "crop": "c13",
+ "tr": "Sarımsak",
+ "en": "Garlic",
+ "date": "2026-12-25",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Üretim fazla olunca pazarda sarımsak fiyatları geriledi",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-10-19",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNlduQUtOTEtTd2FxZnhyY2wwVVZlc2VldWhaRWFZcDR3b09sYUVCSHgtbDZCMlpYOVZ0a2FPQzRfTmgxbTAxVldUQkVad3JpdUJXRkczU2Y5R0tlMms5N2VxZGpsNVJ1eDlldEhPWXBVOFRmaUQ3UjVWR1RNZ2hQVTV2UEhuRDVmNGJjSGlYM1FwQnVtNVlR?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ankara’da ilk kez sarımsak hasat ediliyor! Deneme ekiminde 350 ton rekolte bekleniyor",
+   "text": "",
+   "outlet": "KARAR",
+   "date": "2026-06-30",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRWlxeDRYck40SGw0VDlXM2RTQVNpSjVaYkxYSjlfa3Z6QkE2V09XRV8zcFZOb3BoemhtcDlBekpQUGVzeGdTOHBXRmsyNUgzcVVoUjJ6WGdVS0dYY0d3YjVqeEFnZFVNaXNpQl94T19HaklpRE15ajQ5dmw2WERUUWQwRVpoakxueUpXU1MtdHdER2JQRWR0MlQwSU14X2RTY1ExTDFuV2dvc3lpVjU0?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "10 bin kişi tarlalara akın etti! Kasa kasa hasat edilen ürün tarlada 60, markette 200 TL",
+   "text": "",
+   "outlet": "Sözcü Gazetesi",
+   "date": "2026-06-11",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMS10REV2eW54QUNIVjNsZGhqSGxMMG92eXM3YkhvcDRsMmV2MkZ5cnRRU3FVQjROcnhadFNFV1cyUTNsR0tjWGtJdG5XcGVCQmFCdFZZNUM3bGQ2TTlXazM5d3RaSjkwM1ZPbWt3Z1htdUc0OE11N2VzblBPdVhPblJ1UklLbXJ6MUJPMFN3eUlOZUFRRkRBb1VZdE9pdF9jTzRjSE5CdGMySU1TNzRRU05mdmE5SlhIUWI4?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Suruç Ovası'nda 20 milyon liralık hasat mesaisi!",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-06-15",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUzhjaUFuWlh4bDh0RkV6dmhuajN1WTRRaUlJU3NJcjB5d0d2VjROWHlXZEMwZURySU9fVXVpR1Bzc0FtcF92aU5tbFZKQVdWaFFLTXdMdXJ0RW5TcnVaNW9LZVhQMm1HQmQ1NU54THBCYzFua3NTaHRJdzMwYkNEbVRuZkRoc0tXSjB5RVpYQVc5OE5HcWc?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Eski ve anormal derecede hareketsiz bir volkanın eteğinde \"beyaz altın\".",
+   "text": "",
+   "outlet": "Vietnam.vn",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY29RYTdubVcwMlU0NWNSbWRrZG1rRDJBNFNrNjVQYXh4TjdOcTRjbEkycC1rUS1ySHZwZmhSRGpyd2gzR0FxQks0OGwyV3ZaMGtvUXRwVnJBMHk1OGxET3FsRXdLS3lyTlVlQnZLLWprdmdvSE5DckluOHJfeXBQWTdaeE9Rdw?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Birecik’te sarımsak üreticilerinin isyanı: Emeğimiz aracıya gidiyor",
+   "text": "",
+   "outlet": "BirGün Gazetesi",
+   "date": "2026-05-20",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFhpT0lFbDkxQ3BsSW0wNzNDa1lRbXNJVnhxQzJTOUwwVF9CRUswNnhHY05aVFQ2Y0hhaHZkWmt3YmtnNUxWdUNHRTFlbWl1X09lT0psMDd5YkRnUHVYY3JmMXRYQWdqWUw5Rm4yQy1qVlNIT0JCeUQzcERJdWdMQVpvZ2p4MU5rNDJzLXNSeF9wV21hTXBJTHJoSEhxaGVqTVVn?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Taşköprü sarımsağına rakip: Uzun raf ömrüyle Üyük sarımsağı tescil yolunda",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-07-30",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT3BWUHlYT19IRXdreGhtNS1GSmhZMXJlRzZPOE9SeERiTGlYcGpHLUVZUFVaWnBBcmFaamxJTnFObU1xcXhxSm9ROV9lTUNWbDNpU1h3VTBqQXZUd3JEZF9Gc3REdWlSaDJzTk9uQ1oyaTNrN3ZVYW4wZmJvdDBVX3JKRk96eXBhZFZYV3pkUTRIaF9ySVZXU3hZWU9keW1jUTVnb3N3QzZ4X09xSk5aYUhVT29vaTB2?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sarımsak dikmenin tam zamanı! Uzmanlar doğru ekim için bu ayrıntılara dikkat çekiyor",
+   "text": "",
+   "outlet": "Milliyet",
+   "date": "2026-10-07",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaTFTWngwNDQ0M1g0Um9kclZuZXBCS1M2NXZobDVpVEhIN3Y4RlVsOGx6aEQ2c1h3cDVxWDFwUlBScFNsMlM2VG56SzRnTWlrSURxV0czVjNFOWszN3c2M0hKVjdGY0E4QklQUVk0cVJkakdNUWY4WDd5ZDFpcXFNUmJpZ1YzZ0Y3WU93TmU1QzRZQTNxTkxLLWhjNWFLc3RlRF9jcU1MX3Frc1lsWDFuVldjenMzN1oyaDcwZDRjSVJYaDlTTDVjbzkydHZlaWth?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kahramanmaraş'ta Sarımsak Fiyatı Ne Kadar? Hasat Sonrası Kilogramı 69 TL Oldu",
+   "text": "",
+   "outlet": "Yeşil Afşin Gazetesi",
+   "date": "2026-07-16",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYVhCVVBKRFBvaklQdUFud1l5VVREZ09vS1Zjc2sxQXczM25QTVNzbnRwSVp0OGlqSkZCYVdINzBGNXFuQnVvTEJZQmstOUxwdmR3LUxOMG80OVYyZkxHYVVZVDNMbmtPbDJiSzUzTGpsVkpwRDFIY0hLYVAyYl8yQ0Mxa0t3OXEyWDJpTzg0Qkp6dkNELVJ0ZVVOSW4wSzVydUkzZw?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kahramanmaraş'ta hasat sonrası sarımsak fiyatı ne kadar oldu?",
+   "text": "",
+   "outlet": "Kahramanmaraş Manşet Gazetesi",
+   "date": "2026-07-16",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMW5ZZURxLUNXdjV6aHBkVXRBWTRwX2J5TUdpUDhham11bHItQmhHdHRBazdiODZZWmQ2SXExZmRGaEFNbklpZzM5UV9WcTBCT3lWT25xdW54ckx2U2hEakIzc0RJd1lrbC1NN1JGVnRHUFJLeE1uTTVpNlQ4dG5sZnBiaWdMRC1pTXdBd0VUNEo?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çorum'un bu köyünden Avrupa'ya sarımsak ihraç edilecek",
+   "text": "",
+   "outlet": "Çorum Hakimiyet",
+   "date": "2026-11-04",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYTgyc19YbmduUmF6dGtDWV9sc1lBaTlBd0dSV0NLaVVMb3hDTUNrR0ZWaXRNZFZLQTRselNNdU9tYW5WWnNXR1JFU3pWdkswaFViUkxob2tCTElyZ2p3elhFd0dfNWhFLWpIelFpVTZKMV9nc21JWHZHeXE0eVdZenQzV3NOTlN6R1Zj?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Beyaz altında hasat başladı! Tanesi 120 liradan satılıyor",
+   "text": "",
+   "outlet": "Haber 7",
+   "date": "2026-07-08",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1VNNXNuWTc2bXh2bGYyZE5CUk1FanlCb2NZd256UXlPWXQwVFVRbDVqNmltMkYxR2I1ZWlscnllUGJ2Z0lXQjVjMEpMdDNUbW9aQW93UGd3YmxwTEp0S2Y1RElkSm4yeFo1S2FGUlJ5MnhJeUplTFVVTm9Ua2tvd1dlTEZVbWE5YlFlTHVlNmw3RDByYWc5TjlnOGxEX2JUeTVTRWhxS3LSAasBQVVfeXFMTVR6TlVYOHVCZVhqTnVNUmZNb1JDenpKRzJWMEd1ZTU3THh1RVFfOE14UVJSNjZqY21NZk1Ib1RFRW0taGhSbXRQS2FUTEVSYU5GLTNfZGl6ZklKUlJJOXp4dzQ3dV9kRHpfdVZxZWhGZTItTHdVWWVjUnZ5U1NfdTJ3a19IUlhSRWUxZmN4d0VIOFhSbkJqeXU4cURKLTg1dUI5UXRrMDJpTTNB?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Taşköprü'ye rakip çıktı, hasat başlamadan kapışıldı",
+   "text": "",
+   "outlet": "Bursa Saati Gazetesi",
+   "date": "2026-07-30",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY21kTmJsenQ0R0owaEVFQlVad1dMdEx5UUdWS2p6cGszdVYyTjU3XzVNU1JQYWZycnk2akRrdUVsblBpSGFPMXEyTTFucDdtVzVBc2N2dk0yQXJMSWZGNWJpWXdMX2RfRTIyUjZLcmxyUE8wMlBfMHljZUhMYjN3c05mb0N0UQ?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kayseri'ye gelen sarımsaklarla ilgili dikkat çeken gelişme",
+   "text": "",
+   "outlet": "Kayseri Olay Haber",
+   "date": "2026-06-15",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmRJc3ppZHg5VmZPU1puQUpxRmlPOHZUTjdpTVMtVjlRLUxYSG9MY3JXUTEwbFh5cEt0NnBYWFFhenpSQVBPb3FrSkVmV3g5UFNHSU1Gb2Q2bjY2OG4yM1M0dmRIWEJpRGxPXzhWNkhVVjc4TG9VclU3bDczR3VTd3RnV25lc2x6aDV5SEwwRkhROGlucGZpVVdn?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aksaray'da sarımsak üretimi: Nerede üretiliyor, hangi ülkelere gönderiliyor, hasat nasıl? | Türkiye Ekonomisi Haberleri",
+   "text": "",
+   "outlet": "Yeni Şafak",
+   "date": "2026-06-23",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTkJoeVJzSGJPa1JxaTJMa1R2SzJhUHI2ZFhFQThPWjBJMkpFN0JCaFE4SzYzYUxHSmQ0RkkzTl8wTnRfbWhybDVDTkhmMmlXOFdOOUF2amkwTkJrUFRjLWgzVmsxVHRpaS1qMDByX0tWWWdpUi1ReXRLRFhGSXpqWW9TcXJ4dEVRNFp4bUhBanRianFwUVFyLVNDQk1JcVFBVDNhOVVYakdYRjZVbTdEdnFrQkNUc0ZKejZrbjl6TmhBa0h1MXd4Wnp3Ul8wZw?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Araban'da hasat için geri sayım başladı: 'Türkiye’ye yetecek kadar var!'",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-04-05",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ05Wa1ktVVlJSkdrUHdNWTFWRUFXR2RVTjg5dW05cEFhZk11N29jT3JkSkpsZlYydWxKSWNmOVVGdG00ZWMtRUtBOHJiaXV4ajhDMVVpWGxTbEV6YkVYMFRQRnUyLXZTdWxNcDBMNHRyOXlncHJqUzdKV2lTYTJiZEN3MnF0M3lZaTY5RWJ6M21sYjI1LWhZcjl1V01lYTRoLVhVTEwzZHlHaVc2YVFoNFRR?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tescilli Taşköprü sarımsağının hasadı başladı",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-07-08",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMUZ4aXk1T2dsNVg4QWxsd1E0TTE5UDdTajZLLUJxQjcwYUFTZ09qNGdfOGdLWHhsQ0dPN3pQX0V5VkwtLXhWM1lEMTJGRFBQN3l4QzlvQXhPNTFISm52OXBPd1VGWVotUkxubVBzaUk1VlU4eWVtcjlBWnF5VHRBVDBVWFFwWnFTeEZPSzNxLVBCYkE?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Atadan kalma tohumla ürettiler: Taşköprü'ye rakip çıktı, hasat başlamadan kapışıldı",
+   "text": "",
+   "outlet": "Halk TV",
+   "date": "2026-07-30",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeHFiY1JORkN4THB5bV9HSzhkM2lnaUFsV3Q4SGZObmNJQy1Sa1hJSnhDLVdXMUM5UkhyR3JKZ2Rua0NScERZb0g2WklUQ1gyanVSYWhsbjBpQkk2bEprbnlEQ1BReWhlQWhvWU01TWJjZ2lFN19yeVRuN1NSMHNObzRWNHh5UGMyOFRPUURtbUpGVk5TWGFhN09oSlRhQ3kyTnlrekEtV1prSlpQUFBFdFg3Y3NiampVd2xN?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Cumhurbaşkanı Prabowo: Endonezya 2-3 yıl içinde sarımsak ve şeker ithalatını durduracak",
+   "text": "",
+   "outlet": "IDNFinancials",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTDFkTWRXV0F1cXRQQzZxdVVSLUt6ZGxmM1hHMUliTkJEVTBOWDZpOUVNRWtPZzhILXZMS3BOYlNxWWFBTXVjb1ZZQTVYMTFDcXdWRGVIX0g3eFlwbktIRmQ2OS1GUWdxZ1lRTC04TUMxbmMzUmFoY0R5VWRDSzRVWXo2Q0Rhb0dYOEFVN0x1Ymd4ZjNFTHVjUHdQMGlSMDl0MmRNU2xsM0tTVV8tSThrTDVzNXdjZEhVMWlqRWVHV1UzaEE0UFZmYW80cWJRTG92TENMV3JHbzBWTVFweWNIV3FHaHF6dUhOam5xNnhRblZrOFkzSWIwRnh5MV9oRnc?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "TikTok'ta Fenomen Haline Gelen Karışımda Ölümcül Hastalık Tehlikesi: Ballı Sarımsak Botulizme Yol Açabilir",
+   "text": "",
+   "outlet": "Onedio",
+   "date": "2026-09-29",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZHVDcmF1cW92bXpVQ2VWQk56WmpTM3hnQXRKZWdVcEZ4V3JXTDdYZGQ3bFpGODJ3azdCa2hpN0pITzJQVXM1V1MxSWFuVWdab3Yxa3lDbk9pX2h2Y0c2ODVzMFg5dnBRYzdaTWhhOWV6MUhiX0d0dDBHSjZPUk9GNGppV1JlYnlSXzVSWm5KSGpyUU9SRWx2TDhQUm1zXy1SSGJ3QUxpUjRLRjdtVmxTT01rQ3FJd2hTSEl5bUhSeXMwQklXRUQ3cVh5bmtZTkJoTzJsag?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Balıkesir’de Sarımsak Hasadı Başladı: Cinge’de Üreticilerin Yoğun Mesaisi Sürüyor",
+   "text": "",
+   "outlet": "Haber S Balıkesir",
+   "date": "2026-06-02",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVkhYTUVVQjRoYmpEVk9iSHhIa2hiNG9oMUk2OXkwN3hJM2hhZG5EWUpuNlpwWkR1ajVORGk3Z0NwVEE0cVdLTnpxbkgyYUZpc2FPRDg5Rk5nVF9JaTVadUtBSGZtRHV1V1RfMzBGbk1ibXpadU1tbU1mek5BckNadWhCWVE3X3h3UVdUTWhVaVFJaTVROGpxRldxQVdyeGVEYWdlODAtcGUzUXdwSUd4bkk1QURLMklpMUE?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yeşeren ve filizlenen patates, soğan ve sarımsak yenir mi?",
+   "text": "",
+   "outlet": "BBC",
+   "date": "2025-05-29",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xYTZmZG95M3gxOVJHSGVTWmdoWkxRRkZJZUdPbENnd2ZEQWM1QVpueS1KMGNRczNwVXd5b2dGb1YwMzlrTlhHMU8xcFJFM0lJMzFsTU93QjJtVXBx0gFiQVVfeXFMTm50M01WTUowM19SY2tYQkdMRDNpSGFlTmtxSXZLR3dnQWZTaU9EdkhnM3c3c3MtR190eXR5NFBsVllsZENXZWJqeGFfNF9rSWRXRUZYcWpQMDJsaEJJVGtXcGc?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "AB tescilli \"Araban sarımsağı\"nda hasat vakti",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2024-05-02",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSVdBX1NWeE9aYWVia1RSdGJiRU9hV0tjbU9hSkI2RXhOWEhFS2hEVW11d0xjM1V5Y0NsSDk3Xzh6dlAxdk5KVDdIYzdsUm5fZlVoaVpuajcxZ01NWE16YmZ3R3FyaUptY0pJaTBfWkJUeWFQM1l3eTduNEE3Qm9wZFY4NlpQNmROOGk2dg?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "AB tescilli Taşköprü sarımsağında hasat süreci tamamlandı",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2024-08-24",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNS15R21PZXdOa3RNenBvS09wYmZCQVZ5cVAyaWZpekJ6Tk8xb2hxenhqMG5oSlhqdjE0cERkMVhZcEpsbnkzQVY4blEtNlIxVVByV0JmNW9XTlZRY1VVcUFMbEtpRXFtWWpNa2dJdG1hc01US2EzUlhYbVFTZjQxSzFKVF9pVHBxdXY0TnZXX0QzU09GckRPZlozLTgzZw?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Rusya, Almanya ve İspanya'nın antibiyotiği: Hasat başladı",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2025-06-14",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNEtyclhmQVNUeUl1cmlBVXpyWmt0QnhxY0s5V0I1WXBlTmJyVGI0LU9MM1Fvbm9rS3F5eUVQLTgwbUF6M2U4eVVBY0tXb3NDT3dTaFBIUl9OR2gxb0R4WVc1TmZCbC1fTDRiTHN4cFhYZ0U4d3FnVkI3b1FIeWpnMk1oZFAyZjZuVllkclp1MEt2bkx3X29mR3hKaU5WX1BDQ3BicWlBcjlRRk9XbGlWUHNmNGgyd9IBuwFBVV95cUxQMWZJblNKVGZYbm14U1hxVURMc28zd3JyZko1MmtzR1dUYm1NRHJOMzQ3VWsxNWRzeUx5bWZ0MU5NY2ZycUV1bXVkY1QzeVRPbE4zYXpXV3NFRDR2bGVvY3ZENXVPNVZqWnFSM3hGaDJlZ0RDeUpyS3ZyV3RqOVRQSWhNVW9Cd3pvNElBTlF2ME83NlIwdHdCRkotWVktWTJ6Sm5ocjRQTVhkLThVbF9rMUZ5UW5hNko1bmp3?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Gaziantep'te 10 bin tarım işçisiyle sarımsak hasadı başladı",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2025-05-26",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWGNLX0Zxb2I0UENDMTFSaDEzalJDQlQ1U04tUzNXajNEZGpLNFlScWRldjdKaFY3LWF2OGlFT2ZndHJMY1NRT3N1ZmpDNlU2akM4bzNReGFzdDlCb0FUTl9zcVdKRFMwWENNSmFCQzlaLWRWYlpLY2JVRndNVHl1bFFMMVFBWHVVY2lEa1cxWEktUFI2ZnA3cC1GaWFqZFQ2UnFn0gGnAUFVX3lxTE5nQm0zcUNQdjh3alAzRk91SlQ2ai1GbHBHQjhSdFlPN2F6a0RmQUFKRFFUcWd3OXZVN1lGX21wSkREb3BXbVdjbXJ3YktFUDRqZ0ZKS0hmWEZGclV5aDc2anBWOWY4ZmExYmdRVWJHUGpuVkFqVGlwM1lqUkRiWE50R2NQdF8ta2pnTUJhbVZ5VVViSC0zVFZBZzFMWE9JRkNLdXZ4MG44?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "9 ay boyunca bebek gibi bakılıyor: Araban Ovası’nda hasat başladı...",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2025-09-10",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeHhMN2Q4LUpDUWhkV0NxTWU2X0dSeDU2T1poYl8wb3MzbVAwS1NYVGZBcGtSUWwtZzkwSGU5X3IySjNDZm54cFg4YWdyOXA1Q1JYMDlrWkVodWlVX3BUVThoVWtKLWFlR1EtVURFY1BJbTMzMm1iVmYtTFU4bnJ4NnJSektHeXNGVE1PaUxibUlma3hHcUxKT0thWTljUmN5WktPbWxLVGszc1VP?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Buzdolabında saklıyoruz ama gıda zehirlenmesine davetiye çıkarıyor! 2 günden fazla kalınca bakteri üretiyor",
+   "text": "",
+   "outlet": "Milliyet",
+   "date": "2024-08-23",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd3RDTlIzR2w4bVNfV25iWmdXVG55MV9rb1NxZ2I2WGVTNGlxUEJVMWtqcGFEV0RKMFJqR2VKaGl2OGgwazVIandsQnhNZVZWUXdLcFNsZWxpcHJxRkVGWVZWWF9WRmo0bUdSdlF5OFVXOTF3Y3UxYUZPVjNpTnhnMnhMdFQ1aFJ4T1JiZTljdVhkQzdNWFVoZ0xiX1d5LS1QV0ctaXcwMWRVQjBZcl9FYjNkdFpCUnZlMExsR1lIdmk3S3FvQ3lMbENzVjNpZjdBaHV5amFXSS1KNV92S1N5THZGQQ?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çin sarımsağında insan dışkısı iddiası! Yerli sarımsağı nasıl ayırt edeceğiz? Elinize sürdüğünüzde kokusu bir gün boyunca çıkmazsa…",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2024-05-30",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaDBIX3ZEdEkyMlJBbW5JVzNXNzdGMmtqbnlkckhZWXBtVWQxVzM3VldMaG40bEEzNXRUSVVfU09JS3Bsd21LYTc4YUpPVTJQSDdRaE96cXVvWTZ4NEhQZDJyd2xmSm1TNWlXSkdQaWxLS2g5OC1sLTdOQVAxUE1Lc3hNWVVWSkpDbmNRWk9Fc05pejVhczJNUzZlQ2lVcWl1RUJMOWdKVFNZVzFLVXFtOUp5Q0lCUm94d1FpTG0yQVNTYUo4R0Q0dGd6RTBuQlBnNmhadl9kWVZnZHRESlhiUzYxTHVCRk0zTmJtcWN3b0hvb0dYQ0FBRkJPbG1ad2s?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "KIŞIN DOĞAL VİTAMİNLERİ! Bu besinleri (soğan, sarımsak, zencefil, lahana) tüketene hastalık uğramıyor! Grip, nezle, karaciğer temizliği...",
+   "text": "",
+   "outlet": "CNN Türk",
+   "date": "2024-11-08",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWU8zMExDbmdYVUM5VHVGNkRseGEtVTJBNTRHQUQtVUluQUNORGk0aWp1RVRualNkWGUxMHczTEJQeWZUMFdkN2tfdzM3cjVHQVZVbDR5blNhWjF4S0xFbTNQUUtRampoLWNWS1RYdzFpam5XZGFDLUo1WVpIX29YU2JONDVyT25lRGtYelBKQWZVeHRHbGl6Z3c3X2RJZkFmYm9EV0lscU84ZURIYXJIdzJqVWNrMmZRQzcwU01uby05S3U1T1dTamJKRGJEdVFOd2RtQm84enNQYkFCNmR2MTB0ZUVzeWNpcmhqRTFMNzZzcnJoNm9KQVJuQWJvNGFj?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Marruecos se ha convertido en el mayor problema del ajo español",
+   "text": "",
+   "outlet": "Xataka",
+   "date": "2026-11-21",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMVNnQkM2WW1ZVVZteThiLS15QjVYWnpzVW12YUtmb1dNNTVBdWs5T0pHSVZfQWZPUVJKaFROYWxWWFlTZWd2cHhHNVNqS1RCQ0N4UnlsakttcHdNQlpzbjlzUFhxUnpKcmY4dXhVSnRQQkV0SS1zOVd4N01YY1loWU5hcmpmWXI1d09HNEpfUHRqQXJ2c3F2OEVyQnF5b0pvRzBDWkw2QTRiWGFQX3dyaFlDN1RGSmh0NTdoTFVJZWx5QmhxZTM00gHMAUFVX3lxTE5RbUprd0FiQmNFSlBwWG04WUFZZFcwNHZpbFJmTXN2QjBfTzhraGZ3dGFubW93ZGdxelFibjZPdGNuRTYxdWVLdXk3VWdyZ181X0dkVzJlRlQ4MU9LSFRfZUdTU3FPUnZTd3B3eXkzRWVWOEp5NHd4b3dsT2lWbEs4WnFBeUNVaFhZZm80Um8xZ2pQbUNTVm4ybkZoTWNoYVlKVE1CSU1JUnVlMFZqczBDTTNTYVUxaEI3UnpMUnpPRVd5UzUwZkVZWGJIMw?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Las pérdidas por clima y la presión del ajo chino contrabandeado deprimen la campaña del ajo peruano",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-10-15",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaXVrbnhaNXdPYTBMRGpBaDBxX1BaMEtKQ05HYnN6Z2tTU0wyNERSd0pIREctcFpFcjFwWUdBWjFsYU9EbTJ3TmFVNTVxYmVyT3ZQRmtRdkFBejFlZjZKdHp1Q0tPSVl5alpIRGg5MklNV0wwZnZ4RVJVR0hBTkRXb093SmJfX1R1cTNGSF92NjZVZnRxYkE1NkM0a0FzbFFMYmMyX1VxOUdyV0Jqb3pTX25DTmRHNnU5ZURURDFCZ1ZUYXFKQ2VvcjlKejNfQWNnbFdRa1ZUbDJGeUMtbHZHNjZTYw?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La campaña del ajo arrancará a finales de mayo con necesidad de mano de obra",
+   "text": "",
+   "outlet": "Canal Extremadura",
+   "date": "2026-05-10",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNE9nN2N4bERWR2g3WEpYLVgwelN2cFlua3c0Q1E3RjlTRTU4Z01YeUx1YTEtbDBUdk5QcTVGTndKU0gzWHpFZXJlRDM3TFF3aEM3Vl84TFRQbUVUcXctNlRIT3ktWXk3TTNDUllpQUV0aWQyVXRORXNFd0J0VTNwTnBqWXRYREZJeDlXdklBbGdheVpyTzUzQkFhb0lpNE04VkFEMlo3dWluZEhNNS1nTjdCOWNjU3VvM3ppTXl4OGlzcEM2aElv?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El ajo dispara su producción en Córdoba: ASAJA prevé hasta un 50 % más de cosecha en 2026",
+   "text": "",
+   "outlet": "agronewscastillayleon.com",
+   "date": "2026-05-19",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONWpUbDhaZG9RNjVBbkJ3Uk54UGxWR0N0MGdoc2VlVWtvSEJBcTFfYmk4Y1h5dERfYzExMnphX005SFBVWXJGbjFlRGFoVllTdl9CNzUxV2dOU2JGY1RFX1FtenBwSXp2Vzc0blBJR1NsTnQzMVdFN0VIaG9zazFlZjNn?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Mercado mundial del ajo: precios firmes, déficit de China y riesgos meteorológicos en Argentina",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-10-20",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbE9fcjl5a1BHLTBkMzliTnU4UktQN0pGOEo2RDZkRUJfNUVTb0VtWGVpbWNZU1NWdVI1dmdDOWl0cFFYN2I0Zzg3UWV4TlA1OGh4TUF1Vm9BMWhhVWNQcDZNUXdJUlRuRDkyYW1DTW5TMFY1YXJETmlxYzh4VjVhQnZnQkxReHpzdlpENHJ4MTA3Yi1DNEhaWFBoaVBsR3dKalpfV0hyYjJOMndlT3VYWnkwa3RIVmVYVjh3ZkxxdDVmcXdNcmFBWmpMUlpBQWlOZ01vMEJzRQ?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Cosecha de ajo en San Rafael: recomendaciones para evitar pérdidas ante las intensas lluvias",
+   "text": "",
+   "outlet": "Diario San Rafael",
+   "date": "2026-11-05",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV3cxODE5cF8ycUwzODJUSlctZ09iMWVsQXhPWEJjV2Q5SjlTRTVMRzJMQW10VFB6Y0thZEc2WWlob0VpZHhrdmQtcldORlM0N2xocXhCdXNzdnRsemx6OW1LMlBIQUMySUtqd2xsN1FoMTNpTkJNQmFOb0NQa19kUmVWUnRDelY0US1wbVdicW51RHVCakptT0NmQTZ6Q3Z3SVI2bmpielU4Y0V5MmxBLVREcUNXTXJpcE5uN1FoZ1o?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La excepcional cosecha de ajo español se ve altamente perjudicada por la presión de la sobreoferta china",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-06-16",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdXFXRE1HUndSb1JLVGZ3REprbTJ2VnEtSm9lcGtSQWU3SmNmWVJoS2ZpbDExY0NVSW1zOGlGQmZTVUhZTTVKbHZTcFBPVE40elpLWTVVM3dCWWNwVkE3ajI3dU1YQ3cwaUNKUWJDMjUxendyNHltQjlBVnQ4ZF9CRE5SbHczRndheS1zdFNCWFY0TkxkczFCWmJjSEdjN2FGTDdmaUV3LXNGYmx6TjlZNENkQ2gzYUJkMHpJVURvbE56YWdURGd6UGNRZXgwbzJlNDFzdERSZnRsSFhFeTZXYWZyTjdWQVZS?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Pablo Della Lucía, productor de ajo del Valle de Uco, sobre la crisis: cultivar cuesta entre US$8000 y US$11.000 la hectárea y se paga $300 el kilo",
+   "text": "",
+   "outlet": "La Nación",
+   "date": "2026-11-05",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYWw2d0xmc0Nld0FFdjZ3dzVxYnFvenhmWExBTmNiSmpIdU1ONTNFZHRUX3NwYm8wX0RZRmNFVGYwMGpjT3AxWU1pNkZJdWY4VF9fcWJYWXlGc2E2R3RFTlJXUWwwR3FEbndaaHp3NVJlYkh4cE5IN0hVNHFld1N6NHFRNmNxYWRUdTdyazFSZjBaMmdFcENiaWh5a3VOeTlJWlhKcUVGRFNfNS1Vc00tNUpJTjlWV1ZlRkUzNElyWVNvcGdnN2ZnR1dfcnBFWUdPQUkzUFlSWnVaSklDUlE4Vl9OaWdhamhPdkE?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El ajo mendocino enfrenta una cosecha condicionada por El Niño: cómo evitar pérdidas",
+   "text": "",
+   "outlet": "Sitio Andino",
+   "date": "2026-11-10",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNlZQeU9ScTB5Ql9vTlJVMXRZZ29mWnR6Q1FuRjNlT0hkcGRaN1NYcjVOd3Roa3VuVVBLWjlNWkpLdmQycHpQWlpMcGRvRjBnakNxX1VJV0ItZUVUbm5rNmFwYldIZmNtWllaVVk4YjBGZU9NQkE5aEtuc3ozd2VnMWlQLWJpdjN2T29wQnZvUkozNGdockdlSWtUU2dndmwyTms4ZTJrZGQzS1JvMEFkeGY1NmZ3aEZPSzhDVWpXWFBWaGZEdU9R0gHMAUFVX3lxTE1veE8tMm9fcHlZTldBQ19xVEsxNkZNcC1HZFhJQzYzVGNaV0JWbFV6c2F3Tl9tM29ZTFVCdW1SVmFQQkxPZm80YmpWQ0c1ZE1aV1h3VlY5RU1DeWJqNDF5QnBsVS1NeXBpUFZGeFVWVWlmNmU0WjdJY2tyd0tBUTBXSld4bkNuZ1lWV2RtMmZ2V2pDT1BUUHNtS2NHclUzR1hfZXJMWHl3RVZJcWt4X3BPQXR4V0tCWTZnbjZ5LWZHT3ZXM1FXSFpDTzEzVA?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Mercado del ajo español 2026/27: cosecha fuerte, presión china",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-07-08",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeGhkSmFaMGNPZ25hbXYxYXkxeWhjNUlvNkxDX0hfR0VTNWUxZTFLXzBYcTRSQjJ4RUJzRFV5aW5FX2VqVlNjTDIya3JMeHpZbzhfbURVbFdKZm00OHVHWk4ySElOWEJTU3lIODNMeWliM2NjZ3haUU1sVXRkN3c1RmhjcHY4b3R0bnNUTTNxaDBoTFpHWDRlckdIa1Q3SVNjQnJB?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Alertan pérdidas en cultivos de ajo en Arequipa ante altas temperaturas y lluvias",
+   "text": "",
+   "outlet": "Agraria.pe",
+   "date": "2026-10-06",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWHJFcmZ0OFFzSVRMaGJhVTVudlFGZk1WVUR6VnJhQzNhd25OQ1NHTDF6RU1md0N0Z0hMNmwzelE1d01FSXJOM3JtRTJiSGU3YUdyWFVHQmVxNGZhLVhPRjJPOWJFMDFFZEM0cExWZ1BXdTdtb0c4ZzVjbjRQSWplQnY5MmpoVHlJNHNldzVoeFFjdmdHRU1LQTRB?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "¿Cuánto cuesta producir una hectárea de ajo?",
+   "text": "",
+   "outlet": "Revista Mercados",
+   "date": "2025-04-23",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qZnplN1ZRa3RFaVpBRVBTXzdvUFZlb3Ffb0pRV3gtZm9ZbFdUcGtlQnE1T1lveUdfY0pTUlFZaHRLTHVoNERDSjVERjJaSTJ5V1hYVjFkS3pkME9nLTlZdmZlTTNuOXZtaDNnS1YxeDNmcW5iT2pVTnJDbllvdw?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Licitan la obra de doble mano de ruta 11 entre Mar de Ajó y Pinamar",
+   "text": "",
+   "outlet": "0223.com.ar",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNzRvcmI0cl9jY1RIM3FxeUI5M1F2eC1Hak9Gc1lpWDhYOUJmUGxlRHhqWGNnUE5DM3JBTkdTeUowVk56c3NaN0dMNXljOFB6YlpNU2NjM296dlEwcHNMeGZKNUxubFBRbldMUnk2ZGFDb1RpcVNDaXRURjN1RFRDRjgtc1lmRlhUTnctSWJvcTVmU0JLcEdfOTBQS2xDS0ZqU3V3MHdBeHJVbE4zQ0xtOG1WY3k?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Resumen del mercado global del ajo",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-06-19",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRmxyVTdHTm5Yd1NpMFR1V0JUMzVRN3p2enN6Z0FzTXZZQmNqRUYwVFB6OFFOczl5OHFKM2YyVDhRTlM0eE53R3NuVUZ1a05hb1BoYUwtM2tOY3c0S3FhNmNJbXp0cUJ1b0d5WmQ5eXoyNjhWOFRTQk9BMVVTc1NMRVVzcUlPWXdwT0lB?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El negocio del ajo factura 25 millones en Castilla y León",
+   "text": "",
+   "outlet": "Diario de Castilla y León",
+   "date": "2024-07-15",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTXA1SXl2bmFxcHoyM1FpbWVDV0xhM3IxcUNoRF9WbDdURE5CU2NZcnREZXJqWl8telRKS2dsOUxHa05hMXdRRzdKSWk3QkUtb1R6Sko3VmticEJwWXBqZzl3bEp0SG9HMDk5dnltenpIUm01Nnd5eHdQOE5jMFM1aVRqZWtEV2FibWJKOUlRUGJqVmxBU2FSRzBHSXk5RkxQNVdoSWtLeWd4QWFsZE03SkkwN2TSAboBQVVfeXFMUGNkVmdXdmdMVjRuc1luOEg2azhFS2FER0x0M0RCai1xYTVET2UtN0U1WXdiOWRQaGhNN2g0TGFtZmdDcS1MRTB4NmNoV3A2WEJ0cHlkTHluT0dzMmRVdFpuVk5xWk9hVlk0WTEwSExyejhGT1FuN0N1RjlETnM3clJRYWo4OUZLTDFERElTN0JwYTA3bnl0eHVQU2VfVzhaWmdCelA5RkVMc1lEWFVxT0toU2owR0xRT2h3?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kastamonu Sarımsak İşleme Tesisleri Durum Analizi, Sorunları ve Beklentileri",
+   "text": "Sarımsak gerek lezzeti, gerekse sağlığa faydaları sebebiyle geniş kullanım alanı bulmaktadır. Dünyada ve Türkiye’de sarımsak üretimi ve tüketimi artmaktadır. Kuru baş sarımsak olarak tüketimi yaygın olmakla beraber toz, cips, püre, ekstrat, tablet, sos, yağ şeklinde de kullanılmaktadır. Yemeklere doğrudan katılması dışında sarımsak, sucuk, çemen, pastırma, baharat, konserve, salamura, turşu, yoğurt, salça ve benzeri gibi ürünlerin yapımında da kullanılabilmektedir. Türkiye sarımsak üretiminin yaklaşık %20 sini karşılayan Kastamonu ilinde, sarımsak bir numaralı tarımsal üretimdir. Coğrafi işaretli Taşköprü sarımsağı Kastamonu’yu çağrıştıran ilk üründür. Binlerce aile geçimini sarımsak üretimi ile sağlamaktadır ve yoğun işgücü gereksinimine ihtiyaç duymaktadır. Kastamonu’da üretilen sarımsağın büyük bölümü el bağı şeklinde pazarlarda tüketiciye ulaşmaktadır. Bunun dışında marketlerde yer a",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2024",
+   "url": "https://doi.org/10.24925/turjaf.v12i9.1600-1607.6786",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye Sarımsak Piyasasının Ekonomik Analizi",
+   "text": "Buçalışmada, 1995 – 2014 dönemini kapsayan sarımsak ekiliş ve üretim miktarı ile 2003– 2014 döneminde sarımsak fiyatlarındaki dalgalanmalar ve dalgalanmalarınölçülmesi üzerinde durulmuştur. Cari ve reel fiyatlara göre pazarlama marjlarıhesap edilmiştir. Yine reel fiyatlara göre üretici ve tüketici zincirlemeindeksleri hesaplanarak yıllık enflasyon oranları ile karşılaştırılmıştır.",
+   "outlet": "Alınteri Zirai Bilimler Dergisi",
+   "date": "2015",
+   "url": "https://openalex.org/W2214033571",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Sarımsak Üretiminin Ekonomik Durumu ve Taşköprü İlçesi Açısından Değerlendirilmesi",
+   "text": "Tarımsal üretimde önemli bir sebze olan sarımsağın son yıllarda tüketiminde artışlar gözlenmiştir. Sarımsak tüketimi taze ve kuru olarak 2 tipte gerçekleştirilmekle birlikte ekonomik öneme sahip formu kuru sarımsaktır. TÜİK 2018 yılı verilerine göre, Türkiye kuru sarımsak ekim alanı 133 bin dekar, üretimi ise 117 bin tondur. Dünya sarımsak üreticisi ülkeler arasında 14. sırada bulunan Türkiye, hem ihracatçı hem de ithalatçı konumda yer almaktadır. Türkiye’de sarımsak yetiştiriciliği 61 ilde yapılmakta olup, 2018 yılına kadar sarımsak üretiminin en fazla yapıldığı il Kastamonu’dur. Ancak, 2018 yılında Gaziantep sarımsak üretiminde %17,6’lık payla ilk sırayı almıştır. Sarımsak yetiştiriciliğin yoğun olarak yapıldığı yerlerde tarımsal işletmelerin önemli bir gelir kaynağını oluşturmaktadır. Kastamonu’nun ve özellikle kırsal nüfusun ekonomik ve sosyal olarak kalkınmasında önemli bir yeri ola",
+   "outlet": "Türk Tarım ve Doğa Bilimleri Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.30910/turkjans.673139",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Taşköprü Sarımsağında Üretim Alışkanlıkları ve Sorunları",
+   "text": "Dünya’da ve Türkiye’de sarımsak üretimi ve tüketimi artmaktadır. Fakat Türkiye’nin dünya sarımsak üretimi içindeki payı geçtiğimiz 30 yılda %4 den %0.4 seviyesine gerilemiştir. Benzer şekilde coğrafi işaret sahibi Kastamonu sarımsağının Türkiye üretimindeki payı da %25 seviyesinden %20 seviyesine gerilemiştir. Bu çalışmada Kastamonu’daki sarımsak üreticileri ile yüz yüze anket çalışması yapılarak üretim teknikleri ve sorunları incelenmiştir. Elde edilen veriler ışığında üretici profili ve uygulama alışkanlıkları masaya yatırılmıştır. Üretimde mekanizasyon düzeyi artmakla birlikte, üretimin her safhasında yüksek işgücü gereksinimi devam etmektedir. Küçük parsellerde, yüksek kimyasal girdilerle bilinçsiz üretim söz konusudur. Sarımsaklar ilkel depolama koşullarında saklanmakta ve kayıplar oluşmaktadır. Bölgede herhangi bir üretim planlaması olmayıp, üretim ve satışa dair ortak bir oluşum b",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2024",
+   "url": "https://doi.org/10.24925/turjaf.v12i7.1156-1161.6469",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Sarımsak hasatıyla meydana gelen toprak kaybının belirlenmesi: Balıkesir-Altıeylül İlçesi örneği",
+   "text": "Toprak erozyonu toprak degredasyonuna neden olan tehditlerden birisidir. Toprak erozyonunun toprak koşullarını, bitki verimini, biyoçeşitliliği ve insan beslenmesini tehdit ettiği bilinmektedir. Toprak kaynaklarının sürdürülebilirliğini şeker pancarı, patates, havuç, sarımsak gibi bitkilerin hasatı sırasında oluşan toprak kayıpları etkilemektedir. Bu araştırmanın amacı sarımsak hasatının neden olduğu toprak kaybını, kaybı etkileyen faktörleri, kaybolan topraktaki besin maddelerinin miktarını ve maliyetini belirlemektir. Sarımsak hasadı yılda 3.23 ton ha-1 toprak kaybına yol açmaktadır. Sarımsak hasatında toprak kaybındaki değişkenliğin %95’i toprağın nem içeriği, toprak bünyesi, hacim ağırlığı, kireç, organik madde, bitki sıklığı, baş ağırlığı ve sarımsak verimi açıklamıştır. Sarımsak hasatında besin maddesi kayıplarının yıllık maliyeti 10.74 dolar ha-1 olarak tahmin edilmiştir. Sarımsak",
+   "outlet": "Toprak Bilimi ve Bitki Besleme Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.33409/tbbbd.871070",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Farklı kurutma yaklaşımlarıyla aroma ve lezzet açısından zengin sarımsak tozları geliştirilmesi",
+   "text": "Sarımsak (Allium sativum L.), içerdiği zengin aroma bileşenleri ve biyoaktif bileşenler nedeniyle tüm dünyada hem lezzet ve aroma verici bir gıda hem de bitkisel ilaç olarak, taze, konserve püre, sarımsak yağı ve toz formda yaygın bir şekilde tüketilmektedir. Özellikle sarımsağın kurutulmasıyla elde edilen toz form, toz gıda formülasyonlarına ve baharat karışımlarına eklenmesinin yanında yemeklere doğrudan katılabilecek uzun ömürlü ve katma değerli bir ürün olması açısından önem arzetmektedir. Bu çalışmada endüstriyel kullanımı yaygınlaşan ve tüketici talepleri artan sarımsak tozunun nitelikli olarak üretiminde Pirometre Kontrollü Kızılötesi Destekli Kırınım Pencereli Kurutma (PKD-KPK) yönteminin yeni yaklaşımlarla kullanımı ile endüstride yaygın uygulanan farklı kurutma yöntemleri karşılaştırmalı olarak test edilmiştir. Bu teknoloji sarımsak tozu üretiminde ilk kez kullanılmıştır. Biyoa",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7240974678",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kastamonu ili sarımsakta bulunan akar (Acari) türlerinin tespiti ve önemli türün popülasyon yoğunluğu üzerinde araştırmalar",
+   "text": "Çalışma 2014-2016 yılları arasında Kastamonu İli Taşköprü, Hanönü ve Merkez İlçelerinde bulunan sarımsak ekiliş alanlarında ve sarımsak depolarında gerçekleştirilmiştir. Arazi örneklemelerinde her noktadan sarımsak bitkisinin hem baş hemde yeşil aksamından ayrı ayrı haftalık örneklemeler yapılmıştır. Toplam 932 adet örnekleme yapılmıştır. Ayrıca Taşköprü ve Hanönü ilçelerinde yer alan endüstriyel ve üretici depolarından da 100 adet depo sarımsak örneği alınmıştır. Bu örneklerden toplam 3.973 preparat yapılmıştır. Elde edilen örneklerdeki akar bulaşıklık oranı, %93,13'tür. Çalışmada bitki paraziti, avcı, detrivor ve saprofit olmak üzere 26 farklı familyaya ait 58 akar türü tespit edilmiştir. Bu türlerden 15 adedi zararlı, 43 adedi ise faydalı-nötr türlerdir. Böylece Türkiye sarımsak bitkisindeki akar faunası ortaya konulmuştur. Arazi surveylerinde toplanan örneklerden teşhis edilen türler",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7241752487",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kahramanmaraş İli Kartalkaya Sol Sahil Sulama Birliği Sahasında Uzaktan Algılama (UA) ve Coğrafi Bilgi Sistemleri (CBS) Teknikleri Kullanılarak Ürün Sınıflandırılması",
+   "text": "Çalışmada, 2014 yılında Kahramanmaraş ili Kartalkaya Sol Sahil Sulama Birliği sahasında en fazla yetiştirilen ürünlerin uzaktan algılama (UA) ve coğrafi bilgi sistemleri (CBS) teknikleri kullanılarak sınıflandırılması amaçlanmıştır. Çalışmada ele alınan ürün desenleri Landsat, Spot-5 ve Spot-6 uydu görüntüleri kullanılarak kontrolsüz ve kontrollü sınıflama şeklinde yapılmıştır. Ayrıca, Kartalkaya Sol Sahil Sulama Birliğinden ve İlçe Tarım Müdürlüğünden alınan üretici beyanlarıyla araştırma sahasındaki zemin kontrol edilmiş, kontrollü sınıflandırma ile parsel bazında mısır-ayçiçeği, mera, hububat, sarımsak, boş tarla ve tarım dışı alanlar belirlenmiştir. Hata matrisi kullanılarak 150 nokta üzerinden yapılan değerlendirme sonucunda Landsat-8’in 92. gün ve 172. gün uydu görüntüsünden genel sınıflandırma doğruluğu %82 ve %91 elde edilirken, genel Kappa istatistikleri ise sırasıyla %72 ve %86",
+   "outlet": "DergiPark",
+   "date": "2022",
+   "url": "https://openalex.org/W4312064141",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bazı bitki ekstraktlarının kök ur nematodlarına (Meloidogyne spp.) etkinliğinin belirlenmesi",
+   "text": "Hıyar, Cucurbitaceae familyasının en önemli üyelerinden birisi olup ülkemizde yazlık sebzeler grubunda yer alır. Bazı hastalık ve zararlılar, hıyar üretimini olumsuz yönde etkilemektedir. Ekonomik olarak ciddi verim kayıplarına neden olan bitki paraziti nematodlar, hıyar üretimini önemli ölçüde sınırlandırmaktadır. Bitki paraziti nematodlardan biri olan kök-ur nematodları (Meloidogyne spp.), geniş konukçu dizisine sahip olması ve önemli kültür bitkilerinde meydana getirdiği zarar nedeniyle önemli bir türdür. Bu çalışmada mersin (Myrus spp.), okaliptus (Eucalyptus spp.), kekik (Tymus spp.), sarımsak (Allium sativum) ve zeytin kara suyu (Olea europaea) ekstraktları 1000 ml/da ve 5000 ml/da iki farklı dozda uygulanmıştır. Denemeler 2020 yılının Nisan-Temmuz ve Temmuz-Ekim ayları arasında sera koşullarında yürütülmüştür. Üretim sezonunda her parselden 10 adet bitki sökülmüş ve sökülen bitkil",
+   "outlet": "Çanakkale Onsekiz Mart University Institutional Repository",
+   "date": "2022",
+   "url": "https://openalex.org/W7201934359",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Farklı Çemen Formülasyonları ile Üretilen Hamburger Köftelerin Fizikokimyasal ve Mikrobiyolojik Kalitelerinin Belirlenmesi",
+   "text": "Bu tez çalışması kapsamında, farklı çemen formülasyonları sığır etinden üretilmiş hamburger köftelere uygulanmıştır. Köfteler vakum paketlenerek +4 °C'de 60 gün boyunca depolanmıştır. Çemenin, ısıl işlem görmüş hamburger köftelerde kullanımı ve depolama sürecinde ki fizikokimyasal ve mikrobiyolojik özellikleri incelenmiştir. Araştırma sonucunda, en yüksek oranda (%5) buy otu içeren köftelerin pişirme kayıpları kontrol gruplarına göre daha düşük tespit edilmiştir (p<0,05). Genel olarak çemen içeren hamburger köftelerin kül miktarları, galeta kontrol (GK) grubuna kıyasla daha yüksek seviyelerde belirlenmiştir (p<0,05). Çemen içeren hamburger köftelerin yağ tutulma oranı genel olarak, kontrol gruplarından daha yüksek, nem tutulma oranları ise kontrol (K) grubundan da yüksek tespit edilmiştir (p<0,05). Çemen içeren hamburger köftelerin pH değerleri depolama sonunda kontrol (K)grubundan daha ",
+   "outlet": "Süleyman Demirel Üniversitesi - AVESIS",
+   "date": "2020",
+   "url": "https://openalex.org/W7238583362",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Sürdürülebilir Mutfak Uygulamaları Çerçevesinde Sebze ve Meyve Kabuklarının Yeniden Değerlendirilmesi",
+   "text": "Gıda atıkları küresel ölçekte ciddi bir sorun teşkil ederken, bu atıkların yeniden değerlendirilmesi sürdürülebilir mutfak uygulamaları açısından önemli bir fırsat sunmaktadır. Bu araştırma kapsamında da çeşitli sebze ve meyve kabuklarının sürdürülebilir mutfak uygulamalarına katkı sağlayarak geri dönüştürülmesi amaçlanmaktadır. Çalışma kapsamında deneysel desenden yararlanılmıştır. Çeşitli sebze meyve (patates, soğan, sarımsak, domates, havuç, portakal, mandalina, limon ve muz) kabukları farklı sürelerde 70 °C sabit ısıyla kurutulmuş ve toz hâline getirilmiştir. Elde edilen tozlar soğuk çay, kek, ekmek ve makarna reçetelerinde test edilmiştir. Ürünlerin tat, aroma, doku ve genel beğeni düzeyleri 11 eğitimli panelist tarafından değerlendirilmiştir. Değerlendirmede Lezzet Profil Analizi ve Hedonik Skala testleri kullanılmıştır. Veriler SPSS 25.0 programı ile analiz edilmiş ve ölçümlerin g",
+   "outlet": "Journal of New Tourism Trends",
+   "date": "2025",
+   "url": "https://doi.org/10.58768/joinntt.1814338",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Aportaciones a la mecanización de la siembra del ajo. Diseño de una sembradora neumática de precisión.",
+   "text": "[EN] A B S T R A C T This thesis addresses the design, construction and evaluation of a pneumatic precision planter for growing garlic, satisfying the conditions of Mexican farms, defined by its climate, its soil, its practices and its resources (capital, labor hand, seed ...). The document starts with a review on the cultivation of garlic and the state of the art in terms of seeding equipment. Preliminary tests which analyze the efficiency of mechanical planting of different business models are made. A test bench to assess the dosing device developed in this thesis is designed and built a. An original garlic dosing system, based on the principle of pneumatic suction is designed and built. The evaluation of the device is made in laboratory using statistical techniques based on analysis of variance (ANOVA). A pneumatic precision seeder provided with the dosing system developed in this the",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2016",
+   "url": "https://doi.org/10.4995/thesis/10251/61462",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "En un lugar de La Mancha… ajo y coronavirus",
+   "text": "Crisis como la del coronavirus pueden afectar en la gestión de la cadena de suministro, como ocurre en el sector del ajo, donde hay problemas de abastecimiento y los precios se han duplicado. Este artículo presenta algunos ejemplos de cómo riesgos como este afectan en la gestión de la cadena de suministro, y propone una serie de decisiones estratégicas que deben tomarse para tratar de mitigar sus efectos.",
+   "outlet": "The Conversation",
+   "date": "2020",
+   "url": "https://doi.org/10.64628/aao.nmqnudxmt",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Caracterización morfológica de un grupo de variedades locales de ajos (Allium sativum L.) de origen canario.",
+   "text": "El ajo (Allium sativum L.) es un cultivo de alto valor agronómico y cultural en Canarias que tradicionalmente se encuentra formando parte del repertorio de productos hortícolas básicos destinados tanto al autoconsumo como al mercado interior. El ajo ha tenido una presencia constante en la gastronomía canaria, formando parte de recetas tradicionales como el mojo canario. Sin embargo, en las últimas décadas ha experimentado un progresivo retroceso debido a la competencia del producto importado o la pérdida de semilla de calidad. La riqueza varietal de este cultivo en canaria es enorme y se hace necesario realizar acciones de cara a la conservación de este patrimonio agrícola de gran valor. Este Trabajo de Fin de Grado tiene como objetivo la caracterización morfológica de dieciséis entradas de ajo tradicional conservadas en el Centro de Conservación para la Biodiversidad Agrícola de Tenerif",
+   "outlet": "RIULL (Universidad de La Laguna)",
+   "date": "2025",
+   "url": "https://openalex.org/W7225503160",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Desarrollo de un envase activo de cartón microcorrugado para envasado de dientes de ajos pelados refrigerados",
+   "text": "En el envasado de ajos pelados en la actualidad se usan envases plásticos procedentes de polímeros derivados del petróleo. Esto es debido al bajo coste y por sus buenas propiedades mecánicas, de impermeabilidad y transparencia. Hoy en día, en la Unión Europea se están imponiendo normativas que limitan cada vez más el uso de este tipo de envases plásticos. Por lo tanto, se propone como alternativa un envase de cartón microcorrugado que contiene aceites esenciales con propiedades antimicrobianas y antioxidantes. Esta propuesta no solo aborda la conservación y mantenimiento de la calidad del producto envasado, sino que también es una opción más sostenible y competitiva en costes de producción frente a los envases plásticos. El objetivo fue el estudio de la vida útil de dientes de ajos pelados frescos durante su conservación en cámara frigorífica con un envase activo de cartón microcorrugado",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2025",
+   "url": "https://openalex.org/W7112386038",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación multiescala de la eficacia de Bacillus amyloliquefaciens frente a la podredumbre verde del ajo causada por Penicillium spp",
+   "text": "La podredumbre verde causada por Penicillium spp. constituye un problema fitosanitario relevante para el cultivo del ajo, especialmente durante las etapas de establecimiento y almacenamiento, debido a su capacidad para reducir la calidad y el rendimiento del producto. En este contexto, el presente trabajo tuvo como objetivo evaluar, a diferentes escalas, la eficacia de Bacillus amyloliquefaciens como alternativa biológica para el manejo de la podredumbre verde del ajo, así como analizar su potencial de aplicación y viabilidad económica en el entorno de la IGP Ajo Morado de Las Pedroñeras. Para ello, se desarrolló un estudio dividido en tres fases experimentales. En la primera se evaluó, en condiciones in vitro, el efecto de diferentes concentraciones del biofungicida sobre aislados de Penicillium allii, analizando el crecimiento micelial, la germinación de conidios y la esporulación a 15",
+   "outlet": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+   "date": "2026",
+   "url": "https://openalex.org/W7221234537",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Prácticas de riego y retornos a escala de cuenca: comunidad de regantes, agricultores e investigadores cooperando en un Fab-Lab",
+   "text": "Entender la hidrología del riego y la relación entre precipitaciones y escorrentía a escala de cuenca es crítico para poder evaluar el impacto de prácticas de conservación de agua, que pueden ser implementadas a escala de organización o de parcela. Este trabajo se centra en una experiencia Fab‐Lab en la Zona Regable del Genil‐Cabra, que reúne a comunidad de regantes, agricultores, e investigadores para explorar y evaluar medidas de mejora de conservación del agua. Durante 11 años (2011‐2022), el Fab‐Lab monitorizó una cuenca de 303 ha en riego, distribuida en 7 fincas de tamaño pequeño o medio, que usan riego por goteo y aspersión, y con diversos cultivos: olivar, cultivos herbáceos (algodón, girasol, trigo), y cultivos hortícolas (ajo, cebolla, melón). Esta cuenca está equipada con contadores de agua en los hidrantes de riego, tres pluviómetros, y una estación de aforo de escorrentía en",
+   "outlet": "Congreso Nacional de Riegos",
+   "date": "2024",
+   "url": "https://doi.org/10.17561/xxxix_cnr.f-04-2023",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Extractos vegetales: alternativa de control de Colaspis sp. (Coleoptera: Chrysomelidae) en plátano cv. Harton.",
+   "text": "El banano, principal producto de exportación en Colombia, presenta muchos retos técnicos como el control de la tortuguilla (Colaspis sp.), causante del 33% de pérdidas económicas; dado que los estándares de calidad no permiten la presencia de residuos químicos presentes en los frutos, se evaluó en un cultivo comercial, del municipio de los Córdobas, el efecto de extractos vegetales en el manejo de la tortuguilla. Se evaluó la severidad del ataque a partir del número de roeduras en frutos y la incidencia en racimos y frutos tratados. Los extractos utilizados fueron salvia Salvia officinalis L., anamú Petiveria alliacea L., albahaca Ocimum basilicum L., ajo Allium sativum L. y ají picante Capsicum annuum asperjados con una bomba tipo jardinera sobre bolsas comerciales de polietileno; dejándose expuestas durante una hora para asegurar la adherencia del producto. Se estableció un diseño comp",
+   "outlet": "Temas Agrarios",
+   "date": "2017",
+   "url": "https://doi.org/10.21897/rta.v23i1.1142",
+   "countries": [
+    "CO",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "VIDA ÚTIL Y BENEFICIOS DE LOS NUTRACÉUTICOS COMO ALTERNATIVAS AL ÓXIDO DE ZINC",
+   "text": "Weaning is one of the most critical stages in pig production, often giving rise to diarrhoea. ZnO has been widely used, until its ban in Europe in 2022. The bioactive compounds of oregano and purple garlic are the subject of study in this research for their medicinal properties and could be alternatives to ZnO and antibiotics. Seven dietary treatments were compared: a negative control group (basal diet), a positive control group with zinc oxide (2500 mg/kg of food), two groups with oregano essential oil at 0.4% and 1.2%. respectively, two groups with ground purple garlic at 0.4% and 2% respectively, and one group with oregano essential oil at 1.2% combined with ground purple garlic at 2%. The treatments were carried out after weaning at 21 days, for 2 weeks in the pre-starter and for 5 weeks in the starter. At the end of 10 weeks, the piglets were weighed, and necropsy was performed to t",
+   "outlet": "Anales de Veterinaria de Murcia",
+   "date": "2024",
+   "url": "https://doi.org/10.6018/analesvet.628541",
+   "countries": [
+    "ES",
+    "GB"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Influencia de factores ambientales en el control de mohos productores de ocratoxina A y aflatoxinas en derivados cárnicos curado-madurados",
+   "text": "La presencia de mohos toxigénicos en derivados cárnicos curado-madurados, y la consiguiente acumulación de micotoxinas representan un importante problema de seguridad alimentaria, pudiendo suponer un inconveniente para su comercialización. Por ello resulta de vital interés para las industrias elaboradoras de este tipo de productos desarrollar estrategias para limitar el desarrollo de estos mohos indeseables durante el proceso de maduración. En esta tesis se evalúa el efecto de las condiciones ecológicas (temperatura, aw y sustrato) así como de hidrolizados peptídicos de huevo y leche, y de ingredientes (pimentón, ajo y nitrato sódico) habituales en el proceso de elaboración de alimentos madurados sobre el crecimiento de mohos productores de aflatoxinas y ocratoxina A y su capacidad de producir estas toxinas.",
+   "outlet": "Institutional Repository University of Extremadura (University of Extremadura)",
+   "date": "2018",
+   "url": "https://openalex.org/W2785412376",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Enfermedades causadas por nematodos fitoparásitos en España",
+   "text": "Esta monografía sobre los Nematodos fitoparásitos que causan enfermedades en España constituye la primera recopilación en un solo volumen de este grupo de patógenos de plantas. Con ello, la Sociedad Española de Fitopatolgía (SEF) ha querido proporcionar información actualizada sobre las principales enfermedades que causan los nematodos en cultivos de importancia económica en nuestro país en base al conocimiento generado a lo largo de los años por nematólogos expertos miembros de la Sociedad. La monografía está estructurada en dos partes, en la primera, que abarca los capítulos del 1 al 7, se describe aspectos generales de los nematodos fitoparásitos como su morfología, biología y ecología, técnicas para su detección y diagnóstico, los mecanismos de patogénesis, la resistencia vegetal, la dinámica de las poblaciones, la epidemiología y los umbrales de daño, las estrategias de control y lo",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2020",
+   "url": "https://doi.org/10.5281/zenodo.3860198",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Efectos de nuevos aditivos alimentarios sobre la composición de la microbiota digestiva en pollos broiler",
+   "text": "Los objetivos de la alimentación avícola pueden relacionarse en general con dos grupos de acciones claramente diferenciados: i) satisfacer los requerimientos de las aves para un adecuado rendimiento productivo, y ii) controlar los ingredientes alimenticios para obtener una producción sostenible, económica y saludable. Desde una perspectiva económica y ecológica, la necesidad de mejorar la utilización de la energía procedente de la dieta y la utilización de nutrientes se están volviendo cada vez más importantes. A este respecto, hay que prestar especial atención a la digestibilidad de nutrientes y a la exploración de la mejora de la retención de nutrientes que resulte en un aumento de la utilización energética y productividad de aves (Cowieson y Ravindran, 2008). Por otra parte, hay que considerar que el estado sanitario del animal, y la salud gastrointestinal en particular, constituye un",
+   "outlet": "Institutional Repository of the University of Granada (University of Granada)",
+   "date": "2016",
+   "url": "https://openalex.org/W2487553634",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Desarrollo e innovación de nuevos productos alimentarios mediante la revalorización de subproductos de frutas y hortalizas",
+   "text": "[SPA] Esta tesis doctoral se presenta bajo la modalidad de compendio de publicaciones. Para abordar el desafío de pérdida y el desperdicio de alimentos en toda la cadena de suministro, desde la producción agrícola hasta el consumo final, es imperativo explorar nuevas estrategias que reduzcan esta problemática en el sector agroalimentario. Entre estas estrategias, destacan las iniciativas de revalorización de subproductos. Los residuos generados en este proceso no sólo representan pérdidas económicas significativas, sino que también conllevan impactos ambientales negativos debido al derroche de recursos como la tierra cultivable, el agua y la energía, entre otros insumos fundamentales. Un ejemplo paradigmático de esta problemática es la exclusión de frutas y hortalizas del mercado debido a criterios estéticos, tales como color, forma o tamaño, lo que constituye una forma de desperdicio al",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2024",
+   "url": "https://doi.org/10.31428/10317/16974",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Kinetics of allicin potential loss in garlic slices during convective drying",
+   "text": "Allicin is an organosulfur compound formed in garlics, and it is slightly yellow in colour and gives unique odour to garlic. Allicin has been known to have an antioxidant and antimicrobial activity, and it can react with thiol groups containing proteins. Allicin potential (AP) in Taskopru garlic slices and its loss were monitored during drying in a cabinet drier at three temperatures (50, 60 and 70 °C). Initial AP of fresh garlic samples was 10.91±0.15 mg/g on the basis of dry matter (dm), and it reduced significantly during drying (P<0.05). APs of garlic samples dried at 50, 60 and 70 °C for up to 480 minutes were 5.35±0.029, 4.32±0.13 and 3.95±0.26 mg/g dm, respectively (P<0.05). Loss of AP values determined during drying followed a second-order reaction. Drying temperature had a significant influence on the loss of AP in garlic slices. Activation energy for AP loss was 25.48 kJ/mol. Q",
+   "outlet": "Quality Assurance and Safety of Crops & Foods",
+   "date": "2019",
+   "url": "https://doi.org/10.3920/qas2018.1343",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Crop yields and N losses tradeoffs in a garlic–wheat rotation in southern Spain",
+   "text": "",
+   "outlet": "European Journal of Agronomy",
+   "date": "2015",
+   "url": "https://doi.org/10.1016/j.eja.2015.11.016",
+   "countries": [
+    "ES",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of Effect of Garlic Aged Extracts and Vitamin B12 on Noise-Induced Hearing Loss",
+   "text": "OBJECTIVE: This study investigated effects of S-allylmercaptocysteine (SAMC), diallyl disulfide (DADS), and vitamin B12 on inner ear functions and morphology after long-period high-level broadband noise exposure. MATERIALS AND METHODS: Twenty-four healthy rats were randomly divided into four groups. First group was chosen as the control group. Vitamin B12, SAMC, and DADS were applied to other groups for 4 weeks. On the 14th day, each group was exposed to broadband noise. Auditory brainstem response test was performed before and immediately after noise exposure and repeated on the 2nd and 14th day. RESULTS: Permanent threshold shifts were significantly lower in groups treated with vitamin B12, SAMC, and DADS. Histologically, cochleae of SAMC and DADS groups were found to be better preserved than the cochleae of vitamin B12 and control groups. CONCLUSION: Physiologically and histologically",
+   "outlet": "Noise and Health",
+   "date": "2018",
+   "url": "https://doi.org/10.4103/nah.nah_33_18",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of Drying Behavior of Wild Garlic and Grown Garlic under Natural Conditions",
+   "text": "This research allows us to compare and evaluate the drying behavior of natural and wild garlic. In this study, the drying behavior of wild garlic collected from Elazığ region and garlic grown under natural conditions has been compared. After the garlic is peeled, it is chopped with a knife into a thin layer of approximately 2-3 mm thick. Approximately 10 grams are weighed with a precision scale and prepared for drying in the oven, sun, and shade. Mass loss of garlic is monitored for 2 weeks in natural conditions, both in the sun and in the shade. Additionally, the drying behavior and weight loss of garlic in an oven at 55 °C for nearly 1 day have been evaluated. According to the results obtained, it is understood that wild garlic dries later than normal garlic. Mass losses occur faster in normal garlic. In addition, when dried in the sun, yellowing of the color of garlic is also observed",
+   "outlet": "International Journal of Advanced Natural Sciences and Engineering Researches",
+   "date": "2023",
+   "url": "https://doi.org/10.59287/as-ijanser.725",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Turning Garlic into a Modern Crop: State of the Art and Perspectives",
+   "text": "Garlic is cultivated worldwide for the value of its bulbs, but its cultivation is challenged by the infertility of commercial cultivars and the accumulation of pathogens over time, which occurs as a consequence of vegetative (clonal) propagation. In this review, we summarize the state of the art of garlic genetics and genomics, highlighting recent developments that will lead to its development as a modern crop, including the restoration of sexual reproduction in some garlic strains. The set of tools available to the breeder currently includes a chromosome-scale assembly of the garlic genome and multiple transcriptome assemblies that are furthering our understanding of the molecular processes underlying important traits like the infertility, the induction of flowering and bulbing, the organoleptic properties and resistance to various pathogens.",
+   "outlet": "Plants",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/plants12061212",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Morphological characterisation and volatile analysis of Turkish garlic genotypes",
+   "text": "Garlic is one of the most important vegetables and used for nutrient and medicinal purposes since ancient times. Deficiency in the detection of high-quality garlic genotypes with a rich biochemical profile is one of the main constraints in limiting the production. Currently, the selection and identification of promising garlic genotypes is a popular target, and to reach the best results it is necessary to clarify discrimination. This study aims to discriminate the garlic genotypes obtained from different cultivation locations in Turkey. For that purpose, firstly, morphological characters including biometric parameters were measured based on 18 morphological traits. Particular correlations related to the biometric parameters were calculated. Secondly, a total of 41 main volatiles in the bulbs of garlic genotypes were identi?ed by using headspace-gas chromatography/mass spectrometry. Multi",
+   "outlet": "TURKISH JOURNAL OF AGRICULTURE AND FORESTRY",
+   "date": "2022",
+   "url": "https://doi.org/10.55730/1300-011x.3015",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "What Does Garlic Smell Like?",
+   "text": "Garlic (Allium sativum) is an old cultivated plant that has been used by man for millennia for its extraordinary taste and great healing power [1]. The earliest records of the use of garlic come from Egypt. The ancient Egyptians were well aware of its healing properties and ate garlic in large quantities. A Papyrus from 1600 BC depicts a strike by workers working on the construction of the pyramid, protesting that they were not given garlic. The well-known Ebers papyrus, a collection of medical prescriptions 3500 years old, mentions the use of garlic in many diagnoses such as heart weakness, headache, intestinal parasites, eczema, gynecological problems, etc. [2]. The ancient Greeks and Romans also highly valued garlic as a medicinal vegetable. They were convinced that garlic cures coughs and clears the lungs of phlegm and pus. Doctors in China and India consider garlic to be a versatile",
+   "outlet": "Journal of Biomedical Research & Environmental Sciences",
+   "date": "2023",
+   "url": "https://doi.org/10.37871/jbres1803",
+   "countries": [
+    "CZ",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Black garlic as a substitute for fresh garlic to reduce off‐flavor and enhance consumer acceptance and bioactive properties in cemen paste",
+   "text": "The effects of black garlic aged at different periods as a substitute for fresh garlic (FG) on the overall quality of pastırma cemen paste were evaluated during 90 days of storage. The addition of black garlic increased the phenolic content and antioxidant activities of the cemen pastes, and decreased the firmness, stickiness, pH and color values compared to CON (Control). Total aerobic mesophilic bacteria counts of cemen pastes containing black garlic aged for ≥21 days were similar to those of CON, but the counts of yeast and molds of black garlic added-groups were higher than CON during storage. Incorporation of black garlic to cemen paste increased the content of volatile compounds such as esters and terpenes with fruity and sweet notes, while the concentration of sulfur compounds decreased. In this way, the off-flavor of cemen paste was eliminated and its sensory acceptability improv",
+   "outlet": "Journal of Food Processing and Preservation",
+   "date": "2021",
+   "url": "https://doi.org/10.1111/jfpp.16246",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Fusarium Dry Rot of Garlic Bulbs Caused by Fusarium proliferatum: A Review",
+   "text": "Fusarium dry rot (FDR) is a postharvest disease of garlic crops causing yield losses worldwide. Fusarium proliferatum has been identified as the main species causing the disease. Symptoms begin as small brown lesions with a dehydrated appearance that can progress to cover the entire clove during the storage period. Symptoms on growing plants cause brown lesions on the basal plates and roots, and sometimes damping-off is observed. F. proliferatum is a polyphagous pathogen with a wide range of hosts. This pathogen colonizes garlic roots, remaining as a latent pathogen, and develops rot during storage. The pathogen can overwinter in the soil, infested crop residues, and weeds. The fungus can also persist on garlic cloves, acting as primary inoculum in the field and contributing to the long-distance spread. Using healthy plant material, rotating crops, burying crop residues, avoiding bulb in",
+   "outlet": "Horticulturae",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/horticulturae8070628",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Harmful Diptera Pests in Garlic and Onion and Their Management",
+   "text": "Garlic (Allium sativum) is a hardy perennial member of the onion family presumably native to Central Asia; however, it has long been naturalized in southern Europe and throughout the world. Onion, on the other hand, is used all over the world, and its consumption depends mostly on the income level of consumers. It is an indispensable vegetable in the kitchen of many homes. Onions take third place in vegetable production after potato and tomato in Turkey. Mites, nematodes, and insect species cause damage to these plants, reducing considerably their yield. Among these pests, the most destructive are Delia platura Meigen (Diptera: Anthomyiidae) and Delia antiqua Meigen (Diptera: Anthomyiidae). The crop losses can sometimes reach up to 100%, depending on the crop and density of the pest. There are different methods to control these pests that vary by the pest type and the crop being applied.",
+   "outlet": "IntechOpen eBooks",
+   "date": "2022",
+   "url": "https://doi.org/10.5772/intechopen.106862",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Growth and effect of garlic (Allium sativum) on selected beneficial bacteria",
+   "text": "The growing interest of consumers to the new probiotic product has led the industry to focus on it. But viability of probiotic strain has a big challenge during shelf life of food. Therefore, to know the effect of food additives on survival of probiotic is important. The role of probiotics, garlic and yoghurt on the health of humans is widely known. In this study, we focus on finding answers to the question of whether selected beneficial bacteria will survive in the presence of ground garlic solution or fresh garlic juice and obtaining the growth parameters of that strains. Disk diffusion assays revealed that while Bifidobacterium longum BB536 is the most susceptible (49.37 ± 1.07 mm), Lactobacillus acidophilus 74-2 is the most resistant (no inhibition zone) bacteria to the fresh garlic juice, significantly. However, the strains were not adversely affected in possible usage rates of garl",
+   "outlet": "Food Science and Technology",
+   "date": "2019",
+   "url": "https://doi.org/10.1590/fst.10618",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Garlic, Onion, and Cinnamon Essential Oil Anti-Biofilms’ Effect against Listeria monocytogenes",
+   "text": "Biofilms represent a serious problem for food industries due to their persistence in processing surfaces, from which they can cause food spoilage or, even worse, lead to foodborne diseases. Microorganisms immersed in biofilms are more resistant to biocides. The search for natural effective alternatives for the prevention and the control of biofilms has increased lately. The aim of this research was to test the antibacterial and the anti-biofilm activities of cinnamon, onion, and garlic essential oils against Listeria monocytogenes. The methodology highlighted first the effect of these essential oils on L. monocytogenes using disc diffusion and minimum inhibitory concentration (MIC) methods and then on initial cell attachment and six hours preformed biofilms. The inhibition of biofilms was assessed by crystal violet assay. Sulfides were the most abundant compounds present in onion and gar",
+   "outlet": "Foods",
+   "date": "2020",
+   "url": "https://doi.org/10.3390/foods9050567",
+   "countries": [
+    "ES",
+    "TN"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Drying of garlic slices by electrohydrodynamic‐hot air method",
+   "text": "In this study, garlic slices were dried with a new drying method, electrohydrodynamic‐hot air combined drying system, under different temperatures (55 and 60°C) and voltages (15, 20, 25, and 30 kV), and the effects of drying conditions on drying time, color parameters, rehydration capacity, energy values, and microstructure were investigated. In addition, experimental data were fitted into 10 different mathematical models that are widely used to select the appropriate model that could describe the drying behavior of garlic slices. The longest drying time required for constant moisture content was observed under 30 kV‐60°C treatment for 100 min, while the shortest drying time was observed under 15 kV‐55°C treatment for 160 min. Verma et al., Diffusion Approach, and Newton models were determined so as to find the most suitable model for the drying behavior of thin‐layer dried garlic sample",
+   "outlet": "Journal of Food Process Engineering",
+   "date": "2022",
+   "url": "https://doi.org/10.1111/jfpe.13980",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Morphological and molecular characterization of garlic (Allium sativum L.) genotypes sampled from Turkey",
+   "text": "",
+   "outlet": "Genetic Resources and Crop Evolution",
+   "date": "2022",
+   "url": "https://doi.org/10.1007/s10722-022-01343-4",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Modified atmosphere packaging of an endemic garlic species, Allium Tuncelianum",
+   "text": "Allium tuncelianum is an important endemic food ingredient widely used in Tunceli cuisine, Turkey, because of its health benefits, and its less tangy unique flavor and aroma compared to cultured garlic. In the present study, modified atmosphere packaging (MAP) of Allium tuncelianum, and changes in its quality during 28 days of refrigerated storage were investigated. This study is the only study on minimal processing of Allium tuncelianum. Effect of the initial gas mixture during storage was investigated using two distinct initial gas mixtures A and B: 5 % O2, 5 % CO2, 90 % N2, and 3 % O2, 8 % CO2, 89 moles N2 on molar basis, respectively. Samples were analyzed every seven days with respect to weight loss, dry matter, water activity, total phenolic content, pH, titratable acidity, ash content, color, degree of sprouting, and texture profile. Modified atmosphere packaging resulted in 3.7- ",
+   "outlet": "Revista de la Facultad de Agronomía",
+   "date": "2025",
+   "url": "https://doi.org/10.47280/revfacagron(luz).v42.n3.xi",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Milk protein and zein coatings over peeled garlic cloves to extend their shelf life",
+   "text": "",
+   "outlet": "Scientia Horticulturae",
+   "date": "2021",
+   "url": "https://doi.org/10.1016/j.scienta.2021.110571",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Diagnosis of Fusarium Species in Garlic Cultivation Areas in Gaziantep Province",
+   "text": "Garlic (Allium sativum L.) is an important crop for Gaziantep and Turkey. The aim of this study was to identify the Fusarium species that caused serious crop losses in the garlic cultivation areas of Gaziantep. A sampling was conducted in garlic cultivation areas in April of 2018 and 2019. Fusarium spp. were diagnosed according to their cultural and morphological characteristics as Fusarium oxysporum, F. poae, F. proliferatum, F. sporotrichoioides, F. semitectum and F. verticillioides. From pathogenicity test, all identified species were found to be pathogenic to the host plant garlic.",
+   "outlet": "Çukurova Üniversitesi Ziraat Fakültesi dergisi/Çukurova tarım ve gıda bilimleri dergisi :/Çukurova tarım ve gıda bilimleri dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.36846/cjafs.2022.77",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Garlic and breast cancer: how far has the research come?",
+   "text": "",
+   "outlet": "Phytochemistry Reviews",
+   "date": "2026",
+   "url": "https://doi.org/10.1007/s11101-026-10223-z",
+   "countries": [
+    "CN",
+    "ES",
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Inter-cultivar variability in the response of garlic (Allium sativum L.) to water availability: a functional basis for the improvement of garlic production under limiting climatic conditions",
+   "text": "Climate change, the foreseeable increasing world population and current global consumption patterns, pose new challenges for agriculture and world food supply. Climate change threatens agricultural production, especially in already arid and semi-arid regions such as the Mediterranean, where extreme climatic events (e.g. droughts, heat waves, etc.) in the last decades, are increasingly frequent. Good agricultural practices such as crop rotations, the efficient use of fertilizers, the appropriate choice of cultivation areas and a more sustainable control of pests and weeds can mitigate climate change effects on agriculture. Along with this, and given the probable water scarcity scenario, finding more resistant cultivars to environmental stressors (particularly water scarcity), is fundamental for an effective agricultural adaptation to climate change. A good understanding on intraspecific v",
+   "outlet": "RUIdeRA - Institutional University Repository (University of Castilla-La Mancha)",
+   "date": "2020",
+   "url": "https://openalex.org/W3117784659",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Examination of the Performance of Spoon-Type Planting Machine in Kastamonu Taşköprü Garlic Planting",
+   "text": "Garlic production and consumption are increasing worldwide, including in Turkey. It has a wide place on tables due to its taste and health benefits. Kastamonu Taşköprü garlic is also a geographically indicated variety known and sought after worldwide due to its sharp aroma. Approximately 20% of garlic in Türkiye is produced in Kastamonu. Garlic is the most important agricultural product in the Kastamonu economy. Thousands of tons of garlic reach consumers unprocessed, in the form of hand-tied garlic, and are placed on tables. Apart from this, netted garlic in markets, peeled garlic, puree, and black garlic, used primarily in sausage-pastırma-pickle-food sectors, are also processed in facilities in Kastamonu and marketed nationwide. Due to the intensive labor requirement in production, production costs and the supply of labor requirements limit garlic production amounts in the region. In ",
+   "outlet": "Kastamonu University Journal of Engineering and Sciences",
+   "date": "2024",
+   "url": "https://doi.org/10.55385/kastamonujes.1558417",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of glutamic acid applications on the yield and growth parameters in garlic (Allium sativum L.) cultivation",
+   "text": "Since exogenous amino acid applications to agricultural plants provide ready mineral nutrition for plants, they are widely used to enhance the yield and quality of crops as well as to strengthen resistance to environmental impacts. In the present study, the effects of L-Glutamic acid (GLU) (100, 200, 400, 800, and 1000 mg L-1) treatments on the growth parameters, bulb yield, chemical contents, and weight loss of Taşköprü garlic were analyzed. Given the findings, 800 GLU dose was found to have the highest values in shoot length and width, fresh weight, width, and length of the bulb, length and of large and small cloves, and yield per plot. On the other hand, the lowest results in total free amino acid, nitrate, polyphenol, ascorbic acid, and % ash amounts were obtained with 400 GLU, while the maximum leaf length and width was obtained with 1000 GLU dose. The first and third weight losses ",
+   "outlet": "Harran Tarım ve Gıda Bilimleri Dergisi",
+   "date": "2023",
+   "url": "https://doi.org/10.29050/harranziraat.1176239",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Differential response of softneck and hardneck garlic ecotypes to quality attributes for long-term storage",
+   "text": "The selection of suitable garlic ecotypes is necessary for better storage quality to meet domestic and export requirements. For this purpose, ten promising garlic ecotypes, including hardneck and softneck types (Kilis, Mersin, Kahramanmaraş, Araban, Yavuzeli, Taşköprü, Nevşehir, Ankara, Aksaray, and Tokat) were examined to identify superior ecotype/s in terms of storability without detrimental changes for 6 months in warehouse condition. Thus, weight loss, sprouting ratio, and titratable acidity increased, whereas pH and antioxidant capacity decreased in all ecotypes with an increase in storage period. In addition, dissimilar behaviors were detected in SSC, ash, total phenolic, and macro- and micro minerals among ecotypes in relation to the storage period. This study demonstrates that Taşköprü, Tokat, Nevşehir, and Ankara ecotypes presented the best behaviors during storage, which are co",
+   "outlet": "Emirates Journal of Food and Agriculture",
+   "date": "2022",
+   "url": "https://doi.org/10.9755/ejfa.2022.v34.i4.2845",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [],
+ "rejected": [],
+ "not_found": {},
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "status": "gemini_failed",
+ "error": "Gemini yanıt vermedi (gemini-3.8-flash: HTTP 503; gemini-3.8-flash: HTTP 503; gemini-3.7-flash: TimeoutError; gemini-3.7-flash: HTTP 503; gemini-3.6-flash: HTTP 503; gemini-3.6-flash: HTTP 503; gemini-3.5-flash: HTTP 503; gemini-3.5-flash: HTTP 503; gemini-2.5-flash: HTTP 404)"
+}

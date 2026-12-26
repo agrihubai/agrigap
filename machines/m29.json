@@ -1,0 +1,85 @@
+{
+ "machine": "m29",
+ "group": "harvest",
+ "tr": "fındık toplama makinesi",
+ "en": "hazelnut harvester",
+ "es": "recolectora de avellanas",
+ "date": "2026-12-26",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fındık Toplama Makinesi Ölümüne Neden Oldu",
+   "text": "",
+   "outlet": "Ordu Olay Gazetesi",
+   "date": "2024-09-04",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZEdpUUR3LUd5Yl9yazRQUmJ0d2Vub3lRZnBXSHU4ZEYwS2NkNDN5b29LN3pyRXJyY2NuR29qVWlFazdtZjB2Z1ZQUXVtNDFYZ1Ria3RQTHZpc2djOERKbWVmejREN18xZVhVMXkweVk3aWFxZVhBWEdmSHNqSUJuWk5SU2VUSXRLdkHSAY8BQVVfeXFMTUFidXlWdDlRcHlRZk91MVdIQVVRMkNEekZBUEoyWllmX1NtNlZsUklLZVo4cWlVQ25DSVppRzlhUHdwa0ExWERpaTBYWE5ZaU1oVERqQXhJTHY3YkVFU2xjSVBZUXhiaVA3YzNGaHp2THNIYkFSM3lyX3otaEd1Z294MzZ0eHNNSDdRSEcwenM?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Investigation of the Performance of a Pneumatic Hazelnut Harvester with Husker Unit Used in Türkiye",
+   "text": "Türkiye is the world's largest producer and exporter of hazelnut. Cultural practices, along with harvesting and husk separation, constitute the most significant cost components in hazelnut cultivation. When harvesting is performed manually, costs account for approximately half of the total revenue. Mechanization in hazelnut harvesting processes in Türkiye remains quite limited. Given the recent difficulties in finding labor, the issue of mechanization has become increasingly important. Reducing the demand for human labor and lowering harvesting costs necessitate increased mechanization. In addition to scientific research conducted over the past 30–35 years, imported hazelnut harvesters as well as domestically manufactured machines featuring mechanical and pneumatic pick up units capable of simultaneous harvesting and husk separation have begun to be used, particularly on flat or nearly f",
+   "outlet": "ANADOLU JOURNAL OF AGRICULTURAL SCIENCES",
+   "date": "2026",
+   "url": "https://doi.org/10.7161/omuanajas.2060364",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S2"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Fındığın Mekanik Hasadında Çalışanların Çalışma Duruşlarının Ergonomik Analizi",
+   "text": "Despite significant technological developments, the agricultural sector is seen as one of the most challenging and dangerous sectors in terms of occupational accidents and diseases. Musculoskeletal disorders (MSDs) are frequently seen in employees due to excessive handiwork and very different body postures of employees. Accordingly, determining which body posture is riskier in terms of employee health is also an important field of work in ergonomics. Hazelnut harvest is one of the important and labor-intensive work groups that need human labor in agricultural activities. Hazelnut, which has an important place in our country's agriculture, is harvested by hand, but it is also done mechanically with the spread of hazelnut harvesting machines developed by local manufacturers in recent years. In this study, risk scores were determined by examining the postures of the employees during the pic",
+   "outlet": "Tarım Makinaları Bilimi Dergisi",
+   "date": "2022",
+   "url": "https://openalex.org/W4313452711",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S3"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Research and Experiments of Hazelnut Harvesting Machine Based on CFD-DEM Analysis",
+   "text": "To solve the problem of difficult hazelnut harvesting in mountainous areas of Liaoning, China, a small pneumatic hazelnut harvesting machine was designed, which can realize negative pressure when picking up hazelnut mixtures and positive pressure when cleaning impurities. The key structure and parameters of the harvesting machine were determined by constructing a mechanical model of the whole machine and combining theoretical analysis and operational requirements. To explore the harvesting machine scavenging performance, Liaoning hazelnut No. 3 with a moisture content of 7.47% was used as the experimental object. Firstly, the terminal velocity of hazelnuts and fallen leaves was measured using a material suspension velocity test bench. Secondly, the gas–solid two-phase flow theory was applied comprehensively, and the motion state, particle distribution, and air flow field distribution of ",
+   "outlet": "Agriculture",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/agriculture12122115",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S4"
+  }
+ ],
+ "needs": [],
+ "rejected": [],
+ "born_for": {},
+ "not_found": {},
+ "counts": {
+  "news": 1,
+  "paper": 3
+ },
+ "status": "too_few_sources",
+ "linked": [
+  {
+   "id": "c43-P5",
+   "crop": "c43",
+   "crop_tr": "Fındık",
+   "crop_en": "Hazelnut",
+   "strength": "medium",
+   "machine": true,
+   "tr": "Fındık Hasat Makinelerinde Yüksek Ürün Kaybı ve Mekanizasyon Yetersizliği",
+   "en": "High Nut Losses in Hazelnut Harvesting Machinery and Limited Orchard Mechanization"
+  }
+ ]
+}

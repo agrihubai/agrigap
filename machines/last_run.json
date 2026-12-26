@@ -1,9 +1,9 @@
 {
- "started": "2026-12-24T15:55:38+00:00",
+ "started": "2026-12-26T15:17:13+00:00",
  "machines": [
   "m36",
-  "m19",
-  "m04"
+  "m29",
+  "m25"
  ],
  "models": [
   "gemini-3.8-flash",
@@ -27,58 +27,56 @@
     "gdelt/spain: HTTP 429",
     "gdelt/spain: HTTP 429",
     "gdelt: 0",
-    "gdelt 65s",
+    "gdelt 70s",
     "openalex/tr: 0",
     "openalex/es: 0",
     "openalex/en: 0",
+    "openalex 1s"
+   ]
+  },
+  "m29": {
+   "status": "too_few_sources",
+   "sources": 4,
+   "needs": 0,
+   "rejected": 0,
+   "log": [
+    "google_news/tr: 1",
+    "google_news/es: 0",
+    "google_news/en: 0",
+    "google_news 4s",
+    "gdelt/turkey: HTTP 429",
+    "gdelt/turkey: HTTP 429",
+    "gdelt/spain: HTTP 429",
+    "gdelt/spain: HTTP 429",
+    "gdelt: 0",
+    "gdelt 82s",
+    "openalex/tr: 0",
+    "openalex/es: 0",
+    "openalex/en: 3",
     "openalex 2s"
    ]
   },
-  "m19": {
+  "m25": {
    "status": "ok",
-   "sources": 90,
-   "needs": 5,
+   "sources": 55,
+   "needs": 8,
    "rejected": 0,
    "log": [
-    "google_news/tr: 29",
-    "google_news/es: 30",
-    "google_news/en: 30",
-    "google_news 4s",
-    "gdelt/turkey: HTTP 429",
-    "gdelt/turkey: HTTP 429",
+    "google_news/tr: 7",
+    "google_news/es: 3",
+    "google_news/en: 20",
+    "google_news 6s",
+    "gdelt/turkey: {}",
     "gdelt/spain: {}",
     "gdelt: 0",
-    "gdelt 67s",
-    "openalex/tr: 18",
-    "openalex/es: 10",
+    "gdelt 59s",
+    "openalex/tr: 0",
+    "openalex/es: 0",
     "openalex/en: 25",
-    "openalex 3s",
-    "gemini 288s"
-   ]
-  },
-  "m04": {
-   "status": "ok",
-   "sources": 64,
-   "needs": 5,
-   "rejected": 0,
-   "log": [
-    "google_news/tr: 2",
-    "google_news/es: 2",
-    "google_news/en: 30",
-    "google_news 4s",
-    "gdelt/turkey: HTTP 429",
-    "gdelt/turkey: HTTP 429",
-    "gdelt/spain: HTTP 429",
-    "gdelt/spain: HTTP 429",
-    "gdelt: 0",
-    "gdelt 85s",
-    "openalex/tr: 4",
-    "openalex/es: 1",
-    "openalex/en: 25",
-    "openalex 2s",
-    "gemini 399s"
+    "openalex 1s",
+    "gemini 461s"
    ]
   }
  },
- "finished": "2026-12-24T16:12:00+00:00"
+ "finished": "2026-12-26T15:29:44+00:00"
 }

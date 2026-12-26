@@ -1,0 +1,996 @@
+{
+ "machine": "m25",
+ "group": "harvest",
+ "tr": "pamuk toplama makinesi",
+ "en": "cotton picker",
+ "es": "cosechadora de algodón",
+ "date": "2026-12-26",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şanlıurfa'da Pamuk Hasadı Toplama Fiyatı Belli Oldu",
+   "text": "",
+   "outlet": "Urfadasın",
+   "date": "2026-09-29",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT3liT0J0Wko5Y201YjdSWTdtcDBta2lsdFhmSlRfbjdxdWJseUVUR1F6V2pGRTl0Wld5UWJWU2FpUlcydm1uQUF2OExGSG9qYVhMa0Y4a05ySkE5Y21raFZhUHpxd1Vya2RsVXZmRVFBUDZYeG5HWmNiU2xTRXN5QmVB?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hamdi Gemici; “Çiftçimizin yanındayız, tarımda güçlü modeller geliştirmeye devam ediyoruz”",
+   "text": "",
+   "outlet": "Egeyön Haber",
+   "date": "2025-06-27",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTlNMMFYxVWNPZTk4aDNfM0FQSlprTzhoWWRSNkNwc2NKcVhjd3ZqZzlIeE5SRnduMDVaVjRBTnhkOVUzVW5ma0lpX3VZTWlWMEs0ejNmN1Izc3hCYVRRZzd0c2pWc1lRUnlJbFpsZUlwcDl1X01SZ3RtelV6cE1jcVZER0lMbF96bW9DV1FFMm9fM2hpRkpuanRBQWthN2pDR24tSm1xUm1xdS1rdDhnZG9CbVBJa3lqY3FVeXYwT1M?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Adana’da Pamuk Toplama Makinesi Ücretleri: Dekar Maliyeti ve 2026 Hasat Detayları",
+   "text": "",
+   "outlet": "Medya Yenigün Gazetesi",
+   "date": "2026-09-14",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT3dnd0FUZUNoSnptdXB3RzladGotalFTY1g2SnBVSW5jRWd4V3JqYURSRjJPMjJGN0IyUWxrWU1OY3YwUHM4MVBNWEdtNERVVnpiUkdyWllJQTVJMXZ2bVFGc2NSeElPZzhvYXRKRTU0QVZDcUN0OFE0SXRldjZaODhVOUQtUTE5Ynp6RElxNGbSAZYBQVVfeXFMTlJMNTdkUlZrSTFxQnZoUzNwRVdrM29TVlJ3QVZvX3BpT1c5U09PclJFTVNCV20ycF9SZDJPbWNYNG8teFBkWXA2Q0pXUVdlS2taLS0ydHA2YVRaa1I5TzN3bTI5eG5uWk00bGY0RmlISW1kdElkV1FqUzdDREpFR2xJdXZ1bEtfRHZpME1vYXFXTUR2d2ln?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Diyarbakır’da Pamuk toplama fiyatları belli oldu",
+   "text": "",
+   "outlet": "Bismil Haber",
+   "date": "2024-10-04",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMFhlYWlaSlBJMG5qMmFzMnFjZjI0SnZHSzF6dm1fclRsZVppYVFTTUUzdGFKaEoyUUxoaHE2bU9uQ0F1X0ZiOVFYQ09NTmJicDFYZWJ3UlBrM25GOHpxRzNPMzNoQ1dKNXY2eERHODBpalJBRkRUUlRyQVZ2SWxSVzFDOXE?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şanlıurfa’da 2025 Pamuk ve Mısır Hasat Ücretleri Belli Oldu",
+   "text": "",
+   "outlet": "Urfagaste",
+   "date": "2025-09-24",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeGpKNjFVVDlhd2xSYm80VE5sc0lLSDUxZjRuSjdLaHBTYUxaQ3BKRnNLbkVfZnFQUmZCOXhQSkRBbkNRR2xhOWg2Nm5uWE5iNTVxa3JXRk1qSWNPOUZJMjV2U2ZQcnpMQ19MbTlLbFBNbjF2VWRRcWh4LWEyV1E4UmwyMGxSQWRCQmxXMi15NUZMM1JlTzlVaGRrSdIBoAFBVV95cUxOWDZHVmxPSnBQaFB4SExGOU1FTS1NWHJERHhvbTRtM1JWbThoYVV4RUdQZWw3SlBDMXd3UlBOX0RHUVhLd0xPMVhtVWpEMGl3WjJFTEhybnFiVmoxNW5BSDVjQkZaZXVxVms0UmJqTW9DODQ5R3U4Y2ZHR2x2MExCWWxsRllCWVBvTHJLVkpidTI3NmxqSHVqYkh2WnpEVWVl?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Diyarbakır’da bir fabrikatörün çöküşü: Varını yoğunu sattı!",
+   "text": "",
+   "outlet": "Mücadele Gazetesi",
+   "date": "2026-06-10",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNW1tOU91UTJNSHYwSkw0Q0Y2aUFLRkMzRnF2ckhWSUlrN0FGRWdQNW9rSVY2MVl6Tm83MnZUQkhRY01fWGNMYVYwb0dqSmtwLUpBcmR5ZWxiMUhpRjF2bEsyTEc5T0VWUWFvNklLWDdrbV95T25UZlhoeGVfV1dYTnk1Vkxqem9qaVpUYWhRZ210RkhKZGU4?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Pamuk ve mısır biçim fiyatları belirlendi",
+   "text": "",
+   "outlet": "Urfanatik",
+   "date": "2024-09-20",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55UlEtN3c3ZVg0LU5rclpQM0h1Tk9iT0lyd3pfMEZORmFNSWhyLUNIaWc3MXFMRTV6a19zUTM4Mjl5NV9uMkt5ZDdpWlZlczdPVk01LThBejlmdnB3NWdJMTg0ekNuVVlERWd4ck1kbXVlaWh2aFE?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La campaña del algodón se desarrolla en Córdoba con un 8% menos de superficie",
+   "text": "",
+   "outlet": "El Día de Córdoba",
+   "date": "2026-09-28",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFpXNEhUUzhzS0k5c1VvVk1OM3l2Qkpid2djYkxVUUtPdUFmTXhHaDBnYXNxYUxkVS13QUIyblB6a3FOVVRHTlRwOFlPTDVCU0t4WFo2ajQ5U1E0a28zNm1XWUExSk5tVHRtdDV6RjBqZ28yeFhwVmlhWFZZNEU0TjFvU1lXNEFBYjBIUkx4cnFuQlRud0840gGcAUFVX3lxTE9GU19ld3NsakFfc05wbmxBeGxXMkJvbk9BZmMxNTBxMWk5TTFFSVZ0cHNTdENOLWk3dURCbFZuNUNLQmxablNDLUhpRHlzbk9acGNhV2dFSDdlb0ZOOHEzemRHVmgzQ2ROTkNKM1dYWUpINlFFVVZ3c1NKc2RZME9IT1Q1Z1NiNDRTNEV2UnM5THhWcTNqTkJxZEhKMw?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La lista de todos los decretos delegados y DNU que el Senado le rechazó al Gobierno",
+   "text": "",
+   "outlet": "Memo.com.ar",
+   "date": "2025-08-22",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FTDEzeTVjTFFrNm41MHdZYTdzTGlSTVc2cV9OQTJta19XTDRVQWQyaW1ybHNRNzBKMW1TNzVLcGoydTFGLWNxOTQtNHZjZllTSEFKRmFQbjN5a1R5c0HSAboBQVVfeXFMT2FLYzJ6WXZaeG1OUEZZMThSQ0hUYlZjcm16LXJWY3pRQmI5LVlRaUswSnNxbWNNck14QU5wRWFWNGQ2ZzVFUElPR1FGb3J5cVZFQUxKb3FuM29iLWpzRy1tRlpxcVhlN1RPdmhGSERzTVNSRGctSnA3RmhXVHk0a2VlQXBCaDVhaDR3Q0h0cWswT1NWNXJrdzhDb2dhYVdMWG0wdU9RSXRoYk5pR3JGTE5hanB0c3VRd0dR?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El Senado frenó el decreto del presidente Milei y el INTA vuelve a fojas cero",
+   "text": "",
+   "outlet": "NewsDigitales",
+   "date": "2025-08-22",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVUJNZXlyX244OUp5YTlhWUUwZ25hSlBKT2tmVFByTGpDUlNlMnBBVHpzalo2ai1PNE9NNmRiNGdQcTFpaUw2bzg2LW1QYVB1LTVzcW1sQ3BWRGp5cEU2QzB3VFRKaEZSall6NkFZaW85NjJjUGE5UDJnbTYwZHc2YWJVUF9LU2ctdkg1V3ZuLTUtODlrZDdWTXRBVVMtY0lzOE1TNTBaemFNVzRKZUN5WGpYX0hRTFBZaEN6cg?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "5 Signs Your Cotton Picker Needs Aftermarket Parts Before Harvest",
+   "text": "",
+   "outlet": "New Pelican",
+   "date": "2026-10-17",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdURuZmhqRzhFQS1CV1RTcTg1a0lOX01nazMtb2tkd0tHNzVocmFwTFh5eWFXRDhibC14azFtSkJrWnZhS1FtZWxQanNqbUNhYUlvX2F1LWV2UDNyX2xFdmxtdjh5MjNNMzVhd0dzdzNfbE1kamhCY3hLWVZ2c1FsNWhyZGJpNWNDLVRFT2E1ODdDakpReTJxbHlUYWZIdWI2TW84Rg?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "A Thank-You to the Alabama Cotton Farmer",
+   "text": "",
+   "outlet": "AGDAILY",
+   "date": "2026-11-25",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LRThJb3BWVnJqc0poWVdfZlBGcnFOQVo2ZXU4SThYZkJsaW81dFdXUS1EVWhla211aU1RdmN5ZlVsdFQ3eXVzTHplQkdzYW03YXJqSHFsZkRJVV92bDlwMGpfTlNIZmQ1YnJMTEUyQQ?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Cotton Gains Ground As Rising Energy Costs Pressure Polyester",
+   "text": "",
+   "outlet": "RFD-TV",
+   "date": "2026-04-23",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWjdKTjd3TFhCQktPcGhuajZtNGtfRHpsNkZBckU3Ri10UDQxUEVTd18xZF91djlxNTF0Uk5oZy1pSC1Rd0lydUUzSjNqOHlVdDctNzdzOFVhUGdQZW81d0NwWFNKb3dJNzk4Ym55WGxRbmdrVlR1SlZmZk8zc2huRHJvdXR6TFNqRUVZ?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Cotton picker fire leads to smoldering modules",
+   "text": "",
+   "outlet": "Farm Progress",
+   "date": "2026-01-02",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85T3o0bWhJT1hxbDMwX2NvSWpLTXlVVVpBX3p3SnN2dkFEdjBzc2RkUUY3ZkRjN2hVdE5xZlZJM2lGeHRac1dETHJrZlV0U1A0SEpuSmlicEFvR2dlT0ZGSnBBcWctMHVmekVLeQ?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Georgia Cotton Commission: Harvest Fuel Relief Program Announced at Opportune Time for Farmers",
+   "text": "",
+   "outlet": "Southeast AgNET",
+   "date": "2026-10-21",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb1VZdDJCZjVySEl6Ny1PWGozVEtQLU14aUE4bC1GNUJsOFdyOHM3eGU3a2xHYmFrbzN2X25XSXJCZVlnODcydDk2YmdrZllXZzlMR1c1cS13eGd2RXFmeFdFLVdlN3lmUzA0WnQ0Zm9mSHU0MGM0emprbDlXNElhUnBsTHNQQ3RoT3RaTEdCdzkwbmxjLVNKdWZ5b2FfRGxYdXhlSkJR?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Cotton Picking Machine Care: Fix Parts Before Next Season Starts",
+   "text": "",
+   "outlet": "AgWeb",
+   "date": "2025-12-24",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SdW5wSWJMZjBETTdvSkVGZkRyMnJNWUJGMkVtVHgtb2tDQldiZHpKU182WFZpd0w5RHZWZ0VpSE13eFdhOWhhREI3WU1BVEJVWlFJY1pUSm1GbTNQRzJHQnpYVW5sRUJVSGc?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "John Deere Cotton Harvester Price and Cost per Acre",
+   "text": "",
+   "outlet": "Farmonaut",
+   "date": "2026-01-27",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY0gtQi00bU9ac0xSaURJWFl0UVhvWTVITXJLemdiY25JazRXcjVFNHc3elZzSVVrNWlDd0lxNVdpS21iajByQXJkVWxFVWJvbzBfeG9wWTdEYzAtMmtkR25zNjdFNkV4M0NwVUQ0ekdKSUpwVHNMVEY4RWpWcXBPZUhDOA?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Farm Equipment Costs Climb Sharply Since 2019",
+   "text": "",
+   "outlet": "RFD-TV",
+   "date": "2026-03-26",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82aXVRRWJMR2E4ejZGZ1BtZ1c3LTNoaWpSeEhTa3ctUEc4eERnUDdPdndtdDNjRXFVSjRRYVRIT0RuaTBYdHlyeWY5R0xaMThRdXhsbnUwR0lyVUZ3UzZEQ1JEVW4wNGp0SU9Tb3FmMUZfV191YWc?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Farming Can Be a Fire Hazard",
+   "text": "",
+   "outlet": "Successful Farming",
+   "date": "2025-10-06",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRnZEUDRJSFp6cXEzRHlXU24tWHY5cmdWM3Y0cThFVWtUSVRCWjVycjRxbTRRSXBoWTVsTTFaTXJsS3RhSWJyMTJnRWd5ZG1Id1lUNldMUDRzZmt5UHlNUFFWS0Q1TXdCTElob3JRbGoyZ2dSNGJqcU4zZ0xSTWRqSmtVY0JHMElBMzMtSg?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "China's Xinjiang emerges as production hub of cotton harvesters",
+   "text": "",
+   "outlet": "Xinhua",
+   "date": "2025-04-24",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ud09naFJFeUpsSWwxanZvWEFrc0VZcHAyQ2xJZ0tkaktoeGVrUXR6MGV1Zk0yNjlGUk90bkc3U3c0U1J6TTZJbU52b09YSlpZNXpaWUxVQXQ4WFUwVDhYOFdGbmVNdlRyd1ZRUDNjbzlvU0JSYXVPSlpLcVg?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Southern farmers face rising harvest costs due to expensive diesel",
+   "text": "",
+   "outlet": "Farm Progress",
+   "date": "2026-10-19",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUDBZZXhseTdfZjNlTjZfcGFzYVFqWDFOU2JsdU9OaF8xQVJBVlRoQXZaSjZ6XzBoWmROeTBLSlZGMTRidWJOUks3RjRHNUQ0SVg2Rms2TWVacmY5amZuN19JMTFxVEx5V3NWVHljZy03TGpMUDRPTEdiaEs2TURrS1NRQXNLeGdnQnpoekVneks3NzJ4YkJyd3Z0S1hHUDB4QlludVV3?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Hurricane Devastates Southern Cotton Crops Just Before Harvest",
+   "text": "",
+   "outlet": "Claims Journal",
+   "date": "2024-10-01",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81eXJUVjdpODVEYWxrbHdVeTRGczhMUjhscW9sTllhbWF0NlY5ODhCRnhwV0UwSDJUdlVNT3pSdXRpd092TFZhQTlHdWM2QngxaTdEaHp2SkFCVF9zMWdnTGhGVnhLbVBrdGhOZXZ1Q1ZOUUk?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Harvest Cost Increases Tightening Margins for Southern Row Crop Farmers",
+   "text": "",
+   "outlet": "Oklahoma Farm Report",
+   "date": "2026-10-12",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSEVXbk5uelRWNnVKUzRMRDdycWVWMERnNzZWLU5GUEtPS2kxc1JLckhQSXhHbThqQXpFODR3SXBsaVZUU0wtdW9zN2c4UmFXM2ZCOE1CLVZZSE9fWlZxYjVWd0dURUhNWUswOHpWUjF2SW9xWDZ1d0ZrbW1sS1FHZE1MSGRKeTNIOTVVQTFkUXpSczZPOGprRHB6bGJBNWExVWRfbk12ZnZfQlotWjQ4V2dVNlB4dzFKTVE?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Farmers are still reeling months after Hurricane Helene ravaged crops across the South",
+   "text": "",
+   "outlet": "MPR News",
+   "date": "2024-12-22",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQndfZXM4dUV5RDNZMk9wdVlCYldDcWE0UDlBOTY4eEc0LVlGdTRNbnlmQ0dLU1AtNEVYY0JENjRkVE80VUROb0NQVmtNemgyTzN5Q1BFUjZGeHNMNVJBYVV1c1VRTG1RaUlOTUZRa3dKdHZWQ2VfY25jMkxHcHVTcTBVU2VhMHN1UWhkYlVHQzFablliSlJ0OGpMd0VPS3ZUMGVYYUh5MzV6bElDa2lkNlhfeGdBM0J0T1RB?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Texas drought, shifting markets shape 2026 crop outlook",
+   "text": "",
+   "outlet": "AgriLife Today",
+   "date": "2026-01-27",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa3RKN29ua1doSFFiYTRjT0xOcGtBMUNYTTJjQ25jR1FNNGpBZjhERXVJR3ZGUjMtTkZ3c2NwQ3JDY1NLVjYzRFZnREdQR0p4MVJEWTViam1oRVNIQTJlNHRKeElWZVdSLW4wUFdvRm1qeC13WURfc1dRNF9meVdNOExCVkc0cG1zVElkREpURUNVMmNDM1d3TWxJaldJdw?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Cotton-picking electric robot could boost farm output by up to 20%",
+   "text": "",
+   "outlet": "Electrek",
+   "date": "2024-02-12",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYUQ5eU9CR1RId09VQlNwQkRhM3o1MzBoYmo2c241ZWVrVDlWOGJKOXVTS1RmWDkzdFdSZXNZaTVoUDMtd1A1ZnMzdFoxNm9vbjdqR1VUX3pZdUJxajJZeS1fd0JUS0RGYW13MV9WTGs4dkRKUVk5d0szZjRwRWpoM0Q4QzVQc1VGb0toU2h6ZzhxX01tZnNNNjBMWGVBQQ?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Hurricane Isaias Destroys Up to 95% of Florida Panhandle Cotton Crop",
+   "text": "",
+   "outlet": "AgWeb",
+   "date": "2026-10-16",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObURwQ1lONVotSkZVT2U4ZDhObERDRk9ZWDFCS2RkeDY4YUZiTFFGLThqMXZWRlFfVVlKWElENVNmbUtxUFBHS25zc25rRW9kcXZQTzhRdHFGQmx4WU9OS01RTmItVHFjalJxMWlRTDliUHZ6eUhhSXhkWVJQLTAxdnZiTy1WUFNpNFB3RGtPLWdscnVTQVpKVmhsY1AzemM?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "UADA Analysis Shows Arkansas Farmers to Suffer Losses for Corn, Cotton, Long Grain Rice, Soybeans",
+   "text": "",
+   "outlet": "Successful Farming",
+   "date": "2025-10-10",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeWN3cW0zOHZmdFdpM1QzSU8xUE1lWXRDSjU4U3lqUnR6TW5vZnN4U2hQRjVaQTJhenQxT2hLSzQxTVJuemRKNlItQTVTRktZM2R5bDJrVmVlUUtwX09hQTRpdXZFUzZYdE5rSTRKYmY1Tm04WjdWbUxSRnRubkxZbHJXdXgyZjhpLUM0YUMtRDEybU8yUnMxV2pKTHpnalRJdXpFTnVhX0pFdGU2bk5IREZVNVR3QllONG84ZmtWWDF4WVpJck5uTDNSSHBTcy1LYkZUTWdJWQ?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Squeezed by costs: why these cotton growers are planting 148,000 orange trees",
+   "text": "",
+   "outlet": "Farm Online",
+   "date": "2026-01-09",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSkFubWxMQVZoLWl5NW54dDZxU2Vfdk82X3ZzZC1WNlVFTW0zbzdUQU1JQTFxTWlJd0ZpTGtrMGV4ZTVaSUxxeVB2Y1d0SVozMEtBaE5qVV8ycF9tYVV3c2dKSzNzOEdjazY2U1NCZ0xNcW8wZjhxYW5fd096aG1Edi1HUDJRLWVWUElRaDZyTVNBOFBCZDVRYUVac3ZrSEJXNTVrRlRMc3dsNTlWWmRv?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Harvesting Equipment: 7 Types, Used Prices and Costs",
+   "text": "",
+   "outlet": "Farmonaut",
+   "date": "2026-11-12",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLTRYeVFyNkMzYXh5Sm5UOFd4cEVrME1ITlpOWHExbldSU3pHVnJhZl9Nc3BGTjZOalJvNWRxNm1pT29BS2dsMnlaaVdseV81ZmN4NFU0RjE3U3E0U1BIQkZQRGNxUTI4Nm1ZWmxTR1hhbFlsVk9fZGR0WGl0UUZCd1dqY0QwZmM?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Combined cotton picker with interchangeable devices",
+   "text": "Weather conditions in the risky cotton growing area largely determine readiness of the agricultural background of the cotton field for machine harvesting of cotton. A combined cotton picker with replaceable horizontal spindle and vertical spindle devices was invented. At full (85-90%) opening of cotton bolls, an option of a cotton picker with horizontal spindle is applied, and at incomplete (55-60%) opening – an option with vertical spindle devices is applied. Field trials of a cotton picker with removable devices were carried out. The estimated parameters were completeness of cotton harvest, residue on bushes, losses to the ground, debris and moisture of harvested cotton. Use of a combined cotton picker allows to harvest cotton selectively at full and incomplete opening cotton bolls. Productivity and cotton-picking quality has increased.",
+   "outlet": "IOP Conference Series: Earth and Environmental Science",
+   "date": "2021",
+   "url": "https://doi.org/10.1088/1755-1315/677/5/052021",
+   "countries": [
+    "UZ"
+   ],
+   "via": "OpenAlex",
+   "id": "S31"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Spindle Diameter Effects for Cotton Pickers",
+   "text": "There is concern that changes to the operating speed and size of spindles on cotton picker harvesters over the years have resulted in a general decrease in cotton fiber quality, especially spindle twists, preparation, and neps. Previous research showed that spindle speeds of 3000 and 4000 rpm had more detrimental effects on cotton fiber quality than a spindle speed of 2000 rpm. Field tests were conducted for the 2011, 2012, and 2013 crop years by the USDA, Agricultural Research Service, Southwestern Cotton Ginning Research Laboratory in Mesilla Park, New Mexico. Three cotton varieties were grown each year under irrigated conditions near Las Cruces, New Mexico, and harvested with cotton pickers equipped with spindles having diameters of 1.27, 1.43, and 1.59 cm (1/2, 9/16, and 5/8 in.), using a ground speed of 0.85 m s-1 (1.9 mi h-1). Spindle speeds were 2000 rpm in each case. Pickers with",
+   "outlet": "Applied Engineering in Agriculture",
+   "date": "2017",
+   "url": "https://doi.org/10.13031/aea.10991",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S32"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Performance Limitations and Ergonomic Challenges of a Battery-operated Hand-held Mechanical Cotton Picker in India",
+   "text": "Aims: The mechanisation of cotton harvesting in India is essential because of increasing harvesting costs and the declining availability of farm labour. This study aimed to evaluate the ergonomic suitability, field performance, and acceptability of a battery-operated hand-held mechanical cotton picker (HHMCP) compared with manual hand picking. Study Design: Split-plot design Place and Duration of Study: The study was conducted during the 2022 cotton season at two research farms of ICAR - Central Institute for Cotton Research (CICR) at Nagpur, Maharashtra, India, and the Regional Station of ICAR - CICR at Coimbatore, Tamil Nadu, India. Methodology: Field evaluation included measurement of output capacity, post-harvest losses, and picking efficiency. Ergonomic assessment was conducted by determining physiological workload, discomfort perceived by workers, and drudgery involved in the picki",
+   "outlet": "Journal of Scientific Research and Reports",
+   "date": "2026",
+   "url": "https://doi.org/10.9734/jsrr/2026/v32i104544",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S33"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "On improving productivity of a combined cotton picker",
+   "text": "The article presents the results of research on increasing productivity of a cotton picker by increasing capacity of the bin for accumulating cotton. A technology and bladed firmer were developed for local, layer-by-layer cotton compaction separately in the back and front of a hopper. The modes of operation of the compactor and the required length of furrow have been established, which allow collecting a full basket without manual ramming of cotton. The proposed solutions made it possible to increase the capacity of the cotton picker basket 1.4-1.6 times. Productivity of the machine has increased by 10-15%.",
+   "outlet": "IOP Conference Series: Earth and Environmental Science",
+   "date": "2021",
+   "url": "https://doi.org/10.1088/1755-1315/868/1/012004",
+   "countries": [
+    "UZ"
+   ],
+   "via": "OpenAlex",
+   "id": "S34"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Occupational hazards and health cost of women cotton pickers in Pakistani Punjab",
+   "text": "BACKGROUND: Farm workers and female cotton pickers are exposed to residual impacts of pesticide use in cotton production, in addition to dust, ultraviolet radiation, etc. Cotton picking causes various health hazards among cotton pickers with varied health cost. A soil bacterium known as Bacillus thuringiensis (Bt) is incorporated in cotton seed through genetic modification and it has resistance against certain bollworms of cotton. So it is considered that Bt cotton fields have less pesticide exposure compared to non-Bt cotton fields. This study was designed to examine and compare the impacts and health cost of cotton picking among female cotton pickers working in Bt and non-Bt cotton fields. METHODS: The study used the data collected from Vehari district of Pakistani Punjab. Health hazards and associated health cost of the respondents involved in Bt cotton picking were compared with thos",
+   "outlet": "BMC Public Health",
+   "date": "2016",
+   "url": "https://doi.org/10.1186/s12889-016-3635-3",
+   "countries": [
+    "PK"
+   ],
+   "via": "OpenAlex",
+   "id": "S35"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Automatic Calculation of Loss Rate of Cotton Pickers Based on Deep Neural Network and Image Processing",
+   "text": "The loss rate of cotton pickers is an important indicator to measure the quality of cotton pickers, which is directly the vital interests of cotton farmers. To obtain the loss rate of cotton pickers in real-time, this paper takes the cotton field images after a cotton picker harvesting as the research object, combines the deep learning method and image processing technology, and proposes a method for calculating the loss rate of cotton pickers. First, nearly 5,000 ha-rvested cotton field images were collected manually to establish a data set. Then a lightweight Yolov5s neural network model was constructed to detect the cotton areas in the image and obtain the regions of interest (ROI). After that, each ROI was processed by binarization, dilation, erosion, and masking to obtain a more accurate cotton area, which excludes cotton husks, branches, and leaves in the entire image. Finally, a c",
+   "outlet": "International Conference on Machine Learning and Machine Intelligence (MLMI)",
+   "date": "2022",
+   "url": "https://doi.org/10.1145/3568199.3568219",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S36"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Performance Evaluation of Power Operated Cyclonic Cotton Picker",
+   "text": "A cyclonic cotton picker was developed and its performance was evaluated on the basis of output capacity, picking efficiency, trash content and collection efficiency at the aspirator speeds of 4500 rpm, 5500 rpm and 6500 rpm, and at the pickup pipe diameters of 18 mm, 25 mm and 32 mm. A maximum output capacity of 8.29 kg/h with maximum picking efficiency of 93.27% was determined for pickup pipe diameter of 32 mm at aspirator speed of 6500 rpm. A minimum trash content (6.59%) and maximum collection efficiency (98.67%) were also seen for the aspirator speed of 6500 rpm when a pickup pipe diameter of 18 mm was used. It was found that the developed cyclonic cotton picker performed better when the aspirator speed was increased. Also, the fuel consumption was found to be 0.77 L/h, 0.96 L/h and 1.30 L/h at the aspirator speeds of 4500, 5500 and 6500 rpm, respectively. Cost analysis was also per",
+   "outlet": "Current Applied Science and Technology",
+   "date": "2024",
+   "url": "https://doi.org/10.55003/cast.2024.258447",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S37"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Intervention of Cotton Picker in Drudgery Reduction of Farm Women",
+   "text": "Cotton is one of the hugely grown commercial crops in India, mainly in the states of Punjab, Haryana, Rajasthan, Gujarat, Maharashtra and Madhya Pradesh, Telangana, Andhra Pradesh, Karnataka and Tamil Nadu. Provisional data from the Meeting of the COCPC (2021), says that India stands first in the world in acreage with 120.69 Lakh Hectares area under cotton cultivation i.e., around 36% of world area of 333 Lakh Hectares. India is in the top position in the world with an estimated production of 362.18 lakh bales during the cotton season 2021-22 i.e., 23 per cent of the world’s cotton production of 1555 lakh bales. Telangana, the study area produced the highest cotton in South India region i.e., 66.45 lakh cotton bales in 2021-22 season, 14.63 per cent higher than the previous season. This shows the immense potential of the cotton production both in terms of employment and economy. ILO (201",
+   "outlet": "AHFE international",
+   "date": "2023",
+   "url": "https://doi.org/10.54941/ahfe1003960",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S38"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Performance evaluation of knapsack type portable engine operated cotton picker",
+   "text": "In India entire cotton is handpicked by human labour. It is not only a slow process but is extremely tedious work. Manual picking of cotton is labour intensive, requiring 1565 manhours per hectare. The knapsack cotton picker was required to suit one-man operator. It was tested in the laboratory in terms of fuel consumption, picking efficiency, trash content, pressure at the tip of pick-up pipe and pressure of the collection drum for speed of blower (2500, 3500, 4500 and 5500 rpm), diameter of pick-up pipe (20, 25 and 30 mm) and opening of blower bowl (50, 75 and 100 %). Fuel consumption (l/h), picking efficiency (%), trash content (%), pressure at the tip of pick-up pipe (kg/cm 2 ) and pressure of the collection drum (kg/cm 2 ) ranged from 0.72 to 1.31, 94.42 to 96.85, 8.16 to 11.33, 0.035 to 0.076 and 0.023 to 0.047, respectively. From the results laboratory performance the cotton picke",
+   "outlet": "INTERNATIONAL JOURNAL OF AGRICULTURAL ENGINEERING",
+   "date": "2016",
+   "url": "https://doi.org/10.15740/has/ijae/9.2/156-162",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S39"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Electrification of the mechanical drive of vertical spindle cotton picker drums",
+   "text": "The article notes that the existing mechanical drive of the vertical spindle drums in the cotton harvester is complex, with uncovered multi-stage gear transmissions that create a strong noise, and engagements that do not occur throughout the height of the tooth. The drive of the first left drum is particularly complex, as the movement from the apparatus gearbox is transmitted through six gear engagements. Open gears quickly wear out, which disrupts the chessboard arrangement of spindles and reduces the completeness of cotton collection. It is believed that almost 80% of cotton is collected by the first pair of drums. Frequent disruptions in the chessboard arrangement of spindles of the first pair of drums, therefore, greatly affect the completeness of collection. Therefore, the authors propose to improve this drive by electrifying it. They recommend replacing the machine’s distribution g",
+   "outlet": "IOP Conference Series: Earth and Environmental Science",
+   "date": "2023",
+   "url": "https://doi.org/10.1088/1755-1315/1231/1/012003",
+   "countries": [
+    "UZ"
+   ],
+   "via": "OpenAlex",
+   "id": "S40"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and Development of Walking-type Power-operated Pneumatic Cotton Picker",
+   "text": "Cotton verities do not mature at a particular time under Indian climatic conditions, for which mechanisation of cotton-picking operations is still a major problem. Development of mechanical device for selective picking of cotton is thus necessary. A walking-type power-operated pneumatic cotton picker was designed based on suction mechanism. The conceptual design of the cotton picker with major components viz., prime mover, trolley frame, aspirator, cotton collection drum, and suction pipe with picking spout was done using Pro-E wildfire 2.0 software. Field evaluation was done with 3 levels of picking spout diameter (30, 40, 50 mm) and 4 levels of aspirator speed (3000, 4000, 5000, 6000 rpm). The maximum air velocity, suction pressure, picking capacity, and picking efficiency were 13.97 m.s-1, 0.049 kg.cm-2, 9.23 kg.h-1, and 95.73%, respectively. Minimum fuel consumption of 1.35 l.h-1 was",
+   "outlet": "Journal of Agricultural Engineering (India)",
+   "date": "2023",
+   "url": "https://doi.org/10.52151/jae2023602.1802",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S41"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development and performance evaluation of picking mechanism for knapsack cotton picker",
+   "text": "One of the most significant fibre cash crops in both India and the rest of the world is cotton (Gossypium herbaceum). India is the world’s second-largest cotton producer. Cotton is hand-picked by human labours in India, which is a laborious and time-consuming task. In existing knapsack cotton picker, the cotton quality was compromised due to the impact of the impeller vanes during conveying of picked cotton to collector. Keeping all these aspects in mind, a picking mechanism for knapsack power driven cotton picker was developed with considering the agronomical parameters, functional requirements, engineering requirements and ergonomic aspects. As a power source, a 0.9 kW, 5500 rpm petrol engine was used. The remaining components of the knapsack cotton picker, such as the aspirator, impeller, sucking assembly, collecting sack, mounting frame and so on, were developed according to design s",
+   "outlet": "INTERNATIONAL JOURNAL OF AGRICULTURAL SCIENCES",
+   "date": "2023",
+   "url": "https://doi.org/10.15740/has/ijas/19.1/145-152",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S42"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Impact of cotton picker traffic on vertosol soil and yield in individual rows",
+   "text": "This study investigated the impact of soil compaction owing to cotton picker traffic, and the impact of this compaction on cotton yield on a row-by-row basis across the field under both random traffic farming (RTF) and controlled traffic farming (CTF) systems. Measurements of soil water content, dry bulk density and soil penetration resistance were taken and compared with a depth of 80 cm both before and after traffic. It was found that the traffic of JD7760 round-bale cotton picker caused significant compaction in cotton rows and furrows located between, adjacent to, and in wheel tracks under both RTF and CTF systems, particularly for the top 30-cm depth. Because of the soil compaction, the yield was more significantly reduced (7~10% by the machine-pick method) in the rows between the dual-wheel than in those adjacent to the wheel track. Adopting CTF reduces the area of soil compaction ",
+   "outlet": "Australian Journal of Agricultural Research",
+   "date": "2021",
+   "url": "https://doi.org/10.1071/cp20360",
+   "countries": [
+    "AU",
+    "IQ"
+   ],
+   "via": "OpenAlex",
+   "id": "S43"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Investigation of the process of the influence of winding spindles with cotton fiber on the performance of a cotton picker",
+   "text": "One of the factors affecting the performance of a cotton picker is the process of winding the spindles with cotton fiber. Therefore, studying the effect of the process of winding spindles with cotton fiber is one of the important problems. Based on the conducted research, the influence of the process of winding spindles with cotton fiber really affects the performance of the cotton picker.",
+   "outlet": "E3S Web of Conferences",
+   "date": "2024",
+   "url": "https://doi.org/10.1051/e3sconf/202454804013",
+   "countries": [
+    "UZ"
+   ],
+   "via": "OpenAlex",
+   "id": "S44"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Theoretical Study of Elliptic Drum of Vertical Spindle Cotton Picker",
+   "text": "The article focuses on the structural optimization of the planetary mechanism of the spindle drum of a vertical-spindle cotton-picking machine in Uzbekistan and discusses the problems of synthesizing a new vertical-spindle drum that significantly enhances the efficiency of using spindles and increases the productivity of the machine. Utilizing the interaction characteristics of drum spindles with cotton plants and ensuring the effective functioning of spindle friction drives, it is theoretically justified that the trajectory of spindle relative motion has an elliptical shape. Special attention is given to the shape and dimensions of the directional path, ensuring the elliptical movement of the spindles. An analytical expression is obtained, and a convenient calculation algorithm is developed to automate the investigation of the influence of the dimensions of drum mechanism parts on the d",
+   "outlet": "IIUM Engineering Journal",
+   "date": "2025",
+   "url": "https://doi.org/10.31436/iiumej.v26i2.3518",
+   "countries": [
+    "MY",
+    "UZ"
+   ],
+   "via": "OpenAlex",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "New universal inlet chamber for vertical and horizontal spindle cotton pickers",
+   "text": "This article provides a versatile suction air intake chamber for vertical and horizontal spindle cotton pickers. The results of field tests using the new universal receiving chambers are presented. The results of field tests showed that the use of the new universal intake chambers reduced the power loss on the fan drive by 1.8 … 2 times compared to the Case-2022 horizontal spindle machine. For the MX-1.8 vertical cotton picker, the weediness of raw cotton was reduced by 1.0-3.0% and crushed seeds by 1.35 times compared to serial receiving chambers.",
+   "outlet": "Journal of Physics: Conference Series",
+   "date": "2021",
+   "url": "https://doi.org/10.1088/1742-6596/1889/4/042006",
+   "countries": [
+    "UZ"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Experimental investigation and modelling of the impacts of cotton picker traffic on vertosol soil compaction and potential yield under random and controlled traffic farming systems",
+   "text": "The John Deere 7760 (JD7760) cotton picker is used worldwide on mechanised cotton farms. More than 80% of Australian cotton farmers use it. A modified version, called CTF7760, was also adapted to controlled traffic farming (CTF) systems. The JD7760 has improved operational safety and efficiency, and requires less operating and labour costs. However, its weight (≈32 tonnes) is about twice that of previous models which raises concerns about soil compaction. Vertosols are widely used for cotton production globally. It constitutes about 75% of soils under cotton production in Australia. However, Vertosols are highly susceptible to compaction even with one pass of machinery, especially under wet soil conditions. Soil compaction could translate into significant losses in crop yield and farm returns. The magnitude and distribution of soil compaction is dependent on factors such as wheel load, s",
+   "outlet": "University of Southern Queensland research data collection",
+   "date": "2020",
+   "url": "https://doi.org/10.26192/m04g-e378",
+   "countries": [
+    "AU"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Research on Assisted Driving Method for Cotton Pickers Based on RTK-GPS",
+   "text": "In the large-area cotton picking operation, the traditional manual operation mode faces the problems of high labor intensity, slow operation speed and low efficiency. In order to solve these problems, this study proposes an automatic alignment method of cotton picker based on RTK-GPS trajectory navigation technology. This method first completes the alignment of the first row by manual operation, and then uses the segmented median filtering technology to record the trajectory data of RTK-GPS, and determines the slope of the reference navigation line by linear fitting these data. In the subsequent picking process, the cotton picker can automatically align with the target line from any starting point. This process depends on the initial coordinates and the determined reference line slope to calculate the parallel navigation baseline. Automatic alignment is realized by a speed adaptive pure ",
+   "outlet": "International Conference on Intelligent Computing and Human-Computer Interaction (ICHCI)",
+   "date": "2024",
+   "url": "https://doi.org/10.1109/ichci63580.2024.10807916",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Monitoring the behaviour of Australian Vertosols in response to the shrink–swell characteristic and cotton picker traffic",
+   "text": "Vertosols are widely used for cotton production globally. One main advantage of this soil type is its capacity to improve its structure gradually due to natural processes over time. However, Vertosols are highly susceptible to compaction, especially under wet soil conditions. This study investigated the change in characteristics of Australian Vertosols due to the impact of rainfall, seasonal variability, and John Deere 7760 cotton picker traffic. Soil cores were collected between October 2016 and May 2017. Measurements of soil physical properties (soil water content, dry bulk density, and soil penetration resistance) were carried out in the 0–80 cm depth profile during the study period. Increasing soil water content due to rainfall caused the Vertosol to swell, providing some degree of natural compaction alleviation and decreasing the dry bulk density and soil penetration resistance. Inc",
+   "outlet": "Soil Research",
+   "date": "2021",
+   "url": "https://doi.org/10.1071/sr20222",
+   "countries": [
+    "AU",
+    "IQ"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Detection Model for Cotton Picker Fire Recognition Based on Lightweight Improved YOLOv11",
+   "text": "In response to the limited research on fire detection in cotton pickers and the issue of low detection accuracy in visual inspection, this paper proposes a computer vision-based detection method. The method is optimized according to the structural characteristics of cotton pickers, and a lightweight improved YOLOv11 algorithm is designed for cotton fire detection in cotton pickers. The backbone of the model is replaced with the MobileNetV2 network to achieve effective model lightweighting. In addition, the convolutional layers in the original C3k2 block are optimized using partial convolutions to reduce computational redundancy and improve inference efficiency. Furthermore, a visual attention mechanism named CBAM-ECA (Convolutional Block Attention Module-Efficient Channel Attention) is designed to suit the complex working conditions of cotton pickers. This mechanism aims to enhance the m",
+   "outlet": "Agriculture",
+   "date": "2025",
+   "url": "https://doi.org/10.3390/agriculture15151608",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mathematical modeling and optimal motion control of horizontal spindle apparatuses of cotton pickers",
+   "text": "The paper presents differential equations of the movement of the horizontal spindle drum compiled using the 2nd kind of Lagrange equations. The task was set on how to control a horizontal spindle drum. The task of the speed of the Pontriyagin maximum principle was set, and the requirement for optimal guidance based on quality criteria was studied. Through the formation of the Hamilton-Pontryagin function, conjugate functions were composed. These conjugate functions made it possible to obtain a solution to the control algorithm. Pontryagin boundary value questions were articulate on the basis of the formed mathematical models. Using Runge-Kutta methods in solving boundary problems, the movement figures in the subject transient operation were identified based on the predetermined criterion, and as a result, moments of inertia of inertia of rotating masses of the horizontal-spindle drum, co",
+   "outlet": "IOP Conference Series: Earth and Environmental Science",
+   "date": "2023",
+   "url": "https://doi.org/10.1088/1755-1315/1231/1/012058",
+   "countries": [
+    "UZ"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Research on adaptive control strategy of hydraulic mechanical continuously variable transmission of a cotton picker",
+   "text": "Hydraulic mechanical continuously variable transmission has the advantages of good hydraulic stepless speed regulation performance and high efficiency of mechanical transmission, which can achieve the optimal matching of transmission system load and power source. In this article, an adaptive control strategy based on radial basis function neural network and proportional–integral–derivative control was proposed. The speed compound control method was used to solve the problems that the output speed of the hydraulic mechanical continuously variable transmission system was poor at the variable speed input and was difficult to control. The throttle opening and the engine speed were used as controller inputs. The pump–motor's displacement ratio and the output speed were used as controller outputs. Finally, the output speed of the cotton picker was stably controlled. Simulation and experimental",
+   "outlet": "Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science",
+   "date": "2020",
+   "url": "https://doi.org/10.1177/0954406220916536",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development and Field Evaluation of a Hydraulic Arm Integrated With an E‐Vehicle for Robotic Cotton Picker",
+   "text": "In cotton picking, there is a need for a robotic arm that can pick bolls efficiently with minimal loss and damage to immature bolls. This study addresses that gap by developing a hydraulic arm to work effectively in unstructured cotton fields. A three‐degrees‐of‐freedom hydraulic arm was developed with vertical, radial, and rotational movements, equipped with a roller‐type end‐effector and vacuum suction system to pick cotton bolls from the plants and collect them into a storage tank. The performance of the hydraulic arm was evaluated in the field under varying conditions of plant‐to‐plant spacing (250, 350, and 450 mm) and at suction pressures (25, 50, and 75 mmHg). Key performance parameters such as picking efficiency, picking capacity, damage of green bolls, losses of cotton bolls, and trash content were evaluated. The results indicated that the maximum picking efficiency (92.79%) and",
+   "outlet": "Journal of Field Robotics",
+   "date": "2025",
+   "url": "https://doi.org/10.1002/rob.70045",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Perception-enabled manipulator control for a robotic cotton picker with dual-side harvesting capability",
+   "text": "The United States is one of the leading global cotton producers, with most production concentrated in the southern states. Cotton harvesting predominantly relies on expensive and heavy mechanized harvesters, posing afordability challenges for small-scale farmers. Additionally, these machines require defoliant chemicals and contribute to soil compaction, raising environmental sustainability concerns. This study presents a robotic control system developed for a Universal Robot’s UR5e manipulator, designed to integrate with an autonomous cotton picker capable of dual-side harvesting. A dedicated control algorithm was implemented and tested using dual ZED 2i stereo cameras for cotton boll detection. Preliminary results confirmed the system’s accuracy and efficiency, demonstrating strong potential for robotic cotton harvesting applications.",
+   "outlet": "IFAC-PapersOnLine",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/j.ifacol.2025.11.809",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Impact of better cotton initiative on health cost and pesticide exposure of women cotton pickers in Punjab, Pakistan",
+   "text": "",
+   "outlet": "Environmental Science and Pollution Research",
+   "date": "2020",
+   "url": "https://doi.org/10.1007/s11356-020-10582-w",
+   "countries": [
+    "PK"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  }
+ ],
+ "needs": [
+  {
+   "type": "better_exists",
+   "driver": "energy_cost",
+   "crops": [
+    "pamuk"
+   ],
+   "region": [
+    "TR",
+    "ES",
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S15",
+    "S21",
+    "S23",
+    "S46"
+   ],
+   "tr": {
+    "title": "Yüksek Dizel Yakıt Maliyetleri, Emiş Fanı Güç Kaybı ve Tohum Kırılması",
+    "statement": "Yükselen yakıt maliyetleri pamuk üretici marjlarını daraltırken, mevcut emiş havalandırma kamaraları yüksek güç kaybı ve tohum zayiatı yaratmaktadır.",
+    "shortfall": "Seri üretim giriş kamaraları fan tahriğinde 1,8-2 kat daha fazla güç kaybına neden olmakta ve kütlü pamukta tohum kırma oranını 1,35 kat artırmaktadır.",
+    "better_versions": "Hem dikey hem yatay milli toplayıcılar için evrensel hava emiş giriş kamarası (universal inlet chamber).",
+    "why_not_adopted": "Geliştirilen evrensel hava emiş kamaralarının seri üretim ticari makine modellerinde henüz standartlaşmaması.",
+    "requirement": "Fan tahrik güç kaybını 1,8-2 kat düşüren ve tohum kırılmasını 1,35 kat azaltarak yakıt tasarrufu sağlayan emiş kamarası tasarımı."
+   },
+   "en": {
+    "title": "High Fuel Expenses, Fan Drive Power Loss, and Seed Crushing",
+    "statement": "Rising diesel fuel prices squeeze cotton harvest margins, aggravated by heavy pneumatic power losses in traditional suction intake chambers.",
+    "shortfall": "Standard serial intake chambers cause 1.8 to 2 times higher power loss on the fan drive and increase crushed seeds by 1.35 times compared to optimized chambers.",
+    "better_versions": "Universal suction inlet chamber for vertical and horizontal spindle cotton pickers.",
+    "why_not_adopted": "Optimized inlet chambers are field-tested research developments not yet integrated into standard commercial product lines.",
+    "requirement": "Suction intake chamber design reducing fan power loss by 1.8-2 times and reducing seed crushing by 1.35 times."
+   },
+   "strength": "strong",
+   "id": "m25-N1"
+  },
+  {
+   "type": "inadequate",
+   "driver": "safety",
+   "crops": [
+    "pamuk"
+   ],
+   "region": [
+    "TR",
+    "ES",
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S14",
+    "S19",
+    "S50"
+   ],
+   "tr": {
+    "title": "Pamuk Toplama Makinelerinde Yangın Tehlikesi ve İçten Yanmalı Modül Riskleri",
+    "statement": "Pamuk toplayıcılarda çalışma esnasında çıkan yangınlar pamuk modüllerinin için için yanmasına ve büyük kayıplara yol açmaktadır.",
+    "shortfall": "Mevcut toplayıcılarda karmaşık çalışma koşulları altında yangını erkenden tespit edecek ve için için yanmayı önleyecek dahili emniyet/algılama donanımları yetersiz kalmaktadır.",
+    "better_versions": "Hafifletilmiş YOLOv11 mimarisine dayalı görsel/yapay zeka destekli yangın tespit modelleri.",
+    "why_not_adopted": "Görsel tabanlı otomatik yangın tespit sistemlerinin henüz seri üretim makinelerde standart donanım olarak sunulmaması.",
+    "requirement": "Pamuk toplayıcı içi karmaşık koşullarda yangın riskini anında algılayabilen hafif ve yüksek doğruluklu yangın tespit sistemi."
+   },
+   "en": {
+    "title": "Fire Hazard in Cotton Pickers Cause Smoldering Cotton Modules",
+    "statement": "Fires breaking out in cotton pickers during operations cause smoldering modules and severe equipment and crop losses.",
+    "shortfall": "Standard harvesters lack effective early on-board fire detection systems suited to complex internal working conditions.",
+    "better_versions": "Lightweight YOLOv11 vision-based fire detection model for cotton pickers.",
+    "why_not_adopted": "Vision-based fire detection systems are recent innovations and not yet integrated into standard commercial harvesters.",
+    "requirement": "On-board fire recognition system capable of real-time detection under complex cotton picker internal conditions."
+   },
+   "strength": "strong",
+   "id": "m25-N2"
+  },
+  {
+   "type": "inadequate",
+   "driver": "labour",
+   "crops": [
+    "pamuk"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S33",
+    "S37",
+    "S39",
+    "S41"
+   ],
+   "tr": {
+    "title": "Küçük Ölçekli Taşınabilir/Sırt Tipi Pamuk Toplayıcıların Yüksek İş Yükü ve Düşük Kapasitesi",
+    "statement": "Hektar başına 1565 adam-saat gerektiren elle toplamaya alternatif olarak geliştirilen sırt tipi ve akülü toplayıcılar yüksek ergonomik zorluk ve sınırlı verim sunmaktadır.",
+    "shortfall": "Motorlu sırt tipi veya akülü elde taşınan toplayıcılar 8,29 - 9,23 kg/saat gibi düşük toplama kapasitelerine sahip olup %6,59 - 11,33 çöp oranı içermekte ve operatörde yüksek fizyolojik yorgunluk ve rahatsızlık yaratmaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "1565 adam-saatlik elle toplama iş yükünü azaltırken operatör yorgunluğunu minimize eden ve 9,23 kg/saat kapasitenin üzerine çıkan ergonomik küçük ölçekli toplayıcı."
+   },
+   "en": {
+    "title": "High Workload and Low Productivity of Portable/Knapsack Cotton Pickers",
+    "statement": "Small-scale handheld/knapsack mechanical pickers developed to replace manual picking (which requires 1565 manhours/ha) face severe ergonomic limits and low capacity.",
+    "shortfall": "Battery-operated or engine-driven knapsack/handheld pickers yield low output capacities (8.29 to 9.23 kg/h), carry trash content of 6.59-11.33%, and cause physical discomfort and fatigue for operators.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Small-scale mechanical picker reducing operator drudgery while achieving output capacities significantly higher than 9.23 kg/h with low trash content."
+   },
+   "strength": "medium",
+   "id": "m25-N3"
+  },
+  {
+   "type": "inadequate",
+   "driver": "soil",
+   "crops": [
+    "pamuk"
+   ],
+   "region": [
+    "TR",
+    "ES",
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S43",
+    "S47",
+    "S54"
+   ],
+   "tr": {
+    "title": "Ağır Makinelerin Toprak Sıkışması ve Verim Kaybına Yol Açması",
+    "statement": "Yaklaşık 32 ton ağırlığındaki pamuk toplama makineleri Vertosol topraklarda ciddi sıkışmaya ve rekolte kaybına neden olmaktadır.",
+    "shortfall": "Özellikle toprağın üst 30 cm katmanında oluşan sıkışma nedeniyle çift tekerlek arasındaki sıralarda pamuk verimi %7 ile %10 oranında düşmekte, ayrıca küçük ölçekli üreticiler için yüksek makine maliyeti ve kimyasal yaprak dökücü bağımlılığı yaratmaktadır.",
+    "better_versions": "Şeride Dayalı Trafik Tarımı (CTF) sistemleri ve otonom/robotik hafif pamuk toplama kolları.",
+    "why_not_adopted": "Ağır ticari makinelerin tarlalardaki hakimiyeti ve küçük ölçekli otonom robotik çözümlerin henüz pazarda yaygınlaşmamış olması.",
+    "requirement": "Toprağın üst 30 cm katmanında sıkışmayı ve %7-10 verim kaybını engelleyen daha hafif veya kontrollü iz sistemine sahip pamuk toplama tasarımı."
+   },
+   "en": {
+    "title": "Heavy Harvester Weight Causing Soil Compaction and Yield Loss",
+    "statement": "Cotton pickers weighing approximately 32 tonnes cause severe Vertosol soil compaction and yield losses.",
+    "shortfall": "Compaction in the top 30-cm soil depth reduces cotton yield by 7-10% in rows between dual wheels, while heavy harvesters create affordability challenges and chemical defoliant reliance for small-scale farmers.",
+    "better_versions": "Controlled Traffic Farming (CTF) systems and lightweight robotic harvesting arms.",
+    "why_not_adopted": "Prevalence of heavy machinery in fields and limited commercial availability of small-scale robotic harvesters.",
+    "requirement": "Cotton harvester design that prevents top 30-cm soil compaction and 7-10% yield loss without requiring chemical defoliants."
+   },
+   "strength": "medium",
+   "id": "m25-N4"
+  },
+  {
+   "type": "better_exists",
+   "driver": "climate_water",
+   "crops": [
+    "pamuk"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S31",
+    "S41",
+    "S53"
+   ],
+   "tr": {
+    "title": "Düzensiz Koza Olgunlaşmasında Seçici Hasat Yetersizliği ve Yeşil Koza Hasarı",
+    "statement": "Pamuk kozalarının kademeli açıldığı koşullarda tek tip mekanizmaya sahip toplayıcılar yeşil kozalara zarar vermekte ve ürün kaybına sebep olmaktadır.",
+    "shortfall": "Kozaların henüz eksik açıldığı (%55-60) dönemlerde yatay milli toplayıcılar yetersiz kalmakta, olgunlaşmamış kozaların zarar görmesine veya tarlada dökülmesine yol açmaktadır.",
+    "better_versions": "Değiştirilebilir yatay (%85-90 açımda) ve dikey (%55-60 açımda) milli kombine pamuk toplayıcılar ile vakum emişli robotik kollar.",
+    "why_not_adopted": "Değiştirilebilir aparatlı kombine mekanizmaların ve robotik emiş kollarının geniş ölçekli ticari üretime aktarılamamış olması.",
+    "requirement": "%55-60 açım seviyesindeki olgunlaşmamış yeşil kozalara zarar vermeden seçici pamuk toplayabilen aparat mekanizması."
+   },
+   "en": {
+    "title": "Inability to Perform Selective Harvesting Under Non-Uniform Boll Opening",
+    "statement": "Under non-uniform boll maturation, single-mechanism harvesters damage green bolls or suffer efficiency losses.",
+    "shortfall": "Horizontal spindle pickers fail at incomplete boll opening (55-60% opening vs 85-90%), causing green boll damage and uncollected cotton losses.",
+    "better_versions": "Combined cotton pickers with interchangeable horizontal (85-90% opening) and vertical (55-60% opening) spindle devices, or vacuum-assisted robotic arms.",
+    "why_not_adopted": "Interchangeable combined mechanisms remain experimental field trials and are not broadly deployed commercially.",
+    "requirement": "Harvesting mechanism capable of selective cotton picking at 55-60% boll opening without damaging green bolls."
+   },
+   "strength": "medium",
+   "id": "m25-N5"
+  },
+  {
+   "type": "better_exists",
+   "driver": "other",
+   "crops": [
+    "pamuk"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S40",
+    "S44"
+   ],
+   "tr": {
+    "title": "Dikey Mil Tamburu Dişlilerinin Aşınması ve Lif Sarılması Kaynaklı Verim Düşüşü",
+    "statement": "Mevcut dikey mil tamburu tahrik sistemlerinde açık çok kademeli dişlilerin aşınması mil dizilimini bozmakta ve pamuk toplama oranını düşürmektedir.",
+    "shortfall": "Açık dişlilerin hızlı aşınması millerin satranç tahtası düzenini bozmakta, kütlü pamuğun yaklaşık %80'ini toplayan ilk çift tamburun toplama eksiksizliğini azaltmakta ve millere lif sarılması makine performansını düşürmektedir.",
+    "better_versions": "Dikey mil tamburları için elektrikli mekanik tahrik sistemi.",
+    "why_not_adopted": "Elektrikli tahrik sistemlerinin seri üretim makinelerde henüz standart ticari donanıma dönüşmemiş olması.",
+    "requirement": "Açık dişli aşınmasını ortadan kaldıran, ilk tambur çiftinde %80'lik toplama oranını ve millerin satranç tahtası düzenini koruyan kapalı/elektrikli tahrik mekanizması."
+   },
+   "en": {
+    "title": "Wear in Uncovered Gear Transmissions and Spindle Fiber Winding Impacting Efficiency",
+    "statement": "Uncovered multi-stage gear transmissions in vertical spindle drums wear out quickly, disrupting spindle alignment and reducing harvest efficiency.",
+    "shortfall": "Gear wear disrupts the chessboard arrangement of spindles in the first drum pair (which collects almost 80% of cotton), reducing harvest completeness, while fiber winding around spindles impairs overall performance.",
+    "better_versions": "Electrified mechanical drive system for vertical spindle cotton picker drums.",
+    "why_not_adopted": "Electrified drum drives remain research prototypes and are not yet standardized in commercial mass production.",
+    "requirement": "Drive mechanism maintaining the chessboard spindle arrangement and preventing fiber winding to preserve the 80% initial drum collection rate."
+   },
+   "strength": "medium",
+   "id": "m25-N6"
+  },
+  {
+   "type": "inadequate",
+   "driver": "crop_quality",
+   "crops": [
+    "pamuk"
+   ],
+   "region": [
+    "TR",
+    "ES",
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S32",
+    "S42"
+   ],
+   "tr": {
+    "title": "Yüksek Mil Dönüş Hızları ve İmpeller Darbelerinin Lif Kalitesini Bozması",
+    "statement": "Makinelerdeki yüksek mil çalışma hızları ve taşıma mekanizmasındaki impeller kanatları pamuk lif kalitesinde bozulmalara yol açmaktadır.",
+    "shortfall": "3000 ve 4000 rpm mil hızları 2000 rpm hıza kıyasla lif bükülmesine (spindle twists) ve neps oluşumuna sebep olmakta; sırt tipi toplayıcılarda toplanan pamuğun kanatçıklara çarpması kütlü pamuk kalitesini düşürmektedir.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "3000-4000 rpm hız kaynaklı lif bükülmesi ile neps oluşumunu engelleyen mil tasarımı ve impeller darbesiz pamuk taşıma mekanizması."
+   },
+   "en": {
+    "title": "High Spindle Operating Speeds and Impeller Vane Impact Degrading Fiber Quality",
+    "statement": "High operating spindle speeds and impeller vanes in conveying mechanisms damage cotton fiber quality.",
+    "shortfall": "Spindle speeds of 3000 and 4000 rpm exert more detrimental effects on fiber quality (spindle twists, neps) than 2000 rpm, while impeller vane impacts during conveying compromise harvested cotton quality.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Cotton picker spindle and conveying system designed to prevent fiber twisting, neps, and impeller impact damage."
+   },
+   "strength": "medium",
+   "id": "m25-N7"
+  },
+  {
+   "type": "inadequate",
+   "driver": "precision_data",
+   "crops": [
+    "pamuk"
+   ],
+   "region": [
+    "TR",
+    "ES",
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S36"
+   ],
+   "tr": {
+    "title": "Hasat Sırasında Gerçek Zamanlı Ürün Kayıp Oranı Anlık İzleme Eksikliği",
+    "statement": "Pamuk toplayıcıların tarladaki kayıp oranları sürücü tarafından anlık ve otomatik olarak izlenememektedir.",
+    "shortfall": "Mevcut makinelerde tarlada kalan pamuk miktarını ve dökülme oranını hasat anında ölçen entegre sensör veya görüntü işleme donanımı bulunmamaktadır.",
+    "better_versions": "Derin öğrenme (YOLOv5s) ve görüntü işleme tabanlı gerçek zamanlı kayıp oranı hesaplama yöntemi.",
+    "why_not_adopted": "Yapay zeka tabanlı kayıp algılama modellerinin ticari makine ekranlarına henüz entegre edilmemiş olması.",
+    "requirement": "Hasat esnasında tarlada kalan pamuk kayıp oranını anlık tespit edip kabine bildiren entegre görüntü işleme donanımı."
+   },
+   "en": {
+    "title": "Lack of Real-Time Automated Harvest Loss Rate Monitoring",
+    "statement": "Harvester operators cannot monitor real-time cotton loss rates during harvest operations.",
+    "shortfall": "Standard cotton harvesters lack built-in real-time monitoring systems to quantify ground and plant losses behind the picker during harvest.",
+    "better_versions": "Deep neural network (Yolov5s) and image processing model for automated loss rate calculation.",
+    "why_not_adopted": "Real-time loss detection models remain in research stages and are not integrated into OEM operator displays.",
+    "requirement": "Integrated computer vision system for real-time cotton loss rate measurement during harvest."
+   },
+   "strength": "weak",
+   "id": "m25-N8"
+  }
+ ],
+ "rejected": [],
+ "born_for": {
+  "tr": "",
+  "en": ""
+ },
+ "not_found": {
+  "tr": "Pamuk toplama makinelerinin Türkiye ve İspanya'daki bölgesel pazar payları ile otonom/elektrikli modellerin seri üretim maliyet verileri kaynaklarda bulunamamıştır.",
+  "en": "Regional market share data for cotton pickers in Turkey and Spain, as well as serial production costs for autonomous/electric models, were not found in the sources."
+ },
+ "counts": {
+  "news": 30,
+  "paper": 25
+ },
+ "model": "gemini-3.6-flash",
+ "status": "ok",
+ "linked": [
+  {
+   "id": "c37-P5",
+   "crop": "c37",
+   "crop_tr": "Pamuk",
+   "crop_en": "Cotton",
+   "strength": "weak",
+   "machine": true,
+   "tr": "Eski model pamuk toplama makineleri ve operatör yetersizliğinden kaynaklanan yüksek hasat kayıpları",
+   "en": "High harvest losses caused by aged cotton pickers and operator inefficiency"
+  }
+ ]
+}

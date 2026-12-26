@@ -1322,6 +1322,16 @@
  "status": "ok",
  "linked": [
   {
+   "id": "c15-P7",
+   "crop": "c15",
+   "crop_tr": "Ispanak",
+   "crop_en": "Spinach",
+   "strength": "weak",
+   "machine": true,
+   "tr": "Tohum yatağında traktör trafiği kaynaklı toprak sıkışması ve verim kaybı",
+   "en": "Seedbed soil compaction from tractor traffic inhibiting root growth and yield"
+  },
+  {
    "id": "c41-P3",
    "crop": "c41",
    "crop_tr": "Mercimek",

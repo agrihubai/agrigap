@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T16:12:00+00:00",
+ "generated": "2026-12-26T15:29:44+00:00",
  "groups": {
   "tillage": {
    "tr": "Toprak işleme",
@@ -160,7 +160,7 @@
    "group": "greenhouse_post",
    "tr": "sera arabası",
    "en": "greenhouse trolley",
-   "date": "2026-12-24",
+   "date": "2026-12-26",
    "status": "too_few_sources",
    "needs": 0,
    "types": {
@@ -213,7 +213,7 @@
     "better_exists": 1,
     "new_need": 0
    },
-   "linked": 1
+   "linked": 2
   },
   {
    "machine": "m16",
@@ -265,8 +265,8 @@
    "group": "harvest",
    "tr": "fındık toplama makinesi",
    "en": "hazelnut harvester",
-   "date": "",
-   "status": "queued",
+   "date": "2026-12-26",
+   "status": "too_few_sources",
    "needs": 0,
    "types": {
     "inadequate": 0,
@@ -280,12 +280,12 @@
    "group": "harvest",
    "tr": "pamuk toplama makinesi",
    "en": "cotton picker",
-   "date": "",
-   "status": "queued",
-   "needs": 0,
+   "date": "2026-12-26",
+   "status": "ok",
+   "needs": 8,
    "types": {
-    "inadequate": 0,
-    "better_exists": 0,
+    "inadequate": 5,
+    "better_exists": 3,
     "new_need": 0
    },
    "linked": 1
@@ -348,7 +348,7 @@
     "better_exists": 0,
     "new_need": 0
    },
-   "linked": 0
+   "linked": 1
   },
   {
    "machine": "m07",

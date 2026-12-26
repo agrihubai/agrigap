@@ -1,0 +1,1369 @@
+{
+ "machine": "m38",
+ "group": "greenhouse_post",
+ "tr": "kurutma makinesi",
+ "en": "grain dryer",
+ "es": "secadero",
+ "date": "2026-12-26",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "KYK YURDUNDA SAÇ KURUTMA MAKİNESİ YASAK MI, SERBEST Mİ? GSB YURTLARINA GÖTÜRÜLEBİLECEK ELEKTRİKLİ EŞYALAR LİSTESİ 2026",
+   "text": "",
+   "outlet": "Posta",
+   "date": "2026-09-02",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOOHVUVUswZTYyUEhua1R2UFh1T0Z3V3g3bmFnQnR6LUs2aGgxNi1iYWpqWURlb2NNR3ZDaXBLdFM3WFEwWmJQVHQ1aVMyRFNqVXhWNjRxbnFNUzVaWWtycHRqNUg5cWdxSjM3bTVkZ2I0em43VFFLeG9iUUdGZjlsa1BGNm16dnZjaDZQeGdLVzF5aVd6RWRwdXZSNGc0elYxR3Q1TFhNRWlwMnJRMWhYWGdMQWY3T2gyeElZX3ZKQk1RWW5obG1KM0o1N3I2cVFqaklTTVVBM2FoRDhsdkIzLXpMQkFBREotazJvNjM5YXZEVU5ad1l3?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kumluca Yaş Sebze Meyve Kurutma tesisi ile üretici kazanıyor",
+   "text": "",
+   "outlet": "Yozgat Medya",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQlpsaTZ2d05tdE5tX3Z0dVdhdHVWTk9VSGJXQWRWZ1h2MzRFdG9WU3ZLTlJfUnJtR2E0THJmbGkzSVJrMUZKLWtyRVBxTkJfWDl3MTdXMUV1bWNiLWh6bDQ2TEc2RjctOGh5UV9lbVZrZUlwVlhpNFd3RkttbnY2VnUxUkYwWExfeHdFSkRZMy1Wd29SMHc?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tokat Niksar’da kaza: 1 ölü 3 yaralı",
+   "text": "",
+   "outlet": "Takvim",
+   "date": "2026-09-03",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQllYMGo3bGdXX0Rob0cwY0RqQ0JhSUR5RVhuQldqWVlFTkJsbXVNWmtEeUtic1d1SjJvMlQwVlhtcmVwOFBwamVmVUxLMkdLYnE1eEJzN2tlRkJPbENiT3ZHY2pWdWpUd1lOcmhkYXV6d2Jicm5WTnM1T1NVTzRzZDJUd29UOUV5bTFrbkhhUGtzaFU?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kurutma makinesi mi, çamaşır ipi mi? Maliyet hesabı şaşırtıyor",
+   "text": "",
+   "outlet": "Posta",
+   "date": "2026-07-23",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUzFHQzU5MHhYWHF5RldKang0c0hpQ2RabDFmdXcwUzUwMHh3c2w2Y0Q2RjhvaUh0Z1J4RDJMd1RvUTBXVmtHX2VDU2paUHpmN0pCWjE1MWhfZWdCVF9TUExSdlV6aEtJZHRpbHpPSkZhV0NQMVBuMU8tUEtaV3JsTTg3NlZIak5lTnFITFdXUmI1YURQcGdDTEtydFBTXzNremc?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "LG Kurutma Makinesi Ekran Kodları için Sorun Giderme ve Çözme",
+   "text": "",
+   "outlet": "LG",
+   "date": "2024-10-09",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZUlFTUFrNnZkdEhUYVVnZTBZOFhUZ0RzTDRGaDl5bWN4UjlKTFhYZkxtbUliaV80R0FhRkxvVG9HMjMxMF9NVVpTLXpZUFotajR1WW11MG5ZM1lfRUFnT1gxZlMzRTJRNzNESjRlYnVXQzhNVTZZOXJYMkFMZDFGWnBMU0xzOTVtNXdRaTkzUVZweU5OY05IajNDdUdUNDh3dlE?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Teslim edilmeyen üründe emsal karar: Paranızı faiziyle geri alın",
+   "text": "",
+   "outlet": "A Haber",
+   "date": "2026-04-26",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWnZDLWdxTy1TSEFleUV2eVNyazhRWGNkZlozYWtXU1otQmZWREVSQlJKTHFUTXQ3ZTBmZXdzd0FXaDNNa3BQOUlybFpyU3NFeUJLVTBwRjdmYXdtbUFaeGtzdE5LU2o4U0lmQmdueXNjdG9xajl4V1dJNDBEN1dCLTM1ODhQemhPcnJQMGZfY0VkcmkwRGlPaUluVDdXalc4cVptR0VRby1ZNmRvQXJlZTZZMjFQZVlhNDhzcW5MdnpxbU5YZHc?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kurutma makinesi bomba gibi patladı",
+   "text": "",
+   "outlet": "ATV",
+   "date": "2026-03-12",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR1lYcjlQbHNNaFloT3dhY1VTSlYwVm1UNXQzOEhhUXM2a2NLTURmcm5yNk9yX1ZObGZUbUI5aU1JOS1LUmxwdk1wNmUzX0FJTml2d0d4TGdZTFhqS3RvT0huVnFtOENkQkhDZE1TT1d4RDIyZlpxdVl3aUVEUjg2OVd6bExFVFRvcXJuaHFleXIzWGhXdWFkRA?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Trakya Üniversitesi öğretim üyelerinden yenilikçi “tohum kurutma makinesi”",
+   "text": "",
+   "outlet": "Keşan Online",
+   "date": "2025-12-03",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWdoMEozRTJnQkR6WS1RZjhjZlVMMDZUMF92Wk54WElXUktGMDlzMWRYS25Cd3ZjMTd3c2RURUlHTXJ5T2FZREh1a2FiNi10ZUdsRVNjeVZjTk9FeEg0RXJLcWFKaGpqWk1jMUt5SU9Ib1FHNmxkdlE1X0g4UEw0NW53X1c2eHJlakJmQXM2UG51Sng3MVhteU42aVIzdw?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Pulsar Z5 için ilan yayınlandı",
+   "text": "",
+   "outlet": "DonanımHaber",
+   "date": "2024-10-30",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5MDUxYVpVU2tQdy1DLWxkR2Jwb19Sc09uWUV5SHV6Q3ZBMlU1MXhzWTlBR1piUFViZ2VlZlU0ck1Kam9hekpZWDdfN0MwZ2Z6TmF2bmxSaloybzRoMlJ0Vnd5akNKbTVUZ3Z2LUtBVS1HQWpVU0E?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Biga'da Mısır Kurutma Tesisi hizmete girdi",
+   "text": "",
+   "outlet": "Medya Lokum",
+   "date": "2024-10-23",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3N1BMend2SjFRc0Z5N3prVXJPZVVIYUp3YVVfVGI3OTJkU3RrTTlwY0k2X0pKTng0bU1TUnE5X3FFM1pzMTFvcnh6SldweXZXcTB5ZXkxOFBfci1LQndnY2R5QmFzYjhlM2RGV3dRYmVDMndEY2ZR?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çamaşırlarınızı 5 dakikada kurutacak yöntem! Kurutma makinesi ya da asma yöntemi değil",
+   "text": "",
+   "outlet": "Sözcü Gazetesi",
+   "date": "2024-11-26",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN1Jta24zTjBWMHdwWHdTdTQ4U2FrSnB4NHJnMnNoREF0dC1lcHRoM0VhVXc2OVBsSVktSm8yZ20zWTJ0VkVZVnE4MHpNekFNY3hROEthTVFaYU9QUEVzczZrTV9Rd3dxNnZUSG8zcW9yVmVWaVRyVlhMOHVncjJkU3BjVzMtUlhwcU9WMnJsZ2d0bi1NaXpfaFdsZEJoVkt3TkVKUHNWdWhSRzZ0ZTQtRXE0akgtUjR3OEt2V2ZMSQ?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kurutma makinesi yangına neden olmuştu Aydınlılar model numarasını kontrol etti",
+   "text": "",
+   "outlet": "Manşet Aydın",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQU3Nma0FxanowTHUwcmdNaVF2dGwtRjlRaF9TZ2lKQUI5QzRrcWZocVVjVjJWNXFOSDhQRzF3eHVISnMtUF9YZjVNZHlJYTBUcERoYlRGMVJlUUVacVZyQ0FPWDBaSktfRGV1YkYwc082Ti1BeVRjX0twcGd5QnBZYUxsa3RnYlNoQ3FuQS1fc3JwejNNMHZrMmJ0UVVsdXI3WjVvb2xvWVE5UDJKcFFZdGEwTGhUSkZwQ0ozMkpXY9IBxAFBVV95cUxOQlRlLWJOTUsta0xoWjk0aUlyd214aUNJTGV0SmQwak9raW1PQzVuVXZPd2EtdGJwNDE4NTI5RElVZ182VkNXdUhMTTdwTjhnMTlOeC1zUWZ4MUtrVzZLVnNFT2JuNFhQSlprMTU1SF9vbU1Qd1ZRMllwUVFsMzdReld0dGRhUHMzY25GQ2FwbnpHbHBPQ1RHcTBpQzBrbWE3SFIxQ2VvMXVHS2lWNVJJd1lEbFIyU0NzQk5EVTZFeW1acF9T?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kurutma makinesindeki arıza üç kardeşin hayatına mal oldu! Aynı serinin modeli Türkiye'de de var!",
+   "text": "",
+   "outlet": "İLKSES Gazetesi",
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTUMtSG1OR2VLeTl2eEJxOWczTm1CZFdvSExJaDFpVVotSWtiQ0RiMkQ4NHBFX1hsemZZUGFkbFdERlZ1VDFTdmlrck9PRG5nWTJuRkxVLWVnOXBSb1BVUFB4aWtVV09HSVVYRjRIU2wxUU5Sa2RPVUdIbG9OQ1FXc3J1Y3FuNkN0QVcycnpyUThzWHJOeFF2QW5YNDBYaWJ0SmhTM2JmSE5SSGlfbzdPanYwYmQ5cUhucHlkbW43SlBQYVBQbjV0REdB0gHPAUFVX3lxTE13RGZJMXYwN2NsZXFlR3U4dDJQeC1WcDRoeXdqcXpVVGJaUmlIOXdNd1JYTnNTdWVXUnJjckhIcEt4X3NHZW9UdDRESElFMmJFUkpXbE1iOXdvbVY3SFJtaVF6QlJ1ZGFtRkRWZlU1SzE2enlITUdyRlhKc2pibU9PTXA1eUNOa0ZPeFdTa0JhaUhlZGtCMXE1bjJmNVhOYkFyYnVOV19BT3NWRkdfMWNrME9Wdm5JNk14TzdpcVVPUGJySEY5TkpoaXRWRnl3cw?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Motorcuyu Allah korudu! Efeler'de yine kaza",
+   "text": "",
+   "outlet": "Manşet Aydın",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZld5Yzh1T2hnRjRKemhQUU0tZDFpU0JkRU5oMV9jazByejVmVU1zV1p1b3gwRTVCT0NfU2liSXFGeHRGVHB4LVp4anhtbUNEbW9ELWstc2JBSGtXYVh1VS1ZdGZwbk5lVWhpMktJblY2TFB2ZnRaeDdWd01VellkRVVYbEN3dWkyaGlvX9IBkgFBVV95cUxNMi1vUGx4eG5XVG9xQnVfWmotRVhhQl9ISHlCTU1iV2U0SWNrbnlsbXdpRXZVZUg0b1RsYlBwMGFHVnRQaTFpeE43MTFjRE50RnNpcFNTcWVsMEtlaGhiY3RPbkpzRnNWZXRsTlJhc1RPalRReHRIeU1RNlZMMjRCUnNJMGtaTVBnd21JS0pWU3k0UQ?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Asım Kibar OSB’ye solar çamur kurutma tesisi yapılacak",
+   "text": "",
+   "outlet": "Özgür Kocaeli",
+   "date": "2026-11-23",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0ZVbGI0bVFNYVdOQmVidXNlSG9tYkJVSzNRaFVXcnhzN3dwbkZ6aUVoNWxFRld6Z0xqc2hwaXNjN04tOXM5d2hNV1NwbDhhU3R0OUFyTVVKMTc0MlFlMTRGOFB1QnAwS3VHeVZWX0FkaUtfY0V4X1J3MzRmLU1iYXktczd6OXlMMHFSWlB0amExRlpQUFctTFdPbk5rNGdKcUE?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ne kurutma makinesi ne kalorifer: Islak çamaşırın suyunu 45 saniyede alıyor",
+   "text": "",
+   "outlet": "Ensonhaber",
+   "date": "2026-11-20",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdFBobHcyZFhjNjNQODhhcllaenVCdGdXclpDNDV3aFBhSjdfRTB4T294dWFSdG5lWElVYlNBOGJBbFNMb24wNnZVX2dDT3NjaE9Fd01kV2ZISnJzRTI5ZS14TDJQZl9xeWp0QjcyaFM1M2ZUMy00QV9iWVRad0JrbkRYVVIwek9DWThGSFhqblZJcVhjS09lZFpGZjg2R0hGTDdtMEFMQjB6Qlk3dnY0?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kartepe’de çamaşır kurutma makinesi patladı!",
+   "text": "",
+   "outlet": "Kocaeli Gündem",
+   "date": "2026-10-12",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVVBJMEd3MWxJcW9KWVlZdUl3SXVfdC1ESmpZZlhtZVd4SkFydGhLQ0NFR0o2WXpkaXY2YXhnR193ZEhyQXAwaUZnRzRzVTc1SGxYQlBCX3g3MXAwUm1scjhXODZDSlFxS2lOdWsxNnNuRlhxTlhiWUdybUNqUkliM2lZbDZBU3o5Yjl30gGQAUFVX3lxTE9uUkJiSlhYOEVLUlBUTXhpSmgzZ1F3U3cyVXpPSEJlVnc0TU5heDBLejZ5Y3NkQnhmRmdna1dONTkyaGRaZkl4V1ZPRWQxRUhlSmJuTTRzWm01UXROZDEzUkJhbUJaa0hzaF9QbHRIcXNWSEpGMTlwYlA0LTdyQTFDVzBFOS1CNGlkYUppbVY2cg?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "KYK Yurtlarında Hangi Eşyalar Yasak? Yurda Giderken Bu Listeye Dikkat",
+   "text": "",
+   "outlet": "Medya Yenigün Gazetesi",
+   "date": "2026-08-22",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTjJHQy1iaVJUOWlqSXJSYkY5UURoYWtHY0pscGlidDh3TFpISXVHOG1zYjFZRDFHM0JkY2NHQVdGZVNDTjRfeGx5dkxvbHdibWJPRWZvM1hwN2VBaE1yMVgtaUU3UUJrem9PRE9OelhrS1dQa2ZOSTRfZ1AzaUo3cTR4Q1FjaWJ4UmxyS29zQzhBMUg5aDB3WktfLU01X0hkWXVmNHZuU2ZFVW9TSWd2QXZR0gG3AUFVX3lxTFBJU1hLV1pNdGV0eGg5dUgxenl5T1RxXzlPUlR2VkNIQXpxRWx3bFRHX3dELWRUNThUUVB0ZDVhbnlCZUpHV0MxMFcwSVhMWGV6MXFXdzNlcVpMd1NseWpkMUxWQ2xGWUM3eWItc2RJQnJxemRtcExsa3d2VWhuNFNiNTVvZUVXMVlwd3p3bHM3cVhUVVlrMTZ1ZEF6VDNMeTk1dC1kRnJ3VzIxVTlBZGI3OVB3YlBjMA?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Alperenler’den Yazıcıoğlu çıkışı: Bu bir kaza değil, suikast",
+   "text": "",
+   "outlet": "Habererk.com",
+   "date": "2026-09-30",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZHhERm1HVjlXOENvNFBsQ3JMLXMxa0MwZlgtOGMtNVhxS3dfSkpvYWxxMHBhYkh2LTFRQzBlZUF3OFJqclJYSUp5T2wtenRncEZVNWE2WGVXdGVTaHhQOUFfYU1aMTg4Q1Nfa1Y2T1RXUFNZbFZ0ZjVzU3ptZ1pxS1VxUzVfeVdEaGIxc0g2S3VjcjY3Sy1BSzVGYVNYUQ?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kerpe’de kaza! Belediye otobüsüne kamyon çarptı",
+   "text": "",
+   "outlet": "Kocaeli Gündem",
+   "date": "2026-07-12",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZmpfdWhBYXVjeHRCY2ROaUJaM2hOaXRKVE1tOVBNUlZidk0zSjlvWFlNMl9RZjh2OHplTHhzMmM2WE1paEpBZlkxd0ItdDBUMGU5Rml3dDB4OU1EWnBEQ21xWlZCQUZRX05DRmlaWXNaRVNrckVUWTZmcmxld0tHbXlMaS1ENUZaU2tBVGhrNNIBlAFBVV95cUxQNHpVUmFQYm5tYllTS2Q4R3d3UXptYnZqUUt6T00xWDlfUjA2dlJxc01sQ092amJ0TFBaZzhBbGZ5d20xY3VwYzkzRzlLeDhodGsyTlVBNVZ0aGt0Y0JlR0hnRnVHOERIb1B4ZG01SVh2RFN4SHc0LWs3bWxwV0ZVNEY4YVRiV2ZGMWFaYTZ0aHQweGox?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "CİMER’e başvuran Konya’daki öğrenciler bakın ne istedi",
+   "text": "",
+   "outlet": "Yeni Konya",
+   "date": "2024-01-27",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcUtpNjRXTXEtM1VFV1BGeUZQcng5N0tUdndmRnp5SVladmJ4WmJ1MkpiaGZoZDBGY1gzUnFNT0Nka3JNeF9wVm1jSE9yT2NkSHhKYVF0YjI5YTFiV0x6SW9SY0ZTVTFPVjBBN2FOMkdPamwyQTlHWUxjYkJTdEpOcHVRdEZ0WGNvdERENjZydWpYWnpmVFNEX214Um9Rdw?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya'da Feci Kaza: Yaralı Sürücü Hayatını Kaybetti",
+   "text": "",
+   "outlet": "Haber Kenti",
+   "date": "2026-09-21",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQalFrVWp5d000dVFSczJUNWFOcDE2V2dQR3BNS29uLUlXdTlMWmp6QVpGS1pETXNkbE1BazZ5WWRxTVk4ZnRVcWpZV0I4R2dTMkZQR2I4ZnR3NGhsSURLcF9Hbk95SDlUYUhicC1qalozYTJSVlU4SEZMV1VXMm45MW9B?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "KYK yurdunda akılalmaz yasaklar!",
+   "text": "",
+   "outlet": "Söz Sakarya",
+   "date": "2025-11-13",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXdVQ2a3pMbjh1RWxpeDZoaEwzWGdIZC1VNU9VS0hKUm05UFRVek1PYks0QVU0RnpIc3FLYTFKbWRSLXJ0c0ZxeGEyOThoOV9DMFd3aU5UU1h5dGUxeVo2Qk9YV3hhVFJlUkUtNDN5dzltbm1vYXp5atIBfkFVX3lxTE1mWnhvNDdndjFWRDQzUk1QclN3LXdXeTVWQ1RZcy10cFBtVEVfN3BYVkc5UUxmcVRVRGxrNDNTMzRPY2dZV0JwMk55cjQtUUZXLWlKWnVCQzRUcFRKQ1A5SWFuLTZOOVhGWXRuTk9sbzRjYUxsVXExYXRCZ21Pdw?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Desmantelan un secadero de marihuana en una antigua granja de Cabra del Camp con 620 kilos de droga",
+   "text": "",
+   "outlet": "Diari de Tarragona",
+   "date": "2026-09-10",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX0dTRHJ3MDJDSWNkNG95T0l0WTA4cmtDa0ZlYkFTZmF0ZTJwUWx6UzF4bnMwMVpsYkRUSXJkVmVPRlA4cG5jbFFEZnZiYllpTWZDUW9aYWlINUtnc0V0LUlhR1dDdXVkdUlfektheGxGY0dYdVdPWVpiU2ZHazRpS1Q0bWVHbGNuRkk5Z1ZHbUoyY1FwNmo4UjVTa0xIXzdHUDVEOFQwUTktWldOa0RjV3pkWmJIVUpLOWNKWkJ0aVB3T3fSAcgBQVVfeXFMUHVlak1yaENCNi14cjFhLV9ldkNxcVFONGozM3lJYk50bTkwZEhINW9yamtoNGZQRVFrZ2VHY0pvTWJIWFdkbDhFRTFQNERheGJZNUp5bXMzTndsZUkzVUVLWERQZlJJNWpHdWFvOGNKbi1WNktndjVlb1FKclk4N2loYUxPTjNmOE8zZ1N2SzhROVdWYzNoVWR1aG9RNGZacWZCcWZ4YXBodzhFclBUY3dUMzlTSTNmMmMyOEhHYkdBNi1mb0JrYzc?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un año de prisión por intentar vender 43.000 jamones “no aptos para consumo” afectados por el incendio de un secadero de Monesterio (Badajoz)",
+   "text": "",
+   "outlet": "Infobae",
+   "date": "2026-11-02",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQdkNUQ1RpQ2V3QzFsRDVoRHdBOV9jZTZrWkwxYlhXWGREZGNKY05NdnI3QTN4UHU4Qzd2d2VfbFRKSUt3WExldk1xZGNEdWdlRnhaT3F3d0xNY3VsZ2lQdmViSTJQZXdXU3gyZFpXTkEtekExVUFHRDN6ZGl4M2phQkVBeVJzYW5pWWszakh6ZXF2SGZzVlQ4c3RCNTJJa1VVWjJuc01DZUZlZGlYeEpOMEdjZjVRZndxNk5tZm1Uamd5OUVlLUliQ0cyRWxTcGlsUFBfcTNqN3QtWTc3NVZJQUJWQ0V5OUpBVGNoUmJCcmxiTjFtMWUxQ3RHY2pkX0xjbjZGMTROR2NVdlXSAaYCQVVfeXFMUFFBTFhkQjJiUmFDd0FYQ1dGLVU4cWprUEJVaW0xaWo2TFUyd0Q2amZ6d1ZCT0JPcXU2YmVsb0VtQTBERUt5WXJINmM0bjk5TnFKdmd3T1ZMcTFQeXIwZzNUSEk4ejIyUjcwNDdZckFjbjVvV05vUzhYTUh6ZlZVcFdUYTU5U0VnblhpU2EwakdONVVwLTl5aVNqbjg0ckxqS3J3ODMwRWJBLTdISVhTQi1iQ1JYSVJLZzZrS0YwclBfOFN2RVFTX3N4Ymw1LVlBTlVLZl8xVmxySlNWM3c2aXduaTh5R3ktLXZIYVFPSXBpMjZxVHBSZmIwQXdsUXdTTkJfMkt6Q2N4RUlyOThoUXU0WXdfUXZoNzlyM040TnpYWktuNUFB?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Inversión de más de 8 millones de euros en un secadero de maíz en la comarca de Peñaranda",
+   "text": "",
+   "outlet": "SALAMANCArtv AL DÍA",
+   "date": "2026-08-19",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbkVWMXhaNTdNZWhLbVBNdV92M1lGb2lpbkpHUUNkaXlQNEs0TGhJVzBQSjRkdE1mRHAzN21NNGhVOWVDWVg4X3g4VlMzWXM5ZE5CTnhMQmhiSFV4bE85MGN2SEp2MU50cW81Rkxna0NaODRVOHBQVTNlXy1OTXUxUVhkV1lIODBiZ0t6RTRCRjhaYTN6VEdZbWs0MHJoU1pCU1h1Q0FrXzlTMmRtb0NmVzZlUWhHbDZtZ0JBM0tWRjNXQzBXUG01ZVpwTDVGUUJrdnFiX01LbjE2Wm5kaU1lYWg4YXJCSDE4RklUZFZR?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La Feria de Secadero 2026 cerrará sin fuegos artificiales",
+   "text": "",
+   "outlet": "Área Costa del Sol",
+   "date": "2026-07-22",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZHhCbURWb2VLY2ROZjl0a1dzTmdydTB2UVFpMFV6d19jalEwTlR4NVJCZC1ha3AyRzBKZk5TRGdONEw4N3AtakYxNHhlTlhIeTNHX1JVeGhJTmhvTnRnTUJTLTZaZWFBaWhPa1dFdkxTeTZhdXFtUDVZQTFSLWxPUEZjVERBX0xwUTRsUg?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Jardín América: un incendio provocó importantes pérdidas en un secadero de yerba mate",
+   "text": "",
+   "outlet": "Primera Edición",
+   "date": "2026-11-20",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSU9BRmduZXR3VUpfYnI1R3VaQ1NQWnJjelc0RENrWUhZaG1RaTZGVXFUTjkwX0tUMlliWHRLLTNOUURHUVdUb1BfZ3hBSHNmckVrcV9oVl84VnM0MHFNb2Nkc240YkllMjFqenl5bXdpZU5Qc0tMRk5iV21YSTl6dkRZeFZwdERNeEFoMG55UTF1bUNpZ3VQajZxNmtHbUUtNVRtU1RQbU80U2lCc3lOa2FDdk50Y05RMjdXOWJRWmllUUlfaVlsZ3M4MGpha00?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Lo despertaron de la siesta para hablar de yerba: Miguel Nahirñak llevaba casi medio siglo al frente de un secadero, hasta que sus hijas lo convencieron de tener molino y marca propia",
+   "text": "",
+   "outlet": "Bichos de Campo",
+   "date": "2026-11-23",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQMDU1OXZpWjdnY3FoVGtDSDNMeUFrYVNXZE9Jd2JSeURxV3VaemE3bjlGYkhYdUllNGtOV2hBSU1Lc1Q5NWtpakxGN2dJN1NULTRFS3pHbHhhOVZzNnNHYVNmWDJtbTROdFVSbDVfS0tVeE13N1djanBwckZtVmZyN21JTC1GMVlpMTVDQUF3TFJhUWNONmxoS2h6eUs3VkJGZUEzZF9BdnJpS0FjMWdQY0xzOTZ5UG13Vm9uc1d4ZGZpYkFwRGdRUFlhZlNObS11cVItYzNheWZfa2hSOUJxVEVjeW0wTDJVY2pPSXZTLWpQQjl3VWh1TllHTVp5cU9LOFNSb3JBTDA3N2RHd2hWQWprY0xZT01SaHM3SW5rbUl2NWxaMjdPakw1YWNGenpsdFE?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Secadero reclama mejoras urgentes en las líneas de telefonía e internet",
+   "text": "",
+   "outlet": "Ayuntamiento de Casares",
+   "date": "2026-01-19",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX1JWNFU3cDZnWW9ieWx4VHFNZ3h1ZWNrTlhQZk9PV29ja2hXY1dDLUktQzJvRUhaNUktUEhSeDNhUFZKUWZVelc4QUhNZHpSY1A4dlVSQk01MFRWbFRlSnh2QWdWVzZPTDRKQ1ZBUElJSkUxZjNIUzdMOTEtT3Rmd3hPbk9DQ0NLZkJaN29aYmFUUVB2OGpma0ZISWdiY2lRckZ4YjRDaXRHQQ?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Ruiz Boix exige a la Junta que mejore la A-2102, donde ha ocurrido un nuevo accidente",
+   "text": "",
+   "outlet": "Ayuntamiento de San Roque",
+   "date": "2024-07-18",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObDUxcWJxNVBfZFhsd0dvaG5NT1Z6ZnZWOWNQaGtkNkxVN0s5NWoteWxPRGhQZmpYckp4T3JUeXp3RGtJX19vTTNGTjVnNF83M2Fqc3dBYjNJUGp2emNLYTZzVGV2N2Q4MkFFVFF0bWU2bkRCN1I1ci1qSE51ZWp0Y0FUSjdQUmxaN2hGWFhBQTZyVlllUHZRS3NuTGlqMlNqWnNEc0J4ZFMyZmtoQy1SSFVB?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Se incendió un secadero de yerba mate en Oberá: Bomberos evitaron que el fuego se extendiera",
+   "text": "",
+   "outlet": "Diario Noticias De La Calle de Misiones",
+   "date": "2026-07-04",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSVRBd1JFX2tadWpRMHVJM1VIQmhNcWtacmpqNGRubEllSFVjUEtrVG11aTRyd0lnY0hNaFVYOHhSOGJrWExBX0U2clVHc0dXT3hzR21tazVkNHJhWFRUN0FLYjgtNldUVXJ2Q3Etd25tazN6a1I5ckpMSVc2bHBjZ2NWeVZuWTVaZkFRUXR2d1R6Z2kyUHpnbzlLd01QTFJ4RE1NOWhLckpMa3VuaW83LUxEM0hRZFgtakxucWlhZEw3SlpEX1QtNmlpVktyRHNqM1p6UnBHbVJ2czNveWVyemc0cUdOdzVIOWJv0gHwAUFVX3lxTE5SRW5idWZPSUtLU2haQ29QZGV2a09rcmo1bWpmMmFiLUQ4M1pVRWpzZUE4c1FLdDZqNEwyQXYzaDhsYWh1NlhGanZsQUIydW1JM1Ywd0Q3MWcwbDFGUjRubzJRRlU5a0wyQTZaX3VtVmpUZDcxRzAxZ3NiWTlxV29aZ2xIUTQ2clR0bzVlclJfb1RzTG1XWXZWQ2RSUEhOOHFqOEstZi1ta3FoT1NMalRScHBMV0JCUlBfaUZaSEl4NExqWUxhbzg0T1lXWGw5RnlxVUFOd01WOFd0U1JJc0xyNDFaM3h6aVYxTEVaUjh5Mg?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Herida una trabajadora de 19 años al caerle encima una percha en un secadero de jamones de Toledo",
+   "text": "",
+   "outlet": "Diario Público",
+   "date": "2025-08-01",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbnY0MVdkYXQ4d3lmb2pDQjVJNUdpaEh5Y0xwdHphNDRYLVBYenB4cjc2UE9qclg0TWVEWGV4bFlGRjRsTUtsZ1puVFBwR3lURTlwZlE2OFlfU0xVa21rNmRLd0Q2S2JsUDNscWtwclVTYzhIWkNvTjdadkMtRG4yQXhyX3BfQkdmQVp1M083Z2c3d0RmcDdmWWtYY1Zta21RT3k5NmNJVVpRdEQtVUQ3MWdiOGkxdlc4Qk9jUGluY3BFZkIxNFBsWnZB0gHPAUFVX3lxTE9GeWhQUkJfc0M5ZXZrTy1UT0JTNWxUXzZoVWlINDFXS2YzaXZXcE5Rb2FWUHRDM0ZJRGpLdjFROExlRVc1MnpkT3RhUlNqa2IxbjViV0IwY1lUS25HTGw3cDFteUZsMzVIV1dKWEtEX3FFcHlqRWdWT1BGbzdyMzhSZVA1aWliY2YwUnN6cnJ5VWJsRERhV1AyUjR1R3Q2NFdhX3F3TzRvTWNvRnk4d3dEZEMwWUpSUXhOT1BvMEl4bDZ0cGtucFdGdDlsMUJBMA?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Barbadillo pone a la venta el secadero de jamones de El Pedroso para zanjar la peor crisis de su historia",
+   "text": "",
+   "outlet": "El Conciso",
+   "date": "2026-02-04",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRXdVUG5RaEoyZ2pOOGczYUlia29WMFNNbFd6UnVxU1IwTFk0akFpcUEzbjRxNl9HWnZqY2lVU0R6b0djbktHX29QSG5KYWJXcEMzQzgtVWE0Z2lzLTJPSmdZQ25kajhtUV8wc1lEVUM2UkpWdEFzSVZjREJkTDdvN3d6RGM0TUQ5VFM3U0NHTUdTMUlVQi05bkEyd0lkWHVFcUdiZ2tqMk13eUxhMENkSUs2N2tObnRIejg0c1pCSjZoUdIBxwFBVV95cUxNeTBHek44M2FfYk9vTFN5VFNuNlFINmpkc0JmLTdQZXhTMWZDekhSYnl3WFdhZDAzcWFxeEZVN3hZQ1phRkdPZmtKTDhaQlNDUUdIZlNpMEFnOUVmbUJJVG1uQjNnWjlxZEIxRWJ4elpMcUg5dF9XcmZXZ1JXaUJwd1RRVjlQYzN0eHRTcS05WWlTeU96a1R3Z182Nnd4ZTJTMnNCcnNfM1BZWjRSMUZxTFJ1bnFFUFBtbE5CRWpnaDhhb1c4dkc0?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Itecam impulsa en Tomelloso un secadero inteligente de pistacho con inteligencia artificial",
+   "text": "",
+   "outlet": "La Voz de Tomelloso",
+   "date": "2026-07-30",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb1NpVUhDeUh5cjNWRGxOc1BKSFZ4eDNiYi04NzZla016MFA5dGtGVmlsTXJXT1dhUHdDeXFkWFc3SWVGczBObUJIOEhlYzlHaER4UlNrenIxcXRqajAwN2NfejNES3ZHOWdrRTN1VVphZHBQdXFlazdDY1FUZHVoYWpZUzFVS29vekQzVGVTY3JjODFZMVY0Ym9mNm1aNUxSMmRVRWFCNGVYcGZhdXYwdFdJTQ?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Comienzan las obras de 63 viviendas públicas en El Secadero con alquileres desde 250 euros",
+   "text": "",
+   "outlet": "Atlántico Hoy",
+   "date": "2025-05-27",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQckJhbzZUNV9Wcmthd1VUVUc2OXl4N2JEUHg2V3VDOTIyc1JKaVEzWEV3RURGU25VTjh5ZVM4Tl9tTHVKMUZxdXJ5SkV6c2plcUxHUTZsdFlxbXhNc0M2Nmdfc0gzTlNJYWNxWnFFcmNhYUtyOGxYR3BVb2pGa25fZTlWVmthTzBXWEIxNTl4cFQ0TXFqcUh1a3Jtc2Y3ZDB0ZkVmSFNyTjRVUnV2TlUxRWFWZG45QmxJU3FiSzhLV2RmdGRtb0E?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El Pozo absorbe Escamusa y toma el control de sus secaderos de jamón serrano",
+   "text": "",
+   "outlet": "Murcia Plaza",
+   "date": "2026-08-13",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOckdlZ2tSWW5lbVdiaVZCekVHNnhpWnpEbGcwU3BLX01hbTN6SzBwVnlEUS1kZm5KWmdfeExXTFVkV0dnUjV3U3FqcmRhcWFrRE10VlRFVDBLajRraFhQdzhrUGRTQkJxd3lnMXllbVUxaFgzMVJyWVBfZEsxSllzR2I5blJOMzdZOFVOLWtFVFk0REoxcjh6aU9SUDJFWDFLNzgycWIxTkN0RDFCR1owSlJwLXo3a2M2VkJtc0EwUl9GQlhYR05j?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Una empresa de jamones de Serón instala placas solares en el secadero para ser más sostenible",
+   "text": "",
+   "outlet": "Diario de Almería",
+   "date": "2025-09-04",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOVBSQWdqQWZhdXUzR24zbkJ4Z0poYjJDZjV6T1BsSk9aVHRzLXcwS253VkNmU2RSNkdXY2ticnppVXN5U3MwM3BUMkJEZzlJRU1GdmowMHNFejZyZjVqWXQ1RThpYW0tbFpIcVVGdDhxNGlnSjFQU2V3R1Q4TlpIUDAxNmpja1dTRGVQTWZyVnhUVXVXRndEbmxXRTRoOW9qenN4LTNvLTc4QdIBrwFBVV95cUxQVmlYSjFYdDBvWDNmenZDbzE5eThsZTJPdlBBd3Z6SVVnTks2c3lkNXhCMzFOQjJMZ2VRengwcmI0SGF6REQzMTdOZTU2cUZYWGFrRXNiRjA0QTVpVzRTZUY1ZjhVUXR3VV9RbEpXbHhMaUY0MUZZcHZtZjlmZVRfWkZRZ0RkdFgzUEI3RXhrY0RSbW10ZkZ6WXBZUmxLMDRVRmpERWJHN1J1ZnB2Q19Z?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Tres robos en La Almunia, Alfamén y Encinacorba: un coche, 8.000 euros en un estanco y 150 jamones",
+   "text": "",
+   "outlet": "El Periódico de Aragón",
+   "date": "2025-11-18",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQa1FfRHVHMWVBaDhSRExUa3FpbFFSYjE2THZDcHA3enVGc3pLWFhVMEhfWWY1NFNZeWxMT0xJbm9xcy1FWmtFRFpXUnZwZHFMNkYyRkxwN25UbWU4eS1nbkFaWDdSbGs1SVpQY2x0V0ZzdHZDeGRHTmgyZDhCSGtZRUxFV0N3QU5rdXpBT0dxb2pDenJZaWNBZVRvVnVtUE90RU52UVk2QXQwZ2Y4ajVqU0FqdkQ0UDFObzhyQUczWjRNZlZDZlZ2YjhhVGFaU1kwN0xiN2tuNlZwMGwxRmVvS0ZCbVBPMjlMaDJEVDVLOTU1dF9tdFlwV1RfTnZMNnpuTU95TEhmcDVCZUE?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Incendio en un secadero de jamones de Hinojosa del Duque",
+   "text": "",
+   "outlet": "Canal Sur",
+   "date": "2024-07-22",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX1k4QVVacVZTMFJVZlJVZ2FwRXhJVlZQbGgtNDh2TjNDUEVnYk1hM0lOLUpycnRENmpCdlpRc0tUOXhfbFlZcE5HRGE1RHNydUtSaWdaXy1zMWp6VWNVMWFycjJ3Vy1xSjdFajhGclk5U1I1RXRiNWN1U1d1QTVqcXBVNkpfb0gwWUlqZnRzY2RKZHhjOGRkU2huc2UtS2s?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "CC solicita declarar BIC el mural de Juan Guerra Hernández y exige su recuperación urgente en El Secadero II",
+   "text": "",
+   "outlet": "Radio Las Palmas",
+   "date": "2026-05-18",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObnhveW5pWWNqTXRzVi1HOGFxX3c0eFZBdk9IQ0xpSm04YVc0YVRUZGxTNm52V2VDSk5WUm9icjRfcGN5NEdkc04tbmF5bXZJZjcyc3Bwb0htZmxTRmp2U1hPYVpScVYtU2hzcWQyNHlGcV9Tc01iOE9pemtXSmtuSmNNc3hyV0pXOXRjRjBjTHBJNUdSejBhRkR4SjBEVi1ROEtNcWswenpGQnhULTFpeC1DYkFCUkZsUFlpcGQzM3lBMzlQdWlEeWlKZm9VMHpMc3BrOTYzNElNTUV5TGEtYmNualhETmpXZFA4LW9Pai1BTWx0RF9tLVZCd2MzMHR0?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Enrique y Espiri, el peregrino y su burro más famosos de España, llegan a Secadero",
+   "text": "",
+   "outlet": "Área Costa del Sol",
+   "date": "2026-09-30",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTkV6ZWNXdXJpajhYdzY3eEFXdFJmcEpNNFVuS19qd2Y5ZmtHQU52MGxmMTdpOVlPZ29WY3JJcHdxRVFJNDJFeWpBY1ZVRnRpNnRaczBoR1RzOE44bkhoc1lDZkE2SU5fSTlubVZlc1k5b3JKdW5CZ0JKVm1OSERGQTc2czI3Qm92Yi1KU3ZXdEFsdXV0R0RtNE8tUFFDRFpBZXY1blFXbHgtcE50VHBSSUpCYXFmV05KSkdyQmtn?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Falleció el hombre que cayó al vacío desde el techo de un secadero",
+   "text": "",
+   "outlet": "InfoYa",
+   "date": "2025-08-31",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRklVZ1lSNldIZ2thWi1Gd2pQWmdRWjJQWWJ3SnlwNDktVkZrZXZRY3Q3c0pST3hlQXJyeDlFZEkyYXdPNmRmaXJOZmk3MzRURmkxdUV6TTRRUkNtbEQ1VFVHNlVVdHlrM25SVnlDVW5vVlRwWTV0REp3MDVRX05GLTRvSzkxVGY0WXlTd0NzOGc5SGhxdU42YzlJMDJBRzh1LTUteGt4akM4RTV1YVY00gGmAUFVX3lxTE43ZlZXUmNUSWZQd1l1TmNTeE9HRkJnckdIamN1T1VpbEUxd0lhcnozcUFvSEhlMFBhZnAyNUhaVGVmVmRYU2p6ZWRxX2pqTzNtT0ZxRndkbERJWXhCM0pCa01xQV9ENmNmRXcxN1dYcWd3aVI2ZU1Db2hwQzh6MUw0VHRiM25MQWljYzhEdE1Lb19DZG9jWnpTcnFydGNDRURxTzVMWGc?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Principio de incendio en Azara: el fuego afectó un secadero y molino de yerba mate",
+   "text": "",
+   "outlet": "revistaenterate.com.ar",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lcDRPSjJ2VWxFcHRVel9WbmhqSEl1N1l4VHA4aGl3a01TUXFUVkhUcndSVDFFRlBBMUJ3Z29zUFVYYmVUM3lXVnRxMVl0S1A4cVZmbW5RbzhPeXNuLWlxZE1WN3l1d9IBbkFVX3lxTE5BdTI0cnpmd3AtOGZJc3NSWkJLLWtWam9DeHZnaVJ6ZnFMaTRtdjUzbGxxTUxIaTN3S2FsVmotVFdqS1FPTVhmdnhqQVJmMTBRYjQzSjhWUlg1emZYRnRzODBrdFFVdWFRaXBsMFF3?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Millonarias pérdidas por un incendio en un secadero de yerba mate en Apóstoles",
+   "text": "",
+   "outlet": "Misiones Cuatro",
+   "date": "2025-05-03",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYi1zM1VvTzhMSU04cmZ2S2JsUUVHUXIzbnVZQ0M1M2FtWTVob3JaY3U0RzVwN1JxT3hCcmhqcTFxVjRKN01LcVhoNWJVQnVMR2RGeS1MaXdZRllqTmpWVDN4b3kySnJrc2F1TDlfUWdMMkZXNHNpSmxnZ1NWdFIyX3JmamMxU2Y1MklhUzhUN0NxcnNmbjRJZFR5TGFKdmdVMU82MkgxZUhOc1BzMlpTTTBPUDFLY1BwYzRn0gHAAUFVX3lxTE5LRnFUVGNmMkdSeWE2UjhhZHg1WGN3UVVLUjdhU2t0elAzUXV0ZkQ4QXZkTFNSMEV5LXROcWlRd1pXaXYyWXVvdUNKMXVxVUJfSTNwNWxNRkg0YkUySmxzU3lqYlhRTll4cDFja0l1YzZQMEU5aWRMX25MazBoQ0xDRG9kbl81Z0dzcGhrSElBalFkcXJRdkI5eVFITkxRMmI5dXdaTEl0WEpyQS05Snl2SXNWdmtielV6emFyb2t5TQ?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Ya f nd k kurutma makinesi prototipinin tasarlanmas , üretilmesi ve performans özelliklerinin incelenmesi",
+   "text": "Bu tez çal mas nda, kabuklu f nd n kalitesi korunarak k sa süre içerisinde dü ük maliyetle kurutulmas amac ile bir makina tasarlanarak imal edilmi ve deneysel olarak testler yap lm t r. Üretilen prototip makina ile üretim sahas nda kabuklu f nd k kurutma deneyleri yap lm t r. Ülkemizin ihraç ürünleri aras nda bulunan ve ekonomik büyük de eri olan f nd n di er ürün ve ülkelere kar rekabet gücünün artt r lmas gereklidir. Mevcut ihracat n n sürdürülebilir olmas için aflatoksin olu umu gibi bütün zararl etkenler mutlaka engellenmelidir. Özellikle hasat dönemlerinde, bölgenin nemli bir iklime sahip olmas ve buna ilave olarak küresel s nma etkisiyle ya lar n f nd k toplama dönemlerine kaymas kurutma kalitesini olumsuz etkilemektedir. Uygun kurulu a getirilmeden depolanan f nd klarda kalite kay plar , çürük, küf ve aflatoksin olu umu görülmektedir. Bu zararl her y l büyük ekonomik kay plara ned",
+   "outlet": "DSpace@Giresun",
+   "date": "2023",
+   "url": "https://openalex.org/W7131960688",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çamaşır kurutma makinesi verilerinden tekstil özelliklerin algılanması",
+   "text": "Bu çalışmada, çamaşır kurutma makinelerinde yer alan gömülü sensör verileri kullanılarak tekstil özelliklerinin gerçek zamanlı olarak çıkarımlanması ve bu çıkarıma dayalı olarak kurutma sürecinin adaptif biçimde optimize edilmesi amaçlanmaktadır. Günümüzde yaygın olarak kullanılan çamaşır kurutma makineleri, kullanıcı tarafından seçilen sabit programlara dayalı çalışmakta olup, kurutulan tekstil ürünlerinin lif yapısı, nem tutma kapasitesi ve kuruma davranışları gibi parametreleri dikkate almamaktadır. Bu durum, hem gereğinden uzun kurutma sürelerine hem de yüksek enerji tüketimine yol açmakta; ayrıca tekstil ürünlerinde yapısal deformasyon riskini de artırmaktadır. Bu kapsamda çalışmada, sıcaklık, nem, motor akımı ve süre gibi zaman serisi verilerinden oluşan sensör çıktıları analiz edilerek, kurutma sürecine ilişkin dinamik değişkenlerin modellenmesi sağlanmıştır. Derin öğrenme mimaril",
+   "outlet": "Istanbul Commerce University - AVESIS",
+   "date": "2026",
+   "url": "https://openalex.org/W7238666222",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "KURUTMA MAKİNESİ PROSES FANININ TASARIM PARAMETRELERİNİN FAN PERFORMANSINA ETKİSİ",
+   "text": "Çamaşır kurutma makinaları evlerimizde, iş yerlerimizde veya çamaşırlarımızı kurutmaya ihtiyacımız olan her yer ve her alanda karşımıza çıkar. Kurutma makinalarının içerisinde bu görevi yerine getirmek için onlarca önemli komponent bulunmaktadır. En önemlilerinden biri de fanlardır. Fanlar çamaşır kurutma makinalarında 2 fonksiyonel göreve sahiptir. Birincisi makine içerisinde ısınan cihazların veya komponentlerin soğumasını sağlamak iken diğer görevi de makine içerisinde hava akışını sağlamaktır. Bunlardan birine soğutma fanı diğerine de proses fanı adı verilir. Bu çalışma da proses fanı üzerinde durulacaktır. Proses fanın belirli parametreleri değiştiğinde farklı sonuçlar meydana çıkmaktadır. Bu tezde kurutma makinasının daha az gürültülü, titreşimi düşük ve enerjisi düşük olan fanının tespit edilebilmesi için çalışma yapılmaktadır, bu yüzden bu hedefleri sağlayacak fanda değiştirilebi",
+   "outlet": "Yildiz Technical University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7219372268",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Beyaz Eşyalarda Enerji Sınıflandırmasının İncelenmesi",
+   "text": "Gelişmekte olan ülkemizde, artan enerji talebenin karşılanması için yeni yatırımlar yapılmakla beraber, mevcut enerji kapasitesinin tasarruflu ve verimli kullanılmasına yönelik çalışmalar hız kazanmıştır. Bu çerçevede beyaz eşyalarda enerji sınıflandırılmaları yapılarak, elektrik tüketimi az olan cihazların üretimleri gerçekleştirilmiştir. Bu çalışmada, farklı beyaz eşya markalarına ait çamaşır makinesi, kurutma makinesi, buzdolabı ve derin dondurucu ürünlerinin enerji sınıflandırmaları, elektrik tüketim değerleri ve fiyat değişimleri incelenmiştir. Sonuçlarda, daha verimli cihazların satış fiyatlarının yüksek olduğu, elektrik tüketimi yüksek ürünlere göre geri ödeme sürelerinin 6 yıl -18,5 yıl aralığında değiştiği görülmüştür.",
+   "outlet": "ALKÜ Fen Bilimleri Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.46740/alku.763351",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Isı pompalı çamaşır kurutma makinelerinde enerji tüketiminin azaltılması",
+   "text": "Son yıllarda artan şehir nüfusu, yaşam alanlarının daralması, insanların kıyafetlerini yıkayıp kurutmaya ayırdıkları sürenin kısa olmaması ve pandemi sonrası artan hijyen hassasiyeti ile son zamanlarda kurutma makinesi kullanımında artış görülmektedir. Çamaşır kurutma makineleri ısı pompalı, hava yoğuşturmalı ve bacalı olmak üzere üç farklı modele ayrılmaktadır. Bunlardan enerji bakımından en verimli olanı ise ısı pompası sistemine sahip olan modellerdir. Isı pompalı kurutucular, bacalıya göre ~3 kat, hava yoğuşturmalılara göre de ~2,5 kat daha verimlidir. Pazar verileri incelendiğinde ısı pompalı çamaşır kurutabilen kurutma makinelerine talebin arttığı görülmektedir. Isı pompalı çamaşır kurutma makineleri diğer tipteki çamaşır kurutuculara göre en düşük enerji tüketimine sahip olsa da günümüzde enerji kaynaklarının hızla azalması, enerji maliyetlerinin artması beyaz eşya pazarındaki ürü",
+   "outlet": "Yildiz Technical University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7239982133",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Hava Yoğuşturmalı Kurutma Makinelerinde Enerji Verimini Etkileyen Faktörlerin İncelenmesi",
+   "text": "Şehirleşmenin artması, yaşam alanlarının daralması ve insanların kıyafetlerini kurutacak zamanlarının azalması ile de son yıllarda kurutucu (çamaşır kurutma makinesi) kullanımında artış görülmektedir. Ancak kurutucular enerji kullanımında yüksek bir paya sahiptirler. Bacalı, hava yoğuşturmalı ve ısı pompalı kurutma teknolojileri aynı çamaşır kurutma kapasitesi için karşılaştırıldığında; ısı pompalı kurutma makineleri bacalı kurutma makinelerine göre ~3 kat, hava yoğuşturmalı kurutuculara göre de ~1,4 kat daha az enerji tüketmektedir. Ancak ısı pompalı kurutucuların kurutma süresi bacalı kurutuculara göre 21% kat fazla iken hava yoğuşturmalı kurutuculardan 40% kat daha uzundur [1]. Ayrıca ısı pompalı kurutucuların üretim maliyetleri yoğuşturmalı kurutuculara göre 23% daha fazladır [2]. Pazar verileri incelendiğinde 8 kg ve üzerinde çamaşırı kurutabilen kurutma makinelerine talebinin arttı",
+   "outlet": "Yildiz Technical University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7239581868",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Multi-jenerasyon için jeotermal enerji temelli entegre sistemlerin termodinamik analizi",
+   "text": "Bu çalışmada elektrik, kurutma, sera ısıtma, ısıtma, soğutma, temiz su, sıcak su ve hidrojen üretimi için entegre bir jeotermal enerji sistemi tasarlanmıştır. Tasarımda Kalina Çevrimi, Rankine Çevrimi, kurutma tesisi, temiz su üretim tesisi, sera ısıtma sistemi ve hidrojen üretim tesisi birbirine entegre edilmiştir. Kütle denge denklemleri, enerji denge denklemleri, entropi denge denklemleri ve ekserji denge denklemleri sistemde kullanılan her eleman, her bir alt sistem ve tüm sistem için ayrı ayrı belirtilmiştir. Yapılan analizde sistemin enerji ve ekserji denklemleri sırasıyla %59.53 ve %53.17 olarak bulunmuştur. Sistemde en büyük ekserji yıkımı 7856 kW ile hidrojen üretim tesisinde gerçekleşmiştir. Sistemde elektrik, kurutma, sera ısıtma, ısıtma, soğutma, temiz su, sıcak su ve hidrojen üretimi sırasıyla 1951.4 kW, 2209 kW, 6176 kW, 11805 kW, 1709 kW, 12.33 kg/s, 4130 kW ve 0.015 kg/s ",
+   "outlet": "Isparta University of Applied Sciences - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7238589756",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kırşehir İlinde Jeotermal Enerji ile Sebze-Meyve Kurutma Tesisinin Mevcut Durumu ve Geliştirilme Olanaklarının Belirlenmesi",
+   "text": "Tesis,Kırşehir Belediyesi ve İl Özel İdaresi işbirliğiyle Karakurt mevkiinde kamununilk jeotermal enerji ile sebze ve meyve kurutma tesisi olma özelliğitaşımaktadır. Toplam 200 m2lik kapalı alana sahip tesiste, 2018 yılı itibariyleyıllık 11 çeşit meyve ve 2 çeşit sebze olmak üzere toplam 13 çeşit üründeyaklaşık 39 ton yaş meyve sebze kurutulmaktadır. Tesiste ürünlerin kurutulmasıiçin gerekli termal enerji 147 metre derinlikte 12 lt/sn debi ve 52 °C sıcaklığa sahip olanKarakurt1 (K1) kuyusundan elde edilmektedir. Tesise gelen ürünler belirli birolgunluk derecesine gelinceye kadar +4/6 °C sıcaklıkta soğuk hava deposunda muhafazaedilmektedir. Soğuk hava deposunda istenen olgunluğa ulaşan meyveler, ayıklama,yıkama, sınıflandırma ve çekirdek çıkarma gibi bazı ön işlemlere tabiitutulmaktadır. Ön işlem sonrası meyvelerin şekil ve kabuk durumlarına göredilimleme işlemi yapılmaktadır. Kurutulmuş ",
+   "outlet": "Ziraat fakültesi dergisi",
+   "date": "2018",
+   "url": "https://openalex.org/W2906900362",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Ev tipi buzdolabından çıkan atık ısının kullanıldığı bir kurutucu tasarımı ve imalatı",
+   "text": "Bu tezde hem gıdaları soğutmak hem de çamaşırları kurutmak için harcanan enerjinin, araç gerecin, hacmin ve maliyetin azaltılmasını sağlayabilmek için ısı pompasının çift amaçla kullanımı incelenmiştir. Ev kullanımı tipi bir buzdolabının aynı ısı pompası çevrimi içinde hem çamaşır kurutma makinesi hem de buzdolabı elde edilecek bir sistemin çevrim prensipleri içinde kullanılabilmesi hedeflenmiştir. Çevre kirliliğinin doğal yaşama etkisinin her geçen gün artması, doğal kaynaklara ulaşımın her geçen gün zorlaşması ve uluslararası standartlar nedenleriyle ev cihazlarında enerji verimliliği oldukça önem arz etmektedir. Aynı zamanda kullanıcı konforu için de yaşam alanlarında yer tasarrufu ve program süresi önemlidir. Bu kapsamda konsept tasarım hesaplamaları gerçekleştirilen sistemin üretime yönelik tasarımı yapılıp üretimi gerçekleştirilmiştir. Daha sonra farklı konfigürasyon ve element poz",
+   "outlet": "Hacettepe University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7241712255",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Isı Pompalı Çamaşır Kurutma Makinelerinde Farklı Kondenser Tasarımlarının Performanslarının Deneysel Olarak İncelenmesi",
+   "text": "Küresel ısınma, artan enerji maliyetleri ve çevresel sürdürülebilirlik kaygıları, evsel kurutma uygulamalarında en verimli teknoloji olan ısı pompalı çamaşır kurutma makinelerinin daha da iyileştirilmesini gerektirmektedir. Bu sistemlerde yoğuşturucu (kondenser), sistemin performans katsayısını (COP), kurutma süresini ve enerji tüketimini doğrudan etkileyen kritik bir bileşendir. Bu tez çalışmasında, soğutucu akışkan olarak düşük küresel ısınma potansiyeline sahip R290 (propan) kullanan bir ısı pompalı kurutma makinesinde üç farklı kanatlı borulu kondenser tasarımı—bakır şişirme borulu (expanded), alüminyum şişirme borulu (expanded) ve sürekli alüminyum borulu (no-frost)—deneysel olarak karşılaştırılmıştır. Çalışma iki aşamalı bir deneysel yaklaşımla yürütülmüştür. İlk aşamada kondenserler, hava ve su devrelerinden oluşan kontrollü bir solo eşanjör test düzeneğinde farklı hava debileri v",
+   "outlet": "Yildiz Technical University - AVESIS",
+   "date": "2026",
+   "url": "https://openalex.org/W7239977923",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Saç kurutma makinesinde çıkış sıcaklığı dağılımının iyileştirilmesi ve kurutma oranı üzerindeki etkisi",
+   "text": "Yaşlanma gibi doğal süreçlerin yanı sıra saç bakımında kullandığımız ürünler de saç sağlığı için önemlidir. Dengesiz beslenme, stres, aşırı gün ışığı, ağır metaller ve bazı kimyasallar saçın yapısını bozduğu için saç kurutma makinelerinin aşırı kullanılması da saç sağlığını olumsuz yönde etkilemektedir. Saçların kurutulurken yıpranmaması çok önemlidir. Islak saç daha hassastır ve kurutma esnasında kolay deforme olur. Saç kurutma makinelerinden gelen yüksek sıcaklık saçların zarar görmesine neden olur. Bu nedenle saç kurutma makinesinde bulunan ısıtıcının, fanın, havanın çıkış sıcaklığının ve hava debisi parametrelerinin optimize edilmesi gerekmektedir. Yapılan tez çalışması kapsamında spiral yayların bulunduğu düz borunun ısı transferi ve sürtünme kaybı; yay çapı, adım aralığı, yay sayısı ve yay eğim açısı gibi farklı geometrik parametreler için yapılmış çalışmalar literatür araştırması ",
+   "outlet": "Yildiz Technical University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7219252541",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Minikanallı buharlaştırıcı derinliğinin nem alma işlemine etkisinin deneysel incelenmesi",
+   "text": "Dünyanın toplam nüfusunun hızlı bir şekilde artması, yaşam alanlarının daralması, pandemi ile talep edilen hijyen faktörü ile kurutma makinelerine olan ihtiyaç giderek artmaktadır. Bunun yanında sanayi devrimi sonrası artan küresel ısınma sebebi ile ülkeler bu durumun önüne geçebilmek için birtakım önlemler almaya başlamıştır. Alınan bu önlemlerin birçoğu karbon salınımını azaltmak üzerine olmuştur. Bu önlemler genellikle enerji tüketimini azaltan ya da GWP değeri düşük soğutucu akışkanların yasaklanması ile ilgilidir. Bilindiği gibi temel olarak 3 farklı teknolojiye sahip kurutma makinesi mevcuttur. Bacalı ve yoğuşturuculu tipler yüksek enerji tüketimleri sebebiyle bazı ülkeler tarafından yasaklanmaya başlamış ve daha düşük enerji tüketimine sahip ısı pompalı kurutma makineleri daha yüksek talep görmeye başlamıştır. Isı pompalı kurutma makinelerinde ise GWP değeri yüksek olan florlü gaz",
+   "outlet": "Yildiz Technical University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7219191674",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kurutma makinalarında alternatif güç aktarma sistemi tasarımı ve analizi",
+   "text": "Büyük şehirlerde ve yüksek binalarda çamaşır asacak balkonların azalması, görüntü kirliliği ortaya çıkarması, özellikle kış aylarında çamaşır kurutma süresinin uzun olması, kısıtlı zaman, hava kirliliği nedeniyle çamaşırları asarak kurutmanın hem sağlık açısından dezavantaj oluşturması gibi başlıca nedenlerden olayı günümüzde çamaşır kurutma makinesine talep artmıştır. Kurutma makinesi, çamaşır, bulaşık veya buzdolabı gibi her evde olması gereken zorunlu bir ihtiyaç haline gelmiştir. Çamaşır kurutma makinasının çalışmasını sağlayan en önemli parametrelerden birisi olan güç aktarımı çamaşır kurutma makinalarında yaygın olarak kayış kasnak sistemi olarak kullanılır. Kayış kasnak sistemi, kurutma makinesinin motorundan gelen dönme hareketini tambura iletir. Kayış kasnak sistemi, genellikle bir kayışın iki kasnak arasında dönmesine dayanan bir mekanizmadır. Bu sistem, kaynaktaki güç ve harek",
+   "outlet": "Yildiz Technical University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7239919746",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Diseño de un secadero solar para industria agroalimentaria",
+   "text": "El agotamiento de los recursos fósiles y las implicaciones ambientales asociadas con su uso han generado interés en el aprovechamiento de recursos renovables. Entre estos, la energía solar tiene un gran potencial en los procesos de obtención de energía y calor. Concretamente, en el desarrollo de procesos de deshidratación en la industria alimentaria. La forma tradicional de secado de alimentos es mediante el uso de gas, con la consecuente contaminación del producto por azufre y químicos que poseen el combustible o energía eléctrica, en ambos existe desprendimiento de dióxido de carbono que en algunos casos afecta el sabor, color, olor y se tiene una pérdida en los nutrientes del alimento. El objetivo de este trabajo es analizar los diferentes métodos de diseño de sistemas solares, activos y pasivos, para aplicarlos a un secadero industrial de productos hortofrutícolas, si es posible, par",
+   "outlet": "Digital Repository (Polytechnic University of Cartagena)",
+   "date": "2019",
+   "url": "https://openalex.org/W2980001175",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Secado de zanahoria en un secadero solar compacto",
+   "text": "El secadero solar compacto es un secadero indirecto en convección forzada. Está formado por dos módulos, uno sobre otro y conectados entre sí en uno de sus extremos. La parte superior contiene la placa absorbedora de la radiación solar; la parte inferior es la cámara de secado propiamente dicha, donde se ubican las bandejas con el producto a deshidratar. En el presente trabajo se muestran los resultados del secado de zanahoria en el secadero solar compacto. Se analizan las temperaturas del aire dentro del secadero, la cinética de secado y mediante ocho modelos matemáticos. Se ajustan los datos experimentales de las curvas de secado. De acuerdo a los criterios estadísticos (R2, RMSE y c2) el modelo que mejor ajustó las curvas de secado fue el logarítmico. Se calculó la eficiencia global del sistema para el primer y segundo día obteniéndose valores de 32 % y 26 %respectivamente. El secader",
+   "outlet": "Avances en Energías Renovables y Medio Ambiente - AVERMA",
+   "date": "2019",
+   "url": "https://openalex.org/W3113411281",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación Energetica y Propuesta de Mejoras Tecnologicas en un Secadero de Ladrillos",
+   "text": "Se analizó una situación de vital importancia para la industria Ladrillera barranquilla LTDA., ya que el país se encuentra en un proceso de cambio, debido a la globalización y el tratado de libre comercio, TLC, y haciendo uso de las líneas de investigación, planteadas por la facultad de Ingeniería de la Universidad del Atlántico; “Uso eficiente y racional de la energía”, la cual aborda con rigor lo relacionado con el Uso Racional de Energía y Automatización de los Procesos Industriales. Por lo anterior, se realiza el estudio, “Evaluación energética y mejoras tecnológicas, en el proceso de secado de la empresa ladrillera barranquilla LTDA.”, con el fin de determinar y revisar puntos de consumo energéticos dentro del proceso de secado, debido a las perdidas productivas que se venían generando. De esta forma establecer estrategias que favorezcan la utilización adecuada de los recursos energ",
+   "outlet": "Scientia et technica",
+   "date": "2017",
+   "url": "https://doi.org/10.22517/23447214.14271",
+   "countries": [
+    "CO"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Diseño y simulación de un secadero solar doble paso para productos especiales",
+   "text": "En los últimos años se ha trabajado en el mejoramiento de los tendaleros, para convertirlos en secaderos solares en convección forzada. Una de las desventajas que presentan es que la radiación incide directamente sobre el producto, con lo cual algunos de ellos, como las aromáticas, se oxidan. En el presente trabajo se discute el diseño de un secadero tendalero solar indirecto doble paso. Se analiza el diseño mediante un modelo de analogía térmico - eléctrico, utilizando el software Simusol, presentándose los resultados obtenidos. El ajuste y validación realizados con datos experimentales fueron aceptables, obteniéndose una desviación máxima de 0,87 °C y un error relativo máximo del 1,2 % para tres días de funcionamiento. Este modelo permitió determinar la longitud óptima del colector en 5,50 m con una eficiencia instantánea máxima de 58,2 %. El diseño final consolidado por la simulación ",
+   "outlet": "Avances en Energías Renovables y Medio Ambiente - AVERMA",
+   "date": "2016",
+   "url": "https://openalex.org/W2795933583",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Modelo matemático de un secadero rotatorio: secado de biomasa sólida lignocelulósica",
+   "text": "El secado de biomasa es indispensable para su aprovechamiento energético, y por lo tanto, es importante mejorar la eficiencia de los secaderos rotatorios, para poder competir con los combustibles fósiles. En este artículo se describe un modelo matemático general para secaderos rotarios directos continuos de cascadas con la configuración de flujo paralelo para el secado de biomasa sólida lignocelulósica. El modelo desarrollado es versátil y flexible, porque permite modificar diferentes parámetros, como: las propiedades de la biomasa a secar, las condiciones de operación, las características del secadero (dimensiones, inclinación del cilindro, el número y perfil de los deflectores periféricos y centrales). Con la finalidad de evaluar la capacidad de predicción del modelo, se presenta su validación con las mediciones obtenidas de diversas pruebas experimentales realizadas en un secadero ind",
+   "outlet": "Ingeniería mecánica, tecnología y desarrollo",
+   "date": "2019",
+   "url": "https://openalex.org/W3103756005",
+   "countries": [
+    "ES",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Comportamiento tecnológico del secado industrial del arroz en el secadero Ramón López Peña",
+   "text": "La presente investigacion se realizo en el secadero “Ramon Lopez Pena”, entidad perteneciente a la Unidad Empresarial de Base (UEB) “Guillermo Castillo”, de la provincia Artemisa, Cuba, con el objetivo de evaluar tecnologicamente el proceso de secado industrial del grano de arroz. Para cumplir el objetivo propuesto se determinaron los principales parametros de eficiencia tecnologica y costos de explotacion; estableciendose los fundamentos teorico-metodologicos correspondientes. Entre los principales resultados obtenidos se evidencio que, la variedad de granos y la mezcla de diferentes variedades en la instalacion de secado, determina la eficiencia del proceso; ademas que la estabilidad del proceso tecnologico influye directamente en la calidad y eficiencia productiva, aspecto que se demuestra en los valores de tasa de reduccion de humedad, potencia electrica requerida y productividad, al",
+   "outlet": "",
+   "date": "2019",
+   "url": "https://openalex.org/W2995458821",
+   "countries": [
+    "CU"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "ANÁLISIS DEL SISTEMA ACTUAL DE UN SECADERO DE BLOQUES DE ARCILLA Y PROPUESTA DE MEJORAMIENTO",
+   "text": "En las pequeñas y medias empresas de la región de la provincia de Ocaña, procesadoras de materiales cerámicos de la región, los procesos productivos son artesanales y de mediana tecnificación respectivamente, ya que se han mantenido en el tiempo sin aplicar mecanismos que desarrollen procesos tecnológicos. Por tal motivo se hace necesaria la optimización de procesos que hagan más eficiente el desarrollo de productos, disminuyendo perdidas de fabricación. Para este caso en específico, se describe cada uno de los procesos utilizados en el análisis y el estudio realizado en una ladrillera de las empresas de la región, en la etapa de mejoramiento del sistema de extracción de humedad dentro de las cámaras de secado artificial, y en la cual se presentan las mayores pérdidas del producto. De acuerdo a los análisis realizados tanto teóricos como por simulación en esta investigación se presentó u",
+   "outlet": "REVISTA COLOMBIANA DE TECNOLOGIAS DE AVANZADA",
+   "date": "2017",
+   "url": "https://openalex.org/W2734991308",
+   "countries": [
+    "CO"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Implementación de mejoras en un secadero solar indirecto de hierbas, destinadas a aumentarla capacidad de secado",
+   "text": "En este trabajo se describen y analizan un conjunto de reformas diseñadas y realizadas sobre un prototipo de secadero indirecto con recirculación de aire. El mismo utiliza la energía solar como única fuente de energía para cubrir los requerimientos térmicos y eléctricos demandados en la operación de secado. Las reformas realizadas sobre el equipo existente, se diseñaron con el propósito de mejorar el desempeño del secadero y se orientaron a incrementar la temperatura del aire para el secado y a disminuir las pérdidas térmicas en el equipo. La evaluación de las modificaciones realizadas en el secadero, se realizó a través de la determinación de parámetros y del análisis de los datos obtenidos en la experimentación efectuada. Los resultados se presentan en tablas y gráficos. Se determina también la curva de secado para el perejil fresco en las condiciones de operación del secadero, obtenié",
+   "outlet": "Avances en Energías Renovables y Medio Ambiente - AVERMA",
+   "date": "2022",
+   "url": "https://openalex.org/W7215384378",
+   "countries": [
+    "AR"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Diseño de un secadero discontinuo de bandejas para la valorización de cáscaras de huevos residuales",
+   "text": "El proceso industrial para la producción de mayonesa está ligado al vertimiento de cascarones de huevo por concepto de residuos sólidos. La fábrica de salsas y aderezos “Los atrevidos” está interesada en valorizar estos residuos incorporando un sistema tecnológico capaz de tratar sus desperdicios y minimizar su impacto medioambiental acogiéndose a una intensificación del proceso y producciones más limpias. La investigación presente tiene por objetivo diseñar un sistema tecnológico-productivo para el tratamiento de las cáscaras de huevo residuales para la obtención de un suplemento de alimento animal rico en carbonato de calcio haciendo énfasis en el diseño de un secador discontinuo de bandejas. Se desarrollaron los balances de materiales para cuantificar la carga de residuales a tratar, los insumos necesarios y la proyección del esquema tecnológico productivo. La planta de producción fue",
+   "outlet": "Revista Científica Ciencias Ingenieriles",
+   "date": "2024",
+   "url": "https://doi.org/10.54943/ricci.v4i1.380",
+   "countries": [
+    "CU"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Mejoramiento de la eficiencia en secadora tipo alberca para granos",
+   "text": "En el proceso de secado del arroz paddy utilizando como equipo secador de lecho fluidizado el tipo alberca, presenta muchos problemas en ineficiencia, pues consume mucha energía, el arroz no presenta un secado parejo, las albercas no secan con la misma intensidad en el secadero, teniéndose problemas de excesivo secado en algunas capas y muy poco en otras. Por ello el objetivo de este trabajo es realizar un rediseño de este tipo de albercas mediante la mecánica de fluidos garantizando el mejoramiento de su eficiencia en total.",
+   "outlet": "Encuentro Internacional de Educación en Ingeniería",
+   "date": "2025",
+   "url": "https://doi.org/10.26507/paper.4280",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Experimental Study of Grain Dryer Noise Emissions",
+   "text": "There is increasing interest in the environmental noise emissions from grain dryers and the potential impact of practical noise pollution mitigations such as barriers adjacent to dryers. Grain dryers are an essential part of grain production in many parts of the world, including Ontario, Canada. Most dryers are large, stationary units that include a burner to provide process heat and a fan or blower to move heated air through the grain being dried. This study measured sound levels at a range of distances from multiple grain drying facilities in Ontario, Canada, over two drying seasons. It was found that the sound level at a given distance varied substantially, depending on the dryer type and presence of blocking features such as grain bins or buildings. Noise emissions did not necessarily correlate to the size or drying capacity of the facility, with some smaller top dry dryers having hi",
+   "outlet": "Environments",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/environments10060100",
+   "countries": [
+    "CA"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "CFD simulation of solar grain dryer",
+   "text": "Open sun drying has been used for many years for grain drying. Unfortunately, in open sun drying, solar energy is improperly utilized, and it takes a longer time to dry, leading to a compromise in product quality. Also, it requires larger floor space, continuous observation for drying, and suffers from quality impairments. In this work, a compact solar grain dryer design is being proposed and optimized for higher energy efficiency. Different designs were tested using CFD simulations for their performance. To make this grain dryer energy efficient, part of the hot air was recirculated, and simulations were performed to optimize the sizing and location of the solar fan. Several other parameters that determine the overall performance was considered, such as air flow rate, temperature, and pressure. An orifice was introduced at the inlet of the pipe to increase the quantity of recycled air. ",
+   "outlet": "Drying Technology",
+   "date": "2021",
+   "url": "https://doi.org/10.1080/07373937.2020.1863422",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Solar Crop Dryers",
+   "text": "",
+   "outlet": "Engergy systems in electrical engineering",
+   "date": "2016",
+   "url": "https://doi.org/10.1007/978-981-10-0807-8_12",
+   "countries": [
+    "IN",
+    "SA"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Comparison of Carbon Dioxide Emission according to the Year of Use of the Grain Dryer",
+   "text": "",
+   "outlet": "Journal of Agriculture & Life Science",
+   "date": "2021",
+   "url": "https://doi.org/10.14397/jals.2021.55.4.113",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Grain Dryer Testing Facility",
+   "text": "Our client, Dr. Maier, is a post-harvest engineer at Iowa State University. He presented our group with the problem that industry currently doesn’t have a third party facility that is able to test their grain dryers so this can lead to inconsistent results. There are tests being done on companies dryers, but it is by themselves and under their own procedure. The problem that arises from this is that each company is able to skew their data by their tests. Companies would like to be able to compare their dryers to other companies fairly to see the results. We have not found anyone who does such a procedure so this would be the first of its kind.",
+   "outlet": "Iowa State University Digital Repository (Iowa State University)",
+   "date": "2017",
+   "url": "https://doi.org/10.31274/tsm416-180814-8",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Improvement of Grain Dryer Structure",
+   "text": "This paper analyzes the development status and deficiencies of grain dryer. The structure of grain dryer is improved and optimized. A grain dryer with shorter drying cycle and more economical energy saving was designed. On the one hand, the outer sleeve of the hoist feeding pipe is provided with a thermal insulation sleeve to reduce heat loss. On the other hand, temperature sensor is set at the air inlet and humidity sensor is set at the upper part of grain storage space to shorten the drying period of grain.",
+   "outlet": "Hans Journal of Agricultural Sciences",
+   "date": "2021",
+   "url": "https://doi.org/10.12677/hjas.2021.1110126",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Arduino based Crop Dryer",
+   "text": "Abstract - Conventional sources of energy contribute significantly to environmental pollution and global warming, creating an urgent need for clean and sustainable alternatives. This project presents the design and development of a smart, hybrid solar crop dryer system intended to improve drying efficiency, reduce post-harvest losses, and minimize dependence on conventional energy sources. The proposed system utilizes an advanced heat sink–assisted drying mechanism to ensure uniform heat distribution and controlled moisture removal for various agricultural products. A multi-crop mode selection feature is integrated using an LCD/touch display mounted on the exterior of the dryer. Pre-programmed drying presets for crops such as rice, chilli, coconut, banana, and spices allow users to select optimal temperature and time settings easily, ensuring product quality and energy efficiency. To enh",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2026",
+   "url": "https://doi.org/10.5281/zenodo.19440109",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The mathematical modeling of changes in grain moisture and heat loss on adsorption drying from parameters of grain dryer",
+   "text": "The literary review has established that to reduce the heat loss of a dryer, the heat insulation of the dryer design, heat recovery and suction air flow are used. However, the use of prospective suction airflow is not fully disclosed. In the article, based on the equations of mass transfer, thermal and material balance, the dependences of grain moisture and heat consumption on drying from the regime parameters of the dryer, grain properties, and air flow used during drying are found. Analytical dependencies are illustrated by the corresponding schedules. Analysis of the analytical and graphical dependences of grain moisture and heat consumption on the corn grain sample has established that reducing the heat consumption when drying the grain, possibly reducing the pressure in the dryer, while simultaneously draining the air stream before it is fed to the drying chamber.",
+   "outlet": "IOP Conference Series: Earth and Environmental Science",
+   "date": "2020",
+   "url": "https://doi.org/10.1088/1755-1315/548/8/082057",
+   "countries": [
+    "UA"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Gentle drying regimes in shaft grain dryers as a means of reducing losses of the biological value of wheat grain",
+   "text": "",
+   "outlet": "Taurian Scientific Herald",
+   "date": "2025",
+   "url": "https://doi.org/10.32782/2226-0099.2025.145.2.28",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Experimental Design of Compact Heat Exchanger for Waste Heat Recovery of Diesel Engine Exhaust Gases for Grain Dryers",
+   "text": "Abstract??? In diesel engine cycle, 35% of energy losses through the exhaust gases, the heat is an energy potential that can still be reused for various purposes. This research aims to design a heat exchanger, based of diesel engine exhaust gases integrated with rice milling unit for drying agricultural products. The exhaust gas is derived from 6D16 diesel engine of 120 kVA as a power generator for rice milling unit at South Sulawesi. Exhaust gas temperature reaches 357oC with the mass flow rate of 636 kg/hour at ambient temperatures of 32oC and 84% relative humidity. From the calculation, the energy of the exhaust gas is able to dry 2 tons of paddy in the drying air temperature of 53oC and drying mass flow rate of 6,600 kg/hour for 8 hours drying time. Used is a compact heat exchanger with 0.3 m long, 0.3 m wide and 0.2 m high, using a plain- fin 2.0. Tests carried out using a flat bed ",
+   "outlet": "Hasanuddin University Repository",
+   "date": "2016",
+   "url": "https://openalex.org/W2303263828",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Analyzing the Performance of a Solar-Assisted Grain Dryer",
+   "text": "This study evaluates the drying performance and energy efficiency of a solar-powered rice cabinet dryer equipped with two distinct airflow mechanisms: free convection (chimney-assisted) and forced convection (fan-assisted). Field experiments were conducted under tropical conditions in Merauke, Indonesia, comparing drying efficiency, moisture reduction, and air mass flow across three rice grain loads: 1 kg, 3 kg, and 5 kg. The experimental design incorporated both thermal analysis and statistical evaluation (ANOVA and t-tests) to assess the effects of airflow method and grain weight on drying outcomes. Results indicate that the chimney system demonstrated more stable and efficient performance at lower grain weights (1–3 kg), with range efficiency of 32.07% - 37.5% compared to 28.26% - 32.67% using the fan-assisted method. Drying efficiency increases with grain load, reaching a maximum of ",
+   "outlet": "Journal of Mechanical Engineering Science and Technology (JMEST)",
+   "date": "2025",
+   "url": "https://doi.org/10.17977/um016v9i12025p215",
+   "countries": [
+    "ID"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Performance Evaluation of Low-cost Grain Dryer",
+   "text": "Paddy is India’s most significant agricultural crop, accounting for more than 40% of the nation’s overall production of food grains. The moisture content of 10.0 to 12.0 %, which is suitable for safe storage, must be achieved after the drying of paddy. Drying of materials having high moisture content is complicated process, involving simultaneous heat and mass transfer. In this study the performance of grain dryer was evaluated for paddy grains for two different paddy varieties, Rajshree weighed 372 kg and Rajendra Kasturi weighed 366 kg with Initial Moisture Content IMC of Rajshree 14.00 % w.b. (V1) and of Rajendra Kasturi 13.40 % w.b. (V2). Initial Moisture Content (all in w.b.) of variety V1 was 14.00 % and of variety V2 was 13.40 %. It was reduced to the Final Moisture Content (all in w.b.) of 10.10 % for variety V1 and 9.60 % for variety V2. It was found that 1000 grains weight of p",
+   "outlet": "Ecology, Environment and Conservation",
+   "date": "2023",
+   "url": "https://doi.org/10.53550/eec.2023.v29i03s.032",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Investigation of a new heat pump grain dryer",
+   "text": "Grain drying is an energy-intensive step in grain production in Ontario, Canada, that currently relies on fossil fuel heaters, resulting in high-operating costs and carbon emissions. Low-temperature batch drying using electric air-source heat pumps (ASHPs) was investigated as a potential alternative. An ASHP model of a novel full-scale prototype dryer currently under construction was developed. The model was validated with data from three experimental tests. The heat pump model was combined with a previously developed and validated grain drying model to simulate operation of the complete farm-scale ASHP grain drying system in actual weather conditions. Simulation results show that improved ASHP grain dryer performance was achieved by adjusting compressor power and condenser fan speed hourly based on ambient air conditions, providing 7.86% greater efficiency than adjusting the compressor ",
+   "outlet": "Drying Technology",
+   "date": "2026",
+   "url": "https://doi.org/10.1080/07373937.2026.2674111",
+   "countries": [
+    "CA"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "RESULTS OF EXPERIMENTAL STUDIES OF THE SPROUTED GRAIN DRYER",
+   "text": "Проблема и цель. При безвыгульном способе содержания животных или птицы рационы их кормления необходимо обеспечить натуральными витаминами. Одним из простых и дешевых способов повышения витаминной ценности кормов является введение в него пророщенного зерна ячменя. Широкое применение пророщенного зерна сдерживается небольшим сроком его хранения, который обусловлен высокой влажностью 65-67 %. Чтобы сырое пророщенное зерно не испортилось, его необходимо выдать в кормушку животным или птице в течение двух часов. На свиноводческих и птицеводческих комплексах применяют преимущественно сухое кормление, поэтому влажное пророщенное зерно в корме может привести к преждевременному прокисанию комбикорма. Для продления срока хранения пророщенного зерна его необходимо сушить. Особенностью пророщенного зерна является то, что это не однородный продукт. Пророщенное зерно состоит из зеленого ростка и само",
+   "outlet": "VESTNIK RIAZANSKOGO GOSUDARSTVENNOGO AGROTEHNOLOGICHESKOGO UNIVERSITETA IM P A KOSTYCHEVA",
+   "date": "2022",
+   "url": "https://doi.org/10.36508/rsatu.2022.54.16.016",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Determination of heat loss in hot side wall surfaces of a cross-flow grain dryer for corn drying",
+   "text": "In agriculture, continuous-flow cross-flow column grain-drying equipment is used to create optimal storage conditions for crops. During the drying process, care must be taken to utilize the available energy carriers, which are typically based on natural gas, with the best possible thermal efficiency. During our investigations, the specific thermal energy consumption of the grain dryer was determined from the natural gas consumption used for dehydration and the change in the enthalpy of the drying medium calculated from the Mollier h-x diagram. The natural gas-based calculation was 3.18 MJ kg water −1 , whereas, according to the Mollier h-x diagram, the obtained heat consumption was 3.07 MJ kg water −1 . There was a 3.5 % difference between these two definitions. The objective of the study was to determine the surface heat loss of a grain dryer. The structural elements were presented base",
+   "outlet": "Case Studies in Thermal Engineering",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/j.csite.2025.107552",
+   "countries": [
+    "HU"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "DEVELOPMENT OF A GRAIN DRYER WITH CONDUCTIVE-CONVECTIVE HEAT EXCHANGE",
+   "text": "This article presents the results of research on various aspects of the functioning of a grain dryer with a fluid-ized bed. Studies have shown that the drying process is most effective, combining the movement of particles using mechanical vibrations and the flow of a drying agent, as well as due to tubular heat exchangers in-stalled inside the grain dryer. Such a technical solution allows you to regulate the temperature inside the chamber of the grain dryer and the supply of the drying agent, which has a positive effect on the average dry-ing speed, and, consequently, on the efficiency of the process. It has been established that the intensity of vi-bration is the most significant factor affecting the average residence time of particles and the drying rate. Ac-cording to the required performance of the grain dryer, a material balance was compiled and the amount of evaporated moisture for",
+   "outlet": "Agro-industrial technologies of the Central Russia",
+   "date": "2025",
+   "url": "https://doi.org/10.24888/2541-7835-2025-36-2-121-129",
+   "countries": [
+    "RU"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Justification of the design and regime parameters of a mobile grain dryer",
+   "text": "Relevance. Improving the efficiency of grain drying is possible by increasing the intensity of moisture evaporation from the processed material and reducing energy costs. In this regard, the task was set to study a small-sized mobile installation for drying grain, which would meet the requirements of small-scale agricultural production, as well as to substantiate drying modes. Methods. As a result of the analysis of a priori information, as well as taking into account the relevant requirements, the factors that most affect the grain drying process were identified. At the proposed installation, laboratory studies were carried out in the drying mode of wheat of the Moskovskaya 39 variety. During the research, measurements of the corresponding parameters were carried out. A systematic approach was used to generalize the theoretical and experimental results of the study. Results. An installa",
+   "outlet": "Agrarian science",
+   "date": "2023",
+   "url": "https://doi.org/10.32634/0869-8155-2022-364-11-122-127",
+   "countries": [
+    "RU"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Farm Grain Dryer with a Heat Pump and Its Calculation",
+   "text": "The initial premises of using a heat pump are that in winter (a cold period of a year) it is used to heat a farmhouse and in summer (a warm period), when heating the house is not required, it is used as part of a grain dryer. Analysis of the operation of a batch fluidized-bed grain dryer for maize seed grains (loading 75 kg), equipped with a heat pump for heating the drying agent, is performed. It is assumed that the source of low-potential heat in the heat pump is groundwater with a temperature of 6°C at the inlet of the heat exchanger and 8°C at the outlet, and the drying agent (air) is heated in the condenser of the heat pump up to 60°C. Freon R600a was chosen as the working body in the heat pump. It is shown that, under these conditions, the heat pump operated at the refrigeranttemperature in the evaporator of 3°C and its temperature in the condenser of 70°C makes it possible to redu",
+   "outlet": "Russian Journal of General Chemistry",
+   "date": "2020",
+   "url": "https://doi.org/10.1134/s1070363220060316",
+   "countries": [
+    "RU"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Modelling of hot air chamber designs of a continuous flow grain dryer",
+   "text": "The pressure loss, flow distribution and temperature distribution of a number of designs of the hot air chamber in a continuous flow grain dryer, were investigated using CFD. The flow in the dryer was considered as steady state, compressible and turbulent. It is essential that the grain is uniformly dried as uneven drying can result in damage to the end-product during storage. The original commercial design was modified with new guide vanes at the inlets to reduce the pressure loss and to ensure a uniform flow to the line burner in the hot air chamber. The new guide vane design resulted in a 10% reduction in pressure loss and a γ -value of 0.804. Various design changes of the hot air chamber were analysed in terms of pressure loss and temperature distribution with the aim of a temperature variation of ±5 K at the outlet ducts. An obstruction design was analysed, which improved mixing and",
+   "outlet": "Engineering Science and Technology, an International Journal",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.jestch.2018.02.002",
+   "countries": [
+    "DK"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and Performance Evaluation of a Mixed-Mode Solar Crop Dryer",
+   "text": "This study is concerned with development and performance evaluation of a mixed-mode solar yam dryer. It was done to address the problems of uneven drying of product on different trays coordinate position in a typical indirect multiple trays dryer. Solar energy drying system was designed using the meteorological conditions of Zaria, Nigeria to dry yam slices in the mixed-mode natural convection. The dryer was designed to dry (7 kg) of yam slices. The dimensions of the dryer were: collector length, collector area, height of the drying chamber, chimney height, length of the drying chamber, and Width of the drying chamber were 0.65 m, 0.27 m2, 0.9 m, 0.7 m, 0.5 m, and 0.43 m, respectively. The solar yam dryer was exposed to solar radiation from 10:00 am to 06:00 pm and tested without load and with yam chips of 5 mm average thickness. Meteorological conditions were monitored during the dehydr",
+   "outlet": "FUOYE Journal of Engineering and Technology",
+   "date": "2018",
+   "url": "https://doi.org/10.46792/fuoyejet.v3i1.133",
+   "countries": [
+    "NG"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Justifying the productivity of a grain dryer in the climate of the Southern Urals",
+   "text": "The use of grain-drying complexes is established to make possible to start harvesting before the crops are fully ripened, to shorten the harvesting period, to increase the productivity of combine harvesters and reduce production losses. An economic and mathematical model is developed to justify the productivity of grain-drying equipment, taking into account the rate of grain supplied from the field. Simulation made possible to reveal the rational productivity of a grain dryer taking into account a wide range of natural and production factors. The dependence of the operation of combine harvesters on the moisture content of the grain mass is obtained. It is established that the use of crops with different growing periods in crop rotation makes possible to expand the rational range of harvesting equipment and grain-cleaning complexes, to reduce the total cost of production.",
+   "outlet": "E3S Web of Conferences",
+   "date": "2019",
+   "url": "https://doi.org/10.1051/e3sconf/201913501012",
+   "countries": [
+    "RU"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development of solar powered air inflated grain dryer",
+   "text": "Cereals are generally harvested at 20-23% moisture content in order to avoid shattering losses while harvest. Their milling and long term storage is done at lower moisture content which is achieved by drying immediately after harvest. A solar powered air inflated grain dryer was designed and developed for drying of paddy. The developed dryer performance was evaluated by drying freshly harvested paddy with initial moisture content 22±0.3% (w.b.) in comparison to sun drying. The developed dryer had a significant difference in temperature of the drying air and drying rate compared to sun drying. The time required for drying of paddy up to milling moisture content of 14% in the developed dryer ranged from 7.5-9 hr and 11-12.8 hr in sun drying respectively. Least square mean values of thermal efficiency, temperature rise in the drying air and drying rate of the developed dryer varied from 18.",
+   "outlet": "The Indian Journal of Agricultural Sciences",
+   "date": "2019",
+   "url": "https://doi.org/10.56093/ijas.v89i4.88869",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "needs": [
+  {
+   "type": "inadequate",
+   "driver": "safety",
+   "crops": [
+    "yerba mate"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S28",
+    "S32",
+    "S44",
+    "S45"
+   ],
+   "tr": {
+    "title": "Kurutma tesislerinde yüksek yangın riski ve alev algılama/söndürme yetersizliği",
+    "statement": "Bitkisel ürün kurutma tesislerinde yüksek işlem sıcaklıkları ve kuruyan ürün tozu/materyali nedeniyle sık sık tesisin tamamen yanmasına yol açan yıkıcı yangınlar çıkmaktadır.",
+    "shortfall": "Mevcut kurutma ünitelerinde aşırı ısınan ve alev alan bitkisel kütleyi anında sınırlandıracak, kıvılcımı kaynağında kesecek entegre yangın önleme ve bölmeleme sistemleri yetersiz kalmaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Kurutma hücresi ve hava kanallarında alev/kıvılcım başlangıcını anında algılayıp hava beslemesini kesen ve ürünü boşaltabilen yangın önleme mekanizmaları bulunmalıdır."
+   },
+   "en": {
+    "title": "High fire risk and inadequate fire containment in agricultural drying facilities",
+    "statement": "High operating temperatures combined with dried biomass and dust frequently trigger catastrophic fires in agricultural drying plants.",
+    "shortfall": "Current dryers lack fast-acting internal fire isolation, spark-suppression, or localized thermal cutoff systems, resulting in major structural losses and destruction of facilities.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Must incorporate early spark/thermal detection and rapid airflow shutdown to isolate localized fires within the drying chamber before spreading."
+   },
+   "strength": "medium",
+   "id": "m38-N1"
+  },
+  {
+   "type": "inadequate",
+   "driver": "energy_cost",
+   "crops": [
+    "mısır",
+    "tahıl"
+   ],
+   "region": [
+    "global",
+    "EU"
+   ],
+   "sources": [
+    "S59",
+    "S81",
+    "S83"
+   ],
+   "tr": {
+    "title": "Fosil yakıtlı kurutucularda yüksek işletme maliyeti, emisyon ve yüzey ısı kayıpları",
+    "statement": "Tarımsal ürün ve tahıl kurutucularında fosil yakıt (ör. doğalgaz) brülörlerine bağımlılık yüksek yakıt giderlerine, karbon salımına ve kükürt/kimyasal temasından kaynaklı gıda tat/besin kayıplarına yol açmaktadır.",
+    "shortfall": "Mevcut çapraz akışlı ve geleneksel kurutucular brülör ve sıcak yan duvar yüzeylerinden ciddi ısı kaybı yaşamakta, doğalgaz tüketiminde 3,18 MJ/kg-su değerlerine ulaşan ısıl enerji harcamakta ve yüksek sera gazı emisyonu üretmektedir.",
+    "better_versions": "Hava kaynaklı elektrikli ısı pompaları (ASHP) ve güneş destekli sistemler.",
+    "why_not_adopted": "Hava kaynaklı ısı pompalarının ortam koşullarına göre değişkenlik göstermesi, prototip aşamasında olması ve yüksek ilk yatırım gerektirmesi.",
+    "requirement": "Fosil yakıt tüketimini ve kirliliği azaltmak için yüzey ısı kayıplarını minimuma indiren yalıtım ve ortam şartlarına göre kompresör/fan hızını modüle edebilen alternatif enerji entegrasyonu sağlamalıdır."
+   },
+   "en": {
+    "title": "High operating costs, emissions, and surface heat losses in fossil-fueled dryers",
+    "statement": "Dependence on fossil fuel (e.g., natural gas) burners in crop and grain dryers results in high operating costs, carbon emissions, and potential loss of food taste/nutrients from sulfur/chemical contact.",
+    "shortfall": "Current continuous cross-flow dryers incur severe heat loss from hot side wall surfaces, exhibiting specific thermal energy consumption around 3.18 MJ per kg of water evaporated and generating significant emissions.",
+    "better_versions": "Air-source heat pumps (ASHPs) and solar-assisted drying systems.",
+    "why_not_adopted": "High initial costs, prototype stage for large-scale farm prototypes, and the need for dynamic control under shifting ambient temperatures.",
+    "requirement": "Must minimize wall surface heat losses through effective insulation and integrate low-emission heating capable of modulating according to ambient conditions."
+   },
+   "strength": "medium",
+   "id": "m38-N2"
+  },
+  {
+   "type": "inadequate",
+   "driver": "crop_quality",
+   "crops": [
+    "çeltik",
+    "tahıl"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S68",
+    "S87"
+   ],
+   "tr": {
+    "title": "Kurutma odası akış ve sıcaklık homojensizliğine bağlı dengesiz kuruma",
+    "statement": "Sürekli akışlı veya havuz tipi akışkan yataklı tahıl kurutucularında hava ve ısı dağılımının dengesiz olması, ürün katmanları arasında homojen olmayan kurumaya yol açmaktadır.",
+    "shortfall": "Mevcut sistemlerde kurutma havası homojen dağıtılamamakta; alt ve üst katmanlar arasında aşırı kuruma veya yetersiz kuruma yaşanmakta, basınç kayıpları meydana gelerek son ürün kalitesi depolamada bozulmaktadır.",
+    "better_versions": "Giriş yönlendirici kanatlara ve sıcak hava karışımını sağlayan engel/bölme tasarımlarına sahip hava odaları.",
+    "why_not_adopted": "Çoğu mevcut kurutucunun sabit akış geometrisiyle üretilmiş olması ve akışkan dinamiği optimizasyonlarının eski modellere uyarlanma zorluğu.",
+    "requirement": "Kurutma havası odasındaki basınç kayıplarını en az %10 azaltacak ve çıkış kanallarında sıcaklık sapmasını azami ±5 K aralığında tutacak bir akış geometrisi sağlamalıdır."
+   },
+   "en": {
+    "title": "Uneven drying due to non-uniform airflow and temperature distribution in drying chambers",
+    "statement": "In continuous flow or fluidized bed grain dryers, poor air and temperature distribution causes uneven drying across product layers.",
+    "shortfall": "Current equipment fails to distribute drying air evenly; some layers overdry while others remain under-dried, and excessive pressure drops compromise stored grain quality.",
+    "better_versions": "Hot air chambers equipped with optimized inlet guide vanes and internal mixing obstructions.",
+    "why_not_adopted": "Most installed commercial dryers use rigid geometries, making retrofitting with CFD-optimized flow baffles difficult.",
+    "requirement": "Must achieve a drying chamber design that reduces inlet pressure loss by at least 10% and constrains outlet air temperature variations to within ±5 K."
+   },
+   "strength": "medium",
+   "id": "m38-N3"
+  },
+  {
+   "type": "inadequate",
+   "driver": "climate_water",
+   "crops": [
+    "fındık",
+    "tahıl"
+   ],
+   "region": [
+    "TR",
+    "global"
+   ],
+   "sources": [
+    "S46",
+    "S70"
+   ],
+   "tr": {
+    "title": "İklim değişikliği ve hasat yağışları nedeniyle açıkta kurutmanın yetersiz kalması",
+    "statement": "Geleneksel açıkta (harman) kurutma yöntemi, küresel ısınma nedeniyle hasat dönemine sarkan yağışlar ve nemli iklim koşulları altında ürünün kurumasını engellemekte, küf ve aflatoksin riskini artırmaktadır.",
+    "shortfall": "Açıkta kurutma çok geniş taban alanı istemekte, hava koşullarına karşı savunmasız kalmakta ve fındık gibi yüksek ihracat değerli ürünlerin nemini düşüremediğinde çürüme ve aflatoksin kaynaklı ihracat kayıplarına yol açmaktadır.",
+    "better_versions": "Kabuklu fındık için tasarlanmış mekanik prototip kurutma makineleri ve kompakt kapalı hava sirkülasyonlu kurutucular.",
+    "why_not_adopted": "Sahadaki üreticilerin geleneksel harman serme alışkanlığı ve yerel imal edilmiş düşük maliyetli makinelerin yaygınlaşmamış olması.",
+    "requirement": "Hasat sonrası kabuklu ürünü ortam hava şartlarına bağımlı kalmadan kısa sürede ve güvenli depolama nemine homojen indirecek kompakt, düşük maliyetli mekanik kurutma sağlamalıdır."
+   },
+   "en": {
+    "title": "Failure of traditional open-sun drying under shifting harvest rainfalls and humid climates",
+    "statement": "Traditional open sun drying cannot cope with shifted rainfall patterns and high humidity during harvest, causing severe fungal growth and aflatoxin contamination.",
+    "shortfall": "Sun drying requires large floor spaces, is vulnerable to rain events, and fails to drop in-shell moisture rapidly enough, leading to rot, mold, and export value losses.",
+    "better_versions": "Dedicated mechanical in-shell prototype dryers and compact enclosed recirculating dryers.",
+    "why_not_adopted": "Prevalence of traditional open-yard drying habits and limited commercial availability of specialized low-cost local machines.",
+    "requirement": "Must deliver a compact, cost-effective mechanical drying process that reduces shell crop moisture quickly and prevents aflatoxin regardless of outdoor weather."
+   },
+   "strength": "medium",
+   "id": "m38-N4"
+  },
+  {
+   "type": "inadequate",
+   "driver": "environment",
+   "crops": [
+    "tahıl"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S69"
+   ],
+   "tr": {
+    "title": "Tahıl kurutucularının yüksek çevresel gürültü emisyonu",
+    "statement": "Sabit ve büyük ölçekli tahıl kurutucularında kullanılan yüksek debili proses fanları ve üfleyiciler çevreye aşırı gürültü kirliliği yaymaktadır.",
+    "shortfall": "Mevcut kurutucu tasarımlarında fan ve brülör gürültüsü kurutucu boyutundan bağımsız olarak yüksek seviyelere çıkmakta; çevredeki binalar veya silo engelleri olmadığında yerleşim yerlerinde gürültü kirliliği yaratmaktadır.",
+    "better_versions": "Akustik gürültü bariyerleri veya düşük gürültülü proses fanı konfigürasyonları.",
+    "why_not_adopted": "Kurutma kapasitesini düşürmeden monte edilecek susturucu ve akustik panellerin tesis kurulum maliyetini artırması.",
+    "requirement": "Yüksek hava debisi ve basıncını korurken fan ve brülör kaynaklı harici ses seviyesini düşüren entegre akustik zayıflatma sağlamalıdır."
+   },
+   "en": {
+    "title": "Excessive environmental noise emissions from grain drying fans and blowers",
+    "statement": "Large continuous grain drying facilities generate substantial noise pollution due to high-power process fans and burners operating continuously.",
+    "shortfall": "Existing dryers emit loud, disruptive noise regardless of facility capacity, failing environmental sound limits when unshielded by surrounding grain bins or buildings.",
+    "better_versions": "Integrated noise barriers and optimized low-noise process fan configurations.",
+    "why_not_adopted": "Acoustic mitigation structures add capital expense and can create airflow restrictions if poorly engineered.",
+    "requirement": "Must attenuate operational noise from process fans and burners to compliant environmental levels without reducing drying airflow capacity."
+   },
+   "strength": "weak",
+   "id": "m38-N5"
+  },
+  {
+   "type": "new_need",
+   "driver": "precision_data",
+   "crops": [
+    "tahıl"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S73"
+   ],
+   "tr": {
+    "title": "Tahıl kurutucuları için bağımsız üçüncü taraf test ve performans doğrulama altyapısı eksikliği",
+    "statement": "Kurutma makinesi sektöründe üretici firmaların beyan ettiği enerji verimliliği ve kapasite verilerini tarafsızca doğrulayacak bağımsız bir test ve standardizasyon altyapısı bulunmamaktadır.",
+    "shortfall": "Üretici firmalar kendi kurutucularını kendi belirledikleri iç prosedürlerle test etmekte; bu durum verilerin taraflı sunulmasına ve çiftçilerin makineleri adil bir şekilde kıyaslayamamasına yol açmaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Farklı marka ve modellerin enerji tüketimi, kurutma hızı ve hava rejimi performansını standart şartlarda ölçüp karşılaştıran standartlaştırılmış bağımsız test protokollerine uyumlu ölçüm arayüzleri bulunmalıdır."
+   },
+   "en": {
+    "title": "Lack of independent third-party testing and standardized performance validation for grain dryers",
+    "statement": "The agricultural drying industry lacks independent third-party facilities to test and validate manufacturer performance claims objectively.",
+    "shortfall": "Companies test their dryers in-house under proprietary procedures, leading to skewed data and preventing farmers from making objective performance and efficiency comparisons.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Must adhere to standardized measurement instrumentation interfaces that allow independent third-party auditing of energy use, flow rate, and moisture reduction."
+   },
+   "strength": "weak",
+   "id": "m38-N6"
+  }
+ ],
+ "rejected": [],
+ "born_for": {
+  "tr": "Hasat edilen ürünlerin güvenli depolama nemine indirilerek küflenme, çürüme ve kalite kayıplarının önlenmesi.",
+  "en": "Reducing harvested crops to safe storage moisture levels to prevent mold, spoilage, and quality losses."
+ },
+ "not_found": {
+  "tr": "Tarımsal tahıl ve ürün kurutucularının küçük aile işletmelerinde yatırım geri dönüş süreleri ve AB/TR sübvansiyon oranlarına ilişkin veri pakette bulunmamaktadır.",
+  "en": "Data regarding the payback period of farm-scale grain dryers for smallholders or specific EU/TR subsidy rates is not provided in the source bundle."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "linked": [
+  {
+   "id": "c00-P1",
+   "crop": "c00",
+   "crop_tr": "Domates",
+   "crop_en": "Tomato",
+   "strength": "medium",
+   "machine": true,
+   "tr": "Kurutmalık domates işlemede yüksek işçilik bağımlılığı ve mekanizasyon yetersizliği",
+   "en": "High labour dependency and lack of mechanisation in dried tomato processing"
+  },
+  {
+   "id": "c19-P6",
+   "crop": "c19",
+   "crop_tr": "Elma",
+   "crop_en": "Apple",
+   "strength": "weak",
+   "machine": true,
+   "tr": "Kurutmalık Elma Dilimlemede Manuel Yöntemlerin İşgücü ve Kalite Kaybı Yaratması",
+   "en": "Manual Apple Slicing Causes High Labor Demand and Quality Degradation in Dried Apples"
+  },
+  {
+   "id": "c28-P1",
+   "crop": "c28",
+   "crop_tr": "İncir",
+   "crop_en": "Fig",
+   "strength": "strong",
+   "machine": true,
+   "tr": "Kuru incirde kurutma hataları, küf ve mikotoksin tespiti kısıtları",
+   "en": "Drying errors, mold, and mycotoxin contamination with inspection limitations in dried figs"
+  },
+  {
+   "id": "c35-P7",
+   "crop": "c35",
+   "crop_tr": "Mısır",
+   "crop_en": "Maize",
+   "strength": "weak",
+   "machine": true,
+   "tr": "LPG yakıtlı yatay mısır kurutma tesislerinde enerji verimsizliği ve maliyet artışı",
+   "en": "Energy inefficiency and escalating unit costs in LPG-fueled horizontal maize drying plants"
+  }
+ ]
+}

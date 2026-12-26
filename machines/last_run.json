@@ -1,9 +1,9 @@
 {
- "started": "2026-12-26T15:17:13+00:00",
+ "started": "2026-12-26T19:42:32+00:00",
  "machines": [
   "m36",
   "m29",
-  "m25"
+  "m38"
  ],
  "models": [
   "gemini-3.8-flash",
@@ -27,7 +27,7 @@
     "gdelt/spain: HTTP 429",
     "gdelt/spain: HTTP 429",
     "gdelt: 0",
-    "gdelt 70s",
+    "gdelt 60s",
     "openalex/tr: 0",
     "openalex/es: 0",
     "openalex/en: 0",
@@ -49,34 +49,36 @@
     "gdelt/spain: HTTP 429",
     "gdelt/spain: HTTP 429",
     "gdelt: 0",
-    "gdelt 82s",
+    "gdelt 76s",
     "openalex/tr: 0",
     "openalex/es: 0",
     "openalex/en: 3",
-    "openalex 2s"
+    "openalex 1s"
    ]
   },
-  "m25": {
+  "m38": {
    "status": "ok",
-   "sources": 55,
-   "needs": 8,
+   "sources": 90,
+   "needs": 6,
    "rejected": 0,
    "log": [
-    "google_news/tr: 7",
-    "google_news/es: 3",
-    "google_news/en: 20",
-    "google_news 6s",
+    "google_news/tr: 23",
+    "google_news/es: 24",
+    "google_news/en: 17",
+    "google_news 4s",
+    "gdelt/turkey: HTTP 429",
     "gdelt/turkey: {}",
-    "gdelt/spain: {}",
+    "gdelt/spain: HTTP 429",
+    "gdelt/spain: HTTP 429",
     "gdelt: 0",
-    "gdelt 59s",
-    "openalex/tr: 0",
-    "openalex/es: 0",
+    "gdelt 88s",
+    "openalex/tr: 13",
+    "openalex/es: 10",
     "openalex/en: 25",
     "openalex 1s",
-    "gemini 461s"
+    "gemini 113s"
    ]
   }
  },
- "finished": "2026-12-26T15:29:44+00:00"
+ "finished": "2026-12-26T19:49:23+00:00"
 }

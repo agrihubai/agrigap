@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T15:29:44+00:00",
+ "generated": "2026-12-26T19:49:23+00:00",
  "groups": {
   "tillage": {
    "tr": "Toprak işleme",
@@ -295,13 +295,13 @@
    "group": "greenhouse_post",
    "tr": "kurutma makinesi",
    "en": "grain dryer",
-   "date": "",
-   "status": "queued",
-   "needs": 0,
+   "date": "2026-12-26",
+   "status": "ok",
+   "needs": 6,
    "types": {
-    "inadequate": 0,
+    "inadequate": 5,
     "better_exists": 0,
-    "new_need": 0
+    "new_need": 1
    },
    "linked": 4
   },

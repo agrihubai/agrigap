@@ -2,7 +2,7 @@
  "crop": "c13",
  "tr": "Sarımsak",
  "en": "Garlic",
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "method": "problem_scan v1",
  "sources": [
   {
@@ -19,68 +19,13 @@
   {
    "type": "news",
    "lang": "tr",
-   "title": "Ankara’da ilk kez sarımsak hasat ediliyor! Deneme ekiminde 350 ton rekolte bekleniyor",
-   "text": "",
-   "outlet": "KARAR",
-   "date": "2026-06-30",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRWlxeDRYck40SGw0VDlXM2RTQVNpSjVaYkxYSjlfa3Z6QkE2V09XRV8zcFZOb3BoemhtcDlBekpQUGVzeGdTOHBXRmsyNUgzcVVoUjJ6WGdVS0dYY0d3YjVqeEFnZFVNaXNpQl94T19HaklpRE15ajQ5dmw2WERUUWQwRVpoakxueUpXU1MtdHdER2JQRWR0MlQwSU14X2RTY1ExTDFuV2dvc3lpVjU0?oc=5",
-   "via": "Google News",
-   "id": "S2"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "10 bin kişi tarlalara akın etti! Kasa kasa hasat edilen ürün tarlada 60, markette 200 TL",
-   "text": "",
-   "outlet": "Sözcü Gazetesi",
-   "date": "2026-06-11",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMS10REV2eW54QUNIVjNsZGhqSGxMMG92eXM3YkhvcDRsMmV2MkZ5cnRRU3FVQjROcnhadFNFV1cyUTNsR0tjWGtJdG5XcGVCQmFCdFZZNUM3bGQ2TTlXazM5d3RaSjkwM1ZPbWt3Z1htdUc0OE11N2VzblBPdVhPblJ1UklLbXJ6MUJPMFN3eUlOZUFRRkRBb1VZdE9pdF9jTzRjSE5CdGMySU1TNzRRU05mdmE5SlhIUWI4?oc=5",
-   "via": "Google News",
-   "id": "S3"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Suruç Ovası'nda 20 milyon liralık hasat mesaisi!",
-   "text": "",
-   "outlet": "Cumhuriyet",
-   "date": "2026-06-15",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUzhjaUFuWlh4bDh0RkV6dmhuajN1WTRRaUlJU3NJcjB5d0d2VjROWHlXZEMwZURySU9fVXVpR1Bzc0FtcF92aU5tbFZKQVdWaFFLTXdMdXJ0RW5TcnVaNW9LZVhQMm1HQmQ1NU54THBCYzFua3NTaHRJdzMwYkNEbVRuZkRoc0tXSjB5RVpYQVc5OE5HcWc?oc=5",
-   "via": "Google News",
-   "id": "S4"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
    "title": "Eski ve anormal derecede hareketsiz bir volkanın eteğinde \"beyaz altın\".",
    "text": "",
    "outlet": "Vietnam.vn",
    "date": "2026-12-16",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY29RYTdubVcwMlU0NWNSbWRrZG1rRDJBNFNrNjVQYXh4TjdOcTRjbEkycC1rUS1ySHZwZmhSRGpyd2gzR0FxQks0OGwyV3ZaMGtvUXRwVnJBMHk1OGxET3FsRXdLS3lyTlVlQnZLLWprdmdvSE5DckluOHJfeXBQWTdaeE9Rdw?oc=5",
    "via": "Google News",
-   "id": "S5"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Birecik’te sarımsak üreticilerinin isyanı: Emeğimiz aracıya gidiyor",
-   "text": "",
-   "outlet": "BirGün Gazetesi",
-   "date": "2026-05-20",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFhpT0lFbDkxQ3BsSW0wNzNDa1lRbXNJVnhxQzJTOUwwVF9CRUswNnhHY05aVFQ2Y0hhaHZkWmt3YmtnNUxWdUNHRTFlbWl1X09lT0psMDd5YkRnUHVYY3JmMXRYQWdqWUw5Rm4yQy1qVlNIT0JCeUQzcERJdWdMQVpvZ2p4MU5rNDJzLXNSeF9wV21hTXBJTHJoSEhxaGVqTVVn?oc=5",
-   "via": "Google News",
-   "id": "S6"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Taşköprü sarımsağına rakip: Uzun raf ömrüyle Üyük sarımsağı tescil yolunda",
-   "text": "",
-   "outlet": "Hürriyet",
-   "date": "2026-07-30",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT3BWUHlYT19IRXdreGhtNS1GSmhZMXJlRzZPOE9SeERiTGlYcGpHLUVZUFVaWnBBcmFaamxJTnFObU1xcXhxSm9ROV9lTUNWbDNpU1h3VTBqQXZUd3JEZF9Gc3REdWlSaDJzTk9uQ1oyaTNrN3ZVYW4wZmJvdDBVX3JKRk96eXBhZFZYV3pkUTRIaF9ySVZXU3hZWU9keW1jUTVnb3N3QzZ4X09xSk5aYUhVT29vaTB2?oc=5",
-   "via": "Google News",
-   "id": "S7"
+   "id": "S2"
   },
   {
    "type": "news",
@@ -91,7 +36,73 @@
    "date": "2026-10-07",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaTFTWngwNDQ0M1g0Um9kclZuZXBCS1M2NXZobDVpVEhIN3Y4RlVsOGx6aEQ2c1h3cDVxWDFwUlBScFNsMlM2VG56SzRnTWlrSURxV0czVjNFOWszN3c2M0hKVjdGY0E4QklQUVk0cVJkakdNUWY4WDd5ZDFpcXFNUmJpZ1YzZ0Y3WU93TmU1QzRZQTNxTkxLLWhjNWFLc3RlRF9jcU1MX3Frc1lsWDFuVldjenMzN1oyaDcwZDRjSVJYaDlTTDVjbzkydHZlaWth?oc=5",
    "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çorum'un bu köyünden Avrupa'ya sarımsak ihraç edilecek",
+   "text": "",
+   "outlet": "Çorum Hakimiyet",
+   "date": "2026-11-04",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYTgyc19YbmduUmF6dGtDWV9sc1lBaTlBd0dSV0NLaVVMb3hDTUNrR0ZWaXRNZFZLQTRselNNdU9tYW5WWnNXR1JFU3pWdkswaFViUkxob2tCTElyZ2p3elhFd0dfNWhFLWpIelFpVTZKMV9nc21JWHZHeXE0eVdZenQzV3NOTlN6R1Zj?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Cumhurbaşkanı Prabowo: Endonezya 2-3 yıl içinde sarımsak ve şeker ithalatını durduracak",
+   "text": "",
+   "outlet": "IDNFinancials",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTDFkTWRXV0F1cXRQQzZxdVVSLUt6ZGxmM1hHMUliTkJEVTBOWDZpOUVNRWtPZzhILXZMS3BOYlNxWWFBTXVjb1ZZQTVYMTFDcXdWRGVIX0g3eFlwbktIRmQ2OS1GUWdxZ1lRTC04TUMxbmMzUmFoY0R5VWRDSzRVWXo2Q0Rhb0dYOEFVN0x1Ymd4ZjNFTHVjUHdQMGlSMDl0MmRNU2xsM0tTVV8tSThrTDVzNXdjZEhVMWlqRWVHV1UzaEE0UFZmYW80cWJRTG92TENMV3JHbzBWTVFweWNIV3FHaHF6dUhOam5xNnhRblZrOFkzSWIwRnh5MV9oRnc?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Taşköprü sarımsağına rakip: Uzun raf ömrüyle Üyük sarımsağı tescil yolunda",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-07-30",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT3BWUHlYT19IRXdreGhtNS1GSmhZMXJlRzZPOE9SeERiTGlYcGpHLUVZUFVaWnBBcmFaamxJTnFObU1xcXhxSm9ROV9lTUNWbDNpU1h3VTBqQXZUd3JEZF9Gc3REdWlSaDJzTk9uQ1oyaTNrN3ZVYW4wZmJvdDBVX3JKRk96eXBhZFZYV3pkUTRIaF9ySVZXU3hZWU9keW1jUTVnb3N3QzZ4X09xSk5aYUhVT29vaTB2?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aç karnına sarımsak tüketmek sindirim sistemine zarar verebilir",
+   "text": "",
+   "outlet": "Kurdistan TV",
+   "date": "2026-11-01",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rUVNiSzhtQjEtZDNWalR5cGM1bHR5T1FQNVNkZXJFZ2lwN3FCS1J0c0xDYUhfeTFkZVRDVmRkWkFTZkN4OGxGU0MzMzlCbGljcERYV0NWQ1MxbEdG?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Taşköprü'ye rakip çıktı, hasat başlamadan kapışıldı",
+   "text": "",
+   "outlet": "Bursa Saati Gazetesi",
+   "date": "2026-07-30",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY21kTmJsenQ0R0owaEVFQlVad1dMdEx5UUdWS2p6cGszdVYyTjU3XzVNU1JQYWZycnk2akRrdUVsblBpSGFPMXEyTTFucDdtVzVBc2N2dk0yQXJMSWZGNWJpWXdMX2RfRTIyUjZLcmxyUE8wMlBfMHljZUhMYjN3c05mb0N0UQ?oc=5",
+   "via": "Google News",
    "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "TikTok'ta Fenomen Haline Gelen Karışımda Ölümcül Hastalık Tehlikesi: Ballı Sarımsak Botulizme Yol Açabilir",
+   "text": "",
+   "outlet": "Onedio",
+   "date": "2026-09-29",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZHVDcmF1cW92bXpVQ2VWQk56WmpTM3hnQXRKZWdVcEZ4V3JXTDdYZGQ3bFpGODJ3azdCa2hpN0pITzJQVXM1V1MxSWFuVWdab3Yxa3lDbk9pX2h2Y0c2ODVzMFg5dnBRYzdaTWhhOWV6MUhiX0d0dDBHSjZPUk9GNGppV1JlYnlSXzVSWm5KSGpyUU9SRWx2TDhQUm1zXy1SSGJ3QUxpUjRLRjdtVmxTT01rQ3FJd2hTSEl5bUhSeXMwQklXRUQ3cVh5bmtZTkJoTzJsag?oc=5",
+   "via": "Google News",
+   "id": "S9"
   },
   {
    "type": "news",
@@ -102,7 +113,7 @@
    "date": "2026-07-16",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYVhCVVBKRFBvaklQdUFud1l5VVREZ09vS1Zjc2sxQXczM25QTVNzbnRwSVp0OGlqSkZCYVdINzBGNXFuQnVvTEJZQmstOUxwdmR3LUxOMG80OVYyZkxHYVVZVDNMbmtPbDJiSzUzTGpsVkpwRDFIY0hLYVAyYl8yQ0Mxa0t3OXEyWDJpTzg0Qkp6dkNELVJ0ZVVOSW4wSzVydUkzZw?oc=5",
    "via": "Google News",
-   "id": "S9"
+   "id": "S10"
   },
   {
    "type": "news",
@@ -112,17 +123,6 @@
    "outlet": "Kahramanmaraş Manşet Gazetesi",
    "date": "2026-07-16",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMW5ZZURxLUNXdjV6aHBkVXRBWTRwX2J5TUdpUDhham11bHItQmhHdHRBazdiODZZWmQ2SXExZmRGaEFNbklpZzM5UV9WcTBCT3lWT25xdW54ckx2U2hEakIzc0RJd1lrbC1NN1JGVnRHUFJLeE1uTTVpNlQ4dG5sZnBiaWdMRC1pTXdBd0VUNEo?oc=5",
-   "via": "Google News",
-   "id": "S10"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Çorum'un bu köyünden Avrupa'ya sarımsak ihraç edilecek",
-   "text": "",
-   "outlet": "Çorum Hakimiyet",
-   "date": "2026-11-04",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYTgyc19YbmduUmF6dGtDWV9sc1lBaTlBd0dSV0NLaVVMb3hDTUNrR0ZWaXRNZFZLQTRselNNdU9tYW5WWnNXR1JFU3pWdkswaFViUkxob2tCTElyZ2p3elhFd0dfNWhFLWpIelFpVTZKMV9nc21JWHZHeXE0eVdZenQzV3NOTlN6R1Zj?oc=5",
    "via": "Google News",
    "id": "S11"
   },
@@ -140,35 +140,57 @@
   {
    "type": "news",
    "lang": "tr",
-   "title": "Taşköprü'ye rakip çıktı, hasat başlamadan kapışıldı",
+   "title": "Tescilli Taşköprü sarımsağının hasadı başladı",
    "text": "",
-   "outlet": "Bursa Saati Gazetesi",
-   "date": "2026-07-30",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY21kTmJsenQ0R0owaEVFQlVad1dMdEx5UUdWS2p6cGszdVYyTjU3XzVNU1JQYWZycnk2akRrdUVsblBpSGFPMXEyTTFucDdtVzVBc2N2dk0yQXJMSWZGNWJpWXdMX2RfRTIyUjZLcmxyUE8wMlBfMHljZUhMYjN3c05mb0N0UQ?oc=5",
+   "outlet": "Hürriyet",
+   "date": "2026-07-08",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMUZ4aXk1T2dsNVg4QWxsd1E0TTE5UDdTajZLLUJxQjcwYUFTZ09qNGdfOGdLWHhsQ0dPN3pQX0V5VkwtLXhWM1lEMTJGRFBQN3l4QzlvQXhPNTFISm52OXBPd1VGWVotUkxubVBzaUk1VlU4eWVtcjlBWnF5VHRBVDBVWFFwWnFTeEZPSzNxLVBCYkE?oc=5",
    "via": "Google News",
    "id": "S13"
   },
   {
    "type": "news",
    "lang": "tr",
-   "title": "Kayseri'ye gelen sarımsaklarla ilgili dikkat çeken gelişme",
+   "title": "Ankara’da ilk kez sarımsak hasat ediliyor! Deneme ekiminde 350 ton rekolte bekleniyor",
    "text": "",
-   "outlet": "Kayseri Olay Haber",
-   "date": "2026-06-15",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmRJc3ppZHg5VmZPU1puQUpxRmlPOHZUTjdpTVMtVjlRLUxYSG9MY3JXUTEwbFh5cEt0NnBYWFFhenpSQVBPb3FrSkVmV3g5UFNHSU1Gb2Q2bjY2OG4yM1M0dmRIWEJpRGxPXzhWNkhVVjc4TG9VclU3bDczR3VTd3RnV25lc2x6aDV5SEwwRkhROGlucGZpVVdn?oc=5",
+   "outlet": "KARAR",
+   "date": "2026-06-30",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRWlxeDRYck40SGw0VDlXM2RTQVNpSjVaYkxYSjlfa3Z6QkE2V09XRV8zcFZOb3BoemhtcDlBekpQUGVzeGdTOHBXRmsyNUgzcVVoUjJ6WGdVS0dYY0d3YjVqeEFnZFVNaXNpQl94T19HaklpRE15ajQ5dmw2WERUUWQwRVpoakxueUpXU1MtdHdER2JQRWR0MlQwSU14X2RTY1ExTDFuV2dvc3lpVjU0?oc=5",
    "via": "Google News",
    "id": "S14"
   },
   {
    "type": "news",
    "lang": "tr",
-   "title": "Aksaray'da sarımsak üretimi: Nerede üretiliyor, hangi ülkelere gönderiliyor, hasat nasıl? | Türkiye Ekonomisi Haberleri",
+   "title": "Suruç Ovası'nda 20 milyon liralık hasat mesaisi!",
    "text": "",
-   "outlet": "Yeni Şafak",
-   "date": "2026-06-23",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTkJoeVJzSGJPa1JxaTJMa1R2SzJhUHI2ZFhFQThPWjBJMkpFN0JCaFE4SzYzYUxHSmQ0RkkzTl8wTnRfbWhybDVDTkhmMmlXOFdOOUF2amkwTkJrUFRjLWgzVmsxVHRpaS1qMDByX0tWWWdpUi1ReXRLRFhGSXpqWW9TcXJ4dEVRNFp4bUhBanRianFwUVFyLVNDQk1JcVFBVDNhOVVYakdYRjZVbTdEdnFrQkNUc0ZKejZrbjl6TmhBa0h1MXd4Wnp3Ul8wZw?oc=5",
+   "outlet": "Cumhuriyet",
+   "date": "2026-06-15",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUzhjaUFuWlh4bDh0RkV6dmhuajN1WTRRaUlJU3NJcjB5d0d2VjROWHlXZEMwZURySU9fVXVpR1Bzc0FtcF92aU5tbFZKQVdWaFFLTXdMdXJ0RW5TcnVaNW9LZVhQMm1HQmQ1NU54THBCYzFua3NTaHRJdzMwYkNEbVRuZkRoc0tXSjB5RVpYQVc5OE5HcWc?oc=5",
    "via": "Google News",
    "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "10 bin kişi tarlalara akın etti! Kasa kasa hasat edilen ürün tarlada 60, markette 200 TL",
+   "text": "",
+   "outlet": "Sözcü Gazetesi",
+   "date": "2026-06-11",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMS10REV2eW54QUNIVjNsZGhqSGxMMG92eXM3YkhvcDRsMmV2MkZ5cnRRU3FVQjROcnhadFNFV1cyUTNsR0tjWGtJdG5XcGVCQmFCdFZZNUM3bGQ2TTlXazM5d3RaSjkwM1ZPbWt3Z1htdUc0OE11N2VzblBPdVhPblJ1UklLbXJ6MUJPMFN3eUlOZUFRRkRBb1VZdE9pdF9jTzRjSE5CdGMySU1TNzRRU05mdmE5SlhIUWI4?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Birecik’te sarımsak üreticilerinin isyanı: Emeğimiz aracıya gidiyor",
+   "text": "",
+   "outlet": "BirGün Gazetesi",
+   "date": "2026-05-20",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFhpT0lFbDkxQ3BsSW0wNzNDa1lRbXNJVnhxQzJTOUwwVF9CRUswNnhHY05aVFQ2Y0hhaHZkWmt3YmtnNUxWdUNHRTFlbWl1X09lT0psMDd5YkRnUHVYY3JmMXRYQWdqWUw5Rm4yQy1qVlNIT0JCeUQzcERJdWdMQVpvZ2p4MU5rNDJzLXNSeF9wV21hTXBJTHJoSEhxaGVqTVVn?oc=5",
+   "via": "Google News",
+   "id": "S17"
   },
   {
    "type": "news",
@@ -179,62 +201,18 @@
    "date": "2026-04-05",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ05Wa1ktVVlJSkdrUHdNWTFWRUFXR2RVTjg5dW05cEFhZk11N29jT3JkSkpsZlYydWxKSWNmOVVGdG00ZWMtRUtBOHJiaXV4ajhDMVVpWGxTbEV6YkVYMFRQRnUyLXZTdWxNcDBMNHRyOXlncHJqUzdKV2lTYTJiZEN3MnF0M3lZaTY5RWJ6M21sYjI1LWhZcjl1V01lYTRoLVhVTEwzZHlHaVc2YVFoNFRR?oc=5",
    "via": "Google News",
-   "id": "S16"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Tescilli Taşköprü sarımsağının hasadı başladı",
-   "text": "",
-   "outlet": "Hürriyet",
-   "date": "2026-07-08",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMUZ4aXk1T2dsNVg4QWxsd1E0TTE5UDdTajZLLUJxQjcwYUFTZ09qNGdfOGdLWHhsQ0dPN3pQX0V5VkwtLXhWM1lEMTJGRFBQN3l4QzlvQXhPNTFISm52OXBPd1VGWVotUkxubVBzaUk1VlU4eWVtcjlBWnF5VHRBVDBVWFFwWnFTeEZPSzNxLVBCYkE?oc=5",
-   "via": "Google News",
-   "id": "S17"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Atadan kalma tohumla ürettiler: Taşköprü'ye rakip çıktı, hasat başlamadan kapışıldı",
-   "text": "",
-   "outlet": "Halk TV",
-   "date": "2026-07-30",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeHFiY1JORkN4THB5bV9HSzhkM2lnaUFsV3Q4SGZObmNJQy1Sa1hJSnhDLVdXMUM5UkhyR3JKZ2Rua0NScERZb0g2WklUQ1gyanVSYWhsbjBpQkk2bEprbnlEQ1BReWhlQWhvWU01TWJjZ2lFN19yeVRuN1NSMHNObzRWNHh5UGMyOFRPUURtbUpGVk5TWGFhN09oSlRhQ3kyTnlrekEtV1prSlpQUFBFdFg3Y3NiampVd2xN?oc=5",
-   "via": "Google News",
    "id": "S18"
   },
   {
    "type": "news",
    "lang": "tr",
-   "title": "Cumhurbaşkanı Prabowo: Endonezya 2-3 yıl içinde sarımsak ve şeker ithalatını durduracak",
+   "title": "Aksaray'da sarımsak üretimi: Nerede üretiliyor, hangi ülkelere gönderiliyor, hasat nasıl? | Türkiye Ekonomisi Haberleri",
    "text": "",
-   "outlet": "IDNFinancials",
-   "date": "2026-12-03",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTDFkTWRXV0F1cXRQQzZxdVVSLUt6ZGxmM1hHMUliTkJEVTBOWDZpOUVNRWtPZzhILXZMS3BOYlNxWWFBTXVjb1ZZQTVYMTFDcXdWRGVIX0g3eFlwbktIRmQ2OS1GUWdxZ1lRTC04TUMxbmMzUmFoY0R5VWRDSzRVWXo2Q0Rhb0dYOEFVN0x1Ymd4ZjNFTHVjUHdQMGlSMDl0MmRNU2xsM0tTVV8tSThrTDVzNXdjZEhVMWlqRWVHV1UzaEE0UFZmYW80cWJRTG92TENMV3JHbzBWTVFweWNIV3FHaHF6dUhOam5xNnhRblZrOFkzSWIwRnh5MV9oRnc?oc=5",
+   "outlet": "Yeni Şafak",
+   "date": "2026-06-23",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTkJoeVJzSGJPa1JxaTJMa1R2SzJhUHI2ZFhFQThPWjBJMkpFN0JCaFE4SzYzYUxHSmQ0RkkzTl8wTnRfbWhybDVDTkhmMmlXOFdOOUF2amkwTkJrUFRjLWgzVmsxVHRpaS1qMDByX0tWWWdpUi1ReXRLRFhGSXpqWW9TcXJ4dEVRNFp4bUhBanRianFwUVFyLVNDQk1JcVFBVDNhOVVYakdYRjZVbTdEdnFrQkNUc0ZKejZrbjl6TmhBa0h1MXd4Wnp3Ul8wZw?oc=5",
    "via": "Google News",
    "id": "S19"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "TikTok'ta Fenomen Haline Gelen Karışımda Ölümcül Hastalık Tehlikesi: Ballı Sarımsak Botulizme Yol Açabilir",
-   "text": "",
-   "outlet": "Onedio",
-   "date": "2026-09-29",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZHVDcmF1cW92bXpVQ2VWQk56WmpTM3hnQXRKZWdVcEZ4V3JXTDdYZGQ3bFpGODJ3azdCa2hpN0pITzJQVXM1V1MxSWFuVWdab3Yxa3lDbk9pX2h2Y0c2ODVzMFg5dnBRYzdaTWhhOWV6MUhiX0d0dDBHSjZPUk9GNGppV1JlYnlSXzVSWm5KSGpyUU9SRWx2TDhQUm1zXy1SSGJ3QUxpUjRLRjdtVmxTT01rQ3FJd2hTSEl5bUhSeXMwQklXRUQ3cVh5bmtZTkJoTzJsag?oc=5",
-   "via": "Google News",
-   "id": "S20"
-  },
-  {
-   "type": "news",
-   "lang": "tr",
-   "title": "Balıkesir’de Sarımsak Hasadı Başladı: Cinge’de Üreticilerin Yoğun Mesaisi Sürüyor",
-   "text": "",
-   "outlet": "Haber S Balıkesir",
-   "date": "2026-06-02",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVkhYTUVVQjRoYmpEVk9iSHhIa2hiNG9oMUk2OXkwN3hJM2hhZG5EWUpuNlpwWkR1ajVORGk3Z0NwVEE0cVdLTnpxbkgyYUZpc2FPRDg5Rk5nVF9JaTVadUtBSGZtRHV1V1RfMzBGbk1ibXpadU1tbU1mek5BckNadWhCWVE3X3h3UVdUTWhVaVFJaTVROGpxRldxQVdyeGVEYWdlODAtcGUzUXdwSUd4bkk1QURLMklpMUE?oc=5",
-   "via": "Google News",
-   "id": "S21"
   },
   {
    "type": "news",
@@ -245,7 +223,7 @@
    "date": "2025-05-29",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xYTZmZG95M3gxOVJHSGVTWmdoWkxRRkZJZUdPbENnd2ZEQWM1QVpueS1KMGNRczNwVXd5b2dGb1YwMzlrTlhHMU8xcFJFM0lJMzFsTU93QjJtVXBx0gFiQVVfeXFMTm50M01WTUowM19SY2tYQkdMRDNpSGFlTmtxSXZLR3dnQWZTaU9EdkhnM3c3c3MtR190eXR5NFBsVllsZENXZWJqeGFfNF9rSWRXRUZYcWpQMDJsaEJJVGtXcGc?oc=5",
    "via": "Google News",
-   "id": "S22"
+   "id": "S20"
   },
   {
    "type": "news",
@@ -256,7 +234,7 @@
    "date": "2024-05-02",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSVdBX1NWeE9aYWVia1RSdGJiRU9hV0tjbU9hSkI2RXhOWEhFS2hEVW11d0xjM1V5Y0NsSDk3Xzh6dlAxdk5KVDdIYzdsUm5fZlVoaVpuajcxZ01NWE16YmZ3R3FyaUptY0pJaTBfWkJUeWFQM1l3eTduNEE3Qm9wZFY4NlpQNmROOGk2dg?oc=5",
    "via": "Google News",
-   "id": "S23"
+   "id": "S21"
   },
   {
    "type": "news",
@@ -267,7 +245,7 @@
    "date": "2024-08-24",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNS15R21PZXdOa3RNenBvS09wYmZCQVZ5cVAyaWZpekJ6Tk8xb2hxenhqMG5oSlhqdjE0cERkMVhZcEpsbnkzQVY4blEtNlIxVVByV0JmNW9XTlZRY1VVcUFMbEtpRXFtWWpNa2dJdG1hc01US2EzUlhYbVFTZjQxSzFKVF9pVHBxdXY0TnZXX0QzU09GckRPZlozLTgzZw?oc=5",
    "via": "Google News",
-   "id": "S24"
+   "id": "S22"
   },
   {
    "type": "news",
@@ -278,7 +256,7 @@
    "date": "2025-06-14",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNEtyclhmQVNUeUl1cmlBVXpyWmt0QnhxY0s5V0I1WXBlTmJyVGI0LU9MM1Fvbm9rS3F5eUVQLTgwbUF6M2U4eVVBY0tXb3NDT3dTaFBIUl9OR2gxb0R4WVc1TmZCbC1fTDRiTHN4cFhYZ0U4d3FnVkI3b1FIeWpnMk1oZFAyZjZuVllkclp1MEt2bkx3X29mR3hKaU5WX1BDQ3BicWlBcjlRRk9XbGlWUHNmNGgyd9IBuwFBVV95cUxQMWZJblNKVGZYbm14U1hxVURMc28zd3JyZko1MmtzR1dUYm1NRHJOMzQ3VWsxNWRzeUx5bWZ0MU5NY2ZycUV1bXVkY1QzeVRPbE4zYXpXV3NFRDR2bGVvY3ZENXVPNVZqWnFSM3hGaDJlZ0RDeUpyS3ZyV3RqOVRQSWhNVW9Cd3pvNElBTlF2ME83NlIwdHdCRkotWVktWTJ6Sm5ocjRQTVhkLThVbF9rMUZ5UW5hNko1bmp3?oc=5",
    "via": "Google News",
-   "id": "S25"
+   "id": "S23"
   },
   {
    "type": "news",
@@ -289,7 +267,7 @@
    "date": "2025-05-26",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWGNLX0Zxb2I0UENDMTFSaDEzalJDQlQ1U04tUzNXajNEZGpLNFlScWRldjdKaFY3LWF2OGlFT2ZndHJMY1NRT3N1ZmpDNlU2akM4bzNReGFzdDlCb0FUTl9zcVdKRFMwWENNSmFCQzlaLWRWYlpLY2JVRndNVHl1bFFMMVFBWHVVY2lEa1cxWEktUFI2ZnA3cC1GaWFqZFQ2UnFn0gGnAUFVX3lxTE5nQm0zcUNQdjh3alAzRk91SlQ2ai1GbHBHQjhSdFlPN2F6a0RmQUFKRFFUcWd3OXZVN1lGX21wSkREb3BXbVdjbXJ3YktFUDRqZ0ZKS0hmWEZGclV5aDc2anBWOWY4ZmExYmdRVWJHUGpuVkFqVGlwM1lqUkRiWE50R2NQdF8ta2pnTUJhbVZ5VVViSC0zVFZBZzFMWE9JRkNLdXZ4MG44?oc=5",
    "via": "Google News",
-   "id": "S26"
+   "id": "S24"
   },
   {
    "type": "news",
@@ -300,7 +278,7 @@
    "date": "2025-09-10",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeHhMN2Q4LUpDUWhkV0NxTWU2X0dSeDU2T1poYl8wb3MzbVAwS1NYVGZBcGtSUWwtZzkwSGU5X3IySjNDZm54cFg4YWdyOXA1Q1JYMDlrWkVodWlVX3BUVThoVWtKLWFlR1EtVURFY1BJbTMzMm1iVmYtTFU4bnJ4NnJSektHeXNGVE1PaUxibUlma3hHcUxKT0thWTljUmN5WktPbWxLVGszc1VP?oc=5",
    "via": "Google News",
-   "id": "S27"
+   "id": "S25"
   },
   {
    "type": "news",
@@ -311,7 +289,7 @@
    "date": "2024-08-23",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd3RDTlIzR2w4bVNfV25iWmdXVG55MV9rb1NxZ2I2WGVTNGlxUEJVMWtqcGFEV0RKMFJqR2VKaGl2OGgwazVIandsQnhNZVZWUXdLcFNsZWxpcHJxRkVGWVZWWF9WRmo0bUdSdlF5OFVXOTF3Y3UxYUZPVjNpTnhnMnhMdFQ1aFJ4T1JiZTljdVhkQzdNWFVoZ0xiX1d5LS1QV0ctaXcwMWRVQjBZcl9FYjNkdFpCUnZlMExsR1lIdmk3S3FvQ3lMbENzVjNpZjdBaHV5amFXSS1KNV92S1N5THZGQQ?oc=5",
    "via": "Google News",
-   "id": "S28"
+   "id": "S26"
   },
   {
    "type": "news",
@@ -322,7 +300,7 @@
    "date": "2024-05-30",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaDBIX3ZEdEkyMlJBbW5JVzNXNzdGMmtqbnlkckhZWXBtVWQxVzM3VldMaG40bEEzNXRUSVVfU09JS3Bsd21LYTc4YUpPVTJQSDdRaE96cXVvWTZ4NEhQZDJyd2xmSm1TNWlXSkdQaWxLS2g5OC1sLTdOQVAxUE1Lc3hNWVVWSkpDbmNRWk9Fc05pejVhczJNUzZlQ2lVcWl1RUJMOWdKVFNZVzFLVXFtOUp5Q0lCUm94d1FpTG0yQVNTYUo4R0Q0dGd6RTBuQlBnNmhadl9kWVZnZHRESlhiUzYxTHVCRk0zTmJtcWN3b0hvb0dYQ0FBRkJPbG1ad2s?oc=5",
    "via": "Google News",
-   "id": "S29"
+   "id": "S27"
   },
   {
    "type": "news",
@@ -332,6 +310,28 @@
    "outlet": "CNN Türk",
    "date": "2024-11-08",
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWU8zMExDbmdYVUM5VHVGNkRseGEtVTJBNTRHQUQtVUluQUNORGk0aWp1RVRualNkWGUxMHczTEJQeWZUMFdkN2tfdzM3cjVHQVZVbDR5blNhWjF4S0xFbTNQUUtRampoLWNWS1RYdzFpam5XZGFDLUo1WVpIX29YU2JONDVyT25lRGtYelBKQWZVeHRHbGl6Z3c3X2RJZkFmYm9EV0lscU84ZURIYXJIdzJqVWNrMmZRQzcwU01uby05S3U1T1dTamJKRGJEdVFOd2RtQm84enNQYkFCNmR2MTB0ZUVzeWNpcmhqRTFMNzZzcnJoNm9KQVJuQWJvNGFj?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Domatesleri çürüten hastalığa sarımsak yeter! Karıştırıp sıkın, tek önlemmiş",
+   "text": "",
+   "outlet": "Milliyet",
+   "date": "2025-05-24",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM3k3d2ZtQllvQWdCaFdLTWpweXZfMVdRY2pBQlAyc3htSjRLTHQzUTlfb0wzQTVlcWRmSkVFRVFoeDZIbi1WMXhKcmZ4NFJCZjEwQlU3UlkxNXpyaWlNZlk3NjRTdXVDSDNqcGU0RUxwd1NDa2RmWUhyd1lBS0I1NVJ6TmlPb1N6ZXVLdEtrNTdFSXJPNEloTWFjcVB5dGx1NlczS0FYMGlZdGFGS3U5bVNlWUxRRGpQQmJyaTlxX3htZl8z?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Soğan ile sarımsağı birlikte pişiren yandı! Meğer karaciğeri tahriş edip bitiriyormuş",
+   "text": "",
+   "outlet": "Milliyet",
+   "date": "2024-08-22",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOGd4RTYyODdTVDN3NEtpSUZWN0pLOEpRSlVjZ2NEY25GZlExYnpSRk9GMURPaEtUcUJPYi1rTVpveHVjNjJBRjBuMF9ZbHZLUFI5cWNDMjdGb0VaS2dVYmZlMDRNZ0NaaHoxX3NEN0J3OExsNS1wVWtJZEhfS25aZW1aTW9MUUtQYWdzaDlNM2FBdDRnUnpkTTAydUVNcWJGWmU5TkZJTjRTdS1Gb3ZWc0lzcHNTUGV5VmFUSXNjYzZkODY5aXIwck9qdzJfMlAtV1E?oc=5",
    "via": "Google News",
    "id": "S30"
   },
@@ -404,24 +404,13 @@
   {
    "type": "news",
    "lang": "es",
-   "title": "La excepcional cosecha de ajo español se ve altamente perjudicada por la presión de la sobreoferta china",
-   "text": "",
-   "outlet": "FreshPlaza",
-   "date": "2026-06-16",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdXFXRE1HUndSb1JLVGZ3REprbTJ2VnEtSm9lcGtSQWU3SmNmWVJoS2ZpbDExY0NVSW1zOGlGQmZTVUhZTTVKbHZTcFBPVE40elpLWTVVM3dCWWNwVkE3ajI3dU1YQ3cwaUNKUWJDMjUxendyNHltQjlBVnQ4ZF9CRE5SbHczRndheS1zdFNCWFY0TkxkczFCWmJjSEdjN2FGTDdmaUV3LXNGYmx6TjlZNENkQ2gzYUJkMHpJVURvbE56YWdURGd6UGNRZXgwbzJlNDFzdERSZnRsSFhFeTZXYWZyTjdWQVZS?oc=5",
-   "via": "Google News",
-   "id": "S37"
-  },
-  {
-   "type": "news",
-   "lang": "es",
    "title": "Pablo Della Lucía, productor de ajo del Valle de Uco, sobre la crisis: cultivar cuesta entre US$8000 y US$11.000 la hectárea y se paga $300 el kilo",
    "text": "",
    "outlet": "La Nación",
    "date": "2026-11-05",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYWw2d0xmc0Nld0FFdjZ3dzVxYnFvenhmWExBTmNiSmpIdU1ONTNFZHRUX3NwYm8wX0RZRmNFVGYwMGpjT3AxWU1pNkZJdWY4VF9fcWJYWXlGc2E2R3RFTlJXUWwwR3FEbndaaHp3NVJlYkh4cE5IN0hVNHFld1N6NHFRNmNxYWRUdTdyazFSZjBaMmdFcENiaWh5a3VOeTlJWlhKcUVGRFNfNS1Vc00tNUpJTjlWV1ZlRkUzNElyWVNvcGdnN2ZnR1dfcnBFWUdPQUkzUFlSWnVaSklDUlE4Vl9OaWdhamhPdkE?oc=5",
    "via": "Google News",
-   "id": "S38"
+   "id": "S37"
   },
   {
    "type": "news",
@@ -432,7 +421,7 @@
    "date": "2026-11-10",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNlZQeU9ScTB5Ql9vTlJVMXRZZ29mWnR6Q1FuRjNlT0hkcGRaN1NYcjVOd3Roa3VuVVBLWjlNWkpLdmQycHpQWlpMcGRvRjBnakNxX1VJV0ItZUVUbm5rNmFwYldIZmNtWllaVVk4YjBGZU9NQkE5aEtuc3ozd2VnMWlQLWJpdjN2T29wQnZvUkozNGdockdlSWtUU2dndmwyTms4ZTJrZGQzS1JvMEFkeGY1NmZ3aEZPSzhDVWpXWFBWaGZEdU9R0gHMAUFVX3lxTE1veE8tMm9fcHlZTldBQ19xVEsxNkZNcC1HZFhJQzYzVGNaV0JWbFV6c2F3Tl9tM29ZTFVCdW1SVmFQQkxPZm80YmpWQ0c1ZE1aV1h3VlY5RU1DeWJqNDF5QnBsVS1NeXBpUFZGeFVWVWlmNmU0WjdJY2tyd0tBUTBXSld4bkNuZ1lWV2RtMmZ2V2pDT1BUUHNtS2NHclUzR1hfZXJMWHl3RVZJcWt4X3BPQXR4V0tCWTZnbjZ5LWZHT3ZXM1FXSFpDTzEzVA?oc=5",
    "via": "Google News",
-   "id": "S39"
+   "id": "S38"
   },
   {
    "type": "news",
@@ -443,7 +432,7 @@
    "date": "2026-07-08",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeGhkSmFaMGNPZ25hbXYxYXkxeWhjNUlvNkxDX0hfR0VTNWUxZTFLXzBYcTRSQjJ4RUJzRFV5aW5FX2VqVlNjTDIya3JMeHpZbzhfbURVbFdKZm00OHVHWk4ySElOWEJTU3lIODNMeWliM2NjZ3haUU1sVXRkN3c1RmhjcHY4b3R0bnNUTTNxaDBoTFpHWDRlckdIa1Q3SVNjQnJB?oc=5",
    "via": "Google News",
-   "id": "S40"
+   "id": "S39"
   },
   {
    "type": "news",
@@ -454,7 +443,7 @@
    "date": "2026-10-06",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWHJFcmZ0OFFzSVRMaGJhVTVudlFGZk1WVUR6VnJhQzNhd25OQ1NHTDF6RU1md0N0Z0hMNmwzelE1d01FSXJOM3JtRTJiSGU3YUdyWFVHQmVxNGZhLVhPRjJPOWJFMDFFZEM0cExWZ1BXdTdtb0c4ZzVjbjRQSWplQnY5MmpoVHlJNHNldzVoeFFjdmdHRU1LQTRB?oc=5",
    "via": "Google News",
-   "id": "S41"
+   "id": "S40"
   },
   {
    "type": "news",
@@ -465,16 +454,27 @@
    "date": "2025-04-23",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qZnplN1ZRa3RFaVpBRVBTXzdvUFZlb3Ffb0pRV3gtZm9ZbFdUcGtlQnE1T1lveUdfY0pTUlFZaHRLTHVoNERDSjVERjJaSTJ5V1hYVjFkS3pkME9nLTlZdmZlTTNuOXZtaDNnS1YxeDNmcW5iT2pVTnJDbllvdw?oc=5",
    "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El negocio del ajo factura 25 millones en Castilla y León",
+   "text": "",
+   "outlet": "Diario de Castilla y León",
+   "date": "2024-07-15",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTXA1SXl2bmFxcHoyM1FpbWVDV0xhM3IxcUNoRF9WbDdURE5CU2NZcnREZXJqWl8telRKS2dsOUxHa05hMXdRRzdKSWk3QkUtb1R6Sko3VmticEJwWXBqZzl3bEp0SG9HMDk5dnltenpIUm01Nnd5eHdQOE5jMFM1aVRqZWtEV2FibWJKOUlRUGJqVmxBU2FSRzBHSXk5RkxQNVdoSWtLeWd4QWFsZE03SkkwN2TSAboBQVVfeXFMUGNkVmdXdmdMVjRuc1luOEg2azhFS2FER0x0M0RCai1xYTVET2UtN0U1WXdiOWRQaGhNN2g0TGFtZmdDcS1MRTB4NmNoV3A2WEJ0cHlkTHluT0dzMmRVdFpuVk5xWk9hVlk0WTEwSExyejhGT1FuN0N1RjlETnM3clJRYWo4OUZLTDFERElTN0JwYTA3bnl0eHVQU2VfVzhaWmdCelA5RkVMc1lEWFVxT0toU2owR0xRT2h3?oc=5",
+   "via": "Google News",
    "id": "S42"
   },
   {
    "type": "news",
    "lang": "es",
-   "title": "Licitan la obra de doble mano de ruta 11 entre Mar de Ajó y Pinamar",
+   "title": "La excepcional cosecha de ajo español se ve altamente perjudicada por la presión de la sobreoferta china",
    "text": "",
-   "outlet": "0223.com.ar",
-   "date": "2026-12-01",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNzRvcmI0cl9jY1RIM3FxeUI5M1F2eC1Hak9Gc1lpWDhYOUJmUGxlRHhqWGNnUE5DM3JBTkdTeUowVk56c3NaN0dMNXljOFB6YlpNU2NjM296dlEwcHNMeGZKNUxubFBRbldMUnk2ZGFDb1RpcVNDaXRURjN1RFRDRjgtc1lmRlhUTnctSWJvcTVmU0JLcEdfOTBQS2xDS0ZqU3V3MHdBeHJVbE4zQ0xtOG1WY3k?oc=5",
+   "outlet": "FreshPlaza",
+   "date": "2026-06-16",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdXFXRE1HUndSb1JLVGZ3REprbTJ2VnEtSm9lcGtSQWU3SmNmWVJoS2ZpbDExY0NVSW1zOGlGQmZTVUhZTTVKbHZTcFBPVE40elpLWTVVM3dCWWNwVkE3ajI3dU1YQ3cwaUNKUWJDMjUxendyNHltQjlBVnQ4ZF9CRE5SbHczRndheS1zdFNCWFY0TkxkczFCWmJjSEdjN2FGTDdmaUV3LXNGYmx6TjlZNENkQ2gzYUJkMHpJVURvbE56YWdURGd6UGNRZXgwbzJlNDFzdERSZnRsSFhFeTZXYWZyTjdWQVZS?oc=5",
    "via": "Google News",
    "id": "S43"
   },
@@ -492,11 +492,11 @@
   {
    "type": "news",
    "lang": "es",
-   "title": "El negocio del ajo factura 25 millones en Castilla y León",
+   "title": "Licitan la obra de doble mano de ruta 11 entre Mar de Ajó y Pinamar",
    "text": "",
-   "outlet": "Diario de Castilla y León",
-   "date": "2024-07-15",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTXA1SXl2bmFxcHoyM1FpbWVDV0xhM3IxcUNoRF9WbDdURE5CU2NZcnREZXJqWl8telRKS2dsOUxHa05hMXdRRzdKSWk3QkUtb1R6Sko3VmticEJwWXBqZzl3bEp0SG9HMDk5dnltenpIUm01Nnd5eHdQOE5jMFM1aVRqZWtEV2FibWJKOUlRUGJqVmxBU2FSRzBHSXk5RkxQNVdoSWtLeWd4QWFsZE03SkkwN2TSAboBQVVfeXFMUGNkVmdXdmdMVjRuc1luOEg2azhFS2FER0x0M0RCai1xYTVET2UtN0U1WXdiOWRQaGhNN2g0TGFtZmdDcS1MRTB4NmNoV3A2WEJ0cHlkTHluT0dzMmRVdFpuVk5xWk9hVlk0WTEwSExyejhGT1FuN0N1RjlETnM3clJRYWo4OUZLTDFERElTN0JwYTA3bnl0eHVQU2VfVzhaWmdCelA5RkVMc1lEWFVxT0toU2owR0xRT2h3?oc=5",
+   "outlet": "0223.com.ar",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNzRvcmI0cl9jY1RIM3FxeUI5M1F2eC1Hak9Gc1lpWDhYOUJmUGxlRHhqWGNnUE5DM3JBTkdTeUowVk56c3NaN0dMNXljOFB6YlpNU2NjM296dlEwcHNMeGZKNUxubFBRbldMUnk2ZGFDb1RpcVNDaXRURjN1RFRDRjgtc1lmRlhUTnctSWJvcTVmU0JLcEdfOTBQS2xDS0ZqU3V3MHdBeHJVbE4zQ0xtOG1WY3k?oc=5",
    "via": "Google News",
    "id": "S45"
   },
@@ -979,6 +979,20 @@
   {
    "type": "paper",
    "lang": "en",
+   "title": "Drying of garlic slices by electrohydrodynamic‐hot air method",
+   "text": "In this study, garlic slices were dried with a new drying method, electrohydrodynamic‐hot air combined drying system, under different temperatures (55 and 60°C) and voltages (15, 20, 25, and 30 kV), and the effects of drying conditions on drying time, color parameters, rehydration capacity, energy values, and microstructure were investigated. In addition, experimental data were fitted into 10 different mathematical models that are widely used to select the appropriate model that could describe the drying behavior of garlic slices. The longest drying time required for constant moisture content was observed under 30 kV‐60°C treatment for 100 min, while the shortest drying time was observed under 15 kV‐55°C treatment for 160 min. Verma et al., Diffusion Approach, and Newton models were determined so as to find the most suitable model for the drying behavior of thin‐layer dried garlic sample",
+   "outlet": "Journal of Food Process Engineering",
+   "date": "2022",
+   "url": "https://doi.org/10.1111/jfpe.13980",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
    "title": "Garlic, Onion, and Cinnamon Essential Oil Anti-Biofilms’ Effect against Listeria monocytogenes",
    "text": "Biofilms represent a serious problem for food industries due to their persistence in processing surfaces, from which they can cause food spoilage or, even worse, lead to foodborne diseases. Microorganisms immersed in biofilms are more resistant to biocides. The search for natural effective alternatives for the prevention and the control of biofilms has increased lately. The aim of this research was to test the antibacterial and the anti-biofilm activities of cinnamon, onion, and garlic essential oils against Listeria monocytogenes. The methodology highlighted first the effect of these essential oils on L. monocytogenes using disc diffusion and minimum inhibitory concentration (MIC) methods and then on initial cell attachment and six hours preformed biofilms. The inhibition of biofilms was assessed by crystal violet assay. Sulfides were the most abundant compounds present in onion and gar",
    "outlet": "Foods",
@@ -987,20 +1001,6 @@
    "countries": [
     "ES",
     "TN"
-   ],
-   "via": "OpenAlex",
-   "id": "S80"
-  },
-  {
-   "type": "paper",
-   "lang": "en",
-   "title": "Drying of garlic slices by electrohydrodynamic‐hot air method",
-   "text": "In this study, garlic slices were dried with a new drying method, electrohydrodynamic‐hot air combined drying system, under different temperatures (55 and 60°C) and voltages (15, 20, 25, and 30 kV), and the effects of drying conditions on drying time, color parameters, rehydration capacity, energy values, and microstructure were investigated. In addition, experimental data were fitted into 10 different mathematical models that are widely used to select the appropriate model that could describe the drying behavior of garlic slices. The longest drying time required for constant moisture content was observed under 30 kV‐60°C treatment for 100 min, while the shortest drying time was observed under 15 kV‐55°C treatment for 160 min. Verma et al., Diffusion Approach, and Newton models were determined so as to find the most suitable model for the drying behavior of thin‐layer dried garlic sample",
-   "outlet": "Journal of Food Process Engineering",
-   "date": "2022",
-   "url": "https://doi.org/10.1111/jfpe.13980",
-   "countries": [
-    "TR"
    ],
    "via": "OpenAlex",
    "id": "S81"
@@ -1022,11 +1022,11 @@
   {
    "type": "paper",
    "lang": "en",
-   "title": "Modified atmosphere packaging of an endemic garlic species, Allium Tuncelianum",
-   "text": "Allium tuncelianum is an important endemic food ingredient widely used in Tunceli cuisine, Turkey, because of its health benefits, and its less tangy unique flavor and aroma compared to cultured garlic. In the present study, modified atmosphere packaging (MAP) of Allium tuncelianum, and changes in its quality during 28 days of refrigerated storage were investigated. This study is the only study on minimal processing of Allium tuncelianum. Effect of the initial gas mixture during storage was investigated using two distinct initial gas mixtures A and B: 5 % O2, 5 % CO2, 90 % N2, and 3 % O2, 8 % CO2, 89 moles N2 on molar basis, respectively. Samples were analyzed every seven days with respect to weight loss, dry matter, water activity, total phenolic content, pH, titratable acidity, ash content, color, degree of sprouting, and texture profile. Modified atmosphere packaging resulted in 3.7- ",
-   "outlet": "Revista de la Facultad de Agronomía",
-   "date": "2025",
-   "url": "https://doi.org/10.47280/revfacagron(luz).v42.n3.xi",
+   "title": "Milk protein and zein coatings over peeled garlic cloves to extend their shelf life",
+   "text": "",
+   "outlet": "Scientia Horticulturae",
+   "date": "2021",
+   "url": "https://doi.org/10.1016/j.scienta.2021.110571",
    "countries": [
     "TR"
    ],
@@ -1036,11 +1036,11 @@
   {
    "type": "paper",
    "lang": "en",
-   "title": "Milk protein and zein coatings over peeled garlic cloves to extend their shelf life",
-   "text": "",
-   "outlet": "Scientia Horticulturae",
-   "date": "2021",
-   "url": "https://doi.org/10.1016/j.scienta.2021.110571",
+   "title": "Modified atmosphere packaging of an endemic garlic species, Allium Tuncelianum",
+   "text": "Allium tuncelianum is an important endemic food ingredient widely used in Tunceli cuisine, Turkey, because of its health benefits, and its less tangy unique flavor and aroma compared to cultured garlic. In the present study, modified atmosphere packaging (MAP) of Allium tuncelianum, and changes in its quality during 28 days of refrigerated storage were investigated. This study is the only study on minimal processing of Allium tuncelianum. Effect of the initial gas mixture during storage was investigated using two distinct initial gas mixtures A and B: 5 % O2, 5 % CO2, 90 % N2, and 3 % O2, 8 % CO2, 89 moles N2 on molar basis, respectively. Samples were analyzed every seven days with respect to weight loss, dry matter, water activity, total phenolic content, pH, titratable acidity, ash content, color, degree of sprouting, and texture profile. Modified atmosphere packaging resulted in 3.7- ",
+   "outlet": "Revista de la Facultad de Agronomía",
+   "date": "2025",
+   "url": "https://doi.org/10.47280/revfacagron(luz).v42.n3.xi",
    "countries": [
     "TR"
    ],
@@ -1134,13 +1134,224 @@
    "id": "S90"
   }
  ],
- "problems": [],
+ "problems": [
+  {
+   "category": "labour",
+   "machine": true,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "researcher"
+   ],
+   "sources": [
+    "S46",
+    "S49",
+    "S88",
+    "S33"
+   ],
+   "tr": {
+    "title": "Sarımsak Üretiminde Yüksek İşgücü Bağımlılığı ve Mekanizasyon Yetersizliği",
+    "statement": "Sarımsak üretimi dikimden depolamaya kadar tüm safhalarda yoğun insan işgücüne ihtiyaç duymaktadır. Kastamonu Taşköprü ve İspanya Extremadura gibi bölgelerde işgücü temini ve yüksek işçilik maliyetleri üretimi kısıtlamakta, Türkiye'nin dünya sarımsak üretimindeki payı son 30 yılda %4'ten %0,4'e gerilemektedir.",
+    "existing": "Kaşık tipi dikim makineleri gibi mekanizasyon ekipmanları denenmektedir.",
+    "shortcoming": "Küçük parseller ve mekanizasyonun tüm aşamalara uygulanamaması nedeniyle yüksek işgücü gereksinimi ve maliyet baskısı devam etmektedir.",
+    "doubt": "",
+    "impact": "Türkiye'nin küresel sarımsak üretimindeki payı %4'ten %0.4'e, Kastamonu'nun ülke üretimindeki payı %25'ten %20'ye düşmüştür."
+   },
+   "en": {
+    "title": "High Labor Dependency and Incomplete Mechanization in Garlic Production",
+    "statement": "Garlic production relies heavily on manual labor across all stages from planting to storage. In regions such as Kastamonu Taşköprü (Turkey) and Extremadura (Spain), labor shortages and high labor costs constrain production, causing Turkey's share in global garlic production to drop from 4% to 0.4% over the last 30 years.",
+    "existing": "Mechanization solutions such as spoon-type planting machines are being tested.",
+    "shortcoming": "High labor requirements persist due to small plot sizes and incomplete adoption of mechanization across all operational steps.",
+    "doubt": "",
+    "impact": "Turkey's share in global garlic production fell from 4% to 0.4%, and Kastamonu's share in domestic production dropped from 25% to 20%."
+   },
+   "strength": "strong",
+   "id": "c13-P1"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES",
+    "EU"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S16",
+    "S17",
+    "S31",
+    "S39",
+    "S43"
+   ],
+   "tr": {
+    "title": "Çin ve Fas İthalat Baskısı ile Tarla ve Market Fiyatları Arasındaki Yüksek Uçurum",
+    "statement": "İspanya ve Avrupa pazarında Çin sarımsağının aşırı arzı, kaçak giren ürünler ve Fas üretimi fiyatları baskılarken; Türkiye'de üretici örgütlenmesinin yetersizliği nedeniyle tarla fiyatı ile market fiyatı arasında büyük fark oluşmakta, kazanç aracılara gitmektedir.",
+    "existing": "Coğrafi işaret tescili (Taşköprü, Araban) ve doğrudan pazarlama girişimleri kullanılmaktadır.",
+    "shortcoming": "Üretim planlaması ve ortak pazarlama yapısının olmaması nedeniyle aracı bağımlılığı kırılamamakta ve küresel ucuz sarımsak baskısı engellenememektedir.",
+    "doubt": "",
+    "impact": "Türkiye'de sarımsak tarlada kilogramı 60 TL iken markette 200 TL'ye satılmakta; İspanya'da ise Çin ve Fas menşeili sarımsak piyasayı baskılamaktadır."
+   },
+   "en": {
+    "title": "Import Pressure from China and Morocco and Large Discrepancy Between Farm-Gate and Retail Prices",
+    "statement": "In Spain and the EU, Chinese oversupply, smuggled garlic, and Moroccan exports depress market prices. In Turkey, lack of producer organization creates a vast price gap between farm-gate and retail levels, leaving profits to intermediaries.",
+    "existing": "Geographical indication registrations (Taşköprü, Araban) and direct sales are utilized.",
+    "shortcoming": "Absence of structured production planning and collective marketing keeps farmers dependent on middlemen and vulnerable to low-cost foreign competition.",
+    "doubt": "",
+    "impact": "In Turkey, garlic harvested at 60 TL/kg on the farm reaches 200 TL/kg in retail markets. In Spain, Chinese oversupply and Moroccan pressure force market prices down."
+   },
+   "strength": "medium",
+   "id": "c13-P2"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR",
+    "global"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S52",
+    "S77",
+    "S85",
+    "S78"
+   ],
+   "tr": {
+    "title": "Sarımsakta Fusarium Türleri, Zararlı Akar Ve Delia Sinekleri Tehdidi",
+    "statement": "Gaziantep ve Kastamonu başta olmak üzere sarımsak ekim alanlarında Fusarium türleri (F. oxysporum, F. proliferatum vb.), zararlı akar türleri ve Delia sinekleri (Delia platura, Delia antiqua) tarlada ve depoda ciddi verim ve ürün kayıplarına yol açmaktadır.",
+    "existing": "Temiz tohumluk kullanımı, ekim nöbeti, bitki atıklarının gömülmesi ve pestisit uygulamaları yapılmaktadır.",
+    "shortcoming": "Patojenlerin geniş konukçu dizisine sahip olması ve depolarda latent (gizli) biçimde gelişmeye devam etmesi mücadelesini zorlaştırmaktadır.",
+    "doubt": "",
+    "impact": "Kastamonu'da tarlada ve depolarda akar bulaşıklık oranı %93,13 olarak tespit edilmiş; Delia sineklerinin zararlılık oranının %100'e ulaşabildiği bildirilmiştir."
+   },
+   "en": {
+    "title": "Fusarium Species, Pest Mites, and Delia Fly Threat in Garlic Cultivation",
+    "statement": "Fusarium species (F. oxysporum, F. proliferatum, etc.), pest mites, and Delia flies (Delia platura, Delia antiqua) cause severe field and postharvest crop losses in production areas such as Gaziantep and Kastamonu.",
+    "existing": "Use of healthy seed material, crop rotation, burial of crop residues, and pesticide treatments are applied.",
+    "shortcoming": "Broad host ranges of pathogens and their ability to remain latent during storage hamper effective control.",
+    "doubt": "",
+    "impact": "Mite infestation rate reached 93.13% in Kastamonu garlic fields and storages; Delia species can cause crop losses of up to 100% depending on pest density."
+   },
+   "strength": "medium",
+   "id": "c13-P3"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "researcher",
+    "farmer"
+   ],
+   "sources": [
+    "S49",
+    "S61",
+    "S69"
+   ],
+   "tr": {
+    "title": "İlkel Depolama Koşulları, Yeşil Çürüklük ve Kurutma Esnasında Alisin Potansiyeli Kaybı",
+    "statement": "Sarımsağın yetersiz ve ilkel koşullarda depolanması ürün kaybına yol açarken, Penicillium spp. kaynaklı yeşil çürüklük depolarda yayılmakta; endüstriyel kurutma süreçlerinde uygulanan yüksek sıcaklık ise sarımsağın biyoaktif alisin potansiyelini düşürmektedir.",
+    "existing": "Penicillium allii'ye karşı Bacillus amyloliquefaciens biyofungisidi ve kızılötesi destekli kurutma yöntemleri araştırılmaktadır.",
+    "shortcoming": "Geleneksel depolarda iklimlendirme eksikliği çürümeyi önleyememekte; 50-70 °C kurutma sıcaklıkları alisin potansiyelini önemli ölçüde azaltmaktadır.",
+    "doubt": "",
+    "impact": "Taşköprü sarımsak dilimlerinin 50, 60 ve 70 °C'de kurutulması başlangıçta 10,91 mg/g KM olan alisin potansiyelini 3,95-5,35 mg/g KM seviyesine düşürmüştür."
+   },
+   "en": {
+    "title": "Primitive Storage Conditions, Green Rot, and Allicin Potential Loss During Thermal Drying",
+    "statement": "Storing garlic under primitive conditions causes significant volume loss, while Penicillium spp. green rot damages bulbs during storage. Additionally, elevated drying temperatures reduce bioactive allicin potential.",
+    "existing": "Biofungicides like Bacillus amyloliquefaciens against Penicillium allii and infrared-assisted drying technologies are being evaluated.",
+    "shortcoming": "Lack of climate-controlled storage fails to prevent postharvest rot; thermal drying at 50-70 °C significantly degrades allicin content.",
+    "doubt": "",
+    "impact": "Drying Taşköprü garlic slices at 50, 60, and 70 °C reduced the initial allicin potential of 10.91 mg/g dm down to 3.95–5.35 mg/g dm."
+   },
+   "strength": "medium",
+   "id": "c13-P4"
+  },
+  {
+   "category": "soil",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S50"
+   ],
+   "tr": {
+    "title": "Sarımsak Hasadıyla Tarladan Gerçekleşen Toprak ve Besin Maddesi Kaybı",
+    "statement": "Sarımsak sökümü sırasında kök ve yumru yapısına yapışan toprak tarladan taşınmakta, bu durum toprak degredasyonuna ve besin maddesi kaybına yol açmaktadır.",
+    "existing": "Hasat zamanlamasını toprak nemi ve bitki sıklığı gibi değişkenlere göre ayarlama çalışmaları yapılmaktadır.",
+    "shortcoming": "Mevcut söküm teknikleri toprağın başlardan tam olarak ayrılmasını sağlayamamakta ve tarladan besin maddesi sökülmesini önleyememektedir.",
+    "doubt": "",
+    "impact": "Balıkesir Altıeylül'de sarımsak hasadı yılda hektar başına 3,23 ton toprak kaybına ve hektar başına 10,74 dolar besin maddesi maliyetine neden olmaktadır."
+   },
+   "en": {
+    "title": "Soil and Nutrient Erosion Caused by Garlic Harvesting",
+    "statement": "During garlic harvesting, topsoil adhering to garlic bulbs is carried away from fields, leading to soil degradation and nutrient loss.",
+    "existing": "Attempts are made to adjust harvesting parameters based on soil moisture and plant density.",
+    "shortcoming": "Existing harvesting techniques fail to effectively separate soil from bulbs prior to field removal.",
+    "doubt": "",
+    "impact": "In Balıkesir-Altıeylül, garlic harvesting causes 3.23 tons ha-1 of soil loss annually, with an estimated annual nutrient loss cost of 10.74 USD ha-1."
+   },
+   "strength": "weak",
+   "id": "c13-P5"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "ES",
+    "EU"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S87"
+   ],
+   "tr": {
+    "title": "Akdeniz Havzasında Kuraklık ve Sıcaklık Dalgalarının Sarımsak Üretimine Etkisi",
+    "statement": "İklim değişikliği sebebiyle Akdeniz havzasında (İspanya vb.) sıklaşan kuraklık ve aşırı sıcaklık dalgaları, kısıtlı su kaynakları altında sarımsak yetiştiriciliğini ve verimliliğini tehdit etmektedir.",
+    "existing": "Ekim nöbeti, etkin gübreleme, sulama tasarrufu teknikleri ve stres koşullarına dayanıklı çeşit seçimi önerilmektedir.",
+    "shortcoming": "Farklı sarımsak çeşitlerinin su kısıtlılığına karşı fizyolojik ve fonksiyonel tepkilerinin tam olarak belirlenememiş olması uyum sürecini geciktirmektedir.",
+    "doubt": "",
+    "impact": "Artan aşırı iklim olayları Akdeniz yarı kurak alanlarında sarımsak verimini ve üretim sürdürülebilirliğini kısıtlamaktadır."
+   },
+   "en": {
+    "title": "Drought and Heatwaves Threatening Garlic Production in the Mediterranean Basin",
+    "statement": "Climate change and the increasing frequency of droughts and heatwaves in the Mediterranean region (e.g., Spain) threaten garlic production under limiting water availability.",
+    "existing": "Crop rotation, efficient fertilizer use, water conservation, and selecting resilient cultivars are recommended.",
+    "shortcoming": "Understanding of inter-cultivar variability in garlic response to water scarcity remains insufficient for rapid agricultural adaptation.",
+    "doubt": "",
+    "impact": "Extreme weather events threaten garlic yields and sustainability in Mediterranean semi-arid regions."
+   },
+   "strength": "weak",
+   "id": "c13-P6"
+  }
+ ],
  "rejected": [],
- "not_found": {},
+ "not_found": {
+  "tr": "İspanya ve AB sarımsak üreticilerinin mekanik harmanlama ve baş kırma donanımlarında yaşadığı spesifik makine tasarım arızalarına dair bilgi bulunamadı.",
+  "en": "No specific machine design defect data was found regarding garlic de-cloving or mechanical threshing equipment used by Spanish and EU growers."
+ },
  "counts": {
   "news": 45,
   "paper": 45
  },
- "status": "gemini_failed",
- "error": "Gemini yanıt vermedi (gemini-3.8-flash: HTTP 503; gemini-3.8-flash: HTTP 503; gemini-3.7-flash: TimeoutError; gemini-3.7-flash: HTTP 503; gemini-3.6-flash: HTTP 503; gemini-3.6-flash: HTTP 503; gemini-3.5-flash: HTTP 503; gemini-3.5-flash: HTTP 503; gemini-2.5-flash: HTTP 404)"
+ "model": "gemini-3.6-flash",
+ "status": "ok"
 }

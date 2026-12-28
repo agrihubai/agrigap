@@ -1,0 +1,1328 @@
+{
+ "crop": "c17",
+ "tr": "Mantar",
+ "en": "Mushroom",
+ "date": "2026-12-28",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Erzincan'da tesiste kış soğuğuna rağmen günlük 300 kilogram mantar hasat ediliyor",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLThCa0VVY1FEemJVVjY3ZXdVYVNFaFZjSWh6MFFWOGh0cEsxZ3B6V1NYekJmMGtIVHVrYWtXQUYxalVYa3loTWRzWVZNSW5VS2V1Z3NmOGRaQU9UeGhHeUFTTFZhLVlQa2lwTlhual9SR3A4Sk9XeHI1aGR0Z3ZQODBKYmJId01mRE1DcDNYOE9SXzZhNThDdG9vTDBYdEN6N1HSAZwBQVVfeXFMT191RFh6cGkzei1vMmVnWVFuM3N2eGJlc0loY0hYRmFVb1FGbDFGcmN5YnF1MEFUSjIwTHZGQ090SjcyeW5nSUp6QkZvTjdrY0FSUE5tOFNvc3NaTXE1NFNaUVlaeEs4dHZwdmJQYzNGbll4UFROQzROd3NwMDBvSE9sck13dnh2cW04d21neG14OXFyMVRJU2ZMT3o4?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Biga’da hasat başladı!",
+   "text": "",
+   "outlet": "Çanakkale Biganın Sesi",
+   "date": "2026-12-26",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51T3lKRW9oNm1ZSjF6cVg1bmdrbGk3WHVJNWV0cE95a21MeHBIWFNmdE01aFp6dmowV1lnSlN5ZDBjSV9xeVhuS211b1U5VXgwcG1jNEI3Zllzb3Nx?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hasat öncesi pestisit kontrolü: Korkuteli’de mantar denetimi",
+   "text": "",
+   "outlet": "Yeni Alanya",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NeHYyU1hLSjhkb1RrX0tYcS1WZ3N5UERKcHp1eWU0MHVUQ28zRHhRYVRidHJDX0V0UlBNWVMyT1gxb1dobmM2X3RGR2k4XzFBSVRMdjJVNDdKVWRGbUtDeDlCbXJlUjRrMldfblVGNVh2Q0E?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Rektör Mantar HASAT 2026 yapay zekâ panelini yönetti -",
+   "text": "",
+   "outlet": "basingazetesi.net",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdEJ1dF8zTmNVejRUX1lEOXJLWklTMzZsdVUzYTUxZjhOVjF6aE1EUjRnT01nTng1WUxSdmlQN1lUNGE1MU5raHpwY0NMZGZoU3dTZjdNQjB4T3R0NVpoN2NCTXF2QXFoNVNqVGhTTEdid2R3VmRmRVJNbGZMRi00UkprNW9qbHI4aGk0TlF5N29pNk9pQVhpM1JRcw?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "GTÜ Rektörü Mantar, HASAT 2026’da paneli yönetti",
+   "text": "",
+   "outlet": "Gebze Haber",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUdqQ3NwVXJQa2hheXdpTDBOTzZGUl9sYnRlRU5VTV9tck1TZ19aZkJLRlNLWFJ1RzFWc0lTclF5dllGR2xvSHhKZFVEY1EwbzFHd1k1TlBPWm1ONnNvM1ZibFNfVFZTTE45c1YtUFFLQVRYSGVQNjBfUHh3TVM0eW9tTFRQaW42dFdxUDhR?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Korkuteli'de mantar üreticilerine hasat öncesi pestisit denetimi",
+   "text": "",
+   "outlet": "Akdenizmanset",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYko0Uk5sNUhpX0RSY196RVRibVZxWDVldy1TMmdnQ055R0taalBpQzB2cG1kMW5VS2hNNzlKdDk5U1RiT0MzNC1EaGVtdnlMdGZFeFctTTVGQU94Y2xMcENqUGxjbFFmX0FXZ3oyRDE2Sjg1Ty1GcV9VczNUNElQdk5kbHBCLUVRdFQ0OC0zd3YtTURXMHBwRjl2bVk?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Malatya'da Mantar Üretim Tesisleri Mercek Altına Alındı: Tesislerde Hastalık Çıktı mı?",
+   "text": "",
+   "outlet": "Malatya Haber, Malatya Haberi, Malatya Son Dakika Haberleri",
+   "date": "2026-10-30",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOUFDMzFCQjZzQUNHZzBVa3Y2ZXdqVFBTQl80aDR5d05URDBjbFg3M3VjSnJhTFVvV0p2c1FDeFFaMmtpTVpDR1JFVHI5dDVDTnh0STR2U25lYVdQTi1ienU1SEQ3SlgtQ3M0dUVRNFFCcE5OUGh3VVp4MUZXR013X1hPLU1faFd6b3RiM2tYdmZNdGJ0Wnlkd25JZVZTRW9HdDhDQzc4Tm9wbklBQXRSbC1wWkd1bGxXTlBZMWdhdkRRZ9IBvwFBVV95cUxNYUNXM2wwSzBucWRPdDZ4NmtpdXdING9HMzNHT3FwTy1HTWpFZ3hPSzRuejFIVERVVmFCQW5hZk03aVJSM2NVd2Z4aTMzZzdNTEVrZklyUDRxdk1adHRLeXRxLW1jak9fN1E3YWRIcFo4c3FGd1pJTmxZenRLMWt5aktRTl9ybnpGR3VmSG9UN1pWT0J5VGd3NXpIYXdOV01ZM2ZGX3l3OXFva0ZnZy1IVXhaR2doZUNBVk1tWUljRQ?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Korkuteli’nde mantar üreticilerine hasat öncesi pestisit denetimi",
+   "text": "",
+   "outlet": "Haber Antalya",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbzVSaEVVejZWTjVTQXQ4ampwaU90eGU1U25aZ0tjVGRXd1RlRGZVbmZUN01TY0hTNVRXcmc2ZTZrb3kzYTlsU1hUR3Awdml1eHp0YUVyeGVPNDRrcUVoWEN2d3NrdzVZMTZ1RHVQUk1DVjR4aW9PU3dXcWc0Y0k4WGxEdU1XWFdCcWdsQ1RiYmpyM2RaajR0c2MzZG0zZWVmOEHSAacBQVVfeXFMTXlpSkFBd296RGgxMVJDRkJtd3YyNlZiVXVFNmQtdThSLUpwYWpIT3d0QlVhbUk2QTRXeVQwVlVtUTV1X2xiM1lhMGdnaUpVUl9pbGQwZjRhWGhFWHFDUWFneGUyQkxhVmxBVm15NUlvQUF6RnpxUTJaN040QzM1bjZmeDdNLTU5TThCeVo1WlU2VFRSYmNaTXZDSktwdzN0Yzh0RGlTT0U?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mantar üreticilerine pestisit kontrolü",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdHJJTWVNRmtrajA1OU9wd3BBRmlTVWtjRDhUYUV1N05iU09DVnd1WjA3TG8zN0NKWHFfUG1xeVVkbFcxa2ozUEg4S0JjNnVER0ZPX1VLODY4NXVPWTBzWDJrbXMwSnhsN0tLQnQ1OG1VZmxMWkZ6RnpBMDdsb213THYtU3htUmlUTHgtcy1sUTVROTk4QjhlNldUeFZmYUhNV0FXMA?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tünelin içi üretim tesisine dönüştürüldü: İlk hasat yapıldı, hedef 190 ton kapasiteye ulaşmak",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbnloY2xGbmdLcll4X3pHRkdIRjNDTmxqaEx6TnNNYk0yZUNaZy1oVGF5R0N2MkdzQ2ZQWTJrTF9FV3BqZW9TSXhJMTJUVWxVcFcxNzNBbXZsWVppSGxUUjV1TVlPemIyYlBHOEFvSzJESFpkYnJ0d1lRUTBwa1pqUmxDb1ZHUmM0ZlBuWDJMVXJqRzlxRUFoQUN1UUNkcjZpVFdHdlZ1bVF4UUFVcC1pZ1h3dTNIOWZMakV0TjlIWEIwa2FibmhBMDdzWkl3RWJqWVJ1ck1MR2hRMG12?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mantar ararken ormanda kaybolan 2 kişi bulundu",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-10-29",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2lRRDRILTBoWEViZmRHT3N0Y18yeXZqWVVURXM0Y2FwVEJGMVVjZG5LRUFXVEJIR3RQUlB3cG80bGxkSm9CWEI3MndpVGl1ZXRxV2dXcWl2eFI2UFpoVlk2RXo2NlcwN041ellRakpPX0RvWlBYVVR0aVVTUElmZUNuRTBfcHdzMG9QaDAzcjVYY0xBa1Zz?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mantar toplamaya giden 2 kişi kayboldu | Son dakika haberleri",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-10-03",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUThmZmM5Vkg4UzBhUVVnX1JMbzdjSEpvN05FbllIZmRPUjlxMDV3NXhTcUNTaGllQ1NZTmNVQ2tRNTJtSnpEOHpIQThZMEZLVU1GZWo5c2x2ZnBlTWMtb0ZRWktjcGF2aWtEbG9wWDdGY3ZUdVVleHV3c3luQktzNjBvSGtZQQ?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Toprak altına tesis kurdu maliyeti sıfırladı: Yılda 12 ton hasat yapıyor!",
+   "text": "",
+   "outlet": "KARAR",
+   "date": "2026-11-27",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGhnNjJJUFhOME9GQVA2empzTzBkNGcwcklLY1BkTkpLdmo3V0xMS3RXeVJrbDh1T3Jvbi1vT3h3Z196aGV6UE5QbEJZUTRwMEh2MVlBWDMwd0llV0YyTC01US1oXzljRHlMZzBxMFhoQWRQNzBVLWZZRy1RVEttZjViQnZZdnFWSG9RQXBMM0t4N2pRVzdtcjUyckNRRkFvbGkzaUFpUjNQczVTSFdiWHFkZHo0VV96?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Malatya’da mantar üretim tesislerine sıkı denetim",
+   "text": "",
+   "outlet": "Malatya Kalite Haber",
+   "date": "2026-10-31",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWF8zWjF1bkM1a3NwMlNlRzZJOEN3Q0JycEhJYUNXd2x5alhyZ1ljcldobHlmY1pjODlhdkxYU3FCV0JoS05mSHJKYzdwamY3ZTlpaFF0Z3pqaFRUU1RxVloya0FoeTJGODBlYzl4ZGxEYWF0N1dRbTlkWXlUejdJaUJOb1NKY0NTalhoNnZUV3ROU1NPcXRGUHhiMXFjZFRpVmfSAacBQVVfeXFMUFRBM2VkU01ndjdmWm1SY3F6ZEI4RE1zRTBlUlpmRkctdHlxSU9EWUhmREhkbGlVYmsyZ2sweEQ1Y3BFcUh6YkRYWkZfMWphdmEwZ3lSNkxham5qM3JxR3dxdGtkdER4RkpGNlBSUEw2OGV5RVpNR28wQVB3b0x0NlRoMmtucVJVVVFxMnBVNkhzQl9Uc3VCRFk3bmlFTS1VWEpLUnRVUFk?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Beyşehir’de mantar hasadında motorlu testere sürprizi!",
+   "text": "",
+   "outlet": "haberonses.com",
+   "date": "2026-10-12",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN0k0WUliV0c0VDlaUmpsbkQ2ZElKM2dtT3djOGIwQzBzekx5ZGJyMjUxc3dGWmRHSVRGczdrS3VPNWg1TldoaTg3RWFiYzJ6VUZHODhLVm1zTFdQWmd1WnliVDRsRGoxZllaREpoMERQY0czMVhFakJ4Rkg1NmRodHd0R1FlVzBVSUVMUFREaHZZdW5ackNSeGs5ZXo?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İlk hasat yapıldı: Tünelde mantar üretimi",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-06-12",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU41S3RDV2VUcC1wTTNaS1hvb3RhcE8zQTBORGRoMU9DSVMyV0xHS01RYjJ4TXdndDc4TFpTWS04eDdxeG9XbUVYaFRTeVhVc0llNkFXekFObFJ2RDlfMGpOTndPWmhzTHpua0lDWDBiVUU4Nkp0c3czVlhsOVZOSDBCd1p0M2YwS2c?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kaz Dağları'na akın ettiler, hasat başladı. Köylülerin ek gelir kapısı oldu, kilosu 300 lira",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-11-15",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbmhIdE5WME1nU2tJSXc4eE9zQkVnMlZTM21zZmVyUlF5THNIVVd6Zk5UcFI4bmItUFk5UXpIZ1VxUGFjTzJNYUEyMTMxYkN6YUhjbnk3Q3BDOWQ3UnpSUVZqRkVOSkVwanA2WmJjWmp1elNKbUxaQUdKTldncDlEWTRBQ3V6QUIzR0Y1WGJTS1pyZFl2T3JBLXhUbUt3TlhJTUU1RTY1ZV9zY0R5bTYwWC1kS25LMFR3b25uT0FseWx2eV9kbVFSci15Q2gzbWdFdUF5d0V3ai0?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "65 Milyon Yıllık Evrimsel Gizem: Çin’de Keşfedilen Dev Mantar Bilim Dünyasını Heyecanlandırdı",
+   "text": "",
+   "outlet": "Kayıp Rıhtım",
+   "date": "2026-10-27",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5keFdlRG5zb21QcG9EWlFRLUJGaXY4QzNHb055NGotY2JVWnJFa3ZxMHI2aHVSTVhyZFVfWHhuejhBcTFUN3ZfbWVFbGVnMUxNSzZrbXNuLUZHbjdHM3FCbtIBZkFVX3lxTE9pd0RlMWR6VlFvSnRlU0J4NnliX1NmMmhpd0Jmb1lTekw1b2k3UkVFMDZQNW1yTnowSHo3TnJLVXUxZ0ZDdWMwWS13NE50M3phNkl2aVV0Zmd5UnRvbzhyS0I2MExVdw?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çanakkale’de mantar ararken kayboldu! Kayıp yaşlı adam ormanda bulundu",
+   "text": "",
+   "outlet": "Çanakkale Kalem Gazetesi",
+   "date": "2026-11-04",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXEzNDk5ZmNhREhXNnQ4R0VfcDRTODIzMEZqa05nUllDZjhqbUpnRlFONVdjZ2VFb2xGQVhYTzVNck5PeEFmckhyWEpsbjZsMlYwVXBja1FOd3UyNGcxM2t1R3dqYWlSc2psS0dLTHpDb0k1VDMxNlRpal82WXE5bEZwY3k1TFJpS2ZHcVd6SHBrajU5R0xVQ3NtN09ncFhDd3FPQ00xX0FKbDJ2djdteFdOckI?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Artvin Üretti: İlk Hasat Gerçekleştirildi",
+   "text": "",
+   "outlet": "Gündem Artvin",
+   "date": "2026-06-11",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50bmlWVDRPOGg0S0ZlMVhCemtmRnRJTW5xbmlTYndYS0lqcUNYMGd5MHF0aUNSamt6YTd4ZlYzOGxXQ1o3elR2djVWYXZNQ0xNdzA2R0tUQlEwTEZ4VkMtOUFJUW8zWF9TOGVfYkhLNEFBYkZHQmVqLQ?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Muğla'da mantar toplamaya çıkan adam sırra kadem bastı! 3 yıldır kayıp",
+   "text": "",
+   "outlet": "Haber 7",
+   "date": "2026-11-06",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbUpabjRxTXQwWUNiM2VoNExhNUNzUHh5TC1yaWh3RzdaVURkVEZZVmhXRzhQRVd5dDJTZ3FBZWZxMGd0MFZJaGpwdHZGeUxnQ1IwaVV3Nk5hM2IxWlNuVm15WnBMQnM5cE1mNHFKOEFCS2RGY3cyaVRtZGFPc2wyMXN1RVJDOVNTNVM0OTRzblQ0RW9jaXhUSzhRRTA1V25YNjZudHktVHfSAbgBQVVfeXFMT3AySDMzenZicDMtSU1rUHJwMnYwOGdKU1NvRDlPRDdJcGlidmZST0V2Sm56bkZDZ1JfYlNaVjIzRXVPQmJzTkw3TFBvMEczcUJ1WERETHV4VE9FaTdiMTljRHdLUWRFbm5kVXhWYU5WQnZ3Q3VERmJ1SG82WW5MaDFoTUtodzJiNWJWemJZS0txOGFHZnFYZl9CZzJVeDNQY2JuZ1FOWm5IZHBhQTVyNUh6UFJYNmJxdg?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hem Zehirli Hem Psikedelik: Yeni Keşfedilen Mantar Türü Bilim İnsanlarını Şaşkına Çevirdi",
+   "text": "",
+   "outlet": "Kayıp Rıhtım",
+   "date": "2026-11-20",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeGQzOW5aaXMwMFBRdFFoS001T2JrQ085OVJ2YVRzWnBySzhSUmxzUFRibGlxZWJkOGpDc004SGdYZHdkZGVzM0UtZnZWUG1ISnhxY3kwR0hqR3hQZmd3c1dKZXZrYUJnZmlXd2gyaVA2SkxtanVtcy1xUkVvaE1SbUZrYVVSa2JlcVhHMFVQemFQUHJTNlQ1V2x1MGV3aW5LS1ZWRm1Ed2xSYk1TaW5XT0R5V0FpRm81aDVv0gHAAUFVX3lxTFA5UC1qWFlaNVNlVkYtQlh4WFg4YXlKSEVtNE5XblFRWmdvdV9ZWHUzTkdwN052RGhmc1B3bE1kS3hfbmFUbDZKNmFtbXJLcGo1RFVld1ZqaWhwaXlFNjFpMm1haGktdE1LQ3dBOWxnWlpYSnY1YzRaSTJuWk55bGxGYnF4Q2xyNFJYcFJ0SDFwU09mcDg0aU1ZSjRlTklwSVB0b1U5c0Z6aW8xWW9TTlFYaE8zV3NyYS15eXk2LWFnMg?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Karabük Haberleri - Karabük'te mantar toplamaya çıkan kişi ormanda ölü bulundu - Yerel Haberler",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-10-04",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbjI5UE1SdjhGX1RZeEZzQ1pKY3dTdmhtQ19GZkJveU1ZWFJORHJQbjNNRTVRUGNLOUIxOF9uaG80MlJJUGVIaEVxYmV3b2tyTGtSYktINzhOYmFjangya0ZnRkhPUkNNbWRlZmliRnpQU0p1NVpaMDRDazZlRWM2UjBUSEhPczFXbjBkcWJIaENXTDBDSVdXMk04dDBHWEtPQWdXNVZZOU0?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mantar İçin Gittiler! 4 Arkadaştan 2’si Kayboldu",
+   "text": "",
+   "outlet": "Bartın İnfo",
+   "date": "2026-09-29",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY0FOVkZJYk41ai1rWGdvdXE0RXBFZzMwN2RVUENtV0szRUk2c0ExV3VIYjVCWnhPQVpyM0hta2huc0ZEZl9qazI4bkhOR2R4TkZxNUUzNTNCTGtUd1Yzci1OcG5LcWhHYWowOEtqS3R2Ny1keEhHdHpUUlJHVTl1NkcyVGFHTE95ZlE?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mantar toplamaya gittiği dağda 3 yıldır kayıp! İsa Çifçi için yeniden arama, dosya Cinayet Büro'da",
+   "text": "",
+   "outlet": "Haberler",
+   "date": "2026-11-06",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRW02a2Y4aUtNY3FDQjNabDFVSkZjRkc0Um5XZUdtS0hjN2tNaGRWRG14YXR2T2VSZWhKVTJvc3V4RTVlUndYbG51UXQ1SFZhdmpPd2ZOemx0MTVvRnFzREloZWg2d1JHM0ZVdVV2dWpTdFk0d2lUMWRuVVI0Skd2SlVpM1Z5M1owSEpFUUdnTXNKa0trLTdyLXp0TWR0QnfSAZsBQVVfeXFMTXcxS1dOdFBTNVpCczZ0aFhSWjM1WGxtODJJLWJrUHF1dnRmYXBpb0s3VmpkR2x5c1JldVB5UncxQVlwSG55dnlkMjZkY1FPV1hSbEpQLVpWZ0lLckI2X3lVYUJUckZmRzBxY1ZpeHVFbjB1eEt3R2pHaktMQVJSNFp6VElIeGozVVRwbVdleExsR21tTXBMSW52SjQ?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kimsenin yüzüne bakmadığı tünelde ilk hasat yapıldı: Şimdi para basıyor",
+   "text": "",
+   "outlet": "Sözcü Gazetesi",
+   "date": "2026-06-12",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU2R6dUE2STZrdHJRa0V6aC1CakxPc3ZFd0dWd0dCMmx0b3J0anBMWTVONWExWElLWEh2dThieGRJczZsajI4MHZsUGJxelQ3dGxUdkRCV2pua2pHbHNDOFAyZDliUDVyZGJEZGRiNHdSQWUwb0s3eWhhcnUxVG84andJdURIN01MWHNHX0tEVUFjR0Nfc051TEZZaG5MTmVrNlFkWXZkd20zOWM5cDFvNExFZUlEbUljd3l6ZjM3cTdJaFpGd2RUc3R3?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Zonguldak Haberleri - Zonguldak'ta mantar toplarken ormanda kaybolan kadın bulundu - Yerel Haberler",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-10-25",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYlNsYXdmWDhEWGxESVZrTW9TeTlNRzNfZFdCT2dLeDh5dWt5YjlWNFA4QmpJaDVCOHE0cjQ3MEJKbnlDSHdBZHhva0lVREVjZWZlV2pZQjUzZ2dYemFpTHBYX05HM012TUhEQk9HMmJlZGxTRkNreVNiTGdieHdSWXhscjlRazJ2NFRlM1M4bGJoUkdhamhlbFBWWnVORS04b1RPcVZnU2ZXWG8?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sinop Boyabat'ta mantar toplamaya giden 71 yaşındaki kadın kayboldu, arama başlatıldı",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-10-12",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRTI1WWxlQkxYUjdfVUxvOEZISkd5YjZuLThoZ0NBeC1adUxuaXljWHVoQ1dFNlRlanNvUW5mSjFVaXlQdlBSYjFpUzk0T0NBeGcxRkRXMldfa0xiN2czbVFKWm5MeTNGaGE5enNHOGZXQ0g4NWQ3OTcxVkNITGJaNHkyYVRZRFVsbDZsb1dXVDVTZ2Y1Q2dqaFRNdW5fZWw30gGcAUFVX3lxTE9xSkV2M0dhMkJCQlFNaHo0d0E0d1A4cTZLRWtXdS04N2RaLXZ3aUExQmRla0hoWE1oZEMtaE9HbXdxdUZ4NVU4WUI5STlxeFBvQ05RN2JGN256bHRweWY1c0lqaVIybXhwZkxsSU9rN2dRbDZoMEc1OXpiMEM1MWphM0RkRm50dVpiLWFTY0p3OW5mYjNCOUJCVHpibg?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "3 gündür kayıp olan kadın ormanda bulundu",
+   "text": "",
+   "outlet": "61SAAT",
+   "date": "2026-10-13",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sWVBZUDRZdTM3UjJ4d2NjZVhxdEZmdFF5RXJSZF84T3lZODJHUHRWOTV3WE84RmxvMzQzMmRFbU9EdjZfNklwTUFkaW9xLUNfZF9OTlFXb3NjYzdwYkxIZUtSQzVmSVBuUGR1cVJBQ2dCZw?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Pradejón lucha por la rentabilidad en el cultivo del champiñón y la seta: \"Tienes que venir para conocer el día a día. Un agricultor recoge 200 toneladas al año, pero cada vez tenemos menos recursos\"",
+   "text": "",
+   "outlet": "Cadena SER",
+   "date": "2026-08-11",
+   "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPSW5nbWFJeU1pT0YtaVFVQTlrc3JoOUJIeXFyeFI1S2lJd0pVTzlJTkdKUGJBOU9YUTlKZTIydFVrVnNMbTVBLUg0NTdHSXR4YW80ZkZ6WUlyemZWVWl3OXZvMk90M09FQ0xvUnJ6aEVEVExHLXZ2MTkyMndDVXNnR1dUTm4xS1pGN1J4aEV6RDlEN2NmY0J4ZkI1ak9lSVlGVXdnNzJ6UGtzSldCUnktWkhyc0xleHRXZE44UkJzSVJIVzdBVnhyVHhqVGtuYWFSQUgtdzEzUUZQQVBYanJ4eEVqa0VhdmFEM256TTJLNFhOZUxaUjY0NHdmSXVFbFpVOW1CZWxXaUNIZzc2MHJKOUVVVGVUOU1Kb25YcjdOMExXV1Z2a0RPc0EwWlJSZ3lUUUE1bFJ3enZCWTU2Y0FMdnNEY0FwSHI0Z2dPMnlwYlRKa0hYcHlBaTY0NUwtamJBRmJZRNIB-AJBVV95cUxNMEJQRFpSOFdsMWJnRk43cUZpTWxoamdtRWx6WVdrSzBNMElERjctTHhNWXBmdlNGSnZaUUpNM2hxRXVnU3Bnbmp1OUJZRDVQX21RTXJ4S090ZlZwOEdFVS04Z2F5TXJqeDZDOWdfLTg2QVBXNVVha3ZQNDNhajcwU3d3YVh3THBGUjZNSTA2c21hTWk5RThUNEYxTEROS0JIbkpCd2lqUnVXbU9rTEgxc0RuTVl6VDJXTlk3Tjh1NUYxZ1hCcDFvU29TUWVsbjlaWWg0M2hROFhTQTNMNTc3NG0yRGlBSEpialFVSm1QZHhsLUd0dW0xZ2xKdW05ckxoaXBkdWU5bndGdHBoY1dpWXF3bTRkMHMybDFrNmQxdjdoUHBuTEZqMUNqTWN4V1J3ZjQwdnotY2diUC1TdHVmTUNoZGZGNHJSVU9hUXpNOUQzbm55M3RFWC1IWVJjZVdINVNRMEhXdmh6RVhheFlKZlk0amwzeU1X?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Producción, consumo y nuevos retos del sector francés del champiñón cultivado",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-07-09",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONTNJQ2ZuRUpvQTZ5aXptZkZsUW95ZFpkVWxrLVZ5ZzhqOGxHeHg5dkN2VVZlWGNoRk05WDZUb3BjTDBLZXVuZnA5Z3dhWFZPcjhYV2VRbjNSS1FGa0YxNnY4MnVEQTVlUnY4a0Y4bnljTTFxT3BUMk1jN3QzdU5jUGtQbkloOEthYXM0TTJyeHVLVm9GSHNrN0xWOVo0OEV6OEh6R0ZDVE9ZNW9BTE80b0dGM2Z0WUFlZFBHTEcxRVQ3UDg?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El champiñón cierra 2025 de forma catastrófica por la enfermedad del 'pelo'",
+   "text": "",
+   "outlet": "La Rioja",
+   "date": "2026-01-14",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX3lZV0F1bHQxS1p2ajE0QUhtWGszWjNrWWpBWE1Sa1hVV011RzQ0V2J2cXYtZHBKQnpaai1xNFJ6dl9nUWM2SGVRMU9CMmVLY2ZtdmhNY3Brb1duV0hWd3JFSjBHZWctT2M3SERNd003X2xqcjZhX2pOYlIwRkRMWVJua3ZsV09VYTc3alNFTXrSAZYBQVVfeXFMUHZTTzMwOGc4WE9DamNNT2VWQmJMemNfeUdmNHRnQVNjX3gzak4wSm43N05lam0xT0liRXY4OTFKVm1TdHdXNkhuZTdjMmM5WUtBbHpJaVU4Y0FGdjF4RUZLY3ZBWkduTFN1eWR1X0tYcHBpRGZqZ0k3Q2hONjFUTVQ4R3JyMllKeFhKT19zVmJ1MGpPQ0Vn?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Productores de champiñón, contra las cuerdas por la expansión del ‘pelo’",
+   "text": "",
+   "outlet": "NueveCuatroUno",
+   "date": "2026-01-22",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYjdlY3JyaGlkN2V3aDliVjVQaGNpME5na3NMbnNKSnczTzBCUDRSSVhjRDE5MURDaWJmUDFyV2JtTUM5OXVjVlhDRXBybnYwMXJ5RDZDa1N4M3c3Nk85dmp0VjZzZ2xlTEJGQzRhb3dpdVJsNlUzVnhQSVhidm5SNGJ2YVg5XzdiTGNZVWhPMzduaG5OUE94U2piT2p0N1NoXzJ0dUdtUkpvNElM?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Resumen del mercado global de setas",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-10-30",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ3piNnZWVXcteDFGUjh5MW5XT2tiQU05a2p2QVMySHFGaHFBa0RZVzJ6al9QeTlSMVFGb3VMVklQczVUNTJDTlNmTHl5Vk1JUGdwSDVLanVkWkJuR1pvVUc3LV9PWEo4MlFFUGhUYW9FTmFQVF9MRS04SlhxRWdmR3RCYUM1bnVRV1dhZw?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"Queremos convertirnos en el líder mundial de la automatización de la recolección de champiñones\"",
+   "text": "",
+   "outlet": "hortidaily.es",
+   "date": "2025-08-29",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb19ROUFFd0Z4bWxVdVZfaF9XcGlZRGF1UUxHdVZtVy1KNEt2LUp4bVNKN1JmaTJaN0h6QnpPMnQtNWhIWUZuZHRVcU1qRVlub21oTHVLdW9QZUxKdUJ4TnViWFZLSnZINXlQRVhNWG9WTFVPNERUMTJpMlZEaDFuUlluME5VeUZlSXZDdExoM29sTnBWUFlGUmFrRjNrLXlEbVFUN01wNGpibWRLcU5SejY0LTJ6MlNKMmVLZlZPU3lHRk94R0habFl1akE4bm8zQ1hydA?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cooperativa Champinter reivindica el champiÃ±Ã³n como el gran aliado de las mesas navideÃ±as, Noticia",
+   "text": "",
+   "outlet": "Infoagro",
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQkh2VmxoZmh2VUdmemlPekpwcmM4Vi12ZzAyNElvX1lFRE9ydzhPWE1SN2RycWs0bWVqN0VkU0FDdFN1bGVqLUxwdjl0c0VfZUdjb0xMN2xxY3k2clY0Qm91YzVYT0lWUXNUUlJPTlBSTlNzaDBMWlEzWHozbjNjZ2lGcUowZDljeVRBLXRRWUlFQWJvZzhobzBUcWhsT2I2d2ZkYWJfUXp0NXFRTHJsTWJ0VdIByAFBVV95cUxOUHhwbHRKVmhMdUxZU2pMOGZpUFM3a1JMNm9jS0JGWHhkYmFVUW1DVTdaSTcwMElGV3pXRlBaR2FDRmROdjUtWFFMUGkxQ3J5ejRVZUx1RWNPTXhmZmpCSnp3dGFYdWJDQWp0SHR6NkVBNTBTUG85WHFfazJkcldmbkRVN2lJMFRJNm91Rll0UnpmQVZaWDBWdVVhbTJhNWVnOU9VVTBhUnMydENVUUdTblk4MEVKTVV5RmV2emhfR2tnTS1rV1VCQQ?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"El cultivo de hongos en España se encuentra en una situación crítica\"",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2025-01-29",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdENVTXhLVndPaE95ZThOVHNueXlCZDhVUk9kVHcxLTlGNUozN1ZJUWs3THZnYXpWeEVqdnNVeTF5Mng4ZVN4MVhoTEZQNFh4bUUxWTNUUWk2OHJtMnNsa25HbC1ZS0xYNkJKQ1ZoemdQZE9ocnpTOWJpMjZSTFdyQ1pwd1BMNHo2eVlXRm9Jbkd2V2p0Z01teXd1dFExQTNzR01CNUNCNmtnRzJNY202NDliVF9TdnRn?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Pradejón: champiñón, diversidad de culturas y arte",
+   "text": "",
+   "outlet": "Cadena SER",
+   "date": "2024-04-03",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmRmWm5oX19pX2pINUtMT2JVUW5GT1N3RVZHekdVZmoybUxiSmJrazF4YndXczF3NkY3MTV5b1k1Q3ZRUlU0TUNlUWxjWExzcHZXbDVrZWxXU08zcFlZQ1pCLXR0bEpnT0xwVTFabkl2a3dEc3hPYjhFeVlpUnFIaHBkM0tIT0p4NFQtajZCZVIwMnFnTlJ6WVBPU29VX2xRaFHSAbYBQVVfeXFMTi04VG85bjlOSmdrNXlPZmc2X3FyMjNqa2tkanExNFhubGQ1cTV3djR4SjZRTVRmM25Zc0RoX1RTZXhUaGZrTXRCUkRZZU1LQTlNbXlKSlNXSTdPRzBuUXhGYWh6UHN1M1RjQlFuOERyelRIYTZlYXVzWDlCOHlHWUhfMzBiZGhTUmlCeTdiNUpTeEFXZTZkT1kzYTRkd1BaNnR6dXlMemwyX3ROSlNheHJxclhMZHc?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "«No son ni rumanos ni marroquíes, son pradejoneros»",
+   "text": "",
+   "outlet": "La Rioja",
+   "date": "2025-07-20",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkRraXE4cFpvbm96R2xXOVJPY0s0cXd6cEEzSDNXMDJCYm5LS1QzLVdDTTFQdlhOUWplUzNobW5fSjVFeHgtbGdUbXVKRnVDSGs4RVhDa3B1ZkJEMWZXZzBSczNmR3VkQVctYl9vbVpNSVg1N2RaOV9MOUtlQXlmNDBqejNZanpKNVZUUFRHNDHSAZYBQVVfeXFMTmx6bUJEUnQ3SWdGTjVNNWRFR3RjczhJb2k2X2dvSTNxQjJ2Z1lxbUxXQnlxcm9OLTg3eVhudjhBZ3JqblZYT1NnVWk2VFFCVVRzeWZlaE1rYU1kOVRleUhkS0EtcXRwSGR5amxocUZLbktFSE1xTUFsOGRHQjNHbW53VkttakZKT09ONjhiUTlwZHB1Y0Nn?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"La propia naturaleza de la recogida de champiñones es difícil de automatizar, ya que crecen esporádicamente en racimos y son muy delicados\"",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2024-07-10",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORW1LSm94bVBJUUpvODhId09BNkVOT0ktSzVRclRnTzZhQUVwZDNKRDJoM3NqbVczbWo1cl92V2NpSzA4YTB4QTFTVWZHU3dnQ2FMY2VzWVFOa3Q3Unl6OVpqUmhEaHIyMzltVk9NUFY5VWJIUk4tTGZOTWtHRi1iMjhtZ3BYRjhzMEd1RXhycXcyTXRRTHpUN1pyZTNvTHFCeUpwdS1ZMFhFMXhTUndvS21GWXZ3ZWZiVExfVFgtS1R3TWR1OXJHWFhSWl9IcjdKV3E4Sk9jYmI0d3hma3Q5T0EtVENjZGNXaWdWUWIzblhKWDdyUW5iZkd4NW9UTDhJY3V4QmMxcDI3bTRxRFAwWlQwUlM?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Cuatro ejemplos de convivencia entre múltiples nacionalidades",
+   "text": "",
+   "outlet": "La Rioja",
+   "date": "2024-07-07",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON0RFdDhFX05ZLWtsZGNHbWN1TE9vTnMxeWRkX2lNd1hOb1ExcDBYOUE0UDRpeFlLS2lHNHRwdFJicWlUN0RxVXBCYW5kSFhQbUdXbnJ3WFMxRm5zcWNJNWRKYUhSb3ptV2NVUng2X2N6LVRWQ0Y5c3Q5RGdQSk9TdEFubG5tWE1LM3fSAY8BQVVfeXFMUGU0OEpndlQ2NkRWODVFSnJTc0pKXzJxWjZabko3cTVRR2x2UDlxMjAxWHBPR1c4TWIydndEbnNQdUI4djQ2UlBiY2dBaHh5MXk2LXU2TG5ab1lEQjE5ZFR5OGFkYUtzT05IR1hPeVFuYUZSQXVXcmhCWFZCclF2WHotdWZHMlFEME03UjBrVm8?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Villamalea, el pueblo de las 32 nacionalidades que cuida la convivencia: \"Hay que tener cuidado con lo que se dice y cómo se dice\"",
+   "text": "",
+   "outlet": "Cadena SER",
+   "date": "2025-08-10",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNNl9zaklpaWxmZ0JWZ3VfRHVrMzBzaXBJODRTN29XSVpwaGVKejA3eTZremRiWTdiS2g1S2VFTFE2WTkwd0E3Tndqd0ktZlhmcDBpRzJZb1puQW1xWmJKV0FZdWJMRE4yU3FsV1pTT3NyV0dtb2d0eExmWDJ6d1RmZklqYm9mbjJFa3FxWWQ3MnhZMEljYXcxMGhIekd2bExDLVFhbXJlZkJrUkVNNGkxell4eDE2ME5PU2Y3dEY1OUZjaDM3NWpVOTFNMHBQWm45WjVZM1V3ZklvajVlUV9BRENyaDRNX0MzeUlFVzcwQXBWN3RhS0tGMThQTW9fUlZkM2d1MlEtLUtkMjFkbVlkcTlSMUowTzjSAasCQVVfeXFMTl9OY2pweEpaTFpEa3RLbkhMWXQ5bWxBNnlLc1dDdGlKWW1EOElUUlVhSkZMeHA0VWlic0ZSUkYzdUdWX2Q3OENMYXBLWWN1NGNXeUFDZkE2N0hEX1pteFZsbGkta2lTc0wyOGVRR3hlcGNHaW1qc0lNaTJaZ0lDTzhBZm0tTTFMYjdtazZrMFNnQzRhWnh3TDZfN0E0all5dkh4Z3c3bmFMSkdpTDFXZVdJV01EZXhGY001WG85SXI5TzViaVdPNXhCQmgwLVppU3AzeVpFTVZtblRZc2lYMEZJUWNpMmpNNEYtOHI1d1dGWW1oU1VVM3ozdVg4UDYya2RPZ0VNQW50bjduc0pGYnBGSk9JakNQU0xSV1M2QmV2a3lFNzduR3pfcUk?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Villamalea, el pueblo de Albacete que se enorgullece de todos sus credos: “Hay una integración natural”",
+   "text": "",
+   "outlet": "EL PAÍS",
+   "date": "2025-08-09",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONEJ5WmFBUW1RcEFNeUxTdmRWd09OSVlhdmEzM0N2S29hQ2FzOXk3UjB2c0psVnQ0V295R3lWdmZFcWJzWGlIRy1aZU9VZ0ZxQlByeHp4bXFVbVlrd3liNEZkYjhqRzJ5cXNsUlR4aWV2WU5uNmRCOHdIZG1qM3RrcXZhM3BEaE1vbG83YUtSTGpzSXdiYkZxdkxtNUk4MHRfN1NhZXVuUU9hMEVObzNwZnZ5c29ST3MyZE4wOGt6N09QZlpsc3l4ZG1yelVxZ0FBQ203Z3dsOE3SAewBQVVfeXFMTnlZTFR0aGJmOUUtVk9WUDFObWt0elRXQlFJTG92RFlNbEd0RmZ4dzRwRE5BbWtpbWN0QmJ1S0JoSFRvNlh4ekNoMWtnZWpVOS1veXEwVi14eE0yOWRjazJfWVdrYjR5MS1Cb0dzUUZUSk5YUWNSQkRSYXZxWkVBNVFkejhXcF9nLXR3VTZjVnpKMlg5V3NtWmVGMFhWT3oxTEhqTVNSdXB3VDFCUjUweFdPUkpialRpZG1SSFhSdzUyQzdobGlqWFpCY2pjRm9YYXd5dXBqSnQzVkxBVWNQUTB2U3RDLTZVdkNpa2U?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Esta gran empresa de Albacete busca personal",
+   "text": "",
+   "outlet": "El Digital de Albacete",
+   "date": "2025-08-22",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX1FoYmpWQWd4eVFVWW9DWXZUNU9QWmJIUmxsX1ZscU5CWDlscjNGbnM5Z2hEUG5VZ29CWEdJREtWb2lBZEUwNVRaODVNOHduWjNhVkJkSVFicHBSRFRMOUt2dVBQSlpkVGVsdHo4OG5iTHRkVlh0MUFNdTJXbmRzMTNhamVQbURHRGlGeGtTbUxVd0JjSGRV?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Summer heatwave causes porcini mushroom shortage",
+   "text": "",
+   "outlet": "The Telegraph",
+   "date": "2026-09-28",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM1puaTBPMDZSSTNCYWVtOEozcWJQaXVUdU5hR09qMVZjNkptTktLbWQtMlFxQS11VWJRXzR5dzE0NkxIU0plZ2RrNzdvOUpMbFBCMEdBaVViSmdVRmk5bkNqY3RPd3REa0J6Z2xHanNIOGM3a0hPZkhMb0tCLTFiRnVtN2Y1ZE1Uam9Bdy1ZMXp0RXlXaHp1enYyZmJpcTlsM0N6eFlXUQ?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mantar Üretimi İle Üretici Yapısı Arasındaki İlişkinin Değerlendirilmesi: Korkuteli Örneği",
+   "text": "Amaç: Türkiye pazarında yoğun tüketim talebi bulan mantarın yaklaşık % 60’ ı Antalya ili Korkuteli ilçesinde üretilmektedir. Bölgede mantar üretim faaliyeti gerçekleştiren 60 üretici ile 2020 yılında yüz yüze görüşmeler yapılmıştır. Çalışma kapsamında elde edilen veriler ile mantar üretim faaliyetlerinin maliyet ve karlılığını etkileyen sosyo-ekonomik faktörlerin incelenmesi istenmektedir.Tasarım/Metodoloji /Yaklaşım: Çalışmada üreticinin değişken ve toplam maliyetini azaltacak veya brüt gelirini artıracak faktörlerin ilgili veriler yoluyla tahmini ve değerlendirmesi yapılacaktır. Bulgular: Çalışma bulguları yapılan analize bağlı olarak tam metinde sunulacaktır.Özgünlük/Değer: Bu çalışma ile pazar değeri artmakta olan kültür mantarı için üreticinin desteklenmesine yönelik önerilerin geliştirilmesi istenmektedir. Bunların paylaşımı gelecek projeksiyonuna olanak sağlayacaktır. Anahtar Keli",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7241488009",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mantar İşleme Tesislerinin Durumu ve Sorunları: İstanbul Orman Bölge Müdürlüğü",
+   "text": "",
+   "outlet": "Çanakkale Onsekiz Mart University AVESIS",
+   "date": "2018",
+   "url": "https://openalex.org/W7132324719",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye de Çim Alanlarında Sorun Oluşturan Şapkalı Mantar Türleri",
+   "text": "",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7240602491",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mantar Muhafazasında Hipobarik Depolama Tekniği",
+   "text": "Dünyada ve ülkemizde yemeklik mantar üretimi giderek bir artış eğiliminde olup, artan mantar üretimi mantarların tüketiciye ulaşıncaya kadar canlılığını ve kalitesini daha uzun süre muhafaza etmesi için depolama tekniklerinin önemini artırmaktadır. Mantar yüksek su içeriğine sahip olduğu ve solunum hızı yüksek olduğu için hasattan sonra çok hızlı bozulmakta ve kalitesini kaybetmektedir. Mantarda hasattan sonra canlılık ve kalite kaybının yavaş veya hızlı olması optimum depolama koşullarının sağlanmasına bağlıdır. Hasattan sonra optimum depolama koşulları sağlanmadığında mantarlarda büzüşme, su ve ağırlık kaybı, sap uzaması ve incelmesi, şapka açılması, protein, şeker ve çözünebilir kuru madde miktarlarında azalma, istenmeyen koku gelişimi, renk değişimleri (kararma, kahverengileşme), doku değişimleri (yumuşama veya etli kısımda sertliğin kaybı) ve mikrobiyal enfeksiyonlar gibi kalite kay",
+   "outlet": "Uluslararası Tarım ve Yaban Hayatı Bilimleri Dergisi",
+   "date": "2015",
+   "url": "https://openalex.org/W2211916839",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mersin balığı yetiştiriciliğinde balık sağlığı sorunları ve çözüm önerileri",
+   "text": "Mersin balığı yetiştiriciliği, türün ekonomik değeri yüksek olmasına rağmen ülkemizde halen yaygın olarak yapılmamaktadır. Bu nedenle ülkemizde mersin balıklarında meydana gelen sağlık sorunları ile ilgili raporlar oldukça azdır. Ülkemiz dışında ise konu ile ilgili raporlar genellikle tropik havuzlarda yetiştirilen balıklarda meydana gelen bazı paraziter vakalar ile diğer sistemlerde yetiştirilen balıklar da içeren viral ve bakteriyel sorunlardır. Bu bağlamda, ülkemiz özelinde yeni kayıtlara oynak konuya özenlilğine olan bu çalışmada, Recep Tayyip Erdoğan Üniversitesi Su Ürünleri Fakültesi Uygulama Araştırma Birimi’nde Mersin balıklarının (Acipenser gueldenstaedtii ve Acipenser baerii) yumurta evresinden 3+ yaş dönemine kadar geçen yetiştiricilik sürecinde sağlık sorunları (özellikle bakteriyel ve mantar) sunulmuştur. Balıklardan farklı zamanlarda Saprolegnia sp. (mantar), Trichodina sp.",
+   "outlet": "Recep Tayyip Erdoğan University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7240391231",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Dünyada ve Türkiye’de Mantar Sektörü ve Sürdürülebilirlik",
+   "text": "Bu çalışmada dünyada ve Türkiye’deki mantar sektörünün güncel durumu ve sektördeki büyümenin devamlılığını sağlamak için sürdürülebilirlik konuları üzerinde durulmuştur. Mantar sektörünün mevcut durumunu ortaya koymak için Türkiye’deki küçük, orta ve büyük ölçekli mantar işletmeleriyle yapılan anketlerden ve TÜİK (Türkiye İstatistik Kurumu) ile FAO (Birleşmiş Milletler Gıda ve Tarım Örgütü)’ya ait ikincil verilerden yararlanılmıştır. 2022 yılında 48.33 milyon tona ulaşan küresel mantar ve trüf üretiminin %94’ünü Çin sağlamaktadır. Çin, 45.43 milyon ton mantar ve trüf üretimi ile mantar üretimi, tüketimi ve ihracatında dünya lideri konumundadır. Ülkeler arasında başta Çin olmak üzere sırasıyla Hindistan, Rusya ve Türkiye’de mantar üretimi hız kesmeden artmaktadır. Türkiye’de, son 20 yılda mantar üretiminde belirgin bir artış meydana gelmiş ve 2023 yılı verilerine göre mantar üretimi 85000",
+   "outlet": "Mantar dergisi",
+   "date": "2024",
+   "url": "https://doi.org/10.30708/mantar.1581406",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mantar yetiştiriciliğinin karlılık analizi: Kampala örneği, Uganda",
+   "text": "Çalışma Uganda'nın Kampala Büyükşehir sınırları içinde, Ekim 2016 tarihinde gerçekleştirilmiştir. Çalışma, mantar üretimi yapan işletmelerin karlılık analizi, fayda/masraf analizi, başabaş noktası analizi ve Veri Zarflama Analizi (VZA) ile etkinliklerin belirlenmesi üzerine yoğunlaşmıştır. Ayrıca karlılığı etkileyen faktörler çoklu regresyon ile, etkinliği belirleyen faktörler ise tobit analizi ile belirlenmiştir. SWOT analizi ve Uganda'da mantar üretimini artırmak için üreticiler açısından mantar üretimindeki sınırlılıklar ve bunlara çözüm önerileri sunulmuştur. Araştırma alanında 52 üretici ile yüz yüze anket yapılmıştır. Araştırma sonuçlarına göre, üç aylık bir üretim dönemi için işletme başına ortalama net kar 2385,31 ABD Doları, F/M Oranı 4,08 ve Başabaş noktası ise 106,41 Kg olarak belirlenmiştir. Ortalama Teknik Etkinlik, Tahsis Etkinliği ve Maliyet Etkinliği sırasıyla, Ölçeğe Değ",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2018",
+   "url": "https://openalex.org/W3092538748",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Ordu İlinde Akvaryum Sektörünün Mevcut Durumu, Sorunları ve Çözüm Önerileri",
+   "text": "Bu çalışma, Ordu’da akvaryum işletmelerinin durumunu ortaya çıkarmak, sorunlarını belirlemek ve çözüm önerileri sunmak amacıyla yapılmıştır. Çalışmada 11 adet işletmeye tam sayım anket yöntemi uygulanmıştır. İşletmelerin 1 tanesinin akvaryum balığı üretim tesisi, 10 tanesinin ise akvaryumcu olduğu tespit edilmiştir. Mevcut işletmelerin %55’inin Ordu merkezde, %18’inin Ünye, %18’inin Fatsa ve %9’unun ise Perşembe ilçesinde bulunduğu belirlenmiştir. Akvaryum işletmelerinin %73’ünün kiracı olduğu, %27’sinin ise kendi mülkünde faaliyet gösterdiği tespit edilmiştir. Akvaryum işletmelerinde tüm personelin %87’sinin erkek, %13’ünün ise kadın personelden oluştuğu, personelin %46,6’sının ilkokul, %46,6’sının lise ve %6,6’sının ise üniversite mezunu olduğu belirlenmiştir. Satılan balıkları işletmecilerin %91’inin yurt içinden, %9’unun ise yurt içi ve yurt dışından temin ettikleri tespit edilmiştir",
+   "outlet": "Acta Aquatica Turcica",
+   "date": "2019",
+   "url": "https://doi.org/10.22392/actaquatr.695032",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bartın İlinde Kültür Mantarı Yetiştiriciliğinin Mevcut Durumu, Sorunları ve Bazı Çözüm Önerileri",
+   "text": "Bu araştırma, Bartın ilinde mantar yetiştiriciliğinin mevcut durumunu ortaya koymak, sorunları saptamak ve bazı öneriler geliştirmek amacıyla yürütülmüştür. Bartın’da aktif olarak faaliyet gösteren toplam 15 işletmeden 14’üne anket uygulanmış ve elde edilen sonuçlar yüzdesel ve grafiksel olarak yorumlanmıştır. Araştırmadan elde edilen sonuçlara genel olarak bakıldığında mantar işletmelerinin küçük kapasiteli ve belirli dönemlerde üretim yapan küçük aile işletmeleri olduğu saptanmıştır. İşletmelerin büyük bir kısmının Antalya, Konya ve İstanbul gibi şehirlerde kompost üretim yapan tesislerden satın aldıkları hazır torbalarla üretim yaptıkları, kompostunu kendi yapan işletmelerin ise tohumluk miseli bölge dışından temin ettikleri tespit edilmiştir. Mantar üreticilerinin %57’sinin eğitim düzeyi ilköğretim seviyesinde olup, Bartın’da faaliyet gösteren mantar işletmelerinin toplam üretim alan",
+   "outlet": "Bartın Orman Fakültesi Dergisi",
+   "date": "2018",
+   "url": "https://openalex.org/W4298981983",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Doğu Karadeniz Bölgesi’ndeki Mantar İşletmelerinin Pazarlama Yapısının Analizi",
+   "text": "Bu çalışmada, Doğu Karadeniz Bölgesi'nde faaliyet gösteren beyaz şapkalı mantar (Agaricus bisporus) ve istiridye mantarı (Pleurotus ostreatus) üretim işletmelerinin pazarlama kanalları, pazarlama marjları ve pazarlama etkinlikleri incelenerek sektörün sürdürülebilir gelişimine katkı sağlayacak stratejilerin belirlenmesi amaçlanmıştır. Araştırmanın birincil verileri, bölgede faaliyet gösteren 78 mantar üreticisiyle yüz yüze gerçekleştirilen anketlerden elde edilmiştir. Pazarlama etkinliğinin ölçülmesinde Acharya'nın Modifiye Edilmiş Pazarlama Etkinliği yaklaşımı kullanılmıştır. Araştırma bulguları, bölgedeki mantar pazarlama sisteminin üreticiler açısından genel olarak etkin bir yapıya sahip olduğunu göstermektedir. Nihai tüketici fiyatından üreticilerin aldığı pay her iki mantar türünde de yaklaşık %75 düzeyinde gerçekleşmiştir. Pazarlama etkinliği katsayısı beyaz şapkalı mantar için 2.5",
+   "outlet": "ANADOLU JOURNAL OF AGRICULTURAL SCIENCES",
+   "date": "2026",
+   "url": "https://doi.org/10.7161/omuanajas.1969041",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tarımsal Üreticilerce Algılanan Çevre Sorunları ve Nedenleri (TR83 Bölgesi Araştırması)",
+   "text": "illerindeki tarımsal üreticinin çevre sorunlarına yönelik algı ve düşüncelerinin belirlenmesi, farkındalıklarının ölçülmesi ve çevre koruma konusundaki duyarlılıklarının artırılması amaçlanmıştır. Bölgedeki sanayi tesisleri ve tarımsal üretimin tarım arazileri, yer altı ve yer üstü suları ve havaya olumsuz etkilerinin araştırılması amacıyla, bölge illerinden yüzey sularına ve sanayi tesislerine yakınlığı nedeniyle kirlilik etkilerine açık yerler çalışma alanları olarak seçilmiş ve toplam 373 anket yapılmıştır. Tarımsal üreticiler tarafından çevre sorunu olarak algılanan durum, yüzey suyu kirliliği olarak öne çıkmakta ve bunun nedeni sanayileşme olarak görülmektedir. Su kirliliği, toprak kirliliğine neden olduğundan tarımsal üretim alanları da kirlenmektedir. Bu durum ise tarımsal üreticilerin ellerinde siğil ve mantar gibi deri hastalıklarının oluşmasına dahi sebep olmaktadır. Bu nedenle",
+   "outlet": "Gaziosmanpaşa Bilimsel Araştırma Dergisi",
+   "date": "2021",
+   "url": "https://openalex.org/W3158859614",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "BAL ARILARINDA YAVRU ÇÜRÜKLÜĞÜ VE KİREÇ HASTALIĞINA BAĞLI KOLONİ KAYIPLARI",
+   "text": "Bu çalışmanın amacı, Bursa bölgesinde 2011-2013 yıllarında yavru çürüklüğü ve kireç hastalığının koloni kayıpları üzerine etkisini araştırarak değerlendirilmesidir. Bu çalışma, Anadolu arısı (Apis mellifera anatoliaca) ile Uludağ Üniversitesi Arıcılık Geliştirme Uygulama ve Araştırma Merkezi, Görükle kampüsü Bursa’da ilkbahar, yaz ve sonbahar dönemlerinde 200 koloni ile yapılmıştır. Tüm koloniler 2009 yılı Eylül ayında Bursa ve ilçelerindeki sabit arıcılardan satın alınmıştır. Alınan örnekler yavru çürüklükleri ve mantar hastalıkları yönünden incelenmiş ve koloni kayıpları açısından özellikle kış ve ilkbahar dönemlerinde değerlendirilmiştir. Klinik ve laboratuvar bulguları ile yavru çürüklükleri ve mantar hastalıkları incelenmiştir. 2011-2012 kış sezonunda toplam sönen kolonilerin %12.90’ında yavru çürüklüğü, 2012-2013 kış sezonunda sönen kolonilerin ise %14’ünde yavru çürüklüğü hastalığ",
+   "outlet": "Uludağ Arıcılık Dergisi",
+   "date": "2017",
+   "url": "https://doi.org/10.31467/uluaricilik.379489",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "İneklerde Abortus: Bakteri ve Mantar Kaynaklı Abort Fetüslerde Makroskobik Teşhis",
+   "text": "Sığırlarda enfeksiyöz sebeplerle şekillenen abort vakaları, dünya genelinde ciddi ekonomik kayıplara yol açmasının yanı sıra zoonotik potansiyelleri nedeniyle önemli bir halk sağlığı sorunu oluşturmaktadır. Bu vakaların %14-67'si bakteriyel, %4-28'i ise mikotik etkenlerden kaynaklanmaktadır. Bakteriyel nedenlerden Brusellozis olgularında abort fetus ödemli olup deri altında kanlı sıvı birikimi ve otoliz gözlenirken, mikotik abort vakalarının baş etkeni Aspergillus fumigatus olarak öne çıkmaktadır. Mikotik etkenli vakalarda ise fetusta otoliz genellikle minimal düzeyde kalmakta; baş, boyun, sırt ve omuz derisinde kabarık, gri, yuvarlak kutanöz plaklar dikkat çekmektedir. Ayrıca gluteal kas bölgesinde toplu iğne başı büyüklüğünde kanamalar, akciğerlerde pnömoni ve karaciğerde diffüz beyaz alanlar tespit edilebilirken, rumen ve abomazum berrak jelatinimsi amniyotik sıvı ile şişmiştir. Enfek",
+   "outlet": "Akademisyen Kitabevi eBooks",
+   "date": "2022",
+   "url": "https://doi.org/10.37609/akya.971.c24199",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Atık Mantar Kompostu/Substratının Kullanım Alanları - 2: Lignoselülozik Enzim Ekstraksiyonu",
+   "text": "Yenebilir ve tıbbi özellikli makrofungusların üretimi, dünya genelinde en yüksek miktarda gerçekleştirilen katı faz fermentasyonu uygulamasıdır. En fazla üretimi yapılan mantar türleri Agaricus bisporus, Pleurotus türleri ve Lentinula edodes’tir. Üretilen her bir kg mantar için atık olarak 3–5 kg kadar atık mantar kompostu/substratı (AMS) açığa çıktığı bildirilmektedir. Bu durumda AMS’nin depolanma ya da uzaklaştırılması, çözülmesi gereken ve büyüyen bir sorun olarak ortaya çıkmaktadır. AMS’nin tekrar kullanımı ve ekonomiye geri dönüşüm alternatiflerini irdeleleyecek olan bu yazı dizisinin ikincisinde AMS’nin lakkaz, lignin peroksidaz, mangan peroksidaz, versatil peroksidaz, selülaz ve ksilanaz gibi biyoteknolojik öneme sahip lignoselülozik enzimlerin kaynağı olarak kullanılabilirliği değerlendirilmiştir.",
+   "outlet": "Mantar dergisi",
+   "date": "2016",
+   "url": "https://doi.org/10.15318/fungus.2016118356",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bazı Alternatif Yöntemlerin Fındık Bahçelerinde Sorun Olan Yabancı Otlara Etkisi",
+   "text": "Fındık geleneksel ihraç ürünlerinden biri olup, Dünya fındık üretiminin önemli miktarını Türkiye tek başına karşılamaktadır. Bu çalışma, fındık üretiminde sorun olan yabancı otlara karşı bazı fiziksel, mekanik, biyolojik ve kimyasal mücadele yöntemlerin etkinliğinin belirlenmesi amacıyla, 2020-2022 yılları arasında Düzce Merkez ve Akçakoca ilçelerindeki fındık bahçelerinde yürütülmüştür. Bu amaçla, Tesadüf Blokları Deneme Deseni’ne göre 9 karakterli ve 4 tekerrürlü olarak kurulan üç bahçe denemesi yürütülmüştür. Fındık zürufu, mısır sapı, mantar kompostu, biçme, çapalama, glyphosate potasyum tuzu, foramsulfuron+iodosulfuron+thiencarbazone (FSM+IMS+TCM) ve pelargonik asit etkisi araştırılan uygulamalardır. Yaygın uygulanan total herbisitlere alternatif olarak farklı etki mekanizmasına sahip bir herbisit, bir biyoherbisit ve tarımsal atık olan üç malç materyali, Türkiye’de ilk kez çok yıll",
+   "outlet": "Van Yüzüncü Yıl University Academic Data Management System",
+   "date": "2023",
+   "url": "https://openalex.org/W7239671149",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "YENİLEBİLİR YABANİ MANTAR TİCARETİNDE TOPLAYICI VE ARACILARIN ROLÜ: İSTANBUL ORMAN BÖLGE MÜDÜRLÜĞÜ ÖRNEĞİ",
+   "text": "İstanbul Orman Bölge Müdürlüğü sınırları içinde yürütülen bu çalışmada yenilebilir yabani mantar ticaretinde toplayıcı ve aracıların rolü incelenmiştir. Bu kapsamda, İstanbul Orman Bölge Müdürlüğüne bağlı Kırklareli, Demirköy, Çatalca, Vize, Tekirdağ ve Şile Orman İşletme Müdürlükleri sınırlarında faaliyet gösteren 312 toplayıcı ve 56 aracı ile yüz yüze anket uygulaması yapılmıştır. Toplayıcıların %89’u erkek, %11’i ise kadındır. Toplayıcıların en çok topladıkları ve yararlandıkları mantar türlerinin, sırasıyla, Boletus spp. (Çörek mantarı, Ayı mantarı), Amanita caesarea (İmparator mantarı), Hydnum repandum (Sığırdili mantarı), Craterellus cornucopioides (Borazan mantarı), Cantharellus cibarius (Yumurta mantarı) ve Lactarius spp. (Kanlıca mantarı) olduğu belirlenmiştir. Toplayıcıların, mantarlardan ticari ürün olarak satma, gelir elde etme ve kendi ihtiyacı için tüketme şeklinde yararlan",
+   "outlet": "Turkish Journal of Forest Science",
+   "date": "2021",
+   "url": "https://doi.org/10.32328/turkjforsci.873789",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Gıda endüstrisinde sorun yaratan patojen bakterilerin engellenmesi için yüksek hacimde faj üretiminin optimize edilmesi",
+   "text": "Gıda kaynaklı patojen bakteriler (Escherichia coli, Salmonella, Listeria monocytogenes ve Staphylococcus aureus vb.) heryıl binlerce enfeksiyona ve ekonomik kayba neden olduğu için küresel gıda güvenliği açısından büyük bir tehdit oluşturmaktadır. Bu nedenle geleneksel antimikrobiyal yaklaşımları tamamlayacak veya bu yaklaşımların yerini alacak yenilikçi, güvenilir biyokontrol yöntemlerinin geliştirilmesine ihtiyaç duyulmaktadır. Bakterileri lize eden virüsler olarak bilinen bakteriyofajlar, konakçı özgüllükleri, biyolojik kaynaklı olmaları ve litik kapasiteleri nedeni ile umut vaat edici bir yöntem olarak karşımıza çıkmaktadır. Fajlar, gıda uygulamalarında yararlı mikroflorayı etkilemeden yalnızca zararlı mikroorganizmaları lize etmeleri, toksin kalıntısı bırakmamaları ve gıdanın duyusal özelliklerinde önemli bir değişiklik yaratmamaları gibi nedenlerden dolayı önemli avantajlar sunmakt",
+   "outlet": "Hacettepe University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7241920004",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Antalya ili Korkuteli ilçesi mantar üretim alanlarında yaygın görülen bazı fungal hastalık etmenlerinin moleküler karakterizasyonu",
+   "text": "Antalya ili Korkuteli ilçesi ülkemizin kültür mantarı ve mantar kompostu üretiminde ilk sırada yer almakta ve mantar fiyatlarını belirleyici konumda bulunmaktadır. Beyaz şapkalı mantar Agaricus bisporus Dünya'da olduğu gibi ülkemizde de ticari olarak kültürü yapılan en önemli kültür mantar türüdür. Ancak beyaz şapkalı mantar üretiminde farklı stres faktörleri ile karşılaşılmaktadır. Bu sorunların başında hastalıkların sebep olduğu verim ve kalite kayıpları gelmektedir. Özelliklede kültür mantarlarında fungal etmenlerin sebep olduğu kuru kabarcık (Verticillium fungicola), yaş kabarcık (Mycogone perniciosa), örümcek ağı (Cladobotryum spp.) ve yeşil küf (Trichoderma spp.) yaygın görülen ve etkin bir mücadelesi olmayan hastalıklardır. Günümüze kadar bu konuda yapılan çalışmalar hastalık sürveyleri ve etmen fungusların morfolojik tanımlanması ile sınırlı kalmıştır. Korkuteli'de fungal hastalı",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2018",
+   "url": "https://openalex.org/W7241398337",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mikorizal Mantar Kullanımının Su Stresi Koşullarında Yetişen Bazı Mevsimlik Çiçeklerde Büyüme,Gelişme ve Çiçeklenme Üzerine Etkileri",
+   "text": "Günümüzde süs bitkileri artık gıda üretimi kadar önemli ve gelişim gösteren bir sektör durumuna gelmiştir. Sağlıklı bireyler yetiştirmenin yanında büyüyen, nüfus yoğunluğunun artığı şehirlerde yaşanabilir açık alanlar yaratmak ve yeni nesiller için çevre bilincini oluşturmak süs bitkilerinin sorumlulukları arasındadır. 21. yüzyılda insanlar çarpık kentleşme, yoğun sanayi alanlarının şehirleri çevrelemesi ve sürekli artan nüfusun getirdiği çevresel sorunlar ve beraberinde gelen iklim değişikliği sorunları ile karşı karşıya kalmıştır. Süs bitkileri sektörü de iklim değişikliğinin etkilerine maruz kalmıştır. Bu değişime adapte olacak yaklaşımları benimsemek gerekliliği doğmuştur. Bu yaklaşımlar arasında adaptasyon yetenekleri güçlü olan doğal bitkilerin kullanımı, ekstrem koşullara dayanıklı çeşitlerin geliştirilmesi, çevreye duyarlı üretim biçimlerinin benimsenmesi gibi uygulamalar yer alm",
+   "outlet": "Eskişehir Osmangazi University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7240570487",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Eficacia del insecticida triflumuron en el control de las moscas del champiñón por mallas de sombreo fotoselectivo",
+   "text": "ResumenSe ha valorado la eficacia del insecticida triflumuron para el control de las moscas del champiñón Megaselia halterata (Diptera: Phoridae) y Lycoriella auripila (Diptera: Sciaridae). También se ha evaluado el efecto de este insecticida sobre la producción del champiñón, midiendo el rendimiento durante tres floradas y la precocidad en la cosecha. Los ensayos de eficacia se han realizado permitiendo la infestación natural con moscas de las unidades de cultivo antes de la cobertura, registrando el descenso en el número de adultos de primera generación capturado en placas adhesivas. Este ensayo se ha repetido dos veces con diferentes presiones de infestación. Los resultados muestran que la aplicación del insecticida triflumuron, a las dos dosis empleadas (0,5 y 1 g m -2 de ingrediente activo (i.a.)), no produce pérdida de rendimiento ni retraso en la cosecha. En cuanto a la eficacia e",
+   "outlet": "Informacion Tecnica Economica Agraria",
+   "date": "2015",
+   "url": "https://doi.org/10.12706/itea.2015.007",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estudio del hidroacolchado ecológico como alternativa sostenible al acolchado plástico en horticultura: efectos sobre la calidad del suelo, el crecimiento y la fisiología de la planta",
+   "text": "Uno de los problemas más importantes que limita el desarrollo de los cultivos en la cuenca Mediterránea es la escasez de recursos hídricos. El cambio climático está agravando este fenómeno. Además, el crecimiento exponencial de la población mundial conlleva una demanda creciente de alimentos, en su mayoría cultivos muy exigentes en recursos hídricos y nutricionales, donde destacan los cultivos hortícolas. Se espera que la exposición al déficit hídrico aumente debido al cambio climático y, junto con la baja disponibilidad de nutrientes en el suelo, el crecimiento y desarrollo de las plantas se verá gravemente afectado, lo que se traducirá en una reducción de los rendimientos de los cultivos y grandes pérdidas económicas. En concreto, las zonas áridas y semiáridas, como las pertenecientes a la cuenca mediterránea, se ven especialmente afectadas por el déficit hídrico. Por lo tanto, el estu",
+   "outlet": "Hispana",
+   "date": "2023",
+   "url": "https://openalex.org/W7206433346",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Biodeterioro microbiológico en shiitake (Lentinula edodes)",
+   "text": "En la actualidad, el cultivo y el uso de hongos comestibles está suscitando un creciente interés en el sector gastronómico y en la industria farmacéutica, siendo Lentinula edodes (shiitake) uno de los principales, debido a sus características organolépticas y componentes bioactivos. Las setas son alimentos altamente perecederos, cuya vida útil escasamente supera las 2 semanas. Para prolongar su conservación en fresco garantizando su aptitud organoléptica y sanitaria, se han desarrollado y combinado diferentes tecnologías de barrera que, aun siendo asequibles y disponibles para la industria alimentaria, a día de hoy no están implantados. Por tanto, el objetivo principal ha sido profundizar en el conocimiento sobre las causas de biodeterioro de shiitake, y así establecer tecnologías que serían idóneas para su conservación. Para ello, se realizó un ensayo de vida útil de shiitake bajo tres ",
+   "outlet": "Congreso Ibérico de Agroingeniería",
+   "date": "2019",
+   "url": "https://doi.org/10.26754/c_agroing.2019.com.3385",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Optimización del proceso de extracción de aceite de almendra virgen y aprovechamiento agrícola de las harinas generadas en el mismo",
+   "text": "En España existen amplias zonas geográficas con condiciones ambientales muy favorables para el cultivo de árboles frutales productores de frutos secos; su cultivo permite, por regla general, un alto grado de mecanización y debido a la similitud de la maquinaria e instalaciones requeridas en los procesos de recolección y postcosecha, pueden ser cultivos complementarios en explotaciones agrícolas. El almendro (Prunus dulcis (Mill.) D.A. Webb) es una especie frutal típicamente mediterránea. Los frutos secos, en general, se caracterizan, con respecto a su composición lipídica, por su bajo contenido en ácidos grasos saturados y por el predominio de los mono y poliinsaturados. En el caso de la almendra, el contenido en ácidos grasos alcanza el 53,5%, destacando el ácido oleico. Debido a este alto contenido graso, se plantea como una alternativa interesante, aunque en la actualidad poco desarro",
+   "outlet": "RUIdeRA - Institutional University Repository (University of Castilla-La Mancha)",
+   "date": "2018",
+   "url": "https://openalex.org/W2788002671",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Optimización del proceso de extracción de aceite de nuez virgen y aprovechamiento agrícola de las harinas generadas en el mismo",
+   "text": "En España existen amplias zonas geográficas con condiciones ambientales muy favorables para el cultivo de árboles frutales productores de frutos secos; su cultivo permite, por regla general, un alto grado de mecanización y debido a la similitud de la maquinaria e instalaciones requeridas en los procesos de recolección y postcosecha, pueden ser cultivos complementarios en explotaciones agrícolas. El nogal (Juglans regia L.) es una especie frutal típicamente mediterránea. Los frutos secos, en general, se caracterizan, con respecto a su composición lipídica, por su bajo contenido en ácidos grasos saturados y por el predominio de los mono y poliinsaturados. En el caso de la nuez, el contenido en ácidos grasos alcanza el 68%, destacando el ácido linoleico. Debido a este alto contenido graso, se plantea como una alternativa interesante, aunque en la actualidad poco desarrollada, la extracción ",
+   "outlet": "RUIdeRA - Institutional University Repository (University of Castilla-La Mancha)",
+   "date": "2019",
+   "url": "https://openalex.org/W2943870679",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "APPLICATION OF LOW AND HIGH RESOLUTION MASS SPECTROMETRY TECHNIQUES FOR THE STUDY OF PESTICIDES AND THEIR METABOLITES IN FOOD AND ENVIRONMENTAL SAMPLES",
+   "text": "La presente Tesis Doctoral titulada “Aplicación de técnicas de espectrometría de masas de baja y alta resolución para el estudio de plaguicidas y sus metabolitos en muestras alimentarias y ambientales” ha profundizado en la resolución de problemas analíticos relacionados con la seguridad de los alimentos y del medioambiente desde dos perspectivas: (i) el potencial de las técnicas de GC y LC acopladas a espectrometría de masas de baja y alta resolución en estrategias de análisis dirigido y no dirigido de plaguicidas, y (ii) el conocimiento del comportamiento cinético en suelo, agua y hortalizas de plaguicidas tras ser aplicados como productos fitosanitarios, con especial atención a los correspondientes productos de degradación. El potencial de transferencia de los resultados de la investigación contenida en esta Tesis a laboratorios de rutina también se ha tenido en especial consideración",
+   "outlet": "Repositorio Institucional de la Universidad de Almería",
+   "date": "2021",
+   "url": "https://openalex.org/W7158426625",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Problems Detected in Pleurotus Ostreatus (Oyster Mushroom) Mushroom Cultivation in Türkiye",
+   "text": "Turkey, which has a wide ecological diversity due to its geographical location, is rich in honey bee and its ecotypes. A number of researches have been carried out on the identification and breeding of honey bee genotypes in our country. Our Anatolia, which includes various habitats, is the genetic centre of the subspecies of Apis mellifera L. bee. Honey bee races in this region include Apis mellifera anatoliaca (Anatolian bee), Apis mellifera Caucasica (Caucasian bee), Apis mellifera Meda (Iranian bee), Apis mellifera Syriaca (Syrian bee) and Apis mellifera carnica (Carniolan bee). Apart from these, there are also local ecotypes (Efe, Muğla, Thrace and Yığılca). Molecular techniques such as morphological, enzyme polymorphisms, mitochondrial DNA (mtDNA), PCR-KPUP and DNA sequence analysis and microsatellite are used to determine the variation in honey bees. In Turkey, national beekeeping",
+   "outlet": "",
+   "date": "2024",
+   "url": "https://doi.org/10.69860/nobel.9786053359319.13",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Studying the effects of feature selection approaches on machine learning techniques for Mushroom classification problem",
+   "text": "Feature selection is a critical factor affecting the performance of optimization algorithms. Without proper feature selection, optimization algorithms may suffer from slow convergence, overfitting, increased computational requirements, and longer execution times. On the other hand, omitting important features can lead to loss of relevant information, decreased accuracy, bias, and increased vulnerability to noise and outliers. This study investigates the use of genetic algorithms as a feature selection technique for a classification problem, specifically the mushrooms classification problem. Random forest is employed as the machine learning classifier, and genetic algorithms are compared with correlation as the feature selection method. The results show that genetic algorithms achieve higher accuracy, precision, recall, and F1-score compared to correlation-based feature selection. However",
+   "outlet": "International Conference on IT and Industrial Technologies (ICIT)",
+   "date": "2023",
+   "url": "https://doi.org/10.1109/icit59216.2023.10335842",
+   "countries": [
+    "CA",
+    "DE",
+    "ES",
+    "PK"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mushroom Groove Waveguide for Cost-Effective Low-Loss Power Distribution Networks",
+   "text": "This work introduces and evaluates the novel mushroom groove waveguide (MGW) as a cost-effective, low-loss alternative to conventional gap waveguides (GWs). The MGW and its half-mode variant (HM-MGW) are benchmarked against established gap waveguide technologies, including the conventional GGW and its half-mode variant (HM-GGW), both using traditional metallic pins to emulate a perfect magnetic conductor (PMC). This work assesses the performance of an eventual power distribution network (PDN) across four different realizations, focusing on insertion loss, ease of fabrication, and cost-effectiveness. Experimental measurements corroborate simulation results, offering critical insights for the practical implementation of MGW-based PDNs for millimeter-waveband applications.",
+   "outlet": "IEEE Microwave and Wireless Technology Letters",
+   "date": "2025",
+   "url": "https://doi.org/10.1109/lmwt.2025.3585264",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mushrooms",
+   "text": "",
+   "outlet": "Elsevier eBooks",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/b978-0-12-804599-2.00052-1",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mushrooms for Mushrooms: A Bio-Based Approach to Active Food Packaging",
+   "text": "",
+   "outlet": "Food Biophysics",
+   "date": "2024",
+   "url": "https://doi.org/10.1007/s11483-024-09913-y",
+   "countries": [
+    "ET",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mushroom Phorid Flies—A Review",
+   "text": "Diptera are among the most serious arthropod pests affecting mushroom crops. Phorid flies, especially Megaselia halterata, have traditionally been globally considered as a minor pest, although they are a very important problem on Spanish mushroom farms. The concerns with respect to the phorid fly populations have recently increased, notably jumping from being a minor to major pest in India, UK and the USA, where yield losses ranging between 10% and 40% were reported. This review updates and summarizes the available literature regarding mushroom phorid populations, stressing the natural distribution of phorids and their seasonal distribution, their biology within the growing substrates and the initial sources of infestation on mushroom farms. Moreover, the review also highlights the scarce available tools for their control and the current alternatives to chemical products.",
+   "outlet": "Agronomy",
+   "date": "2021",
+   "url": "https://doi.org/10.3390/agronomy11101958",
+   "countries": [
+    "ES",
+    "GB"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Application of electrolyzed water for improving postharvest quality of mushroom",
+   "text": "",
+   "outlet": "LWT",
+   "date": "2015",
+   "url": "https://doi.org/10.1016/j.lwt.2015.12.014",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Edible mushrooms as a novel trend in the development of healthier meat products",
+   "text": "",
+   "outlet": "Current Opinion in Food Science",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.cofs.2020.10.004",
+   "countries": [
+    "ES",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "From Compost to Colloids─Valorization of Spent Mushroom Substrate",
+   "text": "Yearly the mushroom industry generates several million tons of spent mushroom substrate (SMS), a mixture of composted soil and fungal mycelium, left after the mushroom harvest. Although containing valuable ingredients like carbohydrates, lignin, and diverse enzymes, the substrate is unutilized and causes immense disposal costs. In order to valorize SMS, it is essential to fractionate the complex mixture into its valuable components, which is a challenge for current biorefineries and has only been partly achieved. We have developed a novel biorefinery strategy in order to separate carbohydrates and soluble lignin from SMS. Therefore, SMS was subjected to two different extraction methods in order to break the insoluble biopolymer residues: A, a thermochemical treatment (water/basic or acidic catalyst) yielding a carbohydrate-enriched liquid fraction; B, an organosolv extraction (with ethan",
+   "outlet": "ACS Sustainable Chemistry & Engineering",
+   "date": "2019",
+   "url": "https://doi.org/10.1021/acssuschemeng.8b06710",
+   "countries": [
+    "DE",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Volatile composition and sensory profile of shiitake mushrooms as affected by drying method",
+   "text": "BACKGROUND: One of the best preservation method for long-term storage is drying. In this work, the influence of different drying methods on aroma and sensory profile of shiitake mushroom was evaluated. The drying methods tested were: convective drying (CD), freeze-drying (FD), vacuum-microwave drying (VMD), and a combination of convective pre-drying and vacuum-microwave finish-drying (CPD-VMFD). RESULTS: The volatile composition of fresh and dried shiitake mushrooms was analysed by SPME, GC-MS and GC-FID, and showed the presence of 71 volatile compounds, most of them present in all dried samples but with quantitative variation. The major volatile compounds in fresh shiitake were 1-octen-3-ol (20.2%), 2-octanone (20.7%), 1,2,4-trithiolane (9.8%), and 1,2,3,5,6-pentathiepane (8.2%). Drying of shiitake mushrooms caused significant losses of C8 compounds and cyclic sulfur compounds, such as ",
+   "outlet": "Journal of the Science of Food and Agriculture",
+   "date": "2017",
+   "url": "https://doi.org/10.1002/jsfa.8622",
+   "countries": [
+    "ES",
+    "PL"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Economic Empowerment of Women in Uganda Through Mushroom Production",
+   "text": "This study focuses on empowering women both in peri-urban and rural areas through mushroom production. It was conducted in Kampala Metropolitan area-Uganda, during October 2016. It focused on estimating profits, conducting benefit-cost analysis/ratio (BCR) and return on investment (ROI), finding reasons as to why women involved in the mushroom production and identifying the constraints of mushroom farming from the perspective of women as well as the possible solutions to the constraints. 29 women were interviewed face to face through the use of the questionnaires. The study revealed an average net profit of 3,464.28 US dollars, BCR of 3.84 and ROI of 2.84 per farm in a period of three months. Our study revealed that mushroom production is a profitable enterprise for women. The major reason for women to involve in mushroom was to earn income. However, a range of other reasons was given su",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2017",
+   "url": "https://doi.org/10.24925/turjaf.v5i11.1401-1406.1345",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mushroom toxicity in academic literature: Holistic analysis of the global publications on mushroom poisoning between 1975 and 2019",
+   "text": "Background and objective: Mushroom poisoning is one of the global public health problems. In our study, we aimed to analyze bibliometric and scientometric analysis of mushroom poisoning between 1975 and 2019. Methods: All data used in the present study were retrieved from Web of Science databases titled Web of Science Core Collection, Russian Science Citation Index, SciELO Citation Index and Korean Journal Database. Results: A total of 3508 documents were yielded from our preliminary WoS database search. The most productive year was 2018 with 239 documents. The most common documents types were original article, case report, reviews and meeting abstract. United States of America (USA) was the leading country with 667 documents followed by China, Japan and France. All countries in top ten contributor countries’ list were developed but only Turkey and Poland were developing according to UN ",
+   "outlet": "Journal of Clinical Medicine of Kazakhstan",
+   "date": "2020",
+   "url": "https://doi.org/10.23950/jcmk/9256",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Control of Fungal Diseases in Mushroom Crops while Dealing with Fungicide Resistance: A Review",
+   "text": "Mycoparasites cause heavy losses in commercial mushroom farms worldwide. The negative impact of fungal diseases such as dry bubble (Lecanicillium fungicola), cobweb (Cladobotryum spp.), wet bubble (Mycogone perniciosa), and green mold (Trichoderma spp.) constrains yield and harvest quality while reducing the cropping surface or damaging basidiomes. Currently, in order to fight fungal diseases, preventive measurements consist of applying intensive cleaning during cropping and by the end of the crop cycle, together with the application of selective active substances with proved fungicidal action. Notwithstanding the foregoing, the redundant application of the same fungicides has been conducted to the occurrence of resistant strains, hence, reviewing reported evidence of resistance occurrence and introducing unconventional treatments is worthy to pave the way towards the design of integrate",
+   "outlet": "Microorganisms",
+   "date": "2021",
+   "url": "https://doi.org/10.3390/microorganisms9030585",
+   "countries": [
+    "ES",
+    "GB"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Classification of Mushroom Species Using Deep Learning",
+   "text": "Proper identification of mushrooms is crucial for food safety and public health. The morphological similarity between poisonous and edible mushrooms increases the risk of misidentification and can lead to serious health problems. In this study, the performance of YOLOv8-based object detection models was evaluated for the automatic detection of poisonous and non-poisonous mushrooms under natural environmental conditions. The data set comprised images of Pleurotus ostreatus (oyster mushroom), Agaricus bisporus (chestnut mushroom), and Amanita muscaria (fly agaric). After data augmentation, a total of 921 images and 3,650 annotations were obtained. The YOLOv8n, YOLOv8s, YOLOv8m, YOLOv8l, and YOLOv8xl model variants were trained and compared under identical training conditions. Model performance was evaluated using Precision, Recall, F1-Score, mAP@0.50, and mAP@0.50:0.95 metrics. The results",
+   "outlet": "Selcuk Journal of Agricultural and Food Sciences",
+   "date": "2026",
+   "url": "https://doi.org/10.15316/selcukjafsci.1968248",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Pulsed Light Inactivation of Mushroom Polyphenol Oxidase: a Fluorometric and Spectrophotometric Study",
+   "text": "",
+   "outlet": "Food and Bioprocess Technology",
+   "date": "2017",
+   "url": "https://doi.org/10.1007/s11947-017-2033-x",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Intelligent mushroom harvest prediction system proposal",
+   "text": "Organizations of the agro-industrial sector, are now increasingly investing in the development of technological systems that allow the computerization of all its processes. Recently the methods and techniques of computer vision have been widely used for monitoring and inspection during the production and harvesting, allowing detect problems early and thus, improve the quality of products. In the field of mushroom production one of the most important aspects, and perhaps most prevalent, is to be able to predict its production. To this end it is proposed an Intelligent System Mushroom Harvest Forecast (SIPCC), based on techniques and methods of computer vision and Artificial Neural Networks (ANN). This paper presents an architecture of a SIPCC functional and technical level, complemented with the analysis and presentation of data demonstrating its viability.",
+   "outlet": "Iberian Conference on Information Systems and Technologies (CISTI)",
+   "date": "2018",
+   "url": "https://doi.org/10.23919/cisti.2018.8399249",
+   "countries": [
+    "ES",
+    "PT"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mushroom Emergence Detected by Combining Spore Trapping with Molecular Techniques",
+   "text": "Obtaining reliable and representative mushroom production data requires time-consuming sampling schemes. In this paper, we assessed a simple methodology to detect mushroom emergence by trapping the fungal spores of the fruiting body community in plots where mushroom production was determined weekly. We compared the performance of filter paper traps with that of funnel traps and combined these spore trapping methods with species-specific quantitative real-time PCR and Illumina MiSeq to determine the spore abundance. Significantly more MiSeq proportional reads were generated for both ectomycorrhizal and saprotrophic fungal species using filter traps than were obtained using funnel traps. The spores of 37 fungal species that produced fruiting bodies in the study plots were identified. Spore community composition changed considerably over time due to the emergence of ephemeral fruiting bodie",
+   "outlet": "Applied and Environmental Microbiology",
+   "date": "2017",
+   "url": "https://doi.org/10.1128/aem.00600-17",
+   "countries": [
+    "ES",
+    "SE"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and implementation of a cost-aware and smart oyster mushroom cultivation system",
+   "text": "Mushrooms are a nutritious food source, which can play a crucial role in providing affordable sources of proteins, vitamins and minerals for people worldwide, but their cultivation requires extensive training and considerable relevant expertise in order to fine-tune multiple environmental parameters. Internally displaced people in the Northern regions of Syria rely on very small-scale traditional oyster mushroom production, which cannot meet their local demand. Many international and local non-governmental organizations (NGOs) working for Syrian refugees, work on mushroom cultivation projects. They have reported significant difficulties and challenges in mushroom cultivation amongst the targeted beneficiaries. Therefore, the two main questions driving this research are: (1) How can organic mushroom cultivation be promoted using a robust and affordable intelligent mushroom farming system?",
+   "outlet": "Smart Agricultural Technology",
+   "date": "2024",
+   "url": "https://doi.org/10.1016/j.atech.2024.100439",
+   "countries": [
+    "DE",
+    "GB",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Composting and vermicomposting of spent mushroom substrate to produce organic fertilizer",
+   "text": "Description or the subject: Spent mushroom substrate (SMS) is a by-product of the mushroom cultivation industry. Mexico produces more than 350 thousand tons of SMS annually. Attempts have been made to use SMS as a soil amendment, among other applications, with some success. However, leaching from the SMS can discard into groundwater and potentially lead to eutrophication in discharge areas. These problems can be overcome by bioconversion of the waste. Objectives: Thus, the present study aimed to apply composting and vermicomposting methods on a pilot scale, to convert SMS into a highly enriched substrate suitable for soil amendment and horticulture. Method: For this purpose, 800 kg (fresh weight) of SMS was processed by each of the above-mentioned bioconversion methods for 120 days. The physicochemical properties of the initial material (SMS) and the compost and vermicompost obtained at ",
+   "outlet": "Emirates Journal of Food and Agriculture",
+   "date": "2022",
+   "url": "https://doi.org/10.9755/ejfa.2022.v34.i3.2828",
+   "countries": [
+    "ES",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Towards a Bioinspired Soft Robotic Gripper for Gentle Manipulation of Mushrooms",
+   "text": "Soft Robotics showed great potential in applications where safety and compliance are key factors for the interaction of the robot with delicate objects and the environment. Mushroom harvesting nowadays is mainly performed by human harvesters and requires both dexterity and a gentle touch to preserve the quality of fresh products. Indeed, improper contact may lead to blemishes on the mushroom surface representing a loss for the market. The inherent mechanical compliance of soft grippers is a major advantage for gripping delicate produce, as the soft robotic structure can passively conform around the object to distribute its contact load, however clear specifications on the maximum forces that can be exerted are crucial for the design. This work presents a soft finger-based pneumatic gripper inspired by human hand capabilities in the manipulation of white buttom mushrooms, with the final a",
+   "outlet": "IEEE International Workshop on Metrology for Agriculture and Forestry (MetroAgriFor)",
+   "date": "2023",
+   "url": "https://doi.org/10.1109/metroagrifor58484.2023.10424253",
+   "countries": [
+    "ES",
+    "IE",
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES",
+    "EU",
+    "global"
+   ],
+   "voices": [
+    "farmer",
+    "researcher"
+   ],
+   "sources": [
+    "S32",
+    "S33",
+    "S63",
+    "S83"
+   ],
+   "tr": {
+    "title": "Mantar Üretiminde Fungal Hastalıklar ve Fungisit Direnci",
+    "statement": "Kültür mantarı (Agaricus bisporus) üretiminde kuru kabarcık, yaş kabarcık, örümcek ağı, yeşil küf ve İspanya'da yayılan 'pelo' hastalığı gibi fungal etmenler ciddi verim ve kalite kayıplarına yol açmaktadır. Aynı fungisitlerin sürekli ve tekrarlayan kullanımı fungal etmenlerde direnç gelişimine neden olmakta ve hastalıklara karşı etkin mücadeleyi zorlaştırmaktadır.",
+    "existing": "Önleyici hijyen/temizlik tedbirleri ve ruhsatlı fungisit uygulamaları.",
+    "shortcoming": "Tekrarlayan fungisit kullanımı dirençli mantar suşlarının ortaya çıkmasına yol açmakta, fungal hastalıklara karşı kesin ve etkin mücadele sağlanamamaktadır.",
+    "doubt": "",
+    "impact": "İspanya La Rioja'da 'pelo' hastalığı mantar üreticilerini felaket düzeyinde etkilemiş; Türkiye Korkuteli ve küresel ölçekteki tesislerde yaygın verim ve kalite kayıpları yaşanmaktadır."
+   },
+   "en": {
+    "title": "Fungal Diseases and Fungicide Resistance in Commercial Mushroom Production",
+    "statement": "Fungal pathogens such as dry bubble, wet bubble, cobweb, green mold, and the 'pelo' disease spreading in Spain cause severe yield and quality losses in cultivated mushroom (Agaricus bisporus) production. Repeated application of the same fungicides has led to the emergence of resistant strains, making effective disease control difficult.",
+    "existing": "Preventive hygiene/cleaning measures and selective fungicide applications.",
+    "shortcoming": "Repeated use of the same fungicides induces fungicide resistance in fungal pathogens, leaving current control methods ineffective.",
+    "doubt": "",
+    "impact": "The 'pelo' disease has had a catastrophic impact on mushroom growers in La Rioja, Spain, while fungal pathogens cause widespread yield and quality losses in Turkey (Korkuteli) and globally."
+   },
+   "strength": "strong",
+   "id": "c17-P1"
+  },
+  {
+   "category": "harvest_mech",
+   "machine": true,
+   "region": [
+    "ES",
+    "EU",
+    "global"
+   ],
+   "voices": [
+    "industry",
+    "researcher"
+   ],
+   "sources": [
+    "S35",
+    "S40",
+    "S90"
+   ],
+   "tr": {
+    "title": "Mantar Hasadında Otomasyon Zorluğu ve Lekelenme Kayıpları",
+    "statement": "Kültür mantarlarının küme halinde spontane büyümesi ve bünyelerinin aşırı hassas olması nedeniyle hasadın otomasyona geçirilmesi son derece zordur. Hasat sırasında yapılan uygunsuz temaslar mantar yüzeyinde morarma ve lekelenmelere yol açarak pazar değerini düşürmektedir.",
+    "existing": "İnsan eliyle yürütülen manuel hasat ve havalı/yumuşak robotik tutucu (soft gripper) geliştirme çalışmaları.",
+    "shortcoming": "Geleneksel sert robotik mekanizmalar mantarın hassas dokusuna zarar vermekte, yumuşak tutucu otomasyon sistemleri ise uygulanabilecek azami kuvvet sınırları ve ticari entegrasyon zorlukları barındırmaktadır.",
+    "doubt": "",
+    "impact": "Hasat esnasındaki hatalı temaslar zedelenmeye ve lekelenmeye yol açarak pazar değerinde kayba neden olmaktadır."
+   },
+   "en": {
+    "title": "Difficulties in Automating Mushroom Harvesting Due to Delicate Tissue and Cluster Growth",
+    "statement": "Automating mushroom picking is extremely challenging because mushrooms grow spontaneously in clusters and have a very delicate physical structure. Improper contact during harvesting causes blemishes and bruising on the surface, resulting in financial losses.",
+    "existing": "Manual hand-harvesting and research on soft pneumatic robotic grippers.",
+    "shortcoming": "Traditional rigid mechanical grippers damage fragile mushroom tissue, while soft robotic systems face design challenges regarding maximum allowable forces and commercial deployment.",
+    "doubt": "",
+    "impact": "Surface blemishes caused by improper mechanical contact result in direct loss of market value."
+   },
+   "strength": "strong",
+   "id": "c17-P2"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "ES",
+    "EU",
+    "global"
+   ],
+   "voices": [
+    "researcher",
+    "farmer"
+   ],
+   "sources": [
+    "S65",
+    "S76"
+   ],
+   "tr": {
+    "title": "Mantar Sinekleri (Phorid ve Sciarid) Ciddi Ürün Kayıplarına Neden Oluyor",
+    "statement": "Phorid sinekleri (özellikle Megaselia halterata) ve Sciarid sinekleri (Lycoriella auripila), mantar yetiştiriciliğinde en ciddi zararlılardandır. İspanya'daki mantar tesislerinde kritik bir sorun oluşturan bu zararlılara karşı mücadele araçları oldukça sınırlıdır.",
+    "existing": "Triflumuron etken maddeli böcek öldürücüler, gölgeleme fileleri ve yapışkan tuzak plakaları.",
+    "shortcoming": "Phorid sineği popülasyonlarını kontrol etmek için mevcut araçlar yetersizdir ve kimyasal ürünlere alternatif biyolojik/mekanik çözümler azdır.",
+    "doubt": "",
+    "impact": "Phorid sineği zararlısı Hindistan, İngiltere ve ABD gibi ülkelerde %10 ile %40 arasında verim kayıplarına yol açmaktadır."
+   },
+   "en": {
+    "title": "Mushroom Phorid and Sciarid Flies Cause Severe Yield Losses",
+    "statement": "Phorid flies (especially Megaselia halterata) and Sciarid flies (Lycoriella auripila) are major arthropod pests affecting mushroom crops. They represent a critical problem on Spanish mushroom farms, while available control tools remain scarce.",
+    "existing": "Insecticide applications such as triflumuron, shading nets, and adhesive trap plates.",
+    "shortcoming": "Tools available for controlling phorid fly populations are limited, and alternatives to chemical pesticides are scarce.",
+    "doubt": "",
+    "impact": "Phorid fly infestations cause yield losses ranging between 10% and 40% in countries like the UK, USA, and India."
+   },
+   "strength": "medium",
+   "id": "c17-P3"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES",
+    "global"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S49",
+    "S67"
+   ],
+   "tr": {
+    "title": "Hasat Sonrası Hızlı Bozulma ve Kısa Raf Ömrü",
+    "statement": "Mantarlar yüksek su içeriği ve yüksek solunum hızı nedeniyle hasattan hemen sonra hızla bozulmakta; büzüşme, ağırlık kaybı, sap uzaması, şapka açılması, kararma ve doku yumuşaması yaşamaktadır. Shiitake mantarı gibi türlerin taze raf ömrü 2 haftayı güçlükle geçmektedir.",
+    "existing": "Hipobarik depolama, soğuk zincir ve engel teknolojileri (barrier technologies).",
+    "shortcoming": "Geliştirilen engel ve koruma teknolojileri gıda endüstrisinde henüz yeterince ticari olarak uygulanmamaktadır.",
+    "doubt": "",
+    "impact": "Shiitake mantarının taze raf ömrü 2 haftayı güçlükle geçmekte, optimum depolama koşulları sağlanmadığında büzüşme, renk kararması ve ağırlık kayıpları oluşmaktadır."
+   },
+   "en": {
+    "title": "Rapid Postharvest Spoilage and Short Shelf Life of Fresh Mushrooms",
+    "statement": "Due to high water content and high respiration rates, mushrooms spoil rapidly after harvest, suffering from shrinkage, weight loss, stem elongation, cap opening, browning, and loss of firmness. Fresh shelf life for species like shiitake barely exceeds 2 weeks.",
+    "existing": "Hypobaric storage, cold chain management, and barrier technologies.",
+    "shortcoming": "Preservation and barrier technologies are currently not widely implemented in the commercial food industry.",
+    "doubt": "",
+    "impact": "Fresh shiitake shelf life barely exceeds 2 weeks, and inadequate storage conditions lead to rapid quality deterioration and weight loss."
+   },
+   "strength": "medium",
+   "id": "c17-P4"
+  }
+ ],
+ "rejected": [
+  {
+   "category": "other",
+   "machine": false,
+   "region": [
+    "TR",
+    "global"
+   ],
+   "voices": [
+    "researcher",
+    "industry"
+   ],
+   "sources": [
+    "S59",
+    "S79",
+    "S89"
+   ],
+   "tr": {
+    "title": "Atık Mantar Kompostunun (AMS) Bertaraf Maliyeti ve Çevre Kirliliği Riski",
+    "statement": "Mantar yetiştiriciliğinde üretilen her 1 kg mantar için 3 ila 5 kg arasında atık mantar kompostu/substratı (AMS/SMS) oluşmaktadır. Yıllık milyonlarca tonu bulan bu atığın depolanması ve uzaklaştırılması işletmelere yüksek maliyet yüklemekte, kontrolsüz sızıntılar ise yeraltı sularına karışarak ötrifikasyona yol açabilmektedir.",
+    "existing": "Kompostlama, vermikompostlama, biyoherbisit/malç uygulamaları ve termokimyasal/organosolv biyorafineri ekstraksiyon denemeleri.",
+    "shortcoming": "Atığın karmaşık lignoselülozik yapısını fraksiyonlarına ayırmak mevcut biyorafineriler için zorlayıcıdır ve atık çoğunlukla değerlendirilemeyerek depolama maliyeti yaratmaktadır.",
+    "doubt": "",
+    "impact": "Her 1 kg mantar üretimi 3-5 kg atık kompost oluşturmakta; Meksika'da yılda 350 bin tondan fazla atık substrat açığa çıkmaktadır."
+   },
+   "en": {
+    "title": "Disposal Costs and Environmental Risks of Spent Mushroom Substrate (SMS)",
+    "statement": "For every 1 kg of mushrooms produced, 3 to 5 kg of spent mushroom substrate (SMS) is generated. Managing millions of tons of SMS annually creates high disposal costs for producers, while unmanaged leaching into groundwater can cause eutrophication.",
+    "existing": "Composting, vermicomposting, mulch applications, and thermochemical or organosolv biorefinery extraction trials.",
+    "shortcoming": "Fractionating the complex lignocellulosic mixture of SMS is challenging for current biorefineries, leaving the waste largely unutilized and costly to dispose of.",
+    "doubt": "",
+    "impact": "Producing 1 kg of mushrooms yields 3-5 kg of spent substrate, generating over 350,000 tons of SMS annually in Mexico alone."
+   },
+   "issues": [
+    {
+     "kind": "unsourced_number",
+     "detail": [
+      "1"
+     ]
+    }
+   ]
+  }
+ ],
+ "not_found": {
+  "tr": "Türkiye'deki kültür mantarı üreticilerinin enerji ve kompost girdi maliyetlerindeki artışlar ile pazar satış fiyatlarındaki dalgalanmalara dair somut veriler kaynak paketinde bulunmamaktadır.",
+  "en": "Concrete data regarding energy and compost input cost increases or market price fluctuations for mushroom growers in Turkey are not available in the source package."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.5-flash",
+ "status": "ok"
+}

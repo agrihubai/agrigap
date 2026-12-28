@@ -1,0 +1,1135 @@
+{
+ "crop": "c20",
+ "tr": "Armut",
+ "en": "Pear",
+ "date": "2026-12-28",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Uzunköprü'de 50 Dekarlık Armut Bahçesinde Hasat",
+   "text": "",
+   "outlet": "Edirne'nin Sesi",
+   "date": "2026-10-23",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRUNwMHNUSGNiaDZCN3h0X2U2YVZaWjlKbWhwQVRuV0VqRjN1d0NUZFlENTlsYXVRRFhRWmUwZVJNWmpmQkNRRXFjeTNOVGUwd2JqcjRPNWJYR21VVVVQZkoyU1AtS1oyTlVGVlkwVGtRb3N4blFGNVN6clRpWUR2OF9pa1BuaHZWWGxxZkF0bDc?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Güneşköy’de yangın: 34 narenciye ve 2 armut ağacı zarar gördü",
+   "text": "",
+   "outlet": "Kıbrıs Postası",
+   "date": "2026-09-01",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMEhSRHRyZzZDbVZySW5VZlR2LS1jN1BjaFRqdV9lWGQtSTZuQ2lncGVzdFhaUU1RVERBeFo1RUpCRmcyTDhBWWZINk05V3FYSDVHc2RXaE9adHYxQkl1WndOSGRnSjVMMXpxU1B5a3lBV2ttWlNGbUhaVXVFMW02QjVhNjZWTzFGcHRGOWdnRk1pNjd2V3RoazNCM3pZWW9NVlFIUjVlS3ZyNXQzZnh4b2g2YjdiWV9WSEE?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Edirne’nin Uzunköprü ilçesine bağlı Altınyazı Köyü’nde Santa Maria çeşidi armutların hasadı gerçekleştirildi. Yaklaşık 50 dekarlık bahçede 3 farklı armut çeşidi yetiştiren üretici Naci Çalık, sezonun ilk hasadını protokol üyeleri ve üreticilerle birlikte gerçekleştirdi",
+   "text": "",
+   "outlet": "Instagram",
+   "date": "2026-08-07",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpZHNiUVNDcjNNOFdxN1dPclF0LTZWbFFoaUx4S3EwalczSFVFdTZfNHh3RHVuUXhOeHRLLVhzd3k1UVBmSjFNaG40Zm9VSGI1d1E?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Muş bağlarında hasat başladı, güz meyveleri tezgahlarda ve il dışında satılıyor",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-09-28",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSjVPSlpGNkpCN3ljcVRPSW5VUmgzTExnN1N4bzg4d1RVVW9ieU1WRnJpc1VLcm8zUnZvMEdpOWFmTmVOS1Y4SXJGaVFSeWdKdnRsYW9CSzI3aE56cEk4d2l3SEg0TXpPY053QkNUMkphSjg1dkl5dlBVNmRTTklhVy1LV0JRQXRYcnBDWG1mR1RHc01QcXlv0gGSAUFVX3lxTFB6ZnhKVG9zU0FITHpyN0d0ZVVpa1EtQUpqZW9ZVlBhdjhPOUNCUktlUTJueFRXaVhFXzhoazYtbXM5b1pNZUt2UEVUQUVSYUxXcGxmWXFnX3dSWVFsbVU4MWwycWd1QlppWk81c01IVlBSc2RsenNpUFFjY2pCSXRpcjI4Q1RfTnN4dHR0djBGWEJ3?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "110 bin ahlat ağacında armut hasadı Bilek köyünde sürüyor",
+   "text": "",
+   "outlet": "Gazete Vatan",
+   "date": "2026-10-09",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdll5aGpaNG43SHJRVnlISHBSYlM1bnk5UkhTZDd3N1l6NDIzVEFScWV3Z3VtSVNsdlQyRVdXUHczdU02OTlCX3ZzWERZQWZHQktxQUhabUlDTTFfNVpQSE5OYjI2TXQ4cjM1VWk0dTk2VVlGQTJmNWFScjV2WWtYSTBzMjZldk5pZjcycVppdmM2RVpFclJRTWtrY2tLTWhEVmc?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa’da alışılmışın dışında turşular üretiliyor! Armut ve kiraz da listede",
+   "text": "",
+   "outlet": "bursa tv",
+   "date": "2026-10-23",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNW1fV2tkNzlOWl8zQ29WdENucE5zd3JEZEVselktb2txMlZIbFVJUWYwaGRCRlpjYlkzU0FnX0UtZ3ZlYy0wc2dUMTcwcmotNm1rOUlnUEk2bEZzQ0kwcExQQU8yLTduemxPYno3OTJCUFFFcEdINWlWa0Z6cmQwWEs3eVBTOFJzaEt3Nzczekk4NFNBWGZrcHRkb0gyaVRVNkE?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Armut üreticisi plansızlıktan şikayetçi: Sofraya dört kat pahalı geliyor",
+   "text": "",
+   "outlet": "Bursa Saati Gazetesi",
+   "date": "2026-08-03",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOai1TdzY3ZXZVQXlMdDdlMk1ZOVM3bHJkb3FyOEI1bEg1aFBqTFNiemtPX0lLN0hfSlEwWU51WWJyb052dkUzM0dLSFNFT2FUa3hZdjdVUWJWQUtLb0Z6Z2ZLeTZ0Q3RsNS1SWmQyT083WGZqQU1ndEZuTVF5WFpYQjM2NGh1YUlxeVVhMXVwQVV3VlRmQzBucW5rcFR4ejdf?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Biga’da bu bahçelerde hasat başladı!",
+   "text": "",
+   "outlet": "Çanakkale Biganın Sesi",
+   "date": "2026-08-15",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ha3U3SnBHaU5lbF9nM25vUTh1TUgtQWxrek16ejlwVVJNbWtqbVhHQjFINTBFVE43ZDJYZUZKbTZvcGtSd2xONDYzajNPbWttSFM2Z3Joc21fMHhxRXh5WU5mRHZ0UGVkMXRXa2ctZw?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kartepe'de hasat bereketi şenliğe taşınıyor: Maşukiye'de 29 Ağustos'ta Samida grubu sahne alacak",
+   "text": "",
+   "outlet": "Çağdaş Kocaeli Gazetesi",
+   "date": "2026-08-21",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdHpkMTZZYUxlbEg3dXNIWFV4ZDBBOHUtY3g3V3A0a0R3S1FkcTVoN3NhRWc3ZkFUUVdwVVB4b3BhSmVwbTVMTV9XZE5EUUtQQk0yOHpBeGlMTkoydWtFa3BJTnNLNS1oa2ZXc3E1RGlqTzRncEt1ZVoyLUw4OWFBaXBUaFNadWdreXpiWGJOMklCZWvSAZgBQVVfeXFMTzdhYnBoWDZFZXE4V2d1YWZvaGpoMEM5U3FvdnZRNGZnUG9UOFdVdWNGbHlkMEZ4dUNfMXF3eHRGamR6LTdMeXBIRXRJbElEVHVVY2ZCdjN6bFJjVXg2b2c5d2cwLXRFTHQtRUZjRmxpek5pSDhvRjdXWHBhYm5tZmhSdnpRaF84X194WC0xS1c5Ymd0cVJ6Q1U?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Uzunköprü'de Santa Maria Armut Hasadı Başladı",
+   "text": "",
+   "outlet": "Edirne Gazetesi",
+   "date": "2026-08-08",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT2t3NnR4WkVDaHVqSU5oakRJZERzQlBLemRRZHFUX2hHanZySzI2TjBYVU82aF9Pdk5BUlVubDZSd1ctMmdROWQwRnh2TG9IOVZ4NGJJYlJQNFBQZlFXenFRWGktUUc1NkVyUVQ0TkYwN3FfVmlHc3FnM1EzMVhYLXRLY3hYNm5GZTl4aGJVZw?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çubuk armudu hasadı başladı: Rekolte beklentisi 200 tona yaklaşıyor",
+   "text": "",
+   "outlet": "Yeni Ankara",
+   "date": "2026-08-09",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaE1lamhmcVF5OXllb2hlR2hhbkdWVFdhdzBQRVc0OENFTi1KSEFQMjIyZFNlTGFEb2JXazhNVnBjMld3c25RTk9MeFlZejQ3bjZkOVIwZ0ZnUFJxckhNTl9zN3J2X08xQWo2UkxOdkJ1VVQ4OGRqNWtnc3hOUno3Si1sQVFTMExtWS02ZURJUEt6TXdlaFJsVzlzU3Aza29XNkhPZUc5aGdpMHpIN1E?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Elma ve armut yerken iki kere düşünün",
+   "text": "",
+   "outlet": "Sözcü Gazetesi",
+   "date": "2026-03-05",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqUUpGRGNmYUpBNVhleFNnSFdTTlJYbmlHdjJjQmxjZUdyakF1aGxmWGVXOWk2T3NIZ3NOQ1JwWGtnMWtXR2pnaDZ3TlV4eFUzOE5BNFNpTjhyUFF4RVBNSjRub0dIMks3OUZOcERSbWN1TGNKZVY3dWFB?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Malatya Akçadağ'da coğrafi işaretli armut hasadı başladı, kilogramı 50-100 TL",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-09-28",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVZRb0tucHJwTVNVSFh0aVM2STFQOWtyNV8zcXBiUWZOa3BBQTBCWUpJYkppMFBwUVdja1lMSjVDYWRPQ19QWHg5eVkxNW1VdVBMaVpPQTQwZlJ2SXZJa3FQMk5fbEFYOXJmZ2k4YVNnNC1tM2FoZlpqeFRUTjdlRXNfaUlJYmtIX1ZXZENaV05WMjBDbWVwc1BmakotbXZzS3fSAZwBQVVfeXFMT0NqYlpmVElJZUJtM2ctVWRFYzRtWWlsbEdZeG00ZEZNUy1JaU9sYlA3Mi1VVHBGb1hJTERqaTdOQnc2eTFRbkk2N1hpZS1Kc0ltcVhvXzIzMmZIX29UcEFPdFhQd0s4SWRsd1RuUU1vRlJzbWR4VlhTVFJfSzJRdy1PZm8zNGpJNld2bm05WkdZdlRrOXB5cEwzZGtx?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Armut.com kapatıldı mı, neden açılmıyor? || Armut.com ne zaman açılacak, açılacak mı, sorun mu var? BTK Armut.com erişim engeli kararı!",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2025-12-09",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSndLZkxQUU93TUZXLTB5bm1JclRGc2FSSEdoTFY1OHV6Qlp6cUFLTXJ3VDRpOWY1OURpc2oyWU95T1hBcE9fbXJNVnF4M3JaZ3lwMDU1elVEYXV1cGNsMlhOcF9xTmdSMFYzck1SYUlwRVAtd3NGNkxyWWtJNkwtemx0NEdkb3hsdUI5cWl2Z3FaaGhxbXBhT3FHZFROdDJ1azBQZU5kdnFmVjNkQk0wM0w1eGJGVWhwV0dhdkhZSUxFSm9BcjJ3NDZGSkh6ZWp0UUZmckJjbkpJc1JnTnozR1lEcGxMdDIwVG9SV3Rnd1BXckVUQUZQeGxCRDBrY2JZY2t6TW0ySQ?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Zonguldak'ta kurduğu armut bahçesinden 80 tonluk hasat bekliyor",
+   "text": "",
+   "outlet": "www.agronews.com.tr",
+   "date": "2025-07-11",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSmhtQ0NuNWFJQlZibG9JcThXdDMxMVB1bHIxQXlpMTdYbGhSMzJtbV9QQXVtdUhjQXowdTlQVW1ocXo1dVF0Yl9kUkZEQlNkNzExTVIwUmRWSWlaMlZwVC1wVEwxeEFXdzMwbGdqTHpCZ3YtUElNc1lhWi1sOUJQTk9la0dxS3V2RXY5YjRGa0tzV1laXzNDdVY5SDE2cWhzX09GWkhQM1c?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Armutta hasat heyecanı!",
+   "text": "",
+   "outlet": "Görünüm Gazetesi",
+   "date": "2026-08-05",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tSDM3anZRU2d0ZzdQa3o1SmNCVDN4T0NBZ3B0ZktYUlU4Zjc4T1dNdnE3VDJVVG1hSDNCZDZpN19YUWhzZVg3bEMxTnoySXY1RFFaaUhUanlMREM0Q0t4cmFjbHhUMWJfd1RiQnZ3dVV4UQ?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hasat başladı, kilosu 120 lira. Dalından direkt sofraya gidecek, 200 ton rekolte bekleniyor",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-08-09",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOE5MS0prakxsVUo2X2txZHl3ODVpYlQ1NEwwNzFwamQwbUhDLVZDcG5JaDRhYUk2aG5IZi1SVlNvWFIxQWxSUUI3YUpTT0NwZkhnOUs2N0hoRUJqcnJsaHpDdjFsTXhFRFRtczk5aVhWeUtob2lNS3JCRWFyRzBQSFZJR2Z0amxuV0FKcnFTUGpPcEVNVzlkYjlBQUZEdmNDR3IxUFlMNFFHY2JXcDREVVFtandGdnJ4NVZjV2g1YUdzWmRLV1ExQ21aeHd2bWctbHZqVEl2SUo?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Edirne'de emekli olduktan sonra kurduğu bahçede 15 yıldır armut yetiştiren 70 yaşındaki Kenan Kırca, gençlerin meyveciliğe ilgisinin azalmasından yakınıyor. Emekliliğinin ardından meyveciliğe yönelen Kırca, 200 armut ağacının bulunduğu bahçesinde Deve",
+   "text": "",
+   "outlet": "Instagram",
+   "date": "2026-09-29",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkVkFhbGpSUVFpdm9KMVpwZEhYWmNnUVlnWTRpbTJRb0ZIdkhBVW9pR0stWnVPVENLSkVpbjlTV2xxSVpPYjdjTmUzN0JWYzRNT3c?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İnova fabrikasında 170 işçi işten çıkarıldı | İşçiler: Patron ‘param var, sendikayı sokmam’ diyor",
+   "text": "",
+   "outlet": "Evrensel",
+   "date": "2026-04-09",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTmlmUmlHVkpGazMzVHJnMGdYWlJ0cUEwNTVwVlNlMnRwdnM0Y0VRMGtaU2huNHVRdUhBTWNRT0JQWElWY2xnUjQ1U3Btb0lCY0hUN3pXNUVzR28xaE5IaUd2ck5pdTRBcGFZeWxXOWJNUjNmQmRXQ3JCeS1rUExXUnRKX2NHZHA4eGJIMDZ1aW5vZ01FWnVlY05MXzdMT1BzTk93UGdpVThieE1RRU1rMUVEQmk0ZU1zal84bUZrOHBPbUpVWVZQd0hB?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ankara Haberleri - Çubuk'ta Ankara armudu hasadı başladı - Yerel Haberler",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-10-08",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMzc4NVZMVFFoN2pHUl9ENmYtZVNWbloyaHphZXJ3eXc3NEtUY0trV1ZtSFlVTnNsT0Jfd3E0cmNHTmFrcVlIeG9lTDVxWUVIN2lwQzF6WkxJNTd3SHNXYXFUdkh0R2VnY2x2alNBS3dNWG05NTM5TlQya1hNSk1VQUthNS00dWhYRDFuYlRpM3ZSbXF5U3M1NUZnZw?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Santa Maria Armudu hasat sevinci",
+   "text": "",
+   "outlet": "Keşan Postası",
+   "date": "2026-08-09",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12SWtWeE52UEtQVjhUSGNNUGNaX1hlYXN0ZkxTdVpMQlZHN3M4NllMX0dEQXB3LW16Rzk2bVFSdkhmaTd2N0xFeUhfTVZoU1I3aE84ejh5NjR4WHcydlF5MVdBX093bEdDeTJLM2s2U1Ywdw?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bin 800 rakımda üretiliyor: Hasat başladı, kilosu 70 TL",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2025-09-18",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOTdZNzdZa05nNzNOYUl5NmJDenFWUWFyTHpGWnZaSDFZeE9Fdm92UU4tNEVmU3RjN3ZnLVJVSmM4TUM5V1hoUkZaRVB5ckl5cW5uRDVISzdVTU5SZ3VFMFdnOEM0SlMya3lSSVBWRjZPWXdsSHFsaEJjSHRjdy1LdTdOck40OXNaRmtIN3htNDZubDZ2bnEyVmtkbkZOcHhjMERuWm1udWtfNEZicEVuT21Pem7SAboBQVVfeXFMTkdlck5CMzVTb0hDRmlQMm5DdnR1ak1MaDU3Wm00RFprQVg4NDRuVFNpa1FIVjgwRlg2cExKWlp3d3Q3ZXBKbFFuM1lnSjJwcGNINzZHU3dMWl93NEcyWkI1NGRBcEE4eTdJMFhsV3ZzRmVDUkpXYXowOHM2ZVNtUmh0RFRRVkNMY3RQdXhGQkdFLVB5Z0toMlhIN3IyRWpKQy15Rmtuc1A3aFhMMGFJUGEyUTZseC1pTUJ3?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa'da Tonlarca armut ve şeftaliyi koparıp yere atıyorlar",
+   "text": "",
+   "outlet": "bursa tv",
+   "date": "2025-06-12",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcm5FUGFmVmtOdjExNWxtSjNEUE1KYUNNcWhXeWpEUnh0ZG43WGl2OW95X0gxc0pKVWw2eUFaeDY3SmRkQjBYeXp4OTZPNnZFUjdLRnJKYlN3b0UxeW5yc29uUEs2aDBJekFuVnRxblZtZC1UM1lfYzhPVi10TmJPeVl5UzlWMUhuTkJRZnFn?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Korkuteli'nin Coğrafi İşaretli Karyağdı Armudu Sofralara Ulaşıyor",
+   "text": "",
+   "outlet": "Başak Gazetesi",
+   "date": "2026-10-30",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYS04RFY4QlAwLWtMaVBhWFk5ZlU2akppbUJXQWtvNHc1cXJ5ZmFLSXZpbXlhc3M4dE9HVlBQUEQyVFNsc0d2aDFyWF80anprSmFhd0ZPZy1OaldOQjdRXzlmNWV0Zi1QcTA1ZUlqOW41T2k1dER1dnhobW9rdmtqaTU0MWwyZ21Ba2JmcVptV1J6VlNGMldpb1p4WFVNZm5TX2daY21n0gGrAUFVX3lxTE1sZFdHQzZvWDAxSVotVEFwaG1iR0YzRGlhcXNha1Mta2VVLXFrVXJqS0JiOE1tYjE3aUhTdF9iNldkVDRDTzllQ1hZTjViUll3VHd4dG1NOVJic01FY1hKci1HSW00a09yRlNLYnQ0b3ZFZXZXQUVEN2dNRmU0aTMyV1ZRQ3RUSHNub2oxTGlaSDJ3LXdTOGpROWdJWGYyaU9TQkRSSDdGUWFUSQ?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Malatya'da tescilli armut hasadı başladı: Kilosu 70 TL'den alıcı buluyor",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2025-09-18",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWWVnelRLbGQ1NThRZFFQVTQ3dFZGODJ1YW04VlVjSlRjX2JURktwUGxmaVJ1aXpQZmFnRHROSXJ3dXpDQ2lrMXg1M0ZmTGx4OFJWZ3VvNm5Fanc4R3FvUE9sT3VqV3lnYW5oa2dvSTlxWVIzREJzTW1kM00wLUYySUE2OHkxeU1RSk01UXg4dmRRYXdwTzJUNHI1Z1BHaXI4TUV4b2IwaHJPNFNnbUVVX1JDSEpRUQ?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa Gürsu'da Çiftçiler Armut ve Şeftali İçin Dolu Filesi Tercih Ediyor",
+   "text": "",
+   "outlet": "Mersin Haber",
+   "date": "2026-07-03",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkw4QjJKUVVpSWcxUFJXaWxyMUFpdmFmbUVjWlJzTnVwSmhQTnF6cHJNb2pZQ1pjMXNkaWMxa0hrOU1qdU8tSnV3SEpsQUhQX0ZnRTZtM01pR2FaTGJnRFM3WDA2Yi1pcmZWQ0d2djY3MVNSYW8tY0JTdlMyZ1VmcUxZV21oREZDdmVGNF9jOWpZN3NPS0ZkNExURHZMX2V4SlHSAVdBVV95cUxPbWRqR2ZkaTZWZ0Fxak9uM3FrT3lCZmN0UFlZUDR6c3NJakFHMGxSeFNTblV5cHhNN0xEU0hScXp3Um5vMUUzMmotRWZjbFFpUko1cDRpMFE?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Edirne'de Emekli Üreticinin 15 Yıllık Armut Mesaisi",
+   "text": "",
+   "outlet": "Edirne'nin Sesi",
+   "date": "2026-09-29",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMktrQkJZanBlSlpBQWRUQmsxSUx5eWhLV1hJRVZXOFZMSGZkaHVONzlVVmxZWllTa1h1QnItMXV3eldSdUNleGpXa2JYSW9iMVlXM0JzdWNScDNTajJCSFdlYzNOWHhXNXBWa0UtSkRsZWlrM3pCWG9zRUFTanNaN0tkSUVBbHNQbTBiUzdUS1RfcS11Q2c?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sungurlu'da hasat başladı: Her ağaçtan 25 kilogram ürün alınıyor...",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2024-10-22",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWUNSeUNKQUpBeENFU1ZENHFwaHZVZ0ZkY3BSYjhJLThZeFBBLVJrWmhuRFJZenZSbURPWTNJd2hyYklDcGJuNzlsTU15NnNFM0Nra2lleFVTZjNnTlluQkJmRndpd0xwU3A1V3JxNTJ6d2VDQllmTU0weUczSVNOOVFFUUJYVnR0aTduYWdrMFBSS2RnV3lNTWNGLUVHYk52VXYwdmVVLXdjUQ?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Malatya'nın Tescilli Bal Armudunda Hasat Başladı",
+   "text": "",
+   "outlet": "Malatya Haber",
+   "date": "2026-09-28",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uZU00TU4tc0Vicldad3hIenJHWFZJVWhUSE1UNUk0Um02c3B2U3ZhNjVwNWhfSFBmZWx6RGp2S29VUXZBaWp3T3J3SFNITThTSXBHM0VlVUdpM0w3dEJkbUpCcE1UX2M?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Muş'ta 110 bin ahlat ağacında hasat sürüyor",
+   "text": "",
+   "outlet": "Ege Alternatif",
+   "date": "2026-10-09",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTHl6dk91SVpBWnBNbVZqTXRmSkdwWFZ3cXo3TUdVbjVSUGw2Q05BVU95V3hVSk55Qm55TWJrQzZwZzVIdjRjX0FtNWZVcVNFY1loY2JlZDRxTHJXenloOW9BNEkzTjB1VGtNbXhiQk5TT3I1Zzk4SHlvTnNOQjktV3pRS2xCOHFiNDE2dHZQTQ?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Empieza la cosecha de la pera conference en Lleida con pérdidas de hasta el 80% por el calor",
+   "text": "",
+   "outlet": "La Vanguardia",
+   "date": "2026-08-10",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRHNhd3Nma1JZa2RyV2RjaFVaaV9jc2xQQ3V0SE1ZQ29kM0dDT2NBTW1POXhWbHliaWt4OWc3RzZJU0I3cjk3bVBnNW5HWXJGQ2kxYWdNZFR2bkJUSk1oZmR3eFhIUjRwbk01MGpwNG9aTnhkWU84WGx4M2pGSGhqUXFJRHViRmJuYWhaN0FNWkgzeXl5U3d5dDZEaEI4N2M1YzFjLW9nSTJma3pyVVZxSlpRbnNSUHlpd25uZ3N30gHDAUFVX3lxTE9GeVlmUkRhc0p3WXVOLVRHNi10ZEpsTi04aTAxdi1SX1A4SkltMWx0VW4yRTkzZUZMZmNqTXpmelhyQWtzNkoxbElFUVVXT0g1TklTLW91R2dUOUZPM3BLWkVER25Cbl9zX1g5N01PME1sMnJrZ3QyNFkwdlhiWkNhMkpWYW5BRXdlUUo2N0IxTzF1ai1EM2huVkRCSVhPSkVpcUxyVVdJVE5GTkM5NWRLbzRuY3F6aDNrbU4yRHU4TkIxSQ?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cosecha de pera en la UE sube ligeramente hasta 1,88 millones de toneladas",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-11-17",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQclNTdlpNaHlSSE8xZmI5eEhiWGJQSDgwWFI3TkhxSUtvLUNqdmtESVBnVXQxbjVaVHE2eV9wRjN3Q1JJTzN1N3NkRFp6cl84Ynk3N2E0S213dWJPYkwxcF9namhUVWxRYUhWV21sVGdENlN3d1BQVXZtRzJEQXpmSUhnWm5uWjFtX1BpMmRVMnBEWEE3OEVLbkh4WGF3M2V6aGlCVlJnR0QtTWxCdVZ5czZBOWFKN2VTdVZtVkVWQ3ZUb21f?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La pera encara el final de cosecha con más azúcar y una producción contenida",
+   "text": "",
+   "outlet": "NueveCuatroUno",
+   "date": "2026-09-09",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc0VlUktuY3Zmamh2WUdIZThTV005QjZrSGg5bUFrcW1nNTJxVk8wWXJUY0dpUjRLZFF5YnU1TmF2bmJJY09ldlRoUzBYRkJ3ZGlpSE9uX0kyQk9VUlFXd3UxN3d6X3JSbjZfeVhYVDR4SlAzLWJUR3RZcGVPREFIVEFrS3FVcWw1OTFDdEZ1QWYwcjdydzlVMXA4Z3I?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El inicio de cosecha de pera conference en Ponent va marcada por un calor que provoca pérdidas",
+   "text": "",
+   "outlet": "Segre.com",
+   "date": "2026-08-10",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeFZJRXBheENETWN1Vmg0RU1yNzQ0dDEwQzdSRWN1YWN2WDZtb2V3RjBXNUJzUGJvNHkxU3VrNkt6WG9OUjZhOFBCQ1FzdTlzNzAtdnRUSmNQb25GT1dBMWF0Sk9obmZ3cmJfa3RRd2VCQXIzQVM2dUV5SERTX3pIbjlsZFZiZFZab292WUJ2bzVJSVhDQnpTQzMwd3N6QmdQV181aVgzYVhNanFUMzl4R3A1dmtKRVFYdWZsMWFtV2t5ZzRHZEdfYWxFU0RLNUxa?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cosecha de pera conferencia del Bierzo podría reducirse un 30% por el «vaivén climatológico»",
+   "text": "",
+   "outlet": "Elbierzonoticias",
+   "date": "2026-08-06",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV21LYWRlSG45a2stT1oyaVMxUnA3dWtvNnhYbWx0em5vTjhZY01lLVdkY2NFelFLT0JxYmdabzFPQ1J5Zl9LZnBwRHJsaDJSVGlERTBRNGVYNDZmbmxMWmx1bFh1Mzc5MVlXRTRJTkRMU2NIa3JyVTBkdDBpTUtxWmlqTDVENWVUaVlLUTdLdGNuQThyRTJXdldPRENIUWRJM2Z6SFp2RHlwc1lKTnFFT24xaWpVSzE3LUFheTJHNk8yQknSAcgBQVVfeXFMTjJJMjd1X1VIbHByMGZHVnROc2Z6NXVwZjFKYy1JVWFFeHFlZXdTR2V6Wk83MFVOSjltcjdoRjFnbThTSW1vWF9aWVdzZVhtNFhvTHhXck9ISVVEMXo0Wmh3b2paOFFPNUdRMWZGWlk2OFpwQUJSQXN4QmNRc3lCOEZXczBNWFlCRUJ4NDRSSlpXNDBBOWtVdm5zSmF4UTFtYVY0SjlHLWJPZ0hoN3EwS3RUaTFkWjcydUNSNmJEejFlYUNUamlwR18?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El campo berciano necesita más de 1.500 temporeros para la fruta",
+   "text": "",
+   "outlet": "Diario de León",
+   "date": "2026-07-28",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNalB5TWRtTUFhMG1XRXpXWlN5UXNHWjdkSFpKVGJ3Y1VMWE45aU41NVpKTzJxd3MtOFhPMVlUX2JBRTRKM3J5bnJiMXFQQzBMaE9FbWdDWExqWVNCaDVJSHlIdnAwbTlHdGlVbENvZmo0YVh2S1c3SVR1ZnhGUjY3VUNtcVFKeE1KeDVjQ3A4QTh3Q3NUNFdQTXFCNWNIZlo1djAw0gGoAUFVX3lxTE5kSGo2TmtPQno5N1JWS0pWbVp1X3puMnlaSlVzc2FicDFrbGsyWERtRHpjaDl4Q2Exel9kclVtVnlOUmJ1N2V5N1Q3dENIMG12NUE5eU1wQnZlLXJ3ZV9lcWZycFdjdjhBMmRPV3pqOVZsRjJLSmFXT0lmRGhQM2FUNWJ3RGVPcU5FRmM4WkJRU1FOSHVUVnVubXBrU2pFLWU0ZWcyN3RPZA?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La pera conferencia del Bierzo prevé una cosecha un 30% inferior por el vaivén climatológico",
+   "text": "",
+   "outlet": "El Bierzo Digital",
+   "date": "2026-08-06",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWkY4WXRmRnhSV1o4YWxVZ0stR3lSVXhtalpPNDdnZW5oOHJMc183YWcwbEE0WkQzYUpmR3FlTkxDX0pxa2dtdFYtMzZETDlvaW9ubVcwNDBGRTNPbXRlUGlKR1k5aWl0OTFCY1NEa0xpY3BBeFNpOEVSZW5GcDhCY3VwS3dnbFQzLUViYUxwaU15OEU1ZTJ5S3lHdnNwZw?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La producción de pera bajará un 6 % en España en 2026",
+   "text": "",
+   "outlet": "Agrodigital",
+   "date": "2026-07-01",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSnQxbUIxT3lpVHBTWHNMdkxMYlVPVDRHT2trMTB4OVp2RjNBZTZzaVRVdXAxUzFpVWZTNjlEVzlkSzlDNUN6THR0bUE0Y2wyRDRPZjk3aEdZaG5RWVowU2lyY2FNUkZ3N1dzSERNMHdJWTRpRGNvQU1pVzNvcVVUdVE4LV9uZw?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El campo berciano busca mano de obra para la recogida de frutas",
+   "text": "",
+   "outlet": "Onda Bierzo",
+   "date": "2026-07-27",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcXlGSUxZc0hvbTQ2dFM0S3RUVXk5bzc0eUpuQkU1eTlGTlFpWFZPUTdlZGkxaFJaNGQ3Qjhqd005N1FGZDZzeUxjaDFOd1FSU0VuSDU0OFpIUnpYVVVRRDdqd0Jvd1lyNXhkSHpaYU5SWnF1cW5US2Z0V2U4bVFkUy1wOXlXQ0tjS20xN09hQUg?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El campo berciano busca más de 1.500 trabajadores para la campaña de la fruta",
+   "text": "",
+   "outlet": "Info Bierzo",
+   "date": "2026-07-27",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQamJRNGJLcWNQblAwNkRnMEQyejkxc1VETHdyUUFlMmxKMElYZnFQbHBydE14X2s3dTUyZFJDQUZFZHRnajc3anhVT1NJbVBtTC01NXp5SWRnalVEZ2lESDJ3SEdDSlZrYVV1VXRwNXMzcGhLQkN6YmNCWU1jNFNMcXBfQkFsaXpPZXk5NWVrMU5nUWFaRTRzWFlWb2Z5TmM2NmU5MXduUWVJNGpEZlRLanJMNNIBuAFBVV95cUxNRHU1QVZRWlc0dFRGZllEZ3c3dVpCMXhhWlBuNHhNTXhyZnlZSWduUFc5cTVUZWFvMloxQkFpR24zVS1MQ0ljVDZtZ1VBQ3BiQVF5S256ODRreTZPcnEtMHUwMnByeC1mUXdUSVEwT1pBMnR0TllJdDZVa0xXNkZwWWlCVDQzaWVnRndPN3ByU3FXWGxrT2JkT0otalVWQktRQU44SWlDSldMYWQ2QTNPRGt0VWF0eC1t?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cosecha de pera en España se desploma y el sector alerta pérdidas históricas",
+   "text": "",
+   "outlet": "Lmneuquen.com",
+   "date": "2026-05-22",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSGtCbFV0eTBScU5jZld0QnVDdnhrVkRnX1NXMlc0YmNrS2ZHLUV2S01IVVE5akRnRmdnQl9nUVRieHRLXzh0TkhRTkhFTkFTZURZbk84UEt1azF5cFFSdEJ1aExqZG52ZjJfVzVrcHIxQ09kb2c1bnhiQWdoOUJuN1l4bzFCZWE4aFhsU3JrZFJ1V0MzYjFwc1ZUVjF6NnVpaF9MdWxYcXE3ZGpoNUtGUm13NWNERXJNSDVFNWkzb9IBxAFBVV95cUxQT0liWUlBZ3BibmIzVnRXVGptYVRITzQzTGhvQ2JTSjJQUjItTHJCVy05NE9hcUdXTzR0Q296RzVReFRnNUdLRGVENGlncDBGSDJsSGJidHprYUlaZ2JkWlFjVzlnWXF0UHd2ei1xajN4Y2RfS1RJbDBSUHBoM3EwOXVTMGpCVGMxR0FEaW9Od1NhenlOcDliNW9nRjVPZFdEOERDVVpWVEZsVDVZSEhTVGNuS2o5Q1U4a0FYWDJJd0sydG9t?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La previsión de la cosecha de pera Rocha de Portugal sube un 13%",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-08-18",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb21tX1lUelJQcmRlM191blE0RVRQRkZpWUFhTmRMbEtFLXY3bEx2U3U2R01mdC1tUmhhNF94NElwOTFIZUR1elBxNGx3bjc5SWpjb2N2NWVWeE5kM0VHYlVhWUF3ajBrOTdoVjU3ZXU0M2E5Z0VUZ0VLVHhCeW1hRHBNMlM0WDlWODFiUTVaeG5IUEhEYUdxZVNLNHF5d3luc3FCbzVxdUZzNFBUeFFnLUFR?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Perspectivas moderadamente optimistas para la cosecha de pera en Cataluña",
+   "text": "",
+   "outlet": "Valencia Fruits",
+   "date": "2025-06-26",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcFN4djNOdGV4OWtpNnNLbV9Pc3V6ZzlwYldSUGtUc3ltTEl6VV9WbVQzWjF5bXlFWjZPOXNBTUVEaW96cHJNV05qVUFxemhPNnMxcTZWbHRDeF9QcmJDaENDaE5RbjVDTFFJa0FiSV8zZzY5R212b3IwYmJ4YWs1VWtYbHpUVjNtNEZPMkIyN09hajBwSks2V0ZJUkppSDgwenRJ?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El granizo golpea a los cultivos de peras en Jumilla",
+   "text": "",
+   "outlet": "Onda Regional de Murcia | ORM",
+   "date": "2026-06-16",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc2c1UGNKZm9wemxKcVNCbHo1R1Y3c21yY1V1cHpJdGFjV1RTSzF0dS1VVXNTcF9FSmpMeE1icjBEV1pHdlkzNDRnOGlXSzBjYjkzZW9JR2N1NmMwcU02SVpTclo2c2s0dUk4aXJBR0wxS1ZydFdoQXg4R1h5cDRfOVhCdV9aeWxqMmVkM3R3?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El granizo destruye parte de la cosecha de pera de la DOP Rincón de Soto",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-08-13",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVWlYaDAtLWF0a01mZl8wRVJfdWRqTXE4dF9zNUhYQlk2VWpuWXZuZVlpMmMzOFJyaVJza0lWVVV0VmQ4OVVUSEJwTHRKVnZVQmpXWjRWMWdmM09jOGhQbDB3S3E4Snc5UE5JM3ZzQXhzVS1wcFl1cjlFVFZ2LXpZbFBYWTJQTE1qNFpDSVN0T2t5TVdvSU1kRlp5cTVyTFNFWDZOZ01qQWVVeFdsWVFFcUNycF8tTDdKMHZUc1J3?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Malatya’da Meyve Fidanı Yetiştiriciliğinin Durumu, Sorunları ve Çözüm Önerileri",
+   "text": "Malatya’da 2015 yılında yürütülen bu çalışmada, ilde fidan üretimi yapmakta olan 16 farklı üreticiile yüzyüze görüşülerek ve bu üreticilere ait fidan üretim alanları incelenerek elde edilen veriler çerçevesinde,Malatya ili fidancılık durumunun belirlenmesi amaçlanmıştır. Elde edilen verilere göre, ildekifidan üretim işletmelerinin küçük ölçekli ve yaklaşık %90’ının 50 da ve daha küçük üretim alanına sahipoldukları belirlenmiştir. Üretim durumları incelendiğinde; üretimin 1/3’ünü kayısı fidanı oluştururken,bunu elma, kiraz, armut ve badem fidanı izlemektedir. Üretilen fidanların %66.81’i Malatya’da, geri kalanıçevre illerde pazarlanmaktadır. Sertifikalı meyve fidanı fiyatı ortalama olarak 4.87 TL olarak bulunurken,en yüksek fiyat 6.5 TL ile kiraz fidanında tespit edilmiştir. Fidan üreticileri, üretimle ilgili süreçte önemlibir sorun olmadığını belirtirken, üretici birliklerinin olmayışı, ",
+   "outlet": "Iğdır Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+   "date": "2018",
+   "url": "https://doi.org/10.21597/jist.427854",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bursa ilinde üretilen yaş meyvelerin uluslararası pazarlamasında üretici örgütlerinin rolü",
+   "text": "Bursa ili Türkiye'nin hem tarımsal üretim hem de sanayi üretimi açısından önemli illerinden biridir. Bursa ili genel tarımsal üretiminin yanı sıra meyve üretiminde de önemli bir potansiyele sahiptir. Günümüzde üreticiler üretim sürecinde ve hastalık, zararlı mücadelesi konusunda büyük başarı sağlayabilmektedir. Ancak ürettikleri ürünü pazarlama konusunda yeterli teknik bilgi ve birikime sahip değillerdir. Oysaki üreticinin kendi ürününü pazarlayabilmesi onu doğru teknikler kullanılarak üretebilmesi kadar önemlidir. Ancak özellikle pazarlama konusu günümüzde halen üreticiler tarafından profesyonelce yapılamamaktadır. Araştırma süresince Bursa'da üretilen yaş meyvelerin üretim miktarları değerlendirilmiş ve ortaya üretim çoğunluğuna sahip yedi önemli tür çıkmıştır. Bunlar sırasıyla armut, şeftali, elma, üzüm, kiraz, çilek ve incirdir. Bursa ilindeki toplam meyve üretiminin %80,1'lik kısmın",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2015",
+   "url": "https://openalex.org/W3146090047",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "ELAZIĞ İLİNİN TARIMSAL ÜRETİM POTANSİYELİ VE SORUNLARI",
+   "text": "Elazığ İli, Doğu Anadolu Bölgesinin güneybatısında, YukarıFırat Bölümü olarak adlandırılan alan içerisinde yeralmaktadır. Toplam 286 bin ha tarım alanının %55.4’ü tarımsalüretimde kullanılmaktadır. Kullanılan 158 bin haalanın %66’sında sulu, geri kalanında kuru tarım yapılmaktadır. Toplam tarım alanının %12.1’i I. sınıf, %20.3’ü II.sınıf arazi vasfındadır. Tarım alanı içerisinde tarla bitkileriyetiştiriciliği %81.5, bahçe bitkileri %18.5 paya sahiptir. Buğday ve arpa, yoğun yetiştiricilik yapılan tarla bitkileridir. Tarla bitkileri ekim alanı bakımından buğday %41.4,arpa %39.1 paya sahiptir. Yılda yaklaşık 114 bin ton buğday,115 bin ton arpa üretimi yapılmaktadır. Şeker pancarı,mısır ve mürdümük, yetiştiriciliği yapılan diğer tarla bitkileridir. İlin en önemli tarımsal ürünlerinden biri de kayısıdır.29.3 bin ha’lık bahçe bitkileri ekim alanının %28.3’ündeyapılan yetiştiricilikte yıllık 3",
+   "outlet": "Ziraat Mühendisliği",
+   "date": "2016",
+   "url": "https://openalex.org/W2940418144",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bodur armut bahçesinde konvansiyonel bahçe pülverizatörünün ilaç uygulama etkinliğinin iyileştirilmesi",
+   "text": "Bu çalışmada, aksiyal fanlı yardımcı hava akımlı pülverizatörle bodur armut bahçesi ilaçlamasında konvansiyonel konik hüzmeli (Albuz ATR) ve düşük sürüklenmeli konik hüzmeli (Albuz TVI) memelerin ilaç uygulama etkinliklerinin karşılaştırılması amaçlanmıştır. Denemeler, üç farklı hava hızında (13, 18 ve 22 m/s) ve üç farklı ilerleme hızında (4.5, 7.4 ve 10.3 km/h) gerçekleştirilmiştir. Pülverizatörün farklı çalışma parametrelerindeki ilaç uygulama etkinlikleri; yapraklar üzerindeki ilaç kalıntı miktarı, ağaç tacı içerisinde kalıntı dağılım düzgünlüğü, yaprak yüzeylerindeki ilaç kaplama oranları ve ilaç kayıpları açısından değerlendirilmiştir. Yapraklar üzerinde toplanan ilaç kalıntılarının ve ilaç kayıplarının belirlenmesi için filtre kağıtları, yapraklar üzerinde kaplama oranlarının belirlenmesi için suya duyarlı kartlar kullanılmıştır. Denemelerde, gerçek ilaç yerine suda çözülebilir bi",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7241773767",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bazı dış mekan süs bitkilerinde sorun olan önemli zararlıların mücadelesine yönelik araştırmalar",
+   "text": "Süs bitkilerinin üretim ve tüketiminin artmasıyla beraber, bu ürünlerde ortaya çıkan problemlerde artmaktadır. Süs bitkileri üretiminde görülen sorunlar içerisinde bitki koruma problemleri ve bitki besin eksiklikleri oldukça önemlidir. Bitki koruma problemleri içerisinde böcek-akar kaynaklı sorunlar ön plana çıkmaktadır. Bu sorunlara karşı günümüzde genellikle süs bitkilerinde ruhsatlı olmayan ancak diğer tarımsal ürünlerde ruhsatlı olan kimyasallar tercih edilmektedir. Bu çalışmada dış mekan süs bitkilerinde görülen böcek-akar problemlerine karşı kimyasal mücadeleye de alternatif olabilecek ve aynı zamanda bitki besin eksikliğini giderebilecek bir çözüm ortaya konulması amaçlanmıştır. Süs bitkilerinde görülen önemli zararlılar içerisinden gül (Rosae spp.)'de yaprakbiti (Macrosiphum rosae), kırmızı örümcek (Tetranychus spp.) ve armut kaplanı (Stephanitis pyri), küpe çiçeği (Fuchsia spp.)",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7240640315",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "‘Deveci’ Armut Çeşidinde Hasat Öncesi 1- Methylcyclopropene (Harvista) Uygulamalarının Meyve Dökümü Ve Olgunlaşmaya Etkileri",
+   "text": "Bu çalışmada ‘Deveci’ armut çeşidinde hasat öncesi 1- Methylcyclopropene (Harvista) uygulamalarının hasat önü meyve dökümüne ve olgunlaşma sürecinde kalite özelliklerinde meydana getirdiği değişime olan etkileri incelenmiştir. Bu amaçla; Çanakkale Biga bölgesinde bulunan özel üretici bahçesinde ‘Deveci’ çeşidi armut ağaçlarında hasattan 7 gün önce sırasıyla 50, 100, 150 ve 200 g ai/ha dozlarında 1- Methylcyclopropene (Harvista) uygulamalarıyla 53,5 ppm dozunda Naftalen asetik asit (Fruitone) uygulamaların gerçekleştirilmiştir. Uygulamalar sonrasında meyve dökümü ve kalite özelliklerindeki değişimler sırasıyla 7., 14., 28. ve 42. günlerde incelenmiştir. Söz konusu özellikler; meyve eti sertliği, suda çözünür kuru madde oranı, titre edilebilir toplam asitlik miktarı, zemin rengi değişimi, nişasta dağılımı, toplam fenolik bileşik içeriği ve etilen üretim miktarı olmuştur. Elde edilen sonuçl",
+   "outlet": "Meyve Bilimi",
+   "date": "2016",
+   "url": "https://openalex.org/W2582613347",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tescilli Bazı SÖ Ayva Anaçlarının, Williams, Beurre Hardy ve Passe Crassane Armut Çeşitlerinde Genç Ağaçların Vejetatif ve Generatif Gelişimleri Üzerine Etkileri",
+   "text": "Bu çalışma, bazı tescilli SÖ (Prof. Dr. Sabahattin Özbek) serisi ayva klon anaçları (Cydonia oblonga Mill.) ve armut çeşitleri (Pyrus communis L.) ile Ankara koşullarında 2018-2021 yılları arasında yürütülmüştür. Gözlem ve ölçümler Williams, Beurre Hardy ve Passe Crassane armut çeşitlerinin SÖ39200, SÖ1882, SÖ1669 ve Quince A (East Malling A) (kontrol) ayva anaçları üzerine aşılı genç ağaçlarında yapılmıştır. Tüm çeşit/anaç kombinasyonlarında kış budamasından önce ağaç boyu, taç yüksekliği, çapı ve hacmi, sürgün sayısı, uzunluğu, boğum sayısı, boğum arası uzunluğu, gövde kesit alanı, kısa meyve dalı sayısı, birim gövde kesit alanına düşen meyve dalı sayısı ve yaşayan ağaç oranları belirlenmiştir. Vejetatif ve generatif gelişme özellikleri dikimden sonra 4. ve 5. yıllarda, yaşayan ağaç oranları 7. yılda incelenmiştir. Çalışmanın sonucunda Beurre Hardy armut çeşidinin tüm ayva anaçları ile",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7240974593",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "DIGITAL LABOR AND PLATFORM CAPITALISM",
+   "text": "Bilgi ve iletişim teknolojilerinin hızla geliştiği günümüz dünyasında kültürel ve ekonomik ilişkiler de gelişime ve değişime uğramıştır. Dijital ilerleme bireylerin kültürel alışkanlıklarını değiştirmekle kalmamış çeşitli ekonomik iş kollarının oluşmasına da yol açmıştır. Günümüzde bireyler zamanlarının büyük bölümünü dijital medya platformlarında harcamaktadır. Bunu yaparken de yalnızca tüketici değil aynı zamanda üretici konumundadırlar. Bu uygulamalar zaman içinde üretüketiciler için ekonomik kazanç seçeneği olarak da kullanılmaya başlamıştır. Dolayısıyla üretim ve tüketim biçim değiştirmiştir. Çeşitli aracı platformlar ile bireyler farklı meslek kollarında topluma ulaşmaktadır. Bu gelişim geleneksel iş modellerinin yanında çeşitli dijital iş modellerini oluşturmuştur. Dolayısıyla emek biçimleri değişime uğramıştır. Bu çalışma çeşitli meslek gruplarına ait bireylerin aracı platformlar",
+   "outlet": "Avrasya Sosyal ve Ekonomi Araştırmaları Dergisi",
+   "date": "2023",
+   "url": "https://openalex.org/W4391423922",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Armudun Kurutma Kinetiği ve Renk Parametrelerine İlişkin Kurutma Yöntemlerinin Değerlendirilmesi",
+   "text": "Armut dilimlerinin kurutulması üzerine bir çalışma yapılmıştır. Çalışmada, armut dilimleri farklı çözeltiler (sitrik asit ve sodyum disülfit) ile ön işleme tabi tutularak kabin ve infrared kurutucularda kurutulmuşlardır. Kabin kurutucu için 40, 50, 60 ve 70°C kurutma sıcaklıkları kullanılırken, infrared kurutucu için ise 38, 50, 62, 74 ve 88 W güç seviyeleri kullanılmıştır. Sıcaklığın ve güç seviyesinin artmasıyla armut dilimlerinin kurutma hızının arttığı, kuruma süresinin ise azaldığı belirlenmiştir. Ayrıca ön işlemlere tabi tutularak kurutulan armut dilimlerinin kuruma sürelerinin Kontrol kodlu örneklerle kıyaslandığında daha kısa olduğu gözlenmiştir. Kurutma işlemi sonunda armut dilimleri aynı nem içeriğine ulaştığında en düşük kuruma süresi ve en yüksek kuruma hızının SA kodlu örneklerde olduğu görülmüştür. Elde edilen verilerden yola çıkılarak kurutma eğrileri çizilmiş ve her iki k",
+   "outlet": "Yildiz Technical University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7240014181",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kırklareli, Edirne, Tekirdağ ve Çanakkale İllerinde Üreticilerin İyi Tarım Uygulamalarına Yaklaşımı",
+   "text": "Bu çalışma Kırklareli, Edirne, Tekirdağ ve Çanakkale illerinde iyi tarım uygulaması yapan ve yapmayan tarım işletmelerini kapsamaktadır. Edirne'de 16 elma ve armut, Tekirdağ'da 23 elma ve üzüm, Kırklareli’nde 4 elma ve üzüm, Çanakkale'de 31 şeftali ve 24 kiraz üreticisiyle anket çalışması yapılmıştır. Çalışmada aynı sayıda iyi tarım uygulaması yapmayan üretici ile anket çalışması yapılmıştır. Üreticilerin iyi tarım uygulama ve uygulamama nedenleri, iyi tarımın ekonomik getirisi ve pazar durumu konusundaki düşünceleri, iyi tarımın gerekliliğine yönelik düşünceleri irdelenmiştir. Hem Çanakkale ilindeki hem de Trakya illerindeki üreticilerin ifadelerine göre, iyi tarımın yaygınlaşması için destekleme miktarının artırılması yönündeki öneri ilk sırayı, eğitim yayım çalışmalarının artırılması yönündeki öneri ise ikinci sırayı almaktadır. Bu önerileri daha sonra çiftçi gelirinin yüksek olması v",
+   "outlet": "Tarım Ekonomisi Araştırmaları Dergisi",
+   "date": "2015",
+   "url": "https://openalex.org/W2205973451",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Psyllidae (Hemiptera) Familyasının Ekonomik Önemi ve Mücadelesi",
+   "text": "Dünyada ve ülkemizde psyllidae familyasına ait türler giderek yaygınlaşmaktadır. Bu bağlamda psyllidae familyasına ait türlerin ekonomik önemi ve mücadelesi de daha önemli bir konu haline gelmektedir. Psyllidler: tarımsal anlamda, narenciye, zeytin, armut, patates ve domates gibi sebze ve meyvelere zarar vermektedirler. Bu zararlar neticesinde ürün kayıpları ve ekonomik zararlar meydana gelmektedir. Psyllidlerin oluşturduğu bu zararları azaltmak ve önlemek için çeşitli yöntemler kullanılmaktadır. Fiziksel, kimyasal, mekanik, biyolojik mücadele ve entegre zararlı yönetimi (Integrated Pest Management) bu yöntemlerden bazılarıdır. Entegre zararlı yönetimi zararlılarla mücadelede, tüm mücadele yöntemlerinin bir arada kullanılarak yapıldığı mücadele şeklidir ve bu mücadele yönteminin doğru bir şekilde uygulanması ile bu familya türlerinin zararlarının önemli derecede azalacağı düşünülmektedir",
+   "outlet": "International Journal of Innovative Engineering Applications",
+   "date": "2018",
+   "url": "https://openalex.org/W2922851686",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Armutta melezleme yoluyla ateş yanıklığına (Erwinia amylovora) dayanıklılık konusunda elde edilen F₁ melez populasyonunun fenolojik ve meyve özelliklerinin belirlenmesi",
+   "text": "Türkiye, önemli bir armut üreticisi olup, sahip olduğu iklimsel avantajı erkenci, orta ve geçci armut üretimine yansıtarak dünyada potansiyel üretici konumunda bulunan ilk 5 ülke arasına adını yazdırmıştır. Henüz istenilen düzeyde olmayan ihracat rakamını ise kaliteli meyve üretimiyle yakalaması mümkündür. Gümrüklerde, kalıntı testlerine takılarak geri gönderilen armutların analizi yapıldığında, kalıntıya sebep olan kimyasalların büyük kısmını armudun en yıkıcı hastalığı olan ateş yanıklığına karşı kullanılan kimyasalların oluşturduğu görülmektedir. Ateş yanıklığına karşı henüz kesin bir çözümün bulunamamış olması, kullanılan kimyasalların insan sağlığına zararlı olmaları ve organik yetiştiriciliğin giderek yaygınlaşması, hastalığın kontrolünde dayanıklı anaç ve çeşit ıslahını ön plana çıkarmaktadır. Çalışmada bu amaçla ateş yanıklığı hastalığına hassasiyet durumları belirlenen 42 genoti",
+   "outlet": "Eskişehir Osmangazi University - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W3034699340",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Karadeniz Bölgesi’nde Organik Bitkisel Üretim",
+   "text": "Dünyada yaşanan hızlı nüfus artışına bağlı olarak tarımsal üretimde en yüksek verimin alınabilmesi amacıyla kullanılan kimyasal ve genetik girdilerin, zaman içerisinde insan sağlığı ve doğal çevreye olan olumsuz etkilerinin gündeme gelmesiyle başlayan organik tarım yaklaşımı, günümüzde de önemini giderek artırmaktadır. 2010 yılında 191.785 ha'lık alanda 331.361 ton olan Türkiye organik tarım üretimi 2016 yılında 379.042 ha'lık üretim alanına (%98 artarak) ve 1.627.106 tonluk üretim miktarına (%391 artarak) ulaşmıştır. Türkiye organik tarım alanlarının yaklaşık 18 bin hektarlık (%4,7) kısmı Karadeniz Bölgesi'nde yer almaktadır. Bölge arazi yapısı ve üretilen ürünlerin niteliği bakımından organik tarım potansiyeli olan bir bölgedir. Karadeniz Bölgesi'nde 12.515 üretici tarafından yapılan organik tarımdan toplam 119.425 ton organik ürün elde edilmektedir. Bölgede 2010 yılında 88.322 ha alan",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7241532383",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bazı Meyve Bahçelerinin Beslenme Durumlarının Belirlenmesi",
+   "text": "Bu çalışma ile Kırşehir ilinde yetiştiriciliği yapılan armut, şeftali, kiraz, üzüm, ceviz ve elma meyve türlerinde yaprak ve toprak analizleri ile toprağın verimlilik durumu ve bitkilerin besin elementi düzeylerinin belirlenmesi amaçlanmıştır. Toprakların kumlu tınlı bünyede olduğu ve tuzluluk sorununun olmadığı, pH’sının 8.07 ile 8.44 arasında değişim gösterdiği, % 93.3’ünde organik madde miktarı düşük ve % 80’inde kireci fazla bulunmuştur. Topraktaki azot (N); % 0.04-0.18, fosfor (P); 2.52-48.43 mg kg-1, potasyum (K); 75.32-809.36 mg kg-1, kalsiyum (Ca); 3674.47-13478.67 mg kg-1, magnezyum (Mg); 96.25-1801.00 mg kg-1, demir (Fe); 1.97-11.28 mg kg-1, bakır (Cu); 0.10-7.95 mg kg-1, çinko (Zn); 0.009-2.78 mg kg-1, mangan (Mn); 2.82-24.32 mg kg-1 değerleri arasında değişim göstermiştir. Topraklar N, P, Zn ve Mn bakımından fakir (sırasıyla % 46.7, % 60, % 60, % 76.7), K, Mg ve Fe bakımından",
+   "outlet": "Türk Tarım ve Doğa Bilimleri Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.30910/turkjans.897880",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Determination of the Agent and Prevalence of Fire Burn Disease in Soft Seed Orchards in Kahramanmaras",
+   "text": "Bu çalışmada, Kahramanmaraş ilindeki yumuşak çekirdekli meyve üretim alanlarında önemli bir sorun olan ateş yanıklığı hastalığının etmeni olan Erwinia amylovora’nın tanımlanması ve hastalık etmeninin yaygınlığının belirlenmesi hedeflenmiştir. Bu amaç ile incelenen bahçelerde karakteristik ateş yanıklığı belirtilerini gösteren ağaçlardan 117 örnek alınmıştır. Yapılan KOH, Katalaz, Oksidatif/Fermantatif, Oksidaz, ve Tütünde Aşırı Duyarlılık ve patojenite testleri sonucunda 96 izolat elde edilmiştir. Kahramanmaraş bölgesinde ateş yanıklığı hastalığının Onikişubat ilçesinde %5,08, Andırın ilçesinde %21,50, Elbistan ilçesinde %1,32, Afşin ilçesinde %2,77, Ekinözü ilçesinde %2,33 ve Göksun ilçesinde %1,12 oranında yaygın olduğu tespit edilmiştir. Kahramanmaraş genelinde %5,67 oranında yaygın olurken bölgede yetiştiriciliği yapılan elma bahçelerinde %0,92, armut bahçelerinde %4,29 ve ayva bahçe",
+   "outlet": "Ziraat fakültesi dergisi",
+   "date": "2021",
+   "url": "https://openalex.org/W4200635970",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "TOSYA’DA PİRİNÇ ÜRETİMİNİN DÜNÜ, BUGÜNÜ VE GELECEĞİ",
+   "text": "Tosya ilcesi; ulkemizin Karadeniz Bolgesinde, Bati Karadeniz Bolumu’nun guneyinde yer alir. Bir belde, 52 koy ve 96 mahalleden olusan Tosya kirsal kesiminde yerlesme dokusu daginiktir. Nufusun yarisina yakini Tosya kent merkezinde yasar. Ilcede, en onemli ekonomik ugrasilar; tarim, tarima dayali sanayi ve ticarettir. Yetistirilen temel bitkisel urunler; pirinc, bugday, seker pancari, meyve (elma, erik, uzum, armut) ve az da olsa sebzedir. Bu bitkisel urunler arasinda hic suphesiz pirincin hem ulkemiz hem de Tosya icin ayri bir onemi vardir. Gecmisten gunumuze Tosya, pirincin ulkemizdeki en onemli uretim merkezlerinden biri olmustur. Ancak gecen surede uygulanan yanlis tarim politikalari, onemli bir ithal urun kalemi olan pirincin uretiminde hem Tosya’da hem de ulkemizin pirinc uretilen diger merkezlerinde olumsuzluklara yol acmistir. Konu, nicel, tarihsel ve fenomonolojik yontemlerle ele",
+   "outlet": "Akademik Bakış Uluslararası Hakemli Sosyal Bilimler Dergisi",
+   "date": "2019",
+   "url": "https://openalex.org/W2947977907",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Effect of ultraviolet light application on decontamination and quality parameters of fresh-cut deveci pear",
+   "text": "Meyve ve sebzeler açısından zengin bir beslenmenin, insanları kanser ve kronik hastalıklara karşı koruduğu ve hastalık riskini azalttığı bilinmektedir. Taze kesilmiş meyveler tüketicilere tüketim kolaylığı, taze benzeri kalite ve çeşitli sağlık yararları ile yüksek duyusal ve besinsel nitelikler sunar. Sağlık yararlarının yanı sıra taze halde tüketim imkanı ve kolaylık sağlaması nedeniyle de son yıllarda popülerleşmektedir. Taze kesilmiş meyvelere uygulanan soyma, çekirdek çıkarma ve kesme gibi mekanik işlemler enzimatik esmerleşme, lezzet bileşenlerinin kaybı, yumuşama ve mikrobiyolojik bozulma gibi biyokimyasal bozulmalara neden olur. Tazeliği korurken, mikrobiyal riski de en aza indirecek yeni teknolojilerin geliştirilmesi, artan talebi karşılamak için önemlidir. Taze kesilmiş ürünlerin kalitesini korumak ve raf ömrünü uzatmak için genellikle modifiye atmosferde ambalajlamayı takip ed",
+   "outlet": "Istanbul Technical University Academic Open Archive (Istanbul Technical University)",
+   "date": "2024",
+   "url": "https://openalex.org/W7117400514",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Armutta (Pyrus pyrifolia Nakai cv. Chojuro) Yapraktan Gübre Uygulamasının Bitkisel Gelişim, Meyve Verim ve Kalite Özelliklerine Etkisi",
+   "text": "Bu arastirma, Asya grubunda yer alan Chojuro armut cesidinde yapraktan bazi mikro element uygulamalarinin etkisini belirlemek amaciyla Usak ilinde 3 x 4 m dikim araliginda kurulan uretici bahcesinde 2018 yilinda yurutulmustur. Arastirmada demir (Fe), cinko (Zn), mangan (Mn) ve bakir (Cu) elementlerine iliskin farkli siklikta uygulanan yaprak gubresi uygulamasinin bitkisel gelisim, meyve verim ve kalite ozellikleri uzerine etkileri incelenmistir. Calismada yapraktan gubrelemede yineleme sayisinin artisi, bitkilerde yaprak alani ile surgun uzunlugu ve capinda onemli duzeyde artislar saglamistir. Kontrol grubundaki bitkilere kiyasla 3 kez yapilan gubreleme sonucunda elde edilen yaprak Fe, Zn, Mn ve Cu icerigi, sirasiyla yaklasik %33, %61, %189 ve %80 oraninda artis saglamistir. Diger yandan, yaprak gubresi uygulamasinin verim uzerinde onemli bir etkisi olmamistir. Kontrol grubundaki bitkile",
+   "outlet": "Sivas Cumhuriyet Üniversitesi - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W3014108001",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "EMEKLİ ASTSUBAYLARIN YAŞAM DOYUMU VE UMUTSUZLUK DÜZEYLERİ İLİŞKİSİ VE ETKİLEYEN FAKTÖRLER",
+   "text": "ÖZET Amaç: Çalışmada Balıkesir İl merkezinde yaşayan emekli astsubayların yaşam doyumları ve umutsuzluk düzeyleri arasındaki ilişkinin incelenmesi amaçlandı. Yöntem : Tanımlayıcı ve kesitsel tipte olan araştırmanın evrenini Balıkesir-Türkiye Emekli Astsubaylar Derneği’ne (TEMAD) kayıtlı 1211 emekli astsubay oluşturdu (N=1211). Araştırmanın örneklemi ise en küçük örnek sayısı bilinmeyen prevalans %50 alınarak, 0.05 sapma ve %95 güven aralığında 292 astsubaydan oluştu (n=292). Veriler Şubat-Haziran 2016 tarihleri arasında Sosyo-Demografik Bilgi Formu, Yaşam Doyumu Ölçeği ve Beck Umutsuzluk Ölçeği kullanılarak toplandı. Verilerin analizi SPSS 20,0 (Statistical Package Social Sicience) paket programıyla yapıldı. Bulgular: Araştırmaya katılanların yaş ortalaması 55,58±8,37, ortalama emeklilik süreleri 11,74±9,08’dır. Emekli astsubayların 9,81±4,52 yaşam doyumu puan ortalaması ile orta düzeyde",
+   "outlet": "Ege Üniversitesi Hemşirelik Fakültesi Dergisi",
+   "date": "2019",
+   "url": "https://openalex.org/W2998081947",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Detection and Characterization of New Emerging Viruses in Fruit Trees using High-Throughput Sequencing (HTS) and Its Significance for Quarantine Practices in Türkiye",
+   "text": "Türkiye kiraz, elma, armut, erik, kestane, ceviz ve fındık gibibirçok meyve türünün anavatanı olup, meyve üretimi açısından dünyanın en önemliülkelerinden biridir. Vejetatif yollarla üretilen bütün meyve türlerinde virüsve benzeri organizmalar sağlıklı ve kaliteli meyve üretimi için büyük birtehdit oluşturmaktadır. Viral hastalıkların erken ve doğru teşhisi,yayılmalarının sınırlanması için etkili ve sürdürülebilir yönetim stratejilerigeliştirmek açısından çok önemlidir. Biyolojik indeksleme, ELISA ve polimeraz zincir reaksiyonu (PCR) tabanlıteknikler meyve ağaçlarında virüs tespiti için çok eski yıllardan berikullanılmakla birlikte, bu geleneksel yöntemler, özellikle çok sayıda örneğinfarklı virüslerin varlığı açısından değerlendirilmesi gerektiğinde, zahmetli vezaman alıcı işlem adımları nedeniyle aksaklıklara yol açmaktadır. Bitki virüslerinin tanılanmasındakitemel hedeflerden biri, hı",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7240395671",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Selección de recubrimientos comestibles para extender la vida útil de manzana y pera",
+   "text": "En los últimos años, el creciente interés de los consumidores por productos saludables, sanos y seguros ha impulsado el desarrollo de recubrimientos comestibles como tecnología poscosecha que permite reducir las pérdidas de calidad y prolongar el periodo de vida de la fruta. La efectividad de los recubrimientos depende principalmente de la composición del recubrimiento, tipo de fruto y condiciones de almacenamiento. En este trabajo, se evalúa el efecto de 14 recubrimientos comestibles formulados con diferentes biopolímeros (almidón de maíz, almidón de patata (PS), hidroxipropilmetilcelulosa (HPMC), carboximetilcelulosa (CMC), goma arábiga (GA) y la combinación de almidón de yuca con goma gelano), lípidos (cera de abeja, ácidos grasos, mono y diglicéridos de ácidos grasos y aceite esencial de tomillo) y emulsificantes (Tween85, Span80 y lecitina) en la pérdida de peso, la firmeza y la pro",
+   "outlet": "Redivia (Instituto Valenciano de Investigaciones Agrarias (IVIA))",
+   "date": "2018",
+   "url": "https://openalex.org/W2963981941",
+   "countries": [
+    "EC",
+    "ES",
+    "GB"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Ús de càmeres convencionals pera l’estimació del contingut de nitrogen en blat",
+   "text": "In order to improve the management of nitrogen fertilization and yields of wheat crops, four treatments of nitrogen fertilization (0, 60, 120 and 180 kg N / ha) were applied in different plots. Nitrogen content and biomass were estimated using optical methods. First, several photographs were taken using a camera of the shelf (COST) three different filters (visible, infrared and near infrared) and several spectral indices were calculated. Then the levels of chlorophyll with optical instrumentation (CCM) and intercepted photosynthetically active radiation fraction (fIPAR) were determined and the relationships between these variables and the indices were studied. Finally, the crop yield was calculated and also the relationships between yield and nitrogen content. The results show that conventional low cost cameras can provide useful information to estimate the nitrogen content in wheat.",
+   "outlet": "UPCommons institutional repository (Universitat Politècnica de Catalunya)",
+   "date": "2018",
+   "url": "https://openalex.org/W2802867615",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación de la eficacia de la combinación de permanganato potásico y radiación UV-C en la conservación de frutos climatéricos y su impacto en la calidad sensorial y la reducción de pérdidas postcosecha",
+   "text": "El etileno es una hormona vegetal producida de forma mayoritaria por los frutos climatéricos, lo que favorece su maduración. Sin embargo, aunque en momentos puntuales del desarrollo de los vegetales puede llegar a tener un efecto positivo, como puede ser el de favorecer el crecimiento de los frutos antes de la recolección, durante la postcosecha y especialmente durante el almacenamiento, esta hormona se acumula y provoca la aceleración de los procesos de degradación relacionados con la maduración. La mayoría de estos procesos son perjudiciales para toda la línea de comercialización de frutas, como es la pérdida de peso, de calibre, de firmeza, de compuestos bioactivos y de calidad organoléptica. Durante las últimas dos décadas se han diseñado diversos sistemas de eliminación o inactivación de etileno para solventar este problema. Entre ellos destaca el empleo de permanganato de potasio (",
+   "outlet": "RIUCAM",
+   "date": "2023",
+   "url": "https://openalex.org/W7132380302",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Diseño e instalaciones de una empresa agroalimentaria para el manejo y la conservación post-cosecha de peras de la variedad Conferencia en la zona de La Rioja Baja",
+   "text": "Este Trabajo Fin de Grado desarrolla el diseño y la ampliación de una empresa agroalimentaria situada en el polígono industrial “Cabezuelo”, en Alfaro (La Rioja), dedicada al manejo post-cosecha y conservación de peras de la variedad Conferencia. El proyecto analiza las características fisiológicas, tecnológicas y comerciales de esta fruta, así como los requisitos necesarios para su almacenamiento en refrigeración y atmósfera controlada. Se estudian los parámetros de calidad, la fisiología post-cosecha y las principales alteraciones patológicas y fisiológicas que pueden afectar al fruto, estableciendo las condiciones óptimas de conservación. Asimismo, se describe el proceso productivo de la empresa y se elaboran los balances de materia y energía para dimensionar correctamente las nuevas cámaras frigoríficas y seleccionar los equipos de refrigeración. La ampliación industrial incluye el r",
+   "outlet": "Zaguan (Universidad de Zaragoza)",
+   "date": "2025",
+   "url": "https://openalex.org/W7125463719",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Programa de mejora genética de variedades tradicionales de tomate en la Universidad Miguel Hernández de Elche: pasado, presente y futuro",
+   "text": "Las variedades tradicionales de tomate De la Pera y Muchamiel son muy apreciadas en el sureste español. Sin embargo, su cultivo se está perdiendo debido a su gran susceptibilidad a las virosis, lo que puede suponer una grave pérdida de biodiversidad. En 1998, el grupo de genética vegetal de la Universidad Miguel Hernández de Elche inició un programa de mejora con el objetivo de introducir genes dominantes de resistencia a las tres virosis más importantes que afectan al tomate en estas dos variedades. Tras diecinueve años de mejora, se han obtenido cinco líneas de tipo Muchamiel y otras cinco de De la Pera, con diversos genotipos de resistencia y calidad agronómica y organoléptica aceptables. A pesar del éxito, se ha comprobado que las líneas mejoradas que presentan los tres genes de resistencia tienen una producción y una calidad menor que los parentales originales. Todo apunta al efecto",
+   "outlet": "Revista Doctorado UMH",
+   "date": "2018",
+   "url": "https://doi.org/10.21134/doctumh.v3i1.1373",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Multi-Criteria Decision-Making for Hybrid Renewable Energy in Small Communities: Key Performance Indicators and Sensitivity Analysis",
+   "text": "The increasing decentralization of energy systems calls for robust frameworks to evaluate the technical and economic feasibility of hybrid renewable configurations at the community scale. This study presents an integrated methodology that combines Key Performance Indicators (KPIs), sensitivity analysis, and Multi-Criteria Decision-Making to assess hybrid systems in Castanheira de Pera, a small community in central Portugal. Fourteen configurations (C1–C14) integrating hydropower, solar PV, wind, and battery storage were simulated using HOMER Pro 3.16.2, PVsyst 8.0.16, Python 3.14.0, and Excel under both wet and dry hydrological conditions. A gate-controlled hydro-buffering model was applied to optimize short-term storage operation, increasing summer energy generation by 52–88% without additional infrastructure. Among all configurations, C8 achieved the highest Net Present Value (≈EUR 153",
+   "outlet": "Energies",
+   "date": "2025",
+   "url": "https://doi.org/10.3390/en18215665",
+   "countries": [
+    "CO",
+    "ES",
+    "PT",
+    "SE"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Puesta en valor de variedades tradicionales de tomate",
+   "text": "Las variedades tradicionales de tomate son apreciadas por los consumidores, que están dispuestos a pagar mayores precios por recuperar el sabor del tomate. Este interés ha propiciado que los estudios referentes a estos materiales se hayan multiplicado durante los últimos años, aunque normalmente se ciñen a pocas variedades, pocas poblaciones por variedad, o a aspectos muy concretos de sus características. El presente trabajo aborda una caracterización de variedades tradicionales del levante español que permita reunir e integrar los resultados de caracterización morfo-agronómica, organoléptica, funcional y molecular, en un intento de poner en valor estos importantes recursos fitogenéticos. Dentro de las poblaciones de las variedades tradicionales evaluadas se han observado niveles elevados de variación en características morfo-agronómicas y funcionales. Dicha variación puede deberse a fac",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2015",
+   "url": "https://doi.org/10.4995/thesis/10251/48532",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Acoplamiento de técnicas cromatográficas y espectrometría de masas y de movilidad iónica: estudios dirigidos y no dirigidos",
+   "text": "Esta Tesis Doctoral se centra en el desarrollo y validación de métodos analíticos innovadores, que combinan la cromatografía de gases (GC) o la cromatografía líquida de alto rendimiento (HPLC) con detectores como la espectrometría de masas (MS), la espectrometría de movilidad iónica (IMS), detección mediante fila de diodos (DAD) y fluorescencia (FD) para la determinación de distintos tipos de analitos, como nitrosaminas (NAs), protoporfirinas, pteridinas y compuestos orgánicos volátiles (COV), en muestras alimentarias y biológicas, utilizando para ello dos estrategias diferentes que varían según el tipo de información que se busca obtener del estudio: el enfoque dirigido y enfoque no dirigido. Para llevar a cabo estas investigaciones, se han empleado las disciplinas emergentes foodómica y volatilómica. En la primera Sección de esta Tesis Doctoral se han desarrollado cinco métodos analíti",
+   "outlet": "Hispana",
+   "date": "2024",
+   "url": "https://openalex.org/W7206311597",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Mode of action and herbicide potential of the therpenoids farnesene and citral on \"Arabidopsis thaliana\" metabolism",
+   "text": "En los últimos 50 años, el abuso de los herbicidas de síntesis química ha provocado la aparición de malas hierbas resistentes. Esto se debe a que, por lo general, los herbicidas clásicos actúan sobre una única diana molecular, la cual se suele encontrar bajo el control de un único gen o de un conjunto de pocos genes, lo que favorece la aparición de resistencias. Pero este no es el único problema derivado de su uso, ya que se ha comprobado que su degradación en el medio es complicada y que tienen una vida media generalmente larga, lo cual acarrea preocupantes efectos nocivos sobre los ecosistemas debido a su toxicidad, pudiendo contaminar suelos, aguas subterráneas y el aire. Es por ello que hoy en día los esfuerzos se dirigen hacia el estudio de ciertos productos naturales, metabolitos secundarios, con demostrada actividad fitotóxica para poder ser usados como bioherbicidas ya que, a pri",
+   "outlet": "Investigo repository of University of Vigo (University of Vigo)",
+   "date": "2015",
+   "url": "https://doi.org/10.35869/11093/414",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Advances in nonlinear observer design for state and parameter estimation in energy systems",
+   "text": "(English) Critical energy challenges are forcing a rapid modification of the current energy infrastructure. lndeed, larger renewable energy penetration, more distributed generation and storage, and higher degree of autonomy are to be expected. In this new context, energy systems are frequently required to modify its current set-point and/or control inputs, in arder to address a continuously changing energy demand/generation and/or reduce the effect of external disturbances. Technical, physical and economical constraints limit the amount of sensors that can be incorporated in energy systems. Consequently, there will be significant fluctuations of multi-dimensional unmeasured internal variables during the system operation, which have to be adequately monitored by the proper estimation algorithms. Motivated by this aspect, this Ph.D work explores the idea of implementing observers in energy",
+   "outlet": "UPCommons institutional repository (Universitat Politècnica de Catalunya)",
+   "date": "2022",
+   "url": "https://doi.org/10.5821/dissertation-2117-408624",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Residuos de plaguicidas en productos vegetales de la Región de Murcia: evaluación de riesgo",
+   "text": "Las pérdidas que ocasionan las plagas y enfermedades de los cultivos agrícolas alcanzan al 30% de su producción. En consecuencia, actualmente, sigue siendo necesario la utilización de plaguicidas con objeto de controlar dichas plagas e incrementar la producción de alimentos de origen agrícola. Por ello, es necesario incrementar el control sobre la presencia de residuos de plaguicidas en los productos agrícolas para garantizar la seguridad alimentaria y reducir los riesgos que su posible ingestión puede causar a los consumidores. En esta Memoria, se presentan los resultados del control de residuos de plaguicidas realizado sobre frutas y verduras de consumo en fresco comercializadas en la Región de Murcia durante los años 2016 a 2018, con el fin de establecer los niveles residuales y comprobar el cumplimiento de la normativa establecida en la UE. También se estudia la ingesta estimada (IDE",
+   "outlet": "Hispana",
+   "date": "2021",
+   "url": "https://openalex.org/W3177459207",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "APPLICATION OF LOW AND HIGH RESOLUTION MASS SPECTROMETRY TECHNIQUES FOR THE STUDY OF PESTICIDES AND THEIR METABOLITES IN FOOD AND ENVIRONMENTAL SAMPLES",
+   "text": "La presente Tesis Doctoral titulada “Aplicación de técnicas de espectrometría de masas de baja y alta resolución para el estudio de plaguicidas y sus metabolitos en muestras alimentarias y ambientales” ha profundizado en la resolución de problemas analíticos relacionados con la seguridad de los alimentos y del medioambiente desde dos perspectivas: (i) el potencial de las técnicas de GC y LC acopladas a espectrometría de masas de baja y alta resolución en estrategias de análisis dirigido y no dirigido de plaguicidas, y (ii) el conocimiento del comportamiento cinético en suelo, agua y hortalizas de plaguicidas tras ser aplicados como productos fitosanitarios, con especial atención a los correspondientes productos de degradación. El potencial de transferencia de los resultados de la investigación contenida en esta Tesis a laboratorios de rutina también se ha tenido en especial consideración",
+   "outlet": "Repositorio Institucional de la Universidad de Almería",
+   "date": "2021",
+   "url": "https://openalex.org/W7158426625",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mimarlık ve Sinema Arakesitinde Yer ve Yersizliği Okumak: Ahlat Ağacı Filmi’nde Ruhun Yitimi",
+   "text": "Norberg-Schulz’a (1980) göre; insan, içinde gezinebildiğinde ve kendini bir çevre ile tanımlayabildiğinde ya da kısacası çevreyi anlamlı olarak deneyimleyebildiğinde yaşar. İnsan doğayla, toprakla kök salmaya, 'yer'leşmeye uğraşır. Mimarlık da 'yer'den başlar. Yer, mimariyi barındırır, yaratır ve dönüştürür. İnşa ve iskan, insanın ‘yer’deki ‘şey’lerle ilişkisi ve yeri anlamlandırma çabaları ile ilişkilidir (Heidegger, 1971). Yersizleşmeye başlayan bir yapılı çevrede kimlikli bir yaşam inşa etmenin olanaksızlaşmaya başladığını tartışan ve yersizleşmeyi eleştirel pencere aralayan bir kavram ve bir problem olarak ele alan çalışma, problemi mimarlığın yalnızca salt plastik biçimine yani mekânsal özelliklerine indirgemediği; aynı zamanda sinemanın eleştirel dili aracılığıyla, anlamsal biçimi yani ruhsal yanıyla anlamaya çalışması ile diğer çalışmalardan ayrılır. Çalışma, sinema ve mimarlık di",
+   "outlet": "SineFilozofi",
+   "date": "2021",
+   "url": "https://doi.org/10.31122/sinefilozofi.823794",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Genetic diversity of pear cultivars using SSR markers and their reactions to pear rust (Gymnosporangium fuscum)",
+   "text": "Commonly grown in different ecological conditions of Turkey and the world, pear (Pyrus communis L.), as a plant species, has a long cultivation history in Turkey. However, its unique genetic resources are in danger of extinction due to changes in the agro-ecosystem and genetic erosion. In addition, pear rust caused by Gymnosporangium fuscum is one of the significant diseases of pear. Severe economic losses have been reported in some pear orchards near the extensive juniper populations. In the present study, the genetic diversity and sensitivity level to pear rust (Gymnosporangium fuscum) of 25 local and commercially important pear varieties grafted on seedling and Quince A (QA) was determined using 13 SSR primers. The selected verities were clustered into two major groups that were closely related. The SSR markers provided reliable genotyping and demonstrated their usefulness for identif",
+   "outlet": "Bitki Koruma Bülteni",
+   "date": "2020",
+   "url": "https://doi.org/10.16955/bitkorb.597886",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Seaweed Extracts to Control Postharvest Phytopathogenic Fungi in Rocha Pear",
+   "text": "Fungal infections cause losses amounting to between 20 and 25% of the fruit industry's total outcome, with an escalating impact on agriculture in the last decades. As seaweeds have long demonstrated relevant antimicrobial properties against a wide variety of microorganisms, extracts from Asparagopsis armata, Codium sp., Fucus vesiculosus, and Sargassum muticum were used to find sustainable, ecofriendly, and safe solutions against Rocha pear postharvest fungal infections. Alternaria alternata, Botrytis cinerea, Fusarium oxysporum, and Penicillium expansum mycelial growth and spore germination inhibition activities were tested in vitro with five different extracts of each seaweed (n-hexane, ethyl acetate, aqueous, ethanolic, and hydroethanolic). An in vivo assay was then performed using the aqueous extracts against B. cinerea and F. oxysporum in Rocha pear. The n-hexane, ethyl acetate, and",
+   "outlet": "Journal of Fungi",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/jof9020269",
+   "countries": [
+    "ES",
+    "PT"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Optimizing Pear Leaf Disease Detection Through PL-DenseNet",
+   "text": "",
+   "outlet": "Applied Fruit Science",
+   "date": "2025",
+   "url": "https://doi.org/10.1007/s10341-025-01265-2",
+   "countries": [
+    "SA",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Modeling and Predicting the Drying Kinetics of Apple and Pear: Application of the Weibull Model",
+   "text": "Drying data of apple and pear at 40, 50, 60, 70, and 80°C were described by the Weibull model and it was observed that the shape parameter of the Weibull model did not depend on temperature. Therefore the reduced Weibull model with fixed shape parameter was proposed as the primary model to describe drying data with a slight loss of goodness-of-fit. Temperature dependence of time-parameter (time necessary to reduce the initial moisture ratio by 90%) could be described by two ad hoc models as the secondary models. Predictions using the integrated models almost perfectly agreed with the experimental drying data of apple at 45 and 65°C and of pear at 55 and 75°C, respectively. Kinetic analyses with published data have shown that the reduced Weibull model can also successfully be used to describe the drying data of certain fruits. Time-parameters tabulated in this study can be useful for food",
+   "outlet": "Chemical Engineering Communications",
+   "date": "2017",
+   "url": "https://doi.org/10.1080/00986445.2017.1291427",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Conditioning temperature for inducing uniform ripening of 'Abate Fetel' pears",
+   "text": "The aim of this study was to determine the conditioning temperature period for inducing uniform ripening of ‘Abate Fetel’ pears as well as to determine the maximum storage period with no quality loss. Three harvests were carried out at weekly intervals and each harvest date was considered a factorial experiment (7x3), with seven storage periods at 0 ± 1 °C and 90 ± 5% relative humidity (0; 20; 40; 60; 80; 100 and 120 days) and three periods at room temperature (20 ± 1 °C) (zero, three and six days). The assessed quality attributes were flesh firmness, starch content, weight loss and soluble solids content. Acceptance and purchase intention sensory tests were carried out. Cold storage was efficient in inducing uniform ripening in ‘Abate Fetel’ pears after 20 days at low temperature followed by six days at room temperature for fruit from the three harvest dates. ‘Abate Fetel’ pears harvest",
+   "outlet": "Ciência Agronômica/Revista ciência agronômica",
+   "date": "2016",
+   "url": "https://doi.org/10.5935/1806-6690.20160040",
+   "countries": [
+    "BR",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Susceptibility, heterosis and heterobeltiosis evaluations for fire blight resistance in pear",
+   "text": "Fire blight is a devastating disease of Pomaceous trees that can cause death of the plants and leading to substantial crop losses. Controlled hybridization is widely used in breeding programs, due to the polygenic nature of fire blight resistance and the complexity of its mechanism. Right choice of parents appears to be the most significant criterion for obtaining genotypes that have desired characteristics. In this study 13 parental pear cultivars and 9749 F1 pear hybrids that were obtained from 36 different hybridization combinations were evaluated for fire blight resistance. Manifestation of heterosis and heterobeltiosis were also determined. As results of the study, ‘Magness’ is foremost as the most resistant variety, and followed by ‘Ankara’, ‘Moonglow’, ‘Kiefer’ and ‘Kaiser Alexandre’, respectively. ‘Conference’, ‘Williams’ and ‘Santa Maria’ were found susceptible to disease, while",
+   "outlet": "Genetika",
+   "date": "2020",
+   "url": "https://doi.org/10.2298/gensr2002537m",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Biodegradability Assessment of Prickly Pear Waste–Polymer Fibers under Soil Composting",
+   "text": "Nowadays, solving the problems associated with environmental pollution is of special interest. Therefore, in this work, the morphology and thermal and mechanical properties of extruded fibers based on polylactic acid (PLA) and poly(butylene adipate-co-terephthalate) (PBAT) added to prickly pear flour (PPF) under composting for 3 and 6 months were evaluated. The highest weight loss percentage (92 ± 7%) was obtained after 6-month degradation of the PLA/PBAT/PPF/CO/AA blend, in which PPF, canola oil (CO), and adipic acid (AA) were added. Optical and scanning electron microscopy (SEM) revealed structural changes in the fibers as composting time increased. The main changes in the absorption bands observed by Fourier transform infrared spectroscopy (FTIR) were related to the decrease in -C=O (1740 cm-1) and -C-O (1100 cm-1) groups and at 1269 cm-1, associated with hemicellulose in the blends w",
+   "outlet": "Polymers",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/polym15204164",
+   "countries": [
+    "ES",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "New insights on the ripening pattern of ‘Blanquilla’ pears: A comparison between on- and off-tree ripened fruit",
+   "text": "",
+   "outlet": "Postharvest Biology and Technology",
+   "date": "2019",
+   "url": "https://doi.org/10.1016/j.postharvbio.2018.12.013",
+   "countries": [
+    "ES",
+    "JP"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Arginine: a useful treatment to delay enzymatic browning of fresh-cut pear and apple",
+   "text": "This study examined the effect of arginine treatments on the prevention of enzymatic browning in fresh-cut apples and pears. For this, 0, 25, 50, 75, and 100 mM, and 0-, 50-, 100-, and 200-mM arginine solutions were prepared for apples and pears, respectively. Slices of both fruits were dipped in these solutions for 5 min and dried for 20 min. Then, they were packaged and stored at 5±1oC temperature and 80-90% relative humidity for 18 days for pears and 12 days for apples. Browning index, color values, weight losses, firmness of slices, and total soluble solids were examined at three-day intervals during storage. The results showed that arginine treatment retarded the enzymatic browning of both apple and pear slices. While arginine suppressed browning at increasing doses, especially at 200 mM in pears, it retarded browning in apple slices at all concentrations. In addition, the fact that",
+   "outlet": "International Journal of Agriculture Environment and Food Sciences",
+   "date": "2023",
+   "url": "https://doi.org/10.31015/jaefs.2023.4.10",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "From the roots to the stem: unveiling pear root colonization and infection pathways by Erwinia amylovora",
+   "text": "Fire blight caused by Erwinia amylovora affects pome fruit worldwide, generating serious economic losses. Despite the abundant literature on E. amylovora infection mechanisms of aerial plant organs, root infection routes remain virtually unexplored. Assessing these infection pathways is necessary for a full understanding of the pathogen's ecology. Using the pathosystem Pyrus communis-E. amylovora and different experimental approaches including a green fluorescent protein transformant (GFP1) and epifluorescence microscopy (EFM) and laser confocal scanning microscopy (LCSM), we demonstrated the pathogen's ability to infect, colonize and invade pear roots and cause characteristic fire blight symptoms both in the aerial part and in the root system. Plant infections after soil irrigation with E. amylovora-contaminated water were favored by root damage, which agreed with EFM and LCSM observati",
+   "outlet": "FEMS Microbiology Ecology",
+   "date": "2020",
+   "url": "https://doi.org/10.1093/femsec/fiaa210",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Agromorphological and Chemical Characterization of Pear Cultivars Grown in Central–West Iberian Peninsula",
+   "text": "Seventeen traditional pear cultivars grown in the Central–Western Iberian Peninsula, all of them clearly in decline or close to extinction, have been characterized from the point of view of agromorphological and chemical. A total of twenty-one agromorphological and chemical traits, mainly defined by the International Union for the Protection of New Varieties of Plants, were used to describe the fruits during a 3-year period from 2020 to 2022. Some of the genotypes showed distinctive and interesting agronomical characteristics from a commercial point of view, such as high yields and fruit quality. This was the case of the pear cultivars called “Pera Temprana”, “Muslo de Dama”, and “Pera de Cristal de Peñacaballera”. Their fruits were quite heavy (125.32–142.56 g) and had a good sweetness/acidity balance (12.67–14.92° Brix/2.76–3.42 g malic acid/L). The rest of the pear cultivars, with the",
+   "outlet": "Agronomy",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/agronomy13122993",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of High Hydrostatic Pressure on the Content of Phytochemical Compounds and Antioxidant Activity of Prickly Pears (Opuntia ficus-indica) Beverages",
+   "text": "",
+   "outlet": "Food Engineering Reviews",
+   "date": "2015",
+   "url": "https://doi.org/10.1007/s12393-015-9111-5",
+   "countries": [
+    "ES",
+    "MX",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [],
+ "rejected": [],
+ "not_found": {},
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "status": "gemini_failed",
+ "error": "Gemini yanıt vermedi (gemini-3.8-flash: HTTP 503; gemini-3.8-flash: HTTP 503; gemini-3.7-flash: HTTP 503; gemini-3.7-flash: HTTP 503; gemini-3.6-flash: HTTP 503; gemini-3.6-flash: HTTP 503; gemini-3.5-flash: HTTP 503; gemini-3.5-flash: HTTP 503; gemini-2.5-flash: HTTP 404)"
+}

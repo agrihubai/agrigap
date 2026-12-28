@@ -777,8 +777,10 @@
     "focus_en": "Greenhouse heating energy costs in winter — overlap with climate and emissions",
     "query": "((cucumber OR greenhouse) AND (\"greenhouse heating\" OR \"energy consumption\" OR \"heat pump\" OR \"thermal screen\" OR geothermal) AND winter) AND (climate OR drought OR \"greenhouse gas\" OR emission OR methane)",
     "link_domain": "climate",
-    "status": "pending",
-    "suggested_by": "TRG-019"
+    "status": "published",
+    "suggested_by": "TRG-019",
+    "report": "discoveries/2026-12-28-trg-046-hiyar.md",
+    "processed_at": "2026-12-28T06:19:55.990557+00:00"
   },
   {
     "id": "TRG-047",
@@ -793,8 +795,10 @@
     "focus_en": "Transport risk of pepper greenhouse residues and their use to suppress soil-borne diseases in other crops such as banana — overlap with water use and water pollution",
     "query": "(pepper AND (residue OR \"crop residue\" OR biofumigation OR \"soil disinfestation\") AND (Fusarium OR \"soil-borne\" OR soilborne)) AND (water OR irrigation OR wastewater OR leaching OR salinity)",
     "link_domain": "water",
-    "status": "pending",
-    "suggested_by": "TRG-020"
+    "status": "published",
+    "suggested_by": "TRG-020",
+    "report": "discoveries/2026-12-28-trg-047-biber.md",
+    "processed_at": "2026-12-28T06:19:57.902112+00:00"
   },
   {
     "id": "TRG-048",
@@ -1509,5 +1513,56 @@
     "link_domain": "market",
     "status": "pending",
     "suggested_by": "TRG-044"
+  },
+  {
+    "id": "TRG-090",
+    "production_system": "Sebze Yetiştiriciliği",
+    "crop_group": "Sebzeler",
+    "crop": "Çilek",
+    "crop_en": "strawberry",
+    "stage": "Yetiştirme & Bitki Koruma",
+    "region": "TR",
+    "focus": "İlaçlama (bitki koruma) işinde makine & donanım: dünyada 81 yayın var, TR kaynaklı yayın yok",
+    "focus_en": "Spraying (crop protection) — machinery & hardware: 81 publications worldwide, none from TR",
+    "crop_label_en": "Strawberry",
+    "query": "(strawberry) AND (spraying OR sprayer OR \"pesticide application\" OR \"plant protection product\") AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)",
+    "status": "pending",
+    "suggested_by": "Teknoloji Boşluk Haritası",
+    "matrix_cell": "c18|spray|mech"
+  },
+  {
+    "id": "TRG-091",
+    "production_system": "Sebze Yetiştiriciliği",
+    "crop_group": "Sebzeler",
+    "crop": "Taze fasulye",
+    "crop_en": "\"green bean\" OR \"snap bean\" OR \"common bean\"",
+    "stage": "Yetiştirme & Bitki Koruma",
+    "region": "TR+EU",
+    "focus": "Budama, seyreltme & uç alma işinde makine & donanım: dünyada yalnızca 4 yayın; aynı gruptaki ürünlerde bu iş için ortanca 25 yayın",
+    "focus_en": "Pruning, thinning & topping — Machinery & hardware: only 4 publications worldwide; median of 25 for this task in the same crop group",
+    "crop_label_en": "Green bean",
+    "query": "(\"green bean\" OR \"snap bean\" OR \"common bean\") AND (pruning OR thinning OR deleafing OR \"de-leafing\" OR topping OR \"canopy management\") AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)",
+    "status": "published",
+    "suggested_by": "Teknoloji Boşluk Haritası (D adayı)",
+    "matrix_cell": "c07|prune|mech",
+    "d_candidate": true,
+    "report": "discoveries/2026-12-28-trg-091-taze-fasulye.md",
+    "processed_at": "2026-12-28T06:19:52.621657+00:00"
+  },
+  {
+    "id": "TRG-092",
+    "production_system": "Örtü Altı Yetiştiriciliği",
+    "crop_group": "Sebzeler",
+    "crop": "Hıyar",
+    "crop_en": "cucumber",
+    "crop_label_en": "Cucumber",
+    "stage": "Yetiştirme & Bitki Koruma",
+    "region": "TR+EU",
+    "focus": "Kış aylarında sera ısıtma enerji maliyeti — iklim ve emisyonla kesişimi — taşıma ve depolama zinciriyle kesişimi",
+    "focus_en": "Greenhouse heating energy costs in winter — overlap with climate and emissions — overlap with the transport and storage chain",
+    "query": "(((cucumber OR greenhouse) AND (\"greenhouse heating\" OR \"energy consumption\" OR \"heat pump\" OR \"thermal screen\" OR geothermal) AND winter) AND (climate OR drought OR \"greenhouse gas\" OR emission OR methane)) AND (transport OR logistics OR \"supply chain\" OR storage)",
+    "link_domain": "logistics",
+    "status": "pending",
+    "suggested_by": "TRG-046"
   }
 ]

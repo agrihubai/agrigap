@@ -7,6 +7,9 @@ Durum kararı: **A** çözüm var ve yaygın · **B** çözüm başka yerde var 
 
 | Tarih | Rapor | Ürün | Bölge | Durum | Olgunluk | Tür |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | [Taze fasulye: Budama, seyreltme & uç alma işinde makine & donanım: dünyada yalnızca 4 yayın; aynı gruptaki ürünlerde bu iş için ortanca 25 yayın](2026-12-28-trg-091-taze-fasulye.md) | Taze fasulye | TR+EU | D | insufficient_evidence | Otomatik tarama |
+| 2026-12-28 | [Biber: Biber serası artığının taşınma riski ve muz gibi başka ürünlerde toprak hastalıklarını baskılamada kullanılabilirliği — su kullanımı ve su kirliliğiyle kesişimi](2026-12-28-trg-047-biber.md) | Biber | TR | B | field_reported | Otomatik tarama |
+| 2026-12-28 | [Hıyar: Kış aylarında sera ısıtma enerji maliyeti — iklim ve emisyonla kesişimi](2026-12-28-trg-046-hiyar.md) | Hıyar | TR+EU | A | field_reported | Otomatik tarama |
 | 2026-12-25 | [Kavun: Budama, seyreltme & uç alma işinde makine & donanım: dünyada yalnızca 4 yayın; aynı gruptaki ürünlerde bu iş için ortanca 25 yayın](2026-12-25-trg-088-kavun.md) | Kavun | TR+EU | D | insufficient_evidence | Otomatik tarama |
 | 2026-12-25 | [Nohut: Kuraklık stresi ve mekanize hasattaki ürün kayıpları — su kullanımı ve su kirliliğiyle kesişimi](2026-12-25-trg-045-nohut.md) | Nohut | TR | C | field_reported | Otomatik tarama |
 | 2026-12-25 | [Ispanak: Hasat işinde makine & donanım: dünyada 123 yayın var, TR kaynaklı yayın yok](2026-12-25-trg-044-ispanak.md) | Ispanak | TR | B | field_reported | Otomatik tarama |

@@ -1,0 +1,396 @@
+{
+ "id": "transfer:c36:spray:digi",
+ "created": "2026-12-28T06:17:24.640254+00:00",
+ "candidate": {
+  "id": "transfer:c36:spray:digi",
+  "type": "transfer",
+  "crop": "c36",
+  "op": "spray",
+  "layer": "digi",
+  "w": 187,
+  "tr": 1,
+  "es": 1,
+  "eu": 17,
+  "score": 2.274,
+  "regulations": [
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act",
+   "eu-omnibus-x"
+  ],
+  "target": "",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ]
+ },
+ "query": "(rice OR paddy) AND (spraying OR sprayer OR \"pesticide application\" OR \"plant protection product\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+ "published": false,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.7-flash",
+   "date": "2026-12-28",
+   "status": "rejected",
+   "reason": "unsourced_number: ['85%', '90%']",
+   "content": {
+    "relevant": true,
+    "relevance_reason": {
+     "tr": "Çeltik üretiminde hastalıklar ve yabancı otlar verim kayıplarına yol açmakta, geleneksel yeknesak ilaçlama ise yüksek maliyet ve kimyasal atığa neden olmaktadır; yapay zekâ ve yazılım destekli hedefli ilaçlama doğrudan uygulanabilirdir.",
+     "en": "Diseases and weeds in paddy fields cause yield losses, while conventional blanket spraying leads to high costs and chemical waste; AI and software-driven targeted spraying is directly applicable."
+    },
+    "tr": {
+     "title": "Çeltikte Yapay Zekâ ve Yazılım Tabanlı Hedefli İlaçlama ve Talep Yönetimi",
+     "finding": "Bu analize göre çeltik korumada yapay zekâ çalışmaları iki aşamalı drone sistemleri, mikro iklim verileriyle semptom öncesi hastalık tahmini ve ters yabancı ot tespiti algoritmalarına odaklanmaktadır.",
+     "problem": "Çeltik tarımında tarlanın tamamına yeknesak (blanket) ilaçlama yapılması aşırı kimyasal kullanımına, yüksek maliyete ve çevresel zarara yol açmaktadır. Hastalıkların belirti göstermeden önce saptanamaması ve yabancı otların örtüşme ve ışık kırılmaları nedeniyle tespitindeki zorluklar müdahaleyi geciktirmektedir. Ayrıca küçük işletmeler için otonom ilaçlama ekipmanlarının bireysel edinim maliyeti yüksektir.",
+     "existing": [
+      {
+       "what": "Çift drone ile görüntü işleme ve hedefli ilaçlama sistemi",
+       "where": "Hindistan",
+       "how": "Birinci drone ile yüksek çözünürlüklü görüntü alınıp EfficientNet-B7 ve Swin Transformer modeliyle hastalık sınıflandırılmakta (%99,30 doğruluk), teyit edilen GPS koordinatlarına ikinci drone gönderilerek sadece hastalıklı alana ilaç sıkılmaktadır.",
+       "pros": "Kimyasal atığını azaltmakta ve yüksek sınıflandırma doğruluğu sağlamaktadır.",
+       "cons": "İki ayrı drone donanımı gerektirmekte, semptomlar görsel olarak yaprakta oluştuktan sonra devreye girmektedir.",
+       "source_dois": [
+        "10.65521/ijacect.v15i2.3696"
+       ]
+      },
+      {
+       "what": "Ters tespit (reverse weed detection) yöntemiyle yabancı ot haritalama",
+       "where": "Hindistan",
+       "how": "COCO formatında 11.045 görsel ile eğitilen Faster R-CNN (ResNet50 + FPN) modeli, arka plandaki otları aramak yerine önce çeltik bitkisini lokalize etmekte ve kalan bitki örtüsünden yabancı otları ayırt etmektedir.",
+       "pros": "Güneş ışığı değişimi ve toprak dokusuna rağmen 0,8799 yabancı ot maske yakalama (recall) başarımı elde edilmiştir.",
+       "cons": "Doğrudan ilaçlama püskürtme kontrolüyle entegre saha uygulaması ve gerçek zamanlı kenar bilişim gereksinimleri test edilmemiştir.",
+       "source_dois": [
+        "10.1109/iccsce69880.2026.11750554"
+       ]
+      },
+      {
+       "what": "Mikro iklim verileriyle semptom öncesi kın yanıklığı (sheath blight) tahmini",
+       "where": "Hindistan, Tanzanya",
+       "how": "IoT sensörlerinden toplanan sıcaklık, nem ve yağış verileri, insan neokorteksinden esinlenen Hiyerarşik Zamansal Bellek (HTM) algoritmasıyla işlenerek görsel belirti çıkmadan önce hastalık tahmin edilmektedir.",
+       "pros": "Görsel semptom öncesi uyarı vermekte ve %94 tahmin doğruluğuna ulaşmaktadır.",
+       "cons": "Konumsal/noktasal ilaçlama püskürtme koordinatları üretmemekte, yalnızca zamansal risk indeksi sağlamaktadır.",
+       "source_dois": [
+        "10.3844/jcssp.2025.2557.2569"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Erken Uyarı ve Hedefli Drone İlaçlamasını Birleştiren Karar Destek Yazılımı",
+       "how": "Çeltik tarlasındaki IoT sensörlerinden gelen sıcaklık, nem ve yağış verilerini HTM veya XGBoost algoritmalarıyla işleyerek semptom öncesi hastalık riski üreten; risk eşiği aşıldığında keşif dronunu otonom yönlendirip EfficientNet/Swin Transformer modelleriyle lezyon doğrulayan ve nokta ilaçlama reçetesi oluşturan entegre yazılım mimarisi kurulur.",
+       "difference": "Yalnızca görsel semptomlara dayanan gecikmeli drone ilaçlaması ile konumsal veri üretmeyen saf çevresel sensör modellerini birleştirerek hem zamanlama hem mekânsal hedefleme sağlar.",
+       "overcomes": [
+        "Görüş engeli (yaprak, örtüşme)",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "İlaç ve iş gücü tasarrufu, IoT sensör verilerinin kesintisiz iletilmesine ve lezyon tespit modelinin yerel çeltik çeşitlerindeki doğruluğuna bağlıdır.",
+       "regulation_fit": "AB Veri Yasası (eu-data-act) kapsamında bağlı sensör ve makine verilerinin paylaşımı güvenceye alınır; yazılım bileşenleri AB Siber Dayanıklılık Yasası (eu-cra) kurallarına tabidir.",
+       "premortem": "Aşırı nemli ve çamurlu çeltik tavası ortamında sensör düğümlerinin bozulması veya bağlantının kopması durumunda semptom öncesi tahmin zincirinin çökmesi.",
+       "min_experiment": "10 dekarlık çeltik parselinde 3 adet IoT düğümü ve tek keşif dronu ile kın yanıklığı risk günlerinde uçuş yapılarak blanket ilaçlamaya kıyasla kimyasal kullanım farkı ve lezyon yakalama doğruluğu test edilir; başarı eşiği semptom öncesi %90 üzeri uyarı doğruluğudur."
+      },
+      {
+       "what": "Bölgesel talep tahminli ortak kullanımlı çeltik drone ilaçlama filo platformu",
+       "title": "Tahmine Dayalı İHA İlaçlama Hizmet Yönetim Platformu",
+       "how": "Geçmiş çağrı/talep verileri, parsel alanları ve meteorolojik ızgara verilerini LightGBM ve LSTM ağlarıyla işleyerek ilçe/köy ölçeğinde ilaçlama talebi sıcak noktalarını (hotspots) önceden öngören; kiralık drone ekiplerinin güzergâh ve operasyon takvimini optimize eden kiralama yazılımı uygulanır.",
+       "difference": "Çiftçinin bireysel drone satın alma yükümlülüğünü ortadan kaldırarak makine kiralama ve özel hizmet sağlayıcılarının (custom-hiring) rotalamasını yapay zekâ ile planlar.",
+       "overcomes": [
+        "Maliyet & yatırım",
+        "Küçük işletme ölçeği"
+       ],
+       "effect_assumptions": "Maliyet düşüşü ve ilaçlama süresinin 1 günden 3 saate inmesi kazanımı, bölgedeki çeltik üreticilerinin platform üzerinden hizmet kiralama talebi oluşturmasına bağlıdır.",
+       "regulation_fit": "AB Veri Yasası (eu-data-act) doğrultusunda çiftçilerin filo operasyon verilerine erişimi sağlanır.",
+       "premortem": "Çeltik hastalıklarının aynı anda tüm havzada patlak vermesi durumunda filo kapasitesinin yetersiz kalması ve hizmet gecikmeleri.",
+       "min_experiment": "Belirli bir çeltik havzasında en az 10 parseli kapsayan pilot bir kiralama ağında LSTM tabanlı talep tahmin doğruluğu ve drone intikal süreleri ölçülür; başarı eşiği talep karşılamada %85 zamanında müdahale oranıdır."
+      }
+     ]
+    },
+    "en": {
+     "title": "AI and Software-Driven Targeted Spraying and Demand Management in Rice",
+     "finding": "According to this analysis, AI research in rice protection centers on dual-drone platforms, pre-symptomatic disease forecasting via microclimate data, and reverse weed detection algorithms.",
+     "problem": "Blanket spraying across entire paddy fields leads to excessive chemical application, high production costs, and environmental hazards. Inability to detect diseases prior to visual symptom development, coupled with weed occlusion in dense canopy, delays intervention. Additionally, individual acquisition costs of autonomous spraying hardware are prohibitive for smallholders.",
+     "existing": [
+      {
+       "what": "Dual-drone computer vision and spot-spraying system",
+       "where": "India",
+       "how": "Drone 1 captures high-resolution imagery and classifies diseases via an EfficientNet-B7 and Swin Transformer hybrid model (99.30% accuracy); Drone 2 is autonomously dispatched to GPS-tagged locations to spot-spray only affected foliage.",
+       "pros": "Significantly minimizes chemical wastage and demonstrates high classification accuracy.",
+       "cons": "Requires two distinct drone units and acts only after physical leaf symptoms manifest visually.",
+       "source_dois": [
+        "10.65521/ijacect.v15i2.3696"
+       ]
+      },
+      {
+       "what": "Reverse weed detection pipeline in paddy fields",
+       "where": "India",
+       "how": "A Faster R-CNN (ResNet50 + FPN) trained on 11,045 field images first localizes rice plants and infers weeds from residual foliage under variable lighting and occlusions.",
+       "pros": "Achieved a weed-mask recall of 0.8799 despite varying soil textures and natural illumination.",
+       "cons": "Not evaluated in real-time edge processing integrated directly with variable-rate spray nozzles.",
+       "source_dois": [
+        "10.1109/iccsce69880.2026.11750554"
+       ]
+      },
+      {
+       "what": "Pre-symptomatic sheath blight prediction using IoT and HTM",
+       "where": "India, Tanzania",
+       "how": "Temperature, humidity, and rainfall data acquired from IoT nodes are processed by a Hierarchical Temporal Memory (HTM) architecture to forecast disease outbreaks prior to visual signs.",
+       "pros": "Enables proactive warning with up to 94% prediction accuracy.",
+       "cons": "Lacks spatial coordinate generation for targeted spot-sprayers, yielding only temporal risk metrics.",
+       "source_dois": [
+        "10.3844/jcssp.2025.2557.2569"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Integrated Decision Support Software Linking Early Warning to Drone Spot-Spraying",
+       "how": "Implement an integrated software pipeline that processes paddy IoT data (temperature, humidity, rainfall) via HTM or XGBoost models to compute pre-symptomatic disease risk indices; once thresholded, it triggers autonomous UAV reconnaissance to verify lesions via EfficientNet/Swin Transformer and generate localized spot-spraying missions.",
+       "difference": "Bridges the gap between purely visual, post-symptom UAV spraying and non-spatial microclimate sensor predictions to deliver both temporal and spatial targeting.",
+       "overcomes": [
+        "Görüş engeli (yaprak, örtüşme)",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "Pesticide and labor savings depend on continuous IoT node telemetry and model generalization across diverse rice cultivars.",
+       "regulation_fit": "Complies with EU Data Act (eu-data-act) for connected device data access; connected modules must meet EU Cyber Resilience Act (eu-cra) standards.",
+       "premortem": "Failure of IoT field hardware or wireless signal disruption caused by harsh paddy floodwater environments disabling the early prediction chain.",
+       "min_experiment": "Deploy 3 IoT sensor nodes and a single scout UAV over a 1-hectare rice plot to validate spray volume reduction and lesion identification relative to blanket spraying; benchmark threshold is >90% pre-symptomatic warning accuracy."
+      },
+      {
+       "title": "Predictive UAV Fleet Management and Custom-Hiring Service Platform",
+       "how": "Deploy a logistics and service-hiring software platform utilizing LightGBM and LSTM networks trained on historical demand queries, parcel footprints, and rainfall grids to identify disease spray hotspots and optimize scheduling for shared drone spraying teams.",
+       "difference": "Eliminates individual farmer capital expenditure barriers by dynamically scheduling and routing shared custom-hiring UAV sprayer fleets based on predictive AI.",
+       "overcomes": [
+        "Maliyet & yatırım",
+        "Küçük işletme ölçeği"
+       ],
+       "effect_assumptions": "Cost reduction and operational gains (compressing spraying time from a full day to 3 hours) rely on sufficient farmer participation in service aggregation.",
+       "regulation_fit": "Aligns with EU Data Act (eu-data-act) by allowing agricultural operators and contractors uninhibited access to machine usage data.",
+       "premortem": "Widespread synchronous disease outbreaks across a single basin exceeding contractor UAV fleet capacity and resulting in delayed interventions.",
+       "min_experiment": "Run a pilot routing trial across at least 10 rice fields using LSTM demand predictions to evaluate dispatch response times; benchmark threshold is an 85% on-time service delivery rate."
+      }
+     ]
+    },
+    "proposals_meta": [
+     {
+      "type": "software",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-data-act",
+       "eu-cra"
+      ],
+      "source_dois": [
+       "10.65521/ijacect.v15i2.3696",
+       "10.3844/jcssp.2025.2557.2569",
+       "10.1109/dasa63652.2024.10836518"
+      ],
+      "novelty_query": "rice disease AND pre-symptomatic prediction AND drone spot spraying"
+     },
+     {
+      "type": "business",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "strong",
+       "field": "strong",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-data-act"
+      ],
+      "source_dois": [
+       "10.33545/2618060x.2026.v9.i3sc.95675",
+       "10.47772/ijriss.2026.100800771",
+       "10.3390/su13052618"
+      ],
+      "novelty_query": "drone spraying AND custom hiring service AND machine learning demand mapping"
+     }
+    ]
+   },
+   "relevance": {
+    "tr": "Çeltik üretiminde hastalıklar ve yabancı otlar verim kayıplarına yol açmakta, geleneksel yeknesak ilaçlama ise yüksek maliyet ve kimyasal atığa neden olmaktadır; yapay zekâ ve yazılım destekli hedefli ilaçlama doğrudan uygulanabilirdir.",
+    "en": "Diseases and weeds in paddy fields cause yield losses, while conventional blanket spraying leads to high costs and chemical waste; AI and software-driven targeted spraying is directly applicable."
+   },
+   "sources": [
+    {
+     "doi": "10.1109/iccsce69880.2026.11750554",
+     "title": "Reverse Weed Detection in Paddy Fields Using Computer Vision and Machine Learning",
+     "year": 2026,
+     "countries": [
+      "IN"
+     ]
+    },
+    {
+     "doi": "10.33545/2618060x.2026.v9.i3sc.95675",
+     "title": "Machine learning and deep learning mapping of plant-protection and sprayer demand to target drone-spraying services across Indian districts",
+     "year": 2026,
+     "countries": [
+      "IN"
+     ]
+    },
+    {
+     "doi": "10.47772/ijriss.2026.100800771",
+     "title": "Accepting the Digital Plow: An Empirical Analysis of Internet of Things (Iot) Acceptance among Paddy Planters in Kedah, Malaysia",
+     "year": 2026,
+     "countries": [
+      "MY"
+     ]
+    },
+    {
+     "doi": "10.1016/j.compag.2020.105590",
+     "title": "Weed density classification in rice crop using computer vision",
+     "year": 2020,
+     "countries": [
+      "PK"
+     ]
+    },
+    {
+     "doi": "10.1109/dasa63652.2024.10836518",
+     "title": "Decision Making in Precision Agriculture Using IoT and Machine Learning: A Focus on Rice Diseases",
+     "year": 2024,
+     "countries": [
+      "IN"
+     ]
+    },
+    {
+     "doi": "10.65521/ijacect.v15i2.3696",
+     "title": "Early Detection of Paddy Crop Diseases Using Drone Images and Machine Learning–Deep Learning Techniques",
+     "year": 2026,
+     "countries": [
+      "IN"
+     ]
+    },
+    {
+     "doi": "10.11591/ijece.v12i6.pp6022-6033",
+     "title": "Internet of things implementation and analysis of fuzzy Tsukamoto in prototype irrigation of rice",
+     "year": 2022,
+     "countries": [
+      "ID"
+     ]
+    },
+    {
+     "doi": "10.3844/jcssp.2025.2557.2569",
+     "title": "Internet of Things and Human Neocortex Inspired Algorithms for the Plant Disease Prediction-Sheath Blight for Paddy Plant",
+     "year": 2025,
+     "countries": [
+      "IN",
+      "TZ"
+     ]
+    },
+    {
+     "doi": "10.47392/irjash.2021.140",
+     "title": "Pest Detection for Rice Using Artificial Intelligence",
+     "year": 2021,
+     "countries": [
+      "IN"
+     ]
+    },
+    {
+     "doi": "10.32634/0869-8155-2021-345-2-90-94",
+     "title": "Recognizing rice diseases with modern computer vision techniques",
+     "year": 2021,
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "doi": "10.1007/s00521-025-11382-4",
+     "title": "A generalized leaf disease recognition of various crops and vegetables through computer vision and machine learning",
+     "year": 2025,
+     "countries": [
+      "BD"
+     ]
+    },
+    {
+     "doi": "10.1016/j.compag.2019.04.009",
+     "title": "Development of a positioning system using UAV-based computer vision for an airboat navigation in paddy field",
+     "year": 2019,
+     "countries": [
+      "CN",
+      "JP"
+     ]
+    },
+    {
+     "doi": "10.1038/s41598-025-08071-6",
+     "title": "An automated hybrid deep learning framework for paddy leaf disease identification and classification",
+     "year": 2025,
+     "countries": [
+      "IN"
+     ]
+    },
+    {
+     "doi": "10.3390/su13052618",
+     "title": "Evaluating Farm Management Performance by the Choice of Pest-Control Sprayers in Rice Farming in Japan",
+     "year": 2021,
+     "countries": [
+      "JP"
+     ]
+    },
+    {
+     "doi": "10.1504/ijesms.2026.156952",
+     "title": "Intelligent paddy leaf disease detection and automated pesticide spraying using AI and IoT",
+     "year": 2026,
+     "countries": []
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "Doğruluk & hata payı",
+     "en": "Accuracy & error rate",
+     "n": 3
+    },
+    {
+     "tr": "Maliyet & yatırım",
+     "en": "Cost & investment",
+     "n": 3
+    },
+    {
+     "tr": "Veri & bağlantı",
+     "en": "Data & connectivity",
+     "n": 3
+    },
+    {
+     "tr": "İşçilik & ergonomi",
+     "en": "Labour & ergonomics",
+     "n": 2
+    },
+    {
+     "tr": "Görüş engeli (yaprak, örtüşme)",
+     "en": "Occlusion (leaves, overlap)",
+     "n": 1
+    },
+    {
+     "tr": "Dar alan (sıra arası, sera koridoru)",
+     "en": "Narrow space (rows, greenhouse aisles)",
+     "n": 1
+    },
+    {
+     "tr": "Küçük işletme ölçeği",
+     "en": "Small farm scale",
+     "n": 1
+    }
+   ],
+   "novelty": [],
+   "checks": {
+    "issues": [
+     {
+      "kind": "unsourced_number",
+      "detail": [
+       "85%",
+       "90%"
+      ]
+     }
+    ]
+   }
+  },
+  "audit": null
+ }
+}

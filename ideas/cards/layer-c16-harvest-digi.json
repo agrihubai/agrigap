@@ -1,0 +1,253 @@
+{
+ "id": "layer:c16:harvest:digi",
+ "created": "2026-12-28T06:19:50.886088+00:00",
+ "candidate": {
+  "id": "layer:c16:harvest:digi",
+  "type": "layer",
+  "crop": "c16",
+  "op": "harvest",
+  "layer": "digi",
+  "w": 3,
+  "tr": 1,
+  "es": 0,
+  "eu": 2,
+  "score": 0.903,
+  "regulations": [
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act"
+  ],
+  "target": "TRG-061",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ],
+  "other_layer": "mech",
+  "other_w": 31
+ },
+ "query": "(artichoke) AND (harvesting OR harvester OR harvest OR picking) AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+ "published": false,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "date": "2026-12-28",
+   "status": "rejected",
+   "reason": "unsourced_number: ['90%']",
+   "content": {
+    "relevant": true,
+    "relevance_reason": {
+     "tr": "Enginarda hasat olgunluğunun (başların çeşide göre 2/3 boyutuna ulaşması) ve sürgün üzerindeki ana baş ile yan başların tespit edilerek hasat edilmesi işçilik gerektirmekte olup görüntü işleme ve yapay zekâ ile otomasyona elverişlidir.",
+     "en": "Artichoke harvesting requires determining harvest maturity (heads reaching 2/3 of their size depending on variety) and distinguishing between the main head and side heads on a shoot, which is suitable for automation via computer vision and AI."
+    },
+    "tr": {
+     "title": "Enginar Hasadında Olgunluk Tespiti ve Seçici Hasat Odaklı Yapay Zekâ Yazılımları",
+     "finding": "Bu analize göre enginarda yapay zekâ çalışmaları gıda sanayisinde manipülasyon için bilgisayarlı görü ve fide/bitki üzerinde YOLOv5 ile tespit düzeyinde kalmış; tarlada olgunluk derecesine göre seçici hasat kararı veren entegre yazılımlara taranan kaynaklarda rastlanmamıştır.",
+     "problem": "Enginar hasadında başın genellikle bir veya iki yaprakla kesilmesi gerekmekte, bir sürgünden bir ana baş ve genellikle iki yan baş oluşmaktadır; hasat olgunluğu ise başların çeşide göre 2/3 boyutuna ulaşmasıyla belirlenmektedir. Tarlada bu seçici kriterlere göre çalışacak yapay zekâ yazılımlarının eksikliği, hasatta iş gücü bağımlılığına ve hata payına yol açmaktadır.",
+     "existing": [
+      {
+       "what": "YOLOv5 tabanlı enginar tespiti",
+       "where": "Türkiye",
+       "how": "Derin öğrenme ve görüntü işleme teknikleri kullanılarak enginar fideleri/bitkileri üzerindeki enginarların tespiti ve sınıflandırılması gerçekleştirilmiştir.",
+       "pros": "Tarımsal verileri analiz etmede yüksek doğruluk ve kesintisiz çalışma potansiyeli sunmaktadır.",
+       "cons": "Çalışma tespit aşamasındadır; tarlada anlık 2/3 boyut olgunluğu ölçümü ve kesim yönlendirmesi sağlayan saha doğrulaması yer almamaktadır.",
+       "source_dois": [
+        "10.31015/jaefs.2024.1.19"
+       ]
+      },
+      {
+       "what": "Gıda endüstrisinde enginar manipülasyonu için bilgisayarlı görü ve robotik sistem",
+       "where": "İspanya ve İtalya",
+       "how": "Paralel robot manipülatörü, vakumlu vantuz uç elemanı ve alma-bırakma işlemleri için geliştirilen bilgisayarlı görü yazılımı bir arada kullanılmıştır.",
+       "pros": "Hızlı manipülasyon ve tutma kabiliyeti sağlamaktadır.",
+       "cons": "Tarla içi hasat koşulları yerine gıda işleme tesisindeki düzenli ortama yönelik tasarlanmıştır.",
+       "source_dois": [
+        "10.1155/2014/345291"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "2/3 Boyut Eşiği ve Baş Hiyerarşisi Odaklı Seçici Hasat Görü Yazılımı",
+       "how": "YOLOv5 tespit modelinin üzerine, enginar başının çeşide özgü 2/3 olgunluk boyutuna ulaşıp ulaşmadığını piksel referanslarıyla hesaplayan ve sürgündeki ana baş ile iki yan başı ayırt eden bir karar destek algoritması entegre edilir. Kesim yapılacak 1-2 yapraklı sap noktasını tespit ederek hasat kararı üretir.",
+       "difference": "Mevcut çözüm yalnızca bitki üzerinde tespit yaparken, bu öneri morfolojik olgunluk kriterini (2/3 boyut) ve ana/yan baş ayrımını doğrudan kesim koordinatına dönüştürür.",
+       "overcomes": [
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "İş gücü ve maliyet tasarrufu, kameranın tarladaki yaprak gölgelemesi ve değişken ışık koşullarında 2/3 boyut ölçümünü doğru yapabilmesine ve kesim hatalarını minimize etmesine bağlıdır.",
+       "regulation_fit": "Tarımsal yazılım bileşenleri açısından Siber Dayanıklılık Yasası (Tüzük (AB) 2024/2847) güvenlik kurallarına uygun geliştirilmeli ve veri paylaşımı Veri Yasası (Tüzük (AB) 2023/2854) çerçevesinde çiftçi erişimine açık tutulmalıdır.",
+       "premortem": "Farklı enginar çeşitlerinde yaprak örtüsünün başları kapatması durumunda kameranın boyutu eksik ölçmesi ve olgunlaşmış başların hasat edilememesi sonucu ürünün kartlaşması.",
+       "min_experiment": "Farklı gün ışığı koşullarında 50 adet enginar sürgününde 2/3 boyut ve ana/yan baş ayrımının yazılımla ölçülerek manuel kumpas ölçümleriyle karşılaştırılması; en az %90 doğruluk eşiği."
+      },
+      {
+       "title": "Saha Tipi Seçici Hasat Robotu İçin Gömülü Görsel Rehberlik Sistemi",
+       "how": "Gıda işlemede kullanılan vakum/tutucu yaklaşımlarından ve bilgisayarlı görü prensiplerinden yararlanılarak, tarlada traktör veya otonom platform üzerine takılan, derinlik kameralı ve kenar yapay zekâ (Edge AI) işlemcili bir yönlendirme donanım-yazılım kiti oluşturulur. Sistem tespit ettiği olgun başı kavrayıp kesmesi için manipülatöre anlık koordinat iletir.",
+       "difference": "Gıda sanayisindeki sabit pick-and-place düzeni yerine, tarla içi sarsıntı ve değişken koordinatları tolere eden gerçek zamanlı bir kontrol döngüsü sunar.",
+       "overcomes": [
+        "Maliyet & yatırım",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "Sistem amortismanı ve maliyet avantajı, robotik sistemin saatlerce kesintisiz çalışabilmesine ve insan işçiliğine kıyasla ürün zedelenmesini artırmamasına bağlıdır.",
+       "regulation_fit": "Makineye gömülü yapay zekâ bileşeni olarak AB Yapay Zekâ Yasası (Tüzük (AB) 2024/1689, değişiklik: 2026/1744) kapsamındaki yüksek risk takvimine (Ağustos 2028) tabi olup, telemetri verileri Veri Yasası (Tüzük (AB) 2023/2854) uyarınca sağlanmalıdır.",
+       "premortem": "Çamurlu ve engebeli tarla zemininde titreşim kaynaklı görüntü bulanıklığı nedeniyle manipülatörün yanlış yaprak veya sapı kesmesi.",
+       "min_experiment": "Mobil bir taşıyıcı üzerinde 20 enginar ocağında gerçek zamanlı yönlendirme gecikmesinin ve hedef konumlandırma sapmasının test edilmesi; sapmanın 1 cm altında kalması."
+      }
+     ]
+    },
+    "en": {
+     "title": "Artificial Intelligence Software for Maturity Assessment and Selective Harvesting in Artichokes",
+     "finding": "According to this analysis, AI applications in artichoke have been confined to computer vision for food industry manipulation and YOLOv5-based plant detection; integrated software capable of selective field harvesting based on maturity criteria was not found in the reviewed literature.",
+     "problem": "During artichoke harvesting, heads generally need to be cut with one or two leaves, typically distinguishing one main head from two side heads per shoot, with maturity defined as heads reaching 2/3 of their size. The absence of field-ready AI software tailored to these selective harvesting parameters results in labor dependency and margin of error.",
+     "existing": [
+      {
+       "what": "YOLOv5-based artichoke detection",
+       "where": "Turkey",
+       "how": "Deep learning and image processing techniques were employed to detect and classify artichokes on seedlings/plants.",
+       "pros": "Offers high accuracy in analyzing agricultural data with potential for continuous operation.",
+       "cons": "Limited to detection; lacks field validation for real-time 2/3 size maturity estimation and selective cutting guidance.",
+       "source_dois": [
+        "10.31015/jaefs.2024.1.19"
+       ]
+      },
+      {
+       "what": "Computer vision and robotics for artichoke manipulation in the food industry",
+       "where": "Spain and Italy",
+       "how": "A parallel robot manipulator, custom vacuum suction cup, and computer vision software were implemented for pick-and-place operations.",
+       "pros": "Enables fast handling and manipulation.",
+       "cons": "Designed for structured food processing plant environments rather than dynamic in-field harvesting conditions.",
+       "source_dois": [
+        "10.1155/2014/345291"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Selective Harvest Vision Software Focused on the 2/3 Size Threshold and Head Hierarchy",
+       "how": "Integrates a decision algorithm on top of YOLOv5 detection to calculate whether an artichoke head has reached the variety-dependent 2/3 maturity size using pixel metrics, differentiating the main head from side heads and locating the cutting point with 1-2 leaves.",
+       "difference": "Unlike existing detection-only models, this directly translates morphological maturity criteria (2/3 size) and shoot hierarchy into actionable harvest decisions.",
+       "overcomes": [
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "Labor and cost impact depends on the camera's ability to accurately measure the 2/3 size under dense foliage occlusion and variable lighting, minimizing cutting mistakes.",
+       "regulation_fit": "Software components must adhere to cybersecurity obligations under the Cyber Resilience Act (Regulation (EU) 2024/2847) and data access requirements under the EU Data Act (Regulation (EU) 2023/2854).",
+       "premortem": "Dense leaf occlusion across varied cultivars leading to underestimated head dimensions, causing mature heads to be skipped and overripen.",
+       "min_experiment": "Evaluate 50 artichoke shoots across varying daylight conditions to benchmark software-estimated 2/3 sizing and hierarchy against manual caliper measurements; target accuracy threshold of at least 90%."
+      },
+      {
+       "title": "Embedded Vision-Guidance System for Field-Deployable Selective Harvesters",
+       "how": "Adapts post-harvest computer vision and gripping insights into a field-ready hardware-software kit mounted on a tractor or cart, equipped with depth cameras and edge AI processing to provide real-time spatial coordinates for an arm to grip and cut mature heads.",
+       "difference": "Replaces fixed factory pick-and-place workflows with a real-time, shock-resilient vision control loop tailored to unstructured field terrain.",
+       "overcomes": [
+        "Maliyet & yatırım",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "Return on investment depends on the system operating continuously for extended hours without causing more product damage than manual labor.",
+       "regulation_fit": "As an embedded AI machinery system, it falls under the Machinery Regulation and the high-risk timeline (August 2028) of the EU AI Act (Regulation (EU) 2024/1689, amended by 2026/1744), with operational data covered by the Data Act (Regulation (EU) 2023/2854).",
+       "premortem": "Ground vibrations in muddy, irregular fields causing motion blur, leading the end-effector to sever incorrect stems or leaves.",
+       "min_experiment": "Deploy on a mobile platform across 20 artichoke plants to evaluate real-time guidance latency and targeting deviation; success threshold set at under 1 cm spatial error."
+      }
+     ]
+    },
+    "proposals_meta": [
+     {
+      "type": "software",
+      "grades": {
+       "problem": "strong",
+       "evidence": "medium",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-cra",
+       "eu-data-act"
+      ],
+      "source_dois": [
+       "10.31015/jaefs.2024.1.19"
+      ],
+      "novelty_query": "artichoke AND maturity AND detection AND YOLO AND harvest"
+     },
+     {
+      "type": "machine",
+      "grades": {
+       "problem": "strong",
+       "evidence": "medium",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "medium"
+      },
+      "regulations": [
+       "eu-ai-act",
+       "eu-data-act",
+       "eu-cra"
+      ],
+      "source_dois": [
+       "10.1155/2014/345291",
+       "10.31015/jaefs.2024.1.19"
+      ],
+      "novelty_query": "artichoke AND robotic AND harvesting AND vision AND manipulator"
+     }
+    ]
+   },
+   "relevance": {
+    "tr": "Enginarda hasat olgunluğunun (başların çeşide göre 2/3 boyutuna ulaşması) ve sürgün üzerindeki ana baş ile yan başların tespit edilerek hasat edilmesi işçilik gerektirmekte olup görüntü işleme ve yapay zekâ ile otomasyona elverişlidir.",
+    "en": "Artichoke harvesting requires determining harvest maturity (heads reaching 2/3 of their size depending on variety) and distinguishing between the main head and side heads on a shoot, which is suitable for automation via computer vision and AI."
+   },
+   "sources": [
+    {
+     "doi": "10.1155/2014/345291",
+     "title": "Soft Robotic Manipulation of Onions and Artichokes in the Food Industry",
+     "year": 2014,
+     "countries": [
+      "ES",
+      "IT"
+     ]
+    },
+    {
+     "doi": "10.31015/jaefs.2024.1.19",
+     "title": "Detection of artichoke on seedling based on YOLOV5 model",
+     "year": 2024,
+     "countries": [
+      "TR"
+     ]
+    },
+    {
+     "doi": "10.1016/j.still.2022.105344",
+     "title": "Parametric analysis and numerical optimisation of Jerusalem artichoke vibrating digging shovel using discrete element method",
+     "year": 2022,
+     "countries": [
+      "CN",
+      "GH"
+     ]
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "Doğruluk & hata payı",
+     "en": "Accuracy & error rate",
+     "n": 1
+    },
+    {
+     "tr": "Maliyet & yatırım",
+     "en": "Cost & investment",
+     "n": 1
+    }
+   ],
+   "novelty": [],
+   "checks": {
+    "issues": [
+     {
+      "kind": "unsourced_number",
+      "detail": [
+       "90%"
+      ]
+     }
+    ]
+   }
+  },
+  "audit": null
+ }
+}

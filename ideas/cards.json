@@ -1,6 +1,32 @@
 {
- "generated": "2026-12-25T06:01:40.000996+00:00",
+ "generated": "2026-12-28T06:19:50.892074+00:00",
  "cards": [
+  {
+   "id": "layer:c16:harvest:digi",
+   "file": "layer-c16-harvest-digi.json",
+   "type": "layer",
+   "crop": "c16",
+   "op": "harvest",
+   "layer": "digi",
+   "status": "rejected",
+   "published": false,
+   "created": "2026-12-28T06:19:50.886088+00:00",
+   "title_tr": "Enginar Hasadında Olgunluk Tespiti ve Seçici Hasat Odaklı Yapay Zekâ Yazılımları",
+   "title_en": "Artificial Intelligence Software for Maturity Assessment and Selective Harvesting in Artichokes"
+  },
+  {
+   "id": "transfer:c36:spray:digi",
+   "file": "transfer-c36-spray-digi.json",
+   "type": "transfer",
+   "crop": "c36",
+   "op": "spray",
+   "layer": "digi",
+   "status": "rejected",
+   "published": false,
+   "created": "2026-12-28T06:17:24.640254+00:00",
+   "title_tr": "Çeltikte Yapay Zekâ ve Yazılım Tabanlı Hedefli İlaçlama ve Talep Yönetimi",
+   "title_en": "AI and Software-Driven Targeted Spraying and Demand Management in Rice"
+  },
   {
    "id": "layer:c10:prune:digi",
    "file": "layer-c10-prune-digi.json",

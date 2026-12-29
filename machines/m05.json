@@ -1,0 +1,836 @@
+{
+ "machine": "m05",
+ "group": "tillage",
+ "tr": "dipkazan",
+ "en": "subsoiler",
+ "es": "subsolador",
+ "date": "2026-12-29",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Prueban técnicas de drenaje para mejoramiento productivo de suelos",
+   "text": "",
+   "outlet": "Universidad Nacional del Litoral",
+   "date": "2024-10-23",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTDhoNURHYkZRemJpQU5zMmNBeEhfYWZFclBIdFozdnJBVWJpZDlBdVpPVEJjXzBLN3MxMkNnRnJ0UkxqMV83VDV6Qlh3dW1LZGN5Y1JUV0toSzVlT3l5QU1vTVowclR0Y011WFduV3loNWJ5SG81VE5UWTFTaWp2N1RMbGZkNmtJOFY2TGRTZ25YRERxTXlSX2J6UjFqMU1uWWRNaXhxbGZXWkNQanNCSUlUVUhFdw?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Ofrecieron charla sobre forestación comercial en establecimientos ganaderos.",
+   "text": "",
+   "outlet": "Todo El Campo",
+   "date": "2024-03-21",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVFhkSFp3RWdrR2hNenZ4QlF1cXlKa3hrTTRpT0ozQVRQUW9QLXpmRkNTUnpzWHBrTUpJSmp0dFlOSm5odU02bnlNc3RWems4dlV4WXNVU3VzeFA1OTZyMzN4SnNDQ1hIOHE2VVc3N1FxVmZNMmZvclNWUnd0ZEJDaVhUYno4YU9ERmpTY0U2OUlEbTc5OThOdjE5dFluTjdEZDM0aVNR?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "New Erth Panbuster Drill aimed at cutting establishment costs goes on Irish tour",
+   "text": "",
+   "outlet": "Irish Farmers Journal",
+   "date": "2026-08-26",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONFE0RHZQQ285UWtsdXVLaXh1d2JmbnltR04zQWNORDRqWmZ1Qm1qMTg1OW8wYklXQ0tVZHJkNDUyRjh1bmFCVFQyU2toUkxFZ2JsWVdvNlFYcVBoYUR2NGZhZFNWN2NadVNmTlVVOHJnckEtenc4X0tkQkstRE12UmRLdTloZ1hWd2RTVXJONVJPV2ZkdUdZZF9UeGpoaVF5WkctejJQMUwyMDV5NEFwRjAyRXdpZ3ZqWWlPaUhWZ2NDQXZTa2dEM2wzMGNrWkV2NTJidUpRa3ZLZw?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Delmade subsoiler proven in the field",
+   "text": "",
+   "outlet": "Tasmanian Country Newspaper",
+   "date": "2026-03-27",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXNiQkpIYnhlODlJRGpJYTVrN1lpckJhYnpfTnBULVRSQ0RXTE12azh5d3psZ21vaC01WHZFd0NfdEdwYUVCN25IRkhjZ1FRa2dFdzBtaTJ2Mk40ZlhVbUFpR2k5VFkzN3BDRDlsLTQ2RkZpRTZrUkM2VEZQZmZQZFJhaDRxazA2SU9mSTFtdUxkdy0yZXc?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Cereals 2026: Erth Engineering Panbuster drill breaks surface",
+   "text": "",
+   "outlet": "Irish Farmers Journal",
+   "date": "2026-06-22",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVXpUVFZmYVQ5OC1DYUdRdVM2cWthMXo5Z01XRDRQOG9zRUZuTjlJdnVNYXJPOGVnczdfMkxCQ3ptTjZYWkFPRDRNQ0phdFBsYnVBVHB2UkZSekx2Xzl3UFhvNkJlQURaLV80aEpVRTlqU2lTS0c0alI5YUN6TGYtdVI5Nmx2eWlhNWlaRDBWVjVhekRZX3l6Y1lXeXNRYjNOTFItSUN0dlNUVmI5T3ltbG4yQnhmUmYxT2RucWNCTQ?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Lemken introduces new subsoiler",
+   "text": "",
+   "outlet": "Irish Farmers Journal",
+   "date": "2025-09-03",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUXFxN1I5VUY1RmxpT3ZydzNzdC1oOHV5cUY4d3hLRlEtbmVxdjZYVENsWGt3RWVwODlGYVFDSjlMUXQ0N01QVXp5UzVGNkYya0hGZXZ5MGtOYUZIazhJRHJrX25WNUpMazdnMUg0QWRuLVVhSXc3NS1nSlJNUjdlaWZmUzYzclpUV1lZ?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Nate Ray - De Jager Farms | Solution Center for Nutrient Management",
+   "text": "",
+   "outlet": "UC Agriculture and Natural Resources",
+   "date": "2025-03-23",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNamVNR01BX3pGeGw4cWVOeTdTbVBSX0hDeG9fM1VKdlkwQk8wbHFYa3JleEFGeXU5Y0NNcHl3Y1A0RlpYNllrN3Q5bXA2Z3V6MnIxaFE0QU53OE5ZLVB2LVBJUXNvcGQ2Mi1yTTZtNlVQTzFCSl9HYkFKNzNsSm8xVk1iOGx3UEJaOFE?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Woman Killed After Crash With Sugar Cane Tractor in Vermilion Parish",
+   "text": "",
+   "outlet": "KPEL 96.5",
+   "date": "2025-05-28",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HRVFjbTFXVklVcnNISG9GcER0VDJ6SHhlZzZUdjJER2dpRS0zRmR2QVpOV3htYURTM290ckVHT2taX3FvYmZxeDFUdUtDRUdfbldsS0ZOZTBKVlpCYWZEa2JvSkRNS0dDaVB5U2w3bVlyUQ?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yerli Yapım Çift Çeker Bir Traktörün Güç İletim ve Hidrolik Sisteminin Performansının Belirlenmesi",
+   "text": "Bu çalışma ile yerli bir traktör firması tarafından geliştirilen powershift mekanizmasına sahip traktörün tarla testleri yapılarak sistemin performansının ortaya koyulması amaçlanmıştır. Denemelerde kullanılan traktör 140 BG’ne sahiptir. Denemeler çizel, dipkazan, diskaro, pulluk, rotovatör ve pülverizatör ile yapılarak; tork metre, manyetik sensör, load pin, basınç sensörleri, yakıt sayacı kullanılarak kuyruk mili torku, patinaj, çeki kuvveti, yakıt sarfiyatı ölçüm düzenekleri oluşturulmuştur. Testlerden önce bu ölçüm düzeneklerinin kalibrasyonları yapılmıştır. Ölçüm sonuçlarının ortalaması, maksimum ve minimum değerler, varyasyon katsayısı, standart sapma ve tek yönlü varyans analizi gibi parametreler ile sonuçlar istatistiksel olarak değerlendirilmiştir. Çalışmalar traktörün 1000 rpm devrinde ve M3 viteste gerçekleştirilmiştir Çalışma kumlu-tın bünyeli, %19.2 nem içeriğine sahip ve 2.",
+   "outlet": "ANADOLU JOURNAL OF AGRICULTURAL SCIENCES",
+   "date": "2026",
+   "url": "https://doi.org/10.7161/omuanajas.1698040",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S9"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tarımsal işletmecilik kararları için konum belirleme esaslı veri toplama sistemi geliştirilmesi ve CBS ile haritalama",
+   "text": "Traktör, tarımsal işletmelerde güç kaynağı görevi görmekte ve çoğu alet ekipman traktör ile çalıştırılmaktadır. Temel işletmecilik verilerinin elde edilebilmesi için traktör-makina işleyişi üzerinde etkili faktörlerin ölçülmesi önemlidir. Bu faktörler sayesinde traktör-makina ikilisinin tarla performansı hakkında karar vermemiz kolaylaşır. Bu çalışmada; konum belirlemek için bir GNSS alıcısı kullanılmış, başlıca işletmecilik verilerinden çeki kuvveti, patinaj, yakıt tüketimi ve kuyruk mili torkunun belirlenmesinde kullanılan sensörler traktöre bağlanmış ve bu sensörlerden gelen sinyalleri algılayan verileri hafıza kartına kayıteden bir veri toplama cihazı oluşturulmuştur. Veri toplama sisteminin denemelerini yapmak amacıyla bölünmüş parseller deneme deseni seçilmiş ve arazi homojenliğini sağlamak amacıyla sırasıyla dipkazan, dikli tırmık ve tesviye küreği ile toprak işlemeler yapılmıştır",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7241778164",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S10"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Influencia de profundidad de trabajo en la fuerza de corte del subsolador vibratorio",
+   "text": "Introducción: Aborda la predicción de fuerzas de corte en subsoladores vibratorios para optimizar diseño y eficiencia energética, con variación de la fuerza como una función polinómica, buscando reducción de tracción por vibraciones en suelo ferralítico. Objetivos: Analizar mediante el método de elementos finitos (MEF) la influencia de la profundidad de trabajo (100 – 400 mm) y el efecto de vibraciones forzadas en la tracción durante el recorrido de la herramienta. Metodología: Se usó SolidWorks Simulation con Drucker-Prager lineal (cohesión 50 kPa, fricción 33°, módulo 44 MPa) en un bloque de 2×1×0.9 m. Simulando cuatro profundidades a 0.8 ms-1, con y sin vibración (14 Hz, 11 mm). Resultados: Fuerzas crecieron polinómicamente con la profundidad. Sin vibración, la tracción máxima subió de 3.2 kN (100 mm) a 14.1 kN (400 mm). Con vibración, la tracción máxima y estabilizada se redujeron ~4",
+   "outlet": "Ingeniería Agrícola y Biosistemas",
+   "date": "2026",
+   "url": "https://doi.org/10.5154/r.inagbi.2026.08.030",
+   "countries": [
+    "CU"
+   ],
+   "via": "OpenAlex",
+   "id": "S11"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Reducción de la impedancia mecánica del suelo por medios mecánicos y biológicos",
+   "text": "En Argentina predomina el sistema de Siembra Directa sin labranza de los suelos. Con el objetivo de aumentar la capacidad de trabajo (ha/hora) las máquinas y tractores utilizados son cada vez más grandes y pesados. A causa del tráfico repetido de la maquinaria agrícola se genera compactación en el suelo siendo una de las principales causas de degradación de la calidad física del mismo. Una de las formas de reducir el efecto de la compactación es el uso de descompactadores rígidos como el paratill o el subsolador. Últimamente, además, se ha difundido el uso de cultivos de cobertura para mejorar la actividad biológica y la estructura de los suelos, mediante el crecimiento y exploración de las raíces de los mismos. Se realizó un ensayo donde se evaluó la acción de descompactadores mecánicos y cultivos de cobertura actuando de manera individual y combinada sobre suelos compactados en distint",
+   "outlet": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+   "date": "2026",
+   "url": "https://openalex.org/W7214809705",
+   "countries": [
+    "AR"
+   ],
+   "via": "OpenAlex",
+   "id": "S12"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "INFLUENCIA DE CUATRO SISTEMAS DE LABOREO EN LAS PROPIEDADES FÍSICAS DE UN FLUVISOL Y EN EL BALANCE ENERGÉTICO EN CULTIVOS DE RAÍCES Y TUBÉRCULOS",
+   "text": "En los ultimos anos ha crecido la cantidad de energia que se invierte en los cultivos por el uso de fertilizantes, combustible y maquinaria, sin embargo las tecnologias de labranza no han evolucionado con igual rapidez. La presente investigacion evaluo cuatro sistemas de laboreo (laboreo tradicional T1, laboreo con multiarado y grada de discosT2, laboreo con fresadora y subsolador T3 y laboreo con grada de discos y subsolador T4) y su influencia en la evolucion de las propiedades del suelo, a traves de la produccion de cultivos de raices y tuberculos (papa, boniato y yuca) y su consumo energetico, en un fluvisol con textura franco arcilloso de la provincia cubana de Granma. Las tecnologias de labranza minima presentaron mejor comportamiento, en particular la tecnologia de multiarado y grada de discos T2, la cual mejora significativamente las propiedades fisicas del suelo y con ello las c",
+   "outlet": "Universidad & Ciencia",
+   "date": "2017",
+   "url": "https://openalex.org/W2641906289",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S13"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Agricultura de precisão em sistema plantio direto: compactação do solo x plantas daninhas",
+   "text": "A sustentabilidade do solo e uma preocupacao global, porem pouco praticada. No ano de 2015, aproximadamente 70% das propriedades rurais brasileiras apresentavam indices de compactacao. Alem dos inumeros problemas relacionados a compactacao do solo como fator determinante ao desenvolvimento de culturas, estudos demonstram uma correlacao entre a compactacao e a dinâmica populacional de plantas daninhas. Neste sentido, o projeto buscou investigar a influencia de diferentes manejos fisicos no solo sob a infestacao de plantas daninhas e a interferencia destes fatores na produtividade da cultura do milho ( Zea mays ). O experimento foi realizado em uma area de producao vegetal do IFRS – Campus Sertao, com um Nitossolo Vermelho conduzido sob tecnicas em agricultura de precisao. A area de 1,5 hectare foi dividida em talhoes (0,5 hectare) que corresponderam a diferentes praticas de manejo do solo",
+   "outlet": "",
+   "date": "2018",
+   "url": "https://openalex.org/W3108468386",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S14"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Produtividade da cevada com diferentes equipamentos de preparo de solo",
+   "text": "Com a utilização da semeadura direta, muitos problemas foram suprimidos, porém outros surgiram, como a compactação do solo provocada pela inadequada regulagem e uso indevido de alguns implementos e máquinas, bem como pela pressão dos rodados de máquinas e implementos no solo durante o tráfego nas lavouras, gerando demanda de romper as comadas compactadas através do preparo do solo. Sendo assim, o objetivo do trabalho foi avaliar equipamentos usados para descompactação do solo, mensurando o perfil de mobilização de solo, a porcentagem de incorporação da palhada e a sua influência na produtividade na cultura da cevada. Foram avaliados 3 subsoladores e um escarificador de diferentes marcas, contendo testemunha sem o uso dos equipamentos. O ensaio foi realizado em delineamento experimental em blocos ao acaso, sendo composto por 5 tratamentos e 4 repetições. Os subsoladores da Terrus® (GTS) e",
+   "outlet": "Conjecturas",
+   "date": "2022",
+   "url": "https://doi.org/10.53660/conj-1877-2p01",
+   "countries": [
+    "BR",
+    "CH",
+    "FR"
+   ],
+   "via": "OpenAlex",
+   "id": "S15"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "DESCOMPACTAÇÃO MECÂNICA E BIOLÓGICA DE UM LATOSSOLO VERMELHO COMPACTADO: INFLUÊNCIA NAS CARACTERÍSTICAS FÍSICAS DO SOLO",
+   "text": "O manejo inadequado dos solos tem agravado os problemas de compactação subsuperficial. O objetivo desse estudo foi avaliar a influência da descompactação mecânica e biológica em atributos físicos de um Latossolo Vermelho compactado em Nova Xavantina - MT. Para isto, foram realizados os tratamentos com e sem U. ruziziensis: sem subsolagem; subsolagem à 0,25 m; subsolagem à 0,4 m. Foram realizadas avaliações através do Método do Perfil Cultural (MPC), resistência mecânica do solo a penetração (RP) e determinação de macroporosidade, microporosidade, porosidade total e densidade. Utilizando o MPC foi possível visualizar a camada compactada de 0,05 até 0,35 m, a região sob ação das hastes do subsolador e, ainda, detectar a ineficiência da subsolagem a 0,25 m na descompactação. A RP confirmou a presença da camada com forte impedimento de crescimento radicular na mesma profundidade. Houve dimin",
+   "outlet": "Global Science and Technology",
+   "date": "2024",
+   "url": "https://openalex.org/W7219335802",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S16"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Urochloa brizantha E Andropogon gayanus EM MONOCULTIVO E CONSÓRCIO SOB DIFERENTES NÍVEIS DE ADUBAÇÃO",
+   "text": "No Tocantins as condições climáticas são favoráveis para cultivo de plantas forrageiras, possibilitando elevada produtividade agrícola. Sendo assim, para solucionar problemas como manejo incorreto de aplicação de espécies forrageiras, insere-se o Sistema de Plantio Direto (SPD). Este trabalho objetivou avaliar o crescimento e tempo de meia vida em braquiarão e andropogon em sistemas de monocultivo e em consórcio sob três níveis de adubação. O experimento ocorreu sob um Latossolo Vermelho distrófico, submetido a 13 anos de cultivo, sendo: 8 anos sob sistema convencional com o uso gradagem aradora e gradagem niveladora; 2 anos sob cultivo mínimo com o uso de subsolador e gradagem niveladora posteriormente e 3 anos sob sistema de plantio direto em profundidade de 0 a 20 cm. As espécies braquiarão e andropogon em consórcio verificou maior altura quando foi aplicado 20% da adubação química e ",
+   "outlet": "DESAFIOS - Revista Interdisciplinar da Universidade Federal do Tocantins",
+   "date": "2021",
+   "url": "https://doi.org/10.20873/uftv8-10287",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S17"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "POSTURA CORPORAL DE UM OPERADOR NA OPERAÇÃO DE MARCAÇÃO DE LINHA PARA ENLEIRAMENTO DE BIOMASSA ENERGÉTICA",
+   "text": "Objetivou-se neste estudo avaliar a postura corporal do trabalhador na operação de marcação de linha para enleiramento de resíduos florestais, visando a melhoria das condições de conforto, segurança e saúde.O estudo foi realizado em uma empresa localizada no município de Arapoti, PR, na operação com um trator-subsolador que realizava a marcação das linhas para a formação de leiras a cada 50 m.A avaliação da postura corporal foi realizada por meio de filmagens do posto de trabalho, identificando as posturas típicas adotadas pelo trabalhador, sendo os dados analisados pelo método RULA (Rapid Upper-Limb Assessment) e REBA (Rapid Entire Body Assessment). Os resultados mostraram a existência de quatro posturas típicas adotadas pelo trabalhador nas atividades parciais de marcação de linha propriamente dita e manobra, todas com problemas posturais. As piores posturas foram relacionadas com a to",
+   "outlet": "Enciclopédia Biosfera",
+   "date": "2017",
+   "url": "https://doi.org/10.18677/encibio_2017a82",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S18"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Avaliação do processo de escarificação do solo em função do tipo de ponteira, espaçamento entre hastes e velocidade de deslocamento",
+   "text": "O uso intensivo de máquinas eleva custos da produção e acelera o processo de compactação do solo restringindo o crescimento radicular e a disponibilidade de água e ar. Diante disso, este trabalho teve como objetivo avaliar os efeitos da variação de velocidade, tipos de ponteira e espaçamento entre hastes de um escarificador no preparo do solo para estimar a condição ótima de operação, buscando maior eficiência e sustentabilidade. A pesquisa foi realizada em um Argissolo Vermelho Amarelo, utilizando um trator Valtra BM120 acoplado a um subsolador Marchesan ajustado para operar a 0,30 m de profundidade. Foram testados dois tipos de ponteira (estreita; alada), três espaçamentos entre hastes (0,30 m, 0,50 m e 0,70 m) e duas velocidades de operação (3,0 km h⁻¹ e 6,0 km h⁻¹). Os dados coletados da profundidade da área mobilizada foram submetidos à análise estatística, incluindo o teste de vari",
+   "outlet": "Caderno Pedagógico",
+   "date": "2025",
+   "url": "https://doi.org/10.54033/cadpedv22n13-325",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S19"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Conservation tillage for peanut crop in rotation with sugarcane field in “MEIOSI” system",
+   "text": "Os métodos da agricultura conservacionista reduzem os problemas com a erosão do solo e contribui para a redução dos custos de produção, quando adotados em rotação de cultura com a cana-de-açúcar, mas o problema da compactação do solo é a principal causa de ceticismo sobre a eficácia desta prática. O objetivo desta pesquisa foi estudar o efeito de 4 preparos do solo: convencional, localizado, reduzido e sem preparo (semeadura direta) para a cultura do amendoim cultivar IAC-OL3 semeado no dia 17/10/2020, em rotação com cana-de-açúcar pelo sistema MEIOSI sobre as características agronômicas, bem como em alguns atributos físicos do solo. O ensaio foi realizado na safra 2019/2020 no município de Planalto (São Paulo, Brasil) sob área de cana-de-açúcar colhida crua, usando delineamento experimental de blocos casualizados, com quatro preparos do solo (convencional, localizado, reduzido com subso",
+   "outlet": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+   "date": "2021",
+   "url": "https://openalex.org/W7120663169",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S20"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Subsoil carbon loss",
+   "text": "",
+   "outlet": "Nature Geoscience",
+   "date": "2023",
+   "url": "https://doi.org/10.1038/s41561-023-01164-9",
+   "countries": [
+    "CN",
+    "DK",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S21"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Soil compaction problems and subsoiling effects on potato crops: A review",
+   "text": "Subsoil compaction is universally known to have negative impacts on crop production. These impacts are prominent in modern mechanized systems that rely on extensive use of heavy field machinery. Potato (Solanum tuberosum L.) is an intensively managed crop with yields often limited by subsoil compaction and tillage pans. The mechanical loosening of compacted soil via subsoiling is often believed to be a useful method to enhance root elongation and improve a crop's ability to access deeper soil water. This is particularly important for potato because it is relatively more sensitive to water stress than many other crops. However, the outcome of subsoiling in potato systems is variable. Here we provide a concise and focused review on (a) the causes and problems of subsoil compaction in potato production, (b) the effectiveness of subsoiling as a remediation strategy, and (c) alternative strat",
+   "outlet": "Crop Forage & Turfgrass Management",
+   "date": "2020",
+   "url": "https://doi.org/10.1002/cft2.20030",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S22"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "How serious a problem is subsoil compaction in the Netherlands? A survey based on probability sampling",
+   "text": "Although soil compaction is widely recognized as a soil threat to soil resources, reliable estimates of the acreage of overcompacted soil and of the level of soil compaction parameters are not available. In the Netherlands data on subsoil compaction were collected at 128 locations selected by stratified random sampling. A map showing the risk of subsoil compaction in five classes was used for stratification. Measurements of bulk density, porosity, clay content and organic matter content were used to compute the relative bulk density and relative porosity, both expressed as a fraction of a threshold value. A subsoil was classified as overcompacted if either the relative bulk density exceeded 1 or the relative porosity was below 1. The sample data were used to estimate the means of the two subsoil compaction parameters and the overcompacted areal fraction. The estimated global means of rel",
+   "outlet": "SOIL",
+   "date": "2018",
+   "url": "https://doi.org/10.5194/soil-4-37-2018",
+   "countries": [
+    "NL"
+   ],
+   "via": "OpenAlex",
+   "id": "S23"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Effect of Plough Modernization on Fuel Consumption During Ploughing and Subsoil Bulk Density",
+   "text": "This study attempts to address the problem of excessive soil compaction in the subsoil layer caused by the movement and operation of agricultural machinery by modernizing the plough design to combine two operations with high energy requirements, ploughing and subsoiling. The aim of this study was to modernize and develop the design of the share plough by adding an additional frame (heavy-duty tines) on which the mounted working elements (straight type chisel spike, two-heart type chisel spike, duck foot type chisel spike). The effect of the plough modernization was to destroy the plough pan, leading to a decrease in the bulk density of the soil in the subsoil layer. However, when tines with a duck foot (sweep) type chisel spike were used, an increase in soil bulk density was observed in the layer below the working depth of the tool. The modernization of the plough resulted in the increas",
+   "outlet": "Agricultural Engineering/Inżynieria Rolnicza",
+   "date": "2026",
+   "url": "https://doi.org/10.2478/agriceng-2026-0012",
+   "countries": [
+    "PL"
+   ],
+   "via": "OpenAlex",
+   "id": "S24"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Opening up the subsoil: Subsoiling and bio-subsoilers to remediate subsoil compaction in three fodder crop rotations on a sandy loam soil",
+   "text": "",
+   "outlet": "Soil and Tillage Research",
+   "date": "2023",
+   "url": "https://doi.org/10.1016/j.still.2023.105956",
+   "countries": [
+    "BE"
+   ],
+   "via": "OpenAlex",
+   "id": "S25"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Remediation of subsoil compaction by subsoiling and deep rooting crops",
+   "text": "Soil compaction forms a major threat to the well-functioning of agricultural soils. By reducing the pore volume and continuity both crop growth and ecological services, like water infiltration and storage, can be negatively impacted. It is often most severe at the interface between topsoil and subsoil, just out of reach of regular tillage operations. At this depth a plough pan can be formed, restricting interaction between top- and subsoil for roots, and gas and water transport. In this study we looked at a combination of mechanical and biological remediation to alleviate this problem. The experiment was performed on a sandy loam field near Ghent, Belgium with a highly compacted plough pan, which almost completely restricted roots to reach the subsoil and was practically impermeable for gases. Subsoiling was performed once in three different maize-based cropping systems: forage maize in ",
+   "outlet": "EGU General Assembly Conference Abstracts",
+   "date": "2022",
+   "url": "https://doi.org/10.5194/egusphere-egu22-5244",
+   "countries": [
+    "BE"
+   ],
+   "via": "OpenAlex",
+   "id": "S26"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Quantifying the impact of induced topsoil and historical subsoil compaction as well as the persistence of subsoiling",
+   "text": "",
+   "outlet": "Geoderma",
+   "date": "2022",
+   "url": "https://doi.org/10.1016/j.geoderma.2022.116024",
+   "countries": [
+    "BE",
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S27"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Subsoil compaction assessed by visual evaluation and laboratory methods",
+   "text": "",
+   "outlet": "Soil and Tillage Research",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.still.2016.08.015",
+   "countries": [
+    "DK"
+   ],
+   "via": "OpenAlex",
+   "id": "S28"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Biogeochemical limitations of carbon stabilization in forest subsoils",
+   "text": "Background Soils are important carbon (C) sinks or sources and thus of utmost importance for global carbon cycling. Particularly, subsoils are considered to have a high potential for additional C storage due to mineral surfaces still available for sorptive stabilization. Aims Little information exists about the extent to which additional litter‐derived C is transferred to and stabilized in subsoils. This study aimed at evaluating the role of litter‐derived dissolved organic matter (DOM) inputs for the formation of stable mineral‐associated C in subsoils. Methods We carried out a multiple‐method approach including field labeling with 13 C‐enriched litter, exposure of 13 C‐loaded reactive minerals to top‐ and subsoils, and laboratory sorption experiments. Results For temperate forest soils, we found that the laboratory‐based C sink capacity of subsoils is unlikely to be reached under field",
+   "outlet": "Journal of Plant Nutrition and Soil Science",
+   "date": "2021",
+   "url": "https://doi.org/10.1002/jpln.202100295",
+   "countries": [
+    "DE"
+   ],
+   "via": "OpenAlex",
+   "id": "S29"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "How tine characteristics of subsoilers affect fuel consumption, penetration resistance and potato yield of a sandy loam soil",
+   "text": "",
+   "outlet": "Soil and Tillage Research",
+   "date": "2023",
+   "url": "https://doi.org/10.1016/j.still.2022.105631",
+   "countries": [
+    "BE"
+   ],
+   "via": "OpenAlex",
+   "id": "S30"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The invisible subsoil compaction risk under no-till farming",
+   "text": "No-till (NT) is a key component of conservation agriculture aiming at producing crops with minimal soil disturbance. This land management practice offers numerous economic and ecological advantages over conventional tillage as evidenced by its rapid expansion since the 1960s, now practiced on 15% of the global arable land. Nevertheless, various crops exhibit persistent yield losses even decades after transition to NT. Here, we demonstrate that the promise of beneficial and sustainable soil management may be undermined by a gradual and invisible threat of subsoil compaction. We report on a risk of subsoil compaction stemming from the episodic passage of heavy machinery (e.g., harvesters). The threat is of dynamic and asymmetric nature whenever compaction events occur more frequently than the natural rates of soil structure recovery, resulting in a gradual increase in soil degradation. Our",
+   "outlet": "Proceedings of the National Academy of Sciences",
+   "date": "2025",
+   "url": "https://doi.org/10.1073/pnas.2515473122",
+   "countries": [
+    "AT",
+    "CH",
+    "SE",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S31"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of Subsoil Compaction of Plastic Soils",
+   "text": "The objective of the research was to evaluate soil compaction with selected indexes and to determine the relation between them including results obtained with Proctor’s method. Measurements of penetration resistance and shear vane, dry density of soil particles (ρd) and their moisture were made in layers in the following depths: 25-30, 35-40, 45-50 and 55-60 cm. Moreover, the maximum volumetric density of soil particles, particles size distribution, content of calcium carbonate and humus, density of solid particles, reaction, plastic and liquid limit were determined with Proctor's method (ρds). Also, packing density and natural density were measured. It was found out that the investigated soils may be generally included to excessively compacted and susceptible to compaction to an average and small degree. It was shown that soil may be recognized as excessively compacted when the quotient",
+   "outlet": "Agricultural Engineering/Inżynieria Rolnicza",
+   "date": "2017",
+   "url": "https://doi.org/10.1515/agriceng-2017-0009",
+   "countries": [
+    "PL"
+   ],
+   "via": "OpenAlex",
+   "id": "S32"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Subsoil compaction susceptibility index (SCSI)",
+   "text": "The dataset provides a global map of subsoil compaction risk of arable land by farm machinery. The calculation is detailed in the publication entitled \"Farm vehicles approaching weights of sauropods exceed safe mechanical limits for soil functioning\" by Thomas Keller and Dani Or. Three variables are available in this repository at 0.1° x 0.1° resolution (~10 km): the soil precompression stress at 50 cm depth (.nc) the soil stress at 50 cm depth (.shp) the subsoil compaction susceptibility index (SCSI) for arable land (.nc)",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2022",
+   "url": "https://doi.org/10.5281/zenodo.6052096",
+   "countries": [
+    "CH",
+    "SE",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S33"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Wheel load, repeated wheeling, and traction effects on subsoil compaction in northern Europe",
+   "text": "",
+   "outlet": "Soil and Tillage Research",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.still.2018.11.005",
+   "countries": [
+    "DK"
+   ],
+   "via": "OpenAlex",
+   "id": "S34"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of subsoil compaction on rooting behavior and yields of wheat",
+   "text": "",
+   "outlet": "Journal of Terramechanics",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.jterra.2020.09.005",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S35"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Prevention of subsoil compaction::technologies and strategic planning",
+   "text": "Soil compaction is defined as the densification and the distorsion of soil by which total and air-filled porosity are reduced. This caused deterioration or even loss of one or more soil functions. Soil compaction reduces root growth, soil aeration, water drainage and filtering, and activity of macro- and microorganism. Therefore, soil compaction reduces crop yields and constricts time windows to perform optimal agricultural operations. The density of the topsoil (the soil above the tillage depth) will always be affected by traffic. However, natural processes (wetting-drying, freeze-thaw, soil biota) and tillage will be able to mitigate topsoil compaction rather quickly. In contrast, results reported by a range of studies indicate that compaction damages to the subsoil (soil beneath the tillage depth) are lasting for decades and might therefore be considered as permanent. Mechanical loose",
+   "outlet": "",
+   "date": "2022",
+   "url": "https://openalex.org/W4412333382",
+   "countries": [
+    "DK",
+    "FR"
+   ],
+   "via": "OpenAlex",
+   "id": "S36"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Sustainable soil management - Farmers’ perspectives on subsoil compaction and the opportunities and barriers for intervention",
+   "text": "",
+   "outlet": "Land Use Policy",
+   "date": "2019",
+   "url": "https://doi.org/10.1016/j.landusepol.2019.05.017",
+   "countries": [
+    "DE",
+    "DK"
+   ],
+   "via": "OpenAlex",
+   "id": "S37"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Natural and anthropogenic compaction in North Germany (Schleswig‐Holstein): Verification of harmful subsoil compactions",
+   "text": "Many soil types in the federal state of Schleswig‐Holstein (North Germany) are naturally compacted in the subsoil due to pedo‐ or geogenic processes (42% of the area) but, due to anthropogenic impacts, the percentage of subsoil compaction has increased further. To determine the overall subsoil compaction status of seven representative soil types in Schleswig‐Holstein (≤ 60 cm depth), air capacity (AC), saturated hydraulic conductivity (K s) and effective bulk density (ρ Beff) of 342 soil profiles from the database of the State Agency for Agriculture, Environment and Rural Areas of Schleswig‐Holstein (LLUR) were evaluated with respect to critical threshold values (AC 1.7 g cm −3). The compaction status was classified into Classes I–IV, where a harmful subsoil compaction was assumed if both values of AC and K s simultaneously exceeded (are smaller than) their threshold value (Class IV). Su",
+   "outlet": "Soil Use and Management",
+   "date": "2020",
+   "url": "https://doi.org/10.1111/sum.12631",
+   "countries": [
+    "DE"
+   ],
+   "via": "OpenAlex",
+   "id": "S38"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Soil zymography as a powerful tool for exploring hotspots and substrate limitation in undisturbed subsoil",
+   "text": "",
+   "outlet": "Soil Biology and Biochemistry",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.soilbio.2018.06.021",
+   "countries": [
+    "DE"
+   ],
+   "via": "OpenAlex",
+   "id": "S39"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Residual effects of compaction on the subsoil pore system—A functional perspective",
+   "text": "Subsoil compaction caused by heavy traffic affects the soil pore system, resulting in long‐term damage to soil functions. The study contrasted two treatments from compaction experiments conducted at three different sites in Denmark: non‐trafficked control soil and soil subjected to four annual traffic events (2010–2013) with a wheel load of 58 to 78 kN. A cover crop of fodder radish (Raphanus sativus L.) was grown in half of the initial experimental plots after completion of the compaction treatments (2013 and onwards). In the spring of 2017, undisturbed soil cores were sampled at 0.3 and 0.5 m depth. The air‐filled porosity (ε a), air permeability (k a) and gas diffusivity (D s /D o) were quantified for samples equilibrated to –100 hPa matric potential. Soil pore structural indicators were estimated from the combination of ε a, k a, and D s /D o. The ratio of non‐Darcian to Darcian k a ",
+   "outlet": "Soil Science Society of America Journal",
+   "date": "2020",
+   "url": "https://doi.org/10.1002/saj2.20061",
+   "countries": [
+    "DK"
+   ],
+   "via": "OpenAlex",
+   "id": "S40"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "К ВОПРОСУ РЕШЕНИЯ ПРОБЛЕМ ОСВОЕНИЯ НЕДР ЗЕМЛИ",
+   "text": "Предлагается к рассмотрению методика решения проблем большой добычи по-лезных ископаемых путем создания четырех упрощенных масштабных (уменьшенных в 20 тысяч раз) конечно-элементных моделей Земли, содержащих ядро, мантию и относительно тонкую сплошную кору. Во второй модели в районе Северного полюса сделана сферическая выемка до середины глубины коры Земли. В третьей модели аналогичная выемка сделана в районе экватора. В четвертой модели сделаны две такие выемки в районе полюса и экватора. Выемки имитируют сделанную глобальную сырьевую добычу в указанных местах. И далее проводятся статический, модальный и гармонический расчетные анализы моделей и оценивается влияние глобальных сырьевых выемок на изменение проч-ностных статических и динамических характеристик рассматриваемых моделей.",
+   "outlet": "CyberLeninK (CyberLeninka)",
+   "date": "2025",
+   "url": "https://doi.org/10.24412/cl-37460-2025-1-546-553",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S41"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Climate Effects on Subsoil Carbon Loss Mediated by Soil Chemistry",
+   "text": "Subsoils store at least 50% of soil organic carbon (SOC) globally, but climate change may accelerate subsoil SOC (SOCsub) decomposition and amplify SOC-climate feedbacks. The climate sensitivity of SOCsub decomposition varies across systems, but we lack the mechanistic links needed to predict system-specific SOCsub vulnerability as a function of measurable properties at larger scales. Here, we show that soil chemical properties exert significant control over SOCsub decomposition under elevated temperature and moisture in subsoils collected across terrestrial National Ecological Observatory Network sites. Compared to a suite of soil and site-level variables, a divalent base cation-to-reactive metal gradient, linked to dominant mechanisms of SOCsub mineral protection, was the best predictor of the climate sensitivity of SOC decomposition. The response was \"U\"-shaped, showing higher sensiti",
+   "outlet": "Environmental Science & Technology",
+   "date": "2021",
+   "url": "https://doi.org/10.1021/acs.est.1c04909",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S42"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Correction to “Biogeochemical limitations of carbon stabilization in forest subsoils”",
+   "text": "J.PlantNutr.SoilSci.2022;185:35–43. https://doi.org/10.1002/jpln.202100295 Figure 2 has been published without complete axis labeling. The correct figure is published below. We apologize for this error.",
+   "outlet": "Journal of Plant Nutrition and Soil Science",
+   "date": "2023",
+   "url": "https://doi.org/10.1002/jpln.202470016",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S43"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Protecting the subsoil from compaction through conservation management.",
+   "text": "The intensification of agriculture has increased production but has also had negative effects on the soil. One negative effect of intensified management is soil compaction caused by heavy agricultural machinery. The depth to which problematic compaction occurs depends on the load, the bearing capacity of the soil and the prevailing soil conditions. The most persistent problem is subsoil compaction, as natural or mechanical loosening in great soil depths is ineffective or difficult. A key strategy to prevent subsoil compaction is to increase the carrying capacity of the soil through appropriate management. We investigated whether two common conservation agriculture systems, reduced shallow tillage and no-tillage, can protect the subsoil from compaction compared to conventional tillage management with similar loads applied through agricultural machinery. We assessed the effects on soil str",
+   "outlet": "EGU General Assembly Conference Abstracts",
+   "date": "2025",
+   "url": "https://doi.org/10.5194/egusphere-egu25-3103",
+   "countries": [
+    "AT"
+   ],
+   "via": "OpenAlex",
+   "id": "S44"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "ГЕОМЕХАНИЧЕСКОЕ ОБЕСПЕЧЕНИЕ НЕДРОПОЛЬЗОВАНИЯ: ПРОБЛЕМЫ, ЗАДАЧИ, РЕШЕНИЯ",
+   "text": "Ассмотрен термин «недропользование» как научное направление и как сфера или вид экономической деятельности современного общества. Отмечено, что к недропользованию как к виду экономической деятельности относится не только минерально-сырьевой комплекс, ведущий разведку, освоение и добычу полезных ископаемых из земных недр, но и другие сферы экономики, в которых недра Земли, то есть массив горных пород и его дневная поверхность, используются в качестве неотъемлемого конструктивного элемента создаваемых объектов. Подчеркнуто, что в недропользовании среди основных проблем важная роль принадлежит обеспечению безопасности и эффективности достижения поставленных целей, зависящих от процессов и явлений, происходящих в массиве горных пород и на его дневной поверхности. В соответствии с этим основная проблема геомеханики, изучающей процессы и явления в массиве горных пород, заключается в обеспечени",
+   "outlet": "Проблемы недропользования",
+   "date": "2019",
+   "url": "https://doi.org/10.25635/2313-1586.2019.03.071",
+   "countries": [
+    "RU"
+   ],
+   "via": "OpenAlex",
+   "id": "S45"
+  }
+ ],
+ "needs": [
+  {
+   "type": "better_exists",
+   "driver": "soil",
+   "crops": [
+    "mısır"
+   ],
+   "region": [
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S12",
+    "S25",
+    "S26"
+   ],
+   "tr": {
+    "title": "Tek başına mekanik dipkazan uygulamasının geçici kalması ve biyolojik gevşetme ihtiyacı",
+    "statement": "Ağır makine trafiği nedeniyle oluşan pulluk tabanını sadece mekanik dipkazanla kırmak kalıcı iyileşme sağlamamakta, toprak hızla yeniden sıkışmaktadır.",
+    "shortfall": "Rijit dipkazanlar gaz ve kök geçişini engelleyen sert tabakayı açsa da gözenek sürekliliğini tek başına uzun süre koruyamamaktadır.",
+    "better_versions": "Mekanik dipkazan ile derin köklü örtü bitkilerinin (biyo-dipkazan) kombine edildiği entegre toprak ıslah sistemleri.",
+    "why_not_adopted": "Münavebe planlamasının zorluğu, örtü bitkisi tohum/kurulum maliyetleri ve çoklu operasyon gereksinimi.",
+    "requirement": "Mekanik olarak açılan alt toprak kanallarının makine trafiği altında tekrar çökmesini engelleyecek biyolojik veya kombine yapı koruma stratejilerine uyumluluk."
+   },
+   "en": {
+    "title": "Transience of standalone mechanical subsoiling and need for biological stabilization",
+    "statement": "Loosening impermeable plow pans with mechanical subsoilers alone provides temporary alleviation, as soils rapidly recompact under machinery traffic.",
+    "shortfall": "Rigid subsoilers open compacted layers that block gas and root transport, but fail to maintain long-term pore network continuity on their own.",
+    "better_versions": "Combined mechanical subsoiling and biological decompaction (deep-rooting cover crops / bio-subsoilers).",
+    "why_not_adopted": "Crop rotation constraints, cover crop establishment costs, and the operational complexity of managing dual systems.",
+    "requirement": "Integrate mechanical subsoiling with biological soil stabilization to prevent rapid recompaction of loosened subsoil under subsequent traffic."
+   },
+   "strength": "medium",
+   "id": "m05-N1"
+  },
+  {
+   "type": "inadequate",
+   "driver": "crop_quality",
+   "crops": [
+    "patates"
+   ],
+   "region": [
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S22",
+    "S30"
+   ],
+   "tr": {
+    "title": "Su stresine duyarlı yumru köklü ürünlerde verim tepkisinin tutarsızlığı",
+    "statement": "Alt toprak sıkışıklığı patates gibi ürünlerde verimi ve su alımını ciddi biçimde kısıtlasa da, mekanik dipkazan uygulamasının verim ve köklenme üzerindeki etkisi değişken kalmaktadır.",
+    "shortfall": "Mevcut dipkazan bacak özellikleri, penetrasyon direncini ve yakıt sarfiyatını doğrudan etkilemekte ancak her toprak koşulunda stabil yumru verim artışı garanti edememektedir.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Toprak yapısına ve bacak geometrisine göre penetrasyon direncini kök gelişimini ve su erişimini garanti edecek homojenlikte düşürmek."
+   },
+   "en": {
+    "title": "Variable yield response and rooting remediation in water-sensitive tuber crops",
+    "statement": "Although subsoil compaction restricts potato yield and root access to deep moisture, mechanical subsoiling results remain highly variable.",
+    "shortfall": "Tine characteristics and standard subsoiling do not consistently translate into predictable penetration resistance alleviation or yield improvements in potato systems.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Achieve consistent soil penetration resistance reduction to secure root elongation and deep water access across varying soil conditions."
+   },
+   "strength": "medium",
+   "id": "m05-N2"
+  },
+  {
+   "type": "better_exists",
+   "driver": "input_cost",
+   "crops": [],
+   "region": [
+    "EU"
+   ],
+   "sources": [
+    "S3",
+    "S5"
+   ],
+   "tr": {
+    "title": "Ekim ve taban kırmayı birleştiren kombine aletlerin yaygınlaşmaması",
+    "statement": "Kurulum maliyetlerini ve tarla geçiş sayısını azaltmak için alt toprak yırtma ile ekimi tek geçişte yapan kombine makineler geliştirilmiştir.",
+    "shortfall": "Ayrı dipkazan ve ayrı ekim makinesi kullanımı tarla trafiğini, yakıt tüketimini ve işletme maliyetini artırmaktadır.",
+    "better_versions": "Erth Panbuster Drill gibi taban kıran ve ekimi tek geçişte tamamlayan kombine alt toprak gevşetme-ekim mizanları.",
+    "why_not_adopted": "Yüksek ilk yatırım maliyeti, çok yüksek traktör beygir gücü ihtiyacı ve farklı zemin koşullarında kombine ayar zorluğu.",
+    "requirement": "Derin gevşetme ve tohum yatağı ekimini traktör güç sınırlarını aşmadan tek geçişte birleştirebilmek."
+   },
+   "en": {
+    "title": "Slow adoption of combined subsoiling and seeding drills to cut establishment costs",
+    "statement": "Integrated implements that perform subsoiling and seeding in a single pass exist to reduce crop establishment costs and field traffic, yet separate operations remain dominant.",
+    "shortfall": "Operating subsoilers and drills in separate passes increases machinery traffic, labor, fuel use, and total establishment costs.",
+    "better_versions": "Erth Panbuster Drill combining deep pan-loosening tines with a seed drill in a single implement.",
+    "why_not_adopted": "High initial capital cost, substantial tractor horsepower requirements, and adjustment complexity across varied field conditions.",
+    "requirement": "Combine deep pan-busting and seeding operations in a single pass without exceeding standard tractor power envelopes."
+   },
+   "strength": "medium",
+   "id": "m05-N3"
+  },
+  {
+   "type": "inadequate",
+   "driver": "energy_cost",
+   "crops": [],
+   "region": [
+    "global",
+    "ES"
+   ],
+   "sources": [
+    "S11"
+   ],
+   "tr": {
+    "title": "Derin işlemede çekiş kuvveti ve enerji tüketiminin aşırı yükselmesi",
+    "statement": "Mevcut rijit dipkazanlar artan derinlikle birlikte aşırı çekiş kuvveti talep etmekte ve traktör yakıt tüketimini katlamaktadır.",
+    "shortfall": "Titreşimsiz standart dipkazanlarda kesme kuvveti derinlikle polinomiyal olarak artmakta; 100 mm derinlikte 3,2 kN olan maksimum çekiş kuvveti 400 mm derinlikte 14,1 kN değerine fırlamaktadır.",
+    "better_versions": "Zorlamalı titreşimli dipkazan (14 Hz frekans, 11 mm genlik).",
+    "why_not_adopted": "Mekanik karmaşıklık, titreşim mekanizmasının ilave bakım gereksinimleri ve imalat maliyetleri.",
+    "requirement": "400 mm derinliğe kadar olan alt toprak işlemlerinde çekme direncini ve enerji tüketimini dinamik kırma mekanizmalarıyla düşürmek."
+   },
+   "en": {
+    "title": "Excessive traction force and energy demand at deeper working depths",
+    "statement": "Conventional rigid subsoilers require excessive tractive effort as working depth increases, substantially raising tractor fuel consumption.",
+    "shortfall": "In non-vibratory subsoilers, draft force increases polynomially with depth, rising from 3.2 kN at 100 mm to 14.1 kN at 400 mm working depth.",
+    "better_versions": "Forced vibratory subsoiler (14 Hz frequency, 11 mm amplitude).",
+    "why_not_adopted": "Mechanical complexity, additional maintenance requirements of vibratory mechanisms, and manufacturing costs.",
+    "requirement": "Reduce draft resistance and tractor energy consumption at working depths up to 400 mm using dynamic soil-loosening mechanisms."
+   },
+   "strength": "weak",
+   "id": "m05-N4"
+  },
+  {
+   "type": "inadequate",
+   "driver": "soil",
+   "crops": [],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S16"
+   ],
+   "tr": {
+    "title": "Sıkışmış katman tabanının altına inemeyen derinlik ayarlarında yetersiz gevşetme",
+    "statement": "Dipkazanların penetrasyon derinliği sıkışmış profilin altına ulaşmadığında mekanik direnç ortadan kaldırılamamakta ve işlem verimsiz kalmaktadır.",
+    "shortfall": "Sıkışmış katmanın 0,05 m ile 0,35 m derinlik aralığında yer aldığı profillerde, 0,25 m derinlikte yapılan dipkazan uygulaması sıkışmayı kırmada yetersiz kalmaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Sıkışmış katmanı tamamen parçalayabilmek için 0,35 m sınırının altına (ör. 0,4 m derinliğe) stabil penetrasyon sağlayabilmek."
+   },
+   "en": {
+    "title": "Ineffective decompaction when working depth fails to clear the bottom of the compacted zone",
+    "statement": "Subsoiling remains ineffective at reducing mechanical impedance if the tool depth does not penetrate below the lower boundary of the compacted layer.",
+    "shortfall": "Where the compacted layer extends from 0.05 m to 0.35 m, subsoiling operated at 0.25 m is inefficient at loosening the soil.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Maintain stable penetration beneath the compacted boundary (e.g., reaching 0.4 m depth when compaction extends to 0.35 m)."
+   },
+   "strength": "weak",
+   "id": "m05-N5"
+  },
+  {
+   "type": "inadequate",
+   "driver": "soil",
+   "crops": [],
+   "region": [
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S24"
+   ],
+   "tr": {
+    "title": "Kazayağı tipi dipkazan uçlarının çalışma derinliğinin altında ikincil sıkışma yaratması",
+    "statement": "Dipkazan bacaklarındaki uç geometrisi, taban taşını kırarken aletin taban çizgisinin altındaki katmanda hacim ağırlığını artırabilmektedir.",
+    "shortfall": "Kazayağı (duck foot) tipi keski uçları pulluk tabanını parçalamasına rağmen, aletin çalışma derinliğinin hemen altındaki alt toprak katmanında hacim ağırlığının artmasına yol açmaktadır.",
+    "better_versions": "Düz tip keski ucu (straight chisel spike) veya çift yürek tipi keski ucu (two-heart chisel spike).",
+    "why_not_adopted": "Geniş taban yırtma profili sağlama tercihi ve uç tasarımlarının zemin altı sıkıştırma dinamiklerinin sahada yeterince dikkate alınmaması.",
+    "requirement": "Üst taban taşını kırarken çalışma derinliğinin altındaki tabakada hacim ağırlığını artırmayan uç geometrileri kullanmak."
+   },
+   "en": {
+    "title": "Duckfoot-type subsoiler points inducing recompaction beneath the working depth",
+    "statement": "Certain subsoiler share point geometries increase soil bulk density directly below the operating depth while shattering the target pan.",
+    "shortfall": "Using duckfoot-type chisel spikes successfully destroys the plow pan but causes an increase in soil bulk density in the layer immediately below the working depth.",
+    "better_versions": "Straight-type chisel spike or two-heart chisel spike.",
+    "why_not_adopted": "Preference for wide soil-lift profiles and lack of awareness regarding sub-working-depth downward compaction.",
+    "requirement": "Shatter the plow pan without increasing bulk density in the underlying subsoil horizon."
+   },
+   "strength": "weak",
+   "id": "m05-N6"
+  }
+ ],
+ "rejected": [],
+ "born_for": {
+  "tr": "Ağır tarım makinelerinin trafiği ve pulluk tabanı nedeniyle alt toprakta oluşan sert tabakayı ve mekanik sıkışmayı kırarak kök gelişimini, gaz iletimini ve su infiltrasyonunu iyileştirmek.",
+  "en": "To mechanically loosen compacted subsoil layers and plow pans caused by heavy machinery traffic, restoring root growth, gas exchange, and water infiltration."
+ },
+ "not_found": {
+  "tr": "Dipkazan operasyonunda aşınma ömrü maliyetleri ve Türkiye/İspanya taşlı topraklarında emniyet pimi/otomatik reset sistemlerinin bakım sıklığı kaynaklarda yer almamaktadır.",
+  "en": "Wear-part lifespan costs and automatic reset/shear-bolt trip reliability in stony soils of Turkey and Spain are not documented in the provided sources."
+ },
+ "counts": {
+  "news": 8,
+  "paper": 37
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "linked": [
+  {
+   "id": "c15-P7",
+   "crop": "c15",
+   "crop_tr": "Ispanak",
+   "crop_en": "Spinach",
+   "strength": "weak",
+   "machine": true,
+   "tr": "Tohum yatağında traktör trafiği kaynaklı toprak sıkışması ve verim kaybı",
+   "en": "Seedbed soil compaction from tractor traffic inhibiting root growth and yield"
+  }
+ ]
+}

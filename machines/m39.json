@@ -1,0 +1,1008 @@
+{
+ "machine": "m39",
+ "group": "greenhouse_post",
+ "tr": "boylama makinesi",
+ "en": "fruit grading machine",
+ "es": "calibradora",
+ "date": "2026-12-29",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Sin báscula: 3 formas científicas y caseras de medir si realmente estás perdiendo grasa",
+   "text": "",
+   "outlet": "Infobae",
+   "date": "2026-07-21",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYjF1TE5JaDNWUnljR282WUFiMU9xT1hyRDgyZFJzZlpHNUhSYTUwcTVtN3BXdDAzZjVCLXdWU2FjRzMta1JUaGNfSFRXM2QwY0p3RUpXT3F0NXphUWtBR2kxM2ItRzVvYnQ4Wjk1aG1JLUNkSHVtTk5kMjh6S3p2UExQUUtpMDdlQm1nOGlzdW1mMloyamluVC1sUlNENzY4blQtZm8zTy1SektFcEpBejNmRFNTS0EtNE5SVUJxTEdXQ3F4bDhEY9IB4wFBVV95cUxOTzVKSE4ybWZpYnpfQmJpbVozQ0ZqcmM0TVJ4WjFoVXAtN1ZRYWRfWkZoby10RGFPakJxMkQtLS05dXZrRElxbERMeTE3QXg5UUZQQ0VJZHZMQkJTY0YwUDRmYWJ4LTEtb1J5UmlIZWlVR1JUOWJUQ1VhSWxZOWZEczgwOXRoaF96WlRiVVJtdHVVYzJhYloxN0hjZEE2eEN3NWZVNWE1YVZubHkwaVNES1RTc0JwazFhNVQ1bnNXeHlqeHRUVWtaSUdYUTdVa2F5ZzE0SGtWSFB0ei1yZjdQYnRMSQ?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"Acabamos de instalar la calibradora de cereza más grande de Europa con 48 vías\"",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2025-10-23",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObFE2aWVTc0tFcDBnV3NpRElPOHVDeEp4dDhhVDBJTDF1bXN5OEw0UlA3dmZ0N3VicWZHUkx4eEpiY1RXWkRsQ01kYjVObmVBMjY2RUlvOXU5ek5TMERhYzlnc0lTR0htTkc5bVZBb3RnT1dDUE5qX2daQ2JJVmlOcEhEdVhzaHpWRG9zWVJ5RWxkRHN2ZW9PLVphR0ZuQm92NFZUMEJLUXlYZ0txSXAydTNscms4UjNHUDBMcl9wUEw3WjlIZFE?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "The machine using AI to sort Lego bricks",
+   "text": "",
+   "outlet": "BBC",
+   "date": "2026-10-06",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YdFk4cE9wOUtZcU02QmMySWxBTktSY3ZxWDdyMERSU2duckJNSmlwWTNrU3ZUaGZobm1xdXhuSFZQZkNqNW9nb0YzcE1MVFZRc0YycnRlM3pfY2pIcmxTTURB?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Postal worker Russell Scruggs Jr.’s ex-wife speaks out, backs call for rank-and-file inquiry into postal deaths",
+   "text": "",
+   "outlet": "World Socialist Web Site",
+   "date": "2026-08-28",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmOUh4QUhEeWJweTZsYkVVODl0S3p0N0NoSDRucHBCeG81cjVPX283dW5hUnJySHoxN2g1bDRnQ0R3ek1sZWhjb0lRLWluaGJyUHhVSm1zVm9LRGU0TmVnYjNfLUFCdTB0?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Sensor based Sorting Machine Market Size, Share | Growth 2034",
+   "text": "",
+   "outlet": "Fortune Business Insights",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWWE0eVhESmhWWkhOaW5IZXQtY2h5U0phNzU1dGI3SUg5Tm9UNnNMZ2ZZTmJZV18yRnhUYnIzclViTEZiQmxDOGY5X3QzekpyYTVacDJCRjhJY1otQVBDMEEyV3Q3VVF2Z0NTMFE0amx4aFdPSUNKdjlTY0ljUkpLRnpHZ3JCVXpMT0E?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Chinese AI Sorting Machine Outpaces Humans in Textile Recycling Breakthrough",
+   "text": "",
+   "outlet": "Startup Fortune",
+   "date": "2026-04-01",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZEZNOG84S1ppclpGZC1iUk5KZUF2a1ZHZGpJTE05Xy05S0ZMYVdDc0VpXzVPX3oxVUl0ckxrVWhFWThfZ3luMWxiTkIyTWFoQ2pLZ056Q0dBOU5md3JyVjZMUUxwT1VQVWxfOWlvc2EwSWJDZXk4Rmk3Tll5bVZieXFSWmREUDl1RnNUTFF5SmNhZjUzS3pCd3VhTkZOQ01kQWV1NlNUaw?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "TOMRA announces optical sorting machine for nut and IQF industries",
+   "text": "",
+   "outlet": "Packaging Europe",
+   "date": "2025-09-11",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVEI5WWZwSXBNbzZzdkpQVW9XaFBvLVdYdFhudXJVNGtOMVY0MEdsOUJoQ1RRU3preUpJZ1o0XzVmNHJzbV95bUs4aWdMdElQY05IR09GRF9sWTc4NWZmNXF1em1LckQ4SmpEejVQSDA5OU1tLTROMFByemJRdllEbHUyb09LajgwbXFWS2hPeW5WZnB0QkhNT2toamk0aDNi?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Postal worker hospitalized after getting trapped in sorting machine at North Reading facility",
+   "text": "",
+   "outlet": "Boston 25 News",
+   "date": "2026-06-16",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeHdoNVo3dV96Vkp2M2hVX0Zhbl9OdHhiVmstRkVsWkRBRE5TN1hFYjJTWUFEck5FOXNXSENDT092MHh4VHAzeWNZUFlmaUxyQVRBLU5HbDlYalpvci1pcy1oenJBcTZ5MlFpVzFNeERQdHFPd2E2SWpfM0hlLXkyRzdDUHg4TlBkcUhaVHRYMlRfX3ZURjlmV1hsMXlDN0NMREF4VGw0VUliQm01amU3MTl0bXllLUdtUDdXMWxXdm94bmpXb1hlLTlTS3lXaXp0ZnlIYnBQby1SUVl3Rm9LSlA2S09DOE51djRF0gH_AUFVX3lxTE5WVGc3TUtUR3A1SWNiWi1meld3a1pLc01sM25nRUM5M1dHazNzT3hDTzdZc2h1bEtGUnBmaTZoNUQ0UDM4dTdoa2ZJUjQ5NC1TaXBXNElPTms4aVpyNVFTTTdsdllSU25vMFlESjBGSFRoTXUxZVR3c0Rxdkx1RmxfT3kzbVp4bHRBZHNQZFBjbUhHTXRIamsyazJvbVU2a0J4b2FJZXF4VmdjY0pleG1qdm12MWxDU25FbkZnak1fWkN1dWMycHNjNTRjZEV4b0xPTGhNYzRocTI4eWZfSV9YeHppcy1MM0M5R21uMGVFTmZ1b0VrQXRFRkxDTnc3bw?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "'Lovely' skip boss, 35, dies after getting caught up in 'waste sorting machine' in horror industrial accident",
+   "text": "",
+   "outlet": "The Sun",
+   "date": "2025-10-25",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ2hyMXk5MF8yekdjYWw4T2VxNUFueWtya3JNdlVsbmhZYmRrREhSWmZfY2cyOUxrQ01TSHFCbElpY0hZZENnY0RXQWdRMU0xZ0JWWlU5RG51UnFrT3VrdERDNC1jbDFObnpuTzU1YU9laDZKWGJidEJVUGxMcWZRR2lZMXJxQQ?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Skip boss, 35, dies after getting caught up in ‘waste sorting machine’ in horror industrial accident",
+   "text": "",
+   "outlet": "London Evening Standard",
+   "date": "2025-10-25",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUEZEMkR3QTRJMHNXcXJWS3Q3cXFLOFBJa3R4QVlMZ1VNekZ1TS15R2RFYWhjQzFyUGYxYnBfdGl0WjhrSWtEeU91NjNxUXFDZDFpVm5qbEU2UjVkTUVJcHFPUHBicWp5SGozSzFGNTNITTBDUk0zcWxxaS1oOTFra3ZQdVZ4LTFqdHJhZmE1QzZpaDA?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "\"These are difficult times in the tomato sector, with significant production losses due to ToBRFV\"",
+   "text": "",
+   "outlet": "Hortidaily",
+   "date": "2025-03-18",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNXBJVzhDWDRTcXYzemlFeVZYMWpaYmdxQ1Zwa0ZvQm9KR2IxVXplTVNOQk5LYmdkYjRjbm5BTkQ5YTFUR1FPbkNsdFdhUmJKUU1iTHNvTmozMkIwcHdWT1dTb1A1OVNzR2hDZlJXN3dlZU1ONHhsaWFjTUIzT2ROT3cyRlpYek1PeDllcmxFYlZWcHF5X2ZiQ1pLaTA3bHZ3cWhGeDY0STlPLTNqZ2JNbnByMGhjSDk0bDR5a3NjOGx5dEU4ODhDeTJhTFRJUmp6SnlRZHBB?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Recycling plant worker crushed to death after colleague makes terrible mistake",
+   "text": "",
+   "outlet": "The Mirror",
+   "date": "2025-04-14",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORXpMRTV4bTY1YzRXYlpqc0xtbWd5QXZJTGl0eTU4MHY4UGpwbWgwQ2xfbWNMYkxqVlN6WXhaODdjUEtiakNNX1BwNl8yOHBMaVprdGc0MkdZaGdHSGRhVFRlX19SNGE0UE5Kd2VINVYyNE5TRFdrbnJLamRxMXRMazl6c3NfS216RHFWd3VBY9IBlAFBVV95cUxPUHduaE9kb1RpcUlpZGJ2N2JiMS10VWFiMXhiaURJblhsbGlvZktnczNROEh0U1BRM2ZIUWd0ZHN3YTlXSXVnUjBKSTdSa3hhNGtXdjdESGxxMUprbDRTaFgwX3I3MFJvb010T3BFQnhGczlRcUZEMGo4ZmpteXZwMVdhamg0U2I3OUJENmJCNnh3ZkFD?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "A Michigan postal worker died in a mail sorting machine. His family is seeking legal action.",
+   "text": "",
+   "outlet": "MLive.com",
+   "date": "2026-01-07",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNm5Dc3ZNUVlTWU1CbGRILTgwVkI3TzFnU1N6cWg4NXRnZXpEclBpLUtVT1NaUklZMWhWMldnVnJ6bGhuZHFDenFvZUx2NnVjcFhRbm9qNTFMa2xkZHVmMXBmUGdFMlVveFN1OGcwa0NUdTI0UklTS2didlczRXZVT0x0R2FuRC03emxEemViYXBuQ2p5cnFiUkJBWDNpY2NWYU8wZEtkd0hNNXNzQTZQekdDZXpJOVduS2VxQlc1RlZzZzYtZVBSd093?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Making A Machine To Sort One Million Pounds Of LEGO",
+   "text": "",
+   "outlet": "Hackaday",
+   "date": "2025-11-16",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVlh1ME9TcFZ0TEpjMWxRU3Jxbm1ndTdSRGFpR3BPbllkZm15SlBsOHcxSm1seF92MzRrWFlUb1JjaXBjWk9makVvbFFLanVoX3A1LWpxZzFPbzQ3SWxIamtKcDZIczN0aFlxQmZvU283WVI5UmJVT3pkZnZmZktFblNIM0JHNG5YSXNBTA?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Postal worker killed by mail sorting machine at Detroit area facility",
+   "text": "",
+   "outlet": "World Socialist Web Site",
+   "date": "2025-11-11",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHTjV1Q0NnYVNHaWd1LUs5Mjl6OTJzbm5DUk40RHNfbXNtb18wTVducXNWRnVxRXREb0xTNl9Hd1A5VVZxWnBBMlkzbnRjZ3RwX3ZXT2M2RlZPNmxyNkFCbVM4SnZYdzJm?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Days after Nick Acker’s death in mail sorting machine, Postmaster General pledges full steam ahead on restructuring of USPS Board of Governors",
+   "text": "",
+   "outlet": "World Socialist Web Site",
+   "date": "2025-11-21",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OT1dqckRRNzJoYzhLNzRjNHlVblkyMEhEOVNfajlPUk1wOEU0YTJtN0dMb0J1T2ZhVUZFZEdKcnNDRlpWNVZ5dk9MakY4Q2s5NXVQOXhNcE53cXR2VVlFbThjdmJhcXJR?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Nick Acker’s coworkers speak out against unsafe conditions, APWU complicity in his death",
+   "text": "",
+   "outlet": "World Socialist Web Site",
+   "date": "2025-11-20",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wamxzcTlBWmVMdVhRNUpqeHZjWVNOdXctbzRUaEZWaFBxN2JFZXhBeWZpbjNuZVFkdGIxLXRRRGV2aDZsTHJMWlpsZjVPa1ZXbFdueG10QjBaMVFRQWpUdGFyUUxkQ3Zo?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Special Counsel Requests Bench Warrants for Two NEC Employees Over 14 Billion Won Supply Scandal",
+   "text": "",
+   "outlet": "조선일보",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUVZHWXJrT1cyU3BqN2RfWmk2S0s2Ujh6ZVVGZV9YaE1jQTQ4Q1RCYWxYY2ZMX1ppbVp5dzNGN3ZuQ1NCUTRfb2ZyMUZHS0phVWh6bGg5elA4V3g3V2lyM19yRlpVeGRPUk4zcGRjdllsZTE1ZnJGc25HZTU1blB1cTNsZWhTT0dF?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Regom brings AI tire sorting system to U.S.",
+   "text": "",
+   "outlet": "Tire Business",
+   "date": "2025-01-29",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNjNaVFUzYUZ1UWVEVTVQM1h0d0ROVDZqcjBqMWstTnp0aGhiZGYtUWN1eENHQTcyTnBvWDZXNE1fV3NXZWEtbGJqSGJWN2dnLTBOMFRnUnhkekd2SEJ4NUJTTmpLR1RoNEJ4Q3ctcWowNEVsUjJuM0J6WXJJTGdOcHNkS2l4VTBUYlprT0cya2ZXM3Y0V2pOeHFR?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Leave the Nanometer Nomenclature Out of Chip Marketing",
+   "text": "",
+   "outlet": "Bloomberg.com",
+   "date": "2024-04-30",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZFRoNEpGSy1tV19lbUZFM3N2bnVpeTVuUm1JU2tKQjhSeHBRVXcwZkJUTkNxQXNKbE0wVlZDcXJBdEFRRVJMYnoyYUctakdUM0hhQUdBQjU2WnJBdVVRbjFYQVo4aVZiM2VwajdYNk1SamZXZUEway14LWJTeTdTWl82cmhHUDhidE5sNkVBblZaWl9ldlJkU3hHY1lydzRNVzlaQkt0dWE5dXlsemRrUThSSWhHaWdYWXlKQQ?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Vietnamese engineer builds waste-sorting machine to tackle trash crisis",
+   "text": "",
+   "outlet": "Báo VietNamNet",
+   "date": "2025-12-24",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVXVwSGh2MDdzRl9tRmlRME9TeWlpQk9tdkhiYldHWUFWVGRuZGtDalRoT0hxLXoxVzRCUTR4Zl9wWURQVzZDb2VRMDhTb0ZMcjcwYXRfZFJSbkxVSHo1MkJKQWZmS3FReGZydjg2aWIxTjJwVm1Qd25zVEUwV3ZSSHloRFl0clMtcy1GRzNxam9PVTk5YXFOQlVweUJfQURULXRSc2Vpd1laS0l3c0E?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Pencil marks on rupee notes? RBI says no problem",
+   "text": "",
+   "outlet": "The Week",
+   "date": "2026-10-03",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZDBCcEd4bDk4dGxWd2hTcmh4REtrZlFOdVlnZF9IcUxEQTRKYmlrbFdmS3BvV1ZYUFg4bXdjZDB1RjdtNWlVMHIzU3lVWWNTU2FUWGNIVjc0YmJ3dTA3YWFXSEt5OHVRRWRrV0xOMkxNNVI3WmozQkVwdnpGa2RJLVN1Z25FUdIBiwFBVV95cUxQeFFmbEhqOVdVa1JMelZvNXRQanplMHRsU2Uya2ZFTERjR2tRa3M3bGZkRzlodGxLdXdwUk1KbXI5RTlQc0pBSkhjVXAwWXVJWVJQUlBvU3hIQ2piV191QU9DYlpnX2NneHJ6dUZ2b0FfbDA1aW50THRfTGpNbHZCR25LYVA3bTV0cDVj?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Allen Park postal worker death: What we learned about investigation this week",
+   "text": "",
+   "outlet": "ClickOnDetroit | WDIV Local 4",
+   "date": "2026-05-30",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSkxjVVI1WXZWbTJJTFp3dS1mOHNrYkZqQ3lNZU5RdWpvZmF5RlVueEQ2dkQ5TmdQanNETE4xOGctSEtjelEyVjNCYURmNHZvQUlyVl9KeGx0QU52ZXpweHgzaGhwa1lNU1NDSDNoMUNwUGVXeTl5MkhpV3JuODFTYS01LWtUZDFWdlNpWW1McjZmeFJzelB6NlFNNGpZd24yYXd4SUxocHhFS0ZBbTM4OEt2SzFsVTEyd01LS282SGs0aThPTmV3Y1R3?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Audit offers new details on issues with deployment of new sorting machine that contributed to mail delays around Atlanta",
+   "text": "",
+   "outlet": "11Alive.com",
+   "date": "2024-09-16",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQNHN0bHRQRXBoV282N281dmhYME9GWGFJWlVmekhVMDBBZWhEajJlRk9pYTBoTldGWndGcURZSFBZQ3MwNzJOdi1JTFBNalhKeHlqMG1wSHI1MGpRc0N6bTYzdUc2UEFpVHpsMzJHN2hFYkJ5d1ZodzJUS044ck5RSW5WQ0FLYXc2V0htelR1bl9MZ1BBV1FFT2N1bjFmSHFTUTFrT0dqajlMOXY2cm9CZXIxT3liM3d6b0RaV0NPUWc1ZkRTZmJybUN0WVo0VGdUNjd5ZFRuSzYxWGlyVk00RHJhN0hvYmFvdFJiSHpTbGo3amc3T013WmF4bFcyUnpRMWNYWmxaZHktdG5aX0ZYUTJXNEx0dVd3RnQycy1EbDlCdw?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Grievance filed less than 90 days before Allen Park postal worker’s death warned machine was unsafe",
+   "text": "",
+   "outlet": "ClickOnDetroit | WDIV Local 4",
+   "date": "2025-11-17",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcTM0dFRHOXBfZ0ZwdlpZRnU4blhfRkM0WGV3MDVUZnRxYUhRZEhsdUthVFFsWHQ0cEd0cUd3VkdiNncxZTNENzVuMGlqeC1uSk43SGVUdk9wOE1kY3VHZVpUUlgtaUVxQ1VKMmdtNnZkR1p3RmJNdzBweU9lZmJXMERfdzRVOWd6cHNfMU9TWS1GaDdCb0hjNVAwOTk3bnZfb3kyUXh2Z1Q3NVdRWk5lby13QWVMcFNjMG16eW1xUnNETXpWRzllU0JVWTZ5SDVkSWlUcWlJOEViS1Vjbnh0UmFSS3BHOTg?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Wambugu apple launches state of-the-art fruit grading machine and packing warehouse.",
+   "text": "",
+   "outlet": "Kilimo News",
+   "date": "2024-01-15",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ1FNdEJGRjdLSTlBNHM3YkYzZFNPelZzamp5WnR2OUxfOTRMLWlxYTNYMjhsTlhsRUhpdl9RcDJTTWFvNW1rZkdGVjd2U1JOYmQtQldLY3FMTVFzWUhuZmY1Uk1SMXdXTHNfMGNMMnYza2oxU2Zpam1hTmJkWjRUSTB3ZDZEMi1HcVdoSDFSLTZULXBVVzA3RjhhSlpWQ2ZoY0FqaHIxWDgtQ2FKY1ZrOVBKaGFoVHRpSnRXdjE0eEVqNEJneWxrdzBwTjc?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "'A whole mess' | USPS employee says key piece of equipment is causing mail delays at Houston-area processing centers",
+   "text": "",
+   "outlet": "KHOU",
+   "date": "2024-01-24",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYTdCNVF1N2c2aEVCUEFpMzhreF90bGs1cUZ3WllYVzNaXzhiMlo2Ul91MjRoYWRqSlo0ZXdaUk1qLVNiYm85RUFMRmVjQXlEY0lfa0R2Qnc5VVdOZXk0aVAxVVU1N01mcUZZQjhmUjV5ZG5NTmhnMWpMaWVVVkIwMFowQ2wtSXpYbEdQeWM0dEQycF9oNGdQRzllT3FvU2o0X0ZxWTZYbzdhRTRjemRORUdpZ0V3bUNXUEhFc05pUGE4Y2s?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "China’s AI sorting-machine maker eyes deeper ties with Pakistan",
+   "text": "",
+   "outlet": "| Associated Press Of Pakistan",
+   "date": "2026-06-23",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMENJTUlMWFF4MWVPZmM1WUkzZjRGYUVBVzhJeDh5NkpoU2VoeEstcVprR1NGSy0wWmZtSjE4ZUZLZlpYc3lLMGszdjRTYnVOMzhZRU5rM2x3cEo0WFZzVTBHbjVVYTQzQ1FwdUw3U0dpX0pLa04wQnBoSlh1X0VYNGlBaHctZEtvVkN2UEJzMDluRkZoamxkQS1SbmVfWlJReDFLcU1uV0p1Ml85?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Skip worker dies in horror industrial accident after getting caught up in 'waste sorting machine'",
+   "text": "",
+   "outlet": "GB News",
+   "date": "2025-10-26",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU2RtbVVKaS1kMnBlV2JiTm1nZWxRSjZsUG8tN09pS3FiT1lhSE9EdU56Nlc0X0FYdmNRS2hHdHFweVpQUTZOUnpoYkkxWURUd0ZVTUFCdTNQR1NLcG1vOTkxRnVpSDlXbUx3X0ZEdWtFbDYzWHh5ZG5nSVcwUHphTDN0di1DUXY1RHV4NllqeVgwX3ZnU1cxM2RlZWVVLVAx?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Broca calibradora: eficiência e qualidade na furação de aço para nitretação",
+   "text": "",
+   "outlet": "",
+   "date": "2024",
+   "url": "https://doi.org/10.47749/t/unicamp.2024.1397593",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S30"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Calibration drill : efficiency and quality in drilling nitriding steel",
+   "text": "Resumo: Diversos desenvolvimentos têm ocorrido nos materiais das brocas, assim como no uso de revestimentos, com o objetivo de aperfeiçoar o processo de furação. A parceria entre a indústria e centros acadêmicos desempenha um papel crucial nessa evolução. Em colaboração com a empresa BorgWarner e o Instituto Federal de São Paulo – IFSP, este estudo analisa e compara o desempenho da furação com broca e alargador, sendo este o processo convencional e a aplicação da broca calibradora em uma peça específica, denominada \"luva\", utilizada na fabricação de bombas de injeção a diesel. De forma a avaliar a condição que obtém a eficiência e reduz os tempos de produção, mantendo especificações como diâmetro e rugosidade. Foram realizadas as usinagens, avaliando diâmetros, rugosidade, concentricidade e cilindricidade. As análises foram suportadas por estudos estatísticos utilizando o software Minita",
+   "outlet": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+   "date": "2024",
+   "url": "https://openalex.org/W7119283808",
+   "countries": [
+    "BR"
+   ],
+   "via": "OpenAlex",
+   "id": "S31"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Mejoras en procesos de postcosecha de piñón mediterráneo Pinus pinea L. producido en Chile",
+   "text": "La producción de piñón mediterráneo proveniente de Pinus pinea L. se presenta como un sector dinámico con un futuro prometedor, dada la creciente demanda global de piñones como alimento saludable. En Chile ha existido un aumento de la superficie de plantación de Pinus pinea L., pero no existen prestadores de servicios que se dediquen a los procesos vinculados con la postcosecha del piñón mediterráneo y, a la vez, falta información para llevar a cabo estas labores o para replicar estas máquinas y sus procesos. En este estudio se analizó y optimizó el procesamiento del piñón mediterráneo en un sistema de tres fases (rompedora de piña, calibradora, partidora de semillas), identificando y corrigiendo los puntos críticos de cada una de las máquinas, de manera de minimizar las pérdidas en el proceso de desgranado de la piña y asegurar la correcta selección del fruto en tres calibres, los cuale",
+   "outlet": "Universidad de Chile",
+   "date": "2025",
+   "url": "https://doi.org/10.58011/hxfz-mz9b",
+   "countries": [
+    "CL"
+   ],
+   "via": "OpenAlex",
+   "id": "S32"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Sistema de postcosecha de Piñón Mediterráneo (Pinus Pinea L.) producido en Chile",
+   "text": "La producción de piñón mediterráneo proveniente de Pinus pinea L. se presenta como un sector dinámico con un futuro prometedor. La creciente demanda global de piñones como alimento saludable, junto con su alto valor en el mercado, impulsan el desarrollo de esta industria. En Chile no existen prestadores de servicios que se dediquen a los procesos vinculados con la postcosecha del piñón mediterráneo y, a la vez, hay una falta de información general para poder llevar a cabo estas labores o a tener acceso a replicar estas máquinas y sus procesos. En este estudio se analizó y optimizó el procesamiento del piñón mediterráneo en un sistema de tres fases (partidora de piña, calibradora, partidora de piñones), identificando y corrigiendo los puntos críticos, de manera de minimizar las pérdidas en el proceso de desgranado de la piña, asegurar la correcta selección del fruto en tres calibres, los ",
+   "outlet": "Ciencia & Investigación Forestal",
+   "date": "2025",
+   "url": "https://doi.org/10.52904/0718-4646.2025.621",
+   "countries": [
+    "CL"
+   ],
+   "via": "OpenAlex",
+   "id": "S33"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "AgroindustrIA — herramienta IA para la academia (UMH)",
+   "text": "Sistema de aprendizaje de la asignatura construido a partir de su Guía Docente: 44 preguntas de las 11 unidades con práctica de recuperación espaciada y ruta adaptativa explicable, y simulacro con la corrección literal del examen (tres errores anulan un acierto). Taller de problemas de proyecto (cámaras, carga de frío, esterilización, calibradoras, depósitos de leche y de vinificación, carga contaminante) con datos distintos para cada estudiante, solución calculada por código y diagnóstico de errores típicos. Laboratorio APPCC con el árbol de decisiones del Codex y comentarios de la IA a tu plan con citas verificadas, sin notas. Panel del profesorado con analítica de ítems y exportación a Moodle XML y GIFT. Funciona sin clave y sin conexión salvo la IA; en español, inglés y portugués. Course learning system built from its syllabus: 44 questions across the 11 units with spaced retrieval p",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2026",
+   "url": "https://doi.org/10.5281/zenodo.23823263",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S34"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estudio del trabajo aplicado en las áreas de corte y rolado en la empresa Láminas y Cortes Industriales S.A",
+   "text": "El trabajo de grado fue realizado con base en el estudio de métodos y tiempos aplicados a la empresa Láminas y Cortes Industriales S.A, es una empresa mediana que maneja un sistema de producción bajo pedido (MTO), debido a que sus productos dependen de los requerimientos y especificaciones técnicas del cliente; la empresa cada año ha cumplido con la producción demandada, manteniendo su rentabilidad y haciendo factible en mayor medida cada operación, sin embargo, la empresa ha expresado que en los últimos años se reflejan tiempos de despacho fuera de los plazos establecidos, por la deficiente logística y coordinación en la compra de la materia prima e insumos, ya que no tienen en cuenta en los tiempos de entrega por parte de los proveedores ni los tiempos que toman adquirir los servicios de outsourcing. Por lo tanto, se analizó el producto que genera en promedio mensualmente mayores venta",
+   "outlet": "Repositorio Digital Universidad Autonoma de Occidente",
+   "date": "2022",
+   "url": "https://openalex.org/W7132976189",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S35"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development of a Compact Automatic Sorting Machine for Kazakhstani Apple Varieties Based on Computer Vision",
+   "text": "Sorting apples by product category is a key stage of harvest preparation, especially for small and medium-sized farms, where traditional manual sorting leads to high labor intensity. This article presents the development and experimental study of a compact apple-sorting machine based on computer vision, color assessment, and indirect fruit-weight estimation. The designed machine was adapted for Kazakhstani apple varieties and integrates low-cost parts: a fruit feeding and positioning module, a computer vision system with an image processing unit, PLC-based control, and a sorting actuator. The decision-rule procedure uses color and visual geometric parameters of images, and classification by regression analysis. Statistical analysis identified projected fruit area as the primary predictor for indirect weight estimation using the proposed regression model. The model robustness and classifi",
+   "outlet": "AgriEngineering",
+   "date": "2026",
+   "url": "https://doi.org/10.3390/agriengineering8070292",
+   "countries": [
+    "BG",
+    "KZ"
+   ],
+   "via": "OpenAlex",
+   "id": "S36"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Coin sorter machine",
+   "text": "Manual coin handling poses significant challenges for small businesses due to its inefficiency, inaccuracy and labour-intensive nature. It made even more difficult by the expensive and bulky nature of commercial sorting machines. This study addresses these issues by developing a low cost and compact prototype coin sorter machine designed for Malaysian coin denominations. The aim of this project is to design and fabricate a user-friendly sorting device that enhanced sorting accuracy and operational reliability. The methodology involved a structured design approach using SolidWorks for modelling and analysis, followed by material selection such as steel for the body and acrylic for coin trays. The prototype was then fabricated through cutting, joining, and assembly processes. Experimental results demonstrate that the coin sorter machine operates effectively, accurately distinguishing and s",
+   "outlet": "UiTM Institutional Repositories (Universiti Teknologi MARA)",
+   "date": "2025",
+   "url": "https://openalex.org/W7148187167",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S37"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Automatic Sorting Machine",
+   "text": "The automatic sorting system has been reported to be complex and a global problem. This is because of the inability of sorting machines to incorporate flexibility in their design concept. This research therefore designed and developed an automated sorting object of a conveyor belt. The developed automated sorting machine is able to incorporate flexibility and separate species of non-ferrous metal objects and at the same time move objects automatically to the basket as defined by the regulation of the Programmable Logic Controllers (PLC) with a capacitive proximity sensor to detect a value range of objects. The result obtained shows that various materials were sorted into their respective and correct position with an average, sorting, time of 9.903 s to 14.072 s. The proposed developed model of this research could be adopted at any institution or industries, whose practices are based on m",
+   "outlet": "International journal of advance research and innovative ideas in education",
+   "date": "2017",
+   "url": "https://openalex.org/W2738713978",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S38"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Coin Counting and Sorting Machine",
+   "text": "Counting and Interpret currency coins with accuracy and high speed is a challenging problem for banks and stores, and even consumers. The systems of the machine that are available in the market are not well enough because sometimes it makes mistake when detect the value of coin and cause the error calculation in the result. In this proposed work, a coin operated machine which can differentiate between coins accurately and automatically is implemented. An automatic coin counting and sorting machine prototype is developed by using ARDUINO-UNO as the main controller. This work included design the display panel to show total quantity of each coin and total amount. The coin acceptor has been used as it acts as coin selector to determine the denomination of coins in sorting system is designed by using DC motor to hold and distributes coin to the corresponding slot.",
+   "outlet": "International Conference on Emerging Trends in Engineering and Technology (ICETET)",
+   "date": "2019",
+   "url": "https://doi.org/10.1109/icetet-sip-1946815.2019.9092251",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S39"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Express Automatic Sorting Machine",
+   "text": "Express automatic sorting is one of the main problems in the domestic logistics and transportation section. At present only a few large domestic and foreign logistics companies possess automated logistics sorting lines. The sorting equipment is complex in structure, large in size, high in cost and energy consumption. This paper presents a FedEx automatic sorting equipment for conveying belt transmission by visual identification, information analysis, and matching the data terminal and the courier company. This essay will introduce a kind of gradient express sorting mechanism, through the implementation of efficient and accurate sorting to express, can effectively solve the problem of sorting efficiency, equipment cost and avoid the sort of violence effectively. This scheme provides a compact express automatic sorting device, which provides a certain way of thinking for the automatic sort",
+   "outlet": "International Conference on Mechanics and Mechanical Engineering (MME)",
+   "date": "2017",
+   "url": "https://doi.org/10.2991/mme-16.2017.99",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S40"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "WJKBIN, The Waste Sorting Machine",
+   "text": "Nowadays, more and more people are concern about the environmental issue but they have no idea on how to contribute to solve them. One of the most basic thing to save the environment that everyone can do is by managing their own waste but people are to busy to even take care of their own waste. So, in order to solve the problem that we are having, every household must gather and sort the waste by their own. WJKBin is a waste sorting machine and prior to its name, the main function of the machine is to sort the waste. The machine not only have unique design but also have convenient size where it can fit with mountain of waste and can be placed anywhere in or out the house. IR Sensors is the key component of this product where it functioned by detecting the type of the waste so it can sort the waste regarding the type by itself. There will be variety of color so that the machine will not l",
+   "outlet": "UiTM Institutional Repositories (Universiti Teknologi MARA)",
+   "date": "2020",
+   "url": "https://openalex.org/W3182641099",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S41"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "DESIGN OF AUTOMATIC SORTING MACHINE",
+   "text": "The automatic sorting system has been reported to be complex and a global problem. This is because of the inability of sorting machines to incorporate flexibility into their design concept. Automation is a preferred for faster and precise operations as compared to manual operation. This paper provides a mean of simple yet effective fixed type of automation for sorting the products. Two products identical in shape and size are sorted out automatically on the basis of drilled or undrilled product. LED and phototransistor arrangement is used for hole detection. A vertical zigzag conveyor is employed instead of the usual flat belt conveyor in order to utilize gravitational force as a driving force for feeding the products. 8051 Microcontroller is used for controlling the sorting mechanism by using program or coding. The cost of the project is nearly negligible as it is made from the waste ex",
+   "outlet": "Journal of Emerging Technologies and Innovative Research",
+   "date": "2017",
+   "url": "https://openalex.org/W2786730380",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S42"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Vision Based Smart Sorting Machine",
+   "text": "",
+   "outlet": "Lecture Notes in Mechanical Engineering",
+   "date": "2019",
+   "url": "https://doi.org/10.1007/978-981-13-8323-6_2",
+   "countries": [
+    "MY"
+   ],
+   "via": "OpenAlex",
+   "id": "S43"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Curriculum Learning in Peristaltic Sortation Machine",
+   "text": "This paper presents a novel approach to train a Reinforcement Learning (RL) agent faster for transportation of parcels in a Peristaltic Sortation Machine (PSM) using curriculum learning (CL). The PSM was developed as a means to transport parcels using an actuator and a flexible film where a RL agent is trained to control the actuator. In a previous paper, training of the actuator was done on a Discrete Element Method (DEM) simulation environment of the PSM developed using an open-source DEM library called LIGGGHTS, which reduced the training time of the transportation task compared to the real machine. But it still took days to train the agent. The objective of this paper is to reduce the training time to hours. To overcome this problem, we developed a faster but lower fidelity python simulation environment (PSE) capable of simulating the transportation task of PSM. And we used it with a",
+   "outlet": "IEEE International Conference on Industrial Informatics (INDIN)",
+   "date": "2022",
+   "url": "https://doi.org/10.1109/indin51773.2022.9976094",
+   "countries": [
+    "DE"
+   ],
+   "via": "OpenAlex",
+   "id": "S44"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "design of a cocoa bean sorting machine",
+   "text": "Cocoa plantations have employed thousands of farmer families throughout Indonesia, as well as have been the third largest export among the plantation sub-sector after rubber and oil palm. Therefore, the potential for the development of the cocoa industry as one of the drivers of growth and income distribution is very open. Cocoa bean production in Indonesia continues to increase, but the quality produced is still diverse such as less fermented, not dry enough, uniform bean size, high skin content, high acidity, and very diverse flavors. In this research, efforts to overcome these problems are accomplished by designing a cocoa bean sorting machine that can separate clean cocoa beans and root debris from cocoa beans so as it is expected to make it easier for cocoa farmers, workers, entrepreneurs and industries to more easily get a cocoa bean sorting machine so that the quality of cocoa bea",
+   "outlet": "International Research Journal of Engineering IT & Scientific Research",
+   "date": "2022",
+   "url": "https://doi.org/10.21744/irjeis.v9n1.2254",
+   "countries": [
+    "ID"
+   ],
+   "via": "OpenAlex",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Modern grinding balls sorting machines",
+   "text": "Raw materials produced in large quantities are ground in ball, vibratory and stirred ball mills. In mills, the working parts are grinding balls. During grinding, grinding balls wear, change their diameter and lose their shape. The effect of this is the unfavourable change in the grinding balls parameters, which results in deterioration of the technological conditions of the milling process. Relevant parameters of the grinding balls set are restored during maintenance shutdowns. Grinding balls are sorted into appropriate size classes; grinding balls that are not suitable for further use are rejected, and then a set of grinding balls with appropriate parameters is used again. The time needed to prepare the required set depends mainly on the sorting time. To reduce this time, appropriate grinding balls sorting machines are used. The paper presents major problems associated with the grinding",
+   "outlet": "New Trends in Production Engineering",
+   "date": "2019",
+   "url": "https://doi.org/10.2478/ntpe-2019-0009",
+   "countries": [
+    "PL"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A Review on Arduino Based Color Sorting Machine",
+   "text": "In this digital world, color processing in different industries gives us more leverage to solve the consistency problem of continuous manual sorting. This document will be a new approach to continuously detect and classify objects and keep them in a specific place. Color processing attracts a lot of attention since the help of modern technology leads to the possibility of expanding the scope of its application in various areas. The Arduino Nano microcontroller, TCS3200 colour sensor, servo motor, and other electronic components are used to study, develop, and build a colour sorter. This work involves sensors that detect the color of the object and send the signal to the Arduino. The microcontroller sends a signal to the circuitry that drives the various motors to activate the object and place it in the specified location. Based on the detection, everything moves to the specified position",
+   "outlet": "International Journal for Research in Applied Science and Engineering Technology",
+   "date": "2022",
+   "url": "https://doi.org/10.22214/ijraset.2022.40173",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "To Lessen Copper Pin Loss in the Electronics Sector Evaluate and Enhance the Copper Pin Sorting Machine's Performance",
+   "text": "This article discusses the enhancement of the copper pin alignment process through several methods: reducing the size of the fixtures, adjusting the angles of each fixture, and increasing the height of the copper pins at the joints of sections 1 to 4 while cutting the copper pins feeding into the stainless-steel tray. During a 26-day trial, each machine produced 7,176,000 copper pins from 2,990 boats. Machine 1 resulted in 33,961 defective copper pins, which is 0.47%, leading to an inability to produce 16,981 diodes. With an average price of 12 baht per diode, this caused a revenue loss of 203,772 baht. In comparison, Machine 2, which is a new model, had 21,176 defective copper pins, or 0.29%, affecting the production of 10,588 diodes and resulting in a revenue loss of 127,056 baht. Machine 3, also a new model, recorded 14,148 defective copper pins, which is 0.19%, equivalent to a loss o",
+   "outlet": "Mechanical Technology and Engineering Insights",
+   "date": "2025",
+   "url": "https://doi.org/10.48313/mtei.v2i2.34",
+   "countries": [
+    "TH"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Model design and simulation of automatic sorting machine using proximity sensor",
+   "text": "The automatic sorting system has been reported to be complex and a global problem. This is because of the inability of sorting machines to incorporate flexibility in their design concept. This research therefore designed and developed an automated sorting object of a conveyor belt. The developed automated sorting machine is able to incorporate flexibility and separate species of non-ferrous metal objects and at the same time move objects automatically to the basket as defined by the regulation of the Programmable Logic Controllers (PLC) with a capacitive proximity sensor to detect a value range of objects. The result obtained shows that plastic, wood, and steel were sorted into their respective and correct position with an average, sorting, time of 9.903 s, 14.072 s and 18.648 s respectively. The proposed developed model of this research could be adopted at any institution or industries,",
+   "outlet": "Engineering Science and Technology, an International Journal",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.jestch.2016.04.007",
+   "countries": [
+    "NG"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development and Testing of A Mini Coin Sorting Machine",
+   "text": "Mini coin sorter machine is a device used to organise and separate coins into their respective category, either value or coin size. Many users tend to store mixed coins in a single container without properly categorizing them, which causes inconvenience and disorganization. The current project aims to address the problem by providing a practical solution and a low cost for sorting and managing coins systematically and effectively. The study was conducted to design, fabricate, and test a functional machine prototype of the mini coin sorter. The study outlines the concept used and the mechanism involved in the detailed fabrication process, as well as relevant engineering principles and the associated costs. Additionally, an analysis of the machine's operation was conducted to evaluate its performance and highlight the advantages and limitations of the machine. Due to the use of the materia",
+   "outlet": "Journal of Engineering Technology and Applied Physics",
+   "date": "2026",
+   "url": "https://doi.org/10.33093/jetap.2026.8.2.7",
+   "countries": [
+    "MY"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and fabricate of mini coin sorter machine",
+   "text": "Mini coin sorter machine is a device that will manage or sorting coin into its own category. Due in every coin that has in our home just keep in one container without know the category of each coin. Our community has a problem according to unorganized issue in their daily life. This machine exactly to help our community to solve the unorganized coin at their home. This proposal included objective that need to be achieve at the final such as design the prototype and fabricate the machine of the project. Besides, in this proposal will study about what mini coin sorter machine is, what concept or mechanism of the machine, how the fabricate process is going and how the result of the machine operates. From the material that will use to fabricate the product and what component and how many of that need to apply. An addition the calculation such as cost, and engineering calculation need to calc",
+   "outlet": "UiTM Institutional Repositories (Universiti Teknologi MARA)",
+   "date": "2024",
+   "url": "https://openalex.org/W7112542007",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Smart Color Sorting Machine using TCS3200",
+   "text": "Sorting of different types objects is an essential in any process in which difficult work is found. We Found Chronic manual arranging makes persist and consist troubles. All Machines can perform mainly dreary different assignments best to living human being. Labors exhaustion on repetitive manufacturing product designs can result in reduced execution, and purpose troubles in retaining up to the object good state. An Different employees who has been appearing research & Development undertaking over and may additional in the end forgot about to recognizing the colors of item, but this machine in no way. On this paper a arrange the records close to arranging of articles-based total on shading has been implement by making use of the shading sensor TCS3200 with two servo motors associated with the AURDINO UNO Development board. Continuous manual sorting creates repetitive problems created. In",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2020",
+   "url": "https://doi.org/10.5281/zenodo.21585758",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "IoT Based Color Product Sorting Machine",
+   "text": "This is the time of globalization and we here tend to solve the problem for mainly packaging industries as well as the supermarkets. Everyday tons of fruits, vegetables, and many different packets of foods are supplied to big supermarkets, malls etc. Usually people working there sort these product based different color, texture, shape etc. Here we are trying to solve their hardship by technology such as product sorting based on their color. It can be used in candy, fruit, vegetable sorting etc. In candy, fruit and vegetable industry sorting is a tedious task. Manual sorting leads to inconsistencies and is a time consuming process. This paper focuses on image processing and IoT application in order to sort, control and monitor the process. Thus, making the system automatic, reliable and efficient. The system uses image processing techniques to identify and sort items on the basis of color",
+   "outlet": "",
+   "date": "2019",
+   "url": "https://openalex.org/W3155453535",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Automatic Waste Sorter Machine using Proximity Sensor",
+   "text": "The waste problem is not a new thing anymore in Indonesia. Public awareness is still lacking not to litter. One solution that can be done is to make a special trash bin so that it is easy when sorting out which the waste can be disposed of at a landfill or to be recycled. Therefore, in this study an automatic waste sorter machine was made. This machine can sort metal trash, plastic bottles, or not both, which are sorted the waste will be put in different bins according to type. In this machine, Arduino Mega 2560 is used as the main brain, which will work according to the input obtained from PIR sensor, LDR sensor, inductive proximity sensor, capacitive proximity sensor, and ultrasonic sensor. Testing on automatic waste sorter machine is carried out using five types of waste, namely cans, non-transparent plastic bottles that contain water, transparent plastic bottles, transparent plastic,",
+   "outlet": "International Conference on Health Informatics, Medical, Biological Engineering, and Pharmaceutical (HIMBEP)",
+   "date": "2020",
+   "url": "https://doi.org/10.5220/0010331102640270",
+   "countries": [
+    "ID"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Modelling, Fabrication and Automation of Areca Nut Sorting Machine",
+   "text": "Areca farming is a type of business which farmers do alongside with their crop cultivation. Indian farmers face immense pressure when it comes to the segregation of processed areca nuts. When it comes to paying wages to the labourers for their manual effort of segregating areca nuts based on their quality, the farmers suffer a loss of money and time which are trying to prevent by designing a machine. This machine is designed in such a way so as to be efficient compared to the normal scenario of utilizing manual labour for sorting the Areca nuts. This machine not only saves money but it also saves time for the farmers to focus on other aspects of cultivation. Since both money and time of every farmer is saved, the farmers not only will be encouraged to cultivate other crops but their lifestyle will be improved too. The machine is designed with two phases of separation, mainly based on siz",
+   "outlet": "Journal of Mechanical Engineering and Automation",
+   "date": "2017",
+   "url": "https://openalex.org/W2757982970",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and construction of color sensor based optical sorting machine",
+   "text": "Quality plays significant role to stay competitive in the market, especially in industries that many new products enter and leave themarket. The basic requirement is to ensure that only products meet the quality standards can be released, and this is possible by implementing high-quality inspection to sort the products. However, manual sorting of bulk items is very difficult due to a large number of inspected items. Thus, automatic optical color sorting machine could be an answer to solve the problem. The aim of the study is to design and construct a color sensor based optical sorting machine and was carried out through several stages; problem identification, research purpose formulation, literature review, machine requirements determination, machine and software design, machine construction, commissioning, machine capability testing, and conclusion. Some capabilities of final assembled ",
+   "outlet": "International Conference on Instrumentation, Control, and Automation (ICA)",
+   "date": "2017",
+   "url": "https://doi.org/10.1109/ica.2017.8068409",
+   "countries": [
+    "AU",
+    "ID"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Automatic Bell Pepper Colour Detector and Sorting Machine",
+   "text": "Sorting of products is a very difficult industrial process. Continuous manual sorting is tedious, time-consuming, and creates consistency issues. It is, therefore, admirable for companies to diversify into automation. Automation in the industrial workplace provides the advantages of improving productivity and quality while reducing errors and waste, increasing safety, and adding flexibility and efficiency to the manufacturing process. This paper presents the design and simulation of an automatic colour sensor and sorting machine (ACSSM) that automates grading and separating bell pepper according to colour. The system was designed for the food and packaging industry in Botswana, who experienced problems of spending enormous time and effort in sorting red, green, and yellow bell pepper according to colour after harvesting. Bell pepper is of high demand in all its ripening stages, and colou",
+   "outlet": "International Journal of Engineering Research and Technology",
+   "date": "2020",
+   "url": "https://doi.org/10.37624/ijert/13.11.2020.3156-3166",
+   "countries": [
+    "BW"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development of Automatic Material Sorting Machine Based on PLC",
+   "text": "",
+   "outlet": "Advances in Intelligent Systems and Computing",
+   "date": "2018",
+   "url": "https://doi.org/10.1007/978-3-319-98776-7_33",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The role of color sorting machine in reducing food safety risks",
+   "text": "It is the very difficult problem how we can decrease food safety risks in the product, which was polluted in process of cropping. According to professional literature almost the prevention is considered as an exclusive method to keep below safe level the content of DON toxin. The source of food safety in food chain is that the primary products suit the food safety requirements. It is a very difficult or sometimes it is not possible to correct food safety risk factors - which got into the products during cultivation - in the course of processing. Such factor is fusariotoxin in fodder and bread wheat. DON toxin is the most frequent toxin in cereals. The objective of the searching was to investigate, if it is possible to decrease DON toxin content of durum wheat and to minimize the food safety risk by application milling technology with good production practice and technological conditions.",
+   "outlet": "Potravinarstvo Slovak Journal of Food Sciences",
+   "date": "2016",
+   "url": "https://doi.org/10.5219/511",
+   "countries": [
+    "HU"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A Study Waste Management using Waste Sorting Machine",
+   "text": "New world addresses load of difficulties that incorporates squander the executive framework. Overseeing waste adequately and reusing proficiently, country should need to invest amounts of energy and can push one stride ahead. In this work, machine is created which can figure out the losses in different structures to make the board simpler. It tends to be conceivable to figure out metal, paper, plastics and glass by building up an electromechanical framework utilizing microcontroller and operational enhancer. Arranging metal and glass customary sensors are utilized and for arranging paper and plastics a sensor utilizing LASER and LDR is created.",
+   "outlet": "",
+   "date": "2021",
+   "url": "https://openalex.org/W3186546440",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S60"
+  }
+ ],
+ "needs": [
+  {
+   "type": "new_need",
+   "driver": "crop_quality",
+   "crops": [
+    "çam fıstığı"
+   ],
+   "region": [
+    "ES",
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S32",
+    "S33"
+   ],
+   "tr": {
+    "title": "Akdeniz çam fıstığında (Pinus pinea L.) özel post-harvest boylama makinelerinin ve hizmetinin eksikliği",
+    "statement": "Akdeniz çam fıstığı üretiminde artan talebe rağmen, kozalak işleme ve ürünün 3 farklı kalibrede sınıflandırılmasını sağlayan özel makine ve hizmet sağlayıcı eksikliği nedeniyle ürün kaybı yaşanmaktadır.",
+    "shortfall": "Mevcut makineler ve süreçler çam kozalağı açma aşamasındaki ürün kayıplarını en aza indirecek ve fıstıkları hassas şekilde 3 kalibreye ayıracak altyapıya sahip değildir.",
+    "better_versions": "Kozalak kırıcı, calibradora (boylama makinesi) ve tohum kırıcıdan oluşan üç aşamalı optimize post-harvest sistemi (S32, S33).",
+    "why_not_adopted": "Sektörde bu süreçlere özel hizmet sağlayıcıların bulunmaması ve makine tasarımlarını çoğaltacak bilgi eksikliği.",
+    "requirement": "Çam kozalağı ayıklama kaybını en aza indirip fıstıkları üç farklı kalibrede doğru seçebilecek özel boylama mekanizması barındırması."
+   },
+   "en": {
+    "title": "Lack of specialized post-harvest grading machinery and services for Mediterranean pine nuts (Pinus pinea L.)",
+    "statement": "Despite growing demand for Mediterranean pine nuts, the lack of specialized machinery and service providers for cone processing and 3-caliber grading leads to product losses.",
+    "shortfall": "Existing processing setups lack dedicated mechanisms to minimize loss during pinecone shelling and to precisely calibrate seeds into three distinct sizes.",
+    "better_versions": "Optimized three-phase post-harvest system consisting of a pinecone breaker, calibrator, and seed sheller (S32, S33).",
+    "why_not_adopted": "Absence of specialized service providers and lack of technical information to replicate these specific machines and processes.",
+    "requirement": "Incorporate a specialized grading mechanism capable of minimizing pinecone processing losses and accurately sorting nuts into three calibers."
+   },
+   "strength": "medium",
+   "id": "m39-N1"
+  },
+  {
+   "type": "inadequate",
+   "driver": "labour",
+   "crops": [
+    "biber"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S53",
+    "S57"
+   ],
+   "tr": {
+    "title": "Dolmalık biberlerin olgunluk renklerine göre manuel ayrıştırılmasında zaman kaybı ve tutarsızlık",
+    "statement": "Dolmalık biberlerin (kırmızı, yeşil, sarı) hasat sonrası elle renk sınıflandırması aşırı zaman ve çaba gerektirmekte, üretimde kalite ve tutarlılık sorunları yaratmaktadır.",
+    "shortfall": "Sürekli manuel sınıflandırma zaman alıcı ve yorucudur; insan hatası ve yorgunluğu nedeniyle ürün kalitesinde tutarsızlıklara sebep olmaktadır.",
+    "better_versions": "Otomatik renk sensörlü ve görüntü işlemeli biber ayıklama ve boylama makinesi (ACSSM) (S53, S57).",
+    "why_not_adopted": "Otomasyon çözümlerinin gıda ve paketleme tesislerinde henüz tam yaygınlaşmaması.",
+    "requirement": "Biberleri kırmızılık, yeşillik ve sarılık olgunluk evrelerine göre renk sensörleriyle algılayıp tutarlı ve hızlı bir şekilde ayırabilmesi."
+   },
+   "en": {
+    "title": "Time loss and inconsistency in manual color sorting of bell peppers by maturity stage",
+    "statement": "Post-harvest manual color sorting of bell peppers (red, green, yellow) demands significant time and labor, leading to consistency issues in production.",
+    "shortfall": "Continuous manual sorting is tedious and time-consuming, resulting in consistency issues due to human fatigue and error.",
+    "better_versions": "Automatic color sensor and image processing bell pepper sorting machine (ACSSM) (S53, S57).",
+    "why_not_adopted": "Incomplete adoption of automated sorting solutions in food and packaging facilities.",
+    "requirement": "Detect and sort bell peppers accurately and rapidly based on maturity stages (red, green, yellow) using optical color sensors."
+   },
+   "strength": "medium",
+   "id": "m39-N2"
+  },
+  {
+   "type": "inadequate",
+   "driver": "labour",
+   "crops": [
+    "elma"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S36"
+   ],
+   "tr": {
+    "title": "Küçük ve orta ölçekli elma işletmelerinde manuel boylamanın yüksek işçilik yükü",
+    "statement": "Küçük ve orta ölçekli elma üreticilerinde geleneksel manuel sınıflandırma yüksek işgücü yoğunluğuna yol açmakta, ticari makineler ise pahalı ve büyük gelmektedir.",
+    "shortfall": "Geleneksel manuel sınıflandırma aşırı işgücü gerektirmekte, mevcut ticari boylama makineleri ise küçük ve orta ölçekli işletmelerin bütçesine ve alanına uymamaktadır.",
+    "better_versions": "Bilgisayarlı görü, renk değerlendirmesi ve izdüşüm alanından dolaylı ağırlık tahmini yapan kompakt otomatik elma boylama makinesi (S36).",
+    "why_not_adopted": "Ticari sınıflandırma ekipmanlarının karmaşık, büyük boyutlu ve yüksek maliyetli olması.",
+    "requirement": "Küçük işletmeler için düşük maliyetli parçalarla entegre edilmiş, izdüşüm alanı üzerinden ağırlık tahmini ve renk analizi yapan kompakt bir yapı sunulması."
+   },
+   "en": {
+    "title": "High labor intensity of manual apple grading in small and medium-sized farms",
+    "statement": "Traditional manual sorting in small and medium-sized apple farms results in high labor intensity, while commercial machines are often too expensive and bulky.",
+    "shortfall": "Traditional manual sorting requires excessive labor, and existing commercial grading machines do not fit the scale and budget of small/medium farms.",
+    "better_versions": "Compact automatic apple sorting machine based on computer vision, color assessment, and indirect fruit-weight estimation via projected area (S36).",
+    "why_not_adopted": "Commercial sorting equipment is complex, large, and costly.",
+    "requirement": "Provide a compact structure integrating low-cost components that performs weight estimation via projected area and color analysis for small farms."
+   },
+   "strength": "weak",
+   "id": "m39-N3"
+  },
+  {
+   "type": "inadequate",
+   "driver": "crop_quality",
+   "crops": [
+    "buğday"
+   ],
+   "region": [
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S59"
+   ],
+   "tr": {
+    "title": "Makarnalık buğdayda Fusarium kaynaklı DON toksini riskinin azaltılmasında optik/renk tabanlı ayıklama gereksinimi",
+    "statement": "Yetiştirme döneminde ürüne bulaşan Fusarium toksinleri (DON toksini) gıda güvenliği riski oluşturmakta ve işleme aşamasında geleneksel eleme ile temizlenememektedir.",
+    "shortfall": "Geleneksel öğütme ve eleme teknolojileri, tane içine işlemiş veya renk değiştirmiş Fusariotoxin/DON toksinli taneleri ayrıştırmada yetersiz kalmaktadır.",
+    "better_versions": "Gıda güvenliği riskini düşürmek amacıyla öğütme öncesi entegre edilen optik renk tabanlı buğday ayıklama makineleri (S59).",
+    "why_not_adopted": "Değirmencilik ve hammadde tedarik zincirinde renk tabanlı ayıklama teknolojisinin standart bir adım haline getirilememesi.",
+    "requirement": "Buğday tanelerinde toksin kaynaklı renk değişimlerini hassas optik sensörlerle tespit edip DON toksin seviyesini güvenli sınırların altına düşürebilmesi."
+   },
+   "en": {
+    "title": "Requirement for optical/color sorting to reduce Fusarium DON toxin risks in durum wheat",
+    "statement": "Fusarium toxins (DON toxin) acquired during crop cultivation pose food safety risks that cannot be corrected by conventional processing once in the grain supply.",
+    "shortfall": "Conventional milling and sifting technologies fail to completely eliminate Fusariotoxin and DON toxin-contaminated grains.",
+    "better_versions": "Optical color sorting machines integrated before milling to minimize food safety risks (S59).",
+    "why_not_adopted": "Insufficient standardization of color sorting technology across the milling and grain supply chain.",
+    "requirement": "Optically detect color changes in wheat grains caused by toxin contamination to keep DON toxin content below food safety limits."
+   },
+   "strength": "weak",
+   "id": "m39-N4"
+  },
+  {
+   "type": "inadequate",
+   "driver": "crop_quality",
+   "crops": [
+    "kakao"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S45"
+   ],
+   "tr": {
+    "title": "Kakao çekirdeklerinde kök döküntüleri ve fermantasyon/boyut düzensizliklerinin ayrıştırılamaması",
+    "statement": "Kakao üreticileri, ürün içindeki kök döküntülerini ve fermante olmamış/düzensiz kakao çekirdeklerini manuel olarak ayırmakta zorlanmakta, bu durum ihraç kalitesini düşürmektedir.",
+    "shortfall": "Mevcut ilkel eleme yöntemleri kök kalıntılarını ve farklı fermantasyon/boyut kalitesindeki kakao çekirdeklerini etkin bir şekilde temizleyememektedir.",
+    "better_versions": "Temiz kakao çekirdeklerini kök döküntülerinden ve kusurlu tanelerden ayıran özel kakao ayıklama makinesi (S45).",
+    "why_not_adopted": "Üretici ve küçük işletmelerin özel kakao boylama makinesine erişim zorluğu.",
+    "requirement": "Kakao çekirdeklerini kök kalıntılarından ayırarak homojen boy ve kalite sınıflandırması sağlayacak mekansal ve eleksel ayrıştırma yapabilmesi."
+   },
+   "en": {
+    "title": "Inability to separate root debris and fermentation/size variations in cocoa beans",
+    "statement": "Cocoa farmers struggle to manually separate root debris and insufficiently fermented/uneven beans, resulting in variable export quality.",
+    "shortfall": "Conventional basic screening fails to efficiently separate root debris from clean cocoa beans and sort heterogeneous bean sizes.",
+    "better_versions": "Specialized cocoa bean sorting machine capable of separating clean cocoa beans from root debris (S45).",
+    "why_not_adopted": "Lack of easy access to dedicated cocoa sorting equipment for smallholder farmers and processors.",
+    "requirement": "Mechanically segregate clean cocoa beans from root debris while ensuring uniform bean size and quality grading."
+   },
+   "strength": "weak",
+   "id": "m39-N5"
+  },
+  {
+   "type": "inadequate",
+   "driver": "labour",
+   "crops": [
+    "areka fıstığı"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S55"
+   ],
+   "tr": {
+    "title": "Areka fıstığı üreticilerinin manuel sınıflandırma kaynaklı işçilik ücreti ve zaman kayıpları",
+    "statement": "İşlenmiş areka fıstıklarının kalitelerine göre elle ayrıştırılması, küçük üreticilere yüksek işçi ücretleri ve ciddi zaman kaybı yaşatmaktadır.",
+    "shortfall": "Manuel ayrıştırma yöntemi yavaş ve maliyetli olup çiftçilerin diğer tarımsal faaliyetlere odaklanmasını engellemektedir.",
+    "better_versions": "Kalite ve boyut parametrelerine dayalı iki aşamalı otomatik areka fıstığı sınıflandırma makinesi (S55).",
+    "why_not_adopted": "Otomatik sınıflandırma makinelerinin uygun maliyetli ticari sürümlerinin yerel üreticilere ulaşmaması.",
+    "requirement": "İşlenmiş fıstıkları boyut ve kalite kıstaslarına göre iki aşamalı mekanizmayla hızlı ve düşük işçilik maliyetiyle ayırması."
+   },
+   "en": {
+    "title": "Labor wage and time losses in manual segregation of areca nuts for smallholders",
+    "statement": "Manual segregation of processed areca nuts based on quality causes financial losses through high labor wages and consumes critical time for farmers.",
+    "shortfall": "Manual sorting is slow and expensive, preventing farmers from dedicating time to other crop cultivation aspects.",
+    "better_versions": "Two-phase automatic areca nut sorting machine based on size and quality separation (S55).",
+    "why_not_adopted": "Limited reach of affordable commercial automatic sorting machines to local farming communities.",
+    "requirement": "Separate processed nuts via a two-phase mechanism based on size and quality criteria with high efficiency and minimal labor cost."
+   },
+   "strength": "weak",
+   "id": "m39-N6"
+  }
+ ],
+ "rejected": [],
+ "born_for": {
+  "tr": "Tarımsal ürünlerin (meyve, sebze, tahıl) boyut, renk ve kalite parametrelerine göre manuel olarak sınıflandırılmasının getirdiği yüksek işçilik maliyeti, zaman kaybı ve kalite tutarsızlıklarını ortadan kaldırmak.",
+  "en": "To eliminate the high labor costs, time loss, and quality inconsistencies resulting from manual sorting of agricultural products (fruits, vegetables, grains) by size, color, and quality parameters."
+ },
+ "not_found": {
+  "tr": "Türkiye'deki yerel meyve boylama makinelerinin saha performansına veya teknik yetersizliklerine ilişkin veri kaynak paketinde yer almamaktadır.",
+  "en": "Data regarding the field performance or technical shortfalls of local fruit grading machines in Turkey is not present in the source package."
+ },
+ "counts": {
+  "news": 29,
+  "paper": 31
+ },
+ "model": "gemini-3.6-flash",
+ "status": "ok",
+ "linked": [
+  {
+   "id": "c00-P1",
+   "crop": "c00",
+   "crop_tr": "Domates",
+   "crop_en": "Tomato",
+   "strength": "medium",
+   "machine": true,
+   "tr": "Kurutmalık domates işlemede yüksek işçilik bağımlılığı ve mekanizasyon yetersizliği",
+   "en": "High labour dependency and lack of mechanisation in dried tomato processing"
+  },
+  {
+   "id": "c11-P1",
+   "crop": "c11",
+   "crop_tr": "Havuç",
+   "crop_en": "Carrot",
+   "strength": "medium",
+   "machine": true,
+   "tr": "Şalgam fabrikalarında havuç doğrama makinelerindeki hayati iş güvenliği riski",
+   "en": "Fatal safety hazards in carrot processing machinery at turnip juice plants"
+  },
+  {
+   "id": "c11-P5",
+   "crop": "c11",
+   "crop_tr": "Havuç",
+   "crop_en": "Carrot",
+   "strength": "medium",
+   "machine": false,
+   "tr": "Ticari pazar standartları nedeniyle tarlada ve yıkama-boylama aşamasında yüksek havuç israfı",
+   "en": "High post-harvest discards driven by rigid market appearance standards"
+  },
+  {
+   "id": "c19-P6",
+   "crop": "c19",
+   "crop_tr": "Elma",
+   "crop_en": "Apple",
+   "strength": "weak",
+   "machine": true,
+   "tr": "Kurutmalık Elma Dilimlemede Manuel Yöntemlerin İşgücü ve Kalite Kaybı Yaratması",
+   "en": "Manual Apple Slicing Causes High Labor Demand and Quality Degradation in Dried Apples"
+  },
+  {
+   "id": "c44-P6",
+   "crop": "c44",
+   "crop_tr": "Antep fıstığı",
+   "crop_en": "Pistachio",
+   "strength": "weak",
+   "machine": true,
+   "tr": "Açık ve Kapalı Kabuklu Fıstıkların Ayrıştırılmasında İşleme Zorlukları ve Ürün Hasarı",
+   "en": "Processing Difficulties and Fruit Damage in Sorting Open vs. Closed Shell Pistachios"
+  }
+ ]
+}

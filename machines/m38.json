@@ -1336,6 +1336,16 @@
    "en": "High labour dependency and lack of mechanisation in dried tomato processing"
   },
   {
+   "id": "c13-P4",
+   "crop": "c13",
+   "crop_tr": "Sarımsak",
+   "crop_en": "Garlic",
+   "strength": "medium",
+   "machine": false,
+   "tr": "İlkel Depolama Koşulları, Yeşil Çürüklük ve Kurutma Esnasında Alisin Potansiyeli Kaybı",
+   "en": "Primitive Storage Conditions, Green Rot, and Allicin Potential Loss During Thermal Drying"
+  },
+  {
    "id": "c19-P6",
    "crop": "c19",
    "crop_tr": "Elma",

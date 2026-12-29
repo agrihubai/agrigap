@@ -1,0 +1,713 @@
+{
+ "machine": "m09",
+ "group": "sowing",
+ "tr": "fide dikim makinesi",
+ "en": "vegetable transplanter",
+ "es": "trasplantadora",
+ "date": "2026-12-29",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "CLM mantiene la actividad de donación de órganos en 2025",
+   "text": "",
+   "outlet": "La Voz del Tajo",
+   "date": "2026-01-22",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWV8yV0VEWnhLT0NXNzBqbmpGZGZfdV9uTGpXc0lub3U0N3RndmxRSkdiOVBwYld2Vmx2NXA2Q3RGczJOaFZUbWcyQlBfX3I1N2Y5VHZCam9kVFExd0M3dlNjdHlHYmduSVBldTl0Ml81RXpxWGlYMHpRTTEtTHZBaGR6bndEeXJqeFAtUXNCemJRamhjTnl4cXpiMmxDWkU3VW14RE8yclZsU2w4?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El apoyo de los jueces permitió realizar 1.728 trasplantes de órganos en 2023",
+   "text": "",
+   "outlet": "Ministerio de Sanidad",
+   "date": "2024-02-22",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1USTk2S1JlZHgyendSQldOYkNpTExnXzJNcE1WV1VicUtRM2Rvd3I5QW94YzlWeWY1RTBrUnF5ejRGNk5OSFk4Q1hvWEVtNEZNZVNvWTZvbThidkhiTGZrRU9IYmVnWlVKcWc?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Córdoba lidera la realización de trasplantes de pulmón en España en lo que va de 2024",
+   "text": "",
+   "outlet": "Diario Córdoba",
+   "date": "2024-06-03",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVXVBb3NmYmI3Y2UwZ181SHVNSXloWEUxSzBqUkpUeXkzVXhzZ3FHb2xaT3FmelM3VzRicDZna2ktLWlXTFYtNFBZNlRGT0JUN1lWYzNmbHRlOFR4Zi1nUHFISzJ6WVZhYklwS3VBaktROFNHMmNjMDh2QTljSlUwNWlQamtfRHRyY3QxV190dUt1S3lNOGpCOVN3aC1QN3hVRjRvOVZDc3pDQWpIaUdER2JqRVpBeGfSAbwBQVVfeXFMTzlGT05ydlh6UW5sVmlWQWNfSkxwSVpQMlBvT19jRDFRNzlOWkhmTmhzT1NaanJNampwOGVQRHdMYm1RUVJ4RmlrUEk4Vlo2ZWFtZzIwQW1BbFNhcy03eVNMck1uQzlab1pvX1ZMcGZKcmt5VWk4eFY3RmRvSjRBU1JPYnc4cEdUUlZLZTdqVXpTY2steVVaSlNtNzlkVzloYXZwZzFiOF9rUHFabFFXSmdRS0JDeGpwdDd3T2M?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "En un modesto taller metalmecánico de Jujuy, José Luis Tolaba diseña, adapta y fabrica maquinaria agrícola, y así colabora con la mecanización del tabaco, ahora que resulta muy difícil encontrar mano de obra",
+   "text": "",
+   "outlet": "Bichos de Campo",
+   "date": "2024-02-21",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPYVZXUk9pRVBLZEgxcjVGWWhsTlIzRGQ1VHFOY3FFNG5wOTlWOWViQjlSSVBNM3p1UWdZWmNIT3FJYTFzOXNndnNQeF9fVTUxd0ZmUmlRNmlja0J6VVUxRzJ3Tk1oMnR3MkxNN041dGgtbTlnTkNSMHZHcVczRFlMSXRXSXppc0Q1ckhpUlBKRzFXaDFEaW9ELTMwVXRNbVI0Umx4a0NUcVhWR0NNY3VndWl6NFBmRVVwZ2UySmQwMGwteEM3eFR1OHY3QlREN0lsc01SVVp0bXloYjQwZThkc0ZQN1BmQU5tSG1VcU51MUxlMjZXb19BUWNaOUYzR3Ytck5nZXMtNHRTbjYwRG9Fb0ZLang3UHU3UE5tWkt3UjlCcmVuNDV2U0NaZEhnX2VEdFhfWm1xSklvVUJGWDdQY0IzWVM?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "¿Sabías que el Hospital Hidalgo está por alcanzar los 2 mil trasplantes renales en 2025? ¡Y va por más!",
+   "text": "",
+   "outlet": "El Sol de México",
+   "date": "2025-09-16",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYkY5eUVyVkIwb3ZybjhuZ3JkV3FsOTNBdlBCc19aV3FkOUdfU3JMaFE4MDRfNEM5aGI0NnVJX2hYbl9uZi1ILUI5cC0zNERGX3RaeGk0eHJXbmViVXNTUFBXZ0tMVHRjcmZBc1FrdWNYVnFKVXFWd09HWTltd1d3NXpnd1hRd0lveG5uaFk5MUs5MzdsbE9LSVNxeS1KNHRWZ3I3MF80X0JYbzlmVWFaV05feXJ2SmZxbVB1RXYyb0JFeHk4VXMxbFU5RWctTGJCNFYyZ3RCc3pLb1dXNk8xZ1RTMA?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Development and optimization of an automatic transplanting device for plug tray vegetable seedlings using embedded system",
+   "text": "",
+   "outlet": "Nature",
+   "date": "2025-07-02",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42NFN5SXZQdTdfZ3hjdWZJbktUUFpraXZCYUVaTGdIZVpXNi1NR1k5SlJCdmNnSy1YME1EYWxsbUdsbVVwelhCQzRmOGpTSy1mem00MGVPS0RlSWxiaUNv?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "GNA University | Autodesk Fusion",
+   "text": "",
+   "outlet": "Autodesk",
+   "date": "2025-01-25",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5YjR2TWVpTkVocDFQSXJtWVc2YzEtbzA4QzhHTnZleVFYUGxrMlYwM0syVGlnUUFSdmh3Rm5qZmNfdXV1V1ZWdDVNU09TVTJRUFNRNkVBcnBjQ3U3bnZkMWEzU3A0bG5SZW9PUEdlQQ?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Influence of tillage methods on transplanter performance with different transplanting mechanisms",
+   "text": "",
+   "outlet": "Nature",
+   "date": "2025-04-16",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DREtEY0JBSXpsUVNmU0JyV3lZcGo5WF9kVGk3djl3d2hTdnBwRm9Pc3NTN1p4a0t5MG1FZFVkeEhoVV9TUWduWVlaWnpybTB6bHllTUNYby1CLVdOY1NB?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Design and experiment of an automatic seedling pick-up device for strawberry transplanter",
+   "text": "",
+   "outlet": "Nature",
+   "date": "2025-11-19",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jNWRCeE5XYms2UGNsd1NrTG02dkJhbTlmWWtUVkhiLXZiMGlaN0FCcENnMU40R0wzVzc1UmU3VWRpUEgtRkt3RnlkSlBoek9YOWkxaVpTSDdhNjJjaDBV?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación tecnológica-explotativa del conjunto trasplantadora Checchi Magli Unitrium - tractor Deutz Fahr Agrofarm 420-T en el cultivo de tabaco",
+   "text": "Technological-exploratory evaluation of the unit Checchi Magli Unitrium transplanting - Deutz Fahr Agrofarm 420-T tractor in tobacco cultivation Resumen El cultivo de tabaco requiere un intensivo uso de mano de obra, es una importante fuente de trabajo, ya que en promedio se necesita unas 2200 horas de trabajo por hectárea durante todo el desarrollo del mismo. Por estos antecedentes esta solanácea se considera un cultivo de interés, por su rentabilidad y eficiencia productiva (Flores, 2017). El objetivo de este trabajo es determinar los índices tecnológico-explotativos del conjunto conformado por el tractor Deutz Fahr Agrofarm 420-T y la trasplantadora Checchi Magli Unitrium en labor de siembra de tabaco en la Hacienda Tabacalera Tabaganesha, Cantón Valencia de la provincia de Los Ríos, donde se ha optado por implementar la maquinaria agrícola a labores de cultivo. La transplatadora Chec",
+   "outlet": "La Técnica Revista de las Agrociencias",
+   "date": "2019",
+   "url": "https://doi.org/10.33936/la_tecnica.v0i22.1707",
+   "countries": [
+    "EC"
+   ],
+   "via": "OpenAlex",
+   "id": "S10"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Unidad de trasplante a raíz desnuda sobre suelo acolchado",
+   "text": "La presente invencion se refiere a un dispositivo mecanico, que constituye una unidad (modulo) de una trasplantadora para plantulas a raiz desnuda en suelos acolchados con pelicula de polietileno. El principio de funcionamiento de la maquina se basa en un modulo, que permanece en contacto con el suelo, un tiempo determinado y que cuenta con mecanismos, que de manera automatica realizan las operaciones de la apertura y aseguramiento del recorte del plastico, colocacion de la plantula y el relleno y compactacion del espacio alrededor de ella. La alimentacion de las plantulas se realiza en forma manual, empleando un operario por cada hilera. Los modulos estan unidos entre si (articulados), formando un tren de eslabones articulados entre si, guiados en el bastidor del implemento y accionados debido al desplazamiento de la maquina.",
+   "outlet": "",
+   "date": "2016",
+   "url": "https://openalex.org/W2918888071",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S11"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of Vegetable Transplanter Press Wheel Design on Soil Compaction and Seedling Establishment",
+   "text": "Studies were conducted on an experimental two-row self-propelled semi-automatic vegetable transplanter through control plot conditions to determine the optimum press wheel parameters for achieving maximum plant stand of brinjal crop. Brinjal seedling length of 150-300 mm was transplanted at forward speed of 0.8-1.0 km.h-1. Plant stand increased and soil cone index decreased with increase in tilt angle from 5° to 15°, and also with increase in width of the press wheel from 55 mm to 75 mm for different tilt angles, and press wheel diameters of 55, 65 and 75 mm. It was also found that larger the diameter of press wheel, better was the plant stand in a row. Best performance of the press wheel was obtained at dimensions of 15º tilt angle, 300 mm diameter and 75 mm width.",
+   "outlet": "Journal of Agricultural Engineering (India)",
+   "date": "2017",
+   "url": "https://doi.org/10.52151/jae2017541.1616",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S12"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Growing Vegetable Transplants for Home Gardens",
+   "text": "Transplants, such as tomatoes, eggplant, cabbage, broccoli, and brussels sprouts, are commonly used in gardens for immediate replacement, reduced yield losses, control over cultivar, size, and container material, and home-grown availability.",
+   "outlet": "",
+   "date": "2018",
+   "url": "https://doi.org/10.7290/utiapub/sp291a",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S13"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A Study on Improving the Performance of the Planting Device of a Vegetable Transplanter",
+   "text": "Purpose: Due to the growing demand for vegetables all year round, the use of vegetable transplanters has become widespread in agricultural production. However, the type of planting device used for the transplanter affects its overall efficiency. Problems such as inaccurate planting angles and inefficiently wide transplanting hole diameters of the planting device has limited the efficient use of some vegetable transplanters. Our goal in this study was to improve the efficiency of the transplanter by analyzing and modifying the linkages of the planting device of a vegetable transplanter. Methods: Because of its widespread usage in Korea, a linkage-type planting device was used for the experiment, which was divided into three parts. In the first part, the physical trajectory of the tranplanter was extracted using a CCD (charge-coupled device) camera and analyzed. In the second part, a simul",
+   "outlet": "Journal of Biosystems Engineering",
+   "date": "2018",
+   "url": "https://doi.org/10.5307/jbe.2018.43.3.202",
+   "countries": [
+    "KR"
+   ],
+   "via": "OpenAlex",
+   "id": "S14"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Need for automation in vegetable transplanter for Indian agriculture",
+   "text": "Vegetable transplanting is very tedious and labour intensive operation. In India, it is generally done traditionally, i.e. by manually placing seedlings at specified distance and depth. Recent developments in the area of automatic and semi-automatic type vegetable transplanters have shown increased avenues of mechanization possibilities in vegetable cultivation in Indian agriculture. By considering practical use of vegetable transplanting mechanism, it can be concluded that semiautomatic mechanism should be replaced with automatic mechanism due to lower field capacity as well as field efficiency of semi-automatic transplanters. The lower field capacities in semi-automatic transplanter are due to limitations on manual feeding rates of seedling which vary with respect to time and skill of the operator. This article is aimed to highlight the developments in the area of automation in vegetab",
+   "outlet": "Indian Farming",
+   "date": "2023",
+   "url": "https://openalex.org/W7216781103",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S15"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Recent Engineering Intervention in Mechanized Vegetable Transplanting Techniques: A Review of Semi-automatic, Automatic and Fully Automatic Vegetable Transplanters",
+   "text": "Rising vegetable demand and a growing shortage of farm labour have increased the need for mechanized transplanting. Manual transplanting is slow, labour-intensive, and often uneconomical, especially during peak agricultural seasons. To address these challenges, recent engineering developments have introduced semi-automatic and fully automatic vegetable transplanters that improve operational efficiency, reduce production costs, and enhance planting precision. This review focuses on advancements in the design, development, and performance of modern vegetable transplanters, highlighting their efficiency, accuracy in seedling placement, economic benefits, and adaptability to various crops and field conditions. In onion cultivation, transplanting plays a vital role in crop establishment and yield, yet traditional methods often result in inconsistent spacing and depth. Mechanized systems offer",
+   "outlet": "Asian Research Journal of Agriculture",
+   "date": "2026",
+   "url": "https://doi.org/10.9734/arja/2026/v19i1819",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S16"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Advancement in Vegetable Transplanting: Mechanization, Challenges and Opportunities By IJISRT",
+   "text": "The transplanting operation is required higher labour intensity and lower efficiency for the operation by hand in vegetable production. It is largely done by hand in India and vegetable transplanting is a time-consuming field operation when performed manually. This makes it necessary to adapt the mechanization for vegetable transplantation to save money and time and increase the productivity to fulfil the food requirement of a huge population. Due to the growing demand for vegetables all year round, the use of vegetable transplanters has become widespread in agricultural production. Hand transplanting of vegetable seedlings is always been a time consuming and laborious activity which often leads to muscular fatigue. The work is drudgeries and laborious as the operation is done in a bending and squatting posture. The semi-automatic vegetable transplanters are heavy to operate due to limit",
+   "outlet": "International Journal of Innovative Science and Research Technology (IJISRT)",
+   "date": "2024",
+   "url": "https://doi.org/10.38124/ijisrt/ijisrt24feb450",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S17"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and Analysis of Vegetable Transplanter Based on Five-bar Mechanism",
+   "text": "As one of the important components of automatic transplanter, duckbilled planting device, is a significant factor affecting the efficiency of the transplanter. Aiming at the problems of low transplanting rate, poor upright angle and poor stability of the transplanter, a five-pole transplanting mechanism is designed. Firstly, the parameters of the five-pole transplanting mechanism are analyzed and confirmed by MATALAB software. After virtual prototype model is established by SolidWorks software, simplified model is imported into ADAMS software for kinematics simulation, and then the trajectory, velocity and acceleration curve of the duckbilled tip are obtained. The simulation results verify the rationality of the structure and parameters and show that the trajectory of duckbilled planter meets the agronomic requirements of vegetable cultivation.",
+   "outlet": "IOP Conference Series: Materials Science and Engineering",
+   "date": "2019",
+   "url": "https://doi.org/10.1088/1757-899x/692/1/012029",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S18"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Controlled environment agriculture for enhanced vegetable transplant quality",
+   "text": "Raising nurseries in open-field conditions using traditional methods is highly labor-intensive and often inefficient. Moreover, seedlings are frequently exposed to various biotic and abiotic stresses such as heavy rainfall, extreme temperatures, diseases and pest infestations, which lead to significant losses in terms of time, labor and financial resources. In contrast, controlled environments such as greenhouses, polyhouses, low tunnel polyhouses, net houses, and shade net structures offer more favorable conditions for producing healthy seedlings. To achieve early crop establishment and reduce production costs, vegetable seedlings are now commonly grown in plug trays under controlled conditions throughout the year. These environments can be customized for small-scale operations with seedlings cultivated in plug trays arranged on racks. Additional requirements such as carbon dioxide, lig",
+   "outlet": "International Journal of Advanced Biochemistry Research",
+   "date": "2025",
+   "url": "https://doi.org/10.33545/26174693.2025.v9.i4k.4243",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S19"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Kinematics Analysis and Simulation of Greenhouse Vegetable Transplanting Robot",
+   "text": "The existing transplanting machinery is mostly three degrees of freedom. When there are leaking seedlings and bad seedlings in the plug tray, it cannot be avoided in time, and the transplanting efficiency is low. Aiming at this problem, this paper designs a six-degree-of-freedom articulated robot. The forward and reverse motions are analyzed in Matlab, and the motion simulation is performed by Simulink, and the graphical user interface (GUI) is used for control analysis. Finally, the STM32F407 MCU is used to control the robot arm with the GUI in the host computer. The transplanting test results of the pepper seedlings showed that the transplanting success rate of the robot was about 98%. Therefore, this study can provide an effective reference for further research on transplanting machinery.",
+   "outlet": "2019 Boston, Massachusetts July 7- July 10, 2019",
+   "date": "2019",
+   "url": "https://doi.org/10.13031/aim.201901029",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S20"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Conceptualization and development of a semi-automatic vegetable transplanter prototype for small landholdings",
+   "text": "The process of seedling transplantation has significant importance within the realm of mechanical vegetable production in contemporary agriculture. A prototype of a two-row tractor-mounted semi-automatic vegetable seedling transplanter (SVT) was conceptualized and developed for small agricultural holdings. The functional behaviour of the prototype was examined with computer-aided design tools, and the various units of the prototype have been finalized. To develop the prototype, the feeding, metering, transplanting, drive train, and soil compacting/covering unit of the machine were developed and constructed using materials readily accessible locally. The machine has a set row-to-row spacing of 600 mm, and it may alter the plant-to-plant spacing when the machine's forward speed changes. The pace was customized to achieve the required 450 mm plant-to-plant spacing. A 12:1 speed reduction ge",
+   "outlet": "Heliyon",
+   "date": "2024",
+   "url": "https://doi.org/10.1016/j.heliyon.2024.e31540",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S21"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Vision-Based a Seedling Selective Planting Control System for Vegetable Transplanter",
+   "text": "Seedling transplanting is an important part of vegetable mechanized production in modern agriculture. After the seedlings are cultivated on a large scale by the nursery tray, they are planted into the field by the transplanter. However, unlike manual transplanting, transplanter is unable to judge the status of seedlings in the hole during seedling planting, which leads to problems such as damaged seedlings and empty holes being picked in the same order and planted into the field, resulting in yield reduction and missed planting. Aiming at this problem, we designed a seedling selective planting control system for vegetable transplanter which includes vision unit, seedling picking mechanism, seedling feeding mechanism, planting mechanism, pneumatic push rod unit, limit sensor, industrial computer and logic controller. We used asymmetrical light to construct visual identification scenes for",
+   "outlet": "Agriculture",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/agriculture12122064",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S22"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development of a PVDF sensor for potted seedling clamping force of vegetable transplanting",
+   "text": "Aiming at the problems of loose bowl, nutritive bowl damage and planting leakage caused by lack of perception and detection of seedling clamping force in vegetable transplanting, a semi-micro-column structure sensor for measuring potted seedling clamping force was developed based on polyvinylidene fluoride (PVDF) piezoelectric film. The diameter of the semi-micro-column is 4 mm. The size of the force probe is 14 mm×30 mm, the encapsulation position of the force probe is 25 mm away from the tip of the seedling claw. The hardware circuit for sensor signal acquisition including pre-amplification module, power frequency notch module, low-pass filter module, processor module and power module was designed. The circuit completes charge-voltage conversion, clamping force signal amplification, power frequency signal elimination, vibration and noise elimination, and ensures the accurate acquisitio",
+   "outlet": "International journal of agricultural and biological engineering",
+   "date": "2019",
+   "url": "https://doi.org/10.25165/j.ijabe.20191205.5094",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S23"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and Development of Automatic Universal Chain Type Vegetable Transplanter",
+   "text": "Many vegetable crops are best grown by growing seeds in a controlled environment and then transplanting seedlings to the field. Transplanting methods have dramatically improved in recent years, but are still very labour intensive. Mechanization of Feeding of the seedlings on vegetable transplanter face many restrictions due to non-uniformity in shape and size of the seedings and different transplantation spacing requirement, since the yield of various crops are determined by spacing of the seedlings. Even today, many transplanting methods rely on human labour to place seedlings directly into a planting mechanism and to determine the correct spacing. Manual Transplantation involve repetitive prolonged awkward posture which pose high risk of musculoskeletal disorder. There exists a need of universal transplanter which is economical, effective, ergonomically fit and transplant the seedlings",
+   "outlet": "Asian Journal of Soil Science and Plant Nutrition",
+   "date": "2024",
+   "url": "https://doi.org/10.9734/ajsspn/2024/v10i2288",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S24"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Ergonomic evaluation of manually operated single row manual vegetable transplanter",
+   "text": "India is the second largest producer of vegetables after China. In India, transplanting of the vegetable seedlings of different crops depend completely on human labour. In changing scenario of agricultural mechanization, ergonomics plays crucial role for effectiveness of the operation. Therefore the study was undertaken to evaluate the single row manual vegetable transplanter on three different types of vegetable crops i.e., brinjal, chilli and tomato at two different sites and compare it with traditional method of transplanting on ergonomic basis and to work out the energy expenditure rate involved in the operation. The activity of work load was classified as moderate with maximum heart rate (112 beats/min) and energy expenditure (9.1 kj/min) with single row manual vegetable transplanter. The activity of work load was classified as heavy with maximum heart rate (125 beats/min) and energ",
+   "outlet": "",
+   "date": "2018",
+   "url": "https://doi.org/10.13140/rg.2.2.21407.37282",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S25"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Abscisic acid: a new management tool to improve quality and marketability of vegetable transplants©",
+   "text": "Abscisic acid (ABA) is a plant hormone that triggers adaptive responses to water stress, including stomatal closure and shoot growth suppression. Our goal is to explore the potential of ABA in improving quality and marketability of vegetable transplants. First, we examined the stress control effect. In muskmelon (Cucumis melo L.) seedlings subjected to water withholding, pre-stress foliar spray of ABA improved the maintenance of leaf relative water content by limiting transpirational water loss. This effect was linear to ABA concentration (0.2 to 7.6 mM). Upon rewatering, the ABA-treated seedlings showed faster photosynthetic recovery and greater dry matter accumulation than the untreated seedlings. Second, we examined the height control effect for producing compact transplants. The effectiveness of height control by ABA varied among crops, cultivars, and growth stages: final transplant ",
+   "outlet": "Acta Horticulturae",
+   "date": "2016",
+   "url": "https://doi.org/10.17660/actahortic.2016.1140.64",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S26"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and development of an automatic vegetable transplanter using a novel rotating finger device with push-type mechanism for plug seedlings",
+   "text": "Manual vegetable transplanting is a time-consuming, labor-intensive, operation. The objective of the study was to design, develop, and evaluate an automatic vegetable transplanter (AVT) for plug seedlings of chili (Capsicum annuum L.). Metering mechanisms in an AVT are affected by the transmission system and changes in desired plant spacing. To overcome problems, a novel rotating finger device with a push-type mechanism was developed for automatic transplanting of vegetable plug seedlings. The AVT consists of a pair of L-shaped rotating fingers, feed roller unit, metering mechanism, and delivery unit. Clearance between the feed roller and fingers is adjustable. The average values of performance parameters: plant spacing (Ps), planting depth (Pd), mis-planting (Mp), multiple planting (Mt), seedling mortality (Sm), transplanting efficiency (Et), and field transplanting efficiency (Ef) were",
+   "outlet": "International Journal of Vegetable Science",
+   "date": "2020",
+   "url": "https://doi.org/10.1080/19315260.2020.1848962",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S27"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Determining the Field Performance and Cost Analysis of Walk Behind Type Semi-Automatic Hand Feed Vegetable Transplanter",
+   "text": "This study was carried out to determine field performance of walk behind type semiautomatic hand feed vegetable transplanter with one row. Experiments were conducted in region of Menderes, Bayındır, Torbalı and Çeşme in İzmir. During the experiments, walk behind type semiautomatic hand feed vegetable transplanter with one row (WBM) was compared with tractor mounted semi-automatic hand feed transplanter with three-row (TMM) and hand planting (CP) widely used in the regions aforementioned above. Plant spacing, depth of planting and holding force to soil of tomato and pepper seedlings planted with WBM, TMM and CP were measured and take-root rates of these seedlings were calculated. In addition to field capacity of WBM, TMM and CP, total cost analysis of WBM, TMM and CP were comparatively given with fuel consumption of WBM and TMM.",
+   "outlet": "Tarım Makinaları Bilimi Dergisi",
+   "date": "2017",
+   "url": "https://openalex.org/W2787084399",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S28"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and Testing of a Closed Multi-Channel Air-Blowing Seedling Pick-Up Device for an Automatic Vegetable Transplanter",
+   "text": "In this study, a closed multi-channel air-blowing plug seedling pick-up device and a combined plug tray were designed to address the issues of complex structure, high seedling damage rates and low pick-up efficiency in fully automated vegetable transplanter systems. The device operates by sealing the plug seedlings in a seedling cup, where compressed air is channeled into the sealed cavity through multiple passages during the seedling pick-up process. The upper surface of the seedling plug is subjected to uniform force, overcoming the friction and adhesion between the plug seedlings and the tray. This process presses the seedlings into the guide tube, completing the pick-up operation. A mechanical model for the plug seedlings was developed, and the kinetics of the pick-up process were analyzed. The multi-channel high-pressure airflow was simulated and evaluated, identifying three key par",
+   "outlet": "Agriculture",
+   "date": "2024",
+   "url": "https://doi.org/10.3390/agriculture14101688",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S29"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Performance Evaluation of Improved Small-Scale Vegetable Transplanters in No-Till Tomatoes (Solanum lycopersicum L.) for Two Cropping Systems",
+   "text": "Highlights Productivity increased with modifications of a no-till transplanter for walk-behind tractors in both cover cropping systems Hand transplanting provided lower plant spacing variability compared to the electric transplanter Hand planting into the rolled system was slower than into the tilled system within each season for the clover cover crop Average tomato yield for both seasons was greater for the rolled management system for the rye and tilled for the clover Planting method did not affect average tomato yield in the clover system, but hand transplanting yielded more than the electric planters in the rye cropping system Abstract. Small vegetable producers are finding it increasingly difficult to obtain labor for intensive activities such as planting seedlings. Also, barriers to the adoption of conservation tillage practices for vegetable operations include a lack of specialize",
+   "outlet": "Applied Engineering in Agriculture",
+   "date": "2026",
+   "url": "https://doi.org/10.13031/aea.16460",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S30"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Automation in Transplanting:A Smart Way of Vegetable Cultivation",
+   "text": "Vegetable transplanting is a labourious and timeconsuming field operation when performed manually. The semi-automatic vegetable transplanters are cumbersome to operate due to limitations on manual feeding rates of seedlings which vary with respect to work duration and skill of the operator. Automation in the field of vegetable transplanters has provided opportunities for savings in labour and time required for transplanting operation in open field and controlled environmental structures, i.e. shade nets or polyhouse. The advent and recent advances in transplanting technologies suggest ample scope of working on automated seedling pickup and drop mechanisms using robotics. Use of seedling pickup mechanism in automatic transplanters can repeatedly extract single seedling automatically from the seedling pro-tray with the help of a pair of pins or forks and drop at predefined location. In gen",
+   "outlet": "Current Science",
+   "date": "2018",
+   "url": "https://doi.org/10.18520/cs/v115/i10/1884-1892",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S31"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A review on vegetable seedlings transplantation systems and their importance in Indian agriculture",
+   "text": "The transplanting of seedlings is an important step in vegetable cultivation systems for efficient yields. The majority of the cultivation process is still carried out by a manual workforce, despite the availability of modern technologies such as tractors, seeders, transplanters, and drone-based pesticide and fertilizing processes. This study reviews the current advancements and challenges in vegetable transplantation mechanisms, including portable, semi-automated, and autonomous vegetable transplanting equipment, by emphasizing the need for modernization tailored to small-scale farming systems. Moreover, an analysis is conducted on the mechanization of Indian agriculture and the obstacles encountered during its implementation. Here, the various kinds of seedlings and the necessary seedling transplanters are covered. By reviewing various literature, the salient characteristics of the dev",
+   "outlet": "International Journal of Vegetable Science",
+   "date": "2025",
+   "url": "https://doi.org/10.1080/19315260.2025.2538493",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S32"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Current Status and Analysis of Key Technologies in Automatic Transplanters for Vegetables in China",
+   "text": "Transplanting is a critical step in vegetable production, and the application of automatic transplanters can significantly reduce labor intensity, improve production efficiency, and enhance the precision and consistency of operations. However, automatic transplanters are structurally complex, with diverse components, each design and function offering its own advantages and limitations. To assist industry professionals in quickly understanding and selecting transplanters suited to specific crops and environments, this paper reviews three key technologies in current vegetable transplanters: planting mechanisms, automated seedling picking and placing, and tray conveyance. Each technology is classified, compared, and analyzed to evaluate its applicability. Based on the current state of technology, the paper identifies major challenges in the development of vegetable transplanters in China, i",
+   "outlet": "Agriculture",
+   "date": "2024",
+   "url": "https://doi.org/10.3390/agriculture14122168",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S33"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Study of Biometric Attributes of Plug Type Tomato Seedlings Pertinent to Transplanter Design",
+   "text": "The biometric attributes such as seedling length, weight, plug compactness, stem and spread diameter of 25-, 32-, and 40-days old tomato plug seedlings relevant to the design and selection of various components of vegetable transplanter were investigated. The seedlings were grown in pro-trays having truncated square pyramid (104 cells) and right circular cone (98 cells) shape cells. The seedling length and plug compactness were more in truncated square pyramid cells pro-tray whereas seedlings' weight, stem diameter, and spread diameter were more in truncated right circular cone cells pro-tray. The maximum seedling length and plug compactness score were 208 mm and 8.8 corresponding to truncated square pyramid cells and 40 days seedling age on the other hand maximum seedlings weight, stem diameter, and spread diameter was 10.57 g, 3.02, and 136 mm corresponding to truncated right circular ",
+   "outlet": "Indian Journal of Ecology",
+   "date": "2023",
+   "url": "https://doi.org/10.55362/ije/2023/3926",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S34"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Anaerobic soil disinfestation benefits soil health while at a high environmental cost in solar greenhouse vegetable production systems",
+   "text": "Vegetable production in solar greenhouses in Eastern China generally suffers from over-fertilization and unreasonable irrigation, which result in severe soil degradation and soil-borne pathogens occurrence. Anaerobic soil disinfestation (ASD), as a newly developed economic technique, can combat pathogens in greenhouse vegetable soils. The ASD can create strong reductive conditions through the decomposition of added fresh C sources (crop residues or livestock manure) under saturated irrigation and warm conditions induced by plastic coverage to kill soil pathogens. However, ASD-induced organic matters application may increase N leaching and greenhouse gas (GHG) emissions, which remains unknown. Here, we investigated the effects of combined application of two crop residues (rice shells/maize straw) with different amounts of dry chicken manure (0, 300, 600, 1200 kg N ha-1) on N leaching and ",
+   "outlet": "EGU General Assembly Conference Abstracts",
+   "date": "2022",
+   "url": "https://doi.org/10.5194/egusphere-egu22-2693",
+   "countries": [
+    "CN",
+    "DE"
+   ],
+   "via": "OpenAlex",
+   "id": "S35"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Seedlings Supplement Device and Seedling Recognition Based on Convolution Neural Network",
+   "text": "A fully automatic plug seedling device is designed, its structure and working principle are introduced, and a plug seedling hole identification method based on CNN is proposed to address the issue of adjacent holes in order to increase the automation and intelligence of the vegetable transplanting machine. The issue of low recognition accuracy of plug seedlings is brought on by intertwined stems and leaves. This study first grows tomato seedlings in an artificial greenhouse and then utilizes an SLR camera to take pictures of those plants. The photos are then subjected to the appropriate preprocessing, such as separating the complete hole plate image into several hole images in accordance with the hole plate standards to facilitate recognition. The CNN model is then finished being trained after receiving the processed image. Relu, which has a better ability for classification, is chosen a",
+   "outlet": "Traitement du signal",
+   "date": "2022",
+   "url": "https://doi.org/10.18280/ts.390513",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S36"
+  }
+ ],
+ "needs": [
+  {
+   "type": "inadequate",
+   "driver": "labour",
+   "crops": [
+    "tütün",
+    "soğan",
+    "domates",
+    "biber",
+    "patlıcan"
+   ],
+   "region": [
+    "TR",
+    "global"
+   ],
+   "sources": [
+    "S4",
+    "S10",
+    "S15",
+    "S16",
+    "S17",
+    "S24",
+    "S31"
+   ],
+   "tr": {
+    "title": "Yarı otomatik makinelerde elle besleme kaynaklı kapasite ve hız kısıtlaması",
+    "statement": "Yarı otomatik dikim makinelerinde fidanın dikim mekanizmasına elle beslenmesi gerekmektedir; işçinin yorulması ve el becerisine bağımlılık, yoğun dikim dönemlerinde makinenin tarla kapasitesini ve hızını kısıtlamaktadır.",
+    "shortfall": "Operatörün fidan yükleme hızı zamanla ve yorgunlukla değişmekte, bu durum makinenin ilerleme hızını sınırlamakta, tarla verimliliğini düşürmekte ve fidan atlama ya da düzensiz dikime yol açmaktadır.",
+    "better_versions": "Otomatik ve tam otomatik fidan besleme ve dikim sistemleri.",
+    "why_not_adopted": "Yüksek sistem karmaşıklığı, farklı fide/viyol boyutlarına uyum zorlukları ve yüksek yatırım maliyeti.",
+    "requirement": "Operatörün elle besleme hızına ve yorgunluğuna bağımlı kalmadan fidanları kesintisiz ve belirlenen dikim normunda toprağa aktarabilmek."
+   },
+   "en": {
+    "title": "Capacity and speed limitations caused by manual feeding in semi-automatic transplanters",
+    "statement": "Semi-automatic transplanters require seedlings to be fed into the planting mechanism manually; operator fatigue and skill limitations restrict the machine's field capacity and operating speed during peak seasons.",
+    "shortfall": "The manual feeding rate varies with operator fatigue and skill over time, limiting forward operating speed, lowering field efficiency, and resulting in missed or irregular plantings.",
+    "better_versions": "Automatic and fully automatic seedling feeding and planting systems.",
+    "why_not_adopted": "High mechanical complexity, challenges in adapting to diverse seedling/tray dimensions, and high initial costs.",
+    "requirement": "Deliver continuous seedling feeding at the specified planting norm without relying on manual operator feeding speed and endurance."
+   },
+   "strength": "strong",
+   "id": "m09-N1"
+  },
+  {
+   "type": "better_exists",
+   "driver": "precision_data",
+   "crops": [
+    "çilek",
+    "biber",
+    "domates"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S6",
+    "S9",
+    "S24",
+    "S27",
+    "S29",
+    "S33"
+   ],
+   "tr": {
+    "title": "Mekanik fide alma iğnelerinin kök bloğuna zarar vermesi ve karmaşık yapısı",
+    "statement": "Tam otomatik dikim makinelerinde yaygın kullanılan mekanik iğneli/çatallı fidan alma düzenekleri karmaşık hareketli parçalara sahiptir ve fidan kök topuna mekanik hasar vermektedir.",
+    "shortfall": "İğnelerin hücreye batması torfun dağılmasına, fidan zedelenmesine ve farklı viyol hücresi şekillerinde (koni veya piramit) sıkışmalara yol açmaktadır.",
+    "better_versions": "Kapalı çok kanallı hava üflemeli (pnömatik) fidan alma düzenekleri ve itici mekanizmalı döner parmak sistemleri.",
+    "why_not_adopted": "Hava sızdırmazlık gereksinimi, özel viyol yapısı ihtiyacı ve basınçlı hava tedarik donanımının getirdiği ek sistem maliyeti.",
+    "requirement": "Fidan kök bloğuna fiziki delici müdahale yapmadan ve kök topunu parçalamadan fidanı viyolden dikim borusuna aktarabilmek."
+   },
+   "en": {
+    "title": "Seedling root plug damage and mechanical complexity in needle-type pick-up devices",
+    "statement": "Mechanical pin or fork pick-up mechanisms commonly used in automatic transplanters feature complex kinematics and frequently cause mechanical damage to seedling root plugs.",
+    "shortfall": "Penetrating pins fracture the substrate plug, injure delicate seedlings, and struggle with variations in cell geometries (pyramidal vs. conical).",
+    "better_versions": "Closed multi-channel air-blowing (pneumatic) pick-up devices and rotating finger push-type mechanisms.",
+    "why_not_adopted": "Need for sealed cavities, specialized compatible tray designs, and the cost/complexity of on-board compressed air supplies.",
+    "requirement": "Transfer seedlings from tray cells into guide tubes without penetrative mechanical disruption or fracturing of the root ball."
+   },
+   "strength": "strong",
+   "id": "m09-N2"
+  },
+  {
+   "type": "inadequate",
+   "driver": "soil",
+   "crops": [
+    "domates"
+   ],
+   "region": [
+    "ES",
+    "global"
+   ],
+   "sources": [
+    "S8",
+    "S11",
+    "S30"
+   ],
+   "tr": {
+    "title": "Doğrudan ekim (no-till) ve malçlı zeminlerde fidan dikim makinesi yetersizliği",
+    "statement": "Koruyucu toprak işlemeli (no-till) örtü bitkili zeminlerde veya polietilen malç kaplı parsellerde mevcut standart dikim makineleri düzgün sıra üzeri aralığı ve fide tutumu sağlayamamaktadır.",
+    "shortfall": "Örtü bitkisi kalıntıları (çavdar, yonca vb.) arasında çalışan küçük ölçekli dikim makineleri elle dikime kıyasla daha yüksek sıra üzeri mesafe değişkenliğine ve verim kaybına yol açmakta; standart üniteler malç naylonunu kesip deliği kapatamamaktadır.",
+    "better_versions": "Plastik kesme ve kapama mekanizmalı çıplak kök malç dikim üniteleri ve no-till uyumlu yürüyen tip (walk-behind) özel dikim adaptasyonları.",
+    "why_not_adopted": "Koruyucu toprak işleme koşullarına özel fide dikim makinesi tasarımlarının ticari olarak çok sınırlı olması.",
+    "requirement": "Bitki artıklarını kesip tıkanmadan toprağa nüfuz edebilen, malç örtüsünü tahrip etmeden hassas fidan mesafesi ve derinliğini koruyan dikim mekanizması."
+   },
+   "en": {
+    "title": "Inadequacy of transplanters under no-till cover-crop and mulched field conditions",
+    "statement": "Conventional transplanters fail to maintain precise plant-to-plant spacing and seedling establishment in no-till conservation systems with cover crops or on polyethylene-mulched soil.",
+    "shortfall": "Small-scale planters operating in rolled cover crops (e.g., rye, clover) exhibit greater plant spacing variability and yield reductions compared to manual planting, while standard units cannot handle plastic mulch cutting and backfilling.",
+    "better_versions": "Bare-root mulch-planting units with automatic plastic cutting/closing and modified no-till walk-behind transplanters.",
+    "why_not_adopted": "Severe lack of specialized commercial transplanters engineered for conservation tillage and mulch conditions.",
+    "requirement": "A planting mechanism capable of penetrating cover crop residues without clogging and operating through plastic mulch while preserving target spacing and depth."
+   },
+   "strength": "strong",
+   "id": "m09-N3"
+  },
+  {
+   "type": "new_need",
+   "driver": "precision_data",
+   "crops": [
+    "biber",
+    "domates"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S20",
+    "S22",
+    "S23",
+    "S36"
+   ],
+   "tr": {
+    "title": "Otomatik dikimde boş viyol hücresi, hasarlı fide ve aşırı kavrama kuvveti tespiti eksikliği",
+    "statement": "Otomatik fidan alıcı sistemler viyoldeki boş gözleri, hasarlı fideleri veya birbirine dolanmış yaprak/gövde yapılarını algılayamamakta ve tutucu kuvvetini fidan kök topuna göre ayarlayamamaktadır.",
+    "shortfall": "Körlemesine yapılan alma işlemi boş veya çürük fidelerin tarlaya dikilmesine, tarlada boşluk kalmasına (kaçırma), kontrolsüz tutma kuvveti ise besin kabının (torf/toprak bloğu) dağılmasına yol açmaktadır.",
+    "better_versions": "Yapay görme (CNN tabanlı) destekli fidan tanıma, 6 serbestlik dereceli alma kolları ve PVDF piezoelektrik kavrama kuvveti sensörleri.",
+    "why_not_adopted": "Seralarda ve tarlada yaprakların birbirine dolanmasından kaynaklanan görüntü işleme zorlukları, karmaşık kontrol donanımları ve entegrasyon maliyetleri.",
+    "requirement": "Viyoldeki boş ve kalitesiz fideleri gerçek zamanlı tespit edip atlayabilen ve kök topunu dağıtmayacak hassasiyette kavrama kuvveti kontrolü sağlayan algılama sistemi."
+   },
+   "en": {
+    "title": "Lack of empty cell, defective seedling detection, and clamping force sensing in automatic transplanters",
+    "statement": "Automatic seedling pick-up systems cannot distinguish between empty tray cells, diseased/damaged seedlings, or intertwined foliage, nor can they dynamically regulate gripping force on seedling root plugs.",
+    "shortfall": "Blind extraction leads to planting empty or defective plugs, creating in-field gaps, while unmonitored gripping force damages or fractures the potting substrate bowl.",
+    "better_versions": "Vision-based selective control (CNN-based recognition), 6-DOF articulated robotic arms, and PVDF piezoelectric clamping force sensors.",
+    "why_not_adopted": "Image recognition difficulties caused by intertwined leaves/stems in plug trays, complex control hardware, and high integration costs.",
+    "requirement": "An integrated sensing system capable of identifying and skipping empty/damaged cells in real time and regulating clamping force to prevent root plug breakage."
+   },
+   "strength": "medium",
+   "id": "m09-N4"
+  },
+  {
+   "type": "inadequate",
+   "driver": "small_farm_slope",
+   "crops": [
+    "domates",
+    "biber"
+   ],
+   "region": [
+    "TR",
+    "global"
+   ],
+   "sources": [
+    "S21",
+    "S25",
+    "S28",
+    "S32"
+   ],
+   "tr": {
+    "title": "Küçük ölçekli parsellerde traktöre monteli makinelerin hantallığı ve tek sıralı manuel aletlerin ergonomik yükü",
+    "statement": "Küçük ölçekli işletmelerde geniş, çok sıralı traktör kombinasyonları manevra ve maliyet açısından uygun değilken; tek sıralı elle kullanılan dikim boruları operatör üzerinde ciddi fiziksel yük oluşturmaktadır.",
+    "shortfall": "Traktöre monteli 3 sıralı makineler küçük/parçalı arazilerde ekonomik ve pratik değildir; tek sıralı manuel aletler ise operatörün kalp atış hızını (112 atım/dk) ve enerji tüketimini (9,1 kJ/dk) artırarak iş verimini düşürmektedir.",
+    "better_versions": "Küçük parseller için tasarlanmış 2 sıralı traktöre monteli kompakt yarı otomatik prototipler veya tek sıralı yürüyen tip (walk-behind) motorlu yarı otomatik dikim makineleri.",
+    "why_not_adopted": "Küçük ölçekli yerli çiftçiler için yerel olarak üretilmiş, düşük maliyetli ve dayanıklı hafif mekanizasyon seçeneklerinin yaygınlaşmaması.",
+    "requirement": "Küçük parsellerde düşük çeki gücüyle çalışabilen, sıra arası (ör. 600 mm) ve sıra üzeri (ör. 450 mm) ayarlanabilir, operatör yorgunluğunu minimize eden hafif mekanizasyon çözümleri sunmak."
+   },
+   "en": {
+    "title": "Unsuitability of tractor-mounted units and ergonomic fatigue of manual tools in small landholdings",
+    "statement": "Large tractor-mounted multi-row transplanters are impractical and costly for small, fragmented plots, while manual single-row transplanting tools impose significant ergonomic strain on operators.",
+    "shortfall": "3-row tractor combinations lack agility and economic feasibility on small fields; manual single-row tools elevate worker heart rate (112 beats/min) and energy expenditure (9.1 kJ/min), limiting daily field performance.",
+    "better_versions": "Two-row compact tractor-mounted semi-automatic prototypes for small holdings and walk-behind single-row motorized transplanters.",
+    "why_not_adopted": "Limited commercial availability and adoption of low-cost, locally manufactured lightweight transplanters tailored to smallholders.",
+    "requirement": "Provide lightweight transplanters operable with low tractor power in small plots, with adjustable row and plant spacing (e.g., 600 mm row-to-row, 450 mm plant-to-plant) that eliminate heavy manual fatigue."
+   },
+   "strength": "medium",
+   "id": "m09-N5"
+  },
+  {
+   "type": "inadequate",
+   "driver": "crop_quality",
+   "crops": [
+    "patlıcan",
+    "domates",
+    "biber"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S12",
+    "S14",
+    "S18"
+   ],
+   "tr": {
+    "title": "Mekanik dikim düzeneklerinde dik duruş açısı ve baskı tekerleği sıkıştırma yetersizliği",
+    "statement": "Mevcut ördek gagalı ve mekanik bağlantılı (linkage-type) dikim mekanizmaları fidanı dik tutmakta ve açılan dikim çukurunu kök etrafında optimum şekilde sıkıştırmakta yetersiz kalmaktadır.",
+    "shortfall": "Gereksiz genişlikte dikim çukuru açılması, yetersiz fidan diklik açısı ve baskı tekerleklerinin yetersiz sıkıştırması nedeniyle fidanın toprağa tutunma kuvveti düşmekte ve fide tutma oranı azalmaktadır.",
+    "better_versions": "Beş çubuklu (five-bar) mafsallı mekanizmalar ve 15° eğim açılı, 300 mm çaplı ve 75 mm genişlikli optimize edilmiş baskı tekerlekleri.",
+    "why_not_adopted": "Mevcut ticari makinelerin büyük çoğunluğunun geleneksel ördek gagalı veya rijit bağlantılı sabit düzeneklerle üretilmiş olması.",
+    "requirement": "Fideyi dik açıda bırakacak ve kök boğazı etrafındaki koni indeksini optimize ederek (15° eğim, 300 mm çap ve 75 mm genişlik gibi parametrelerle) optimum sıkıştırmayı sağlayacak dikim geometrisi sunmak."
+   },
+   "en": {
+    "title": "Deficiencies in upright planting angle and press-wheel soil compaction in mechanical planting units",
+    "statement": "Existing duckbill and linkage-type planting mechanisms fail to maintain upright seedling orientation and achieve optimal soil compaction around the root ball in the planting hole.",
+    "shortfall": "Opening inefficiently wide planting holes, producing poor upright angles, and inadequate press-wheel compaction reduce soil holding force and impair seedling establishment.",
+    "better_versions": "Five-bar linkage mechanisms and optimized press wheels with a 15° tilt angle, 300 mm diameter, and 75 mm width.",
+    "why_not_adopted": "Most commercial machines continue to rely on traditional duckbill or rigid linkage configurations.",
+    "requirement": "Provide planting kinematics that place seedlings strictly upright and optimize soil cone index around the root zone using optimized compaction geometry."
+   },
+   "strength": "medium",
+   "id": "m09-N6"
+  }
+ ],
+ "rejected": [],
+ "born_for": {
+  "tr": "Fide dikiminin aşırı iş gücü gerektiren, eğilerek veya çömelerek yapılan yorucu el emeği operasyonunu makineleştirerek zamandan tasarruf etmek ve iş gücü ihtiyacını azaltmak amacıyla geliştirilmiştir.",
+  "en": "It was developed to mechanize the highly labor-intensive, exhausting manual planting process performed in bending or squatting postures, saving time and reducing labor demand."
+ },
+ "not_found": {
+  "tr": "İspanya ve Türkiye özelinde güncel emisyon regülasyonları, fide dikim makinelerinin elektrikifikasyonu veya batarya/güç gereksinimlerine dair veri bulunamamıştır.",
+  "en": "No specific data was found in the sources regarding local emissions regulations, transplanter electrification, or battery/power requirements specifically for Spain or Turkey."
+ },
+ "counts": {
+  "news": 9,
+  "paper": 27
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "linked": []
+}

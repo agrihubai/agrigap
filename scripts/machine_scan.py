@@ -307,7 +307,7 @@ def rebuild_index():
 
 def next_machines(n):
     done = {r["machine"]: r["date"] for r in (ps.load(MDIR / "index.json", {}) or {}).get("machines", [])
-            if r.get("status") == "ok"}
+            if r.get("status") in ("ok", "too_few_sources")}  # kaynağı az olan da tarandı sayılır; sırası gelince yeniden denenir
     todo = [k for k in CFG["order"] if k not in done]
     old = sorted((d, k) for k, d in done.items())
     return (todo + [k for _, k in old])[:n]

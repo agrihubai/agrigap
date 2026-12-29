@@ -125,6 +125,8 @@ footer p{margin:0 0 8px;max-width:62ch}
 
 /* teknoloji boşluk haritası */
 .mx-intro{max-width:72ch;color:var(--mute);margin:20px 0 6px}
+.last-scan{font-size:14px;color:var(--mute);margin:12px 0 0}
+.last-scan strong{color:var(--loam)}
 .mx-status{font-size:14px;color:var(--mute);margin:0 0 16px}
 .mx-ctl{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:0 0 14px}
 .mx-ctl label{display:flex;flex-direction:column;font-size:13px;color:var(--mute);gap:4px}
@@ -349,6 +351,7 @@ tr.det dt{color:var(--mute)}tr.det dd{margin:0;word-break:break-word}
     <a href="#/oneriler" data-tab="ideas" data-i18n="tabIdeas"></a>
     <a href="#/mevzuat" data-tab="reg" class="regbtn" data-i18n="tabReg"></a>
   </nav>
+  <p class="last-scan" id="last-scan" hidden></p>
   <main id="app" tabindex="-1"></main>
   <footer>
     <div>
@@ -419,6 +422,7 @@ const T = {
     regIntro:d=>`Türkiye ve AB'de 2026–2030 döneminde tarımı etkileyen kurallar. Her madde ${d} tarihinde web kaynaklarından doğrulandı; kaynaklar her kartın altında. Hukuki tavsiye değildir; uygulamadan önce resmî metne bakın.`,
     regAll:"Tümü", regRegion:"Bölge", regStatus:"Durum", in_force:"Yürürlükte", upcoming:"Uygulanacak", proposal:"Öneri (yasalaşmadı)", regSrc:"Kaynaklar", regOps:"İlgili iş adımları",
     mxIntro:"Her hücre, bir ürünün bir iş adımında makine ya da yazılım/yapay zekâ üzerine kaç yayın olduğunu gösterir (OpenAlex, 2010 sonrası; makale, derleme ve konferans bildirisi; tıp alanı hariç; yazar ülkesine göre). Türkiye sayısına, yazar adresi kayıtlı olmayan ve Türkçe terimlerle (ör. hasat, makine) bulunan yayınlar da eklenir: OpenAlex'te Türk dergilerinin çoğunda adres bilgisi yok. Mor hücreler dünyada neredeyse hiç çalışılmamış konulardır; sarı hücreler dünyada çalışılmış ama seçilen bölgede yayını olmayan, yani aktarım adayı konulardır. Sayılar yayın sayısıdır, sahadaki kullanım değildir; bazı boş hücreler o ürün için anlamsız bir iş adımı olabilir.",
+    lsLast:"Son tarama", lsReports:"Raporlar",
     mxStatus:(a,b,d)=>`${b} üründen ${a} tanesi tarandı · son güncelleme ${d} · harita her taramada birkaç ürün ilerler`,
     mxLayer:"Katman", mxView:"Gösterilen", vW:"Dünya", vTR:"Türkiye", vES:"İspanya", vEU:"AB (yaklaşık)", gTR:"Boşluklar: Türkiye", gES:"Boşluklar: İspanya",
     lgW:"Dünyada boşluk (5 yayından az)", lgR:"Bölgede boşluk (dünyada 30+, bölgede en fazla 1)", lgNA:"Henüz taranmadı", lgS:"Koyu = çok yayın",
@@ -483,6 +487,7 @@ const T = {
     regIntro:d=>`Rules affecting farming in Türkiye and the EU in 2026–2030. Each item was checked against web sources on ${d}; sources are listed under each card. Not legal advice; check the official text before acting.`,
     regAll:"All", regRegion:"Region", regStatus:"Status", in_force:"In force", upcoming:"Upcoming", proposal:"Proposal (not law)", regSrc:"Sources", regOps:"Related farm tasks",
     mxIntro:"Each cell shows how many publications cover machinery or software/AI for one crop and one farm task (OpenAlex, since 2010; articles, reviews and conference papers; medicine excluded; by author country). The Türkiye count also includes publications with no recorded author address found with Turkish search terms (e.g. hasat, makine), since most Turkish journals in OpenAlex lack address data. Purple cells are topics barely studied anywhere; amber cells are studied worldwide but have no publications from the selected region, i.e. transfer candidates. Counts are publications, not field adoption; some empty cells may be tasks that make no sense for that crop. ",
+    lsLast:"Last scan", lsReports:"Reports",
     mxStatus:(a,b,d)=>`${a} of ${b} crops scanned · last update ${d} · the map advances a few crops per run`,
     mxLayer:"Layer", mxView:"Showing", vW:"World", vTR:"Türkiye", vES:"Spain", vEU:"EU (approx.)", gTR:"Gaps: Türkiye", gES:"Gaps: Spain",
     lgW:"Global gap (fewer than 5)", lgR:"Regional gap (30+ worldwide, at most 1 in region)", lgNA:"Not scanned yet", lgS:"Darker = more publications",
@@ -655,8 +660,24 @@ function setLang(l){
   document.documentElement.lang=l;
   document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l));
   document.querySelectorAll("[data-i18n]").forEach(el=>el.textContent=t(el.dataset.i18n));
+  lastScan();
   route();
 }
+/* üst satır: en son otomatik tarama ve bölüm bölüm son tarih */
+const ls = {};
+function lastScan(){
+  const el = document.getElementById("last-scan");
+  const loc = lang==="en" ? "en-GB" : "tr-TR";
+  const ok = v => v && !isNaN(new Date(v));
+  const all = Object.values(ls).filter(ok).map(v=>new Date(v)).sort((a,b)=>a-b);
+  if(!all.length){ el.hidden = true; return; }
+  const day = v => new Date(v).toLocaleDateString(loc,{day:"numeric",month:"short"});
+  const top = all.pop().toLocaleString(loc,{day:"numeric",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit"});
+  const parts = [["reports","lsReports"],["problems","tabProb"],["machines","tabMach"]].filter(([k])=>ok(ls[k])).map(([k,l])=>`${esc(t(l))}: ${esc(day(ls[k]))}`);
+  el.innerHTML = [`<strong>${esc(t("lsLast"))}: ${esc(top)}</strong>`,...parts].join(" · ");
+  el.hidden = false;
+}
+["problems","machines"].forEach(k=>fetch(k+"/index.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{ls[k]=d.generated;lastScan();}).catch(()=>{}));
 document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
 
 const TAXEN = {
@@ -1496,7 +1517,7 @@ Promise.all([
   fetch("core/regulations.json",{cache:"no-store"}).then(r=>r.json()).catch(()=>null),
   fetch("ideas/candidates.json",{cache:"no-store"}).then(r=>r.json()).catch(()=>null),
   fetch("ideas/cards.json",{cache:"no-store"}).then(r=>r.json()).catch(()=>null)
-]).then(([d,tg,mm,rr,ii,cc])=>{state.reports=d.reports||[];state.targets=Array.isArray(tg)?tg:[];mx.data=mm;rg.data=rr;idv.data=ii;ic.index=cc;setLang(lang);})
+]).then(([d,tg,mm,rr,ii,cc])=>{state.reports=d.reports||[];state.targets=Array.isArray(tg)?tg:[];mx.data=mm;rg.data=rr;idv.data=ii;ic.index=cc;ls.reports=d.generated;ls.nightly=ii&&ii.generated;setLang(lang);})
   .catch(()=>{setLang(lang);app.innerHTML=`<p class="empty">${t("loadErr")}</p>`;});
 </script>
 </body>

@@ -49,8 +49,8 @@ jobs:
           EVENT: ${{ github.event_name }}
         run: |
           TODAY=$(date -u +%Y-%m-%d)
-          # Bugün çalışıp tüm ürünlerde başarılı olduysa atla; yapay zekâ adımı kota yüzünden düştüyse yedek deneme yeniden dener.
-          LAST=$(python -c "import json;d=json.load(open('machines/last_run.json'));ok=all(r.get('status')=='ok' for r in d['results'].values());print(d.get('started','')[:10] if ok else '')" 2>/dev/null || true)
+          # Bugün çalışıp tüm makineler tamamlandıysa (ya da kaynağı yetersizse) atla; yapay zekâ adımı kota yüzünden düştüyse yedek deneme yeniden dener.
+          LAST=$(python -c "import json;d=json.load(open('machines/last_run.json'));ok=all(r.get('status') in ('ok','too_few_sources') for r in d['results'].values());print(d.get('started','')[:10] if ok else '')" 2>/dev/null || true)
           if [ "$EVENT" = "schedule" ] && [ "$LAST" = "$TODAY" ]; then
             echo "Bugün zaten çalıştı."; echo "skip=true" >> "$GITHUB_OUTPUT"
           else

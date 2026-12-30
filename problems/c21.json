@@ -1,0 +1,1389 @@
+{
+ "crop": "c21",
+ "tr": "Kiraz",
+ "en": "Cherry",
+ "date": "2026-12-30",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kiraz hasat ve ihraç sezonu sorunlarla başladı",
+   "text": "",
+   "outlet": "Ekonomi Gazetesi",
+   "date": "2026-06-10",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY0lEOFVyRzhDQ3prVmcycng4R3NWWWhBWVFNOXE3N09LSTF3MjdRX194NVVzMWVmWEc5T2dwM21xUGluSTRqb09xamhjNjZOWndwWHJrLW5jUFI5ZTVQcmxING1NVmhTTXhlX0tHM0VfVlNDY1drSFpVc3RTeUxoSU9IdjduV1V2S0RzMDJ4YUVNUjhZQzlmOA?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Gaziantep'te önce kuraklık sonra fırtınadan etkilenen kiraz, ihraç edilemeyecek",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-06-23",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSXlDbWEtLWNBdlB3SW9GNXc5Q3llYVNpdXRnWHVMbWtObEV1c0pfQnctNHVjY21rWWhsRXhSWVdTTjl4OXIwOFQwZEVnT1ZiTk5nN0hiWm4tTE01TGo2ZG5LZ3hwdEZuelZQV3E3YWVwUEg2cmJkZF9CV2l1Nnpaa1NOREVkWHF0MmFCUVBPbVBKbWhvTExyT3dCMTBpSDBSU25oTms0NWRVNFJ4YXBaYjV2WTNHUlNaNmFFUA?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Akşehir'de Kiraz Hasat Şenliği düzenlenecek",
+   "text": "",
+   "outlet": "Yeni Meram",
+   "date": "2026-06-17",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaHhRS3RyWUZIVzh2Sk5KdlZoZVVYZk44OE5sNnh2bzdkUDR3c1dQbmZiMXdwT20weTdtVEFiQnRUM1pSeHVIOVlQZlk2V2xFS1MydkJWY3c4VHdTZW1vWFNGMUZQYkpPdFFTYmJGeDdaZ25XT3JWY0RTcUtfODNqbkJIbGwzQ0E?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yozgat’tan Avrupa'ya kiraz ihracatı",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-07-14",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzZ3A0V1pXa01NcWZzdVNxMkJvcGRxX0hJMGVJNkFudzkwQUJ4Z1dIdXFhaktUVmFadEo2S2FhUlBNQURXLTRNcWRLWi1IZENXb0pydUYxLUdQMFRkTGVNOFZnTzY4Y3pWU0tZTGd2YjNsZHk4cFgxeFlsTUQ?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'de kiraz hasat dönemi bu yıl geç başladı",
+   "text": "",
+   "outlet": "Antalya Hürses",
+   "date": "2026-06-10",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN1pZZF9HSTFXbERmbmJjQ09UaHNNY2VwX3FGVlBfMklKS1B2cHMtTGZqSlFBR0prZno0MWJmU2JmZ2F5MDZycy13Z001Ri1sSWw1SUp3b2dRX0ROQmprVFVNYjhweUhGaVVSd1pJZlRhZVFMM1FySjlCRXJlWXRvVzZ2MGt5MFF3eml6aA?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'nin bu yılki kiraz ihracatında artış beklentisi",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2026-06-10",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeVQ0VThuWllBdU90NVpOYkR0bnhvNVJ5WFhQV24tRnAwN2sxdVh6a1h5dmtxajFJd3hQU1ViTUk3ck9yTmZuNzBqTnhZMUI5endRZXc0dHRXTXJTbnE1SXVnb003UUxwaTBxSGJoSUQ3czY0ZEdhcXF6clNDZFF3NzhLU1pJRVl2TE1CaTR3bkl4U3owTDFncFhEbTk?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kayseri'den Avrupa'ya gidiyor! Hasat başladı",
+   "text": "",
+   "outlet": "Kayseri Olay Haber",
+   "date": "2026-07-31",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUWZ4MnlHRDU2TnBtSmFxXzdLeU90Ul9WaGFzbEFGb3FjVFVTLTR2aG5xcWNmWGhiMml6amgtY2RCSThwWkJzaC1SWUxQVkh3U0lyNDQ5dkh0SEl1V1FHTGFacHo2d2RDbWVibHdmRDVhLWtFR3AzdWF6N3poaHN0OHpra1A?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hasat başladı, kilosu bahçede 4 Euro. Adanalı çiftçinin 5 yıllık sabrı servete dönüştü",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-05-18",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT1JFWnd2bVUxOXBJUHFhSjJGV3J0dXZMTWNBS05TbEN5THhxVENFSGZsdnhWb2hFWTlxUTZYYWN1ajVQak04VFJpWHc3eXBLUzM3UDhGVDQwUXFzaFk0RE9JcER5OXZwSnd4S2xGaEtVaGN0NTIySHpmcERLOVBFNWlMMDJEenpubUlBS3FUUHYtWFhrS2VIb3R6aVpYcHNhM3NZZ2UwOHNEdnRGYk9jT2ZtUWVVS2F0cDhBdWR5RFI2MjRvWF9fYkwxSXR5WnROaDZF?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mersin'de şehit savcı Kiraz'ın adının yaşatıldığı hatıra ormanına 1000 fidan dikildi",
+   "text": "",
+   "outlet": "Diyanet Haber",
+   "date": "2026-10-21",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNzJsUDNvMzV6QXpvZHg4aG1mWmhKc0VVY1UyUE40OXJjZUN1Yzk1R0FaRFJRSTc2Vl9SeWlpZENLOXVsbHN0TnlxOW1kbzJoZVlSd1hHWWc2dzdZdHo4SGhQRXhsdTZ3WHpJX1pvei1tZmg4VmstTXdUQWtpZUZyQkpBQmI1UjZpNTFfcUJQd2VHTERqaVNzZ0RuZU5FRnc3NF9Kc0RtRWpVRTVXblZacHJQcWI?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kiraz üreticisi sezona kaygıyla başladı: 'Bu fiyatlarla üretimi sürdüremeyiz'",
+   "text": "",
+   "outlet": "Evrensel",
+   "date": "2026-06-27",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZG02R3hJaXdHR01XLVVseHQxa3JMX1JwRnpJYVpQRFJMek16TWMyUG5OZjgyUi1FSnJkU0NVMnNwY2s5Sm5KbW1HMmtHMzRPMDNQZUVLU0VPVnJvQlM2VFBVRm8wZmx3akp0bXNHUVdzUi0tWlJTRS1WX3FGZmppTUJJRlpGZkNBa19QUTBGb0hMcGlRVmtTZzRvaTdPbnh0dnNnYjFuZVFlNVBGUTg2VkxxZw?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fark 32 Haber. . Kirazın Başkenti Uluborlu’da Hasat Mesaisi Başladı Gülü, lavantası, elması ve domatesiyle Türkiye’nin önemli tarım merkezlerinden biri olan Isparta’da kiraz hasadı başladı. Sabahın ilk ışıklarıyla bahçelere giren üreticiler, dalından özenle topladıkları kirazları iç piyasa ve ihraca",
+   "text": "",
+   "outlet": "Facebook",
+   "date": "2026-07-03",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTkNYbzhjSG80MzY4aXd4RnZSeXI3OUJIUmdxdUZiWGNpRU12QzZxS0ROOFgwQTFjVFNPX3p1dUpUc01nM0Z6ZjNfS0tIM0dkUTBQV0FnZktmdU9hZzlhRFNxN2lEaXFLaDNxZ245TlE3ZzdOMlVQNUZqQ0o3TW51aC14MVF6OHJBNnZlWmlPWnZIa3BTMjdyYThqbWFLY0U1ZTN6T2ppa3FQNTlKQmtZZV95Szh5aThZdnlrSUdYNUx0LWxUZ0ZWTklKRkdpTFRDQ0ZPUHUwSDJ1S1BSUDdveGhPaWdidVJEWmNjYkM2b2Y2OFZuYXFiMXdTbWhlbzl6RXhWcnFMTzk?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "800 rakımda 20 yıllık bahçede hasat başladı: Günde 50 ton satılıyor",
+   "text": "",
+   "outlet": "KARAR",
+   "date": "2026-06-06",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUTdtZGhydXV5YkMzOGVXLUhYMXhEZjE1SWxLNjZfeVU1T1c4eFFGS0U0eDFwLWVoanItOU9iczhaemlGNkJtRER0S3VrOFF1MVRhaWRna0c3LVYxQ3d3NldMRHg2dV9PZmtWWnJheWpnVGNhUWxfd3Ytbmh0bW53OFR6eERtYzkzOGZrWHdpelJxQ2Z0X19kOFg0YzE2SHgwWHR2MVU1MWZLb3BuRWUzYjhn?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya'nın geç olgunlaşan kirazı para basıyor! Hasat başladı",
+   "text": "",
+   "outlet": "Haber Dairesi",
+   "date": "2026-07-16",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOclJkU3J3ZGt4eWw5WXg3T1V4V09hMFFZUEtFRDBwcXUwRjFBdk53NWxFbG1LQzVIOVFIWVdJeGZrVmFHRWVCZG1BeUNUeEsxRFU4ay1XaTBQcGRwSHRrR2Z5cDRtMzkyNUIzUTVnY2dENHNmSUpRTEt1VFNVSFZoeF9GMTRxbTF1enJMZmJiZXo5dFZDOS1xc2RYYnQ?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "\"Yevmiye, Ot, İlaç Derken Zarar Üstüne Zarar\": Sultandağı'nda Üretici Kiraz Fiyatına İsyan Etti",
+   "text": "",
+   "outlet": "Afyon Postası",
+   "date": "2026-07-03",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTWtqaVBqSkN4THN5azRSb3BtSlhhQ2Zrd2V0MjAyTzdqODhNRHlRNk9NZS05dFZHRUZKUkF1aEJBWVVhREc4bWM1dS1uV0NtZ2xQdzR5UVZGeWhpZTNQenNWOFljeDB0ckpVMG8zcTYyMVA4OGN1RWI4ZHA0LVhfdU5fSmZMeTdTdTdrcllaYlR6UFEwWHhJYTZnZmtuQWdDZTM4MzR6bll3bENlampyRE9GSE5Pa1VoWHZGQndn?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "MUŞ'TA KİRAZ MESAİSİ BAŞLADI: 300 AĞACIN BULUNDUĞU BAHÇEDE HEDEF 4 TONLUK HASAT",
+   "text": "",
+   "outlet": "Muş Şark Haber",
+   "date": "2026-07-13",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc21QaHpHVTA0Zm5HODJlNGVONHU4WUxFRlhIU0tFcGUtVzRvbGtjX0dEb2VfQUE1dUhaSDAzTHlTMHFMemtzNm50NXJaTTdpZEQtM1Nfd3lhbFVBNzVOSmk5dzV5WWgxdElVZ3B5NVZ2SUM2SHZlNFEtRXpkVE43X2pzeXAtYjljV1hfc01BQzJfZl9hdWhRVEk2dmpiUFRrbEJpYUdPSTV2dURhT0ZzRmFWblM?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çeribaşı Kirazı Üreticileri Hasatta Buluşuyor Edirne İl Tarım ve Orman Müdürlüğü ile Edirne Valiliği iş birliğinde, coğrafi işaret tesciline sahip Çeribaşı Kirazı için hasat etkinliği gerçekleştirilecek. Enez ilçesine bağlı Çeribaşı Köyü'nde düzenlenecek etkinlikte, bö",
+   "text": "",
+   "outlet": "Instagram",
+   "date": "2026-06-19",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2V2EzT2RwZHRFX2VrOEd5Mm9Ob2FBNEp3YVAzLW9fMmVHSk9qMWtnaFhtMkVDdFVtWC1tWVh4UUhaM0lnd1R2WldBSndVb1NvMGc?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "KİRAZ’DA İŞÇİ SERVİSİ DEVRİLDİ!",
+   "text": "",
+   "outlet": "yerelguc",
+   "date": "2026-06-18",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vNzFIZG5IZl9kM0hYRmF5NW9UVFp2dUZ4dWc1Szc3a1o3LUZlYXNicjY5T1lwVGVMaEdVX0RFYl8zdHM0ZVZHY3psS0Z6NmNQNVJGT1JCWmRfaTNhVWxGeWpvZGw?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "20 Dekarlık Kiraz Bahçesinde Hasat Sürüyor",
+   "text": "",
+   "outlet": "Ajans Erzincan",
+   "date": "2026-07-30",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93M3g2ajl0UnBOcXFoMGJlNGZfckZEa1VjU0hyRm11RVBvT01TR0VWODVubmN3TllpRVNlMDM3VXg1OUlkOE9NLWxrckJPOE9pbGtmXzZhczViUE4xY2dHeEw2WXZaOFdBcFl4MWNpa3hobEcycG9Uc1ROdEg?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yozgat'ta yağışlar meyve rekoltesini yükseltti, rekor hasat bekleniyor",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-07-10",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTi0taElYZVBKUjMtUV84N09PT2UwMjBBX2s4azJ0QnFxUktoOThucXZtSGZwT3pXajFvQ0wxSUZfS2UwOWtTaU4wU2RGaGdYdV82Q3gyS3pBSG1JeDF3eFVnR2ZETE14YkM0aFZFWU9DSVF2Q0c5NXJ3cnhiQ2VpaHlNRXdlZVd2dWViaDhhVHBrZ3ItT2xLYzhaMW0wcXRoS2FQVXA3YWhkZw?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sağanak sonrası çaya araç düştü, 1 kişi kayıp",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-10-15",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNREdXaC1hYlRULWQ4M0xpUExvWTFBWTRtTnZuVm5DR2VXNjJjVkxadEdmcjJvaFhGano4ckx6TUlJM2lXRC1OTHVfWUJ2d3B6ZG5PdEJ6ZzVISVNfYkx1U3p2alhxampfNDA3Y01kQXRkekNKN0Z3STJOY1dXck5lZzFzWGhRODRSdVduUjJfM1A3dGN6OWxIelQ3ONIBlgFBVV95cUxQeFNHbjc5c3dWU05PWlJ5dW9UZnZPYWZHT3hYYm5yVV9DN0Z3N0NSM1J6dVd2bEozT3oxOFRVMlUzZThtNC1SSzRBV1NaMGlkc3lrcnhtWTR2NUNLeXpsQktPUDE4R0NyYXFKejlDc1ZERzlPWWJTeU1CSWRuY2t5N2x6SDYwXzlMT1JlUWxFNDZuV3RxbHc?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kocaeli'de bir araç dereye düştü! Kayıp olduğu değerlendirilen kişi aranıyor",
+   "text": "",
+   "outlet": "CNN Türk",
+   "date": "2026-10-15",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeUZBRVZJdlQ5d3dOQ3h6akJMTlpVWDdiR3QycTdBRUVTbERtYkVyd0FrX2hiU3NWNDk4Z2h3M2Y5VWZXUnJfVkEwLUxEdjZURGE0Nk1FNkc2cWZ1Z1FQOW1ESG1lNVRnVGdVVUJjMGdFS1hSV09zMlNWdzFPWTVOa1lLbXF6WVBESWZFc29uckw4ZE54TVVkOFlyZmlRNERVd3Jna2Z5c0JESU1wVjh0cU1YOUc?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "\"Çeribaşı\" kirazının hasadı başladı Edirne'nin Enez ilçesine bağlı Çeribaşı köyünde, büyük bölümü Avrupa ülkelerine ihraç edilen coğrafi işaret tescilli, iri taneli Çeribaşı kirazının hasadına başlandı. Yaklaşık 300 dekarlık alanda üretimi yapılan Çeribaşı kirazınd",
+   "text": "",
+   "outlet": "Instagram",
+   "date": "2026-06-22",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XWWg5OTE2ak1nVHhTZzJ2UHVWbVNRczJTR0NPSTNlRmo5dTB5Q0NJUjVzcVc4WGFiWTZiNTNOc2l1aWNScFFoRUlpOE9RSWVTVXc?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Manisa'da 2026 yılının ilk kiraz hasadı yapıldı",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2026-04-17",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRXgyM201Ny10cGN6di1zOXg3SXZ3ZDMxYlRSSGxtWU05amdHVGdNX0dWanhfOHhMUlFPYmRzZU1rX05HSF9fQjdUZHBWZ19nN2YxcGZjalYzSmRrQVhqakJtS01kS0h6OU9yQjFRMGhpWUNTcGlfQlY3eUxaNjAxTWNsRFhCWjdsR3RnRGFWd3lJdw?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Üretici maliyetleri kurtarmaz korkusuyla kirazını toplamadı",
+   "text": "",
+   "outlet": "Gaziantep Sabah Gazetesi",
+   "date": "2026-06-24",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWHpBNVNsRzhvVnVmbkhydFFRZEt1bEViNC1GRmp6MkxGNTZpaGhHQUdWQTZhTjNaMktwYlF2bDdsSXN3dV8zX1o4YnZuZXJzMTZ0Vzc1bG4xWkxBN3RYRDQ5U1FhMWgxRjFsV3JZd2RUY2MzSThET2hmTVJXOFRlc05oWXpwcXd2TUdXRm0zblY1TTJFQXBXMGs4eEZ2OE45YVE?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Niğde'de kiraz hasadı başladı",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-07-08",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VLTZaSXdsc2Y3R0RrLUdFVlFXai1KVjBRbWZFNHBIRF9DYTFwS0Fqa1RCdWZBcEVLOWYtMG1Ia2swNkhhR0t2eW4xd2Jud05QZ0tUYUpuZ1dtLUhkbDlIT2lfVk1rTjEzb0dVNS1iRm93NEJ1WHRlbUJtcDQ?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kiraz geri döndü; rekor üretim bekleniyor",
+   "text": "",
+   "outlet": "Gıda Bülteni",
+   "date": "2026-04-21",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRmZxelVQY3hoaWx4TzZQRm1tQ2d0UHgtZS1xMG9OM0c4N0E2blUxekVrV2MtY3ZBUDRCVUE5RkhCVWdCdk9UX0NPOENBMk52WVVmdlMxRzBReHA0ajdramNvejNsNTJJTEdNdFlNRVF6UC1YdHltMVBnZzdXZ0FKTWwzTElhUQ?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Merhum Mahmut Kiraz 1. Sene-i Devriyesinde Yad Edildi",
+   "text": "",
+   "outlet": "Malatya Derin Haber",
+   "date": "2026-11-15",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd2RZQkp5cWktU1Q4VGs2VFV5c3lFbDhFS1hsRVF2ZWQzc2pManFDSVh1c0FOYVIyZHA2cFpJMUZseFhkSDM1ZlVPcWZTeEdqV0xFVjlLdTB5amZOMGxRUkFWQmdIcVhxcFRsWHl5ZGIyN0w4dFRadGRHaDJTeG5oM1dUVE9QUEVOYmxjODRpTmYtSjlxelV6WtIBngFBVV95cUxPd1V5aWJoX3JlWXJ0UVNoSTBLR2xmTFFyUDJLS1ZScUtxbnVJZzQyS3FBb0hfaXhBMUlRVEs0UXZtNUZ3VUJJMUNXTkVraTRwYWUzVnN4MmtqaFJjSEI4X3lNRkxiSnY1Q2tFZUNTNFdoQ21hUjNhbkJTSktMaXdhWExmNDNqWUFYV3JGS0dEemdDRTBGMlRWOU1PZVNCdw?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Akşehir Kirazı Hasat Şenliği Coşkuyla Gerçekleştirildi",
+   "text": "",
+   "outlet": "Pervasız Gazetesi",
+   "date": "2026-06-25",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRXR5ZWJqZENoYW5Yc2FmUDlabEFKNGJtOFc5R0V0SWd6ZDFXTjNvSkZzQ2I0aWUyXzlhZzdCVkV2YzB6M3B1c1REWnA5UTgtbUlnV2dSYWp2SXc1LXc5blJjVS1BRDRnaEluZVd0aHp5cWEwYkNtdzZ1UWI1ajBfX2ZfMk1kZzVCaXc?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Afyon’da bilye büyüklüğünde dolu yağdı: “Kirazlarımızın yüzde 60-70’i zarar gördü”",
+   "text": "",
+   "outlet": "Afyon Postası",
+   "date": "2026-06-12",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb2x1YjBpdDh4U2huWHpMSTkwWE9hVS1vazJVNlp0UEpIWlQ3UzhodVhRVTNNZXBtTFpkN3UtcFEydXpOYUhFbGVFQ0dyUFVIb3M2akpuT1B3aHRuZy1nQnZJMnotdEtIWURFZXBIbjRiN0M4OTdEZDhhZ2ppUUxrZHMtSUlOOEp1Y0VFc2ZfcGZ3R2dMUUMxaHBPUjdsRTJYMEp2R2ZUckFWZjhNQUE?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Con optimismo a pesar de la subida de los costes: así se prevé la cosecha de cereza en el Valle de las Caderechas de Burgos",
+   "text": "",
+   "outlet": "BURGOSconecta",
+   "date": "2026-05-31",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTG9HOVd5MnQ0X0VmTGpxMHNCUnBGWF8xbW80cnRsOUdITGVGcDBoS29GMFM2LXZ6NzJDeWF3ZEZlcDBDMk56dzZhX1o4WGUwcy16MllzT3hWLWd0WE5TWlk0N0JMYmJsZ0FzY0lueXBqc0hXNWlUZEVUQjdxRFZ0djFiWVRydF9EZzd3aHdYLWNVb1RjMTlkQy1EZUU0T0RPYmNZUUFMTGVmYnROWVRmV3h30gG3AUFVX3lxTFB1bkZsX0c5aEFURUhIZFhoVUxpd0hhMjU0cHRyQms3SUlTcVc0Y1RnOThpVUlHQ1EzY2Z4ei1DanFmSlp3N1pjTDVJZElyMVlBY0JmdjJ4Q1hlTk5pZS1nbnJmNHV0dFdMa25UcE5tSXlrX25WX2hQb0UtSzU5QWdabS1aNUpwUEdVLUFCSnpZdl9DdVZackpHYTZQTjVtanEyX3FNQjJ6QVBkMV9fT1lKWkJsOWhYUQ?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Más de 11.700 agricultores extremeños recibirán de oficio hasta 15.000 euros por las lluvias y el aumento de los costes",
+   "text": "",
+   "outlet": "El Periódico Extremadura",
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNGt5SnhNZVp6TkY1a2Zvd0NYaW9iVXRZVHBNQ2R5MzlWQV9QendXSjFiMnNEOFRlZlotNDFDcmZZbTdBSE03UjdtLVBsN290akhqZnpPV3Rvbl9JMXdLYnMtSW1lRnpCdVZlWXFqMlZXTHB1UzM0WXgtWGhGa0JfQ0tUYUVEX1hSMDU3bl80cHo2dlp4TDZNWWxjZ1E4TGhBbkJsUkd3cDFRTk14cXVqMThJZ2VMb09a0gG-AUFVX3lxTE5qRFppUExnWXQ2QV9XQmJHZjJnSjFPZFVTdloxMndyTlo5MG00eXNoLXVMalE3MmdJTnoxdGNuQVVkVGd5dndLb0dBbXhyMWgycnczLWEzNWJzRG9MYkVZTUJNUlpoN05LQzB6R0w2YUx5VkplNi01YTlBVW81WU9yRWRfVlBJMWJFRjNHOVZ1ZHp6bVc0dHNfRHRtUF9oR3JNbHJDdzlUbUFOQVgxMnRGdGpJY2NvMnNWdXl1cWc?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Una \"catástrofe\" en el sector de la cereza",
+   "text": "",
+   "outlet": "RTVE.es",
+   "date": "2026-05-13",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlE3VFZzSDFOY0hneFYzWUxUQjN3VTJZNW04Q3lJRkZUcWZPU3J5UmhTX3d1dW9ELVo0VWxzMkduMmozcTBwVHUtZ2JWMjJLQ0FEYVlPY3dBQ0t5c3YyMDZQYXB5Qkxva0RLc3hKUVRZT3l3ZzVhY24zNFNnLXg2UFlzSQ?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Comienza la recogida de la cereza en Aragón: «El problema de la mano de obra es continuo»",
+   "text": "",
+   "outlet": "El Periódico de Aragón",
+   "date": "2026-05-03",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQlFSdkhuTFZJc3lKNG9VTWdtNjNobV9NN2Z0WDNOa3ZyNVUtcDZabGZWazhrWDFhaktnYXhTazZpanhVM3VORmdKVld2c1Uza0Z0a3ByMlZUMXZYMnRZN2VCYmNXZFpIQm43WkFyRmxFRG5seUdVVXk5U0NEU2NWN2x6d2gtNkJaRVFTVTVYcDlBdlQxMzI5QXdQQmtyUll2ZFBTX3lUR3B2V0xDX0HSAbMBQVVfeXFMTWd4T1Q0S0ttM016MUt3YWNTaE9mQ3dJcGhlYmVTczM2MUkzRjNyaC1HMERDQzVxaS00X2VjR05ISUhqYkIyVVJPSGdxY2VBTVlVWjUwdHE5M19TY19TZ0V0djRMOFJTR0JFN2FmNWg0aTBSY2o4LWVOQXNqdDB3WDIxV1huaGZnUGVzbE8zQjd3RlBKNjFWSFNhM1IyT2xBYkRSSHVWekFhNzM3T05XRE1XMDg?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Denuncian prácticas comerciales deshonestas en la comercialización de cereza y melocotón: plantean no recoger la cosecha al no cubrir costes",
+   "text": "",
+   "outlet": "Agroinformacion",
+   "date": "2026-07-16",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaGxsTTJMSmh3THFNYUU0RVNiNFpRMmdFR0d0c0czZm90bUh6N3BxNUw0YnluVGpaRTV2TzQwSDNTODFBN2pWekh4ZW5id0d1ZHhZWlFWX3o0dV9tSldvQzBfUzBQNmN6NkVIS1QxeGR4RXlEc3ZyZzRwNGNuMWNSNmpYS0t4cEhHaENSaC1id2dCRlNTa0lfS3NMbjlkSGZ2d3pMdGlLZTBqU242TVJMSEo5MDZzM2ptQjY4dWZPeHFoazhnZ19VYVp5ZzgxVEVWeGhjQXMwbFZHZ0JUU2VnRzY5d0Zob1RWMGxPTEcyS3hYLW9mek1oWGJ1ZHg?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "UAGA exige inspecciones ante la grave situación de la campaña de fruta con pagos a los agricultores por debajo de costes",
+   "text": "",
+   "outlet": "Heraldo de Aragón",
+   "date": "2026-08-29",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZVZudHh5Z3pFcXZfdjdzZnFFZW5jQ21NYXExdUgyd2pDQTF5RkpkRWhGTUtzWW1XOGV6ZVF4NkNocS1jQkRhMWd1aGZhbkNaQ3YyV2NmUDZ6SnVRR241TkxFWXlxNGtmMFl5WENRdlZoaE5tSV9mOTN3RVNzS29nVXkweG8zOG5VUGh0ZXdsNm51b1pkSi1BMTZ5V3YtbERwdkh5X1duT0k0cGJCNXp4WWlNck1ucHhWVWZuZktCMVBadU1MYklFZUlMeE9ocG1PeEdyYjZaWEZhbE90UTdwd0pMemltUTE3MjVka08tMTNtdDhKbkc0TlV30gH_AUFVX3lxTFBmcW9SQ0paaU9VYUhsOHBvQXRvM0xUclM4OGxoM18tUmM3b2E5TmtIb1JrYzhBcTdJTGlfTkhzdFRZVlZkbjRPWW9WN0xVWTRYVWRCc3h3em1kMzZSbUpXc2tuTTkzTmZRam1oNTZDNFNUd1dhY0VHcWY1cWRYeE1EdDJnTEs4eERCd0h4X0FvY3hLMGRaR1pKbXVGR29OWG9NU05nVFRna0hVSGtjXzFPczNlLVphQ1JiUjhZVUFiWEpMMDFkd2pJX01RVUVoU1BvWVJqOFIwZldXMGNuOGx3b2tZWjhESWJraWJ4UEFrM1BmOWJEem9qbkJyT0Njdw?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Valle de Caderechas espera otra cosecha récord con más de un millón de kilos de cereza",
+   "text": "",
+   "outlet": "Diario de Burgos",
+   "date": "2026-05-03",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWGtUSk5zdmYtaTVyUV9HY1A2THNwZmZVMXZpakh1bTNBdXF4bUNmU0E1WUlkTEg1UGVzVHYtcGxlRkN0UG9jbjdZcVFyc2JxOEZScUNMZEs3SlA3N1N6R0VtQ2xwck5MRTZzaTNOdVBpZEFGdHM5Y2tUOTVyelhXcGFWYlZ0cEtjYV9wRk5Lak14cUFRTnhISlNZZlBWSjZtY3EyX3d3ZnBmMlhfa20yMmloSURhUndMb1VQZWxyQWVLaVRoc2JoOFJRdkZfazZ1cHI2SEU3LUV5YlRw?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El lado oculto de la cereza en el Valle de Uco: exportaciones, pérdidas y presión chilena",
+   "text": "",
+   "outlet": "Diario NDI",
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN0ZjTW9BU3R5clJvNjlld0hGOTI4aDVlY2tnTlVxSVV2UWdwWmJ3VGF5VHRuTGVpb3B4emlITHhtY2ZYUFBnU1pKYjRBZDlUSzQ4bkloazhXeGNac3NFekp0N0V5R1JFMzQzR29kcWswYjk0d1UzR2p5a2l6ZVkzdEVHUzMwdHQxRUhYdTZnSzVfNzcwZkgyS3ZQRDhKTTdIZExYQmdEVlZqRjU4WmpF?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "20260728 Agricultura consensúa con el sector medidas de apoyo para los productores de cereza afectados por la borrasca de mayo",
+   "text": "",
+   "outlet": "Junta de Extremadura",
+   "date": "2026-07-28",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTW0zZkFrZVk0UzB2TmFPTDBPLWlJRXpaLXhKYTJRN1NxMzlWS20wRmtnbC1WTnktUHVNbGxWZ0taSUhRaEotWl83YjZpcy1GWXlReUdfYm1CQkR1blZKSm9LT0l0bFAwMGNJaGxodUJDNGN3d053c2VPc0E0MzZBWXJaNWl5bGtsWDRwaUxBbk0?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "“Las expectativas de la cereza son tan malas que muchos decidimos no exportar”",
+   "text": "",
+   "outlet": "La Discusión",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQlhaSHpmVC13NXJ3VHNlOUcyaUNzTDJFUFBCT0pVV0wyc1ZWR3JBSmRKX2ZDREtEWUowTUFxNmk0S25vaFdjTDRhUVlacGxJVk4zMEI4Q1dDQUItTWNVenRGNkltdlJMc09MeU5uOW1WUFA5OWxDNE5WdnJreEJBUm5KNUM0YURROGxEcFU0U2RTLS1iajNfYjdOWERzR2VsWnc?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Productores de café reciben mejores pagos: precio llega hasta 21.50 pesos por kilo en las Altas Montañas",
+   "text": "",
+   "outlet": "El Sol de México",
+   "date": "2026-12-19",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYlRaSjJJSERFU2RfWVROaXpFajE0WGNmendsdi0zV2g3NG1IWllTcFNLTm51ZzB4RHF0TzBXVzhtbFhmVHBDYkl4WjNidTZCczJ4eW54emFzODFNeXVjYlhQYTNVUnplcm9nV3lUWmJXUGNjbjV4dzI1NTBva2RYQk85NGs4V2hXV2x5ZnpGdWJzQTBKYTNiMGltdFhobDYtSTRkWW50TkotUXF2UnlrT05CMVVvOXRLZnVpb0d1N0wzTTBpLXNXNA?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El calor suma complicaciones a la recogida de la cereza en Calatayud y Valdejalón",
+   "text": "",
+   "outlet": "Heraldo de Aragón",
+   "date": "2026-05-27",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdXRyb2xTOU4zczUxQXByQlpuVzFHR3lCTmU5ZUFzR1hBcnNlZG1fWFBlMXotbkFvZXNReHJLU1p1Zko4WGoxQ3QyUVRoN1BHbnZ4VkduOHBhR1N3MXh6Z2d1Z3o2TmhwRnJpUlB1MVRULWtBNkxHNWowcEZPSjVMVGNUTWRLMGJaN0Q3bnRHejByWkRWdHZmQ3FKOE1ETkN6VjZ2M0pyVmNyNGtBUHlVb1ViOXJkVU96cDh2OXFSSnU2RVVuTHc?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"Con las nuevas variedades hemos ampliado el calendario de comercialización de cereza certificada por la DOP\"",
+   "text": "",
+   "outlet": "El Periódico Extremadura",
+   "date": "2026-03-08",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaWVkeGdRRkRHLXozTVdjSkNBVm9pVEZhQzhsS1ZxU2R6cEJYM3hFcHNkYjExdDVTX0FhN0J6NklXdndfeldUSm50NDdrVGRDYVF1SGtFSlpSbFo1cVFyNVRZQVY1U3FSWEZoa3lBb0lieDJMcEtnRFNVbnR5bFFPTXhZSExxUDRZdmRUcVphM3FBaTE1dm16SVJhZ1YxNGU4SlFESHRRNUx5d2d6cHpIRDVYYzNnSkZrU3RLQVhXNHF0MkRoSUt5VHIza3F0N3g4NU10SzFaZjA5QzgzdGVPdV8zZTJzNTZyMnV6cGhrUkZ1cGxQ0gH6AUFVX3lxTE90S0o2SFFyMktRUm9lU1VuMkJrQWc2VVBDaEw1WEMySHJ4VVQyU2VoOE5UWTBRTjVmTEUwUFhPZFdqUlJIclFYdXdrakN1R3NWeEo3akdLOGpWUTdSZ1U4Y3llNVhVN2NFTHNXSmRVeHNnWHd4WW9oNmticUNQSnJVVk1POGtlRXpFNnJ5U1NRSFhwdFhmbGpLR05uOFJ2Q2tZQzE2eEFyLUdOaEUwdkZ5SHQ1N0R6Uk9kN3JWc2xpNWVQVTZzQS1SQjY0aFpmQzlNclEzWWRseVoxMHlvclpsaHBjdXNZbTNhMi1vQS0xZnVsQ2VSNkJLbmc?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cereza, ganga en España y fruta de lujo en Europa: «Falta producto y nuestros agricultores tienen»",
+   "text": "",
+   "outlet": "El Debate",
+   "date": "2025-06-07",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOakdwVVJjNnFyVkdiOEV0V2VpTmF4clZ3bTBXYnFLNGl3Q1U2QXRRM0M2aXlFTHNCNFA3NHprZGJjcEdIVmVCVVI2eWl2NXRUbm1vTlB4ZUlaeFpOSm5RMW5nakF2MjJ2LXloUEdReWhkTjZKTjZuMWRYQlZTQ0ZBTjRKVTV2Rkx2QzFvRW9MeEVCVFF4QnUwdXZma0hTcmk3dFFURGtHX1Ywd2YyM2VMUGkzNkt0NDZzdmJLNW9EUjNKa01tSzJjWGlqXy0zaUdqQnB3eXN3d9IB3AFBVV95cUxNdnJTUXFEUVJtdm5JOHRuSGl4V3VSYVVjOWROdU1FTXoybDZTcGV1Uzdibm00Y2tHcGhCa2c3LS05VGZkYWEwc19yVHBBbmtPMng4QVhHSE43cElKTGVWbXdYckYyUjBrdTRIWGFPeFo5YUlFQkY2VFd2cDdoTHprUG5CR05rZ0ZiWWtySFlKTU1hd2cyY3U2eFhuX083eTRaeXpqdmotb21WREpCUDV4ZFlub042VmxkV3JoNDJNWElLMnVWZ3ViZG4yVVVsWXpCaGRNNFlhVk5aNllt?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El calor de agosto merma hasta un 50% la cosecha de cereza en Caderechas",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-08-18",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLU1qT2lXNzNXNmdJd1BVUG5mZ2FYem1BZFZBMGYzSGJKVEJtRzdSSDZ6d2FRLVRWS0x3SVJhaXowRkRQNWdmNjMzcXNHekQ0NVlDeUVCSWpFX18xOVN0X0tGNjMxN0o4b3NqR0RlcFNpc3Y4Q18zdmZ1a2ZFWGRLRnUyZzRzRUVMbFVjYkZFLWx2NUZ1S2czRXpzRmxoZnlTNEZIYlpxZjF2NF9JOGFtT1RQZWlBN1BWUEJmbA?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cereza espera resurgir después de un inicio desastroso con la cosecha mermada",
+   "text": "",
+   "outlet": "La Rioja",
+   "date": "2026-06-03",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLVRlWXVqRVNxWTZTVEloQnZTM1A2TTFmaTlrS2Q2QU8xdzM3bU9hRFZ6Vm1vMUVTRVFFRkg1MTZ5VllrWlRnSlBTRTZhUDRkMU9rVXdsYWdLTmtfT1dGelFWcE1NYzMxMGdjd0xnQk1NLUxGNERiSVQ4bEVDd3V3dmRfc0pPRzR5QXI0a9IBkgFBVV95cUxQSTY0VTlwWXBEQ1hQOFR0XzFZZExTdDMxcFZmaEtxbUdYWTNvM3dmVk5iNFRhaVdKcjVEX19qRldiOTNhcnVpcFNRdHZUcEpuNEdvQmZ4TVFEdDBHRWc5UjZMUUtGQW1tenZIOUtqQUh1T0QtYmpVZHpnUFU4YUg0bzl4YUc2MVpRd3VpYm9jTUdoZw?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kiraz Üreticilerinin Pazarlama Sorunları (Tokat Merkez İlçe Örneği)",
+   "text": "Dünya kiraz üretimi miktarı ve ekim alanı bakımından lider sayılacak Türkiye ilinde verimde azalma olması meyvecilikte bazı sorunların olduğunun bir göstergesi olabilir. Türkiye’nin orta Karadeniz geçiş kuşağında yer Tokat ilindeki kiraz üreticilerin pazarlama yapısı, sorunları genel anlamıyla incelenmek istenmiştir. Tokat merkeze bağlı köylerinde 83 kira üreticileriyle yüz yüze görüşme yapılmıştır. Araştırma verilerine göre orta yaş (52) ve ilkokul mezunu ağırlıklı üretici portföyü ile görüşüldüğü belirlenmiştir. Kiraz üretimi babadan kalma çevrede kiraz üretimin olması gibi nedenlerden dolayı yapıldığı belirlenmiştir. Üretilen kirazın büyük kısmı şehir dışına satılmak üzere komisyonculara satıldığı gözlenmiştir. Üreticilerin kiraz pazarlama sorunlarını 5’li likert ölçeği ile ölçülmeye çalışılmıştır. Elde edilen veriler ışığında yorumlanması daha kolay olması için sınıflandırmaya gidilm",
+   "outlet": "Erciyes Tarım ve Hayvan Bilimleri Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.55257/ethabd.1574903",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kiraz Üretiminde Maliyet ve Karlılık Analizi: İzmir’in Kemalpaşa İlçesi Örneği",
+   "text": "Türkiye’de kiraz üretiminin yaklaşık %34’ünü Ege bölgesi sağlamaktadır. Önemli illerden biri olan İzmir ülke üretiminde %8 oranında bir pay almaktadır. İzmir’de ise Kemalpaşa ilçesi %56 payla en önemli ilçe durumundadır. Bu araştırmanın amacı, İzmir’in Kemalpaşa ilçesindeki üreticilerden anket yöntemiyle toplanan veriler ile kiraz üretiminin ekonomik yönlerini analiz etmektir. Araştırma kapsamına Kemalpaşa ilçesine bağlı Ören, Yiğitler ve Bağyurdu mahalleleri alınmıştır. Adı geçen yerleşim birimlerinde Çiftçi Kayıt Sistemine kayıtlı toplam 632 üretici bulunmaktadır. Oransal örnekleme yöntemi kullanılarak, %90 güven aralığı ve %10 hata payı ile hesaplama yapılmış ve 62 üretici kapsama alınmıştır. Araştırmada 2015 üretim dönemi esas alınmıştır. Derlenen verilerin analizinde öncelikle üreticilerin sosyo-ekonomik özellikleri ortaya konulmuştur. Daha sonra kiraz üretiminin ekonomik analizi ya",
+   "outlet": "Tarım Ekonomisi Araştırmaları Dergisi",
+   "date": "2019",
+   "url": "https://openalex.org/W2970420071",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Amasya İli Merkez İlçede Kiraz Üretimi Yapan İşletmelerin Pazarlama ve Pazarlama Sorunları",
+   "text": "Bu araştırmada; Amasya ili merkez ilçedeki kiraz üreten tarım işletmelerin pazarlama ve pazarlama sorunları incelenmiştir. Araştırmada, kiraz üreten 68 adet işletmeden anket yoluyla elde edilen ve 2016-2017 yılına ait veriler analiz edilmiştir. Araştırmaya katılan üreticilerin ortalama yaşı 41,12 yıl ve ortalama hanehalkı genişliği 6,41 kişi olarak hesaplanmıştır. Üreticilerin ortalama yıllık tarımsal gelirleri 82 426,47 TL’dir. İşletmelerin ortalama arazi genişliği 15,90 dekar ve kirazın verimlilik ortalaması 1 894,28 kg/da olarak bulunmuştur. Kiraz üretimi çok karlı bir faaliyet olduğu için tercih edilmektedir. Üreticilerin karşılaştıkları başlıca pazarlama sorunları; istenildiği zaman alıcı bulunamaması (% 51,47), fiyat düşüklüğü (%25,00) ve üreticiler arasında birlikteliğin olmamasıdır ( % 10,30) . Üretilen ürünün önemli bir kısmı ihraç edilmektedir ve ihraç fiyatı daha yüksektir.",
+   "outlet": "Gaziosmanpaşa Bilimsel Araştırma Dergisi",
+   "date": "2019",
+   "url": "https://openalex.org/W3004803115",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Uşak ili kiraz ((Prunus avium L.) bahçelerinde sorun olan fungal etmenlerin belirlenmesi",
+   "text": "",
+   "outlet": "Usak University - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7238599299",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "TÜRKİYE’DE KİRAZ ÜRETİMİNİN YAPISAL ANALİZİ",
+   "text": "Bu çalışmada, Dünya’da ve Türkiye’de kiraz üretiminin mevcut durumu incelenmiş ve Türkiye’de kiraz sektörünün SWOT analizi yapılmıştır. Araştırmanın temel materyalini ilgili istatistikler ve yapılmış olan bilimsel çalışmalar oluşturmuştur. 2017 yılı FAO verilerine göre Dünya’da yaklaşık 416.445 hektar alanda kiraz üretimi yapılmakta ve 85.401 hektar alan ve 627.132 tonluk üretim ile Türkiye dünyada kiraz üretiminde ilk sırada yer almaktadır. Üretim bakımından ilk sırada olmasına rağmen pazarlama stratejilerinin etkin ve yeterli olmamasından dolayı kiraz ihracatında Türkiye, Şili ve ABD’den sonra üçüncü sırada yer almaktadır. Türkiye’nin ağırlıklı olarak kiraz ihracatı yaptığı ülkeler, Avrupa Birliği ülkeleri (Başta Almanya, Bulgaristan ve Hollanda olmak üzere), Rusya ve Irak’tır. Dünya kiraz ithalatında ilk sırada %21 oranıyla Çin, ikinci sırada ise %19’luk oranı ile Rusya gelmektedir. T",
+   "outlet": "Türk Tarım ve Doğa Bilimleri Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.30910/turkjans.633515",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Malatya’da Meyve Fidanı Yetiştiriciliğinin Durumu, Sorunları ve Çözüm Önerileri",
+   "text": "Malatya’da 2015 yılında yürütülen bu çalışmada, ilde fidan üretimi yapmakta olan 16 farklı üreticiile yüzyüze görüşülerek ve bu üreticilere ait fidan üretim alanları incelenerek elde edilen veriler çerçevesinde,Malatya ili fidancılık durumunun belirlenmesi amaçlanmıştır. Elde edilen verilere göre, ildekifidan üretim işletmelerinin küçük ölçekli ve yaklaşık %90’ının 50 da ve daha küçük üretim alanına sahipoldukları belirlenmiştir. Üretim durumları incelendiğinde; üretimin 1/3’ünü kayısı fidanı oluştururken,bunu elma, kiraz, armut ve badem fidanı izlemektedir. Üretilen fidanların %66.81’i Malatya’da, geri kalanıçevre illerde pazarlanmaktadır. Sertifikalı meyve fidanı fiyatı ortalama olarak 4.87 TL olarak bulunurken,en yüksek fiyat 6.5 TL ile kiraz fidanında tespit edilmiştir. Fidan üreticileri, üretimle ilgili süreçte önemlibir sorun olmadığını belirtirken, üretici birliklerinin olmayışı, ",
+   "outlet": "Iğdır Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+   "date": "2018",
+   "url": "https://doi.org/10.21597/jist.427854",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bursa ilinde üretilen yaş meyvelerin uluslararası pazarlamasında üretici örgütlerinin rolü",
+   "text": "Bursa ili Türkiye'nin hem tarımsal üretim hem de sanayi üretimi açısından önemli illerinden biridir. Bursa ili genel tarımsal üretiminin yanı sıra meyve üretiminde de önemli bir potansiyele sahiptir. Günümüzde üreticiler üretim sürecinde ve hastalık, zararlı mücadelesi konusunda büyük başarı sağlayabilmektedir. Ancak ürettikleri ürünü pazarlama konusunda yeterli teknik bilgi ve birikime sahip değillerdir. Oysaki üreticinin kendi ürününü pazarlayabilmesi onu doğru teknikler kullanılarak üretebilmesi kadar önemlidir. Ancak özellikle pazarlama konusu günümüzde halen üreticiler tarafından profesyonelce yapılamamaktadır. Araştırma süresince Bursa'da üretilen yaş meyvelerin üretim miktarları değerlendirilmiş ve ortaya üretim çoğunluğuna sahip yedi önemli tür çıkmıştır. Bunlar sırasıyla armut, şeftali, elma, üzüm, kiraz, çilek ve incirdir. Bursa ilindeki toplam meyve üretiminin %80,1'lik kısmın",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2015",
+   "url": "https://openalex.org/W3146090047",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Isparta ili kiraz ihracatının analizi",
+   "text": "Bu çalışmanın amacı, Isparta ilinde kiraz üretimi yapan üreticilerden ve bu ilden kiraz alıp ihraç eden firmalardan elde edilen verilerle Isparta ilinin kiraz ihracatının analizini yapmaktır. Araştırmanın birinci bölümünde, Isparta ilinde üreticilerin kiraz ihracatına bakış açılarını belirlemek için 169 üreticiyle yüzyüze anket yöntemiyle veriler toplanmıştır. Ayrıca üreticilere yöneltilen likert ölçeğindeki sorulara verilen cevaplar \"Faktör Analizi\" yöntemiyle analiz edilmiştir. Çalışmanın ikinci bölümünde ise Isparta ilinden kiraz alıp ihraç eden 37 ihracatçı firma ile anket yapılarak, Isparta ilinin kiraz ihracatı geniş bir açıdan tartışılmıştır. Araştırma sonuçlarına göre kiraz üretimi ve ihracatının Isparta ili ekonomisi için önemli bir üretim faaliyeti olduğu, Türkiye'nin toplam kiraz üretimi içerisindeki payının 2015'te %2.57 olmasına rağmen yetiştirilen kirazın kalite açısından T",
+   "outlet": "Süleyman Demirel Üniversitesi - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7240582856",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "İhracatçı Açısından Isparta İli Kiraz İhracatının Analizi",
+   "text": "Bu çalışmanın amacı, Isparta ilinden kiraz alıp ihraç eden firmalardan elde edilen verilerle Isparta ilinin kiraz ihracatının analizini yapmaktır. Çalışmada Isparta ilinden kiraz alıp ihraç eden 37 ihracatçı firma ile anket yapılarak, Isparta ilinin kiraz ihracatı geniş bir açıdan tartışılmıştır. Araştırma sonuçlarına göre kiraz üretimi ve ihracatının Isparta ili ekonomisi için önemli bir üretim faaliyeti olduğu, Türkiye’nin toplam kiraz üretimi içerisindeki payının 2015’te %2.57 olmasına rağmen yetiştirilen kirazın kalite açısından Türkiye’de tercih edilen ihraçlık bir ürün olduğu, fakat sektörde önemli sorunların da mevcut olduğu tespit edilmiştir. İhracatçılarla yapılan anket sonuçlarına göre ise en fazla %78.38 ile “0900 Ziraat” (Napolyon) çeşidinin ihraç edildiği, firmaların %97.59 oranında ihracatta karayolunu tercih ettiğini ve en cazip pazarın Rusya Federasyonu olduğu görülmekted",
+   "outlet": "DergiPark",
+   "date": "2016",
+   "url": "https://openalex.org/W2463154778",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kiraz Üretiminde Karşılaştırmalı Etkinlik Analizi: Çanakkale İli Örneği",
+   "text": "Bu çalışmada Çanakkale ilinde kiraz üretimi yapan ve iyi tarım uygulayan ve uygulamayan işletmelerin etkinlik ölçümleri hesaplanmış ve ekonomik etkinliği etkileyen faktörler ortaya konulmuştur. Basit tesadüfi örnekleme yöntemine göre belirlenen, iyi tarım uygulaması yapan 24 kiraz üreticisiyle anket çalışması yapılmıştır. Çalışmada aynı sayıda iyi tarım uygulaması yapmayan üretici ile anket çalışması yapılmıştır. Kiraz üretimi yapan işletmelerde etkinliğin ölçülmesinde veri zarflama yöntemi kullanılmış olup, ekonomik etkinlik üzerine etkili olan faktörler Tobit regresyon analizi ile belirlenmiştir. Araştırma sonuçlarına göre, inceleme alanında teknik etkinlik iyi tarım uygulayan işletmelerde 0.94, uygulamayan işletmelerde 0.88 olarak, kaynak dağıtım etkinliği iyi tarım uygulayan işletmelerde 0.87, uygulamayan işletmelerde 0.79 olarak, ekonomik etkinlik iyi tarım uygulayan işletmelerde 0.",
+   "outlet": "Türk Tarım ve Doğa Bilimleri Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.30910/turkjans.954030",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Doğu Akdeniz Bölgesi Kiraz Üretimi, Pazarlaması ve Dış Ticaret Yapısı",
+   "text": "Bu çalışmada; Doğu Akdeniz bölgesinde kiraz üretiminin sosyo-ekonomik durumu, üretim, pazarlama ve dış ticaret yapıları ortaya konmuştur. Araştırma verileri, 2018-2019 üretim döneminde 90 kiraz üreticisinden anket yoluyla elde edilmiştir. Ayrıca; Dış ticaret yapısına ilişkin veriler Mersin ve Adana illerindeki 10 ihracatçı firmadan anket yoluyla toplanmıştır. Üreticilerin ortalama yaşı 57,8 yıl ve ortalama hanehalkı genişliği 3,4 kişi olarak belirlenmiştir. Ortalama işletme arazisi büyüklüğü 8,1 dekar olarak bulunmuştur. Kiraz üretimini etkileyen en önemli riskler sırasıyla; hastalık ve zararlılar, girdi fiyatlarındaki artışlar, dolu, ürün fiyatlarının değişken ve dalgalı olması, aşırı yağış ve pazarlamada yaşanan sorunlardır. Üreticilerin karşılaştıkları başlıca pazarlama sorunları, ürün kalite ve kayıpları, ürün fiyatının düşük olması, pazar yapısı ve belirsizliği, üreticiler arasında ",
+   "outlet": "Osmaniye Korkut Ata Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+   "date": "2023",
+   "url": "https://doi.org/10.47495/okufbed.1055926",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’de Kiraz Üretiminde Fiyatlar ve Pazarlama Marjları Üzerine Bir Değerlendirme",
+   "text": "Kiraz, Türkiye’nin dış pazarda üstün olduğu ve dünya üretiminde ilk sırayı koruduğu bir üründür. Özellikle yetiştiği çoğu bölgede, diğer birçok ürüne göre nispeten yüksek getiriye sahip olması nedeniyle üreticiler için önemini korumaktadır. Bu çalışmada, Türkiye’de 2010-2021 yılları arasında kiraz üretim-tüketimi, dış ticareti, üretici-tüketici fiyatları ile girdi fiyatları incelenmiştir. İkincil verilerin kullanıldığı çalışmada bulgular, rakamların yanı sıra oran, indeks, trend analizi, pazarlama marjı, parite değişim yöntemleri aracılığıyla yorumlanmıştır. Bu kapsamda, Türkiye’de incelenen dönemde kiraz alanlarında, meyve veren ağaç sayısı, üretim miktarı ve verim ile tüketim miktarında artış olmuştur. Üretilen kirazın dışsatıma dönüşüm oranı ortalama %13,8 olarak gerçekleşmiştir. Kiraz üretim miktarı 5 yıllık yakın gelecek için tahmin edilmiş olup, üretim miktarının artış eğiliminin d",
+   "outlet": "Anadolu Ege Tarımsal Araştırma Enstitüsü Dergisi",
+   "date": "2023",
+   "url": "https://doi.org/10.18615/anadolu.1371824",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’nin Küresel Kiraz Ticaretinde Rekabet Gücü ve Karşılaştırmalı Üstünlüğü",
+   "text": "Bu çalışmanın amacı, Türkiye’nin küresel kiraz (Prunus avium L.) üretimi ve ticaretindeki konumunu incelemek, uluslararası pazardaki rekabet gücünü değerlendirmek ve sahip olduğu karşılaştırmalı üstünlükleri ortaya koymaktır. Bu kapsamda, 2019-2024 dönemine ait FAOSTAT, Türkiye İstatistik Kurumu (TÜİK), Dünya Bankası ve Ege İhracatçı Birlikleri verilerinden yararlanılmıştır. Çalışmada dünya ve Türkiye kiraz üretim miktarları, ihracat ve ithalat hacimleri, ihracat gelirleri, üretim alanları ve verimlilik göstergeleri tanımlayıcı istatistiksel yöntemlerle analiz edilmiştir. Araştırma bulgularına göre Türkiye, 2023 yılında 736.791 ton kiraz üretimi gerçekleştirerek dünya üretiminin yaklaşık %24,86'sını karşılamış ve küresel üretimde ilk sırada yer almıştır. Bununla birlikte, uluslararası kiraz ticaretinde Şili'nin ihracat miktarı ve ihracat gelirleri bakımından belirgin bir üstünlüğe sahip ",
+   "outlet": "Özgür Yayınları eBooks",
+   "date": "2026",
+   "url": "https://doi.org/10.58830/ozgur.pub1626.c7035",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Afyonkarahisar ili Sultandağı ilçesinde organik kiraz yetiştiriciliğininde finansman uygulamaları",
+   "text": "Afyonkarahisar ili Sultandağı ilçesi, kendine özgü bir kiraz türüne sahiptir ve Türkiye'de en çok organik kiraz üretimi yapılan yerlerin başında gelmektedir. 22.788 ton organik ürün yetiştirilen ilde, 8.406 ton kiraz yetiştiriciliği yapılmaktadır.(TÜİK 2018) Tamamı ihraç edilen bu üründe, üreticilerin üretimden satışa kadar geçen süreçteki ekonomik durumları araştırılmıştır. Toplam 7 beldeye sahip ilçede en yoğun organik kiraz üretimi yapılan dört beldesinde anket çalışması yapılmıştır (Merkez, Yakasenek, Kırca ve Dereçine). 1391 üretici bulunan çalışma alanında en düşük arazi genişliği 0,5 da olurken, en büyük arazi genişliği 40,67 dekardır. Bu bağlamda arazi büyüklükleri dikkate alınarak 0 - 5,9 da ve 6 - + da olarak iki tabaka belirlenmiş ve dört belde de kiraz yetiştiriciliği yapılan alanlar bu iki tabaka dikkate alınarak sıralanmıştır. Anket uygulanan işletmelerin tespitinde tabakal",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2020",
+   "url": "https://openalex.org/W7241425074",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Koloe (İzmir-Kiraz) Buluntusu Roma Heykeltıraşlık Eserleri Üzerine Yorumlar",
+   "text": "Tire Müzesi envanterine kayıtlı, İzmir’in Kiraz ilçesinde bulunan ve MS 1. yüzyıla tarihlediğimiz iki heykel bu çalışmanın başlıca araştırma konusunu teşkil etmektedir. İncelenen heykeller, Kiraz ilçesinde lokalize edilen ve hakkında çok az bilgi sahip olduğumuz, antik Koloe’nin yerleşim tarihini aydınlatmaya yardımcı olmaktadır. Kiraz-Koloe kökenli heykeller birer ayakta tam boy işlenmiş giyimli, kadın ve erkek heykelidir. İki eserin tipolojik ve stilistik açıdan benzer örneklerle mukayese edilerek tarihlendirilmesi çalışmanın amacı olarak belirlenmiştir. Epigrafik kaynaklarda ismi anılan ve Erken İmparatorluk Dönemi’nde kırsal karakterli bir yerleşim izlenimi veren Koloe’de bu heykellerin bulunma nedenleri, yerel aristokratları temsil edip etmediği sorgulanmıştır. Yapılan çalışma sonucunda iki heykelin aristokrat bir çifti temsil etmiş olabileceği ulaşılan bulgularla aktarılmıştır. Kol",
+   "outlet": "DergiPark",
+   "date": "2024",
+   "url": "https://openalex.org/W4399602626",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Amasya İli Suluova İlçesinde Kiraz Üretimi Yapan İşletmelerin Üretim ve Pazarlam",
+   "text": "Bu araştırmada; Amasya ili Suluova ilçesinde kiraz üreten tarım işletmelerin üretim ve pazarlama sorunları incelenmiştir. Araştırmada, kiraz üreten 52 adet işletmeden anket yoluyla elde edilen ve 2011-2012 yılına ait veriler analiz edilmiştir. İşletmelerin ortalama arazi genişliği 48.38 dekar, parsel sayısı 5.33 adet ve parsel genişliği 9.08 dekar olarak bulunmuştur. Kiraz üretimi çok karlı bir faaliyet olduğu için tercih edilmektedir. Kiraz üretimindeki en önemli problem hastalık ve zararlılardır. Kiraz satışında toptancı ve komisyoncular ağırlıktadır. Üreticiler toptan satışı ve ihracatı tercih etmektedir. Kiraz ihracatında Boyalı Köyü Tarımsal Kalkınma Kooperatifi çok aktiftir. Üretilen ürünün önemli bir kısmı ihraç edilmektedir ve ihraç fiyatı daha yüksektir.",
+   "outlet": "Journal of Agricultural Faculty of Gaziosmanpasa University",
+   "date": "2016",
+   "url": "https://doi.org/10.13002/jafag882",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Trakya Bölgesinde Sofralık Kiraz Üretiminde Farklı Tesis Yapılarına Ait Üretim M",
+   "text": "Kiraz üretimi dünyada geniş bir yayılım göstermekle birlikte, ticari üretim açısından A.B.D, Türkiye, Fransa ve İtalya önemli üretici ülkelerdendir. Türkiye 2013 yılı FAO verilerine göre 494 bin ton kiraz üretimiyle dünya kiraz üretiminde ilk sırada yer almaktadır. Trakya bölgesinde 4343 dekarlık bir alanda kiraz üretimi yapılmaktadır. 2015 yılı verilerine göre bölgede 3,9 bin ton kiraz üretimi gerçekleştirilmiştir. Bölgede ağaç başına verim 22 kg’dır. Bu araştırmada sofralık kiraz üreten işletmeler farklı tesis yapılarına göre ekonomik açıdan ele alınarak üretim maliyetleri hesaplanmıştır. Çalışmada, Trakya bölgesinde 200 kiraz üreticisi ile yüz yüze anket çalışması yapılmış ve üretim maliyetlerine ilişkin veriler elde edilmiştir. Buna göre bölgede IV yıllık ve VII yıllık olmak üzere iki farklı tesis yapısı göze çarpmaktadır. IV yıllık kiraz tesis masrafı 6378.69 TL/da iken, VII yıllık ",
+   "outlet": "Journal of Agricultural Faculty of Gaziosmanpasa University",
+   "date": "2018",
+   "url": "https://doi.org/10.13002/jafag4386",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Doğu Akdeniz Bölgesi Kiraz Üretim Alanlarında Cicadellidae (Hemiptera) Familyasına Ait Türlerin Belirlenmesi",
+   "text": "Kiraz (Prunus avium L.), tüm dünyada ekonomik değeri yüksek bir meyve türüdür ve ülkemizde de geniş alanlarda üretilmektedir. Cicadellidae familyasına bağlı bazı türler kirazda beslenmeleri sırasında bitki dokularını sokup emerek yaptıkları doğrudan zararın yanında, birçok hastalık etmenini taşıyarak yaptıkları dolaylı zararları ile de önemli ekonomik kayıplara sebep olmaktadırlar. Doğu Akdeniz Bölgesi‘nde kiraz yetiştiriciliğinin yapıldığı illerde Cicadellidae familyasına bağlı zararlı türleri belirlemek amacıyla ele alınmış olan bu çalışma 2014-2016 yıllarında Adana (Pozantı), Niğde (Darboğaz) ve Kahramanmaraş (Andırın ve Merkez) illerinde yürütülmüştür. Bahar (Mayıs-Haziran) ve sonbahar (Ekim-Kasım) aylarında olmak üzere yılın iki döneminde yapılan örneklemeler sonucunda ağaç ve yabancı otlardan Cicadellidae familyasının 35 cinsine bağlı 55 tür belirlenmiştir. Bu türlerden 32‘si Delto",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2020",
+   "url": "https://doi.org/10.24925/turjaf.v8i7.1502-1507.3386",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tarımsal faaliyetlerin gelişiminde coğrafi faktörlerin etkisi: Keles ilçesi (Bursa) kiraz yetiştiriciliği",
+   "text": "Bursa ili Keles ilçesi kiraz yetiştiriciliği bakımından Türkiye’nin önemli tarım alanlarından biridir. Geçmişte kuru tarım sahalarının hâkim olduğu ilçede günümüzde meyvelik alanların genişlediği, kiraz yetiştiriciliğinin de benzer şekilde gelişim gösterdiği tespit edilmiştir. Özellikle ilçe topografyasının tarımsal faaliyetlere uygun olmamasına rağmen ilçede gerçekleştirilen üretim ülke genelinde ve uluslararası pazarda önemli bir konuma sahiptir. Çalışmada coğrafi faktörlerin ve tarım arazilerinin niteliğinin Keles ilçesinde sürdürülen kiraz tarımına etkileri ele alınmıştır. Böylece ilçede sürdürülebilir kiraz tarımının önündeki sorunlar belirlenmiş ve bu faaliyetin gelişimine yönelik önerilerde bulunulmuştur. Çalışmanın veri kaynağını resmi istatistikler ve mülakatlardan elde edilen veriler oluşturmuştur. Çalışmada nitel araştırma yöntemlerinden doküman analizi ve yarı yapılandırılmış",
+   "outlet": "TÜRK COĞRAFYA DERGİSİ",
+   "date": "2026",
+   "url": "https://doi.org/10.17211/tcd.1738783",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Organik Kiraz Yetiştiriciliğinde Monilya Hastalığı (Monilinia laxa Aderh et Ruhl.)’nın Mücadelesi Üzerine Araştırmalar",
+   "text": "Çalışma, 2015-2017 yılları arasında Pozantı (Adana) ve Darboğaz (Ulukışla/Niğde)’da iki farklı ekolojik alanda yürütülmüştür. Monilya hastalığı etmenine karşı mücadelede kültürel önlem (infekteli sürgün temizliği), kültürel önlem + biyo-fungisit, kültürel önlem + fungusit, biyo-fungisit ve fungusit uygulamalarının etkisi araştırılmıştır. Sonuç olarak, denemeye alınan mücadele yöntemleri ile kontrol karşılaştırıldığında istatistiksel olarak aralarında önemli fark olduğu saptanmıştır. Her iki bölgede de çalışmanın yapıldığı yıllarda, tek başına yapılan kültürel önlem uygulamasının %33-51 oranında hastalığı kontrol ettiği ve bu etkinliğin mücadelede düşük olduğu görülmüştür. En etkili sonucun ise %76-91 oranında kültürel önlem + biyo-fungusit uygulamasından elde edildiği görülmüştür.",
+   "outlet": "Bitki Koruma Bülteni",
+   "date": "2018",
+   "url": "https://doi.org/10.16955/bitkorb.389136",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "CrackCirera: estrategias para la reducción del cracking en cereza",
+   "text": "En el presente artículo se presentan los resultados del proyecto “CrackCirera: Evaluación de estrategias para mitigar el cracking de la cereza”, financiado a través de la Operación 16.01.01 de Cooperación por la innovación del Programa de Desarrollo Rural de Cataluña 2014–2022. El cerezo es considerado un cultivo estratégico, con un mercado creciente y estable que lleva años funcionando. Sin embargo, la rotura inducida por la lluvia (cracking) es la principal causa de pérdida de cosechas de cereza. En este proyecto se evaluaron tres tipos de estrategias para reducir el cracking de la cereza: i) material vegetal, ii) cubiertas antilluvia y iii) aplicaciones de hormonas/ minerales. A su vez, también se realizó un análisis postcosecha. Se observaron diferencias importantes entre material vegetal. La protección antilluvia tuvo una reducción del 40% de los frutos afectados. En lo que respecta",
+   "outlet": "IRTA (Institut de Recerca i Tecnologia Agroalimentaries)",
+   "date": "2025",
+   "url": "https://openalex.org/W7171273290",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Estrategias para prolongar la vida útil en cerezas del Jerte",
+   "text": "Las cerezas presentan un alto metabolismo y un rápido desarrollo de la microflora fúngica postcosecha. Entre las principales causas del deterioro de las cerezas se encuentran la pérdida de peso, cambios en el color, ablandamiento y la decoloración del tallo. Asimismo, una importante causa de alteración es la podredumbre, lo que supone un elevado porcentaje de pérdidas durante el almacenamiento de las mismas. Por eso existe un creciente interés por parte de los investigadores por buscar alternativas para minimizar los problemas postcosecha y prolongar el tiempo útil de los frutos. El envasado en atmósfera modificada altera la composición de los gases del producto fresco y esto se consigue normalmente mediante el almacenamiento en películas plásticas. En estas condiciones se produce una disminución de la concentración de oxígeno y un enriquecimiento en CO₂ que trae como consecuencia una di",
+   "outlet": "Institutional Repository University of Extremadura (University of Extremadura)",
+   "date": "2020",
+   "url": "https://openalex.org/W3164930372",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "INFLUENCIA DEL RIEGO DEFICITARIO CONTROLADO PRECOSECHA SOBRE LA CALIDAD DE LA CEREZA ‘PRIME GIANT’",
+   "text": "El uso de redes de sensores para el manejo del riego deficitario controlado (RDC) en cerezo puede incidir en la mejora de la productividad del agua, calidad de la fruta y en su comportamiento poscosecha, al permitir el conocimiento y control del estado hídrico del suelo y árbol en todo momento. En el primer año de ensayo, el riego deficitario aplicado en precosecha para satisfacer el 85% de las necesidades máximas del cultivo (ETcg) permitió un ahorro de agua del 17% (380 m3 ha-1) respecto al tratamiento control, que se regó al 110% de la ETcg. Este déficit hídrico ligero no afectó a la producción (16,13 t ha-1) e incluso mejoró la calidad del fruto. Así, en el momento de la cosecha (t0) los frutos bajo déficit ligero presentaron matices más rojos y mayor acidez que los de riego completo. Esta mayor acidez no afectó al índice de madurez debido a la compensación por sólidos solubles total",
+   "outlet": "Congreso Nacional de Riegos",
+   "date": "2016",
+   "url": "https://doi.org/10.21151/cnriegos.2016.a08",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Desarrollo de productos cárnicos innovadores para el consumidor: percepciones hacia las hamburguesas de cordero enriquecidas con aditivos naturales",
+   "text": "El consumo de carne de cordero ha disminuido considerablemente en los últimos años (Rabadán et al., 2020), lo que ha provocado importantes pérdidas para el sector. Esto unido a los cambios en el tipo de alimentación de la población (comida rápida, comida preparada…) ha influido para la posible apertura de nuevos nichos de mercado para la carne de cordero. En el presente trabajo se ha llevado a cabo un estudio a través de la metodología de focus group para valorar las percepciones de los consumidores con respecto a la introducción en el mercado de una hamburguesa de cordero con aditivos naturales (cereza y nuez pecana). Los resultados muestran una elevada frecuencia en el consumo de hamburguesas entre los participantes, el lugar de consumo en los hogares y como principal factor de compra el precio. En cuanto a las hamburguesas propuestas (cordero enriquecidas), los participantes expusiero",
+   "outlet": "XIII Congreso de Economía Agroalimentaria",
+   "date": "2022",
+   "url": "https://doi.org/10.31428/10317/10560",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Regulación hormonal del crecimiento, maduración y sobremaduración en un modelo de fruto no climatérico: Prunus avium L var. Pime Giant",
+   "text": "Las cerezas (Prunus avium L.) son frutos muy apreciados por el consumidor, alrededor del mundo, debido a sus características visuales y organolépticas. Como un fruto carnoso con hueso no climatérico, los cambios bioquímicos y físicos que ocurren durante su crecimiento, maduración y sobremaduración están regulados por las hormonas. Para comprender mejor la compleja interacción entre algunas fitohormonas durante estos procesos y cómo afectan a los parámetros de calidad, las cerezas se recolectaron de una finca comercial en diferentes etapas del desarrollo en árbol y, además, durante el período posterior a la cosecha. Los resultados mostraron un alto contenido de promotores del crecimiento como las auxinas, citoquininas y giberelinas, al comienzo del desarrollo del fruto, para disminuir posteriormente tan pronto como el proceso de maduración inicia. También se correlacionaron negativamente ",
+   "outlet": "Dipòsit Digital de la Universitat de Barcelona (Universitat de Barcelona)",
+   "date": "2019",
+   "url": "https://openalex.org/W3003953228",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Electrical installation project for a warehouse dedicated to the sorting and packaging of cherries",
+   "text": "[ES] Proyecto que describe la instalación eléctrica de una nave industrial situada en el Valle del Jerte, destinada a recibir, limpiar, clasificar y envasar cerezas. Y que incluye tanto la instalación de baja tensión y alumbrado de la nave, como el centro de transformación y líneas aérea y subterrénea necesarias para conectarla a la red de alta tensión cercana. Se propone el diseño de la instalación eléctrica de un nuevo almacén destinado a la clasificación y envasado de cerezas en la localidad de Jerte, en la provincia de Cáceres. La necesidad de esta infraestructura surge debido a que los almacenes existentes en la zona resultan insuficientes para procesar el elevado volumen de producción generado por los agricultores del Valle del Jerte y áreas colindantes. Esta situación se ve acentuada por el incremento reciente de nuevas plantaciones de cerezos, lo que hace imprescindible la creaci",
+   "outlet": "Gredos (University of Salamanca)",
+   "date": "2026",
+   "url": "https://openalex.org/W7135000146",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Comunales y nuevos comunes ante la crisis climática: el caso del Valle del Jerte",
+   "text": "La situación de los pequeños agricultores en Extremadura es crítica, y el cambio climático amenaza con agravarla. La viabilidad de muchos de los cultivos resulta cada vez más complicada, y gran parte de sus beneficios se pierden en las grandes cadenas de suministros de los mercados globales. En el Valle del Jerte, la cereza se enfrenta a la competencia de la producción extranjera, lo que ya amenaza la viabilidad de su modo de vida. En este contexto, surgen iniciativas que tratan de ofrecer alternativas y profundizar en la gestión democrática, pero se enfrentan a graves dificultades. Al mismo tiempo, se ha producido una revitalización de las instituciones para la gestión comunal del agua, y el proceso parece ser exitoso. Este artículo trata de profundizar en los vínculos entre ambos modelos y esclarecer qué pueden aprender el uno del otro. Su metodología cuenta con once entrevistas en pro",
+   "outlet": "Almenara: revista extremeña de ciencias sociales",
+   "date": "2021",
+   "url": "https://doi.org/10.17398/10.173981889-6286.14.09",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Advances and challenges in cherry breeding",
+   "text": "",
+   "outlet": "Burleigh Dodds series in agricultural science",
+   "date": "2019",
+   "url": "https://doi.org/10.19103/as.2018.0040.17",
+   "countries": [
+    "DE",
+    "ES",
+    "FR",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of Losses in Cherry Production: A Case Study of Izmir",
+   "text": "The purpose of this research is to evaluate the causes of losses in cherry orchards. The research was carried out in Kemalpaşa district of İzmir province, which was an important cherry production center. An approach has been followed to evaluate the losses in cherry production both technically and economically. For this purpose, face-to-face surveys were conducted with 102 cherry producers and the data of the research were obtained from these surveys. The 5-point Likert scale was used in determining the participation of the producers in the judgments about losses in cherry production. The reliability of the data obtained with the Likert scale was tested with the Cronbach Alpha coefficient. Kruskal-Wallis test was used to determine whether there is a difference between the groups for continuous variables that do not have normal distribution. For discrete variables, whether there is a stat",
+   "outlet": "Selcuk Journal of Agricultural and Food Sciences",
+   "date": "2020",
+   "url": "https://doi.org/10.15316/sjafs.2020.208",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effectiveness of Cooling Methods in Reducing Losses During Cherry Storage",
+   "text": "Efficient use of energy and resources is vital for fostering the sustainable development of our planet and fighting hidden hunger. One way to address this issue is by preserving the quality of raw materials from fruits over a prolonged period. However, fruits have the highest rate of losses and waste among food products. Incorrect selection of cooling procedures and inappropriate cooling rates can lead to post-harvest quality losses, which in turn will result in loss of product quality and energy. Research into methods capable of minimizing losses and extending the storage life of fruits is essential to determine their effectiveness. The purpose of the research was to evaluate the impact of different cooling methods on the reduction of losses and the extension of the shelf life of cherries. The study involved sweet cherries of different ripening periods (Melitopolska chorna, Krupnoplidna",
+   "outlet": "Agricultural Engineering/Inżynieria Rolnicza",
+   "date": "2024",
+   "url": "https://doi.org/10.2478/agriceng-2024-0020",
+   "countries": [
+    "ES",
+    "LT",
+    "PL",
+    "UA"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Technical and Economic Factors Affecting Losses in Sweet Cherry Production: A Case Study from Turkey",
+   "text": "The aim of this study was to determine the factors affecting losses in sweet cherry production. The research was carried out in the Kemalpaşa district of Izmir province, which is one of Turkey’s most important sweet cherry production centers. The research data were obtained from face-to-face questionnaires with 102 farmers. Losses in production derive from poor practices in three distinct stages of activity on the farm: pre-harvesting, harvesting, and post-harvest processes. Ordinal Logistic Regression Analysis was used to determine the technical and economic factors affecting these losses. Results indicate that “experience of sweet cherry production,” “experience in agriculture in general,” “quantity of production” and “certified production” had a significant negative effect on sweet cherry losses. “Technical problems in production” and “reasons for sweet cherry crop losses” had a signi",
+   "outlet": "International Journal of Fruit Science",
+   "date": "2020",
+   "url": "https://doi.org/10.1080/15538362.2020.1846661",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Sweet Cherry",
+   "text": "",
+   "outlet": "Elsevier eBooks",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/b978-0-443-29137-1.00015-3",
+   "countries": [
+    "CL",
+    "ES",
+    "FR",
+    "GR"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Preservation Challenges in Cherry Tomatoes: Evaluating Freezing Methods for Improved Color and Structural Integrity",
+   "text": "Cherry tomato (Solanum lycopersicum L. var. cerasiforme) is a high-value horticultural product widely consumed due to its desirable sensory qualities and health-promoting properties. However, preserving its quality during freezing remains challenging, particularly because of freezing-induced skin cracking and color degradation. This study evaluated the effects of four freezing methods, multistage freezing (MF), individual quick freezing (IQF), static freezing (SF), and vacuum-assisted IQF (V + IQF), on the quality of cherry tomatoes during six months of storage at − 20 °C. Enzymatic activities of pectin methylesterase (PME), polygalacturonase (PG), and lipoxygenase (LOX), along with physicochemical properties including pH value, titratable acidity, soluble and total solids, lycopene content, color, and skin cracking, were determined. IQF resulted in the highest level of skin cracking, wh",
+   "outlet": "Food Biophysics",
+   "date": "2026",
+   "url": "https://doi.org/10.1007/s11483-026-10122-y",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Cherry‐picking participation: Explaining the fate of proposals from participatory processes",
+   "text": "What happens to the proposals generated by participatory processes? One of the key aspects of participatory processes that has been the subject of rare systematic analysis and comparison is the fate of their outputs: their policy proposals. Which specific factors explain whether these proposals are accepted, rejected or transformed by public authorities? In this article contextual and proposal‐related factors are identified that are likely to affect the prospect of proposals being implemented. The explanatory power of these factors are tested through multilevel analysis on a diverse set of 571 policy proposals. The findings offer evidence that both contextual and proposal‐related variables are important. The design of participatory processes affects the degree of implementation, with participatory budgeting and higher quality processes being particularly effective. Most significant for e",
+   "outlet": "European Journal of Political Research",
+   "date": "2018",
+   "url": "https://doi.org/10.1111/1475-6765.12248",
+   "countries": [
+    "ES",
+    "GB"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of using biochar materials obtained from cherry and sour cherry wastes on bitumen modification",
+   "text": "",
+   "outlet": "Construction and Building Materials",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/j.conbuildmat.2025.140609",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Research on spring frost damage in cherries",
+   "text": "A frost occurred in spring following high temperatures in Michigan in 2007. It caused important crop losses. In this study, the damage the frost had on the flower buds of some cherry cultivars on 'Gisela 5' at the Southwest Michigan Research and Extension Center (SWMREC) and different cherry scion/rootstock combinations at the Clarksville Horticultural Experiment Station (CHES) were determined. In cherries, the frost damage at SWMREC varied from 26.7% to 99.3% depending on the cherry cultivar while it varied from 41.9 to 99.3% at CHES depending on the cherry combinations.'Rainier/Gisela 6' at CHES and 'NY119' at SWMREC were promising. The bud development stage during the freeze, the cultivar, the rootstock, the ages of the trees and the low temperature level were effective in the spring frost resistance.",
+   "outlet": "Horticultural Science",
+   "date": "2022",
+   "url": "https://doi.org/10.17221/91/2021-hortsci",
+   "countries": [
+    "TR",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of active modified atmosphere and cold storage on the postharvest quality of cherry tomatoes",
+   "text": "",
+   "outlet": "Postharvest Biology and Technology",
+   "date": "2015",
+   "url": "https://doi.org/10.1016/j.postharvbio.2015.05.017",
+   "countries": [
+    "BR",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Electronic Detection of Pesticide Residue on Cherry Fruits",
+   "text": "Agriculture is one of the most basic needs that is of vital importance for the human generation to be sustained. In agriculture, pesticides are an indispensable need both to increase productivity and to prevent crop losses. Some of these drugs are pesticides that protect the plant from harmful insects, fungi and rodents, while others are herbicides that protect it from weeds. However, if these chemicals penetrate into people as much as they ensure food safety, they can be harmful with various diseases in the long term. After these pesticides are applied to agricultural products, they decrease to safe levels after 3-10 days depending on the type and dosage of the drug. Long-term exposure to these chemicals can cause a number of health problems such as cancer, hormonal disorders, neurological diseases and immune system weakness. In this study, it was investigated whether the collected cher",
+   "outlet": "International Journal of Computational and Experimental Science and Engineering",
+   "date": "2024",
+   "url": "https://doi.org/10.22399/ijcesen.401",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Recent Techniques and Developments on Cherry Growing in Turkey",
+   "text": "The wild cherries are mostly seen in the North Anatolian and the Taurus mountains of Turkey. Cherry cultivation is concentrated on the slopes of 1000–1500 m where wild cherries are grown, also at the river valleys or in Izmir and Manisa provinces at the western parts of the country over 100 m elevation with very high quality. Turkey is the leading country in the world on cherry production. Cherry production in Turkey has been performed mostly with ‘0900 Ziraat’ cherry cultivar, which was known as Turkish cherry in Europe. As a result of the studies carried out for fruit cracking and self fertility, Regina, Kordia, Sweet Heart and Lapins cherry cultivars were selected as alternative cherry cultivars to ‘0900 Ziraat’. In 1997, “Turkish National Cherry Working Group” was founded and organized 20 working group meetings until today to solve all the problems of cherries. In these meetings, all",
+   "outlet": "IntechOpen eBooks",
+   "date": "2022",
+   "url": "https://doi.org/10.5772/intechopen.104081",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of Freezing Rate on The Quality of Cherry Tomatoes",
+   "text": "In this study, the effects of different freezing rates on some physical and chemical quality properties of cherry tomatoes were investigated. Cherry tomatoes were frozen slowly at -18°C at the freezer section of the home type refrigerator and quickly at -30°C in the modified freezer cabinet which is capable of blowing air at a speed of 1.2 m/s at -30°C, designed and produced by Bosch und Siemens Hausgerate GmbH (Çerkezköy, Turkey). The freezing rates were calculated on the bulk basis of the samples in the middle, bottom and top positions. The freezing rate in the middle for -30°C found as 1.55±0.16 (cm/h) which was slow freezing and 0.11±0.01 (cm/h) for -18°C between 4 and -15ᵒC which was in the range of quick freezing. Drip loss, total dry matter content, total soluble solid content (ᵒBrix), color values, pH, ascorbic acid, total phenolic content, titration acidity and lycopene were inv",
+   "outlet": "Yüzüncü Yıl Üniversitesi Tarım Bilimleri Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.29133/yyutbd.670610",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of Economic Structure of Cherry Growing in Turkey",
+   "text": "",
+   "outlet": "Erwerbs-Obstbau",
+   "date": "2020",
+   "url": "https://doi.org/10.1007/s10341-019-00465-x",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Cherry tomato nitrogen-fertigation and storage dataset",
+   "text": "Cherry tomato nitrogen-fertigation and storage dataset This release contains de-identified numerical observations and reconstructed descriptive summaries for two cherry tomato cultivars, Xirenita and Pendragon. ON denotes the conventional reference nitrogen regime; DN denotes the reported 40% reduction in fertilizer-derived nitrogen. That percentage is the operational treatment definition, not an independently verified reduction in total seasonal nitrogen supply. Privacy and scope The release excludes personal names, email addresses, researcher identifiers, institutional and farm names, site coordinates, street and postal addresses, exact calendar dates, original workbook filenames, sheet names, cell references and local filesystem paths. Original workbooks, laboratory reports, commercial sales records, manuscript files and private editorial reports are not included. Absolute dates have ",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2026",
+   "url": "https://doi.org/10.5281/zenodo.24034840",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of Insecticides Applied During Five Different Phenological Coloration Stages of Cherry on the Biochemical Parameters and Infestation Rates in Cherry Fruits Against the Cherry Fruit Fly (Rhagoletis Cerasi L., Diptera: Tephritidae)",
+   "text": "",
+   "outlet": "SSRN Electronic Journal",
+   "date": "2025",
+   "url": "https://doi.org/10.2139/ssrn.5354742",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of Biostimulants on Yield and Quality of Cherry Tomatoes Grown in Fertile and Stressed Soils",
+   "text": "Plant biostimulants are microorganisms (PGPR) and/or products obtained from different organic substances that positively affect plant growth and efficiency and reduce the negative effects of abiotic challenges. Effects of biostimulants on the plant growth, yield, mineral content, antioxidant enzyme activity, H 2 O 2, malondialdehyde (MDA), sucrose, and proline contents of cherry tomato (Solanum lycopersicum var. cerasiforme L.) grown in soils with two different characteristics were investigated during a pot study under greenhouse conditions. Soil I was a fertile routinely vegetable-cultivated soil. Soil II had high salinity, high CaCO 3 content, and low organic matter content. Commercial biostimulant products Powhumus ® (PH), Huminbio Microsense Seed ® (SC), Huminbio Microsense Bio ® (RE), and Fulvagra ® (FU) were used as seed coatings and/or drench solutions. All biostimulant treatments",
+   "outlet": "HortScience",
+   "date": "2021",
+   "url": "https://doi.org/10.21273/hortsci15568-20",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Use of Controlled Atmosphere Box in Sweet Cherry Storage",
+   "text": "The aim of the study was to examine the use of controlled atmosphere (CA) box, a new technology, for sweet cherry storage. In addition, this technology was compared to normal (NA) and modified atmosphere (MAP) storages commonly used in sweet cherry preservation. The ‘0900 Ziraat’ sweet cherry variety, the most popular in Turkey, was used as the material. Fruit harvested at optimum stage were transported to the laboratory immediately, and pre-cooled at 1°C. After pre-cooling, fruit were stored at 0°C and 90±5% relative humidity (RH) for 5 weeks in NA, MAP conditions, and in CA box at 2°C. During the storage period, weight loss, fruit skin color, stem color, respiration rate, soluble solids content (SSC), titratable acidity (TA), gas composition of box and MAP were determined at weekly intervals. Fruit were also evaluated for sensory attributes during cold storage. Samples taken from cold ",
+   "outlet": "Horticultural Studies",
+   "date": "2022",
+   "url": "https://doi.org/10.16882/hortis.1119743",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "government",
+    "media"
+   ],
+   "sources": [
+    "S2",
+    "S29",
+    "S31",
+    "S38",
+    "S44"
+   ],
+   "tr": {
+    "title": "Aşırı hava olaylarının (dolu, kuraklık, fırtına, sıcaklık) rekolte ve kalite kaybına yol açması",
+    "statement": "Gaziantep'te kuraklık ve ardından gelen fırtına kirazın ihraç edilebilirliğini ortadan kaldırırken, Afyon'da bilye büyüklüğündeki dolu kirazların %60-70'ine zarar vermiştir. İspanya Extremadura'da Mayıs ayındaki fırtına/yağışlar ve Caderechas'ta Ağustos sıcakları rekolteyi %50'ye varan oranlarda düşürmüştür.",
+    "existing": "İspanya Extremadura'da olumsuz hava koşullarından etkilenen 11.700'den fazla üreticiye 15.000 avroya varan doğrudan devlet desteği sağlanması.",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Afyon'da kirazların %60-70'i doludan zarar görmüş, Caderechas'ta Ağustos sıcakları rekolteyi %50 azaltmış, Extremadura'da 11.700'den fazla üretici etkilenmiştir."
+   },
+   "en": {
+    "title": "Yield and quality losses caused by extreme weather events (hail, drought, storm, heat)",
+    "statement": "In Gaziantep, drought followed by a storm rendered cherries unexportable, while marble-sized hail damaged 60-70% of cherries in Afyon. In Spain, May storms in Extremadura and August heat in Caderechas reduced harvest yields by up to 50%.",
+    "existing": "Direct government support of up to 15,000 euros provided to over 11,700 affected farmers in Extremadura, Spain.",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "60-70% of cherries damaged by hail in Afyon, August heat reduced harvest by up to 50% in Caderechas, and over 11,700 farmers affected in Extremadura."
+   },
+   "strength": "medium",
+   "id": "c21-P1"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "federation",
+    "media"
+   ],
+   "sources": [
+    "S10",
+    "S14",
+    "S24",
+    "S34",
+    "S35"
+   ],
+   "tr": {
+    "title": "Yüksek işçilik ve girdi maliyetlerine karşın düşük alım fiyatları nedeniyle üreticinin ürünü dalında bırakması",
+    "statement": "İlaç, ot mücadelesi ve işçilik yevmiyelerindeki artışa karşılık kiraz alım fiyatlarının maliyetleri karşılamaması üreticileri zarara sokmaktadır. Gaziantep ve İspanya'da (Aragón) alım fiyatlarının üretim maliyetinin altında kalması ve haksız ticari uygulamalar nedeniyle üreticiler ürünü toplamama seçeneğini değerlendirmekte, İspanya'da UAGA denetim talep etmektedir.",
+    "existing": "İspanya'da UAGA sendikası tarafından maliyetlerin altında ödeme yapılan durumlar için resmi denetim talep edilmesi.",
+    "shortcoming": "Fiyat düşüklüğü ve piyasa belirsizliği üreticilerin üretimi sürdürmesini engellemektedir.",
+    "doubt": "",
+    "impact": "Gaziantep ve İspanya'da üreticiler maliyetleri kurtarmadığı gerekçesiyle kirazı toplamama kararı alma riskiyle karşı karşıya kalmıştır."
+   },
+   "en": {
+    "title": "Low purchase prices relative to high input and labor costs forcing growers to leave crops unpicked",
+    "statement": "Rising costs for labor, weed control, and pesticides paired with low cherry prices leave growers operating at a loss. In Gaziantep (Turkey) and Aragón (Spain), prices below production costs and unfair trading practices have driven farmers to consider leaving crops unharvested, with UAGA demanding official inspections in Spain.",
+    "existing": "Demands by the UAGA union in Spain for official inspections regarding payments below production costs.",
+    "shortcoming": "Low prices and market uncertainty prevent growers from sustaining production.",
+    "doubt": "",
+    "impact": "Growers in Gaziantep and Spain faced situations where harvests were left uncollected because prices failed to cover production costs."
+   },
+   "strength": "medium",
+   "id": "c21-P2"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S49",
+    "S61",
+    "S63",
+    "S65"
+   ],
+   "tr": {
+    "title": "Kiraz bahçelerinde Monilya (Monilinia laxa) hastalığı ve Cicadellidae familyası zararlıları",
+    "statement": "Kiraz üretiminde fungal etmenler ve böcek zararlıları ana sorun teşkil etmektedir. Adana Pozantı ve Niğde Darboğaz'da Monilinia laxa (Monilya) hastalığı ciddi zarara yol açarken, Doğu Akdeniz'de Cicadellidae familyasına ait 55 tür özsuyu emilimi ve hastalık vektörlüğü ile ekonomik kayıplar yaratmaktadır.",
+    "existing": "Monilya hastalığına karşı enfekteli sürgün temizliği gibi kültürel önlemler ve biyo-fungusit/fungusit uygulamaları.",
+    "shortcoming": "Kültürel önlem uygulaması tek başına hastalığı yalnızca %33-51 oranında kontrol edebilmekte, tek başına yetersiz kalmaktadır.",
+    "doubt": "",
+    "impact": "Kültürel önlem tek başına %33-51 kontrol sağlarken, biyo-fungusit ile kombine edildiğinde %76-91 kontrole ulaşmaktadır."
+   },
+   "en": {
+    "title": "Brown rot (Monilinia laxa) disease and Cicadellidae pests in cherry orchards",
+    "statement": "Fungal agents and insect pests cause significant economic losses in cherry production. In Pozantı (Adana) and Darboğaz (Niğde), Monilinia laxa causes severe brown rot damage, while 55 species of the Cicadellidae family in the East Mediterranean cause damage through sap feeding and disease transmission.",
+    "existing": "Cultural measures such as infected shoot pruning combined with bio-fungicide or fungicide applications.",
+    "shortcoming": "Cultural measures alone control the disease by only 33-51%, proving insufficient on their own.",
+    "doubt": "",
+    "impact": "Cultural controls achieve 33-51% efficacy alone, compared to 76-91% efficacy when combined with bio-fungicides."
+   },
+   "strength": "medium",
+   "id": "c21-P3"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S46",
+    "S48",
+    "S50",
+    "S58"
+   ],
+   "tr": {
+    "title": "Küresel üretim liderliğine rağmen pazarlama stratejisi ve örgütlenme eksikliği nedeniyle ihracatta geri kalınması",
+    "statement": "Türkiye 2023 yılında 736.791 ton kiraz üretimiyle küresel üretimin %24,86'sını karşılayarak dünya 1.si olmasına rağmen, pazarlama stratejilerinin yetersizliği ve örgütlenme eksikliği nedeniyle ihracat miktarı ve gelirinde Şili'nin gerisinde kalmaktadır. Tokat ve Amasya'da üreticiler komisyonculara bağımlı olup %51,47 oranında istediği zaman alıcı bulamamaktadır.",
+    "existing": "Tarımsal kalkınma kooperatifleri aracılığıyla toptan satış ve ihracat girişimleri.",
+    "shortcoming": "Üreticiler arasında birlikteliğin olmaması (%10,30) ve komisyoncu ağırlıklı pazarlama yapısı.",
+    "doubt": "",
+    "impact": "Türkiye üretim miktarında dünya lideriyken ihracat miktar ve gelirinde Şili'nin gerisinde 3. sırada kalmaktadır; Amasya'da üreticilerin %51,47'si zamanında alıcı bulamamaktadır."
+   },
+   "en": {
+    "title": "Ineffective marketing strategies and lack of producer organization limiting export revenue despite global production leadership",
+    "statement": "Although Turkey ranked 1st globally in 2023 with 736,791 tons of cherry production (24.86% of global output), it lags behind Chile in export volume and revenue due to ineffective marketing strategies and lack of organization. In Tokat and Amasya, growers rely heavily on brokers, with 51.47% unable to find buyers when desired.",
+    "existing": "Wholesale and export initiatives through agricultural development cooperatives.",
+    "shortcoming": "Lack of producer cooperation (10.30%) and reliance on commission brokers.",
+    "doubt": "",
+    "impact": "Turkey ranks 1st in global production but 3rd in exports behind Chile; 51.47% of growers in Amasya report inability to find buyers when desired."
+   },
+   "strength": "medium",
+   "id": "c21-P4"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "ES",
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S67",
+    "S71",
+    "S74",
+    "S76"
+   ],
+   "tr": {
+    "title": "Hasat sonrası hızlı kalite kayıpları (çürüme, yumuşama) ve tasnif/paketleme tesisi yetersizliği",
+    "statement": "Kiraz meyvelerinde hızlı metabolizma nedeniyle depolama ve taşıma sürecinde ağırlık kaybı, renk değişimi, yumuşama, sap sararması ve çürüme (podredumbre) meydana gelmektedir. İspanya Jerte Vadisi'nde yeni dikimlerle artan kiraz üretim hacmini temizlemek, sınıflandırmak ve paketlemek için mevcut tesisler yetersiz kalmaktadır.",
+    "existing": "Modifiye atmosferde paketleme (MAP) teknikleri ile O2 seviyesini düşürüp CO2 seviyesini artırarak raf ömrünü uzatma çalışmaları.",
+    "shortcoming": "Bölgedeki mevcut depolama ve paketleme tesislerinin artan üretim hacmini karşılamada yetersiz kalması.",
+    "doubt": "",
+    "impact": "Jerte Vadisi'nde mevcut paketleme tesislerinin artan rekolte karşısında yetersiz kalması yeni tesis yatırımlarını zorunlu kılmaktadır."
+   },
+   "en": {
+    "title": "Rapid post-harvest quality losses (decay, softening) and inadequate sorting/packaging infrastructure",
+    "statement": "High metabolic rates in cherries cause weight loss, discoloration, softening, stem browning, and rot during storage. In the Jerte Valley (Spain), existing warehouses for receiving, cleaning, sorting, and packaging cherries are insufficient to process the high production volume generated by new plantings.",
+    "existing": "Modified atmosphere packaging (MAP) to alter gas composition (lower O2, higher CO2) to extend shelf life.",
+    "shortcoming": "Existing regional warehouse and packaging facilities are insufficient to handle growing harvest volumes.",
+    "doubt": "",
+    "impact": "Existing facilities in Jerte Valley are unable to absorb increased harvest volumes."
+   },
+   "strength": "medium",
+   "id": "c21-P5"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "ES",
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S66",
+    "S84"
+   ],
+   "tr": {
+    "title": "Yağmur kaynaklı meyve çatlaması (cracking) kayıpları",
+    "statement": "Yağışlar kiraz üretiminde meyve çatlamasına (cracking) yol açarak en önemli ürün kayıp nedenlerinden birini oluşturmaktadır. İspanya Katalonya'da yağmur kaynaklı çatlama ana kayıp sebebi iken, Türkiye'de '0900 Ziraat' çeşidinde yaşanan çatlama sorunu üreticileri alternatif çeşit arayışına yöneltmektedir.",
+    "existing": "Yağmur koruma örtüleri (cubiertas antilluvia) kullanımı ve çatlamaya dayanıklı Regina, Kordia, Sweet Heart, Lapins gibi alternatif çeşitlerin yetiştirilmesi.",
+    "shortcoming": "Yağmur koruma örtüleri çatlayan meyve oranını yalnızca %40 oranında azaltabilmektedir.",
+    "doubt": "",
+    "impact": "Katalonya'da kiraz rekolte kaybının birincil nedeni yağış kaynaklı çatlamadır."
+   },
+   "en": {
+    "title": "Rain-induced fruit cracking losses",
+    "statement": "Rainfall causes fruit cracking in cherry production, forming the primary cause of crop losses. In Catalonia, Spain, rain cracking is the main loss factor, while in Turkey cracking in the '0900 Ziraat' variety forces selection of alternative cultivars.",
+    "existing": "Use of anti-rain covers and selection of cracking-resistant alternative cultivars such as Regina, Kordia, Sweet Heart, and Lapins.",
+    "shortcoming": "Anti-rain covers achieve only a 40% reduction in affected cracked fruits.",
+    "doubt": "",
+    "impact": "Rain-induced cracking is the leading cause of cherry harvest loss in Catalonia."
+   },
+   "strength": "medium",
+   "id": "c21-P6"
+  },
+  {
+   "category": "labour",
+   "machine": true,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S33"
+   ],
+   "tr": {
+    "title": "Kiraz toplama sezonunda sürekli yaşanan iş gücü ve işçi bulma sıkıntısı",
+    "statement": "İspanya'nın Aragón bölgesinde kiraz hasadı sezonunda süreklilik arz eden bir iş gücü temini sorunu yaşanmakta ve meyve toplayacak tarım işçisi bulunmasında büyük zorluklar çekilmektedir.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": ""
+   },
+   "en": {
+    "title": "Continuous labor shortage during the cherry harvesting season",
+    "statement": "In the Aragón region of Spain, cherry picking faces a continuous labor availability deficit, creating significant difficulties in securing sufficient agricultural workers for the harvest.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": ""
+   },
+   "strength": "weak",
+   "id": "c21-P7"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "İspanya ve Türkiye'deki kiraz bahçelerinde mekanik/otomatik hasat makinelerinin yaygınlığına ve sahadaki performansına dair detaylı veri kaynaklarda bulunamamıştır.",
+  "en": "Detailed data regarding the prevalence and field performance of mechanical/automated harvesters in cherry orchards in Spain and Turkey was not found in the sources."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.6-flash",
+ "status": "ok"
+}

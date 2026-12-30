@@ -1,0 +1,1405 @@
+{
+ "crop": "c22",
+ "tr": "Kayısı",
+ "en": "Apricot",
+ "date": "2026-12-30",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Dünya Kayısı Başkenti Malatya'da bu yıl kayısı rekoltesi düştü",
+   "text": "",
+   "outlet": "Rudaw",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQ3B4VGVpSXNTWXE1blE5YzNwbHZXWWxmN244MHB2QTNfQjhvMElGb2E1SnVRcWNkTlNkZUZwSkJPazNoTjVVcUpmbV9xR0ZCd1JFb0pvLWdWMWdxYV81MklqYS1iV25mZUxLckh0dDRCZzJPOXRVeUFSNnVkQU1aeW1sOG5sMS1aNkZPcHRseGY3dEVCQlJTamxsUHE5Mnh3eER6clZ0dHBDR0FyQ0R0NWIwY25VOXdOa0UySFBGTmhDaVdDaE5xVVlzZTBEeXRQQ182aGxYckZWelJmdkEwcDRLZXJ2TEVmY0RPcmhFUld3TzdTNTM4QXlMSEZSSlU?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Malatya'da kayısı üreticilerine hastalık uyarısı",
+   "text": "",
+   "outlet": "Saray Medya",
+   "date": "2026-11-11",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQTFuYXA3OUZjWmpkXzhtRGdGNmNpUkhLTVVhdC1PX21UR2gyZUJqenVvdGJPUkltN09oTnVMZFdjMXh3b21TbERla3ZFU1E2RFhTWUNSMDJVSnhQaU80Z3ExUktQaUlvcnFHVEo5TVFtQmQwdDZtdDFuNDZoNERGcUY3S1dMZzlnWjQ1clJhbXVsalk?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Malatya’da eylül sonunda şaşırtan hasat: Dalından taze kayısı topluyor",
+   "text": "",
+   "outlet": "Malatya Sonsöz Haber",
+   "date": "2026-09-28",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa3RyZVAtRnZKd0lpVXVUbjJHT0VCYjNmZmhNdnFMWnl4NlFUR01jUXB3Rk8weUVvZUY5WEdRQlRhN0tEaWh2ZERwbmExY1UxS0RDUTNXOFRiLWFvbzdWekU4Y214N0FRcWlEMGxoVGVPOTFHTGNRb21tczZ5bUpCSVQ4TnJ2ZmpGVkctcXkzM1lhalJGRkwwTUxmR0xYQ1VDem9tLVdlb0JScUVVXzgzV3h30gG3AUFVX3lxTE1xblFnR1hUMnFuQ2dNZUw4aGhHNjJCMERHTjNLTE1iTmpLSzZMbkxkZ0FXSlNFVFFUaFVMaTU0dnVBam5QaDhLRkJGeHBnX0NaRzFlU0k3YmNLQmpnaGVTeGpIRW9wUFFscWNyRzhRNkhyb2pHZVRGTnlZWjVfYzAxTWhkZEZnaHdVRjBYdnF4c05hNnhnY0dwbnFuNUsycVh6cExkbmxnNjhWZUZSVXNWSEl0TVl0dw?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Elazığ’da kayısı bahçeleri sonbaharda renk cümbüşüne büründü",
+   "text": "",
+   "outlet": "Canlı Gaste",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZmdjbDhYbVFHY3VEcUViU05lRVVfQ1pHM1lZNW1jbkRLclhwZEVsU0hHdS0yd2NSZm5vYVdEX21hWFFBRnVNaW5sMGRidXhnNkM0RnJTcmt3WW1TbkRsa0lzd3lyZVZJYmU1OVdnTmdHZGJVNU1wWndkQ2FUcFp6T2VWNGpQalFRbEFtUjVwWG1kM2doSTJ4WTI5SQ?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kuraklık Korkusu Son Buluyor: Kayısı Bahçelerine Can Suyu Geliyor",
+   "text": "",
+   "outlet": "Malatya Haber, Malatya Haberi, Malatya Son Dakika Haberleri",
+   "date": "2026-11-06",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU2o2OW5PczNDOFRqeDFuU25VSnJYd1ZtMnhjRlZ1T00wSWlLVFh6RjBsVm91NHVjeU4xd0RVcHJLZGtyb2lDN3lxbmpoMGNMaGVsTXREN09SeVZaMDlwdVRSVEtrRW5kcVRTWHpJSnY4Z3FTT3ZZUHJLTmJGNDFzY3dZZmZqTVg4ZG5GNk1EX3E5NWdFa2NrSlhuaF9fYThJTTlPbGJuN3HSAaYBQVVfeXFMUG93aWNmQU5Bbkt2QUpaN2FBeFlVbHNhLUZYbzJmejRDRUhPdC13YmNSUkJYZFhub2VJRy15VXZ1YTJIUkpQZVN6dVBYcXgxLUR5V3B2d1pRdG8tSVlzdHpjNGNxa2EyUjV3ZzczaEtwa0xuZHVvUklQRlFKZml1RzEta1ZPU0RfcDBHMGNBSzVqdDJOQVZKVjNVNS1NdklLc01RYV90QQ?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Malatyalı kayısı üreticisi maliyet ve düşük fiyat kıskacında: “Kayısının sahibi yok”",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-08-06",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTW9Pb0dVSEVoMzRKQVhaVFBPdmZSRUpfX2txcDVfeVJ0em1FUlpMcmJlTnVWU3FGdVpBVzZ0cXk5M0diQ05iZWpncFN3QkpCUWNSaFVqWm05bmFSS2N4aV9JbERsQVoxRUotMFZ3REdlQi1aMTA5RUFHQmJVNG1pTDFRZnkxTDJrSV9XOHdvWWRTQ09zeHloYnZ4WTUxQWFsZnc0ZjVoZEF5eVNOZGVFczRTNHJqYjAtUklLUG1jWEVvcGxFZkE?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kayseri'de hasat zamanı başladı! Bahçesi Malatya'yı aratmadı",
+   "text": "",
+   "outlet": "Kayseri Olay Haber",
+   "date": "2026-08-15",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNFZBMm1SOFVieGxvNVR5VVR2d3VXZnZ2TjB6Ql8wbUlmMmc2VzdNbHVpZ0tpZHdQU2sxRU1iam5wdUprMVpLbkRkLU5EODcxUTA1RjVESUVxcEV4bUh4T2lRcF8wSzRWNFMxWkU2d3F4eXYzM2IwZUo5TzNPTC0yU3RrNnh1dTJCdkQ0OXp4Nkl1T0stazBVaG9TRQ?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kayısı üreticisine kritik uyarı: Bir ihmal yüzde 60 verim kaybettiriyor!",
+   "text": "",
+   "outlet": "Malatya Kalite Haber",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZFgydVFPb0R0Yk1nYzlKeXYzUjRWMF9LRElQRENfeC1kVzVLNGp0YkNBd29jOWcyVUozWjRLRUhyYkl5bDJhOXJUcnpxbkp0UDdBN3ltY0RGSFVhMlZGanhSdmJGaHJreTkyY3VVeUg2SUNaaFNxV3ZiOUhiT05aVnFPNTJudWl5VnRTclNCWTZ3cGxMR245VGtrYXRSRnV1cVJZcFc0cnpZeTdKNFYwZ0c2alZSNzRFMVV0cW1lTdIBxAFBVV95cUxNWXEyS2p6bm1ZQk9IUFBJQl9QTWlsdlpoOFdIcGJocmFrc1EwMWliUi1OVGhMTHBIZzRLMURhS0NHbzczWFl1M3JSdDNENHh3QmpQUXYtb1g5azdyQm15Nm1heVZQUGs3a3JaeUczUTY4dEpHTlZDREZUV2J6UjVZRzZUcW1Db3hZUFBrT2pkVXhDNzFhYm9LZnJUMUtKLTRVb3ZtdUdvQzdSN1FIVW84Znc3OVdpVENYUGxJY0l3YVp1c2JC?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kayısı İhracatına Hasat Ve Kükürt Engeli",
+   "text": "",
+   "outlet": "Malatya Flaş Haber",
+   "date": "2026-09-15",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGR05oZGo4akN1UnBOT2Q3M2RjY2FoUmZGSFlxbVhuLU9nb1p2dEtrS2pLeFQtSEpjdDNCRk9CWnkzMWdkT2ZUUUlUR0ZnQVhZanNfSXF6c09pOUc5cUVaaVpNU3EtVXREZ0FzUDVtMmVsQzJ4RkJRRi1B?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yeşilyurt Ziraat Odası Başkanı Solmaz: “Kayısı ihracatındaki düşüş Malatya ekonomisine zarar veriyor”",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-08-18",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM0R2b2YxUlV4YVp2eTJ2TTNqa3E5dVZ6S25UTDdtRE14TnpiYnVFYldmV1pLMGU0aW1aaXZvZ0JuN3VPR3N5ZTJOVzgtc3NPVC1ndHI1V0JVQm1SazhTT3dVNzhZb0JVZG5QaTIwU0tKRGVwUWhHYm5KbWZkS2huaE93QUhOdV9lUklyem5Vc0wxbmo5SVk5Z2R3c1lQRzNqVThKRWdpQjJJVFR3dzk5b0xLTjdpYXQ0YkRFeFM0bHNpaktNakhPQXpIaTNLdHE1?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "MHP Malatya Milletvekili Fendoğlu’ndan kayısı fiyatları için umut veren açıklama!",
+   "text": "",
+   "outlet": "Bu Sabah Malatya",
+   "date": "2026-11-07",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWWRpenVlNE9zWW4yOHN1OEhCT2xJWEpQbHpoU1gtUXQxZWpuU1VkeENmTFoxeEdYS1lzS1JLNHJQS2wyU0N6MUowTklLNFQ1cU5JdVJUNmxUZjd2ZHFLSlpGVFlpdWY0SnV4R2N4cklCdlVnbHlMY0tydlR2cTRfTWdHTG1hSEJBWEZ4cElSNWdPS1VHM1BzekZPUVZ5OFBoNnJCaEFpWGI4Q1JldkRV?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Malatya Haberleri - Malatya'da hasat edilen kayısı ağacı yeniden çiçek açtı - Yerel Haberler",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-09-15",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNzFyZktUN1dVYU5ZTDZkQTlnbnZlUXlZRGVGNXd5Wm5odUE1RG1yVFRoLTNXNWJYVmN3N1o0NWh5SkFiN2ZCNkVRdW1BNFJ1QkNhMW81cDZmOF9ZS3ZleWRWN3JLWHc0V1NEOGV1ZUl4YTZnaGU1NFlrRzF2QzZKd0R6SHplcFFkU3dtemVjWWo5M3hweUN3Nll4X0ZkUzVzeDIyd1lrRDhKdw?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Malatya'da hasat sonrası dalda kayısı bulundu",
+   "text": "",
+   "outlet": "Saray Medya",
+   "date": "2026-09-28",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR19SWkFZdFBWc2NNV2hSRFhJLWI1VDExeFdlYWxsN2xrSWM3bElCbV9RbldUQ2F1clRFZW9UZ0Mtb1JSamFBTmpJMnF3LVktMWtRT3I3RE9FaTZ6cktXb3lhOGZtbnRYdlFsU3pRallIZkNWdXN6R3hNSjRuNHUzSEoybnlfQk1IZXQ1V1d3TQ?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Malatya kayısısı 188 gün dalda kaldı, kasımda hasat edildi",
+   "text": "",
+   "outlet": "Malatya Sonsöz Haber",
+   "date": "2026-11-04",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMm9sa2pRTzBxdkhMNWhiTmhRWHFITDhLLWM1cmJWaG1SRTJTNk9JY1VuWHN0MEhFTHdJVWNtMFhxM2Vfb0tQT1Y2dXRnQkJUbkpSdGVadzNZUW13WGlrQ0dxeFRxZ0tFaHNCbmVsMXRCeGxPNDRlcU5PaVU5NWx5M01nSEVoWW1YSTlTVzkxV1Zad29ubm1aZmRSWVMyTmVLRUJZ0gGoAUFVX3lxTE5wUEJaQzlhZzFzcGQ0eUNIbkdzbjZLSTJvN3Nva2s2MTZJZXhZc1hsdDJPUVE0cHdjY05PVm45bnNyaE51YVYwb21SVklKYWdzeXBBdVBlTmVQS1d0X2pFUWp5Rm5SVDZGeWJQZnpEMVFTWkNJTTZITi1mUGtUNFd6ZHh6enF5cFE1QTl5bTctbDV6QjBTd3ZNVWJLQmE0M001eE1wX3dITA?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Malatya’da kayısı üreticilerine sonbahar uyarısı! Bu hastalıklara dikkat",
+   "text": "",
+   "outlet": "Bu Sabah Malatya",
+   "date": "2026-11-11",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ3hZa2xvTk5Qd2xpR1NoNzFvanh0bHdndjY5UUNRMmRycmh0bWptOGt2NWczZVdIVkpNeDJLZ2g0R3hXXzBFd2hEYWtPMVgzY0dYNDR3Y0NndnZLSk5JMVpFcVFQQXhZZG9uYmxXVkdFLWVwdU5IbEJCRUMwTkstQnVSbjlKTF9lZHFvRkM2Y1Z4X0xZVGVESGRFdndJZEx3aDVj?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Dünyanın son kayısı hasadı o ilçede yapıldı",
+   "text": "",
+   "outlet": "Malatya Sonsöz Haber",
+   "date": "2026-10-30",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZVVNbU9KS1lsRGxldmdKcUVCYXBRWVJHaEN2RmVyQWZXT016VzV2bFQtQjVqeUlEZk1yNldlTldiZ1NkWjNKR0RaYmFlT2pWbzlXQ3p5R1RwQWY3OFJzSmk0LVAyYjE4eDJrNTVXR2NWbEh2Vzk5cFZWTXdUbG1VcnpxQ0tjOURfTzhCVTJkenLSAZYBQVVfeXFMTzhCTTVDOVZubWUyZ01hVm9MVGtMdWs1eENQWU9kUW91TGdETFc4Y29xTzA1aWNUU2NMRVRob2ViUW1zZkRHYVNDbnZXWFZZTi11ZC1SVF9zdzFWZ1Zwd0QxOHBtWGFiN1JWUElmZk9RUVJKWUFPMWNfdGFnRzVzV0NJaHFGUWV3dW85ZTdkeVR1amdidGdB?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hekimhan sel destekleri ne zaman yatacak? Kayısı üreticilerine ödeme yapılacak mı?",
+   "text": "",
+   "outlet": "Bu Sabah Malatya",
+   "date": "2026-11-20",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlhBSUxXY3RrOUFTTXVKSmJnbUg2c1NVdkp4ZDd5RVZVMTI4V1BSckdYUDBKZWFHY015T0xVREo1RVlHbzZYOHlQWTZMMkFvZHFrMzBxcC1NZUV2T1lhRTVsSnNyM2dOZXk5X2FtVi1LSFg1eFBrM0dma0g2blJnYlR4M1V5Vmp4c1dieHVkWjBiTGdjeTZ2dXRtYk5oZzZBQTRhMG1tWXM3eXNrSjBmNw?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Malatya’da kayısı üretiminde yeni dönem! Patik makinesi görücüye çıktı!",
+   "text": "",
+   "outlet": "Malatya Sonsöz Haber",
+   "date": "2026-10-02",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVC1LNVNNWXlhZXJFb25Hc2EwYmVDWmRTdXBHQVR2SHFmazE3MW1YS1d6cjl2T25ES09GWVlIRzFCaWNOSGpPd2FQODdSSm42ODRXbFVHWjcwNWJtcEx4dFp2WjRaSTVtS1N4VXpnWGZubkg3WVU2Y2ZzR2ZtbnExdGh5QUpkTkFBYTkwb0hJMDM3a3VScGx2UnhWVXIwTE5BVUM4OEI1R2ZJM2p2b3hLZGVB0gG3AUFVX3lxTE42ZG1VazlrWkZ4UWVGRFh4RlZLeGMzcHZkOHBWZEdPYkFFQ1RYZXlJc1poWkdGNVl6SWJFZXZ3SV95Vm5MUUNuXy1HYy1TbXZ4TEtsemJhVDZNamgwS095RUhfX2F4d2NHYzVuRVQwdGVnRUNmNTB4TkZkenE3TG5jaE8zSWNVeUlOZzhqMU1HVG5NdU1SRTRiMjNROEgwZm5kajVYWENzZlFKVzAxMHV4Q0lpWUdKSQ?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kayısı ağacının ömrünü 45 yıla çıkarmanın sırrı! ZMO'dan hayati sonbahar bakımı uyarıları",
+   "text": "",
+   "outlet": "Bu Sabah Malatya",
+   "date": "2026-10-02",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSFRTZWJBRUU3UkJiU0JWdlhJRnhIc0g3NmRlUTZxNHgtY2ptbGFWSUtRakQ4RVZ6eEF4WEd3OF9kcU1QQU9jUnpSTkpORlp2aXR4N0t2dTgyejJERmJpcmN2RTYzUXctcmFBMjFUMWlyZWJjZHZvWlIxSW4zcXlCQjZheEtZVEhqMzNLOTZ0blNMajVmQUZfMjVUeXlYajBJcGJ5dE9tdzFoZzZ4SkpWb1pjVjZMNklVQnc?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kaymakam Sungur’dan kayısı üreticilerine hasat ziyareti",
+   "text": "",
+   "outlet": "Bu Sabah Malatya",
+   "date": "2026-08-04",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUGhsQ0R2VlQwRmFpNFJPUkVTRVVRNFRDWHpwZ0h4WFVDN3p3OW5rdGVsSHhvSXhaRkl1cHNJbHVjUnZ1elpjWnZqblQ3cUdkWGtTM2tDTXpBQlc1bEktRlgyWTdYamRKbVZJeFRwRE5jeG9oQTdUQVV4TmotX2hKWUVwVDZUZ0Z4cWExRTh3?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kayısı bahçelerinde sonbahar mücadelesi başladı",
+   "text": "",
+   "outlet": "Malatya Kalite Haber",
+   "date": "2026-11-11",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOGY3N3JkTU53NDJ5djJKSmQ5RWtVU21jZUtZcUVDV3pUNkxBZ3Q5SEZQU0xaSEQxRjFoaGxybWNHRmJGSnpkQ1ItRWFaWEo2THRrOWRNTFhrTDhGUFlVdFpoMm1mMWhpV0VPbkFWdm1hY0pzd2VIU21RaWU5UjhUMUhLTVVYSHY2VVNTNzBPZml6MWN1d1JIM2kxS05qcDhW0gGmAUFVX3lxTE5YaS0xTG9GZlo3LUk5czI0VDhtWEdCSndzQjhFOWFFNTd0aWhXX2JBTy1lS2NVeTFPM2h2Z2sxclRzVkxvTDVPMURqd1ZRbXE5NXhGQUJWSTBkLXhFU0Jndl9qUU1NRnVrRjVPY3JfbGRuTkh5N3otb0RVLTRqSXRmV1BCSWVyZS1aaXRqeUJ5MFU4NTNqMW5BYVZ5X2ZiZ1RFekx4ZGc?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Iğdır’da Kayısı Çiçeği Balı Hasadı Yapıldı: “Türkiye’nin En Nadide Ballarından Biri Olacak”",
+   "text": "",
+   "outlet": "Yeşil Iğdır Gazetesi",
+   "date": "2026-09-30",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVDA3MWtPMzRtWE1wQkhqS3lLUXVPNTUtbnQ2a3h1MWJqLUNTTlhZdWRVMzJTdjg0US1zRmFfZEJ1a2pOcXZ1QUJIYWtxVTd0TVFMYm90V0pLZUtqMmk2OUk3aEdteDBmMjhOeFQ2ampYZFdQbDdlMmM1bV9hcVpSRF9QZkIzZTdJaFVCMEVIYkhvTTdyNHRENXFMaHlyN2o0SmNYblFuOXBxLWNla2EtR0dBdw?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "17 Yaşındaki Öğrenciden Kayısı Başarısı",
+   "text": "",
+   "outlet": "Akdeniz Gazetesi",
+   "date": "2026-08-17",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zWm12UmwwcXd6eGRVRGdISHFRQ1RaT05CUEo2Sl9VT1FFUW51S2QycjlvZjI1TFVPSzM0bGd1bmtXS0QtQWxIOEtOeVJKakhPTk9lMDJmWjlLRHFFV21oeTdJaUpfLUJWOExSS3BReVB3TmpiMFoyRmFHbw?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "1.800 Rakımda Kayısı Bereketi! Kurşunlu’da Hasat Yeni Başladı",
+   "text": "",
+   "outlet": "Malatya Haber, Malatya Haberi, Malatya Son Dakika Haberleri",
+   "date": "2026-08-11",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUlQ5WmVaVGU0cmlscS13NG1JS1Y3bVFCazFoS2laQktPYU1KVVdDS2dObFNRZ2VEUlZ5MURVaUFILU1HZXVRLVBoeVY0MWZoV0ZXVDg5eU9leVhQUnhHWWNkZ29kVzZJMi1kYldPSV9hQ0c4Wm1EWDhvbVJHSWVrazVkOUtweUtfakRsN0tGM2hhSmlDYVN6TEJQdVVHa2Vy0gGeAUFVX3lxTE41eHBlUDFJMkRpTDA1WDdWT0RGUnV4X0J6ek8yTE5SazQyQnY4MzlwOEZPd29kTFhPYVk4ZjZtQjFNcUZ3Mkl2dEh2TFlOYmZaOGFGZGNic0hXb29oTWlVR1NNMDMtQW5IWWhUVEF6Q2Jsa1Z3eWVDTTVSQXdDaG4xZWc4bXNtREkyQmxsREhia21tcUxiMTd1VmN0QkNn?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Eylül sonu dalda kayısı Malatya’da şaşkınlık yarattı!",
+   "text": "",
+   "outlet": "Malatya Kalite Haber",
+   "date": "2026-09-28",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaDQ0cThfWG5yU1M1RlNJU2FGSzFsdFlJWTIwM0lwU0pRVm5qbDB2d3dIZEVtdmhmZl82OXhoN0o3TVBsbDdZM0g4Rld0bW5UcWEyRDBJZmtqRWp0RlNobjA1d2tCY0RSOEkxcmQyVl9jUWtLWGFWdUlaRm5wbGRhcC1vS2RLVzZPaHlqemtlSzQxRWl5ZW8zdUZRZ0RoYlZCQWlFTmJB0gGrAUFVX3lxTE1mb0hfOHNtRXhqYkp5c2dlNTNpb2FaYzRkX1ZrX1ZWeU5nZlROcGF6RDEyRHk3NExpeXFvVHFkVWNZOEhZSFlYRFJhcEpnSE9aT0plYVVBODJJSHE3dnJHdlBCYWVnX202dnRncGZza05Cc05NR0swdjBmZmk1UXl1eG5jXzh0T3VUaEpuTmpnbU45UFZkMnlYSTVvaTBPOW1neXdOVXpCelNYaw?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Malatya'da şaşırtan hasat! Eylülde dalından kayısı topladılar",
+   "text": "",
+   "outlet": "Malatya Kalite Haber",
+   "date": "2026-09-20",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdk5PMVdyTTVUVU1fUnVfNnFyS2ZhZC1RbFBsTnc5LXJzOGJDeGg5b1prb1Q3U3FrN1A5ZEFrYVl4TE9vTmRtd1ZJUlVXeFNVd3FCSFZMZjBIeXdFMWtUMlk5X3ROampCQ2tZd2ZEQnFRdkRQemZ4SGI4SEowWUlWWHRFZ25lcjk2dXM2cGpqVzVJblhyRW1ic3hCbDFua216ZTdjbDF3ZVVFaHo1ZF9QZdIBtgFBVV95cUxPUWIya3k0blFvaWw3TnpEOEs2cDBqTkhTamM0ZWFOSnZiZThKc0wwMUo1akFQaUVDOGgwQWo3dHBpZEdmeExPZmdMWnYtbWRqQ0t3TVJ4YnQ4cFY3c3k0QW1ZSlhhM0JOVlc3VUtwLTltelFzMGRSdjNjUlpRcUJGVXJoSk82akxCSHI3a19Pdkp5RGllLVNsOEFTcXFBQWo5dDRiQ0MweFdUb05SbkYyYlJCOFhKZw?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Malatya'nın Kuluncak İlçesinde Eylül Ayının Son Günlerinde Dalından Taze Kayısı Toplanıyor",
+   "text": "",
+   "outlet": "Malatya Haber, Malatya Haberi, Malatya Son Dakika Haberleri",
+   "date": "2026-09-28",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWGo5MVlpcmNiZFdsZEkxN2poX2FVd1ZoOXhOQ0hnc0c0Q0NpOTlxYjVaVDdRTUVQQXY2eEtwYklnanBfRDJfU1hYZUd3SGQyZGhrNkFpMTlfRjBENFV6SnVtUHI3T0xjQWVmNGZZYTlhajh5UzE1Z3hmQXV0NUE5bWJPeDA1cFZCd2lTYVZwYlQ3TUJyWmJxT0s1LTJ4V3hNRlJWcURGWG5CdjRTNU80Q1BQRTRlSUxwOGpSYkpaVjZMMXF1VkFVRGZR0gHHAUFVX3lxTE5MU0NvaHZYMk1RTlNfWjA3QS0yUUtMUUpvN0FORFR5d0pCMHpBWGZ1VlNGclhveG9WSWNDRXZmS1lmejU3eXhoTWRrSE93anlNQjkxYWlCVDNzQkQzcFMxdThWdDZtMU9hdGltQ3BNN0YtaEx1ZDB4dFlLVE0xR1ZkYm9DVmRTNFBmX3FxQV85RDVLRjZldHhlalRRSlJMcU9YemVoRUNiMEExdFZzaFVKMFdqdlAtYndkcE1LT2lpdmVRS2NKWDQ?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Olmaz denilen oldu ve Türkiye'nin dünyaca ünlü 2 lezzeti aynı anda aynı ağaçta yetişti",
+   "text": "",
+   "outlet": "Haber3",
+   "date": "2026-08-09",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR2R1Z0N1ZmtkWDZWbDNqU01jaHFqQ2dWdGRySWlIRHR6M2VOZ2NhbXdkTXBlaTRodDZoZjkwbXUwTlQ1bVpMbmViMmN0dldheGZ5aXljTENLWjlSTHA2ZVlqZnZ6WGE4VHBQbThhcV9Zc3RxTDUxNGliRWtJTkNKUm9sNEJDUkV6MTlsYWlZT3c1YUZ3dTZZbWRoQTE1SUNsa3I5VmZjc3dGcXNOaHQyTEVIZ05QSFZERHBSeFVQbGJTRl9BMHliME4zcHNkWTg5eDBFdEhLeUc?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kocaözü'nde Selin Bilançosu Belli Oluyor: 390 Ton Kayısı Zarar Gördü",
+   "text": "",
+   "outlet": "Malatya Detay",
+   "date": "2026-08-19",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZnVlcW9VWWF3NGllX3piYk5RNU9pSUJkaGwxaW5xZW5VZjNaZ2hLSkVuX0Zic2E0NkZKYmFvOEh4NXNzUnV5U2kxaVF4LU4zb2Q4eU82NnIxWlBVXzh3VXNpQnlXanVEWm0wb3hzZk5ONUxxeUU5THh4Z0xlNUIwQk5pUldRWTFzS1RuS3BFdzFGeDJwcnJzZE5OZlhtaTdkeG5FNjB30gGrAUFVX3lxTE5XNmRhcnk0eWI5dG5xVHJTMGRVWnlQME1uaG1JQlFvRUZmT0d3STZ3bDBEVmZ4ajBZd0xFZ2Z0WHU4Y2MxTHZZZENuSTZabERHODVNbHdFNTlINWNjbUpOMWV4OXFNSXVOR0xxWnpPelpMRlpRQVp2VExoZGVqZ1JzNG9ha2RKUTc4bUxwa1Z6enJtbDB6ZGVzaEtZc014eGwxTFY4OTdScEpFOA?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los productores franceses y españoles de melocotón y albaricoque buscan vías de colaboración",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOckpxTkZpNzQ0U2tVbjM2TWxWcnh6RUVOWGZVNGMwWk50U3JIUFc3RG5lLVd0U3lEWWlkZzF1LTBnNXppQnd5WWRtVHpJVFpmeUR4R01MOUJYR0pvRXp6S0t6YUVJNzM1R1h2N1R1RkMzVU1TVzIzUERZOWZzYkJSWDFjY1RtQ3ZGV1hJbGl5czBMOWRoSnZKRFNKRjlIU093Z21Sajl4NFY4eGY0WlJxa0ZQNUFZX2Z0Tm91enpDRWZTUmxhTEFzdDZXTEkyMFlKd3lpeGEtM2E?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "🍒 Cereza y albaricoque marcan el inicio de la campaña de la fruta en Aragón, que este año arranca antes por la meteorología. En total, prevén recoger 638.000 toneladas, una quinta parte de las que se recogerán en todo el país. 🌧️ En el caso de la cereza,",
+   "text": "",
+   "outlet": "Instagram",
+   "date": "2026-05-26",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1peHc3QWM2dHRCakJRaVBXam9xLVlrREFSdTZSTm1XT1hCZXE0Z0pfaXlrdWUwV3dnYzRKRXh2MUx2Q1o0WDdXQ1FXbGRSZ0ZfNGliVTNR?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Precio del albaricoque Turquía, 2 dic 2026: EUR 6.4/kg FOB",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-12-02",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSlFUdnc0OFdXVjBBZ3RaRDZrU1NzYzhzWExtbTh2UUk4NERnQU1KcW9XWTNaZ3Fid2dOVUdhRXd2UTEyVkNvZjV4Zzk2QnQxSWRjSWdMWFJZU3pwQmlQbDIyVkRZNU9GeEFNYzNRT2hkRkpBeDh5UWhBMHV3Ym9QTXpEcUx6dFFCTmpvTkI4b1YxOVVnV1JQcHZXM2daNEgyQXZybmZFbXBKcUNsbGtxb2FkTlhmaXdnc3ZNejlOd1AzN2NZ?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La fruta de verano valenciana espera hacer su agosto",
+   "text": "",
+   "outlet": "Levante-EMV",
+   "date": "2026-04-19",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdmlSeVVhZnFxMXZ3azdGcnNBallIMkZHZDRmRlNTdEZTRU1Gb3RFNWF4V0dLNjhpdk5GSTFvV0Z6QVJLcW9ZUVZyRXV5a1ZKYzZRT2RjTlVEMzY4SE1jeXAtRmF0ZFE3M3NqUFU1eVRnQlRlRzVmUUY0d1lSNW1GREpnZ1VPUndCSVhvTGlzQzUzRmFRc1I3SjlXeVk5bmNzckHSAacBQVVfeXFMTjJ2SThmNjFJZTZQZGVsYkp2ZVhEUHdyZVk5Y2ZHenpxMmFubFdycng4eUtSNWVmRDhXaDg1X2Z4VzF3VTg4dnFmU2ZOaVJBZ1BwM0JzS19aWUlxOURmRHZoM2dGc1VQa2lvZXRuRVJUd09mT2FWbFhQazFHVjcwbkZFODhlX1I0Z1Z1RkVzWGJVaXNJVnBYNUMyMk1aYUUwTkJDczVXQlU?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Tunte se tiñe de naranja: el frío y las lluvias del invierno relanzan la cosecha del albaricoque",
+   "text": "",
+   "outlet": "La Provincia",
+   "date": "2026-05-08",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ2lBUXlCTm5NbmltTVBBYThrNWxCUktMdmNUTEJxZEtIYzkzaTJiOUdkTVpJNGMzQXl1SGRpVnN1dENNdE9sQkswYWsyUWNIRlBIYlJaN3NaQTM5U1lJWW5WT0dDRm5pN2N4eUVNTmxTelNDOV81cERYRnVkNGFtUnFDX2laMDBWQjJIMGhVaVFObTlMaHRRTVhxR3JWZ9IBowFBVV95cUxPTzRfTWNkTlBMNnljd1MyWTU1UlcxeGtyaTZyR3I3elFWSDgzRGd5UENhWFlXUEFJRC1XWjNuWi1iOWd5WklBQlNQYmZmbEhEWU4xSWt6X0ZwYWh4di1oSi16bjliWGN6N1VrbFRqV1JIX0hrRUtxal9HSVBnNHJINVRfWUpfTGg2dlFRQlFJNXdYU2JGeldkTXhGR3JSUk52bHo4?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La fruta de verano se dispara en Valencia: más producción y mejores precios, pero con una amenaza clave",
+   "text": "",
+   "outlet": "Noticias Ciudadanas",
+   "date": "2026-04-21",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTjVTbUhtaFo1cG1Jb2lHX1ZIdmxvcFBETC1QMy13UWJWNjNTNU9sX1EtSllPTk1Tc3N0amlWQmprTjV4V1lTRk9NX1pXUS1FM1ZYQlNxVVk2SzVUZ3pPYlZNS0V6dmtyUFdIT3VFT3ZzdGdkVF9jazd1TE9fMGJwbnNPVWNKekZlMG5tMXpKZF9aRFZuQlpoeVFCR2YxT1QzYUV6VUhRUEo3V2xacy1JVHdFRWE4NG9PSi1rR2lqRXFqTXhMcFpEQmU1Wko5Zw?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Las heladas tardías arruinan una cosecha récord de almendra",
+   "text": "",
+   "outlet": "La Tribuna de Albacete",
+   "date": "2026-04-02",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeXZGZ21jVkhDTUc3aTRyZjNrc280Mmk0ODFhRXEzQ2h5eG1ycmVTU0NQOFR4U2twN3AwNnMwSEFFelc5LXNJZnRoOGRKLWxyZzlBRGFqVm5fcDlUTnhoaXdQVWlSeVFVTFVuMzZUZjA1OGdidzVoRl94ZEJZemFCbDIzNzFUTEdOYnRfMW5jakhNdWVWU0otLTB3b1RSZHhYbFktbGJmT2d5MEZ1TEdaSkJkQ3B1TEFTQi1zMmg5Y0dIZno0T09ycmpEWVNya0VuWXMzaWF0ZS1ET3ZWRHpr?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Sergio Nerín, fruticultor de La Almunia: \"No he notado cambios con la regularización. Siempre contrato a la misma cuadrilla\"",
+   "text": "",
+   "outlet": "Heraldo de Aragón",
+   "date": "2026-05-04",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTW02ZS0zYzNLRndqVlRKRDRkLUMyZmczbWdXZ0xDVE1vdXJDRDNzM0ktQ3F2ZmJBM0RrYjlGUU9PZHV3Nk83Wm9sYU9EVTdXeTkzTVp3Q3BGdUt0ZHJUVTFFQ2NoUXhVZm9iM2RiZ09icW5ScnV3MGEzaTI4bE9MWnYwYkxqMFZQT2VJREtDU3JzdVVJdXp4bElTSWZUQmM2LVQxbUowR3NjMlFidzZSek9BZWtMZVhuZ0FBQmhjbjVWb2lJYTgtWk1fSEljUlZTUWMxNll5YzFLQ3VwY0xUeVN2R0p3YTZZRTFtXzNOYkF1bHJDNEpHRUc4YTQ0d2s?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Mercado de albaricoque dividido entre temores meteorológicos y precios de exportación estables",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-06-24",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdzgyZzVZMWVjekJUVDdydXUzeHFvSnJKMFNKOWctcGhMV3hwNDZEWXRVN1BDUzBVLUt1SVV4RlV5WWJxNmtMcHdhMnVLSHNFOHljZHUyalRnajU0OGRnbTBZZENrNWRDMkI0NUlUNGNwVUZta0g4Tk9QeUhHY1duUjdUbHBhU1h1bnFFVV9ERjNwaFpDRGY0LUZYSWRYYnA5d3B2bmNxVlRLRjdqWVctVGJLb2FxSVlTTW56bXdkX2NfV2xxeHRpSDNqLWFuSklpeTJ3cE5LRQ?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Comienzan la cosecha del albaricoque en Lleida",
+   "text": "",
+   "outlet": "La Vanguardia",
+   "date": "2024-05-09",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTWZUWTVwLWV5d3NXOWhsMEJCYUF6SHJBRm0zS2JpNjd3QTlqdnotcE9vakd1RUVWV0VxMmMwYXM3RENqeGNDU0J6TDZhRWdwaldHQTJCa3M1TndzaFJZRkRTdGUxbnphamRET29EXzVlX01KYjZGMTdSV0FoY0c0Q2hnRWxHVDVmaEdmUWRRQ25qTF90MjlsNy1SdFBrTTVUMUHSAacBQVVfeXFMTlJXY1lqd2tTdGFsV2owU0tMUHlHTnFvdlBTQWRtc0pVRUNzdUQwWGlEeGJ6aHFhODV0M0VIVl9iM2tiUURUbEg3VnZwMEJoUmU0UG5Vb1Z5aFl5N0VsS0hKUzdrUVc4X2hCT1A3eFlicEs0QzJ1V2czbVV6LWlmWWJVemN4OWhGRFZ4SWw5Tlo3NXk2SUxSY0g4Ym9MWVVDaWl4UXVyMGc?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El albaricoque repunta y llega a los 25.000 kilos",
+   "text": "",
+   "outlet": "Canarias7",
+   "date": "2026-06-29",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV2QyamJsNnJ0akZyZU1CcXBmZkRIU1FwQnBPUWw1WUtTS2xhZnN1TUdsLTJSbjI3RUNaSWtqYlVBS1ZicFJZM2lCeG9mR0dUekNIZFRfa1ZRZjRGdDFHa2I5OXRYX3ZzeE5fQ3hFZGJGQVVSZDlWaURLRGVaSlY3d2F6TVk2Qk5mVTl3MDdEVWtFZzVvZFBGVkwzYXZURTh0bjdQRDNBYTNwaGvSAbABQVVfeXFMTUVvQnpteENIR3BGbXNyc3hvbHVERVNTN2hGMk40VS1la0N1MThlY1RobTRWQTBIUkhiRUNWTDl5MFNZbzYyVVQ3NjVXTWNhRUVCNGF4ZFhTYjQtLW1LdnNPZVJJVUN0cjR0MVFWNTZ6NjEtSHJGM3VQX2U5SzNxYkxmUThkY3VzanBUV2FrVHFvN3JfalcwOVNhZXF1bWtSOUZwMTNSZVRtNy1pX0hGc0U?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Balance de la campaña de fruta de hueso 2024",
+   "text": "",
+   "outlet": "Plataforma Tierra",
+   "date": "2024-10-25",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNnpKelJ4NUZvYUROR2tOODNDRDRYN3g1Y3hjZG40WTBQcVJudzNsckhPQzIyZTQ1RGZUN0locnA1ZkRiOEM1RlhKRGZYWldkRzBqZUV4NEl1QWZiZ014SFptLTNiNjhDRUhkLUNWdkZwRGVGUTFjS0pBSFlaVURjd2RQbnE0bGlNZDNpQzlpbG0?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El manjar de Albacete que esta temporada no se podrá disfrutar",
+   "text": "",
+   "outlet": "El Debate",
+   "date": "2025-06-06",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQUNrYW5VQUlTclB3SHFfdXBKWWRjYzJPX1VqaXNzbDhuUGU2YlVLdFdxbUsyR1RtMWFieDR0T2g3NFdwWFJPZ1lKamdJVTNJT2tVQmlzVFlUMjNsNS1FRUVzZnlHeTVYanJHbmJxWkZDZVRFZFp4Zl9Gd1g1QmZIUDNWZjZtSXQ0YVgyek9MNmJqc1ZiSGIxaXB0Ukx5Um1TVTAyUGt1QnJWRUdsblZGYWgzc2otVUVPcDBQbmRR0gHDAUFVX3lxTE9KVkF3V1B2Z3VsQnhtS0d0bFB0SFc2TUNhYnVoM2UtWnlXUXRQRmpJY0FGVmtuZlVZTDA2dE4yRWRIaUpHOGJtMUJjcGY0aloteU9DUU00YXhrYXhqQXpxcm9hTkd3djgzcm5ZWVQtR1RJc1dfbk9TU3o2ZFExYk9DWlExYm9VMlBZbnJUYjRIM3kxbGk5eGhuTXZNR0I4R01pRUh0a0YwU18tLXVjWTdjVHhjZE1GMWoza3p2Ulc0SjBLVQ?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Buena temporada para el albaricoque de Porreres pese a la sequía",
+   "text": "",
+   "outlet": "Ultima Hora",
+   "date": "2024-05-21",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLVptMm5sNHVjdjdYbUlZNGdFckt6bkRfTThMa0RTSndLSmpjWEVaWmZQdk8wWEtxZHlSNmFxUzk1MlFNWGNxZHhCcVVCTklTdmVMdTM1TFhUUG45TzFiemJUc2ZKWGxSRTFnbFpFSzdaYlB2RWJkU2pROUxhTDY2V3RjVGJTdkFhUDdtZk9ZVTl4QVBWUXREUHJ1Z2x5ejR0RnFLbEFmLVhsZHcwQzZBSWF6U0V5OFdGOVNza1llNUlJaENQQjZ5R0pnMWQ4c0Voa0HSAdIBQVVfeXFMUHNxNmh0OEtoME9RSjZjQ1NJYnJWUDVrNmp4d1hhQmVRZl9lbmV2VElDS1JCeklSaldQQlFHSmczSkJRSVhscXZyeEVNSFlxcVpYM25yNjUySVJqZTNjX05MSTFxUW5vSTFnNTJ4WU5xXzFIM1Q0cjRCZU5WMlFQcFpPZm5PN3RyYzk3bmNua0Rmb09TZURDVTFBTzJwNWFDaklJU3djWnRFZ1d4blY4SFprazhibFZHUmE2N0xzbWF2WkoxY3hZSkd3R2VFODN5ZjZn?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Perspectivas del mercado de albaricoque turco – expectativas de nueva cosecha y tendencias de precios",
+   "text": "",
+   "outlet": "CMB News",
+   "date": "2026-07-01",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSmFfRy1PYUd1NFdDWnNsQUtSRjdTZURJV2lqcEdUeTEwdVdoUUdWaU4yc0NNMFhZQjRVMmJrYUVoX1ZiMXJwVWJ3Z21rS1k3Nm53dlhVdGZEOW9QUTVWQTZRakhSbm8wRHdwOGFELWVZVnZzdVBEZV83d2QxLXRZdnQ2Q3lwT3lob3FpcUtheUN1RlBESFN4YW05TUtWNmh2RzVLc1dJcDNBRTBVd1NyYlNDSjFKMXJnSEJ4NWdwQndaNkYwSVE?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "🍑 Cerca de 13.000 toneladas de albaricoques se recogen cada año en Aragón, y ya ha comenzado su cosecha en algunas zonas. 📍 En La Almunia, Calatayud, las riberas del Jalón o el Bajo Cinca tienen más de 1.500 hectáreas de esta fruta de la que se cul",
+   "text": "",
+   "outlet": "Instagram",
+   "date": "2026-05-21",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80LThMTFJGUnp5T3g5OXl2RDAyYnRPdXFhQVVlUE9POS1GQW1UaUVwRkxMQklEYndtN05SRTFGbEYyVXBCczJqdVVqclh5bVIwQm1VbWJR?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "KAYISI ÜRETİMİ VE PAZARLAMA SORUNLARI; MALATYA İLİ ÖRNEĞİ",
+   "text": "Türkiye kayısı üretiminde dünyada lider konumdadır. Türkiye’nin önemli bir ihraç ürünü olan kayısı en çok Malatya ilinde üretilmektedir. Bu araştırmanın temel amacı kayısı üretimi ve pazarlanması konusunda üreticilerin tutum, beklenti ve sorunlarının belirlenmesidir. Bu amaca yönelik olarak 2016 yılında Malatya ilinden 119 üretici ile yüz yüze anket yapılmıştır. Üreticilerin kayısı üretimi ve pazarlaması konusundaki tutum, beklenti ve problemleri 5’li likert ölçeği kullanılarak incelenmiştir. Elde edilen veriler yüzde ve frekans tabloları ile yorumlanmıştır. Araştırma sonuçlarına göre üreticilerin ortalama yaşı 47, bunların %58,8’i ilkokul, %41,2’si lise mezunu olduğu belirlenmiştir. Üreticilerin neredeyse tamamı (%99,2) daha çok kayısı üretmek yerine daha kaliteli üretime geçilmesi ve dünya standartlarında üretim yapılması gerektiğini ifade etmişlerdir. Üreticiler iç ve dış pazarlarda u",
+   "outlet": "Uluslararası Afro-Avrasya Araştırmaları Dergisi",
+   "date": "2017",
+   "url": "https://openalex.org/W2782146196",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mersin İli Damızlık Kayısı Parselinde ve Bazı Üretici Bahçelerinde Avrupa Sert Çekirdekli Sarılık Fitoplazması (Candidatus Phytoplasma prunorum) Hastalığının Moleküler Yöntemlerle Testlenmesi",
+   "text": "Mersin’de 2007–2009 yılları arasında yürütülen bu çalışmada Alata Bahçe Kültürleri Araştırma Enstitüsü (ABKAE) Müdürlüğü’nün damızlık kayısı parselinde bulunan çeşitler ile Mut yöresinde yetiştirilen bazı kayısı çeşitlerinin Avrupa Sert Çekirdekli Sarılık Fitoplazması (ASSF) “Candidatus Phytoplasma prunorum” ile bulaşma oranlarının moleküler yöntemlerle belirlenmesi amaçlanmıştır. Polimeraz Zincir Reaksiyonu- Restriksiyon Fragmenti Uzunluk Polimorfizmi (PCR-RFUP) yöntemi ile 112 örnekte yapılan testlemelerde gerek simptomlu gerekse simptomsuz bitkilerde ASSF ile bulaşıklık oranı % 8.035 olarak belirlenmiştir. Arazi çalışmalarında ASSF’nin tipik belirtileri olan yapraklardaki kıvrılmalar sadece Alata Bahçe Kültürleri Araştırma Enstitüsü’nde bulunan 1 örnekte gözlenmiştir. Ayrıca bu çalışma kapsamında Mersin’deki simptom göstermeyen kayısı ağaçlarında da ASSF’nin yaygın olduğu ve bu latent",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7240319202",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "MERSİN İLİ TAZE KAYISI İŞLETMELERİNİN SOSYO-EKONOMİK YAPILARI VE SORUNLARI",
+   "text": "ÖZ: Bu çalışmada, Mersin Đlinde taze kayısı üretimi yapan tarım işletmelerinin sosyo-ekonomik özellikleri ile kayısı üretimi ve pazarlama yapıları incelenerek, bu üretim dalının sorunları ve gelişimi için alınabilecek önlemler ortaya konulmuştur. Đncelenen işletmelerin ortalama arazi varlığı 49,13 da ve kayısı bahçesi genişliği 15,19 da'dır. Ortalama verimleri 372 kg/da ile 25 kg/ağaç kadardır. Kayısı dışındaki üretim dalları arasında hububat tarımı, zeytin, erik ve sebze yetiştiriciliği başta gelmektedir. Kayısı üretimindeki en önemli sorun don zararlarıdır. Kayısı pazarlamada araştırma alanında bir toptancı hali olmaması nedeniyle, tüccarların piyasaları kontrol etmesinden kaynaklanan ve üreticiyi etkileyen olumsuzluklar söz konusudur. Kayısı üreticilerinin kendi birliklerini kurarak üretim, girdi temini ve pazarlama aşamalarında karşılaştıkları pek çok sorunu çözmeleri mümkün olacaktı",
+   "outlet": "Anadolu Ege Tarımsal Araştırma Enstitüsü Dergisi",
+   "date": "2016",
+   "url": "https://openalex.org/W2753190239",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kayısı Üretimi ve Pazarlama Sorunları Malatya İli Örneği ”Uluslararası Afro-Avrasya Araştırmaları Dergisi, 2(4): 113-125. E-ISSN: 2602-215X” dergisinde tam metin olarak yayınlandı.",
+   "text": "",
+   "outlet": "Yozgat Bozok Üniversitesi - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7240402552",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Malatya İlinde Kuru Kayısı Pazarlaması Üzerine Bir Araştırma",
+   "text": "Bu araştırmada, Malatya ilinde kuru kayısı pazarlama yapısı analiz edilmiştir. Malatya ilinin kayısı üretiminin %50’sinden fazlasını sağlayan Akçadağ, Merkez ve Darende ilçeleri kapsama alınmıştır. Bu ilçelere bağlı dokuz köyde oransal örneklemeyle toplam 159 üreticiden anket yolu ile veriler elde edilmiştir. Araştırmada işletmeler kayısı üretim alanı büyüklüğüne göre (≤ 25 da, 26-50 da ve 51 da ≤) göre incelenmiştir. Araştırmada 2013 yılı üretim dönemi esas alınmıştır. Verilerin analizinde öncelikle incelenen işletmelerin sosyo-ekonomik özellikleri belirlenmiştir. Daha sonra kayısı birim maliyeti, pazarlama kanalları ve üretici eline geçen fiyatlar incelenmiştir. İncelenen işletmelerde ortalama kayısı arazisi 26.41 dekardır. Dekara elde edilen taze kayısı miktarı 877.26 kg, kuru kayısı miktarı ise 197.12 kg olarak hesaplanmıştır. Üreticilerin %38.99’u kuru kayısıyı tüccara pazarlamıştır",
+   "outlet": "Selcuk Journal of Agricultural and Food Sciences",
+   "date": "2018",
+   "url": "https://doi.org/10.15316/sjafs.2018.91",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Iğdır İli Kayısı Yetiştiriciliğinde Enerji Kullanımı",
+   "text": "Tarımsal üretim aşamasında girdilerin belirlenerek enerji kullanım etkinliğinin belirlenmesi sürdürülebilir tarımın önemli bileşenlerinden biridir. Üretim periyodundaki enerji kullanım analizleri ile üretimin ekonomik sonuçlarını değerlendirilmek ve tarımda sürdürülebilirliği devam ettirmek amacıyla gerekli önlemleri almak mümkün hale gelmektedir. Bu araştırmanın amacı Iğdır ili Aralık ilçesinde yapılan kayısı yetiştiriciliğinde üretim periyodu sürecindeki enerji bilançosunu belirlenmektir. Bu amaç doğrultusunda ilçe genelinde tam sayım yöntemi kullanılarak 50 üreticiden anket yoluyla bilgiler temin edilmiş ve hesaplamalar yapılmıştır. Araştırma sonuçlarına göre il genelinde yapılan kayısı yetiştiriciliğinde toplam enerji girdisi 22 485.9 MJ ha-1, enerji çıktısı ise 48 600 MJ ha-1 olarak belirlenmiştir. Üretim sonunda enerji girdi/çıktı oranı ise 1.91 olarak tespit edilmiştir. Buna ilave",
+   "outlet": "Iğdır Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.21597/jist.520275",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Malatya’da Meyve Fidanı Yetiştiriciliğinin Durumu, Sorunları ve Çözüm Önerileri",
+   "text": "Malatya’da 2015 yılında yürütülen bu çalışmada, ilde fidan üretimi yapmakta olan 16 farklı üreticiile yüzyüze görüşülerek ve bu üreticilere ait fidan üretim alanları incelenerek elde edilen veriler çerçevesinde,Malatya ili fidancılık durumunun belirlenmesi amaçlanmıştır. Elde edilen verilere göre, ildekifidan üretim işletmelerinin küçük ölçekli ve yaklaşık %90’ının 50 da ve daha küçük üretim alanına sahipoldukları belirlenmiştir. Üretim durumları incelendiğinde; üretimin 1/3’ünü kayısı fidanı oluştururken,bunu elma, kiraz, armut ve badem fidanı izlemektedir. Üretilen fidanların %66.81’i Malatya’da, geri kalanıçevre illerde pazarlanmaktadır. Sertifikalı meyve fidanı fiyatı ortalama olarak 4.87 TL olarak bulunurken,en yüksek fiyat 6.5 TL ile kiraz fidanında tespit edilmiştir. Fidan üreticileri, üretimle ilgili süreçte önemlibir sorun olmadığını belirtirken, üretici birliklerinin olmayışı, ",
+   "outlet": "Iğdır Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+   "date": "2018",
+   "url": "https://doi.org/10.21597/jist.427854",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Malatya İli Kuru Kayısı Depolarındaki Zararlı Türlerin Belirlenmesi",
+   "text": "Kayısı (Prunus armeniaca L.)’nın anavatanı Çin ve Orta Asya olarak bilinmekle birlikte günümüzde Türkiye, yaklaşık 1 milyon ton kayısı üretimi ile dünyada birinci sırada yer almaktadır. Anadolu’da yüzyıllardır üretilip ticareti yapılan meyvelerden biri olan hem yaş hem de kuru olarak ihracatı yapılan kayısının en fazla üretildiği Malatya ili, yüksek kaliteli kuru kayısılarıyla bugün dünya markası haline gelmiştir. Fakat diğer birçok tarımsal üründe olduğu gibi kayısıda da birçok hastalık ve zararlılar üretimi tehlikeye sokan sorunlar arasında yer almaktadır. Kayısının doğal sarı renginin korunması ve depolarda fumigant özelliği göstermesi için yaş kayısılara kurutulmadan önce kükürt uygulanmaktadır. Gün kurusu olarak da adlandırılan kayısılar, hiçbir işleme tabi tutulmadan, çoğu zaman kayısı bahçeleri yakınındaki otlar ya da zemine serilen ince örtüler üzerinde güneş altında kurumaya bır",
+   "outlet": "Adnan Menderes Üniversitesi Ziraat Fakültesi Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.25308/aduziraat.1002749",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Isparta ilinde kayısı üretiminin ekonomik açıdan irdelenmesi ve geleceği",
+   "text": "Bu çalışmanın amacı Isparta ilinde kayısı yetiştiriciliği yapan işletmelerin sosyo-ekonomik yapısı, maliyet ve kârlılık durumları incelenerek üretim ve pazarlama yapısı ile ilgili sorunların tespit edilmesi ve elde edilen bulgular dâhilinde Isparta ilinde kayısı üretimi ve kârlılığını iyileştirmeye yönelik öneriler geliştirilmesidir. Ayrıca Isparta ilinde kayısı yetiştiriciliğinin geleceği hakkında öngörüde bulunulmuştur. Araştırmanın ana materyalini; %91 dikim alanı ve %87 üretim payına sahip Isparta ili Yalvaç ve Senirkent ilçelerindeki kayısı yetiştiriciliğinin yoğun olarak yapıldığı köylerde bulunan 138 kayısı işletmesinden anket yöntemi ile elde edilen birincil veriler oluşturmuştur. Örnek hacminin tespitinde tabaka sınırları dikkate alınarak tabakalı örnekleme yöntemlerinden biri olan Neyman Yöntemi kullanılmıştır. Yapılan hesaplamalar sonucunda örnek hacmi 138 işletme olarak belir",
+   "outlet": "Isparta University of Applied Sciences - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7238668973",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kuru kayısı ihracatını etkileyen kalite parametreleri ve ihracatçı firmalarının kalite düzeyinin belirlenmesi",
+   "text": "Gıda güvenliği ve kalitesi konularındaki farkındalığın gün geçtikçe artması sebebiyle gerek resmi gerekse özel kurum ve kuruluşlar tarafından bazı standartlar geliştirilmiştir. Kurutulmuş kayısı ihracatında olumsuzlukların önüne geçilmesi ve kabul edilebilirliğin olumsuz etkilenmemesi için ithalatçı konumundaki ülkelerin düzenlemelerine ve kalite beklentilerine uyulması gerekmektedir. Kuru kayısının ihracattaki kalitesini etkileyen birden fazla parametre bulunmaktadır, bunlar: kayısının cinsi, kurutma yöntemi, kullanılan koruyucular, fiziksel ve kimyasal özellikleri, biyolojik özellikleri, besleyici özellikleri, üretim şekli ve ortamı, ambalaj seçimi ve depo koşullarıdır. Bu çalışmada kurutulmuş kayısı ürününün kalitesini ve gıda güvenliğini etkileyen kalite parametreleri incelenmiş ve kuru kayısı ihracatı yapan firmaların kalite düzeyleri incelenmiştir. Elde edilen bulgulara göre, ihrac",
+   "outlet": "Dokuz Eylül University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7241802633",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Malatya İli Akçadağ İlçesinde Deprem Sonrası Kayısı Üretiminin Sosyo-Ekonomik Analizi",
+   "text": "Bu çalışma, 6 Şubat 2023 tarihinde meydana gelen depremlerin Malatya İli Akçadağ İlçesi'nde kayısı üretimi üzerindeki sosyo-ekonomik etkilerini incelemek için hazırlanmıştır. Araştırma, bölgedeki kayısı üreticilerinin demografik yapısını, ekonomik sorunlarını ve depremin pazarlama ve üretim üzerindeki etkilerini ortaya koymaktadır. Tabakalı Tesadüfi Örnekleme yöntemi kullanılarak Akçadağ bölgesinde yer alan 90 kayısı üreticisi ile yüz yüze görüşülerek anket verileri, toplanmış ve sonuçlar değerlendirilmiştir. İşletmelerin ortalama dekara brüt karı 13236.71 TL/da, net karı 9478.84 TL/da ve nispi karı 2.07 olarak hesaplanmıştır. Deprem nedeniyle bölge üreticilerinin temel üretim girdilerine erişim ve ürün pazarlamasında çeşitli sorunlarla karşılaştığını ortaya koymuştur. Üreticilerin %87.78’inin deprem nedeni ile kuru kayısı üretiminde kayıp yaşadığı ve kaybın normal yıllardaki üretime ora",
+   "outlet": "Tarım Ekonomisi Araştırmaları Dergisi",
+   "date": "2025",
+   "url": "https://doi.org/10.61513/tead.1728249",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Malatya ilinde organik kayısı üretimi yapan işletmelerin sosyo-ekonomik özellikleri",
+   "text": "Bu çalışma ile Malatya ilinde organik kayısı üretimi yapan işletmelerin sosyo-ekonomik özellikleri ortaya konulmaya çalışılmıştır. Bu amaçla organik kayısı üretimi yapan 62 işletme ile görüşerek anket yolu ile veriler toplanmıştır. Anket ile üreticilerin demografik özellikleri, arazi varlıkları, üretim miktarları ve üretim bilgileri gibi veriler tespit edilmiştir. İşletmeler kayısı üretim alanları dikkate alınarak 3 gruba (0-30 dekar, 31-50 dekar, 51+ dekar) ayrılmıştır. Araştırma sonucunda, Tüm işletmeler göz önüne alındığında ortalama toplam kayısı alanları 41,6 dekar, ortalama gayri safi üretim değerleri 157.960,5 TL ve ortalama mutlak karları 83.876,6 TL olarak hesaplanmıştır. Kayısı üretiminde karşılaşılan en büyük sorun girdi fiyatları olarak, en çok karşılaşılan hastalıklar ise yaprakdelen(çil) ve monilya hastalığı olarak ortaya konulmuştur. Kayısı üretimi ilkbahar geç donlarından",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7241077325",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Malatya İlinde Kuru Kayısı Üretiminde Teknik Etkinlik ve Belirleyicileri: Bootstrap Veri Zarflama Analizi Yaklaşımı",
+   "text": "Dünyanın en önemli kuru kayısı üretim merkezi olan Malatya ilinde, kuru kayısı üretiminin sürdürülebilirliği açısından üretim etkinliğinin doğru ölçülmesi ve etkinliği belirleyen faktörlerin ortaya konulması önem taşımaktadır. Bu çalışmanın amacı, Malatya ili Akçadağ, Battalgazi ve Darende ilçelerinde kuru kayısı üreten tarım işletmelerinin teknik etkinlik düzeyini belirlemek ve bu etkinliği açıklayan faktörleri istatistiksel olarak güvenilir bir çerçevede ortaya koymaktır. Çalışmanın verileri, tabakalı tesadüfi örnekleme yöntemiyle seçilen 166 kuru kayısı işletmesiyle 2019-2020 üretim sezonuna ait yüz yüze anketlerden elde edilmiştir. Üretim etkinliği, klasik Veri Zarflama Analizi (VZA) ile Simar ve Wilson (2007) tarafından geliştirilen homojen ve çift bootstrap VZA yöntemi bir arada kullanılarak, ölçeğe değişen getiri (ÖDG) varsayımı altında tahmin edilmiştir. Analiz sonuçlarına göre k",
+   "outlet": "Tarım Ekonomisi Araştırmaları Dergisi",
+   "date": "2026",
+   "url": "https://doi.org/10.61513/tead.2005631",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Regresyon ve Yapay Sinir Ağları ile Kuru Kayısı Fiyat Tahmini: Malatya Örneği",
+   "text": "Türkiye, dünya kayısı üretiminde lider ülke olup, üretiminin önemli kısmı Malatya'da yapılmaktadır. Üretilen kayısının büyük bir kısmı kurutulmakta ve kurutulmuş kayısının yaklaşık %90’ı ihraç edilmektedir. Kayısının farklı yönleri üzerine birçok çalışma yapılmıştır. Ancak, literatürde incelendiği kadarıyla kayısı fiyat tahmini üzerine bir çalışmaya rastlanmamaktadır. Oysa, geleceğe yönelik fiyat tahmini yapmak, yatırımcıların karar alma süreçlerini desteklemesi açısından önemli bir gereklilik olabilir. Bu çalışmanın amacı kuru kayısı fiyatlarının gelecekteki seyrini tahmin etmek ve piyasa dinamiklerine dair analiz yaparak, sektörün öngörülebilirliğini artırmaktır. Yöntem olarak bağımsız değişkenlerin ekonomik dalgalanmalara karşı duyarlılığını göz önünde bulunduran çoklu doğrusal regresyon seçilmiştir. Ayrıca değişkenlerin yapay sinir ağları ile öğrenme süreçleri gerçekleştirilerek, eld",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2025",
+   "url": "https://doi.org/10.24925/turjaf.v13i7.1838-1845.7616",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kayısı çekirdeği kabuğu katkılı kompozit PLA filament üretimi ve mekanik özelliklerinin incelenmesi",
+   "text": "Bu çalışmada, kayısı çekirdeği kabuğu tozu (KÇKT) kullanılarak Polilaktik asit (PLA) matrisli filament üretilmiştir. Bu filament yapıları içerisindeki kayısı çekirdeği kabuğu oranı değiştirilerek farklı yapı ve özelliklerde 6 farklı numune hazırlanmıştır. Elde edilen filament yapılarının termal ve mekanik özellikleri incelenmiştir. Öncelikle bu filamentlerin Fourier Dönüşümlü Kızılötesi Spektroskopisi (Fourier Transform Infrared Spectroscopy-FTIR) ile kimyasal yapıları doğrulandı. Elde edilen bu yapıların yüzey morfolojilerini ve analizlerini detaylı olarak taramalı elektron mikroskobu (Scanning electron microscope-SEM) ile incelediğimizde numune 1'de (N1) %1 kayısı çekirdeği kabuğu tozu katkılı numunede ince filim şeridi bir yapıda olduğu görülmüştür. Yapı içerisindeki kayısı çekirdeği kabuğun miktarı arttıkça düz yüzeylerin yapısının azaldığını ve fraktal yapının arttığı görülmüştür. Ö",
+   "outlet": "Inonu University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7240894546",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kayısı Çeşitlerinde Rakım Farklılığının Zirai Don Olayına Etkisinin Belirlenmesi: Malatya-Akçadağ Örneği",
+   "text": "Çalışmada, Malatya ili Akçadağ ilçesinde yaygın olarak yetiştirilen Kabaaşı, Hacıhaliloğlu, Şekerpare, Çataloğlu ve Soğancı kayısı çeşitlerinin, 2013-2023 yılları arasında çiçeklenme döneminde meydana gelen zirai don olaylarındaki performanslarının farklı rakım aralıklarındaki değişiminin değerlendirilmesi amaçlanmıştır. Bu amaçla 2013-2023 yılları arasında, dört farklı rakım aralığında toplam 6.140 adet kayısı bahçesi incelenmiştir. Yılın tekrar olarak alındığı çalışmada beklenildiği gibi yıllar arasındaki farklılık istatistiksel olarak önemli çıkmış ve 2014 yılında, genel olarak Malatya ilinde görüldüğü gibi, Akçadağ ilçesinde de %100 don hasarı tespit edilmiştir. Çeşit, rakım ve çeşit x rakım interaksiyonu incelendiğinde tüm parametreler istatistiksel açıdan önemli bulunmuştur. Düşük rakımda yetiştirilen çeşitlerin tamamında don hasarı en yüksek seviyede belirlenmiş ve rakım yükseldik",
+   "outlet": "Bahçe",
+   "date": "2025",
+   "url": "https://doi.org/10.53471/bahce.1742938",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kentleşmenin Kayısı Yetiştiriciliğine Etkilerinin Kentsel Büyüme Simülasyon Modelleri İle Araştırılması: Malatya Örneği",
+   "text": "Hızlı nüfus artışının tetiklediği kontrolsüz kentsel büyüme, başta tarım arazileri olmak üzere önemli ölçüde arazi örtüsü değişimlerine sebep olmaktadır. Sürdürülebilir kent yönetimi yaklaşımında bu tehditlerin kontrol altında tutulması zorunludur. Karmaşık ve dinamik bir sistem olan kentsel büyüme sürecinin analizinde kentsel büyüme simülasyon modelleri kullanılmaktadır. Bu çalışmada Malatya merkez ilçelerinin kentsel büyüme simülasyonları ileri düzey veri madenciliği temelinde makine öğrenimi algoritmaları ile gerçekleştirilmiştir. Bu kapsamda, Çok Katmanlı Algılayıcı (ÇKA), Karar Ağaçları (KA), Ağırlıklı Normalleştirilmiş Olasılık (ANO), Destek Vektör Makineleri (DVM) ve Benzerlik Ağırlıklı (BA) makine öğrenimi algoritmaları kullanılarak kentsel büyümenin kayısı yetiştiriciliğine etkileri araştırılmıştır. Simülasyon sonuçlarına göre kentsel büyüme yönü, çoğunlukla kent merkezinin kuze",
+   "outlet": "Sivas Cumhuriyet Üniversitesi - AVESIS",
+   "date": "2022",
+   "url": "https://openalex.org/W7240855528",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Yüksek rakımda yetiştirilen kayısı ağaçlarında bazı yaprak uygulamalarının meyve dökümlerinin azaltılması ve bazı meyve özellikleri üzerine etkileri",
+   "text": "Amaç: Son yıllarda yüksek rakımda yetiştirilen kayısı ağaçlarında ilkbahar aylarında meydana gelen meyve dökümleri ve kalite kayıpları bu alanlarda yapılan kayısı yetiştiriciliğinde önemli bir sorun oluşturmaktadır. Bu soruna yönelik olarak bu çalışma 2018 yılında Malatya ili Hekimhan ilçesinde yürütülmüştür. Yöntem ve Bulgular: Çalışma 1432 m yükseltide sulanarak yetiştirilen Hacıhaliloğlu ve Kabaaşı çeşitlerinin yer aldığı bahçe ile bu bahçenin yaklaşık 2000 m uzağında, sulanmadan yetiştirilen Kabaaşı çeşidiyle tesis edilmiş ve yükseltisi 1321 m olan iki kayısı bahçesinde 8-10 yaşındaki kayısı ağaçları üzerinde yürütülmüştür. Çalışmada farklı organik preparatlar suda çözünür bor ile karıştırılarak küçük meyve döneminde (meyveler 8-10 mm olduğu dönemde) kontrol uygulaması ile birlikte yapraktan uygulanmıştır. Yapılan uygulamaların etkileri; meyve döküm oranı, verim, meyve ağırlığı ve Su",
+   "outlet": "Mustafa Kemal Üniversitesi Tarım Bilimleri Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.37908/mkutbd.1100113",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Hasat sonrası salisilik asit ve modifiye atmosfer paketleme uygulamalarının roxana kayısı çeşidinin muhafazasına etkisi",
+   "text": "Bu çalışma, hasat sonrası salisilik asit (SA) ile modifiye atmosfer paketleme (MAP) uygulamalarının Roxana kayısı çeşidinin muhafazasına etkisinin belirlenmesi amacıyla yürütülmüştür. Çanakkale Onsekiz Mart Üniversitesi, Bahçe Bitkileri Bölüm Laboratuvarlarında gerçekleştirilen çalışmada materyal olarak, üretici bahçesinde yetiştirilmiş olan Roxana kayısı çeşidine ait meyveler kullanılmıştır. Hasat edilen meyveler, SA, SA+MAP, MAP ve hiç uygulama yapılmamış Kontrol meyveleri olmak üzere, 4 gruba ayrılmıştır. Bu amaç doğrultusunda hasat edilen Roxana kayısı çeşidine ait meyvelere, değişik dozlarda salisilik asit uygulamaları (0 (Kontrol), 0.5, 1.0 ve 2.0 mM) ile modifiye atmosfer paketleme uygulamaları yapılmıştır. Birinci grup meyveler, 0.5, 1.0 ve 2.0 mM salisilik asit içeren çözeltilere 10 dakika süreyle batırılırken, aynı işlem ikinci grup meyveler için de tekrarlanmıştır. Kontrol gru",
+   "outlet": "Çanakkale Onsekiz Mart University AVESIS",
+   "date": "2020",
+   "url": "https://openalex.org/W7239530200",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Posibles herramientas ecológicas, metatonina y gaba, para su uso en precosecha con efectos sobre la calidad postcosecha de albaricoque",
+   "text": "En la actualidad, el cultivo de albaricoque esta muy extendido en España, y su producción y comercialización ecológica es clave para continuar siendo rentable, sin embargo, la fruta en general, y en especial el albaricoque, tiene una vida poscosecha muy corta que limita sus posibilidades de comercialización. Determinadas sustancias como Melatonina y GABA (ácido γ-aminobutírico) son sintetizados por las propias plantas como respuesta a situaciones de estrés, que les hace ser mas resistente a las diferentes alteraciones que pueden despreciar su valor comercial. El objetivo de este trabajo es comprobar si estos compuestos, los cuales, por su origen natural, podrían ser utilizados en agricultura ecológica como herramientas para mejorar la calidad del fruto y potenciar así sus posibilidades de comercialización. Para ello se llevará a cabo aplicaciones con estos tratamientos en precosecha y se",
+   "outlet": "RediUMH (Universidad Miguel Hernández de Elche)",
+   "date": "2019",
+   "url": "https://openalex.org/W2997286842",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación de la eficacia de la combinación de permanganato potásico y radiación UV-C en la conservación de frutos climatéricos y su impacto en la calidad sensorial y la reducción de pérdidas postcosecha",
+   "text": "El etileno es una hormona vegetal producida de forma mayoritaria por los frutos climatéricos, lo que favorece su maduración. Sin embargo, aunque en momentos puntuales del desarrollo de los vegetales puede llegar a tener un efecto positivo, como puede ser el de favorecer el crecimiento de los frutos antes de la recolección, durante la postcosecha y especialmente durante el almacenamiento, esta hormona se acumula y provoca la aceleración de los procesos de degradación relacionados con la maduración. La mayoría de estos procesos son perjudiciales para toda la línea de comercialización de frutas, como es la pérdida de peso, de calibre, de firmeza, de compuestos bioactivos y de calidad organoléptica. Durante las últimas dos décadas se han diseñado diversos sistemas de eliminación o inactivación de etileno para solventar este problema. Entre ellos destaca el empleo de permanganato de potasio (",
+   "outlet": "RIUCAM",
+   "date": "2023",
+   "url": "https://openalex.org/W7132380302",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Cálculo de factores de procesado de residuos de plaguicidas en la elaboración de alimentos transformados de frutas y hortalizas : biodisponibilidad in vitro e ingestión estimada",
+   "text": "El ataque de las plagas y enfermedades a los cultivos agrícolas, responsables de pérdidas superiores a un tercio de su producción, hace que el uso de los plaguicidas en el momento actual siga siendo una necesidad. Por ello, es necesario minimizar todo lo posible el impacto negativo que su uso tiene sobre la población y la seguridad alimentaria, estableciendo indicadores de su comportamiento en los alimentos y límites máximos de residuos (LMR). En este sentido, en la presente Memoria se estudian y calculan los factores de procesado, la biodisponibilidad in vitro y la ingestión diaria estimada (IDE) de los residuos de una amplia gama de insecticidas y fungicidas en frutas (albaricoque, melocotón, naranja y uva de vinificación) y hortalizas (calabacín, lechuga y tomate) comercializadas en fresco y manufacturadas industrialmente. La metodología analítica multirresidual, extracción QuEChERS y",
+   "outlet": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+   "date": "2016",
+   "url": "https://openalex.org/W2566750357",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Residuos de plaguicidas en productos vegetales de la Región de Murcia: evaluación de riesgo",
+   "text": "Las pérdidas que ocasionan las plagas y enfermedades de los cultivos agrícolas alcanzan al 30% de su producción. En consecuencia, actualmente, sigue siendo necesario la utilización de plaguicidas con objeto de controlar dichas plagas e incrementar la producción de alimentos de origen agrícola. Por ello, es necesario incrementar el control sobre la presencia de residuos de plaguicidas en los productos agrícolas para garantizar la seguridad alimentaria y reducir los riesgos que su posible ingestión puede causar a los consumidores. En esta Memoria, se presentan los resultados del control de residuos de plaguicidas realizado sobre frutas y verduras de consumo en fresco comercializadas en la Región de Murcia durante los años 2016 a 2018, con el fin de establecer los niveles residuales y comprobar el cumplimiento de la normativa establecida en la UE. También se estudia la ingesta estimada (IDE",
+   "outlet": "Hispana",
+   "date": "2021",
+   "url": "https://openalex.org/W3177459207",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A research to solve the problem of quality losses occuring in cold storages of Kabaaşı and Hasanbey apricot varieties for table consumption",
+   "text": "Bu çalışma, iki farklı rakım (1000-1600 m) ve olgunlukta (erken-olgun) hasat edilip normal atmosfer (NA) ve modifiye atmosfer paketleme (MAP) ortamlarında depolanan Kabaaşı ve Hasanbey kayısı çeşitlerine ait meyvelerin depolama süreçlerinde meydana gelen enzimatik ve biyokimyasal değişimlerin belirlenmesi, meyve kararması ve kalite kayıplarıyla olan ilişkilerinin ortaya konulması amacıyla 2021 ve 2022 yıllarında yürütülmüştür. Yaş kayısı meyveleri +4 ve +1 oC'de %90-95 oransal nem koşullarında sekiz hafta muhafazaya edilmiş, 15 gün aralıklarla alınan meyve örneklerinde pomolojik, mikrobiyolojik analizler, sorbitol içeriği, toplam fenolik madde (TFMM), polifenol oksidaz (PPO) enzim aktivitesi, O2, CO2 düzeyi, solunum hızı ve etilen miktarı belirlenmiştir. Depolama öncesi yüksek olan meyve sertliği (MES) ve toplam asitlik (TEA) değerlerinin muhafaza süresince azaldığı, suda çözünür kuru ma",
+   "outlet": "Malatya Turgut Özal University Institutional Repository",
+   "date": "2023",
+   "url": "https://openalex.org/W7217096236",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Apricot",
+   "text": "",
+   "outlet": "Elsevier eBooks",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/b978-0-12-817106-6.00003-4",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Marketing structure and problems of apricot: The example of Malatya province",
+   "text": "Kayısı ülke ekonomisi için oldukça önemli bir gelir kaynağıdır. İhracat verilerine bakıldığında kayısının önemi görülmektedir. Yapılan bu çalışmada kayısının ülkemizdeki en çok yetiştiriciliğinin yapıldığı, bir diğer deyişle kaysının anavatanı olan Malatya ilinde kayısı üretimi, pazarlaması, pazarlama sorunları ve üretici beklentilerini belirlemek ve bunlarla ilgili neler yapılabilir ortaya koyabilmek için 400 üreticinin sorularımızı tamamıyla cevapladığı bir anket çalışması gerçekleştirilmiştir. Çalışmada Malatya ilinde bulunan üreticilerle durum değerlendirilmesi fırsatı bulunulmuş olup ve ölçek maddelerine içtenlikle cevap vermişlerdir. Kayısı Malatya ilinde önemli bir gelir kaynağı olmakla birlikte üreticiler için bir yaşam tarzına dönüşmüştür. Malatya'da kayısının verimliliğine göre yaşamlarını sürdürmektedirler. Çalışmada anket çalışması yapılmış olup, üreticilerden alınan veriler ",
+   "outlet": "DSpace@Bayburt",
+   "date": "2023",
+   "url": "https://openalex.org/W7219477224",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Production, pomological and nutraceutical properties of apricot",
+   "text": "",
+   "outlet": "Journal of Food Science and Technology",
+   "date": "2018",
+   "url": "https://doi.org/10.1007/s13197-018-3481-7",
+   "countries": [
+    "FR",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of soil management techniques on soil water erosion in apricot orchards",
+   "text": "",
+   "outlet": "The Science of The Total Environment",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.scitotenv.2016.01.182",
+   "countries": [
+    "ES",
+    "IT",
+    "LT",
+    "NL",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Apricot Rootstocks with Potential in Hungary",
+   "text": "In the last five decades, the use of rootstocks and scions has changed, along with their systems of cultivation. Associated with climate change, fruit trees face new ecological and phytopathological challenges. Rootstocks affect the generative and vegetative performance of a scion, such as productivity, span of nonbearing period, growth vigor, shelf-life and quality of fruits. According to a recent study, they also affect the frost tolerance of floral buds. Several traits of rootstocks facilitate the growth of a grafted tree under different climatic and soil conditions. Due to the high risks of cultivation, it is extremely important to determine which rootstocks are suitable for successful apricot production. Origin, effects on vegetative and generative traits, tolerance, resistance and adaptability of rootstocks are summarized in this review to select suitable rootstock for apricot cult",
+   "outlet": "Horticulturae",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/horticulturae9060720",
+   "countries": [
+    "HU",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Marketing structure of apricot production and analysis of its problems: A case of Mut district in Mersin province",
+   "text": "In this research, marketing structure and problems of apricot production at the level of producers and intermediaries in Mut district, which is an important apricot production region of Mersin, were examined. Data were obtained from 91 producers and 35 intermediaries in the region by face to face survey method. The data included the 2016 production period. The most used marketing channel in the region was \"producer-commissioner-consumer\". Apricot marketing margin ranged from 11% to 100%. Inefficiencies of producer unions in the region and price instabilities are the points to be developed for the improvement of apricot production.",
+   "outlet": "International Journal of Agriculture Forestry and Life Sciences",
+   "date": "2020",
+   "url": "https://openalex.org/W3036459577",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Apricot Position Determination Using Deep Learning for Apricot Stone Extraction Machine",
+   "text": "Despite the developing technology, extraction of Sulfured Dried Apricot (Prunus armeniaca) (SDA) stones is still done manually and thus requires a significant amount of labor and time and also causes serious problems in terms of hygiene. According to International Food Standards (CXS 130-1981) and Turkish Standard 485, the SDA stones must be extracted from the peduncle side of the apricot. Therefore, the correct position of the apricot peduncle and style side must be determined. In this study, a deep learning architecture was improved for the first time to determine the position of SDA stones as a component of the agricultural machine developed to extract SDA stones. In this study, a new Capsule Network architecture was used. With the original capsule network, SDA images were classified with 86.23% accuracy, while it increased to 94.47%with the improved capsule network. Also, the process",
+   "outlet": "Journal of Agricultural Science and Technology",
+   "date": "2023",
+   "url": "https://doi.org/10.22034/jast.25.3.595",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of shading on delaying apricot blooming",
+   "text": "Apricot is especially sensitive to low temperatures during and after bud breaking, with late spring frost damaging blossoms and causing significant economic losses. The most effective method for preventing frost damage and yield losses is delaying apricot bloom. The present study investigated the effects of shading on the delay of flowering of the apricot cultivar Shalak grown in eastern Turkey. Shading was applied at rates of 35%, 70%, and 95% using polyethylene nets. The greatest delay was observed with 95% shading. While 76% of buds in the unshaded control treatment had reached ‘First Swelling’ by February 28, it was not until March 8 that 73% of buds in the 95% shade treatment reached ‘First Swelling’, representing a delay of 7-12 days. Buds in all 3 shade treatments reached the further developmental stages later than buds in the unshaded control treatment. The use of shading nets to",
+   "outlet": "Mitteilungen Klosterneuburg: Journal of Viticulture, Oenology, Pomology and Fruit Processing",
+   "date": "2023",
+   "url": "https://doi.org/10.2478/mittklbg-2023-0012",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "S-Genotype Profiles of Turkish Apricot Germplasm",
+   "text": "In flowering plants, gametophytic self-incompatibility, controlled by a single locus with several allelic variants, is one of the major problems preventing self-fertilization. Among fruit trees, apricots show to a high degree self-incompatibility, especially in Middle-Asian and Iranian-Caucasian eco-geographical groups. In the present study, self-(in)compatibility characteristics of a total of 236 apricot genotypes (218 Turkish and 18 foreign) found within the National Apricot Germplasms of Apricot Research Institute in Malatya, Turkey was studied. Analyses were carried out by using four primer pairs (SRc-F and SRc-R, EM-PC2consFD and EM-PC3consRD, AprSC8-R and PaConsI-F, AprFBC8-F and AprFBC8-R). A total of 11 S-RNase alleles (S2, S3, S6, S7, S8, S9, S11, S12, S13, S20 and Sc) were determined in the 236 apricot genotypes. As Turkish and foreign apricot genotypes are determined mostly se",
+   "outlet": "Notulae Botanicae Horti Agrobotanici Cluj-Napoca",
+   "date": "2016",
+   "url": "https://doi.org/10.15835/nbha44110350",
+   "countries": [
+    "HU",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Removal residues of pesticides in apricot, peach and orange processed and dietary exposure assessment",
+   "text": "",
+   "outlet": "Food Chemistry",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.foodchem.2020.126936",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Examining Crop Yield Losses in Iğdır Plain Irrigation Systems in Türkiye Amidst Water Constraints",
+   "text": "Water stands as a crucial component of agricultural production. This study aims to propose water efficiency measures in agriculture as an essential element for climate change adaptation. In this study, yield losses in staple crops in agricultural regions are analyzed by using the most suitable methodologies, particularly in agriculture-reliant developing nations. Furthermore, this study seeks to determine the financial consequences of such losses. The methodology applied for this purpose was implemented in Türkiye’s Iğdır Plain, selected as the study site. As the first step, the yields of the first three most cultivated products in each product group were assessed under normal climatic conditions in terms of their crop water requirements and irrigation water requirements. Subsequently, the irrigation water supply was reduced by 10%, and the resulting yield losses were calculated per hect",
+   "outlet": "Sustainability",
+   "date": "2024",
+   "url": "https://doi.org/10.3390/su16145859",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Economic aspects of fresh apricot production in Turkey",
+   "text": "Apricot production is one of most important activity in total world fruit production. It is important source for increase farmers profit in agricultural economy conditions of Turkey. Located at quite suitable conditions in terms of crop production considering its climate and field conditions. Turkey has ranked first in the world with 811,609 tons of apricot production in 2013 by 16.69 %. Main purpose of this study is to analyze the economic aspects of fresh apricot production between 2004 and 2013 in Turkey and to offer solutions for the encountered problems. Statistical data for 2004-2013, used in the study have been obtained from FAO and TurkStat, The Turkish Ministry of Food, Agriculture, and Animal Husbandry. Data obtained have been shown in the tables and graphs issued by the use of percentage and index calculations.",
+   "outlet": "",
+   "date": "2016",
+   "url": "https://doi.org/10.15414/isd2016.s2.08",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Agricultural insurance preferences of apricot farmers: the case of Malatya",
+   "text": "Malatya is an important production centre of apricots in Turkey, and the world. However, a major problem causing product loss, is late spring frosts. Cold damages the flowers and thus, fruit set and yield decrease. As a result, the farmer’s income fluctuates from year to year. This study, stated apricot farmers demographics, and technical features of 52 interviewed apricot farms, in Malatya. Also, conjoint analysis (CA) is used to identify the farmers’ preferences for agricultural insurance attributes. This method investigated the joint effect of a set of independent variables, on an ordinal scale of a measurement-dependent variable. Of the farmers, 76.9% have done agricultural insurance last year.",
+   "outlet": "Ciência Rural",
+   "date": "2023",
+   "url": "https://doi.org/10.1590/0103-8478cr20210785",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Fiber Enrichment of 3D Printed Apricot Gel Snacks with Orange By-Products",
+   "text": "Concern about food waste has become a major global concern. The waste generated by the agri-food industry poses an environmental challenge. However, the development of 3D printing technology offers an opportunity to address this problem. By incorporating food waste into inks, it can create personalized food tailored to individual needs. The aim of this study is the valorization of orange by-products (OBP) in 3D printed gels to obtain a final product in the form of a fiber-enriched snack. Gelatin gels were printed with different concentrations of apricot pulp (30, 50, and 70%) and OBP was added. These gels were subjected to a freeze-drying process. The rheology of the gels before and after printing, the printing precision, and the post-treatment of the freeze-dried product, including color, shear force, and the presence of bioactive compounds, were evaluated. The addition of OBP resulted ",
+   "outlet": "Gels",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/gels9070569",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Self-Incompatibility in Apricot: Identifying Pollination Requirements to Optimize Fruit Production",
+   "text": "In recent years, an important renewal of apricot cultivars is taking place worldwide, with the introduction of many new releases. Self-incompatible genotypes tolerant to the sharka disease caused by the plum pox virus (PPV), which can severely reduce fruit production and quality, are being used as parents in most breeding programs. As a result, the self-incompatibility trait present in most of those accessions can be transmitted to the offspring, leading to the release of new self-incompatible cultivars. This situation can considerably affect apricot management, since pollination requirements were traditionally not considered in this crop and information is lacking for many cultivars. Thus, the objective of this work was to determine the pollination requirements of a group of new apricot cultivars by molecular identification of the S-alleles through PCR amplification of RNase and SFB reg",
+   "outlet": "Plants",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/plants11152019",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "New insights into the history of domesticated and wild apricots and its contribution to Plum pox virus resistance",
+   "text": "Studying domesticated species and their wild relatives allows understanding of the mechanisms of population divergence and adaptation, and identifying valuable genetic resources. Apricot is an important fruit in the Northern hemisphere, where it is threatened by the Plum pox virus (PPV), causing the sharka disease. The histories of apricot domestication and of its resistance to sharka are however still poorly understood. We used 18 microsatellite markers to genotype a collection of 230 wild trees from Central Asia and 142 cultivated apricots as representatives of the worldwide cultivated apricot germplasm; we also performed experimental PPV inoculation tests. The genetic markers revealed highest levels of diversity in Central Asian and Chinese wild and cultivated apricots, confirming an origin in this region. In cultivated apricots, Chinese accessions were differentiated from more Wester",
+   "outlet": "Molecular Ecology",
+   "date": "2016",
+   "url": "https://doi.org/10.1111/mec.13772",
+   "countries": [
+    "AZ",
+    "CN",
+    "FR",
+    "KG",
+    "KZ",
+    "SE",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Postharvest quality retention of apricots by using a novel sepiolite–loaded potassium permanganate ethylene scavenger",
+   "text": "",
+   "outlet": "Postharvest Biology and Technology",
+   "date": "2019",
+   "url": "https://doi.org/10.1016/j.postharvbio.2019.111061",
+   "countries": [
+    "ES",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Determination of impregnation parameters and volatile components in vacuum impregnated apricots",
+   "text": "An investigation was conducted to analyse the impact of vacuum impregnation (VI) on aroma profile of intermediate-moisture apricots. cv. Hacihaliloğlu and cv. Kabaaşı apricots were immersed in a variety of solutions, including citric acid and sucrose, as well as plant extracts like rosehip, roselle, and rhubarb. According to the results, solid loss and water gain were observed in all infused samples by VI, while osmotic dehydration occurred in the apricots after immersing in sucrose solution. After all process, a total of 71 volatile compounds were detected in the Hacihaliloglu variety and 66 in the Kabaasi variety. These components are aldehydes, ketones, esters, furan compounds, alcohols, terpenes, isoprenoids, and acids, collected in eight groups. Vacuum impregnation had positive effects on terpenes in both cultivars.",
+   "outlet": "Heliyon",
+   "date": "2024",
+   "url": "https://doi.org/10.1016/j.heliyon.2024.e28294",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "ASSESSMENT OF POLLEN QUALITY OF SOME APRICOT AND CHERRY CULTIVARS",
+   "text": "Stone fruits species are one of the most economically important fruits worldwide and Turkey. Turkey is the major producer country for apricot and cherry. Because of several problems (especially self-incompatibility) experienced in fertilization and fruit set, researches on pollen quality and fruit set may be essential. In present study, some pollen quality parameters of three apricot and three cherry cultivars were investigated. Apricot cultivars were ‘CasnaDrenova’, ‘Ninfa’ and ‘Beliana’, and cherry cultivars were ‘0900 Ziraat’, ‘Lapins’ and ‘Summit’. Pollen viability assessment was carried out using 1% 2, 3, 5 triphenyl tetrazolium chloride (TTC) test. Pollen germination capability was investigated with agar in petri method by using 1% agar and 15% sucrose. In apricot, the highest pollen germination level was obtained from ‘Casna Drenova’ with 38.63 %. The lowest germination level was ",
+   "outlet": "DOAJ (DOAJ: Directory of Open Access Journals)",
+   "date": "2018",
+   "url": "https://openalex.org/W4401065988",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Potential and Natural Cyanide Poison for Children: Apricot Kernels",
+   "text": "Olgu Sunumu / Case ReportKayısı çekirdekleri amigdalin olarak adlandırılan önemli miktarda siyanür glikozidleri içermektedirler. Türkiye de, çocuklardaki siyanür zehirlenmesinin çoğunluğu kayısı çekirdeği yeme ile ilişkilidir. Bu makalede, miktarı bilinmeyen taze kayısı çekirdeğini yedikten sonra kusma ve bilinç kaybı ile ortaya çıkan iki çocukta siyanür zehirlenmesi olgusu sunulmuştur. İki hasta da destekleyici tedavi ile siyanür antidotu gerekmeden şifa ile taburcu edilmiştir. Bu makalede, miktarı bilinmeyen taze kayısıyı çekirdekleri ile birlikte yedikten sonra kusma ve bilinç kaybı gelişen iki çocuk siyanür zehirlenmesi olguları sunulmuştur. Ani bilinç kaybı, anyon açıklı metabolik asidoz ve laktik asidoz tablosunda başvuran çocuk ve erişkin hastalarda siyanür zehirlenmesi akılda tutulmalıdır. Anahtar Kelimeler: Çocuk, kayısı çekirdeği, siyanür zehirlenmesi Apricot kernels contain a ",
+   "outlet": "Turkish Journal of Pediatric Emergency and Intensive Care Medicine",
+   "date": "2019",
+   "url": "https://doi.org/10.4274/cayd.galenos.2018.25338",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Regulated Deficit Irrigation Perspectives for Water Efficiency in Apricot Cultivation: A Review",
+   "text": "Addressing agricultural water scarcity poses a current challenge of growing concern, exacerbated by climate change. This is particularly relevant for stone fruit trees, such as apricot, cultivated in semi-arid zones, where regulated deficit irrigation (RDI) strategies are gaining attention to tackle the challenge. The RDI method involves optimizing various factors based on how the plant responds physiologically to indicators of its water needs. Among these indicators, water potential is considered the most reliable and influential measure. For numerous apricot varieties and diverse geographic locations, research consistently shows that implementing water reduction strategies during non-critical developmental stages of floral bud development or fruit growth does not significantly impact crop yield. However, it does lead to reduced vegetative growth, which could offer additional benefits i",
+   "outlet": "Agronomy",
+   "date": "2024",
+   "url": "https://doi.org/10.3390/agronomy14061219",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "market_price",
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "researcher",
+    "federation"
+   ],
+   "sources": [
+    "S6",
+    "S10",
+    "S48",
+    "S50",
+    "S75"
+   ],
+   "tr": {
+    "title": "Toptancı hali ve üretici örgütlenmesi eksikliği nedeniyle aracı tüccarların piyasa hâkimiyeti ve fiyat istikrarsızlığı",
+    "statement": "Mersin Mut ve Malatya'da üreticilerin örgütlü olmaması ve bölgede toptancı hali altyapısının bulunmaması nedeniyle pazar aracı tüccarların kontrolündedir. Üreticilerin %38,99'u kuru kayısıyı doğrudan tüccara satmakta, pazarlama marjı %11 ile %100 arasında değişmekte ve üretici düşük fiyat ile artan girdi maliyetleri arasında sıkışmaktadır.",
+    "existing": "Üretici birlikleri kurulması ve kooperatifleşme girişimleri.",
+    "shortcoming": "Bölgedeki üretici birliklerinin etkisiz ve yetersiz kalması, aracıların piyasa gücünü kırmaya yetmemektedir.",
+    "doubt": "",
+    "impact": "Mersin Mut'ta pazarlama marjı %11-%100 arasında dalgalanmakta; Malatya'da üreticilerin %38,99'u tüccara bağımlı satış yapmaktadır."
+   },
+   "en": {
+    "title": "Price instability and intermediary dominance due to absent wholesale markets and weak cooperatives",
+    "statement": "Due to ineffective producer unions and the absence of organized wholesale markets in key production zones like Mersin (Mut) and Malatya, marketing channels are heavily dominated by private merchants ('producer-commissioner-consumer'). Apricot marketing margins swing widely between 11% and 100%, squeezing grower profit margins against high input costs.",
+    "existing": "Establishing producer unions and cooperatives.",
+    "shortcoming": "Existing producer unions remain functionally ineffective in balancing the price-setting power of intermediaries.",
+    "doubt": "",
+    "impact": "Marketing margins range from 11% to 100% in Mut; 38.99% of dried apricot farmers in Malatya sell directly to merchants under unfavorable conditions."
+   },
+   "strength": "strong",
+   "id": "c22-P1"
+  },
+  {
+   "category": "quality_safety",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES",
+    "EU"
+   ],
+   "voices": [
+    "industry",
+    "researcher",
+    "federation"
+   ],
+   "sources": [
+    "S9",
+    "S53",
+    "S55",
+    "S67",
+    "S68"
+   ],
+   "tr": {
+    "title": "Kuru ve taze kayısıda kükürt ve pestisit kalıntılarının ihracat standartlarını ve gıda güvenliğini tehdit etmesi",
+    "statement": "Kuru kayısıda renk koruma ve böcek önleme amacıyla uygulanan kükürt dioksit (kükürtleme) miktarları ve taze kayısıda hastalık/zararlılara karşı kullanılan pestisit kalıntıları, AB ve uluslararası ithalatçıların Maksimum Kalıntı Limitleri (MRL/LMR) ve gıda güvenliği düzenlemeleri karşısında ihracatta engele neden olmaktadır.",
+    "existing": "Güneşte kurutulan gün kurusu yöntemi ve işleme proseslerinde QuEChERS analitik kontrolleri ile MRL izleme sistemleri.",
+    "shortcoming": "Geleneksel kükürtleme odalarında dozaj kontrolünün hassas yapılamaması kükürt oranının aşılmasına yol açabilmekte; açıkta kurutmada ise depo zararlıları ve hijyen sorunları baş göstermektedir.",
+    "doubt": "",
+    "impact": "Kükürt limitlerine ve kalıntı eşiklerine uyulmaması durumunda ihracat partileri geri çevrilmekte veya değer kaybına uğramaktadır."
+   },
+   "en": {
+    "title": "Sulfur dioxide limits and pesticide residues challenging fresh and dried apricot export compliance",
+    "statement": "Sulfur dioxide treatments applied during drying to preserve color and prevent storage pests, together with fungicide/insecticide residues on fresh apricots, frequently clash with tightening EU maximum residue limits (MRLs) and international food safety standards (CXS), directly impeding export flow.",
+    "existing": "Untreated sun-drying (gün kurusu) methods and multi-residue pesticide monitoring protocols (QuEChERS extraction).",
+    "shortcoming": "Unregulated on-farm sulfuring rooms lack automated dosage control leading to residue spikes; untreated sun drying on open ground exposes fruit to infestation and contamination.",
+    "doubt": "",
+    "impact": "Failure to meet importing countries' quality and MRL thresholds results in consignments rejection and economic loss in primary export markets."
+   },
+   "strength": "strong",
+   "id": "c22-P2"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "researcher",
+    "farmer"
+   ],
+   "sources": [
+    "S5",
+    "S43",
+    "S80",
+    "S90"
+   ],
+   "tr": {
+    "title": "Yarı kurak bölgelerde sulama suyu kısıtı ve kuraklığın verim kayıplarına yol açması",
+    "statement": "Iğdır Ovası, Malatya ve İspanya'nın yarı kurak kayısı üretim havzalarında iklim değişikliği kaynaklı su yetersizliği ve sulama suyu kısıtları kayısı bahçelerinde verim ve vejetatif gelişim kayıplarına neden olmaktadır.",
+    "existing": "Kısıntılı sulama stratejileri (RDI - Regulated Deficit Irrigation) ve sulama kanalı/can suyu altyapı projeleri.",
+    "shortcoming": "Kritik olmayan dönemlerde uygulanan RDI stratejisi vejetatif gelişmeyi sınırlandırmakta, hassas bitki su potansiyeli takibi gerektirmekte ve şiddetli kuraklık dönemlerinde su arzı %10 düştüğünde bile verim doğrudan gerilemektedir.",
+    "doubt": "",
+    "impact": "Iğdır Ovası'nda sulama suyu arzında %10'luk bir azalma hektar başına doğrudan verim ve gelir kayıplarına yol açmaktadır."
+   },
+   "en": {
+    "title": "Irrigation water scarcity and drought inducing yield drops in semi-arid cultivation basins",
+    "statement": "In the semi-arid apricot producing zones of Iğdır, Malatya, and parts of Spain, agricultural water deficits driven by climate change limit production capacity and vegetative vigor.",
+    "existing": "Regulated Deficit Irrigation (RDI) strategies scheduling water cuts outside critical phenological stages, and public emergency water conveyance projects.",
+    "shortcoming": "RDI reduces vegetative growth and requires physiological monitoring (stem water potential); when bulk irrigation water delivery drops by 10%, immediate per-hectare yield losses occur.",
+    "doubt": "",
+    "impact": "A 10% cut in irrigation water availability in the Iğdır Plain produces measurable per-hectare yield drops and economic losses."
+   },
+   "strength": "strong",
+   "id": "c22-P3"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher",
+    "farmer"
+   ],
+   "sources": [
+    "S48",
+    "S57",
+    "S61",
+    "S77",
+    "S82"
+   ],
+   "tr": {
+    "title": "Çiçeklenme dönemindeki ilkbahar geç donlarının rekolte ve gelirde büyük kayba yol açması",
+    "statement": "Malatya ve Mersin yörelerindeki kayısı üreticileri, çiçeklenme ve tomurcuk patlaması döneminde meydana gelen ilkbahar geç donları nedeniyle ciddi ürün ve gelir kaybı yaşamaktadır. Düşük rakımlı bahçelerde don hasarı en yüksek seviyede gerçekleşmektedir.",
+    "existing": "Tarım sigortası yaptırma (%76,9 oranında), don riskini azaltmak amacıyla çiçeklenmeyi geciktirmek için %35-95 oranında polietilen gölgeleme filesi kullanımı ve yüksek rakımlı alanlarda bahçe tesisi.",
+    "shortcoming": "Gölgeleme fileleri tam koruma sağlamakta yetersiz kalabilmekte ve kurulum/ekipman maliyeti getirmektedir; 2014 gibi şiddetli don yıllarında Malatya Akçadağ'da %100'e varan hasar önlenememiştir.",
+    "doubt": "Tarım sigortası ürün kaybını önlemez, yalnızca mali zararı kısmen tazmin eder; verim ve gelirdeki yıllık sert dalgalanmaları engelleyemez.",
+    "impact": "2014 yılında Malatya Akçadağ'da incelenen bahçelerde %100 don hasarı saptanmıştır; don riski çiftçi gelirinde yıldan yıla büyük dalgalanmaya neden olmaktadır."
+   },
+   "en": {
+    "title": "Severe yield and income losses caused by late spring frosts during blooming",
+    "statement": "Apricot growers in Malatya and Mersin suffer critical crop and revenue losses due to late spring frosts occurring during the bud breaking and blooming stages. Frost damage is recorded at highest levels in lower altitude orchards.",
+    "existing": "Purchasing agricultural insurance (76.9% adoption rate), using 35% to 95% polyethylene shading nets to delay blooming by 7-12 days, and establishing orchards at higher altitudes.",
+    "shortcoming": "Shading nets impose structural and capital costs and cannot fully prevent freeze events; in severe frost years like 2014, 100% crop loss occurred in Akçadağ despite standard practices.",
+    "doubt": "Agricultural insurance does not prevent biological damage or market losses; it merely partially compensates financial deficit without stabilizing actual production.",
+    "impact": "100% frost damage was recorded in Malatya Akçadağ in 2014; frost vulnerability causes extreme fluctuations in annual farm income."
+   },
+   "strength": "medium",
+   "id": "c22-P4"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S64",
+    "S65",
+    "S66",
+    "S69",
+    "S86"
+   ],
+   "tr": {
+    "title": "Taze kayısının yüksek etilen üretimi ve kısa raf ömrü nedeniyle depolamada hızlı kararma ve yumuşama yaşaması",
+    "statement": "Klimakterik bir meyve olan kayısı, hasat sonrasında ve soğuk hava depolarında yoğun etilen üretimi ve solunum hızı nedeniyle hızla yumuşamakta, meyve eti kararmakta, sertlik ve asitlik kaybederek ticari değerini yitirmektedir.",
+    "existing": "Modifiye atmosfer paketleme (MAP), hasat öncesi melatonin/GABA uygulamaları, hasat sonrası salisilik asit daldırması ve potasyum permanganatlı / sepiyolit bazlı etilen tutucular veya UV-C radyasyonu kullanımı.",
+    "shortcoming": "Soğuk hava depolarında +1 °C ve +4 °C'de dahi uzun süreli muhafazada enzimatik kararma (PPO aktivitesi) ve meyve sertliğinde kademeli düşüş tamamen durdurulamamaktadır.",
+    "doubt": "",
+    "impact": "Taze kayısının kısa raf ömrü uluslararası pazarlara taze ihracat mesafesini ve depo ömrünü ciddi şekilde kısıtlamaktadır."
+   },
+   "en": {
+    "title": "Short postharvest shelf-life, flesh browning, and rapid softening driven by climacteric ethylene production",
+    "statement": "Apricot is a climacteric fruit subject to rapid postharvest decay. Endogenous ethylene accumulation accelerates softening, loss of firmness, titratable acidity depletion, and enzymatic flesh browning (PPO activity) in cold storage, severely constraining long-distance marketing.",
+    "existing": "Modified atmosphere packaging (MAP), preharvest melatonin or GABA sprays, postharvest salicylic acid dips, and potassium permanganate/sepiolite ethylene scavengers combined with UV-C radiation.",
+    "shortcoming": "Storage at +1°C or +4°C delays degradation but cannot eliminate internal browning, sorbitol shifts, and loss of firmness over extended storage periods.",
+    "doubt": "",
+    "impact": "Rapid senescence curtails domestic and international fresh fruit export supply chains and causes postharvest volume losses."
+   },
+   "strength": "medium",
+   "id": "c22-P5"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR",
+    "EU"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S47",
+    "S57",
+    "S84",
+    "S85"
+   ],
+   "tr": {
+    "title": "Sharka virüsü ve fitoplazma kaynaklı enfeksiyonlar ile çil/monilya hastalıklarının verim kaybı yaratması",
+    "statement": "Kayısı üretiminde Şarka virüsü (Plum pox virus - PPV) ve Avrupa Sert Çekirdekli Sarılık Fitoplazması (Candidatus Phytoplasma prunorum - ASSF) ile fungal hastalıklar (çil/yaprakdelen ve monilya) verimi ve kaliteyi doğrudan düşürmektedir. Mersin damızlık ve üretici parsellerinde ASSF bulaşıklık oranı %8,035 olarak belirlenmiş olup latent/simptomsuz ağaçların yaygınlığı tespit edilmiştir.",
+    "existing": "PPV'ye dayanıklı genotipler kullanılarak ıslah yapılması, sonbahar ve ilkbahar dönemlerinde kimyasal ilaçlama ve budama tedbirleri.",
+    "shortcoming": "PPV'ye dirençli ebeveynlerin çoğu uyuşmaz (self-incompatible) genotipe sahip olduğundan, yeni ıslah edilen çeşitlere kendine uyuşmazlık aktarılmakta ve bahçede yetersiz tozlaşma/meyve tutumu sorununa yol açmaktadır.",
+    "doubt": "",
+    "impact": "Mersin'de test edilen parsellerde ASSF bulaşıklık oranı %8,035 bulunmuştur; hastalıklar genel kayısı rekoltesinde üçte bire varan kayıplara yol açabilmektedir."
+   },
+   "en": {
+    "title": "Plum pox virus, phytoplasma infections, and fungal diseases threatening apricot yield and tree vitality",
+    "statement": "Plum pox virus (PPV / Sharka), European Stone Fruit Yellows phytoplasma (ESFY / Candidatus Phytoplasma prunorum), and fungal pathogens (shot-hole and Monilinia) severely reduce yield and quality. Latent phytoplasma infection was detected at 8.035% in Mersin rootstock and commercial orchards.",
+    "existing": "Breeding PPV-tolerant varieties, chemical spraying, and strict autumn pruning/orchard hygiene.",
+    "shortcoming": "Tolerant parental lines frequently transmit gametophytic self-incompatibility to offspring cultivars, creating secondary fruit-setting and pollination failures in production orchards.",
+    "doubt": "",
+    "impact": "8.035% ESFY contamination rate recorded in tested samples in Mersin; severe disease infestations can cause substantial yield decreases."
+   },
+   "strength": "medium",
+   "id": "c22-P6"
+  },
+  {
+   "category": "harvest_mech",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher",
+    "industry",
+    "farmer"
+   ],
+   "sources": [
+    "S18",
+    "S76"
+   ],
+   "tr": {
+    "title": "Kükürtlü kuru kayısıda çekirdek çıkarma işleminin el emeğine bağımlılığı ve hijyen sorunları",
+    "statement": "Kükürtlenmiş kuru kayısıda (patik) çekirdeğin elle çıkarılması yüksek işgücü ve zaman maliyeti doğurmakta, aynı zamanda ciddi hijyen sorunlarına yol açmaktadır. İhracat standartları (CXS 130-1981 ve TS 485) çekirdeğin sap tarafından çıkarılmasını zorunlu kıldığı için makineli ayrımda sap/tepe ayrımının tespiti gerekmektedir.",
+    "existing": "Geliştirilmekte olan otomatik patik makineleri ve sap-tepe pozisyonunu belirleyen derin öğrenme / kapsül ağı algoritmaları.",
+    "shortcoming": "Geleneksel görüntü işleme modellerinin başarı oranı sınırlı kalmakta, çekirdek çıkarma makinelerinin sahada yaygın ve tam hatasız kullanımı henüz sınırlı aşamadadır.",
+    "doubt": "",
+    "impact": "Üreticiler yoğun işgücü ve zaman harcamakta, el ile çekirdek çıkarma hijyen standartları ve ihracat gereklilikleri açısından risk oluşturmaktadır."
+   },
+   "en": {
+    "title": "High labor dependency and hygiene risks in manual apricot stone extraction (pitting)",
+    "statement": "Pitting sulfured dried apricots (SDA) is still predominantly performed by hand, requiring extensive labor and time while posing hygiene concerns. International Food Standards (CXS 130-1981) and Turkish Standard 485 mandate extraction specifically from the peduncle end, requiring automated orientation systems.",
+    "existing": "Automated stone extraction machines (patik machines) and capsule network deep learning models developed for peduncle position detection.",
+    "shortcoming": "Original capsule networks only achieve 86.23% accuracy (improved to 94.47%), and automated mechanical pitting equipment has not achieved universal operational adoption.",
+    "doubt": "",
+    "impact": "Heavy dependency on manual seasonal labor creates operational bottlenecks and increases hygiene non-compliance risks during post-harvest handling."
+   },
+   "strength": "medium",
+   "id": "c22-P7"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "İspanya ve AB kayısı bahçelerindeki güncel işçilik maliyetleri, hasat makinelerinin sahadaki benimsenme yüzdeleri ve 2026 sezonu toplam parasal rekolte kayıp verisi kaynaklarda bulunamadı.",
+  "en": "Current labor wage rates in Spanish/EU apricot orchards, percentage adoption rates of mechanical harvesters, and total monetary crop loss figures for the 2026 season were not found in the provided sources."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

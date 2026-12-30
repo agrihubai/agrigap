@@ -831,9 +831,11 @@
     "focus_en": "Spraying (crop protection) — software & ai: 123 publications worldwide, none from TR",
     "crop_label_en": "Cotton",
     "query": "(cotton) AND (spraying OR sprayer OR \"pesticide application\" OR \"plant protection product\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
-    "status": "pending",
+    "status": "published",
     "suggested_by": "Teknoloji Boşluk Haritası",
-    "matrix_cell": "c37|spray|digi"
+    "matrix_cell": "c37|spray|digi",
+    "report": "discoveries/2026-12-30-trg-049-pamuk.md",
+    "processed_at": "2026-12-30T06:18:37.841795+00:00"
   },
   {
     "id": "TRG-050",
@@ -866,9 +868,11 @@
     "focus_en": "Grading, packing & traceability — machinery & hardware: 122 publications worldwide, none from TR",
     "crop_label_en": "Spinach",
     "query": "(spinach) AND (grading OR sorting OR packaging OR packing OR labelling OR labeling OR traceability) AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)",
-    "status": "pending",
+    "status": "published",
     "suggested_by": "Teknoloji Boşluk Haritası",
-    "matrix_cell": "c15|pack|mech"
+    "matrix_cell": "c15|pack|mech",
+    "report": "discoveries/2026-12-30-trg-051-ispanak.md",
+    "processed_at": "2026-12-30T06:18:41.155263+00:00"
   },
   {
     "id": "TRG-052",
@@ -1564,5 +1568,72 @@
     "link_domain": "logistics",
     "status": "pending",
     "suggested_by": "TRG-046"
+  },
+  {
+    "id": "TRG-093",
+    "production_system": "Çok Yıllık Bahçe & Bağcılık",
+    "crop_group": "Meyveler",
+    "crop": "Armut",
+    "crop_en": "pear",
+    "stage": "Yetiştirme & Bitki Koruma",
+    "region": "TR",
+    "focus": "Budama, seyreltme & uç alma işinde makine & donanım: dünyada 81 yayın var, TR kaynaklı yayın yok",
+    "focus_en": "Pruning, thinning & topping — machinery & hardware: 81 publications worldwide, none from TR",
+    "crop_label_en": "Pear",
+    "query": "(pear) AND (pruning OR thinning OR deleafing OR \"de-leafing\" OR topping OR \"canopy management\") AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)",
+    "status": "pending",
+    "suggested_by": "Teknoloji Boşluk Haritası",
+    "matrix_cell": "c20|prune|mech"
+  },
+  {
+    "id": "TRG-094",
+    "production_system": "Çok Yıllık Bahçe & Bağcılık",
+    "crop_group": "Meyveler",
+    "crop": "İncir",
+    "crop_en": "\"Ficus carica\" OR \"fig fruit\" OR \"fig fruits\" OR \"fig tree\" OR \"fig trees\" OR \"fig orchard\" OR \"fig orchards\" OR \"fresh fig\" OR \"dried fig\" OR \"dried figs\" OR \"fig harvesting\" OR \"fig harvest\" OR \"fig production\"",
+    "stage": "Hasat Sonrası & Biyo-Atık",
+    "region": "TR+EU",
+    "focus": "Stok & lojistik işinde yazılım & yapay zekâ: dünyada yalnızca 2 yayın; aynı gruptaki ürünlerde bu iş için ortanca 23 yayın",
+    "focus_en": "Inventory & logistics — Software & AI: only 2 publications worldwide; median of 23 for this task in the same crop group",
+    "crop_label_en": "Fig",
+    "query": "(\"Ficus carica\" OR \"fig fruit\" OR \"fig fruits\" OR \"fig tree\" OR \"fig trees\" OR \"fig orchard\" OR \"fig orchards\" OR \"fresh fig\" OR \"dried fig\" OR \"dried figs\" OR \"fig harvesting\" OR \"fig harvest\" OR \"fig production\") AND (inventory OR \"supply chain\" OR logistics OR \"stock management\" OR \"cold chain\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+    "status": "published",
+    "suggested_by": "Teknoloji Boşluk Haritası (D adayı)",
+    "matrix_cell": "c28|stock|digi",
+    "d_candidate": true,
+    "report": "discoveries/2026-12-30-trg-094-incir.md",
+    "processed_at": "2026-12-30T06:18:35.202098+00:00"
+  },
+  {
+    "id": "TRG-095",
+    "production_system": "Açık Tarla Tarımı",
+    "crop_group": "Tarla Bitkileri",
+    "crop": "Pamuk",
+    "crop_en": "cotton",
+    "crop_label_en": "Cotton",
+    "stage": "Yetiştirme & Bitki Koruma",
+    "region": "TR",
+    "focus": "İlaçlama (bitki koruma) işinde yazılım & yapay zekâ: dünyada 123 yayın var, TR kaynaklı yayın yok — su kullanımı ve su kirliliğiyle kesişimi",
+    "focus_en": "Spraying (crop protection) — software & ai: 123 publications worldwide, none from TR — overlap with water use and water pollution",
+    "query": "((cotton) AND (spraying OR sprayer OR \"pesticide application\" OR \"plant protection product\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)) AND (water OR irrigation OR wastewater OR leaching OR salinity)",
+    "link_domain": "water",
+    "status": "pending",
+    "suggested_by": "TRG-049"
+  },
+  {
+    "id": "TRG-096",
+    "production_system": "Sebze Yetiştiriciliği",
+    "crop_group": "Sebzeler",
+    "crop": "Ispanak",
+    "crop_en": "spinach",
+    "crop_label_en": "Spinach",
+    "stage": "Hasat Sonrası & Biyo-Atık",
+    "region": "TR",
+    "focus": "Tasnif, paketleme & izlenebilirlik işinde makine & donanım: dünyada 122 yayın var, TR kaynaklı yayın yok — taşıma ve depolama zinciriyle kesişimi",
+    "focus_en": "Grading, packing & traceability — machinery & hardware: 122 publications worldwide, none from TR — overlap with the transport and storage chain",
+    "query": "((spinach) AND (grading OR sorting OR packaging OR packing OR labelling OR labeling OR traceability) AND (machine OR machinery OR mechanization OR mechanisation OR mechanical OR mechanized OR robot OR robotic OR automation OR automated OR autonomous OR prototype OR drone OR UAV OR sensor)) AND (transport OR logistics OR \"supply chain\" OR storage)",
+    "link_domain": "logistics",
+    "status": "pending",
+    "suggested_by": "TRG-051"
   }
 ]

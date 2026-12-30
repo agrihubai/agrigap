@@ -1,6 +1,32 @@
 {
- "generated": "2026-12-28T06:19:50.892074+00:00",
+ "generated": "2026-12-30T06:18:33.139737+00:00",
  "cards": [
+  {
+   "id": "layer:c45:residue:digi",
+   "file": "layer-c45-residue-digi.json",
+   "type": "layer",
+   "crop": "c45",
+   "op": "residue",
+   "layer": "digi",
+   "status": "ok",
+   "published": true,
+   "created": "2026-12-30T06:18:33.131863+00:00",
+   "title_tr": "Badem Artık ve Atık İşleme Süreçlerinde Yazılım ve Yapay Zekâ Uygulamaları",
+   "title_en": "Software and Artificial Intelligence Applications in Almond Residue and Waste Processing"
+  },
+  {
+   "id": "transfer:c19:finance:digi",
+   "file": "transfer-c19-finance-digi.json",
+   "type": "transfer",
+   "crop": "c19",
+   "op": "finance",
+   "layer": "digi",
+   "status": "ok",
+   "published": true,
+   "created": "2026-12-30T06:11:35.735864+00:00",
+   "title_tr": "Elma Yetiştiriciliğinde Maliyet, Kayıt ve Sertifikasyon Süreçleri İçin Yazılım ve Yapay Zekâ Boşluğu",
+   "title_en": "Software and AI Gap in Cost, Records and Certification for Apple Production"
+  },
   {
    "id": "layer:c16:harvest:digi",
    "file": "layer-c16-harvest-digi.json",

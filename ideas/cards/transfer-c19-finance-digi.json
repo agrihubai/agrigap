@@ -1,0 +1,424 @@
+{
+ "id": "transfer:c19:finance:digi",
+ "created": "2026-12-30T06:11:35.735864+00:00",
+ "candidate": {
+  "id": "transfer:c19:finance:digi",
+  "type": "transfer",
+  "crop": "c19",
+  "op": "finance",
+  "layer": "digi",
+  "w": 174,
+  "tr": 1,
+  "es": 4,
+  "eu": 32,
+  "score": 2.243,
+  "regulations": [
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act",
+   "eu-eudr",
+   "eu-cbam",
+   "tr-7584-pancar"
+  ],
+  "target": "TRG-035",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ]
+ },
+ "query": "(apple) AND (\"cost analysis\" OR profitability OR \"farm management\" OR \"record keeping\" OR certification OR \"economic analysis\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+ "published": true,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "date": "2026-12-30",
+   "status": "ok",
+   "reason": "",
+   "content": {
+    "relevant": true,
+    "relevance_reason": {
+     "tr": "Elma yetiştiriciliğinde maliyet, risk analizi, soğuk zincir izlenebilirliği, dinamik kontrollü atmosfer depolama gelirleri ve dijital ikiz tabanlı kayıt süreçleri yazılım ve veri analitiğiyle doğrudan ilişkilidir.",
+     "en": "In apple production, cost and risk analysis, cold chain traceability, dynamic controlled atmosphere storage revenues, and digital twin-based record keeping are directly related to software and data analytics."
+    },
+    "tr": {
+     "title": "Elma Yetiştiriciliğinde Maliyet, Kayıt ve Sertifikasyon Süreçleri İçin Yazılım ve Yapay Zekâ Boşluğu",
+     "finding": "Bu analize göre taranan kaynaklarda elma üretim bütçeleri, DCA depolama gelir simülasyonları ve soğuk zincir sıcaklık tahminleri münferit yazılım veya modellerle incelenmiş, ancak saha-depo-kayıt döngüsünü uçtan uca birleştiren yerel çözümlere rastlanmamıştır.",
+     "problem": "Elma üretiminde organik bütçeleme, rekolte/ambalajlama belirsizliği, soğuk zincirdeki sıcaklık kırılmaları ve tedarik zinciri riskleri genellikle dağınık elektronik tablolar veya tekil araçlarla yönetilmektedir. Bu durum maliyet takibinde gecikmelere, sertifikasyon kayıtlarında veri kopukluğuna ve pazar risklerinin zamanında öngörülememesine yol açmaktadır.",
+     "existing": [
+      {
+       "what": "Organik elma üretimi için etkileşimli ekonomik karar destek aracı",
+       "where": "ABD (Arkansas ve güney eyaletleri)",
+       "how": "Elektronik tablo yazılımı kullanılarak üreticilerin maliyet, getiri ve risklerini değerlendirmesini ve girdi fiyatı/verim değişimlerini simüle etmesini sağlayan bütçeleme aracı geliştirilmiştir.",
+       "pros": "Kullanıcı dostudur; beklenen maliyet, verim ve fiyat değişimlerinin risk ve getiriye etkisini simüle eder.",
+       "cons": "Statik elektronik tablo yapısındadır; sensör tabanlı dinamik saha verisi ve otomatik sertifikasyon kayıt entegrasyonu içermez.",
+       "source_dois": [
+        "10.21273/horttech.24.6.757"
+       ]
+      },
+      {
+       "what": "Dinamik Kontrollü Atmosfer (DCA) depolama için Monte Carlo gelir simülasyonu",
+       "where": "ABD / Filipinler",
+       "how": "Çok yıllı depolama denemeleri, beta dağılımları ve üç aşamalı en küçük kareler fiyat tahmin modeliyle birleştirilerek organik elma çeşitlerinde (örn. Gala, Honeycrisp) DCA depolamanın gelir avantajı modellenmiştir.",
+       "pros": "Ambalajlama (packout) belirsizliğini ve mevsimsel fiyat dinamiklerini hesaba katarak olasılıksal gelir tahmini sunar.",
+       "cons": "Yalnızca depolama aşamasına odaklıdır; bahçe içi girdi maliyetleri ve saha operasyon kayıtlarıyla bütünleşik değildir.",
+       "source_dois": [
+        "10.21273/hortsci19140-25"
+       ]
+      },
+      {
+       "what": "Sis bilişim (fog computing) tabanlı derin öğrenme ile soğuk oda sıcaklık tahmini",
+       "where": "Güney Afrika",
+       "how": "Elma soğuk odası IoT verileri kullanılarak LSTM ve GRU modelleri sis bilişim mimarisinde çalıştırılmış, bulut bağımlılığı olmadan gerçek zamanlı sıcaklık sapmaları öngörülmüştür.",
+       "pros": "Düşük gecikme süresi sağlar; internet kesintilerine bağımlılığı azaltarak soğuk zincir bozulmalarını yerinde önler.",
+       "cons": "Ekonomik maliyet hesabı, ürün pazar değeri veya resmi sertifikasyon raporlama modüllerini içermez.",
+       "source_dois": [
+        "10.1007/978-3-032-11733-5_18"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "DCA Depolama ve Bahçe Bütçesini Birleştiren Entegre Gelir-Risk Kayıt Yazılımı",
+       "how": "Organik elma üretim bütçeleme mantığı ile Monte Carlo tabanlı DCA depolama gelir simülasyonunu tek bir web/mobil platformda birleştirmek; elma çeşidine göre fire, ambalajlama ve beklenen fiyat dalgalanmalarını finansal kayıt olarak üreticiye sunmak.",
+       "difference": "mevcut çözümden farkı: Ayrı çalışan statik bütçe hesap tabloları ile depolama gelir simülasyonlarını dinamik, tek bir maliyet ve sertifikasyon kayıt arayüzünde bir araya getirmesidir.",
+       "overcomes": [
+        "Maliyet & yatırım",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "İş gücü ve finansal kazanımlar, üreticinin rekolte ve depolama verilerini düzenli girmesine ve bölgesel fiyat serilerinin doğruluğuna bağlıdır.",
+       "regulation_fit": "eu-data-act uyarınca depolama ve bağlı ekipman verilerine üreticinin doğrudan erişimi ve veriyi üçüncü taraf yazılımlara aktarabilmesiyle uyumludur; eu-cra kapsamında siber güvenlik gereksinimlerini gözetmelidir.",
+       "premortem": "Üreticilerin ambalajlama ve çeşit bazlı girdi parametrelerini girmeyi karmaşık bularak yazılımı terk etmesi veya yerel fiyat şoklarının simülasyon sınırlarını aşması.",
+       "min_experiment": "10 elma üreticisinin geçmiş 2 sezonluk DCA depolama ve satış verileriyle yazılımın gelir tahmin tutarlılığını test etmek; karar alma süresindeki değişimi ölçmek."
+      },
+      {
+       "title": "Sis Bilişim Tabanlı Soğuk Zincir İzleme ve Otomatik Sertifikasyon Kayıt Sistemi",
+       "how": "Elma soğuk hava depolarına yerleştirilen IoT sıcaklık sensörlerini yerel sis bilişim düğümlerinde çalışan LSTM/GRU modelleriyle işleyerek sıcaklık kırılmalarını erken uyarıyla engellemek ve denetim standartlarına uygun doğrulanmış sıcaklık kütüğü oluşturmak.",
+       "difference": "mevcut çözümden farkı: İnternet bağımlı bulut altyapısı yerine depoda yerel (fog) çalışan yapay zekâ ile gecikmesiz uyarı vermesi ve bunu doğrudan sertifikasyon uyum kaydına dönüştürmesidir.",
+       "overcomes": [
+        "Veri & bağlantı",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "Fire önleme ve iş gücü tasarrufu, sensör kalibrasyonunun doğruluğuna ve sis donanımının depolama ortamında kesintisiz çalışmasına bağlıdır.",
+       "regulation_fit": "eu-cra kapsamında bağlantılı IoT cihazları ve yazılımları için zorunlu siber dayanıklılık ve zafiyet bildirim kurallarına tabidir; eu-data-act kapsamında sensör verilerine ücretsiz erişim hakkıyla örtüşür.",
+       "premortem": "Soğuk oda ortamındaki yüksek nem veya donanım arızaları nedeniyle sis düğümlerinin kapanması veya sensör sapmaları sonucu hatalı alarmlar üretilmesi.",
+       "min_experiment": "Bir elma soğuk hava deposunda tek bir sis bilişim ünitesi ve sıcaklık sensör kitiyle 30 günlük deneme sürüşü yapmak; tahmin doğruluğu (R2/MAE) ve veri kesinti oranını kaydetmek."
+      },
+      {
+       "title": "Dijital İkiz Destekli Elma Tedarik Zinciri ve Sertifikasyon Takip Ekosistemi",
+       "how": "Elma ağacı büyümesi, meyve kalitesi ve tedarik zinciri bileşenlerini sanal ikizleriyle dinamik olarak eşleştiren bir mimari kurarak biyolojik verileri (zararlı, verim, organ gelişimi) ve lojistik aşamaları sertifikasyon denetim belgelerine otomatik dönüştürmek.",
+       "difference": "mevcut çözümden farkı: Yalnızca tek bir ihtiyaca cevap veren münferit tarım teknolojileri yerine biyolojik ve operasyonel verileri tedarik zinciri boyunca bütünleştiren dijital ikiz yaklaşımı kullanmasıdır.",
+       "overcomes": [
+        "İşçilik & ergonomi",
+        "Bitki ve ürün değişkenliği"
+       ],
+       "effect_assumptions": "Kayıt ve belgeleme iş gücünün azalması, bahçe ve tedarik zincirindeki paydaşların standart veri paylaşım protokollerine uyum sağlamasına bağlıdır.",
+       "regulation_fit": "eu-data-act kapsamında bağlantılı tarım makineleri ve ekipman verilerinin paylaşımıyla tam uyumludur; platformun veri güvenliği eu-cra gereksinimleriyle korunmalıdır.",
+       "premortem": "Tedarik zincirindeki farklı aktörlerin ticari verilerini paylaşmada isteksiz davranması ve biyolojik modellerin yerel iklim/toprak çeşitliliğine uyarlanamaması.",
+       "min_experiment": "Bir üretici grubu veya kooperatif bünyesinde pilot bir bahçe ve paketleme tesisinde temsili dijital ikiz veri akışı kurarak denetim kayıt hazırlama süresini kıyaslamak."
+      }
+     ]
+    },
+    "en": {
+     "title": "Software and AI Gap in Cost, Records and Certification for Apple Production",
+     "finding": "According to this analysis, screened sources addressed apple production budgets, DCA storage revenue simulations, and cold chain temperature forecasts using isolated models, with no end-to-end local solutions linking farm, storage, and compliance records found.",
+     "problem": "In apple cultivation, organic budgeting, packout uncertainty, cold chain temperature abuse, and supply chain disruptions are managed through fragmented spreadsheets or isolated tools. This leads to delayed cost tracking, disconnected certification records, and unmitigated market risks.",
+     "existing": [
+      {
+       "what": "Interactive economic decision support tool for organic apple production",
+       "where": "USA (Arkansas and southern US)",
+       "how": "A spreadsheet-based decision support tool was developed to simulate costs, returns, and risks, allowing growers to evaluate fluctuations in prices, input costs, and yields.",
+       "pros": "User-friendly; simulates the impact of variable costs, expected prices, and yields on profitability and risk.",
+       "cons": "Relies on static spreadsheets; lacks automated sensor data integration and dynamic certification record keeping.",
+       "source_dois": [
+        "10.21273/horttech.24.6.757"
+       ]
+      },
+      {
+       "what": "Monte Carlo revenue modeling for Dynamic Controlled Atmosphere (DCA) storage",
+       "where": "USA / Philippines",
+       "how": "Linked multiyear storage trials and beta-distributions with a three-stage least squares price model to evaluate cultivar-specific (e.g., Gala, Honeycrisp) revenue advantages of DCA over conventional storage.",
+       "pros": "Incorporates packout uncertainty and seasonal price dynamics to quantify probabilistic revenue superiority.",
+       "cons": "Restricted exclusively to postharvest storage; not integrated with preharvest orchard costs or field-level compliance records.",
+       "source_dois": [
+        "10.21273/hortsci19140-25"
+       ]
+      },
+      {
+       "what": "Fog-based deep learning for cold chain temperature prediction",
+       "where": "South Africa",
+       "how": "Utilized apple cold room IoT sensor data to run LSTM and GRU ensemble models on localized fog computing nodes, mitigating cloud latency and connectivity dependence.",
+       "pros": "Provides real-time predictions with low latency and operates reliably without continuous internet access.",
+       "cons": "Does not incorporate financial cost tracking, fruit market value, or formal regulatory compliance logging.",
+       "source_dois": [
+        "10.1007/978-3-032-11733-5_18"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Integrated Revenue-Risk and Record Software Linking DCA Storage and Farm Budgets",
+       "how": "Unify organic apple production budgeting models with Monte Carlo-based DCA storage revenue simulations into a single web/mobile platform, providing growers with cultivar-specific packout, fire, and price volatility records.",
+       "difference": "difference from existing solutions: Integrates static, disconnected budget sheets and postharvest revenue models into an operational, dynamic cost and certification record dashboard.",
+       "overcomes": [
+        "Maliyet & yatırım",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "Labor and financial gains depend on consistent grower data entry of packouts and yields, as well as access to up-to-date regional market price trends.",
+       "regulation_fit": "Aligned with eu-data-act regarding open access to connected equipment data; software components must meet cybersecurity obligations under eu-cra.",
+       "premortem": "Growers finding manual packout and cultivar input parameters overly tedious, or external market volatility exceeding simulated price bands.",
+       "min_experiment": "Validate revenue prediction accuracy and decision time reduction with 10 apple growers using historical 2-season DCA storage and sales records."
+      },
+      {
+       "title": "Fog-Based Cold Chain Monitoring and Automated Certification Logging System",
+       "how": "Process apple cold storage IoT sensor data using localized fog nodes running LSTM/GRU models to proactively prevent temperature abuse while automatically generating tamper-proof certification logs.",
+       "difference": "difference from existing solutions: Replaces high-latency, cloud-dependent monitoring with local edge intelligence for zero-latency warnings and automated compliance reporting.",
+       "overcomes": [
+        "Veri & bağlantı",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "Loss reduction and labor savings hinge on reliable sensor calibration and resilience of local fog hardware in refrigerated environments.",
+       "regulation_fit": "Subject to mandatory cybersecurity rules and vulnerability reporting under eu-cra; aligns with eu-data-act provisions for free access to sensor data.",
+       "premortem": "Hardware failure caused by condensation in cold rooms or frequent false positive alarms due to sensor drift.",
+       "min_experiment": "Deploy a single fog node with a temperature sensor kit in an apple cold storage room for 30 days to measure prediction accuracy (R2/MAE) and uptime."
+      },
+      {
+       "title": "Digital Twin-Enabled Apple Supply Chain and Certification Ecosystem",
+       "how": "Dynamically couple physical apple production and supply chain components with virtual analogues, synchronizing biological data (pests, organ growth, yield) with postharvest logistics for automated certification audit trails.",
+       "difference": "difference from existing solutions: Overcomes single-need agritech silos by synthesizing biological and operational data across the entire supply chain into a digital twin structure.",
+       "overcomes": [
+        "İşçilik & ergonomi",
+        "Bitki ve ürün değişkenliği"
+       ],
+       "effect_assumptions": "Audit and record keeping efficiency gains require active participation and data standardization across all supply chain actors (orchard, storage, logistics).",
+       "regulation_fit": "Leverages data interoperability under eu-data-act; ecosystem software components must comply with eu-cra cybersecurity requirements.",
+       "premortem": "Resistance from commercial supply chain partners to share operational data, or biological models failing to reflect local orchard microclimates.",
+       "min_experiment": "Establish a representative digital twin data pipeline in one cooperative orchard and packing facility for one season to measure compliance documentation time."
+      }
+     ]
+    },
+    "proposals_meta": [
+     {
+      "type": "software",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-data-act",
+       "eu-cra"
+      ],
+      "source_dois": [
+       "10.21273/horttech.24.6.757",
+       "10.21273/hortsci19140-25"
+      ],
+      "novelty_query": "apple AND dynamic controlled atmosphere AND economic decision support software"
+     },
+     {
+      "type": "software",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-cra",
+       "eu-data-act"
+      ],
+      "source_dois": [
+       "10.1007/978-3-032-11733-5_18"
+      ],
+      "novelty_query": "apple cold chain fog deep learning temperature prediction"
+     },
+     {
+      "type": "business",
+      "grades": {
+       "problem": "medium",
+       "evidence": "medium",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "medium"
+      },
+      "regulations": [
+       "eu-data-act",
+       "eu-cra"
+      ],
+      "source_dois": [
+       "10.17660/actahortic.2023.1360.17"
+      ],
+      "novelty_query": "digital twin apple production supply chain ecosystem certification"
+     }
+    ]
+   },
+   "relevance": {
+    "tr": "Elma yetiştiriciliğinde maliyet, risk analizi, soğuk zincir izlenebilirliği, dinamik kontrollü atmosfer depolama gelirleri ve dijital ikiz tabanlı kayıt süreçleri yazılım ve veri analitiğiyle doğrudan ilişkilidir.",
+    "en": "In apple production, cost and risk analysis, cold chain traceability, dynamic controlled atmosphere storage revenues, and digital twin-based record keeping are directly related to software and data analytics."
+   },
+   "sources": [
+    {
+     "doi": "10.3390/s25082433",
+     "title": "A Comprehensive Review of Deep Learning in Computer Vision for Monitoring Apple Tree Growth and Fruit Production",
+     "year": 2025,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.17660/actahortic.2023.1360.17",
+     "title": "Developing a digital twin of apple production and supply chain ecosystems",
+     "year": 2023,
+     "countries": []
+    },
+    {
+     "doi": "10.1016/j.compag.2020.105504",
+     "title": "Extracting apple tree crown information from remote imagery using deep learning",
+     "year": 2020,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.47611/jsrhs.v13i1.6166",
+     "title": "Using Artificial Intelligence for Stock Price Prediction and Profitable Trading",
+     "year": 2024,
+     "countries": [
+      "US"
+     ]
+    },
+    {
+     "doi": "10.1109/iconat61936.2024.10775178",
+     "title": "Advanced Computer Vision and Deep Learning for Accurate Fruit Ripeness Sorting: A Multi-Fruit Approach",
+     "year": 2024,
+     "countries": [
+      "IN"
+     ]
+    },
+    {
+     "doi": "10.1109/incet61516.2024.10593168",
+     "title": "Sorting of Fresh and Damaged Apple Fruits using Machine Learning Approach",
+     "year": 2024,
+     "countries": [
+      "IN"
+     ]
+    },
+    {
+     "doi": "10.30564/jcsr.v2i1.1591",
+     "title": "Review of Artificial Intelligence with Retailing Sector",
+     "year": 2020,
+     "countries": [
+      "IN"
+     ]
+    },
+    {
+     "doi": "10.9734/jabb/2025/v28i103206",
+     "title": "A Global Review on Internet of Things: Enabling Smarter Agriculture",
+     "year": 2025,
+     "countries": [
+      "IN"
+     ]
+    },
+    {
+     "doi": "10.21273/hortsci19140-25",
+     "title": "Economic Analysis of Dynamic Controlled Atmosphere Storage for Organic Apples",
+     "year": 2026,
+     "countries": [
+      "PH",
+      "US"
+     ]
+    },
+    {
+     "doi": "10.21273/horttech.24.6.757",
+     "title": "An Interactive Economic Decision Support Tool for Risk and Return Analysis of Organic Apple Production",
+     "year": 2014,
+     "countries": [
+      "US"
+     ]
+    },
+    {
+     "doi": "10.5281/zenodo.18105317",
+     "title": "Stock Price Prediction Using Deep Learning Models with Technical Indicators for Apple",
+     "year": 2025,
+     "countries": []
+    },
+    {
+     "doi": "10.5210/fm.v25i2.9948",
+     "title": "Platform politics: Software as strategy in Apple’s platform ecosystem",
+     "year": 2020,
+     "countries": [
+      "US"
+     ]
+    },
+    {
+     "doi": "10.56726/irjmets98598",
+     "title": "A Comparative Financial Valuation of Apple and Samsung Electronics in the Global Smartphone Industry.",
+     "year": 2026,
+     "countries": []
+    },
+    {
+     "doi": "10.1007/978-3-032-11733-5_18",
+     "title": "Fog-Based Deep Learning for Real-Time Cold Chain Temperature Prediction Using IoT Data",
+     "year": 2025,
+     "countries": [
+      "ZA"
+     ]
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "Doğruluk & hata payı",
+     "en": "Accuracy & error rate",
+     "n": 4
+    },
+    {
+     "tr": "Maliyet & yatırım",
+     "en": "Cost & investment",
+     "n": 3
+    },
+    {
+     "tr": "İşçilik & ergonomi",
+     "en": "Labour & ergonomics",
+     "n": 3
+    },
+    {
+     "tr": "Bitki ve ürün değişkenliği",
+     "en": "Plant and produce variability",
+     "n": 2
+    },
+    {
+     "tr": "Veri & bağlantı",
+     "en": "Data & connectivity",
+     "n": 2
+    }
+   ],
+   "novelty": [
+    {
+     "query": "apple AND dynamic controlled atmosphere AND economic decision support software",
+     "count": 0,
+     "seen": false
+    },
+    {
+     "query": "apple cold chain fog deep learning temperature prediction",
+     "count": 1,
+     "seen": false
+    },
+    {
+     "query": "digital twin apple production supply chain ecosystem certification",
+     "count": 0,
+     "seen": false
+    }
+   ],
+   "checks": {
+    "issues": []
+   }
+  },
+  "audit": null
+ }
+}

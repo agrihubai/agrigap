@@ -7,6 +7,9 @@ Durum kararı: **A** çözüm var ve yaygın · **B** çözüm başka yerde var 
 
 | Tarih | Rapor | Ürün | Bölge | Durum | Olgunluk | Tür |
 |---|---|---|---|---|---|---|
+| 2026-12-30 | [İncir: Stok & lojistik işinde yazılım & yapay zekâ: dünyada yalnızca 2 yayın; aynı gruptaki ürünlerde bu iş için ortanca 23 yayın](2026-12-30-trg-094-incir.md) | İncir | TR+EU | D | insufficient_evidence | Otomatik tarama |
+| 2026-12-30 | [Ispanak: Tasnif, paketleme & izlenebilirlik işinde makine & donanım: dünyada 122 yayın var, TR kaynaklı yayın yok](2026-12-30-trg-051-ispanak.md) | Ispanak | TR | B | no_field_proven | Otomatik tarama |
+| 2026-12-30 | [Pamuk: İlaçlama (bitki koruma) işinde yazılım & yapay zekâ: dünyada 123 yayın var, TR kaynaklı yayın yok](2026-12-30-trg-049-pamuk.md) | Pamuk | TR | B | field_reported | Otomatik tarama |
 | 2026-12-28 | [Taze fasulye: Budama, seyreltme & uç alma işinde makine & donanım: dünyada yalnızca 4 yayın; aynı gruptaki ürünlerde bu iş için ortanca 25 yayın](2026-12-28-trg-091-taze-fasulye.md) | Taze fasulye | TR+EU | D | insufficient_evidence | Otomatik tarama |
 | 2026-12-28 | [Biber: Biber serası artığının taşınma riski ve muz gibi başka ürünlerde toprak hastalıklarını baskılamada kullanılabilirliği — su kullanımı ve su kirliliğiyle kesişimi](2026-12-28-trg-047-biber.md) | Biber | TR | B | field_reported | Otomatik tarama |
 | 2026-12-28 | [Hıyar: Kış aylarında sera ısıtma enerji maliyeti — iklim ve emisyonla kesişimi](2026-12-28-trg-046-hiyar.md) | Hıyar | TR+EU | A | field_reported | Otomatik tarama |

@@ -1,0 +1,308 @@
+{
+ "id": "layer:c45:residue:digi",
+ "created": "2026-12-30T06:18:33.131863+00:00",
+ "candidate": {
+  "id": "layer:c45:residue:digi",
+  "type": "layer",
+  "crop": "c45",
+  "op": "residue",
+  "layer": "digi",
+  "w": 8,
+  "tr": 2,
+  "es": 2,
+  "eu": 4,
+  "score": 0.927,
+  "regulations": [
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act",
+   "eu-wfd-food-waste",
+   "tr-aniz-yakma"
+  ],
+  "target": "",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ],
+  "other_layer": "mech",
+  "other_w": 75
+ },
+ "query": "(almond) AND (\"crop residue\" OR residues OR \"agricultural waste\" OR \"pruning residues\" OR byproduct OR \"by-product\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+ "published": true,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.7-flash",
+   "date": "2026-12-30",
+   "status": "ok",
+   "reason": "",
+   "content": {
+    "relevant": true,
+    "relevance_reason": {
+     "tr": "Badem kabuğu ve küspesi gibi tarımsal artıkların biyoekonomiye kazandırılmasında piroliz ve kompozit üretim süreçlerinin yazılım ve yapay zekâ ile modellenmesi literatürde karşılık bulmaktadır.",
+     "en": "Modeling pyrolysis and composite manufacturing processes using software and artificial intelligence for valorizing agricultural residues such as almond shells and husks into the bioeconomy is represented in literature."
+    },
+    "tr": {
+     "title": "Badem Artık ve Atık İşleme Süreçlerinde Yazılım ve Yapay Zekâ Uygulamaları",
+     "finding": "Bu analize göre badem işleme atıklarının değerlendirilmesinde yapay zekâ çalışmaları sınırlı sayıda olup, mevcut araştırmalar temel olarak piroliz ile biyokömür verim tahmini ve polimer kompozitlerin mekanik dayanım optimizasyonuna odaklanmaktadır.",
+     "problem": "Badem kırma ve işleme süreçlerinden çıkan kabuk ve küspelerin değişken fiziksel yapısı, termokimyasal (piroliz) veya mekanik (kompozit) geri kazanım süreçlerinde dengesiz ürün kalitesine ve yüksek işlem maliyetine yol açmaktadır; geleneksel doğrusal modelleme yöntemleri bu değişkenliği karşılamada yetersiz kalmaktadır.",
+     "existing": [
+      {
+       "what": "Badem küspesinden biyokömür veriminin yapay zekâ ve regresyon modelleriyle tahmini",
+       "where": "Türkiye",
+       "how": "37–850 °C sıcaklık, 1–150 dk kalış süresi ve 10–60 °C/dk ısıtma hızına sahip kontrollü piroliz verileri regresyon, topluluk ve Gauss Süreç Regresyonu (GPR) algoritmalarıyla modellenmiştir.",
+       "pros": "GPR yaklaşımı doğrusal olmayan ilişkileri başarıyla yakalayarak yüksek doğruluk (R2 ≈ 0.99, RMSE ≈ 0.06) sağlamıştır.",
+       "cons": "Doğrusal modeller düşük başarım (R2 < 0.95) göstermiş olup modeller sınırlı deneysel veri setine dayanmaktadır; gerçek zamanlı reaktör denetimine uyarlanmamıştır.",
+       "source_dois": [
+        "10.3390/su18105203"
+       ]
+      },
+      {
+       "what": "Badem kabuğu takviyeli kompozitlerin mekanik özelliklerinin yapay sinir ağları (ANN) ve optimizasyon yöntemleriyle tahmini",
+       "where": "Cezayir, Irak, Ürdün, Güney Kore, Kuveyt, Filistin, Romanya, Suudi Arabistan, Türkiye, Tayvan",
+       "how": "Badem kabuğu parçacıkları %10, %15 ve %25 ağırlık oranlarında epoksi matrise katılmış, çekme mukavemeti ANN ve Yanıt Yüzeyi Yöntemi (RSM) ile analiz edilmiştir.",
+       "pros": "ANN modelleri gerilme, birim şekil değiştirme ve Young modülünü 0.99'a yakın korelasyonla doğru tahmin edebilmiştir.",
+       "cons": "Yüksek dolgu oranlarında badem parçacıklarında topaklanma ve mikro boşluklar oluşmuş, süneklik kaybı yaşanmıştır.",
+       "source_dois": [
+        "10.1016/j.jmrt.2026.07.281"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "GPR Tabanlı Dinamik Piroliz Kontrol Yazılımı",
+       "how": "Piroliz reaktör sensörlerinden alınan anlık sıcaklık ve ısıtma hızı verilerini işleyen, GPR algoritmasını kullanarak badem küspesi girdisindeki dalgalanmalara göre ısıtma parametrelerini (37–850 °C ve 10–60 °C/dk aralıklarında) dinamik ayarlayan gömülü denetim yazılımı geliştirilecektir.",
+       "difference": "mevcut çözümden farkı: Statik ve deneysel veriyle sınırlı GPR modellemesini, reaktör üzerinde kapalı çevrim çalışan gerçek zamanlı bir kontrol yazılımına dönüştürmesidir.",
+       "overcomes": [
+        "Bitki ve ürün değişkenliği",
+        "Veri & bağlantı"
+       ],
+       "effect_assumptions": "Enerji tasarrufu ve biyokömür verim kararlılığı, reaktör sensörlerinin doğruluğuna ve kontrol algoritmasının düşük işlem gecikmesine bağlıdır.",
+       "regulation_fit": "Tarımsal atıkların yakılmasını önleyerek tr-aniz-yakma kapsamındaki atık bertaraf zorluklarına alternatif oluşturur; yazılım bileşeni eu-cra güvenlik kriterlerine uygun geliştirilmelidir.",
+       "premortem": "Badem atık partisinin nem ve partikül boyutundaki aşırı sapmaların GPR modelinin eğitim sınırlarını aşarak hatalı sıcaklık komutları üretmesi.",
+       "min_experiment": "Pilot bir piroliz fırınında badem küspesiyle 5 farklı hedef sıcaklıkta deneme yapılarak R2 değerinin 0.98 üzerinde tutulabilmesi."
+      },
+      {
+       "title": "Badem Atığı Katkılı Biyo-Kompozit Reçete ve Optimizasyon Platformu",
+       "how": "Badem kabuğu kırma tesisleri ile polimer üreticilerini buluşturan, kabuk parçacık boyutu ve dolgu oranına (%10-25 aralığı) bağlı olarak ANN tabanlı mekanik dayanım tahmini sunan bulut tabanlı bir hizmet modeli kurulacaktır.",
+       "difference": "mevcut çözümden farkı: Laboratuvarda izole kalan ANN ve RSM modellerini, atık tedarikçisi ile sanayi alıcısını bağlayan ticarileşmiş bir optimizasyon servisi olarak sunmasıdır.",
+       "overcomes": [
+        "Bitki ve ürün değişkenliği"
+       ],
+       "effect_assumptions": "Ekonomik değer kazanımı, kompozit üreticilerinin biyo-dolgu kabulüne ve kabuk öğütme kalitesinin homojenliğine bağlıdır.",
+       "regulation_fit": "İşleme atıklarının katma değerli malzemeye dönüşümünü destekleyerek eu-wfd-food-waste hedefleriyle uyum sağlar; veri paylaşımında eu-data-act ilkeleri gözetilir.",
+       "premortem": "Polimer üreticilerinin saf petrokimyasal dolgulara kıyasla badem kabuğundaki topaklanma riskini tolere edemeyerek platform reçetelerine güvenmemesi.",
+       "min_experiment": "Platform üzerinden üretilen optimum reçeteye göre hazırlanan 10 adet test numunesinin ASTM D3039 standardında çekme testine tabi tutularak öngörülen mukavemeti sağlaması."
+      }
+     ]
+    },
+    "en": {
+     "title": "Software and Artificial Intelligence Applications in Almond Residue and Waste Processing",
+     "finding": "According to this analysis, artificial intelligence studies on almond processing waste valorization are limited, with existing literature predominantly focusing on biochar yield prediction via pyrolysis and mechanical property optimization of polymer composites.",
+     "problem": "The physical heterogeneity of almond shells and husks from cracking facilities leads to fluctuating product quality and elevated operational costs in thermochemical (pyrolysis) or mechanical (composite) valorization pathways; conventional linear models fail to capture these non-linear dynamics.",
+     "existing": [
+      {
+       "what": "Biochar yield prediction from almond husks using machine learning and regression algorithms",
+       "where": "Türkiye",
+       "how": "Data from controlled pyrolysis spanning 37–850 °C temperature, 1–150 min residence time, and 10–60 °C/min heating rate were modeled using linear, ensemble, and Gaussian Process Regression (GPR) models.",
+       "pros": "The GPR approach captured complex non-linear relationships with high predictive accuracy (R2 ≈ 0.99, RMSE ≈ 0.06).",
+       "cons": "Linear models exhibited limited accuracy (R2 < 0.95), and the models remain confined to limited experimental datasets without real-time process implementation.",
+       "source_dois": [
+        "10.3390/su18105203"
+       ]
+      },
+      {
+       "what": "Predicting mechanical characteristics of almond shell-reinforced composites using artificial neural networks (ANN) and optimization techniques",
+       "where": "Algeria, Iraq, Jordan, South Korea, Kuwait, Palestine, Romania, Saudi Arabia, Türkiye, Taiwan",
+       "how": "Almond shell particles at 10%, 15%, and 25% weight fractions were compounded into epoxy matrices, and tensile properties were modeled via ANN and Response Surface Methodology (RSM).",
+       "pros": "ANN models accurately predicted tensile stress, strain, and Young's modulus with correlation coefficients approaching 0.99.",
+       "cons": "At higher loading rates, particle agglomeration and microvoid formation led to reduced ductility and elongation.",
+       "source_dois": [
+        "10.1016/j.jmrt.2026.07.281"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "GPR-Based Dynamic Pyrolysis Control Software",
+       "how": "An embedded control software will be developed to ingest real-time temperature and heating rate telemetry from pyrolysis reactors, using GPR models to dynamically adjust furnace setpoints (within 37–850 °C and 10–60 °C/min) against feedstock variations.",
+       "difference": "mevcut çözümden farkı: Transforms static laboratory-bound GPR modeling into a closed-loop, real-time control software deployed directly on reactor hardware.",
+       "overcomes": [
+        "Bitki ve ürün değişkenliği",
+        "Veri & bağlantı"
+       ],
+       "effect_assumptions": "Energy efficiency and biochar yield stability depend on reactor sensor precision and low software processing latency.",
+       "regulation_fit": "Provides an alternative to open burning addressed under tr-aniz-yakma; digital components must align with eu-cra cybersecurity requirements.",
+       "premortem": "Unmodeled fluctuations in moisture or particle sizing exceeding GPR training distributions, causing incorrect temperature adjustments.",
+       "min_experiment": "Conducting trials across 5 target temperature setpoints in a pilot reactor with almond husks, verifying that R2 remains above 0.98."
+      },
+      {
+       "title": "Almond Residue-Reinforced Bio-Composite Formulation Platform",
+       "how": "A cloud-based formulation service connecting almond shell aggregators with composite manufacturers, utilizing ANN models to recommend optimal filler ratios (within 10-25%) and processing conditions.",
+       "difference": "mevcut çözümden farkı: Elevates standalone academic ANN/RSM studies into a commercial multi-stakeholder formulation-as-a-service platform.",
+       "overcomes": [
+        "Bitki ve ürün değişkenliği"
+       ],
+       "effect_assumptions": "Economic viability depends on industrial adoption of bio-fillers and consistent particle size preparation from shell processors.",
+       "regulation_fit": "Promotes valorization of agro-industrial by-products supporting eu-wfd-food-waste circularity; machine and operational data exchanges comply with eu-data-act.",
+       "premortem": "Polymer processors rejecting bio-waste inputs due to interfacial agglomeration risks compared to conventional standardized fillers.",
+       "min_experiment": "Validating 10 standardized test samples fabricated according to platform-generated formulas under ASTM D3039 tensile testing."
+      }
+     ]
+    },
+    "proposals_meta": [
+     {
+      "type": "software",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "medium",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-cra",
+       "tr-aniz-yakma"
+      ],
+      "source_dois": [
+       "10.3390/su18105203"
+      ],
+      "novelty_query": "almond AND biochar AND pyrolysis AND \"gaussian process regression\""
+     },
+     {
+      "type": "business",
+      "grades": {
+       "problem": "medium",
+       "evidence": "strong",
+       "regulation": "medium",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-data-act",
+       "eu-wfd-food-waste"
+      ],
+      "source_dois": [
+       "10.1016/j.jmrt.2026.07.281",
+       "10.1371/journal.pone.0341273"
+      ],
+      "novelty_query": "\"almond shell\" AND composite AND \"neural network\" AND optimization"
+     }
+    ]
+   },
+   "relevance": {
+    "tr": "Badem kabuğu ve küspesi gibi tarımsal artıkların biyoekonomiye kazandırılmasında piroliz ve kompozit üretim süreçlerinin yazılım ve yapay zekâ ile modellenmesi literatürde karşılık bulmaktadır.",
+    "en": "Modeling pyrolysis and composite manufacturing processes using software and artificial intelligence for valorizing agricultural residues such as almond shells and husks into the bioeconomy is represented in literature."
+   },
+   "sources": [
+    {
+     "doi": "10.1016/j.spc.2021.07.004",
+     "title": "Life Cycle Assessment of various biorefinery approaches for the valorisation of almond shells",
+     "year": 2021,
+     "countries": [
+      "ES"
+     ]
+    },
+    {
+     "doi": "10.1016/j.jmrt.2026.07.281",
+     "title": "Artificial intelligence and statistical analysis -driven prediction and optimization of tensile properties in biomass/resin epoxy composites",
+     "year": 2026,
+     "countries": [
+      "DZ",
+      "IQ",
+      "JO",
+      "KR",
+      "KW",
+      "PS",
+      "RO",
+      "SA",
+      "TR",
+      "TW"
+     ]
+    },
+    {
+     "doi": "10.5109/7160916",
+     "title": "Optimization in Flexural and Physical Behavior of Agricultural Waste Reinforced Epoxy Based Polymer Matrix Composite by Taguchi Technique",
+     "year": 2023,
+     "countries": []
+    },
+    {
+     "doi": "10.3390/su18105203",
+     "title": "Integrating Experimental Pyrolysis and Machine Learning for Sustainable Biochar Yield Prediction from Lignocellulosic Waste",
+     "year": 2026,
+     "countries": [
+      "TR"
+     ]
+    },
+    {
+     "doi": "10.55905/revconv.16n.10-119",
+     "title": "Drying system via solar energy and heat accumulator for almond's cocoa",
+     "year": 2023,
+     "countries": [
+      "BR"
+     ]
+    },
+    {
+     "doi": "10.1371/journal.pone.0341273",
+     "title": "Machinability and tribological optimization of origami-inspired Almond Shell–PMMA via RSM, ML, and TOPSIS",
+     "year": 2026,
+     "countries": [
+      "IN",
+      "OM"
+     ]
+    },
+    {
+     "doi": "10.1016/j.energy.2024.133441",
+     "title": "Economic viability assessment of bioenergy production from agroindustrial wastes through fast pyrolysis",
+     "year": 2024,
+     "countries": [
+      "ES"
+     ]
+    },
+    {
+     "doi": "10.1093/af/vfaf032",
+     "title": "Circular bioeconomy in livestock production: harnessing crop by-products in MERCOSUR/MERCOSUL",
+     "year": 2025,
+     "countries": [
+      "BR",
+      "CA",
+      "FR",
+      "MX",
+      "PY"
+     ]
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "Bitki ve ürün değişkenliği",
+     "en": "Plant and produce variability",
+     "n": 1
+    },
+    {
+     "tr": "Veri & bağlantı",
+     "en": "Data & connectivity",
+     "n": 1
+    }
+   ],
+   "novelty": [
+    {
+     "query": "almond AND biochar AND pyrolysis AND \"gaussian process regression\"",
+     "count": 1,
+     "seen": false
+    },
+    {
+     "query": "\"almond shell\" AND composite AND \"neural network\" AND optimization",
+     "count": 0,
+     "seen": false
+    }
+   ],
+   "checks": {
+    "issues": []
+   }
+  },
+  "audit": null
+ }
+}

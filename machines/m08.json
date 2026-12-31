@@ -1,0 +1,627 @@
+{
+ "machine": "m08",
+ "group": "sowing",
+ "tr": "hassas ekim makinesi",
+ "en": "precision planter",
+ "es": "sembradora monograno",
+ "date": "2026-12-31",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El cultivo de girasol en Siembra Directa: El reto de implantar con éxito esta oleaginosa sin laborear",
+   "text": "",
+   "outlet": "Interempresas Media",
+   "date": "2025-05-20",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNWpYM2czX1BjX2paejhQUUNSRnZWX3B2V0c4ZWlrbTMwbzRHWFlVcURDT0lSQVZSSjYzZkl3MFo1dENjY0Y3T1R5Tl84bXlwenZldllXUjRHSVk1SkIzdWxMejJ2S2xISVgwektqWnVXZ0kwdjhfem1XdVZtOW9QUUQ2T2gyMFVJdTc4MXhyMDVrb24yeUFoVFN4QnRLWHlYOHZqcmFFeXF0enJvTTRSYkpHa21jd0w2bDAyU1RWMEhIQzRnMTkzVTdyZ253NkNTNUQ0SFBvTQ?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Experiencias y casos prácticos en siembra directa: eficiencia y rentabilidad como principales objetivos",
+   "text": "",
+   "outlet": "Interempresas Media",
+   "date": "2024-07-05",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZjZuNF9wc253YnVXVDd0MEdtOVFpa0twbnNBMTRtbE5NbXR5b3gxbXk5YkxGcjBlR2tJc2pqY0hRM3RDRFBOVWVfVkRSejlMU0Y4cTAzbmlsZ0F0N3lkbzNWTVRheGF0NklKZmpjSjR1cDgyZnFPUFpkVjItakN3dzRPOFNzRGJmR2hDb1dnRmVfTjBoa0dUM0dmN2MyeW1OV0hwQnozUzhiMkZnbWtYZHJELXYyZDBnTXNKdXF2Z0lrSXVnNUFsWldiQ2VBN2QxZGd2MGFLRk4ta3BtNnhqUnE1cw?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Want Better ROI From Precision Ag? Start With These Upgrades",
+   "text": "",
+   "outlet": "Successful Farming",
+   "date": "2026-07-24",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNam1kRnF5Z3Bsc2tuUG1IcnBwOWZxbjc3bmNJLTBrN0YwbXdQbGhWSlZVcE4zR0ZwcnFoQU84cUxPbktaalhicFZMV1loWk5VelBJdFlsMGZFNjBMTWtYU0JCSUk4VUtPbkp4NnJNaXByX25Ma0VwV2VUUDRZZEV2V0EyQzlaMU9Qc3RnbE9tOHJrQUkyLXRrTU1NTHI?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "On Test: Vaderstad Tempo F8 precision planter",
+   "text": "",
+   "outlet": "Farmers Guardian",
+   "date": "2025-08-15",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQjU4bFR2NV95ekxIZkdZM091QUtIUHNVZTNILXRGbDJ3eFFkNFp1Vnh1ZlZ2NVhIY2RPTFMwZ2ZjQWR4OVNZdEs3a1FZTlJmS3UzanBCMVlINTZxUWU2cHZ6UDg3ckVrV3d6RWpUMzdsSXZieGdkazloTFRmWllLQnNiU3lRTW1zQ0dtRFlEeWFfdXc?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Economic Digest: A Snapshot of Nepal’s Business News",
+   "text": "",
+   "outlet": "Khabarhub",
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1MnhleGR5NUdCaVp5c2VVcjZoUEdCemFZbjhNY0dsbUp6Y0hsRjJicnJCMGJKTVUxQVdQS2xDR3Q5X09XaVMzRUhlN0JKOFJldnhjbWlxX20?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mechatronics- A Concept toward the Precision Planter",
+   "text": "Farm mechanization is the key to provide a number of economic and social advantages to farmers. The most important of the economic benefits is the enhanced yield that comes as a result of increased mechanisation. Combination of mechanical linkage or systems replacing by some electronic components it’s become mechanical + Electronics = Mechatronics. Linear actuator is best example of mechatronics in term of combination of electronic and mechanical. In linear actuator no need to any hydraulic link, distributor, oil tank, hydraulic pump. In some cases its give better then the hydraulic control actuating devices. If we use mechatronics technologies into agriculture sector there have helpful in controlling system and compactness in whole mechanism.",
+   "outlet": "Ergonomics International Journal",
+   "date": "2022",
+   "url": "https://doi.org/10.23880/eoij-16000282",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S6"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and experiment of balance and low-loss air allotter in air pressure maize precision planter",
+   "text": "",
+   "outlet": "Nongye gongcheng xuebao",
+   "date": "2016",
+   "url": "https://openalex.org/W2746200155",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S7"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and Development of Precision Planter for Paddy Direct Seeding",
+   "text": "A study was undertaken to design and develop a precision planter for direct seeding of paddy to overcome the problems faced in direct seeding with respect to seed rate and spacing. Physical and engineering properties of paddy seeds of three varieties (PUSA1121, PUSA-44 and BPT-5204) representing long, medium, and small-sized paddy seed were used for selection of design values of planter components. Based upon laboratory performance, an optimum size metering plate, forward speed of operation, and angle of inclination were selected; and a prototype of a tractor-drawn 9-row precision paddy planter with electronic metering was developed. Performance results indicated a mean seed spacing of 150.1 mm (closer to recommended 150 mm), 90.5 % highest quality feed index, 5.7 % lowest miss index and 6.2 % multiple index, minimum seed damage of 0.38 % and optimum seed rate of 20.15 kg.ha-1 (closer to",
+   "outlet": "Journal of Agricultural Engineering (India)",
+   "date": "2020",
+   "url": "https://doi.org/10.52151/jae2018551.1723",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S8"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Non-destructive compaction-force prediction in a no-till precision planter using segmented LOOCV-DNN-Attention",
+   "text": "Uniform post-sowing compaction reduces moisture evaporation and enhances the contact between seed and soil, thereby optimising the growing environment for the seed. Detection of the compaction force during the seeding process is a prerequisite for actively stabilising the compaction force. The aim of this study was to develop a non-destructive prediction method for the compaction force in a no-till precision planter based on a deep neural network with an attention mechanism (DNN-Attention). The model takes the target compaction force, working speed, triaxial acceleration, and triaxial angle as input variables, and predicts the actual compaction force as the output, with actual measurements of the compaction force made by a force sensor used as the ground truth for training and validation of the model. The proposed prediction method is intended to replace direct force sensing in practical",
+   "outlet": "Revista Brasileira de Engenharia Agrícola e Ambiental",
+   "date": "2026",
+   "url": "https://doi.org/10.1590/1807-1929/agriambi.v30n5e299362",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S9"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development of an electric-driven control system for a precision planter based on a closed-loop PID algorithm",
+   "text": "",
+   "outlet": "Computers and Electronics in Agriculture",
+   "date": "2017",
+   "url": "https://doi.org/10.1016/j.compag.2017.01.028",
+   "countries": [
+    "CN",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S10"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Using piezoelectric impact sensors for seed detection in precision planters",
+   "text": "Accurate seed placement plays a crucial role in crop establishment and yield potential in precision agriculture. Real-time seed detection allows for monitoring planter performance, identifying missed or multiple seed drops, and optimizing in-field operations. Conventional sensing technologies, such as optical and photoelectric systems, can provide high accuracy but are often affected by environmental conditions, expensive, and mechanically complex. Piezoelectric impact sensors, which convert mechanical shocks from seed impacts into electrical signals, offer a low-cost, durable, and sensitive alternative suitable for harsh farming environments. This review discusses the principles, benefits, and limitations of piezoelectric impact sensors for monitoring and controlling seed flow in precision planters, rather than directly improving the planter’s metering accuracy. It emphasizes how impact",
+   "outlet": "RURAL DEVELOPMENT 2019",
+   "date": "2025",
+   "url": "https://doi.org/10.15544/rd.2025.015",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S11"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development and performance evaluation of an automatic section control system for corn precision planters",
+   "text": "",
+   "outlet": "Computers and Electronics in Agriculture",
+   "date": "2023",
+   "url": "https://doi.org/10.1016/j.compag.2023.107670",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S12"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and Evaluation of a Pneumatic Metering Mechanism for Power Tiller Operated Precision Planter",
+   "text": "Power tiller is the most common prime mover in medium and marginal farms due to its light weight, compact design and low cost. Many attachments for power tiller have been developed except for precision pneumatic planter which is necessary to plant irregular, small and expensive seeds. In the present work, a pneumatic seed metering mechanism was designed for the power tiller operated 3-row precision planter. It was tested for planting soybean, pigeon pea and corn seeds at 20 cm spacing. The best design and operating parameters of the modular seed metering device were identified by conducting experiments on the sticky belt test stand considering various performance indices on the basis of pareto dominance criterion. The seed metering disc having 8 holes of 3.5 mm diameter on pitch circle diameter of 116 mm and operated at 0.11 ms -1 peripheral speed and 6 kPa suction were found to be the b",
+   "outlet": "Current Science",
+   "date": "2018",
+   "url": "https://doi.org/10.18520/cs/v115/i6/1106-1114",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S13"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "DESIGN AND EXPERIMENT OF REMOTE CONTROL PRECISION PLANTER FOR CHINESE CABBAGE VEGETABLE",
+   "text": "The planting area and yield of Chinese cabbage vegetable in China are large, but the level of mechanized operations is lower. One of the reasons is that sizes of them are too small to control the seeding rate accurately by the seeding machine. In order to solve this problem, a novel small precision vegetable planter was developed. The main structure and technical parameters of the novel prototype were introduced and an experiment was conducted to conﬁrm the performance of the prototype. A mini crawler type tractor and a pusher remote manipulator system were employed as mating power so that the prototype can be used for sowing in greenhouse, and hill and mountainous region. An inside-ﬁlling pneumatic centralized metering device was applied specially for the purpose of sowing the small seeds precisely, which enables to suck very small seeds singly via suction holes. The experimental result",
+   "outlet": "International Journal of Robotics and Automation",
+   "date": "2018",
+   "url": "https://doi.org/10.2316/journal.206.2018.2.206-5536",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S14"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Instantaneous downforce variability and seed firmer yield performance of a precision planter",
+   "text": "The performance of modern precision planters is influenced by a complex relationship between machine settings, soil conditions, and management practices. A primary goal in modern row-crop farming is to maximize planting efficiency by increasing ground speed. To achieve this, attachments like seed firmers are often used to lessen the negative effects of planting at high speed. However, the effectiveness of these components and the planter's operational dynamics across the highly variable conditions found within and between fields are not completely understood. This research combines two studies to investigate how planter settings and field conditions interact to affect operational dynamics and crop yield. The first study quantified the effects of planting depth and field type (irrigated and non-irrigated) on the operational dynamics of a row-crop planter. A two-year field experiment was c",
+   "outlet": "K-State Research Exchange (Kansas State University)",
+   "date": "2026",
+   "url": "https://openalex.org/W7217052528",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S15"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Structural Design and Simulation Analysis of a Dual-Row Pneumatic Vegetable Precision Planter",
+   "text": "In order to solve the problems of domestic and foreign vegetable precision metering devices that easily damage seeds and have low seeding efficiency and poor qualification rate, this paper designs a one-machine for two-row pneumatic combination seeder, which is mainly composed of a pneumatic seeding mechanism and a honeycomb seeding mechanism. The mechanism and other components and theoretical analysis of the working process of the combined seed metering device clarifies the minimum negative pressure for adsorbing a seed during the suction stage, along with the negative pressure required for the seed-carrying stage. It also establishes the seeding speed and movement during planting with the trajectory parameter equation and uses ADAMS software to conduct virtual experiments on the influence of the number of holes, diameters, and heights of different types of honeycomb seeding disks on th",
+   "outlet": "Processes",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/pr11061803",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S16"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design, Development and Performance Evaluation of a Pneumatic Precision Planter for Multi-Seed Sowing",
+   "text": "With the rising demand for precision agriculture, a demand for accurate and efficient seed-sowing systems to save seeds, lessen labour needs and enhance crop productivity has emerged. Manual sowing practices with conventional methods are prone to non-uniform planting of the seeds and seed spacing, especially for crops like cotton where uniform crop establishment is critical. In order to overcome these restrictions a new pneumatic precision seed-sowing planter has been designed and developed, which allows the precise and controlled placement of individual seeds. A pneumatic seed-metering principle is used with the developed planter, which allows for accurate seed pickup and delivery and minimizes seed damage and double or no seed delivery. This system comprises a mild-steel frame, seed hopper, aspirator blower, pneumatic indexing plate, furrow opener, ground wheel, chain and sprocket powe",
+   "outlet": "Natural Resources for Human Health",
+   "date": "2026",
+   "url": "https://doi.org/10.53365/nrfhh.445",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S17"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Optimal Design and Experiment of Critical Components of Hand-Pushing Corn Plot Precision Planter",
+   "text": "The mechanized sowing operation of corn breeding can improve test accuracy and efficiency and speed up the test process. In view of the problems of low flexibility, high price, and poor sowing quality of the current seeder in corn breeding experiments, the critical components of a hand-pushing corn plot precision planter were optimized. Through the analysis of the relative motion between corn seed and the hole seed-metering wheel, the hole diameter range and hole depth range of the hole seed-metering wheel were determined as 13~19 mm and 6~12 mm, respectively. The chamber structure was optimized to improve the seed filling performance under the condition of a small number of seeds. The angle range between the connecting plate and the horizontal line (ACP) and the angle range between the back plate and the horizontal line (ABP) were 35~55° and 40~70°, respectively. EDEM was used to simula",
+   "outlet": "Agriculture",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/agriculture12122103",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S18"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "DESIGN AND EXPERIMENT OF FILM LAYING QUALITY MONITORING SYSTEM FOR COTTON PRECISION PLANTER",
+   "text": "To realize real-time monitoring of film laying process of cotton precision planter and improve intelligent level of cotton precision planter, based on advanced morphological filtering method and graphical programming of Labview software, a film laying quality monitoring system of cotton precision planter is designed. Using the Vision Assistant visual assistant, the system uses a color extraction function to convert colors to grayscale images. It uses LOOKup Table function and FFT filter function to perform grayscale transformation, binarization and advanced morphological filtering on it respectively. It then uses basic morphology to acquire various components in the plastic film image. It realizes the monitoring of parameters such as the width of the daylighting surface, the side length or seam length of the mechanical damaged part, and the width of the film edge covering soil. The perfo",
+   "outlet": "INMATEH Agricultural Engineering",
+   "date": "2023",
+   "url": "https://doi.org/10.35633/inmateh-70-37",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S19"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "An IGWO-BP-based seeding depth detection system for no-till precision planters",
+   "text": "Seeding depth is a key indicator for the evaluation of seeding quality, and has a significant impact on crop emergence and yield. However, accurate measurement of the seeding depth in a closed trench during the seeding process remains a challenge in the field of precision corn seeding. To solve these problems, this study presents a depth detection system based on IGWO-BP, in which a multi-sensor data fusion methodology is employed. Two filtering methods, particle filtering and Savitzky-Golay (SG) filtering, were compared for noise reduction in the force sensor data. The results show that SG filtering achieved the best noise reduction performance. The performance of seeding depth prediction models constructed based on the GWO-BP algorithm and the IGWO-BP algorithm was compared and analysed, and the results indicated that the IGWO-BP model achieved the best performance, with R2 = 0.91, MAE",
+   "outlet": "Revista Brasileira de Engenharia Agrícola e Ambiental",
+   "date": "2026",
+   "url": "https://doi.org/10.1590/1807-1929/agriambi.v30n3e298430",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S20"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Sowing Depth Monitoring System for High-Speed Precision Planters Based on Multi-Sensor Data Fusion",
+   "text": "High-speed precision planters are subject to high-speed (12~16 km/h) operation due to terrain undulation caused by mechanical vibration and sensor measurement errors caused by the sowing depth monitoring system's accuracy reduction problems. Thus, this study investigates multi-sensor data fusion technology based on the sowing depth monitoring systems of high-speed precision planters. Firstly, a sowing depth monitoring model comprising laser, ultrasonic, and angle sensors as the multi-sensor monitoring unit is established. Secondly, these three single sensors are filtered using the Kalman filter. Finally, a multi-sensor data fusion algorithm for optimising four key parameters in the extended Kalman filter (EKF) using an improved sparrow search algorithm (ISSA) is proposed. Subsequently, the filtered data from the three single sensors are integrated to address the issues of mechanical vibr",
+   "outlet": "Sensors",
+   "date": "2024",
+   "url": "https://doi.org/10.3390/s24196331",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S21"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Influence of ground wheel encoder resolution on the performance of an electrically driven corn precision planter",
+   "text": "",
+   "outlet": "Computers and Electronics in Agriculture",
+   "date": "2026",
+   "url": "https://doi.org/10.1016/j.compag.2026.111554",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S22"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design of a Two-Wheel Tractor-Based Weeder Incorporated on an Existing Precision Planter Under Minimum Tillage",
+   "text": "Weed infestation poses a significant threat to agricultural productivity, especially among smallholder farmers practicing conservation agriculture (CA) in Southern Africa. Current weed control methods employed by these farmers are deemed inefficient. To address this, a 14 HP diesel engine-powered, mechanical disc-type weeder mounted on a two-wheel tractor (2WT) was designed, fabricated, and field-tested under minimum tillage conditions. Integration of an existing precision planter into the weeder aimed to streamline planting and weeding operations for improved timeliness. Prior to technical development, a structured interview with a selected group of farmers identified key design themes. Utilizing the quality function deployment (QFD) technique, qualitative interview data were translated into definitive technical specifications, considering general farmer requirements. Respondent inputs ",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2024",
+   "url": "https://doi.org/10.5281/zenodo.18171988",
+   "countries": [
+    "ZM"
+   ],
+   "via": "OpenAlex",
+   "id": "S23"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Development of an Electric-Driven Control System for a High-Speed Precision Planter Based on the Double Closed-Loop Fuzzy PID Algorithm",
+   "text": "In order to solve the problems of traditional seeders, such as low seeding efficiency, tangled straw, a large amount of clay, easy ridge breakage in sowing operations, low qualified rate of high-speed seeding, and poor uniformity, this paper takes the pneumatic corn planter as the research object, the Beidou automatic driving unit as the carrier, the CAN (Controller Area Network) bus as the communication medium, and the double closed-loop fuzzy PID (proportion-integral-derivative) algorithm as the control core and designs a high-speed precision corn seeding control system based on Beidou navigation. It solves the problems that exist in traditional planters. In the bench experiment, the stability of the system is judged by comparing the motor control accuracy with ordinary PID and measuring the motor response time of the system at different speeds. The bench test results show that when th",
+   "outlet": "Agronomy",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/agronomy12040945",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S24"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and Experiment of Stubble Chopping and Scattering Device Based on 2BMFJ-12 No-tillage Precision Planter",
+   "text": "Highlights A stubble chopping and scattering device based on 2BMFJ-12 no-tillage precision planter was modelled and developed. The optimal working parameters were obtained through theoretical analysis, flow field simulation, field test, and optimization combination test, The device improves the straw chopping and scattering ability of no-tillage planter. Technical support is provided for the development of conservation tillage equipment. Abstract. Aiming at the problems of poor stubble chopping quality of 2BMFJ-12 no-tillage precision planter, leading to slow stubble degradation rate, inconsistent seedlings emergence, and partial surface exposure, affecting tillage and crop yield at seedling stage, the stubble chopping and dispersal device was designed. The theoretical analysis of the corn stubble picking and chopping processes was carried out. The flow field characteristics in the volut",
+   "outlet": "Applied Engineering in Agriculture",
+   "date": "2021",
+   "url": "https://doi.org/10.13031/aea.14738",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S25"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of strip tillage and precision planters in irrigated and rainfed canola production systems in southern Alberta",
+   "text": "Conservation tillage practices, including no tillage (NT) and reduced tillage, are widely adopted in the Canadian prairies. However, managing crop residues in NT canola ( Brassica napus L.) systems can be challenging. This study evaluated strip tillage (ST) and precision planting (PP) in handling crop residues and improving canola emergence, growth, and yield. ST was compared to NT and conventional tillage (CT), while PP was compared to disc hoe (DH), narrow knife, and spreader openers for their effect on crop emergence and seed yield under both irrigated and rainfed conditions. The results indicated that PP was effective in improving uniformity with increased stand establishment (13%–17%). This was particularly evident in the irrigated CT systems, where 83% of sites showed a higher plant density. However, the DH opener outperformed the PP in improving seed yield (15%) due to its narrowe",
+   "outlet": "Canadian Journal of Plant Science",
+   "date": "2025",
+   "url": "https://doi.org/10.1139/cjps-2025-0045",
+   "countries": [
+    "CA"
+   ],
+   "via": "OpenAlex",
+   "id": "S26"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Low-cost turn compensation control system for conserving seeds and increasing yields from maize precision planters",
+   "text": "",
+   "outlet": "Computers and Electronics in Agriculture",
+   "date": "2022",
+   "url": "https://doi.org/10.1016/j.compag.2022.107118",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S27"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Systematic review of innovative seed metering mechanisms including belt-type battery-operated systems in precision planters",
+   "text": "This review systematically analyses belt-type battery-operated seed metering mechanisms within precision agricultural planters, providing a critical comparison with traditional seed metering technologies. Utilizing studies from 1970 to 2023 sourced from databases like Scopus and IEEE X-plore, this paper explores these mechanisms' technological advancements, design variations, and operational efficiencies. Belt-type mechanisms offer adaptability across various seed sizes and environmental conditions, significantly reducing seed damage. In contrast, battery-operated mechanisms provide crucial benefits in portability and flexibility, making them especially suitable for precision planting in remote areas. Both technologies have been found to enhance seed placement accuracy, streamline operational processes, and offer substantial labour savings over conventional methods. However, they also fa",
+   "outlet": "International Journal of Advanced Biochemistry Research",
+   "date": "2024",
+   "url": "https://doi.org/10.33545/26174693.2024.v8.i4sf.1007",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S28"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Sensor–algorithm co-design with two-dimensional optical sensing and spatiotemporal labelling for seed passage detection in precision planters",
+   "text": "",
+   "outlet": "Computers and Electronics in Agriculture",
+   "date": "2026",
+   "url": "https://doi.org/10.1016/j.compag.2026.112278",
+   "countries": [
+    "AR",
+    "LT",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S29"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and Test of Elastic Tooth Type Lateral Straw Clearing Roller Based on the Straw Clearing and Mulching No-Tillage Precision Planter",
+   "text": "Aiming at the problems of large soil disturbance, high power consumption and strong vibration during the operation of the 2BMFJ series straw clearing and mulching no-tillage precision planter with rigid teeth, an elastic tooth type lateral straw clearing roller was designed and the key parameters and values affecting the operation performance of the device were determined through theoretical analysis. Orthogonal test method was adopted to implement parameter combination improvement test with the length of tooth rod, the clearance of roller center from ground, the circumferential number of elastic teeth and the angular velocity of roller as test factors and straw clearing rate, power consumption and vibration intensity as performance evaluation indexes. The results showed that: all the factors had extremely significant effects on the straw clearing rate and power consumption performance e",
+   "outlet": "Sustainability",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/su14127238",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S30"
+  }
+ ],
+ "needs": [
+  {
+   "type": "inadequate",
+   "driver": "soil",
+   "crops": [
+    "ayçiçeği",
+    "mısır"
+   ],
+   "region": [
+    "ES",
+    "global"
+   ],
+   "sources": [
+    "S1",
+    "S25",
+    "S30"
+   ],
+   "tr": {
+    "title": "Doğrudan ve anıza ekimde anız kesme yetersizliği, yüksek toprak harabiyeti ve titreşim",
+    "statement": "Doğrudan ekim (siembra directa) ve anız örtülü korumalı işleme sistemlerinde anızın yetersiz doğranması ve katı dişli temizleyicilerin aşırı toprak işlemesi ekim kalitesini düşürmektedir.",
+    "shortfall": "Mevcut anıza hassas ekim makineleri (ör. 2BMFJ-12) anızı homojen doğrayıp dağıtamamakta, bu da yavaş anız çürümelerine ve düzensiz çimlenmeye yol açmaktadır. Katı dişli temizleyiciler ise yüksek güç tüketimi, aşırı toprak harabiyeti ve güçlü titreşime neden olmaktadır.",
+    "better_versions": "Esnek dişli yan anız temizleme silindirleri (elastic tooth type lateral straw clearing roller) ve optimize edilmiş anız doğrama-dağıtma aparatları.",
+    "why_not_adopted": "Esnek dişli düzeneklerin ve optimize parametrelerin ticari anıza ekim makinelerine entegrasyonu henüz kısıtlıdır.",
+    "requirement": "Toprağı aşırı bozmadan, yüksek titreşim ve güç tüketimi yaratmadan anızı etkili şekilde doğrayan ve karık hattından uzaklaştıran ekim aparatları geliştirilmelidir."
+   },
+   "en": {
+    "title": "Inadequate stubble residue management, excessive soil disturbance, and vibration in no-till seeding",
+    "statement": "In direct seeding and residue-covered conservation tillage, poor stubble chopping and aggressive rigid-tooth clearers impair seedbed quality and crop emergence.",
+    "shortfall": "Existing no-till precision planters fail to uniformly chop and scatter stubble, leading to slow residue decomposition and uneven seedling emergence. Rigid-tooth clearers cause severe soil disturbance, high power consumption, and intense vibration.",
+    "better_versions": "Elastic-tooth lateral straw clearing rollers and optimized stubble chopping and scattering devices.",
+    "why_not_adopted": "Field optimization and commercial integration of elastic straw-clearing parameters into standard planters remain limited.",
+    "requirement": "Attachments must chop stubble and clear straw from the planting row effectively without causing excessive soil disturbance, power draw, or severe vibration."
+   },
+   "strength": "strong",
+   "id": "m08-N1"
+  },
+  {
+   "type": "inadequate",
+   "driver": "precision_data",
+   "crops": [
+    "mısır",
+    "kanola"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S9",
+    "S15",
+    "S20",
+    "S21",
+    "S24"
+   ],
+   "tr": {
+    "title": "Yüksek hızlı ve anıza ekimlerde derinlik ve tohum-toprak baskı kuvveti kararsızlığı",
+    "statement": "Hassas ekim makinelerinde çalışma hızı arttıkça (12-16 km/s) veya anızlı/doğrudan ekim alanlarında zemin engebeleri ve mekanik titreşimler nedeniyle ekim derinliği ve tohum-toprak sıkıştırma kuvveti kararsızlaşmaktadır.",
+    "shortfall": "Mevcut derinlik ve baskı izleme sistemleri yüksek hızdaki titreşimlerden olumsuz etkilenmekte, kapalı ekim karığında derinliği doğru ölçememekte ve aktif baskı dengelemesi için doğrudan kuvvet sensörü kullanımında zorluk yaşamaktadır.",
+    "better_versions": "Lazer, ultrasonik ve açı sensörlerini Kalman/ISSA filtreleme ve yapay zeka tabanlı (IGWO-BP, DNN-Attention) tahmin algoritmalarıyla birleştiren çoklu sensör veri füzyon sistemleri.",
+    "why_not_adopted": "Yüksek hız dinamiklerinin ve tarla içi değişkenliklerin makine üzerindeki etkisi henüz tam anlaşılamamış olup doğrudan kuvvet sensörlerinin saha koşullarında kullanımı mekanik olarak karmaşık ve pahalıdır.",
+    "requirement": "Yüksek hızlarda ve engebeli arazide mekanik titreşimden etkilenmeyen, kapalı karıkta ekim derinliğini ve tohum-toprak baskısını gerçek zamanlı doğru tahmin edip ayarlayan kontrol sistemleri sağlanmalıdır."
+   },
+   "en": {
+    "title": "Seeding depth and compaction force instability during high-speed and no-till planting",
+    "statement": "As precision planter speeds increase (12-16 km/h) or under no-till conditions, terrain undulations and mechanical vibrations cause instability in seeding depth and seed-to-soil compaction force.",
+    "shortfall": "Existing monitoring systems suffer accuracy loss from high-speed vibration, fail to accurately measure depth inside closed furrows, and struggle with direct force sensing for active compaction stabilization.",
+    "better_versions": "Multi-sensor data fusion systems integrating laser, ultrasonic, and angle sensors with Kalman/ISSA filtering and AI-based (IGWO-BP, DNN-Attention) predictive algorithms.",
+    "why_not_adopted": "High-speed operational dynamics and intra-field variability are not fully understood, and direct force sensors are mechanically complex and expensive for field use.",
+    "requirement": "Planter control systems must maintain accurate depth and compaction force prediction and adjustment at high speeds without performance loss from terrain vibration."
+   },
+   "strength": "medium",
+   "id": "m08-N2"
+  },
+  {
+   "type": "inadequate",
+   "driver": "small_farm_slope",
+   "crops": [
+    "soya fasulyesi",
+    "güvercin bezelyesi",
+    "mısır",
+    "çim lahanası"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S13",
+    "S14",
+    "S23"
+   ],
+   "tr": {
+    "title": "Küçük, eğimli ve seralarda çalışan iki tekerlekli traktörler için pnömatik hassas ekim eksikliği",
+    "statement": "Küçük ve marjinal işletmelerde veya seralarda/eğimli arazilerde kullanılan çapa makineleri ve iki tekerlekli traktörler (2WT) için küçük, düzensiz ve pahalı tohumları hassas ekecek pnömatik sistemler yetersizdir.",
+    "shortfall": "İki tekerlekli traktörler ve çapa makineleri için çeşitli aparatlar bulunsa da küçük veya düzensiz tohumları tek tek hassas atabilecek hafif/kompakt pnömatik ekim mekanizmaları veya korumalı işlemeli çapa-ekim kombinasyonları eksiktir.",
+    "better_versions": "Çapa makinesine monte 3 sıralı pnömatik ekim mekanizmaları, 2WT bazlı korumalı işlemeli çapa-ekim birleşimi ve paletli mini uzaktan kumandalı pnömatik sebze ekim makineleri.",
+    "why_not_adopted": "Geliştirilen prototipler küçük üreticilere yönelik geniş ölçekli ticari üretime yeterince geçmemiştir.",
+    "requirement": "Düşük güçlü iki tekerlekli motorlu araçlarla uyumlu, küçük ve pahalı tohumları zedelemeden hassas eken hafif pnömatik ekim üniteleri geliştirilmelidir."
+   },
+   "en": {
+    "title": "Lack of pneumatic precision planting equipment for power tillers and two-wheel tractors on small/sloped farms",
+    "statement": "Smallholder and greenhouse/mountainous farms using power tillers or two-wheel tractors (2WT) lack compact pneumatic precision planting systems for small, irregular, or high-value seeds.",
+    "shortfall": "Existing power tiller attachments lack integrated lightweight pneumatic metering capable of precisely placing small/irregular seeds or combining minimum tillage weeding with precision planting.",
+    "better_versions": "Power tiller-operated 3-row pneumatic seed metering devices, two-wheel tractor-based combined weeder-planters, and remote-controlled mini crawler pneumatic vegetable planters.",
+    "why_not_adopted": "Prototypes have not been widely commercialized or mass-produced for smallholder markets.",
+    "requirement": "Lightweight, compact pneumatic planting modules compatible with lower-horsepower two-wheel prime movers must be provided."
+   },
+   "strength": "medium",
+   "id": "m08-N3"
+  },
+  {
+   "type": "inadequate",
+   "driver": "crop_quality",
+   "crops": [
+    "çin lahanası",
+    "sebze"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S14",
+    "S16"
+   ],
+   "tr": {
+    "title": "Küçük taneli sebze tohumlarında yüksek tohum zedelenmesi ve düşük ekim verimliliği",
+    "statement": "Sebze ekiminde tohum boyutlarının son derece küçük olması nedeniyle mevcut ekim mekanizmaları tohumlara zarar vermekte ve düşük ekim verimliliği sunmaktadır.",
+    "shortfall": "Geleneksel ekim mekanizmaları çok küçük sebze tohumlarını zarar vermeden tek tek emip bırakmakta yetersiz kalmakta, yüksek boş veya çift atım oranına yol açmaktadır.",
+    "better_versions": "İçten dolumlu pnömatik tekil merkezcil mekanizmalar ve tek makinede iki sıra eken petekli/pnömatik kombine sebze ekim mekanizmaları.",
+    "why_not_adopted": "Farklı sebze tohumu boyut ve şekillerine göre pnömatik vakum plakalarının ve kombine mekanizmaların ayarlanması karmaşıktır.",
+    "requirement": "Çok küçük sebze tohumlarını zedelemeden emip hassas bırakabilen yüksek verimli pnömatik ekim plakaları ve mekanizmaları tasarlanmalıdır."
+   },
+   "en": {
+    "title": "High seed damage and low metering efficiency for small vegetable seeds",
+    "statement": "Extremely small seed sizes in vegetable crops lead to high seed damage and poor metering accuracy with standard precision planters.",
+    "shortfall": "Conventional seed metering devices damage small vegetable seeds and fail to achieve high single-seed pickup efficiency, resulting in high miss and multiple rates.",
+    "better_versions": "Inside-filling pneumatic centralized metering devices and dual-row pneumatic-honeycomb combined vegetable seeders.",
+    "why_not_adopted": "Customizing pneumatic pickup plates and dual-row combined mechanisms across diverse vegetable seed shapes is technically complex.",
+    "requirement": "Metering mechanisms must suction and drop tiny vegetable seeds undamaged with high single-seed qualification rates."
+   },
+   "strength": "medium",
+   "id": "m08-N4"
+  },
+  {
+   "type": "inadequate",
+   "driver": "precision_data",
+   "crops": [],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S11"
+   ],
+   "tr": {
+    "title": "Optik tohum sensörlerinin tozlu tarla koşullarında performans kaybı ve yüksek maliyeti",
+    "statement": "Hassas ekim makinelerinde tohum akışını, eksik (kaçırma) ve çift atımları izlemek için kullanılan geleneksel optik sensörler tozlu çevre koşullarından olumsuz etkilenmekte ve pahalı kalmaktadır.",
+    "shortfall": "Geleneksel optik ve fotoelektrik algılama sistemleri toz ve kir birikmesi nedeniyle doğruluk kaybı yaşamakta, yüksek maliyet ve mekanik karmaşıklık getirmektedir.",
+    "better_versions": "Mekanik darbeleri elektrik sinyaline dönüştüren piezoelektrik darbe sensörleri (piezoelectric impact sensors).",
+    "why_not_adopted": "Piezoelektrik sensörler tohum akışını ve geçişini başarıyla izlese de tohum plakasının mekanik atım hassasiyetini doğrudan iyileştirmemektedir.",
+    "requirement": "Zorlu tarla ve toz koşullarından etkilenmeyen, düşük maliyetli ve mekanik olarak dayanıklı tohum geçiş algılama sistemleri sağlanmalıdır."
+   },
+   "en": {
+    "title": "Performance degradation and high cost of optical seed passage sensors in dusty field conditions",
+    "statement": "Conventional optical and photoelectric seed passage sensors used to monitor misses and multiples in precision planters are vulnerable to dust and add cost and complexity.",
+    "shortfall": "Optical sensing systems suffer accuracy loss due to dust and dirt accumulation in harsh field environments, while remaining expensive and complex.",
+    "better_versions": "Piezoelectric impact sensors that convert mechanical seed strikes into electrical signals.",
+    "why_not_adopted": "Piezoelectric impact sensors monitor seed flow rather than directly improving the mechanical metering accuracy of the planter.",
+    "requirement": "Seed passage detection systems must remain accurate, low-cost, and durable in dusty, harsh field operating conditions."
+   },
+   "strength": "weak",
+   "id": "m08-N5"
+  },
+  {
+   "type": "inadequate",
+   "driver": "crop_quality",
+   "crops": [
+    "kanola"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S26"
+   ],
+   "tr": {
+    "title": "Korumalı işlemeli kanola ekiminde hassas ekim makinelerinin dar baltalı gömücülere kıyasla verim geriliği",
+    "statement": "Korumalı toprak işlemede hassas ekim makineleri kanola bitki çıkış homojenliğini (%13-%17) artırsa da verim açısından dar baltalı (disc hoe) gömücülerin gerisinde kalabilmektedir.",
+    "shortfall": "Hassas ekim makinesi ayak yapısı ve sıra yapılandırması, sulamalı ve yağışa dayalı koşullarda dar baltalı (disc hoe) açıcılara kıyasla ürün veriminde %15'e varan kayba yol açabilmektedir.",
+    "better_versions": "Dar baltalı (disc hoe) açıcı ayaklar ile hassas ekim ünitelerinin kombinasyonu veya şerit işlemeli (strip-tillage) hassas ekim sistemleri.",
+    "why_not_adopted": "Hassas ekim gövdelerinin yoğun anızlı tarlalarda dar balta profiliyle uyumlaştırılması mekanik olarak zordur.",
+    "requirement": "Kanola gibi hassas tohumlarda bitki sıklığını artırırken verim kaybına yol açmayan, anızla uyumlu dar profilli karık açıcı hassas ekim ayakları geliştirilmelidir."
+   },
+   "en": {
+    "title": "Yield gap of precision planters compared to narrow disc hoe openers in conservation canola systems",
+    "statement": "While precision planters improve emergence uniformity (13%-17%) in canola, they can lag behind narrow disc hoe openers in final seed yield (up to 15%).",
+    "shortfall": "Precision planter opener dynamics and row configurations do not match the yield performance of narrow disc hoe openers in certain canola crop establishment regimes.",
+    "better_versions": "Integration of narrow disc hoe openers with precision planting units or strip-tillage precision planting setups.",
+    "why_not_adopted": "Standard precision planter row units are often too bulky to incorporate narrow knife/disc hoe profiles effectively in heavy residue.",
+    "requirement": "Planter row openers must deliver high emergence uniformity for canola without sacrificing seed yield compared to narrow openers."
+   },
+   "strength": "weak",
+   "id": "m08-N6"
+  }
+ ],
+ "rejected": [],
+ "born_for": {
+  "tr": "Hassas tarım talebi doğrultusunda tohum tasarrufu sağlamak, işçilik ihtiyacını azaltmak ve geleneksel/manuel ekimdeki düzensiz tohum aralığı, tohum zedelenmesi ile çift veya boş atım sorunlarını önleyerek tohumları tek tek ve hassas şekilde toprağa yerleştirmek amacıyla geliştirilmiştir.",
+  "en": "Developed to precisely place individual seeds at controlled spacing and depth, eliminating non-uniform manual sowing, seed damage, and missed or double seed drops while saving seeds and labor."
+ },
+ "not_found": {
+  "tr": "Türkiye'deki yerel toprak/iklim koşullarına ve yerli pnömatik ekim makinesi üreticilerinin yaşadığı spesifik teknik sorunlara ilişkin veri kaynaklarda yer almamaktadır.",
+  "en": "Specific data regarding Turkey's local soil/climate conditions and domestic pneumatic planter manufacturers are not present in the provided sources."
+ },
+ "counts": {
+  "news": 5,
+  "paper": 25
+ },
+ "model": "gemini-3.6-flash",
+ "status": "ok",
+ "linked": []
+}

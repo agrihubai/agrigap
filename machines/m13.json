@@ -1,0 +1,834 @@
+{
+ "machine": "m13",
+ "group": "fertilising",
+ "tr": "ahır gübresi dağıtıcı",
+ "en": "manure spreader",
+ "es": "esparcidor de estiércol",
+ "date": "2026-12-31",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Arden más de 500 toneladas de paja y maquinaria agrícola en Morales de Campos",
+   "text": "",
+   "outlet": "El Norte de Castilla",
+   "date": "2025-12-25",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUWlhWjZhSkNzUHFXNU1aUk1aVFRLRWVPWEZURzdtb1Y5OWFsVVZPbkNaMTFSZ0M1M1hTSVdYWDl4b3BWb29MeWx3TU9IV0E0MFNzSTlCM1lQUmRtLVFrRG1MUTJJemVDTk1zeU9lRkZ6SVVRSk5MTzRDWW1XUE9vZW9sam94by1MVzd2cUZ2clhpQ3FRZmJnT3pPcFZieGxJMHlueTNXQ1R0UFRMVk9RYlFWRk5DYjdEbW9jYW5KVzNWaGlWTHUwZdIBzgFBVV95cUxPUVg1cnhjUVdFMmlaTkwybnNnb2lXaVFRTUh1enZUTS15aGlKbVBZd0Y4UkNWLWVpVXpuaWFPTXVLNmNNaXU0amRFZVZZQ0w2WWpUVGNqQmltNG9OUV9hdkFKbWhmVDM4RmpGR21kS2lPUXYxSm9aSmhuNG9Rc2hxcVFieVVNdmEtQ1BsWk1RbWxzZ25WeTZuaVI3djUzSnEwcDBuZ21hY2VXTWxUX0tBb1ZXVjJwSjlDQllOZWRjVlV1VmxWQ18xc01Da0JlQQ?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Una empresa de San Luis redujo un 67% sus costos de fertilización utilizando estiércol bovino",
+   "text": "",
+   "outlet": "Ruralnet",
+   "date": "2026-12-04",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsaVRDNlJmMTAybExRb0VxNlVoVl80MTFRZ2pyd3doSUZiTV9abW9hMWNpdXRuNElKWjVxRGJmSl9MSGNRTkdpcS10RTZ1c0h1bmd6M0FlbHFrNUItVEVVZUY3YnZ5ZEp4RXhXNUg2c19iQWc?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Three injured, horse hurt after side-by-side collides with manure spreader",
+   "text": "",
+   "outlet": "WBKO",
+   "date": "2026-09-26",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcmlfeGpYMm9EZlZNSG4yRDB2SlAwR0VteXFnSkotaWh6TDJSMGhTYTh3MkJZWEpIRnpHTnM4Nkd0ZGJXaDFFZVNfMHZVU3ljMVQ1MWRpYlZKUlM3TFRBdVFOM3pJUW81ZHlXOWxSMGpaTmJRczlqYjVmamFMVlFHZVlaWWlveFVPZ2RjNnlTRGoybXhVRlJGY1llTWlRU1M5Nk1KR2FWc05UZw?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Arlington resident, 60, dies in Columbia County crash involving manure spreader",
+   "text": "",
+   "outlet": "WMTV 15 NEWS",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU1RzN29FWHViZ3hNVzNweWh3OS1ianJuZjlFTUZhVnhjeU9qRUJzQTRwNkF1di1KeVFjOEp0OUxDUnNCdGYxTXFlS01tMXRJLXc4eklsUHVDM2t1LWw4c0Z6RWtXMnV5Q0xVRnpScUFockpBUFQzV2QxcWhaU2otZ0p6eDRjSDdweXFDM05ya0dtbElqQXoydWxJRFhOWlVNRzNwN3FLeW0tRnB0bHBnNUV1b9IBxwFBVV95cUxPSXdVZ0RxaGxXOU9EUHRocWotTEFHOWo3b2ZJSlMyZ0hnOTY3WWU5MEJZQURUYVRWSjRwR3NjTW13LWRzT2dZOWpwNnN3aXJMZmJicW5ZczI5OVlwUE9QdGxySk1MeEdncWRDVHZxelhodHhUTWRxc1ZrazlsV3F3SDdLUnJqUHEtOGNFMXIzRWNOamNQdFBueXZVMl9fMlNhekxVUFJuLVFtSUUyU0tZUHlmQUNvYjNKVjZXVkNabHdnRFcwZjlj?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Spreading out: A Four States manure spreader business is expanding its reach",
+   "text": "",
+   "outlet": "Farm Talk",
+   "date": "2026-11-17",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWHRNd2YyMmFMbWpCdWlPc2lPZkdGSnpwR3A1Q09HUDFJQ2l2MnpmOUtyQVZTX0hEdGc2WE92VENqeHF0X0hPZDRNeWMydUxxd0V5UFdNSlVoLXl3dE1MUHdBX2pEVDRSZmppaS1EZUxtSHNkYkNEeU9SbFRKUktqcFEwbFlDdFRwTUgxZ3drQjJQZnRfOFVzeEs2VFp2SWotSGo0c3FyRVRESXRXYmg3ZFUyejZYc3RDTU9kZEE0WnhyWWpZc1N0MVFmYW9JbGZoM2EtV19YYXdSTVk3STlCUGw4R2dtRVJkQmktOGhzd2U?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Fatal crash involving manure spreader in Wisconsin leaves one dead",
+   "text": "",
+   "outlet": "WFRV Local 5",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWTdEYTV2djZiS095VmZGeExJSk9ocXFYNEFsUGRKbGZ6Tk5CeHZ1NmhDQURWMGxjaV9tNjdfUzFwb2pZRnJTMEtlTnBBY1VqbjRXMFVucDU3M0VqV3RtVGhUTDIzWUtoUFN3TExEVFlWTHRaZUhhUmZxRE0zOGtIS0szMUpCTFU3NXd4RGlTUExHTUdKQXotajNncnNhMDFMZy1iV3hvONIBrAFBVV95cUxQODVFeldTUGtaRVZUUUstOUJIdVE3aElRODNHRHY0SmpaZFBldm52RG5rTnFhcWY3ZDBBTGtNaUpLeUZ5Zmpkc3p3M2xqTUhSNXFNZ1paMjlhSmV0UmlVeEticnV6TVRGQXROY1JCSWZmcng2UTFDWFV0ZVQyXzhLa2J3eXJUX2tQMUt0Z0prbHlqejd2eG15WDRaNUxXd1NRVkhWN2dYQzROc0VX?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "'Manure spreader verses train' accident in Parma, truck driver injured",
+   "text": "",
+   "outlet": "Rexburg Standard Journal",
+   "date": "2026-02-09",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWG5qYTB5djZqNU9fQzRhdFAxWTJQWXVwVTU2U2RoVzhzMlZNZjFiaG1IdnpXbEhYN0xfdUZ5Z0VhaGs3czM3aWdncGdKcmFYUlpaNVREeTRUZkp2emJzT0VHc1QxTmprd0taakhTVndoMS1GRzQ3MDF0aHl5Rm1Id2d1NnBkdmhjZk90b3VmOEVMVHJqWENFS2FQR3FhQmZCd2NscEM2SDlFR1haaEFINVczcm1XNzlMSVZQUUVEYkRRQ0lFcW5pSzdrOTVBLW9tWE8tNVNpTkhSNWQtNDRZMUptMGJEUnNrVGVKZ1lVNWFrVGVGd2MtVmRpdw?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Maryland’s winter ban on manure spreading begins Dec. 16",
+   "text": "",
+   "outlet": "CoastTV",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbU9TSTdfRzZ5N1ZmNnYwdEVvaklNWGc2T3JQWUhoM0p6UExNWkJqZ2FiM2hOdXNOV2YybWhySUp2QUY5WG1ZUzFFRVU5WkxHZXVLNzVBZUM3RGU4NjRGTEl2elNYN2tKNGUybm5VeEt0VHNkSDgyLS0wOERZcURDYXZqX1FTbVpWMm9VWlVkUUlJQ1lEREpLREtOTjJoMC1sNjVHV0xkTGVsNWpCM3ZDWEIyUjBfMzdwV0ZnRW5IZDNxak54VmtPRmZTLXN5SlU?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Driver dies after crash with manure spreader in Columbia County",
+   "text": "",
+   "outlet": "Channel 3000",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRXBaSXhxSzhRM25ZMWF0T1JFZUl1SGcwZS0tcnVjS3ZEcmxfQ21qRU0xQWpRR29oYWs0UjJhbEhwOFA4cExHOXI3VHNFcXA2ZU1yVnU0UHMweTJJNktzMDBlTmFBeE0xcUNFdU1sbHo4akFZQXNxSWZsVmdIaHVqWDdvTC1UUHpZenhkVnhBbHc1OHZFUXFmaVFpMUN1bmNZQk8wVkN0ay10Z24tdDNHODhKTWNYRUptYVF0S1hYdV8xZ2IwS3FRcnMwcXhCdnNJdWFMWnlWUmZNRngwUjhF?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Box truck crashes into manure trailer on Hwy 180",
+   "text": "",
+   "outlet": "YourCentralValley.com",
+   "date": "2026-08-28",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzdheXk2c1U1S285MDFEdktLYm1sV1hyWS1wSzhtV2Yzczc0OEZiQjZqY2dZeHNuSG5JRVV4WmxlZlNTQ29RR28zUUR0eHlXbFJybmNJYmI5cUNLaXhJeHN2SXhRcjdHclNOQTBZNFNmdXNYY2F2YWxJQVE5OHktWVpjakPSAYoBQVVfeXFMUDNyMlpOVUphWjVBNnRSWGsxdXA2Z2V3ckRtTG1obWRkRnE0NHBYYUdzMmVSaFpMcWxMNnYzdWpMSUN4SGV3VGJVT0hRWW51b0ItcjdRV2lzU21CczZfN0NVZHk0Z09PYTZKcm52X1FNSlNKWklna1RRUEFSRTZqeGd2YXQyVU9Fdmxn?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Precision spreading investment helps Scottish farm cut costs",
+   "text": "",
+   "outlet": "The Scottish Farmer",
+   "date": "2026-09-16",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOckRaTEVqUWhZTjJadUlrVzlIbWk0Wnc3RDBIa2JJdjF3Ukx4WXBJelRpay1PZzBfMGwwWE1xbFRWSFB4YzM3VXhRbDA0R2hIbGZrcDNXbDFmREpXekVpSFhaRGs4eE1GX0J6SXFPb21UQjFZaVdCNWEyaWItSklvVEdqdnF5cG9Qc2psMmdGWTZKWVBOaW52dTh6WHpTTkRsRVI1ZUZCTQ?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Man crushed in farming accident where 'muck spreader's brakes failed'",
+   "text": "",
+   "outlet": "The Mirror",
+   "date": "2025-04-15",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYmRSUmIyTXpaMl9reVFQWVJUSXpSZVNyeVpjeHZ2MklqZ1VHTDVvdXhqamE0U2FBcjg0X29MUTNldnFjSHVOM19NRHhqUEN1clZrZ3UzX3lBNEFyMWZXS3hybVMtVGMtRTVxTGZQdDdZSl90TzYxdkEyQTc5N2o0ZXNTZnVrMUnSAYwBQVVfeXFMTURFNERpb2dscXVXV2xCeFJJNzZuRENIWjhpRy1UUldEZFhRMS1DMHl5TnA1UnNkYjZfbE53anJaM1FLcEV5Qzd4LTFPVzZjTkxIMGZyZWRSZ3FRbnhnQ1YxOTRwZFF6emMwSVZtVVJld0NaMzkwYUg5eVVDU0hydHJlMk51VFBKWXdTTUU?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Manure timing matters: How to reduce phosphorus loss - Agriculture and the Environment",
+   "text": "",
+   "outlet": "Michigan State University",
+   "date": "2026-01-16",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTTRlUmhlSkZCQlZKNVVhdTFMMnFXS1EySThPR0x2UDZ2dThndWxnX0ZIZEdJVm5xdlhNTlNmbi1lQ3E5M3ZMNVZ6cE1JR1lOa0lITVMxT2dJY05XbGc0VnpFa0NiMGZEUHR6WEFRUkpYanVTTW9JQVpKek0zWGw5ZDd1SnpfVmxT?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Driver in critical condition after manure spreader collides with train in Parma",
+   "text": "",
+   "outlet": "Idaho News 6",
+   "date": "2026-02-07",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRFZXN0pzT2FIRUhuYzhYd2xyTTZVckZNZ2cyalF2OUhfMTloSGNOV2djNTJ0Y194UlkxS0JBZDF0MzlOOUZtdTFxZkNJd1gyck50Unh6OGNQNGluQ3V0QU1tem1CQ1pPV2QxZWxwVU84QXRacnVXT1BMVE1USThLZllJQkxHSnZnTDJIRGFPZHBYUE95NHVJYlVjWHZlVEZvRUUyMDNZVThFbW5wTnRPc3NsQV9oQ3M?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Train hits semi-dump truck in dense fog near Parma",
+   "text": "",
+   "outlet": "KTVB",
+   "date": "2026-02-07",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbk5uTHkycGtDYzNIUlVINzlKaWg4azRja3VBbnVfNnpub1p0T21XOG5XUlpYdC1tYkZreUJYaXBKNUVJQTJDSW5jbUszR2lpd0JMTDZlcUFiWXNGYTAwbUcxaGFnTjJ0Tm1kUHUtU0YyUFhSQUduOUhsZmhla0ZWdkZWSUJXamRZY3ZzdGs3X3h0cHFYYjNtd1FBREFxVVRMaklNU2FxS0hUTWRJS0hobWdYOGd3Qk5YV0dIczluYnhaS3I0T0dIeFdFcHhCSEJhcHQtUW5oLVY?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Tractor pulling 'loaded manure spreader' loses traction, crashes in Lancaster County",
+   "text": "",
+   "outlet": "WHP Harrisburg",
+   "date": "2026-01-01",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPejR6OTVNSldsOWp3S25hc3VCSmV4MlZyMk00YzV1N0dfa3RCUWlINW9JR1BVVzA1cUhLTWx2cjc1MTZYNmRSOFpfTUlKd0t3b1NYRXZRdVR1QTlmdjFQYVhLZi1hemZqcFBQd3plVjctbUgwVUlER21wUDRLcUZXd0ZCc2J2aExLM1Ewd0ZCOFpfTjlrbXpkZW5WWkVSM2h0a1ZVS3Fod2hnbUVuaWI2MVJPMmplQzg?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Tractor pulling loaded manure spreader crashes on snowy road | Photos",
+   "text": "",
+   "outlet": "WGAL",
+   "date": "2026-01-01",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOVpEUlRGLUdONHktWm9PS3I4NmJ3TV96Z2RwSDN3amt1MGlKTV9yNWtTMHViUzFxR1BIQXRMNldjRDFaUGVGdmcxT0k1NkFza2pqWEtHLThhcXQ1WWRFOVNPTnM1RUYweXI4MTJCZ2huT3ZfclRCZmpOYjRCSTNoOU40YzJqdw?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Small Manure Spreader: 7 Real Models Compared by Size",
+   "text": "",
+   "outlet": "Farmonaut",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON1ozZlRhWm1GU1lSUl9hallFN1J4Uzh2MG51UmdFT3BSVzVBZ1hxMnFjVUItUVg0ay1yUTh0Z1RBZUJZVVdNZ2tQajRyaDRiNm1yb25MWVRQRmc0dDNndzdhbk50enJWS0hzRnpBMVhfSEg5Z3FlMnNrOEF3MUstN3luTU9MRWR0VG5yWWdCMzZwRUd1X0tR?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Driver flown to hospital after rear-ending manure truck towing tractor",
+   "text": "",
+   "outlet": "KMPH Fox 26",
+   "date": "2026-08-28",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNeVQ0TUd6TnNPU0xOYlNaZlBIb3lBR2lvV1BhSm8tMlVfZ2k2UnZuQ09YSVR0WnZ3SE9SMmhxY01UZ0JaSWdENTMtR2xzWmdSNFdRSFVtRXpRLVdHSU5pTGpTTVlZeWRFWU5fNkRDSDhWLTlJbHZFSjRuS0lMU1dpQnJpdklmaE4zbGtkU3ZoQ1gtRVlmOXFrZzNYSVczTm1xd1pfZUpWQWhWQzJQaTh6Y1BybGM1ZWFyWnBDR3VCdG9Dem1YUHUzcVAtOE1wRktaRTJlYlc0WThSTGozTzhJaFFrVTk2a29MMXhKUHdvQzZkNUpGTUF6dXMtMWRocHpxUGZQMWJrSnhMcU54bDF4cnB2Zl9NLXdMaEl0eGJDX1VLQQ?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "How rising diesel prices affect crop production costs",
+   "text": "",
+   "outlet": "Farm Talk",
+   "date": "2026-04-21",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSW1wUXdTZ2RPQ3UweC1KcHRjNUFSOTcxQjJUaC01U1FIWF9veVFoeXBmVnNiazhiMEhTSFpEVTktZzgzLTJaY3BCRllVeTJ4MHJfZmZFVDlRMndINjRMaW5sZm9qTjdhTzB1VVlqTXk0bXowTGNnRl8xZU40Y2NFS0JadC0wRXlEN1g5c2VpcU1zQWMwdERFM1cxZWxBblNXTG9JTEMxQWNOM1NDalMtd21iekxCQWNpQTlzYlczZnhUdWx5TnBVb3lwa01WakY1cklB?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Man, 21, who suffered 'unsurvivable' injuries in farming accident was driving trailer without working brakes",
+   "text": "",
+   "outlet": "Irish Mirror",
+   "date": "2025-04-15",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcGR6OUJzajVEWml0Ulh0WUJRVUduMmMzMHNqbTdBUnpXUnFLUnI5TGYyZmROcFRzblRrbHllaUZfSEo4ZExZNUlNWWxBZkFNWTF6N1JHTGtpWTRUdE4yb3JzcklSVUpKaXo5NnpzaG1CS2FXWUpnRDlmS2VwaEN0UWs1aEZyT1RxZ3ppZVBBRzbSAZYBQVVfeXFMT3d2NlI2NHVIU1FsRy1ydlp0LUVZeHV1MklzTURUMDZVaXZEVTJ6VGRDWlhINFlTc1BkU0hrT2l6NGlpTUFCcXhwU1pJN1RyZ0h2cWlUbXdET2RtNU5fNzMyamRwRWdrQ2hfeFBCSGJveUVlSGExbmJtSUxnY09paWU2QUdUdkxRNlcwa0w2dGcybndrYTZB?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Multiple people injured in crash involving UTV, horse on Lafayette Road",
+   "text": "",
+   "outlet": "Christian County Now",
+   "date": "2026-09-25",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQVJRY0t4cTE1R1RkcDNXaVVpbUZaQlpFR1Z4bWxzZ1NNcEtEWUhzcE9iSEtPUUZCZlg5V3BJS0RwczdxbUZzcG5JZG1xRVQtbl9oa0Y5a0xjY3VxY0xENk5COC1VMHRvUm1wS3BLZTFDYVRIZFMyYm1JR3BYaEctQUpqVmRyWEdCc3U4eGltNmFIZ1hYQVNQckFKZExWc3BfeHgwd3dfOFJtMXBiTjQzcUdudWM?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "1 hospitalized after manure spreader collides with a train near Parma",
+   "text": "",
+   "outlet": "East Idaho News",
+   "date": "2026-02-08",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUUl2SlVfNk1RemFXTE1aX0c2Wnc4di1IcTBkRDE1Sm1ITjZWQjM3YUY4U3pNazF6NjFrYXRjYjJhUVg0YURqdWhjYXRINnVocmpjRFpteTkwUU5oRTRjeFg5SUZvdHNqME8zLUdLSUVnaXJWNHdWaTIxOUdrejlBVXI1XzhtekFFeEZBQU1VMS1yTHl4ZUtyOHRNd2EwODhwcnBZaHA0M0N4Vloy?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "1 person dead in Taylor County farming accident",
+   "text": "",
+   "outlet": "WSAW",
+   "date": "2024-04-22",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN05ldGplZ1NaMkg2Mm9IcE4zTWVOVGd3WTZHclB6clZOWmRPOXozenlhRzROSXBvcUk1WXdJNzhJckZBbG5fNWljVzlPY05idVZzd3ZrMDhtSjFJSXl0LVpzVGhaRElfb19vYXpjLWxjeE5rdUUxZWotV3pQWTAtMmJhQdIBlwFBVV95cUxNYkthRjlkTWlZWkx5WDNybjdJZEJzTHR4cFo4VGtRR1pMa2NyOVBDTF9ERW5aWU01M0lGcE9DVl9JNkpuR1cwUmZ2U2dHNFgzRnZIWGVMMzBNVlB1Vnc1V2RPbGxKaFJzUVo0dmdtSlc3TENjaHd6eXBvR3hwUWFLQkJaSkN0MW5qMFo5QmstbVJ5SXlCeXlZ?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Woman killed when pickup truck strikes farm equipment in Columbia County",
+   "text": "",
+   "outlet": "WKOW",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNV3MxcVhzOG9rZTJKdlF5V0IyVzBqSnRJVnJiS2g1SzM4bTlEczByVEJVR3BmTHBXOFRQQjQySUlleWtjTEg3ckMzT1FTbWJxaVFleDc5OW1hLVZvM3BPenRwYS1qYlNiQXhoTU5vcWF4TTBJQ1VjX2xoS1ZuelFqaVF2MFlnanlOQU10Zl9BNVBZZ1VYZGVHUU00d2NfTWNOcDJIMjN1azNZckx5V2VNQm1JRUNpLTRmNGJiV2I1LUk1TnpKY0dsalhYWXQ4SHFvelpuQ3RlempITkJrLWpwWlZn?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Tractor driver ejected through windshield, flown to hospital by medical helicopter",
+   "text": "",
+   "outlet": "Times Reporter",
+   "date": "2025-04-16",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN25QbjNzc2NnT2JYNUpJMURDUWs3UlhGanV3QjljNWp6cWt6VDhTQndsUE95RE9ISXM5a2ZxMGpPVGk1T0RWMDFBek83d3dzV3VYS0lTUFkyQ3VZaUZMNm1kNUVRYTRuSXBVcWxWMFBrSm9GX0o5MGNnWUFzeFZ4STVacGVqdjk4bkpGR08yZnVtSEN6TGZwczg2WGxrbVR3SDI0NzJfcEhSLXEwd1BXTVQ3QlFNUmk2dFFZUGJnTHR1R1BfTk93QjZ5RHpKOXdJVHBONEEzSQ?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Arlington Woman, 60, Dies After Truck Hits Manure Spreader in Columbia County",
+   "text": "",
+   "outlet": "Hoodline",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaENRX0FoOGtsRWs0MWhZT0VSWFdPX1JLeGdyY3U5dk1XdDQyejR6dm5MTXVCNjNTRm1zbXlXblR4YkJoTjRkcTNobVhueVd6VVJtcjNGWXR4eEdlRnE1VFdYdDBkMm5sNGR5Y2dpOVlEV3ZwUVNTRnhONm0yVU9CbWRpa283ZGhER1dnSjFldkNCa0RMamRVMzlNRVhKSGNhY3hsNF9XUzE?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "SOIL COMPACTION WITH WHEELS OF MANURE SPREADER AGGREGATES",
+   "text": "The study focused on the definition of the impact of the parameters of the applied manure spreaders (loading capacity, size of tyres, the number of driving wheels) on the numerical values of the basic exploitation indices and on soil compaction as well. Research tests were carried out on farms of different arable land areas. The scope of the study included questionnaire surveys, laboratory and exploitation tests, comparison evaluation of fertilization units, verification of the acquired results, as well as recommendation for practical use. A significant growth in productivity (from 0.38 to 1.15 ha/h) was observed together with an increase in the loading capacity of the spreaders, but the following indicators were found to have decreased: surface of soil compaction (from 44 to 15%), field loading (from 412 to 165 kN∙km) and grooves volume (from 165 to 67 m3). Four-wheel spreader of 20 t l",
+   "outlet": "Transport",
+   "date": "2022",
+   "url": "https://doi.org/10.3846/transport.2021.16285",
+   "countries": [
+    "LT",
+    "PL",
+    "UA"
+   ],
+   "via": "OpenAlex",
+   "id": "S28"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Contribution of Manure-Spreading Operations to Bioaerosols and Antibiotic Resistance Genes’ Emission",
+   "text": "Manure spreading from farm animals can release antibiotic-resistant bacteria (ARB) carrying antimicrobial resistance genes (ARGs) into the air, posing a potential threat to human and animal health due to the intensive use of antibiotics in the livestock industry. This study analyzed the effect of different manure types and spreading methods on airborne bacterial emissions and antibiotic resistance genes in a controlled setting. Cow, poultry manure, and pig slurry were spread in a confined environment using two types of spreaders (splash plate and dribble bar), and the resulting emissions were collected before, during, and after spreading using high-volume air samplers coupled to a particle counter. Total bacteria, fecal indicators, and a total of 38 different subtypes of ARGs were further quantified by qPCR. Spreading poultry manure resulted in the highest emission rates of total bacteri",
+   "outlet": "Microorganisms",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/microorganisms11071797",
+   "countries": [
+    "CA"
+   ],
+   "via": "OpenAlex",
+   "id": "S29"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A Limitation Of The Predictive Capacity Of The Swat Model: Modeling P Losses From Dairy Manure Spreading Schemes In Temperate Climates",
+   "text": "The Soil and Water Assessment Tool (SWAT) is a widely used watershed-scale model employed to simulate streamflow and nutrient fluxes, including phosphorus (P), from nonpoint sources to surface water bodies. A number of both lab and field studies have shown that manure spread on fields has high potential for nutrient loss in surface runoff directly following application. We evaluated the ability of P routines in the current version of SWAT to capture this labile period and simulate P losses from dairy manure spread fields. SWAT immediately incorporates P applied as manure into soil P which we believe is not an accurate representation of P cycling. We compared results of the SWAT model to a simpler semi-empirical model, JoFlo. We found that JoFlo was better equipped to simulate patterns of P losses from manure-spread fields. Our results provide valuable information to the many who use SWAT",
+   "outlet": "eCommons (Cornell University)",
+   "date": "2016",
+   "url": "https://doi.org/10.7298/x4wh2mxt",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S30"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Measurement of fugitive emissions from manure spreading operations in a controlled environment",
+   "text": "Manure spreading on agricultural land might emit large quantities of airborne contaminants such as dust, gases, odours and bioaerosols (e.g. aerosolized human and animal pathogens and antibiotic-resistant bacteria), affecting the health of workers, animals and surrounding communities. The aim of this study was to quantify and compare fugitive emissions (gases, odour, dust and bioaerosols) from the spreading of three types of manure using different techniques. Spreading tests were done in six replicates in a greenhouse adapted as a full-scale wind tunnel. A spreader with horizontal beater was used for solid cow manure and poultry manure. Two devices were used for pig slurry spreading: a splash plate and a dribble bar. For all types of manure and spreading techniques, CO, N2O and H2S concentrations increase was negligible. Generally, CO2 and CH4 concentrations increased right after spreadi",
+   "outlet": "ASABE Annual International Meeting",
+   "date": "2023",
+   "url": "https://doi.org/10.13031/aim.202301383",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S31"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Measuring emissions after manure spreading: is there trade-off between absolute emission determinations and treatment comparisons?",
+   "text": "",
+   "outlet": "HAL",
+   "date": "2017",
+   "url": "https://openalex.org/W4317771260",
+   "countries": [
+    "FR"
+   ],
+   "via": "OpenAlex",
+   "id": "S32"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development of Tractor Operated Farm Yard Manure Spreader",
+   "text": "FYM is applied by bullock cart or tractor trailer making the heaps in field and then spreading manually in randomized way which results in unevenness of the application. This operation requires labors and also uniformity is not maintained in this operation. To facilitate the efficient crop utilization of manure, spreading of it more uniformly across the field is advantageous. It is necessary that the quantified the rate of application during the operation and spread uniformly, covering the whole surface of the field. Therefore unit like tractor operated Farm Yard Manure spreader is desirable. In this project such a device will be developed which monitors the rate of FYM application either in the furrow or to make uniform spreading of it. Testing was earned in field for both manual and mechanical spreading operation. The speed of operation was 1.8 km/h for spreading operation. The fuel co",
+   "outlet": "International Journal of Current Microbiology and Applied Sciences",
+   "date": "2021",
+   "url": "https://doi.org/10.20546/ijcmas.2021.1002.055",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S33"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Intelligent Algorithm Optimization of Liquid Manure Spreading Control",
+   "text": "The growth of field crops needs appropriate soil nutrients. As a basic fertilizer, liquid manure provides biological nutrients for crop growth and increases the content of organic matter in crops. However, improper spraying not only reduces soil fertility but also destroys soil structure. Therefore, the precise control of the amount of liquid manure is of great significance for agricultural production and weight loss. In this study, we first built the model of spraying control, then optimized the BP neural network algorithm through a genetic algorithm. The stability and efficiency of the optimized controller were compared with PID, fuzzy PID and BPNN-PID control. The simulation results show that the optimized algorithm has the shortest response time and lowest relative error. Finally, platform experiments were designed to verify the four control algorithms at four different vehicle speed",
+   "outlet": "Agriculture",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/agriculture13020278",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S34"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Comparing Watershed Scale P Losses from Manure Spreading in Temperate Climates across Mechanistic Soil P Models",
+   "text": "Watershed scale modeling is commonly used to evaluate nutrient fluxes to surface waterbodies and the appropriateness of regulatory intervention, such as the implementation of a total maximum daily load (TMDL). The Soil and Water Assessment Tool (SWAT) is a widely used watershed-scale model employed to simulate streamflow and nutrient fluxes, including phosphorus (P), from nonpoint sources, which has become ubiquitous throughout nutrient management legislation in the US. A number of studies have shown that manure spread on fields has high potential for nutrient loss in surface runoff directly following application. The authors evaluated the influence of the seasonality of hydrologic fluxes on P losses from dairy manure spread fields during this especially labile period across three mechanistic soil P loss models: SWAT v2012, SWAT v2016, and JoFlo. Calibration was performed using a DDS alg",
+   "outlet": "Journal of Hydrologic Engineering",
+   "date": "2019",
+   "url": "https://doi.org/10.1061/(asce)he.1943-5584.0001774",
+   "countries": [
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S35"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Performance Assessment of a Manually Operated Farmyard Manure Spreader",
+   "text": "Farm Yard Manure (FYM) is a traditional and widely used organic fertilizer and soil conditioner in agriculture. It is composed of decomposed organic materials derived from farmyard waste, such as animal dung, plant residues, and other organic matter found on farms. The process of creating FYM involves collecting, piling, and allowing these organic materials to undergo natural decomposition over a period of time. This breakdown is facilitated by microorganisms like bacteria, fungi, and earthworms. This research primarily focus on improving the uniformity of manure distribution, enhancing operational efficiency, and ensuring environmental sustainability. The spreader was constructed using durable materials, including a mild steel frame and a stainless steel hopper with a 5 kg capacity. Key performance indicators such as spreading width, uniformity, operational efficiency, and labor savings",
+   "outlet": "Journal of Experimental Agriculture International",
+   "date": "2024",
+   "url": "https://doi.org/10.9734/jeai/2024/v46i113075",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S36"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Performance evaluation of an animal drawn manure spreader cum cart",
+   "text": "Indian soils are poor in nitrogen. Nearly 1/3 rd of Indian soils are acidic. Food shortage in 1960s necessitated green revolution, ushering in the use of high dose of chemical fertilizers and poisonous plant protection chemicals adversely affecting the health of the soil. But long term use of these fertilizers causes degradation of soil, compaction and reduces soil fertility. Organic manures when incorporated into the soil it add nutrients it. Application of FYM improves soil fertility. Therefore, there is wide scope to its application. FYM contains almost all the essential nutrient required for soil. The addition of farm yard manure to the field is carried out traditionally. So there is scope of work to distribute the farm yard manure uniformly on the soil surface. By considering these aspects, an animal drawn manure spreader cum cart with electricity generation unit was design and fabr",
+   "outlet": "ENGINEERING AND TECHNOLOGY IN INDIA",
+   "date": "2017",
+   "url": "https://doi.org/10.15740/has/eti/8.1and2/80-92",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S37"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "DESIGN AND EXPERIMENTAL RESEARCH ON DISTRIBUTION MECHANISM OF LIQUID MANURE SPREADER",
+   "text": "To solve the problems of high error on both sides and high coefficient of variation during liquid manure distribution, this work designed a distribution mechanism integrating conveying, stirring and distribution functions, combined with the physical properties of selected liquid manure. Taking rotor speed, inlet flow and moving cutter structure as test factors, the Design-Expert 8.0.6 software was used to design \"three-factor three-level quadratic regression\" orthogonal test and establish response surface regression model. Through observing relative error and coefficient of variation, uniform distribution characteristics test and parameter optimization of liquid manure were performed. The results showed that the primary and secondary order of influencing factors on the relative error is rotor speed> inlet flow > moving cutter structure; the primary and secondary order of influencing fact",
+   "outlet": "INMATEH Agricultural Engineering",
+   "date": "2022",
+   "url": "https://doi.org/10.35633/inmateh-67-11",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S38"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Correction: Baghdadi et al. Contribution of Manure-Spreading Operations to Bioaerosols and Antibiotic Resistance Genes’ Emission. Microorganisms 2023, 11, 1797",
+   "text": "",
+   "outlet": "Microorganisms",
+   "date": "2025",
+   "url": "https://doi.org/10.3390/microorganisms13030625",
+   "countries": [
+    "CA"
+   ],
+   "via": "OpenAlex",
+   "id": "S39"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A GIS-Based Approach for Manure-Spreading Monitoring within the Digital Agricultural Framework",
+   "text": "Livestock manure management, especially related to soil-fertilisation practice, is responsible for most of the emissions in agriculture, and in particular the ammonia emissions (NH3), which play a key role in environmental problems, affecting water, soil and air quality. Within the digital agricultural framework, EO data contribute to agricultural-practices monitoring such as manure spreading, to mitigate pollutant emissions. This study presents a GIS-based tool on an open-source platform, developed for susceptibility estimation of sewage spreading occurrence in agricultural areas of Italy. The tool is based on the analysis of multispectral and hyperspectral satellite time series in synergy with field data and ancillary information collected from regional repositories, to produce a series of classified and prioritised spatially explicit information. Spectral analysis of satellite acquisi",
+   "outlet": "International Electronic Conference on Agronomy (IECAG)",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/iecag2023-15804",
+   "countries": [
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S40"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Role of Permits in Regulating Livestock Installations and Manure Spreading: Experiences from Denmark and Finland",
+   "text": "Livestock production and intensive application of manure together with other fertilisers pollutes waters all over the world. In particular, careless spreading of manure on fields already rich with nutrients causes heavy loads of nutrient emissions into ground and surface waters. Livestock installations and handling of manure are often regulated through a mix of different instruments. In the EU, environmental permits are applied to regulate emissions from high volume livestock installations. However, the scope and function of livestock permits remains a controversial legal and regulatory question: Should the permit cover both the livestock installation as a technical-functional unit and the spreading of manure outside the installation, or should the latter be treated as a separate issue to be regulated through other instruments, such as general legal standards? This question is further st",
+   "outlet": "European Energy and Environmental Law Review",
+   "date": "2018",
+   "url": "https://doi.org/10.54648/eelr2018010",
+   "countries": [
+    "DK"
+   ],
+   "via": "OpenAlex",
+   "id": "S41"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development and Performance Evaluation of a Self-Loading Variable-Rate Manure Spreader for Orchards and Greenhouses",
+   "text": "",
+   "outlet": "Applied Fruit Science",
+   "date": "2026",
+   "url": "https://doi.org/10.1007/s10341-025-01757-1",
+   "countries": [
+    "LT",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S42"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A Multi-Data Approach for Spatial Risk Assessment of Topsoil Compaction on Arable Sites",
+   "text": "Soil compaction is a human-induced threat which negatively affects soil functions and is highly dependent on site-specific soil conditions and land use patterns. Proper management techniques are indispensable for sustainable soil protection to ensure its function in the long term. A number of concepts exist to develop risk maps on the basis of soil inherent susceptibility to compaction at a given soil moisture level (mostly field capacity). However, the real soil conditions, e.g., current soil moisture content at the time of field work and the real machinery load, are not taken into account. To bridge this gap, we present a multi-data approach for qualitative risk assessment, which combines spatially and temporally explicit data on soil, soil moisture, and land use information. The contributing components integrate daily probability distribution, including inter- and intra-annual variati",
+   "outlet": "Sustainability",
+   "date": "2018",
+   "url": "https://doi.org/10.3390/su10082915",
+   "countries": [
+    "DE"
+   ],
+   "via": "OpenAlex",
+   "id": "S43"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A climate-dependent global model of ammonia emissions from chicken farming",
+   "text": "Ammonia (NH 3) has significant impacts on the environment, which can influence climate and air quality and cause acidification and eutrophication in terrestrial and aquatic ecosystems. Agricultural activities are the main sources of NH 3 emissions globally. Emissions of NH 3 from chicken farming are highly dependent on climate, affecting their environmental footprint and impact. In order to investigate the effects of meteorological factors and to quantify how climate change affects these emissions, a process-based model, AMmonia–CLIMate–Poultry (AMCLIM–Poultry), has been developed to simulate and predict temporal variations in NH 3 emissions from poultry excretion, here focusing on chicken farms and manure spreading. The model simulates the decomposition of uric acid to form total ammoniacal nitrogen, which then partitions into gaseous NH 3 that is released to the atmosphere at an hourly",
+   "outlet": "Biogeosciences",
+   "date": "2021",
+   "url": "https://doi.org/10.5194/bg-18-135-2021",
+   "countries": [
+    "GB",
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S44"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Three decades of regulation of agricultural nitrogen losses: Experiences from the Danish Agricultural Monitoring Program",
+   "text": "Excess nitrogen (N) losses from intensive agricultural production are a world-wide problem causing eutrophication in vulnerable aquatic ecosystems such as estuaries. Therefore, Denmark as one of the most intensively farmed countries in the world has enforced mandatory regulations on agricultural production since the late 1980s. We demonstrate the outcome of the regulations imposed on agriculture by analyzing decadal trends in nitrate (NO3-) concentrations and loads in streams using 29 years of detailed monitoring data and survey information on agricultural practices at field level from five intensively cultivated headwater catchments. The analysis includes the importance of four main drivers (climate, land use, agricultural practices, and biogeophysical properties of catchments), each divided into different factors that may influence stream NO3- loads during three subperiods defined by t",
+   "outlet": "The Science of The Total Environment",
+   "date": "2021",
+   "url": "https://doi.org/10.1016/j.scitotenv.2021.147619",
+   "countries": [
+    "DK"
+   ],
+   "via": "OpenAlex",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "High-resolution inventory of ammonia emissions from agricultural fertilizer in China from 1978 to 2008",
+   "text": "The quantification of ammonia (NH 3) emissions is essential to the more accurate quantification of atmospheric nitrogen deposition, improved air quality and the assessment of ammonia-related agricultural policy and climate mitigation strategies. The quantity, geographic distribution and historical trends of these emissions remain largely uncertain. In this paper, a new Chinese agricultural fertilizer NH 3 (CAF_NH 3) emissions inventory has been compiled that exhibits the following improvements: (1) a 1 × 1 km gridded map on the county level was developed for 2008; (2) a combined bottom-up and top-down method was used for the local correction of emission factors (EFs) and parameters; (3) the temporal patterns of historical time trends for 1978–2008 were estimated and the uncertainties were quantified for the inventories; and (4) a sensitivity test was performed in which a province-level d",
+   "outlet": "Atmospheric chemistry and physics",
+   "date": "2016",
+   "url": "https://doi.org/10.5194/acp-16-1207-2016",
+   "countries": [
+    "CN"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "THE EFFECT OF SOLID MANURE INCORPORATION INTO THE SOIL ON THE EMISSION OF GASES AND ODOURS",
+   "text": "The aim of the study was to determine the level of emission reduction of selected harmful gases and odours following immediate manure incorporation into soil, using the prototype manure applicator. The research was carried out at the Experimental Station of the National Research Institute of Animal Production, in September 2016. Two experimental fields size 6 x 100 m were located on corn stubble in the distance of 40 m. In field A, the solid manure was incorporated into the soil using the prototype manure applicator. In field B, manure application was made by manure spreader. The prototype manure applicator was designed and made by Industrial Institute of Agricultural Engineering. The concentration of harmful gases (NH3, CO2, CH4, N2O) and odours was measured during the study. Measurements were made in the following periods: immediately after application and 2, 4, 6, 10 and 14 hours afte",
+   "outlet": "Proccedings of International Scientific Conference \"RURAL DEVELOPMENT 2017\"",
+   "date": "2018",
+   "url": "https://doi.org/10.15544/rd.2017.098",
+   "countries": [
+    "PL"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Reactive gaseous nitrogen emissions Dataset from China’s croplands in 2014",
+   "text": "Reactive gaseous nitrogen (including NH3, NOx, and N2O) emissions significantly affect Earth's climate system. We consider five types of Ngr emissions sources from synthetic and organic fertilizers applied to croplands:\\nchemical and compound fertilizers, livestock manure spreading, rural excrement, cake fertilizer, and straw returning. We collect emissions source data from China's 377 prefectures based on a new bottom\\u2010up, mass flow\\u2010based approach and the most recent administrative planning efforts. This dataset includes NH3 emission data (NH3), N2O emission data (N2O) and NOx emission data. The naming rule of the data in zip file is: (data type)_(year).CSV. The dataset provides essential information for further sustainable N management and the interactions between agriculture and climate change.",
+   "outlet": "Science Data Bank Datasets",
+   "date": "2022",
+   "url": "https://doi.org/10.11922/sciencedb.o00005.00003",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Calculation of atmospheric nitrogen and NMVOC emissions from Finnish agriculture - Description of the revised model",
+   "text": "Agricultural gaseous nitrogen emissions are mostly related to manure management, grazing and fertilisation. These emissions include ammonia (NH3), nitrous oxide (N2O), nitric oxide (NO) and di-nitrogen (N2). Most of the non-methane volatile organic compounds (NMVOC) emissions originate from livestock farming, but also from cultivated crops. All these emissions are inventoried and reported for the UN Convention on Long-range Transboundary Air Pollution (CLRTAP), EU National Emission Ceilings Directive (2001/81/EC) and the UN Framework on Climate Change (UNFCC). In Finland, a specific national model for gaseous nitrogen emissions from agriculture has been used for the inventory since 1998. The revised calculation model documented here is tied to the Finnish Normative Manure System, which provides data on manure quality and quantity for various livestock categories. The emission calculation",
+   "outlet": "Helda - University of Helsinki Institutional Repository",
+   "date": "2017",
+   "url": "https://openalex.org/W2772022578",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Impact of Manure Type and Spreading Method on Fugitive Air Contaminant Emissions and Odor",
+   "text": "Highlights Incorporation plays a vital role in the mitigation of air contaminants. Splash plate results in the highest odor emissions for pig slurry application. Incorporation can control nitrogen volatilization and odor after manure spreading. It is not possible to identify a unique solution for reducing the emission of all contaminants. Abstract. The application of manure on agricultural lands can result in substantial emissions of air pollutants, including gases, particulate matter, and odors, which pose potential risks to environmental quality and community health. This study aimed to quantify and compare the fugitive emissions (gases, particulate matter, and odors) associated with five types of manure (swine, beef, dairy cattle, and poultry with and without litter) applied using different spreading methods. For solid manure, three application techniques were evaluated: two conventio",
+   "outlet": "Applied Engineering in Agriculture",
+   "date": "2025",
+   "url": "https://doi.org/10.13031/aea.16318",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Greenhouse Gases Emissions Assessments and Mitigation Opportunities from Animal Manure Processing",
+   "text": "",
+   "outlet": "Springer eBooks",
+   "date": "2023",
+   "url": "https://doi.org/10.1007/978-3-031-26224-1_8",
+   "countries": [
+    "MY",
+    "PK"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effect of agricultural practices on volatile organic compound (VOC) emissions from winter wheat",
+   "text": "Despite the important land cover of crops, biogenic volatile organic compounds (BVOCs) emissions from agricultural areas remain poorly characterized, especially from field experiments. There is even less knowledge about the effect of agricultural practices (fertilization, pesticide spreading, etc.) on these emissions. The global aim of the present study is to reinforce our knowledge on BVOC emissions from agricultural crops. A field campaign was carried out at a measurement station located at Grignon ICOS site(France), 40 km southwest from Paris. The goal of the study was i) to quantify BVOC fluxes over a wheat stand and ii) to evaluate the effect of agricultural practices (manure and pesticide spreading) on these emissions. The experimental set-up consisted in measuring eddy covariance fluxes of momentum, latent and sensible heat, CO2 and BVOCs (with a PTR-Qi-TOF-MS - national instrumen",
+   "outlet": "HAL",
+   "date": "2019",
+   "url": "https://openalex.org/W4288601860",
+   "countries": [
+    "FR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  }
+ ],
+ "needs": [
+  {
+   "type": "inadequate",
+   "driver": "regulation",
+   "crops": [],
+   "region": [
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S8",
+    "S13",
+    "S30",
+    "S35",
+    "S41"
+   ],
+   "tr": {
+    "title": "Toprak Yüzeyinde Kalan Gübrenin Yüzeysel Akışla Fosfor Kaybına ve Kış Uygulama Yasaklarına Yol Açması",
+    "statement": "Gübrelemeden hemen sonra gerçekleşen yüzeysel akışlar nedeniyle su kaynaklarına yüksek miktarda fosfor ve nitrat karışmakta, bu durum çevre mevzuatları uyarınca kış dönemi gübreleme yasaklarına yol açmaktadır.",
+    "shortfall": "Mevcut yüzey gübre dağıtıcıları gübreyi toprak yüzeyinde açıkta bıraktığı için uygulama sonrasındaki yağışlarda besin maddeleri hızla yıkanarak su kütlelerine taşınmaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Gübre dağıtma makinelerinin, uygulanan besin maddelerinin yüzeysel akışla kaybolmasını önleyecek ve kısıtlayıcı çevre mevzuatlarına uyum sağlayacak hızlı toprak entegrasyon çözümleri sunması gerekmektedir."
+   },
+   "en": {
+    "title": "Surface Runoff Phosphorus Losses and Mandatory Winter Spreading Bans",
+    "statement": "Manure left exposed on field surfaces causes rapid phosphorus and nitrate runoff directly following application, triggering strict mandatory winter spreading bans under environmental regulations.",
+    "shortfall": "Existing manure spreaders deposit manure onto the topsoil without covering it, making nutrients highly susceptible to rapid surface runoff during rainfall or snowmelt events.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Manure spreaders must incorporate rapid soil-integration features to prevent phosphorus and nitrogen runoff, enabling compliance with strict environmental spreading windows."
+   },
+   "strength": "strong",
+   "id": "m13-N1"
+  },
+  {
+   "type": "inadequate",
+   "driver": "safety",
+   "crops": [],
+   "region": [
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S12",
+    "S16",
+    "S17",
+    "S21"
+   ],
+   "tr": {
+    "title": "Ağır Yük Altında Fren Başarısızlığı ve Kaygan Yollarda Çekiş Kaybına Bağlı Yolu/Trafik Güvenliği Riskleri",
+    "statement": "Gübre dağıtma makineleri ve römorklarında meydana gelen fren arızaları ile kar/buz kaplı yollarda traktörün çekiş kaybetmesi ağır ve ölümcül trafik kazalarına yol açmaktadır.",
+    "shortfall": "Mevcut yüklü gübre dağıtma makinelerinin fren sistemleri zamanla yetersiz kalmakta veya arızalanmakta, kaygan/karlı yol koşullarında traktörün çekiş kaybetmesini ve kontrolü kaybetmesini engelleyememektedir.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Gübre dağıtma makinelerinin ağır yük altında güvenli duruş sağlayan bağımsız/etkin fren sistemleriyle ve olumsuz yol koşullarında çekiş/stabilite kaybını önleyen güvenlik donanımlarıyla tasarlanması gerekmektedir."
+   },
+   "en": {
+    "title": "Road and Traffic Safety Hazards Due to Brake Failures and Loss of Traction Under Heavy Loads",
+    "statement": "Brake failures on loaded manure spreaders and loss of tractor traction on icy/snowy roads lead to severe and fatal collisions.",
+    "shortfall": "Braking systems on existing manure spreaders fail under heavy loads, and machines lack features to prevent tractors from losing traction and control on slippery road surfaces.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Manure spreaders must incorporate high-capacity, reliable braking systems capable of stopping fully loaded units and safety designs that prevent traction loss on adverse road surfaces."
+   },
+   "strength": "medium",
+   "id": "m13-N2"
+  },
+  {
+   "type": "better_exists",
+   "driver": "environment",
+   "crops": [],
+   "region": [
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S29",
+    "S31",
+    "S47",
+    "S50"
+   ],
+   "tr": {
+    "title": "Yüzeye Gübre Serpmede Yüksek Biyoarosol, Koku ve Antibiyotik Direnç Geni Emisyonları",
+    "statement": "Gübreyi toprak yüzeyine açık şekilde saçan geleneksel dağıtıcılar (ör. yatay rotorlu sistemler, çarpmalı plakalar) atmosfere yüksek miktarda biyoarosol, koku, amonyak ve antibiyotik direnç geni yaymaktadır.",
+    "shortfall": "Mevcut yüzey dağıtıcıları gübreyi toprağa doğrudan gömmediği için havaya karışan patojenleri, gaz emisyonlarını ve kötü kokuları engelleyememektedir.",
+    "better_versions": "Gübreyi anında toprağa karıştıran prototip katı gübre uygulayıcıları (aplikatörler) ve sıvı gübre için hortumlu/enjeksiyonlu (dribble bar) sistemler (S29, S31, S47, S50).",
+    "why_not_adopted": "Katı ahır gübresinin heterojen yapısı, toprağa gömme mekanizmalarının yüksek karmaşıklığı ve mevcut basit yüzey dağıtma tamburlarının yaygın kullanımı nedeniyle gömmeli katı gübre makineleri henüz pazarda standartlaşmamıştır.",
+    "requirement": "Katı gübre dağıtma makinelerinin, uygulama sırasında biyoarosol, koku ve gaz emisyonlarını azaltmak için anında toprağa gömme veya emisyon bastırma mekanizmalarıyla tasarlanması gerekmektedir."
+   },
+   "en": {
+    "title": "High Bioaerosol, Odor, and Antibiotic Resistance Gene Emissions from Surface Spreading",
+    "statement": "Conventional surface spreaders (e.g., horizontal beaters, splash plates) release high levels of bioaerosols, odors, ammonia, and antibiotic resistance genes into the atmosphere.",
+    "shortfall": "Existing surface spreaders deposit manure exposed on the soil surface without immediate incorporation, failing to suppress airborne pathogens, odors, and gas emissions.",
+    "better_versions": "Prototype solid manure applicators with immediate soil incorporation and dribble bar/injection devices for liquid manure (S29, S31, S47, S50).",
+    "why_not_adopted": "Physical heterogeneity of solid manure, higher mechanical complexity of incorporation tools, and wide adoption of standard surface beaters have limited the commercial adoption of solid manure incorporators.",
+    "requirement": "Solid manure spreaders must feature immediate soil incorporation or emission-suppression attachments to control bioaerosol, odor, and gas release during spreading."
+   },
+   "strength": "medium",
+   "id": "m13-N3"
+  },
+  {
+   "type": "inadequate",
+   "driver": "precision_data",
+   "crops": [],
+   "region": [
+    "global",
+    "EU"
+   ],
+   "sources": [
+    "S33",
+    "S34",
+    "S38"
+   ],
+   "tr": {
+    "title": "Atım Mekanizmalarındaki Yan Dağıtım Hatası ve Yüksek Dağılım Varyasyonu",
+    "statement": "Mevcut gübre dağıtma mekanizmaları tarla boyunca homojen bir atım sağlayamamakta, yüksek varyasyon katsayısı ve kenar dağıtım hataları nedeniyle aşırı veya yetersiz gübrelemeye yol açmaktadır.",
+    "shortfall": "Geleneksel dağıtma tamburları ve bıçak mekanizmaları, ilerleme hızına ve gübre akışkanlığına göre anlık dozaj ayarı yapamamakta ve tarla yüzeyinde düzensiz dağılıma neden olmaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Gübre dağıtma makinelerinin, ilerleme hızı ve akış debisine göre anlık dozajlama yapan ve tarla genişliğinde homojen dağılım sağlayan hassas atım kontrol mekanizmalarıyla tasarlanması gerekmektedir."
+   },
+   "en": {
+    "title": "Lateral Distribution Errors and High Coefficient of Variation in Spreading Mechanisms",
+    "statement": "Existing manure spreading mechanisms fail to provide uniform field coverage, causing high variation coefficients and lateral distribution errors that lead to uneven fertilization.",
+    "shortfall": "Conventional spreading rotors and distribution blades cannot adjust real-time application rates relative to travel speed and manure flow rate, resulting in uneven application.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Manure spreaders must be equipped with intelligent, dynamic rate control mechanisms that continuously regulate flow rate based on vehicle speed to ensure uniform field distribution."
+   },
+   "strength": "medium",
+   "id": "m13-N4"
+  },
+  {
+   "type": "inadequate",
+   "driver": "soil",
+   "crops": [],
+   "region": [
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S28",
+    "S43"
+   ],
+   "tr": {
+    "title": "Yüksek Kapasiteli Ağır Gübre Dağıtıcıların Yol Açtığı Üst Toprak Sıkışması",
+    "statement": "Tarla iş verimliliğini artırmak amacıyla kullanılan yüksek yük kapasiteli gübre dağıtma makineleri, ağır aks ve tekerlek yükleri nedeniyle toprak yapısında ciddi sıkışmaya neden olmaktadır.",
+    "shortfall": "Yüksek taşıma kapasiteli mevcut gübre dağıtıcılar alan verimliliğini artırsa da, toplam ağırlıkları ve tekerlek konfigürasyonları nedeniyle toprak sıkışma alanını ve iz derinliğini artırmaktadır.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Yüksek kapasiteli gübre dağıtma makinelerinin zemin temas basıncını düşüren tekerlek/aks düzenekleri ve yük dağıtım yapılarıyla tasarlanması gerekmektedir."
+   },
+   "en": {
+    "title": "Topsoil Compaction Caused by High-Capacity Heavy Manure Spreaders",
+    "statement": "High-capacity manure spreaders used to increase operational efficiency exert excessive wheel and axle loads, causing significant topsoil compaction.",
+    "shortfall": "While larger load capacity spreaders improve field work rate, their weight and axle setups expand the compacted soil surface area and rut volume.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "High-capacity manure spreaders must be engineered with optimized wheel/axle configurations and weight distribution mechanisms that minimize ground contact pressure."
+   },
+   "strength": "medium",
+   "id": "m13-N5"
+  }
+ ],
+ "rejected": [],
+ "born_for": {
+  "tr": "Ahır gübresinin tarlada elle veya arabalarla yığın halinde dökülüp düzensiz dağıtılması yerine, mekanize ve üniform bir biçimde tarlaya serpilmesini sağlayarak işçilik ihtiyacını azaltmak ve besin maddesi kullanımını iyileştirmek.",
+  "en": "To mechanize the application of farmyard manure, replacing manual labor and uneven heap distribution with uniform mechanical field spreading to improve nutrient utilization."
+ },
+ "not_found": {
+  "tr": "Türkiye pazarındaki katı gübre dağıtma makinelerinin güncel satış fiyatları, ortalama bakım maliyetleri ve yerli üreticilerin pazar paylarına ilişkin veriler kaynak paketinde yer almamaktadır.",
+  "en": "Data regarding current purchase prices, average maintenance costs, and market shares of domestic manufacturers of solid manure spreaders in Turkey are not available in the source package."
+ },
+ "counts": {
+  "news": 27,
+  "paper": 25
+ },
+ "model": "gemini-3.6-flash",
+ "status": "ok",
+ "linked": []
+}

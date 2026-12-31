@@ -1,9 +1,9 @@
 {
- "started": "2026-12-29T12:16:00+00:00",
+ "started": "2026-12-31T16:46:34+00:00",
  "machines": [
-  "m39",
-  "m09",
-  "m05"
+  "m07",
+  "m08",
+  "m13"
  ],
  "models": [
   "gemini-3.8-flash",
@@ -13,72 +13,74 @@
   "gemini-2.5-flash"
  ],
  "results": {
-  "m39": {
+  "m07": {
    "status": "ok",
-   "sources": 60,
-   "needs": 6,
+   "sources": 56,
+   "needs": 5,
    "rejected": 0,
    "log": [
-    "google_news/tr: HTTPError",
+    "google_news/tr: 8",
     "google_news/es: 2",
-    "google_news/en: 27",
-    "google_news 3s",
-    "gdelt/turkey: HTTP 429",
-    "gdelt/turkey: HTTP 429",
-    "gdelt/spain: {}",
-    "gdelt: 0",
-    "gdelt 66s",
-    "openalex/tr: 0",
-    "openalex/es: 6",
-    "openalex/en: 25",
-    "openalex 1s",
-    "gemini 416s"
-   ]
-  },
-  "m09": {
-   "status": "ok",
-   "sources": 36,
-   "needs": 6,
-   "rejected": 0,
-   "log": [
-    "google_news/tr: 0",
-    "google_news/es: 5",
-    "google_news/en: 4",
+    "google_news/en: 21",
     "google_news 4s",
     "gdelt/turkey: HTTP 429",
     "gdelt/turkey: HTTP 429",
     "gdelt/spain: HTTP 429",
-    "gdelt/spain: HTTP 429",
+    "gdelt/spain: {}",
     "gdelt: 0",
-    "gdelt 88s",
+    "gdelt 100s",
     "openalex/tr: 0",
-    "openalex/es: 2",
+    "openalex/es: 0",
     "openalex/en: 25",
-    "openalex 1s",
-    "gemini 235s"
+    "openalex 2s",
+    "gemini 142s"
    ]
   },
-  "m05": {
+  "m08": {
    "status": "ok",
-   "sources": 45,
+   "sources": 30,
    "needs": 6,
    "rejected": 0,
    "log": [
     "google_news/tr: 0",
     "google_news/es: 2",
-    "google_news/en: 6",
+    "google_news/en: 3",
     "google_news 4s",
     "gdelt/turkey: {}",
+    "gdelt/spain: HTTP 429",
     "gdelt/spain: {}",
     "gdelt: 0",
-    "gdelt 69s",
-    "openalex/tr: 2",
-    "openalex/es: 10",
+    "gdelt 78s",
+    "openalex/tr: 0",
+    "openalex/es: 0",
     "openalex/en: 25",
-    "openalex 1s",
-    "gemini 154s"
+    "openalex 2s",
+    "gemini 305s"
+   ]
+  },
+  "m13": {
+   "status": "ok",
+   "sources": 52,
+   "needs": 5,
+   "rejected": 0,
+   "log": [
+    "google_news/tr: 0",
+    "google_news/es: 2",
+    "google_news/en: 26",
+    "google_news 4s",
+    "gdelt/turkey: HTTP 429",
+    "gdelt/turkey: HTTP 429",
+    "gdelt/spain: HTTP 429",
+    "gdelt/spain: HTTP 429",
+    "gdelt: 0",
+    "gdelt 78s",
+    "openalex/tr: 0",
+    "openalex/es: 0",
+    "openalex/en: 25",
+    "openalex 2s",
+    "gemini 368s"
    ]
   }
  },
- "finished": "2026-12-29T12:34:23+00:00"
+ "finished": "2026-12-31T17:05:43+00:00"
 }

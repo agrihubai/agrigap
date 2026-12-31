@@ -1033,6 +1033,16 @@
    "machine": true,
    "tr": "Sera Biberinde El Pülverizatörlerinin Yetersizliği ve İşçi Maruziyeti",
    "en": "Inefficiency of Hand-Held Sprayers and Worker Exposure in Greenhouse Peppers"
+  },
+  {
+   "id": "c20-P7",
+   "crop": "c20",
+   "crop_tr": "Armut",
+   "crop_en": "Pear",
+   "strength": "weak",
+   "machine": true,
+   "tr": "Bodur armut bahçelerinde konvansiyonel pülverizatörlerin ilaç kayıpları ve kaplama yetersizliği",
+   "en": "Off-target drift losses and uneven canopy coverage of conventional sprayers in dwarf pear orchards"
   }
  ]
 }

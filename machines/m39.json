@@ -995,6 +995,26 @@
    "en": "Manual Apple Slicing Causes High Labor Demand and Quality Degradation in Dried Apples"
   },
   {
+   "id": "c20-P4",
+   "crop": "c20",
+   "crop_tr": "Armut",
+   "crop_en": "Pear",
+   "strength": "medium",
+   "machine": false,
+   "tr": "Taze kesilmiş armut dilimlerinde hızlı enzimatik esmerleşme ve mikrobiyal bozulma",
+   "en": "Rapid enzymatic browning and microbial spoilage in fresh-cut pear slices"
+  },
+  {
+   "id": "c21-P5",
+   "crop": "c21",
+   "crop_tr": "Kiraz",
+   "crop_en": "Cherry",
+   "strength": "medium",
+   "machine": false,
+   "tr": "Hasat sonrası hızlı kalite kayıpları (çürüme, yumuşama) ve tasnif/paketleme tesisi yetersizliği",
+   "en": "Rapid post-harvest quality losses (decay, softening) and inadequate sorting/packaging infrastructure"
+  },
+  {
    "id": "c44-P6",
    "crop": "c44",
    "crop_tr": "Antep fıstığı",

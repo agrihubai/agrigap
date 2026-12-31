@@ -1,0 +1,875 @@
+{
+ "machine": "m07",
+ "group": "sowing",
+ "tr": "mibzer",
+ "en": "seed drill",
+ "es": "sembradora de cereal",
+ "date": "2026-12-31",
+ "method": "machine_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Nevşehir Avanos'ta otomobil mibzer çeken traktöre çarptı, 3 kişi yaralandı",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-11-03",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONDhwVUxvSTc5UnpDMUxZYXpTUGM1SDB2TVRQczd2bGlVSlA2T2tMbDRCNzh1ZDFBTTYxb1ZvNUJodFAybTBsMFdnNHR4OHBsZmZxYnFHWGVacGIxM2o1RU8xbnNwS3otNDZQcXQ0ckxnNHFtZFlueVJlTE5aNmRhc1dScTRkQVk3UzlncHFvajZ3RndiVTluN2g1UzliNmNpWnfSAZwBQVVfeXFMUFdvV0YtLVAwakUtNVhZTnowNzAtRllPNjFEWlQwaE1kUzBEMU44aUN6ZExLc2JPR3NYRi1RejhCY1VaekpRVWNiZHdsRThBSHEwZmJzRURuXzlhQkxxWlU3U2JrR29heDg2TDZJWXJFQTBSdmJiMFRZR3lXaVZTb05VYkg0eFRfcmZGYkhqSC1tVUx5VkY1aE9qNnRU?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Traktörden düşen 12 yaşındaki Ayşegül mibzerin altında kaldı!",
+   "text": "",
+   "outlet": "Sözcü Gazetesi",
+   "date": "2026-10-25",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWHkyd1FzT2I3Y3laNjFLU3JsUk10YVBLa1pMejh0YnlVdXpOYkVBZDVGWTVyc0pGSGFOMFJZODBXTTA5QmstNDVWTUhic1RleHI2Y0k5X243OENmZllGZl9ORklCSERBRXhMejNuTnNEX1hjaW5QdGVjZFF3UjA3VnpRN0pxUWV2MHEwMHFMNjlzbWRhUndpZQ?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ankara'da tohum ekme makinesinin altında kalan çiftçi öldü",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2025-10-17",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcUlBeHBmWXJqRWpfYjFoZXl0VG1qc3pVMkwyVVR2OHdlYTIwZ29GUWRSVklEV1RZUTBZeWRFUUh2NzRCdU9DWC1IUmcyN2t2X0xPcFFSWkhNWjJmX2ZLcVRfN3pHcVAyanVMWUx6WVIyQkk5TnZoSU9oRlZZRmMxbGEzRVdGZFRtVDhpUzVndzNmSDNEOW9YZFVIbVFOaGYwRFIwMUZUdTBYQQ?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ankara Polatlı'da feci ölüm: Tohum ekme makinesinin altında kalan çiftçi öldü",
+   "text": "",
+   "outlet": "Takvim",
+   "date": "2025-10-17",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcW5wd2ttazJTcnk2OWpOcEdMMi01MnVkSG9KUTU0a2dwM2J5QVVETHVManNRNlJDTmpFOFFRZ1lWbEtBeTlaaFp1bEE5SUFzSTBnaThjbnZpU0xHV0NRekxUN05pOE1hdnJPOUwwM2dVcVRYdVVGbTJLbGxuSTZBRm5BUmh5UU5QVFRpaF82cl92RGZuenFjMm9jZ25hYjkzSk1JZ3gwOWt0OExXWHFMUVhlRQ?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Nevşehir Avanos yolunda otomobil traktöre çarptı üç yaralı",
+   "text": "",
+   "outlet": "Kapadokya Haber",
+   "date": "2026-11-03",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHd6Y3UxRy1BZ0xmUi1GU2daMXQyUW5NcmREN1hCRi1zRXlFODZxRlE3UGxJemgtM2x0UDFJbXRPX3VjZkc3VlNsM2xKc3YzZTM2UzlCYlFkcThzbHowX1hFVVF0ZWRDNGIyVVFsaEY5YTVFRXFneDNwQ3FVd1JFdUdMUVNSdkZUVUxVbE5PUzJuTE84RkRCemJMajlzSUlFTUhVZkU0UUpud3PSAbABQVVfeXFMTnQ1M2RBdnpSZk5MekF6NC1aUFdlaGd0SW1yeWNsdjVWTi02NHNXNS0zcmFjd3dyQmV6R3hrWkc4U0VQbmFCTHFKX1pvQVl4amZTSFhaeTNCdGNOOWpmVjFybGlpMzFxaHhnZEZuVWxRQ25heHMyRXpkdWpMOV81WTFLU3B4S1JLRUVQTjI0c1o5bTE3Y2J5S1gzRVVPa3BqMVRERDhSVE00VWRqLS1kNm4?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Konya Ereğli’de Mibzer Kazası: 32 Yaşındaki Çiğdem Yeşil Hayatını Kaybetti",
+   "text": "",
+   "outlet": "Haber Fark",
+   "date": "2025-11-27",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1lFaFFEVVFNUHowM2hqVFBaNFV5emNsNXNXd2J6TDU5b19kS0lFMnRVOFRaUklfVGduX2tOVVZUR0MtZXotdzVCSHozeTA3SFppci03cm9JY0hUOUZ5TV93MG5KRVc1Rl9PeVNIb2MwSGZEZjJDWUpZTS0xQk9fX0hobF9IenBKeWxzbU5MYk1XWW0yVVB5QVp1NVdkR3daelRUYXJR?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kırşehir’de Yürek Yakan Kaza: Nazır Özkamalı Hayata Tutunamadı",
+   "text": "",
+   "outlet": "Kırşehir Haber Türk",
+   "date": "2026-10-26",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWGM1bWcwZzF4bUJXYUQ1SVZoWFZ6WV9DN3E1XzV3T3N4bW9NLW1mc0hNMl9lcVp3OVZxenJJMDdDa1ZaMms4X0FRME8yTlFXSDVBNVZJaWVPYl9OUkt3bEktMVA2RWdrdFZITHlKZjNqUlYyY1NmbnZsXzB4a0VLd2NhYjVvUEhvMmdRdnAycGtkZm1JTjc2NHhNWm1jM0Z2dmx2NQ?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ankara'da kahreden olay! Tarladaki tarım makinesinden düşen 12 yaşındaki Ayşegül kurtarılamadı",
+   "text": "",
+   "outlet": "GZT",
+   "date": "2026-10-25",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTHFyaF9aZGJHMkZzUnRBX2FfUXJNSENvb3dMYm9tVkVld1B0bExqcXF1M201SFVSR05ieFhZRXlid3JBMXBuVnRpQUgxWEhKUVdaMXdhRklrXzE0elJFbnJ0RXowTVZBODRqc0RMdUJzb1Vmdkx3bDVRakkzT3Q3cjJzNGFScHlFd0dIMVV2ZHRQMUNrSGlVcEYzWEluNGtzTk5uS2JxczFseW5lM0x3Y000cG9pbXlaZGU3ckowdmRSWHhfSkdqLW1uQkM5bTA?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Experiencias y casos prácticos en siembra directa: eficiencia y rentabilidad como principales objetivos",
+   "text": "",
+   "outlet": "Interempresas Media",
+   "date": "2024-07-05",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZjZuNF9wc253YnVXVDd0MEdtOVFpa0twbnNBMTRtbE5NbXR5b3gxbXk5YkxGcjBlR2tJc2pqY0hRM3RDRFBOVWVfVkRSejlMU0Y4cTAzbmlsZ0F0N3lkbzNWTVRheGF0NklKZmpjSjR1cDgyZnFPUFpkVjItakN3dzRPOFNzRGJmR2hDb1dnRmVfTjBoa0dUM0dmN2MyeW1OV0hwQnozUzhiMkZnbWtYZHJELXYyZDBnTXNKdXF2Z0lrSXVnNUFsWldiQ2VBN2QxZGd2MGFLRk4ta3BtNnhqUnE1cw?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Aperos agrícolas de segunda mano: precios 2026 y qué revisar",
+   "text": "",
+   "outlet": "Cocampo",
+   "date": "2026-11-04",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rUlBPamtNNWpQUjl6bDdiX1I3LXRZOVdXOFhlOWxjQkdZR0hKOFd4Ri1UY0VCcmtwajIxazNZWVR4a3c5OHQ2ZUx2MEkyaHVaNDNWQWd2cnZfTXc1QU1Pa3VOMEdQOWJYcERHNGVmbUxGbEtpb19jZUJSUFo?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "T Double R Farms | California Institute for Water Resources",
+   "text": "",
+   "outlet": "UC Agriculture and Natural Resources",
+   "date": "2026-11-08",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCR3lNZm5leldJNnlXSHAybktiQ04yOEhNOGpHV29nNjFFdkg4VUdRVVoteVZfZkszMkgwMDMwTmVtRWxmcEdSLXVIWWw0M0prdlphbEs5aw?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Mohamed bin Zayed Water Initiative highlights innovative solutions to address drought, enhance agricultural water-use efficiency",
+   "text": "",
+   "outlet": "www.wam.ae",
+   "date": "2026-11-16",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZHU2NDh3Z1g4cWkyVlZkRjRmT2YxcU9xMmVMbG04YU10QkJWcTRNRGZhTm54WXVraWwtZWhWVmFIRHA0dDl3bnd0NktaSV81ZnJLZWZzcDJEYjl6MWtObE85cHFPb1lqaTI3Rjc4ak9DX1c2TXhMYk5Iel9YZWFaY2pBczZMdlFIOHdV?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Inland Northwest farmers face rising fertilizer, diesel costs from Iran war",
+   "text": "",
+   "outlet": "The Spokesman-Review",
+   "date": "2026-03-29",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdVFrZTZpWVNZaFpldWgzaVU5WXA3UkNXTmlxVVpMQUJZbjA1ajFJZXBORnZueS1JQm0xcDJqTWUtNXE1a0xnaHRrY2FtRGJKNjRYV1BrbVNnWExRd2pfSFNfTGpVN3Q4ZTdhVG1BdU0tMkVkNzdQWU1vM3BKZ00zSml0NTRXUHMzRFVOd3JMa2NYVzdROTZzS01weTBpZw?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "The impact and benefits of variable rate seeding",
+   "text": "",
+   "outlet": "Future Farming",
+   "date": "2024-03-26",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWRnMTk5LUxfOVZnYUhVNlBIU3NNbXoxaGhnLURvTmY2alNydHRFa0ZzVUpqQUtyTlRvV2ZrMzBLUDU1Mmh0eDYwMUd0T3dwc3huVHhabWw1ZzFyNllUX2dQdXRRYTAzbEE4NGhENzhndVlkRURJVHpET3ROMDRhSVNaVXZqVk0zcFRTTllHN0tuY3JpcmhvWTJB?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Horsch extends Versa drill range with new 3 EX",
+   "text": "",
+   "outlet": "Irish Farmers Journal",
+   "date": "2026-12-31",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdFp4T3M1dWV3SE9oR1ZnNGdiQWxOYjRmV1dDR0pmMHBxSkVhNmVzVUczdE9falFzdDYwWGo2Z0JoRWEwVC1IOS04RXBXMmRyNk9URktodm1UVzlsaVI4RWxRWkg3YVZTWVBBNVhteE1vLUpQSVNqQ0ZLNUFnT1VSZ3FPd1NJOXJiSndxcTRwTnREWEJPODRKYUZ5ZERfT00?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "One-pass Alien System combi pairs air drill with plough",
+   "text": "",
+   "outlet": "Farmers Weekly",
+   "date": "2024-09-11",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ2RVWkRfNGdjQXpCOG9raHdxSnZNWURPNzc2MXVMSE1IT0hDVHlLbVhRUnBDUE1CdUlRQmJHTUVac2VRVGgtYWtVNDFiTkQ5VkdtSk5kdDJSY2s5S3lNUG5ZZjNZajItOG9FZk1KelV3X3VDbUdaLTlHR0Q1VXNEMjQxZ3ZnR21Md2VBOUZyOXBrZXNQUWtfXzJTd2RWLWQzcm53UHY5RHZCZkdjVWNxUlg1S1pHS0VzWGFTeFRpOA?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "4 Farmers Show How Agricultural Technology Can Cut Costs and Pay Off",
+   "text": "",
+   "outlet": "DTN Progressive Farmer",
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeFh2czFSMlgtdS15Nlczak1xTTRWM1lhNzZfSXlzbjJ0VG1COGRLX0ZVSXp1ZE1CSXFYOU5kMkxLbkVwMzljWUJ6V3JZN0ZRREh0UUh3UWNsaWNxVUt6ZWlXdmh2U1NuU0p0SlJYemhzcE5PSVVYaFkzVlo5SmZFVjc4enl1TjBtOWV3NnhCMEVPVFZLaUF3WlhPcDJlcm5KY0VwYmpodzI?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "'Farmer through and through' killed by falling bag of seed in field",
+   "text": "",
+   "outlet": "NW Mail",
+   "date": "2024-11-12",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUDhmaEZYcEFzQktfcERLUnVQNFJhNGJwVHBfQlFUeU1pdDQ5V29uOGVmY1pkeEpOck9fell3V1UxSTFlYkRhOUVhTjV2aFBmLVdkcmM4ZkFSOVBmRkVFQTJqb0pUSGVjU1ZlanhDdDJ4TDREdjBxLS1hODNlS1lFZ1BaUDRqOWR2WXdhUGFHWE9YelFsaUVDQktIU3ItMzJ0?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "SMS Agro presents new Smart 400 seed drill",
+   "text": "",
+   "outlet": "Irish Farmers Journal",
+   "date": "2025-12-19",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN3ZTajFiRkN2TFQ1UmhKV2RIa2ZPXzZ4V3JHMVRKWWhhdXUxRE96WHA0dkpmWXcwalpFS3pCZ1dHNGZ4YmgwRnlnQXBwWV9td05mS2l0MG1VekwtTVdlZUY3aHpWS0htVEo3VlZqVFY0SC1mUjBBaHVuR1lMYWVLNUY1cU9Oa2RNSVJBaF9EZ1F1T3Fac0JLSkhn?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "On test - Alpego’s one-pass drill proves accurate and easy to use",
+   "text": "",
+   "outlet": "Irish Farmers Journal",
+   "date": "2026-01-14",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSHdpcFFna3AzczBOdzdFcTdDWC1QaW9YMWhkZlFqWXpEaDltZXlfZ2RzbVhzWjlsa1VULThoT2dNa1RwNTh1WjhwU0F0eEhVZkR5VFQ4LUtlQnRWZEl5N0l0dXV2NTFMUkI5ZkRzR2hreXM3WlNkUjR2LUZ2c2dmODlFMEpZM3R2ZEptTVBWRFhQSHVZb0hwQjJaU1g3MktXQ1l0ekNDX3NPN3QyUTFvMk81VHpWcnIwUkdFdkIybWIzaEE?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Joining EU would be disastrous for Canadian ag",
+   "text": "",
+   "outlet": "The Western Producer",
+   "date": "2026-08-14",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb0l0cmRwZmZtN0QybEx5M1pEN21aOFBFdTFOUGw3OXp4SXBXVUZoTFBDaDNSaFNjeVhaNExhbnM4NzBpOGQ0VXdScTJkeFRYcEEwX0h2dmZmVjl6SnRpVFNOdlo0Q3p3VUlxbW9scU50WnYwZ3Q1N3JVT0sxMWpqbXNKcXRyZ0k?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Farmer Tools Names: 16 Farm Tools and Machine Costs",
+   "text": "",
+   "outlet": "Farmonaut",
+   "date": "2026-10-26",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORUU1N2hPRFNCUTAxTEJaWnVVamYwOFRHNjlHeTUybEF0aXAtUF9UcDBseXMwbjVNNDFLVThPemFTMTJvc0tyMnJQMFZCUC1qY3pJRDlSZ2hHdlFkUnRDbGFySzRqQ0R3dG02Z0hPUmh5Y01sTDBLTkhwZm9PV1l2OUJwTXVMUQ?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "ICAR–MGIFRI, Motihari and KVK Piprakothi Jointly Promote Farm Mechanization and Conservation Agriculture under KBA-2026 | Indian Council of Agricultural Research",
+   "text": "",
+   "outlet": "Indian Council of Agricultural Research",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWmdPWVp2dW9fNENxdE03X1o3dUw5ZUhqN1VDTi1QcmowM2dZMXZ1cERBQ2JxeHlyRF84SXdJMm9JLTlyLXNRM0RXcW1HWkdyVUYtb1dCQXQxU2M5dVI2Y3VDQVp0U01YUmktd2RtTDVhRkQ3a21sZ1FibEZxd2lsclBzVkxZWHVNSDcta2FvMW1MaEVaR1JzZ2lveDBoR2lWZy1jZWtBLVFnQ1FnTkNnMjN4LWFsUU15NlE?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Growing the farm? Consider all the costs",
+   "text": "",
+   "outlet": "Farm Credit Canada | FCC",
+   "date": "2025-12-12",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WNFZvQUV1OXBLQVFtYmNRa3dISUhHMXoydVJKUlNoMnlsYWRqVHJVd2NhRWo4cEpLN09Nb2JEc1c4SGZPSnY5VnRLVkJkbjljTy1BQXdmN3ZIYTlXLXhfRFpSUjFNemI4aGRHU002cEs0S2xVNEoydlJBNA?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Better seed, not more land: India’s next farm revolution needs a policy reset",
+   "text": "",
+   "outlet": "The Times of India",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdUZucTZ1N0hOeFFCUktwZURPdG5veUxSNW85aEJIRklycEtNay0wbXFiUmFXRXdWZkwxMXRtMXVFSThHbnQwQkY1UnQzdkFCYnVpSjVIb01lVnhaNzZ1M0ZqMmtFUjFZZFIzOWJWamZOQ1RzczgxRDM1N2VGcTRDR2pBYWRzM25qY2llY2FVUmxVWllBN3VybFAyb2hYX2pyN3FUdjU3TmdEUDlqZzlMZDdBbjVzM1V5Y0dBdmVyTGd6M28tcTJUai1tOHVIMm40c3U5NmhTR3ZhOEE3ZXVNQzVGSURUbFlidDRKSExhbnbSAfYBQVVfeXFMTUxGUEVuQWF1VDdrYnZ1a3JrQ1F3Y29JMktvZEVfOHc1Uk9ueG9QOTZlX3psbHNNQkt0SmZQbnotbTgwMzYzalEzQS1nb2paYU5pbnJBNzZhNzNjY2psaE9pcE1sbzB3azdzMV9sbXhRc0V4UVRQSmVjdm8xV2VjZF91NFhXNklTUmpBejVQdXBaZndlWVpqcVF6YVlEaXE4U1JNWEwxR1YyOEQzSVFwM0NpdFVyZlp0dXBma3Nqc3Naazd4UjdzOEdZNEFJQWRDMkQwS2RLWExzSmxyU0sxVmE5b3NSVzhjdEhuN0pjRlBtM1Jabkl3?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Telangana: Farmers earn more profits on maize with zero tillage, sowing with hand-push seed drill in Siddipet",
+   "text": "",
+   "outlet": "Telangana Today",
+   "date": "2025-04-28",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaFdoQmlhVTJkOVdBdUVuOWdCYk1uSXZRZFBqVHpvUmhqVE14WjlBYl9ld3RmRV9GcjBFUWoyXzNoYXE5bEdiVVY3eWEwZ3BkSlZBbWVyWkZleEtDY1NTSWV6SjlBM1pCeU1mU01lTHlJUVVSQnVzNmRRdFFKVWwtUk9DdkVHTWlZVkVyYUdFSGJnUnhjdE96eDJ3Zi1yT2steFZhb3d5UGtIN2ZYRFhsSEd1bEZYU3B4TVZWbkk5aDNXSWtHLUxFdG9oQ2plT1U?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Can livestock eat crabgrass?",
+   "text": "",
+   "outlet": "Farm Progress",
+   "date": "2024-04-09",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nQXNQZnhCN1oxcDJVVDRUWkYzdXNKUmp3SXNMTVNxOXJ6cTRBcmNMLXVyNnQycWlrX0JWcTFvTzdVU2ZaODJjLXFrcGEwVEc0cFJWOXVTdVdZS2psR201U2hTSEp5WTBJMXFOVmV5cFBrSG5NMndnVg?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Ukraine Becomes BEDNAR’s Largest Market in the World for the Third Consecutive Year",
+   "text": "",
+   "outlet": "Новини аграрного бізнесу",
+   "date": "2026-12-31",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOFFXNzk0LWw1Nk1uLTlBUXhIR1VkNmdfM1VUUWJNVGEyYkx4UEdOV1R3dGxTSnA3M1JKc2FjY01ocWRXT3p1cUdiVkZHTjNmOHB1LUdCdnUwSk9aMHJxeURYTVY3bU1kcTlUUFNWeTB1Z1dkSlRtczhtZlpFRGpITTdxQUFGMGNQdnhGQXlIUGRLdVJnZldqVVNSazIxTGFoQUxUVXBwSGpiamFBaGo5bA?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "A little more Thanksgiving for your dollar: Indiana food costs decline",
+   "text": "",
+   "outlet": "KPCNews",
+   "date": "2026-11-21",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR20yU0MwM1FvVzEySHlLdnBacjZCODBRb1MyS3JkeWplZURKVGs4OGZsMmJfVVJEVHY0VVhZZzY1RklHNDdsYjlxTDh5Nkt3dG80b3dRUUlqLXBVWWlVeXUxUGpCZ0FVcExVc0Q1YVExRWMzemhKd0tVeXBBVTRzeVhSM18tdzc2YlN3UjhtbWNGMFFxcm1uOGxKY1BPWDJq?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "5 Examples of Farm Implements and What Each Costs",
+   "text": "",
+   "outlet": "Farmonaut",
+   "date": "2025-12-27",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ3loZWtPMWNHYk1sUHhXWlRoY1RYRmY2YnJFcEpOR1dEMnktZDJ0OHlxNjl1QXQ0Qjh4TjhvTGRHRVRrZUJQb2drWUwzVGtJMU90QzdqeVNWNmM3R1pBOGdYRGtPZVBGdlZXcHN2aDYyeVpyemlUOGFuNVYtSkt3dFdCVGJsUQ?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "en",
+   "title": "Mum-of-two influencer, 35, dies after months-long cancer battle",
+   "text": "",
+   "outlet": "needtoknow.co.uk",
+   "date": "2024-06-21",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbGVvcDVKNzFDRl8xRzdQc0RzQmo0TE5xQmZxTlVtMUEzeC0zQkhENW5oWU54djM4QmRGZkR2Q2FEem0wY1hORHZUUjZEb2RnUzRfMTd2M1k3cE5sUVYwZ2VWQ0lWOG9LZlFZWXdoYVE5UUZWM1FuVXRnMjNvR0lGckZ0WS1tQTJNbVUxUURnTy1ocXFMeUZsOFFZdWQ3YVU?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Dust drift during seed drilling – output of a 4 year study",
+   "text": "Bee mortality incidents observed in several countries placed a spotlight on a new pathway through which pesticides could get into the environment and cause problems: the emission of pesticide laden dust particles during drilling operations. In 2011, the authors started to look at this relatively new phenomenon and the risks related to it in perspective to current agricultural practices in Flanders. To achieve this objective, an integrated experimental and modelling approach was used. The data and models resulting from this 4 year study could be helpful for risk assessments in other countries as well or to better understand the dust drift phenomenon in general. Some of the first results were already shown at previous IAPA conferences. This paper gives an update with the current knowledge.",
+   "outlet": "Lirias",
+   "date": "2016",
+   "url": "https://openalex.org/W3110529212",
+   "countries": [
+    "BE"
+   ],
+   "via": "OpenAlex",
+   "id": "S32"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "CFD modelling to simulate dust emissions from pneumatic seed drills",
+   "text": "Airborne drift of dust from pesticide-treated seed to non-target organisms has become a major environmental concern in recent years. Predicting the dispersion of this type of dust is challenging because dust particles are very irregular in size, shape, density, internal porosity and chemical composition. In this work, a CFD Lagrangian particle tracking model that accounts for the irregular properties of these particles was developed. Dust properties were measured experimentally and implemented in the CFD model. Simulated dust deposition patterns agreed well with wind tunnel data. Simulations also demonstrated the importance of micro-CT to account for particle shape and porosity. The model can be used to simulate realistic seeding scenarios, indicating the influence of dust properties, seeder design and wind conditions. The modeling approach presented in this work can also be applied to t",
+   "outlet": "Lirias",
+   "date": "2016",
+   "url": "https://openalex.org/W2520453571",
+   "countries": [
+    "BE",
+    "DE"
+   ],
+   "via": "OpenAlex",
+   "id": "S33"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "PROBLEMS OF DUST EMISSIONS AND DRIFT OF SEED TREATMENTS IN THE SOWING PROCESS: A REVIEW",
+   "text": "The purpose of the work: assessment of the risks of poisoning beneficial pollinating insects by analyzing the problem of the drift of poisoner materials used to disinfect the seeds of row crops and sowing poisoned seeds with pneumatic seeders. Materials and methods. The analysis was carried out based on the results of a review of global scientific and technical achievements in the specified field with the use of current regulatory documents on the safety of agricultural machines: DSTU EN ISO 12100-2016, ISO 14121-1: 2007 and ISO/TR 14121-2:2007. Results. Most modern planters use a system of pneumatic seed feeding from the hopper to the coulter through a pneumatic line. During the operation of the tractor with the seeder in the field, dust is formed, which, together with the air, enters the pneumatic system of the seeder and acts as a «sandblaster». Captured dust grinds the coating of poi",
+   "outlet": "Technical and technological aspects of development and testing of new machinery and technologies for agriculture of Ukraine",
+   "date": "2024",
+   "url": "https://doi.org/10.31473/2305-5987-2024-1-34(48)-13",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S34"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Reducing pollutant drift from a pneumatic maize seed drill using exhaust air into the fertilizer system",
+   "text": "",
+   "outlet": "Crop Protection",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.cropro.2018.03.009",
+   "countries": [
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S35"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Dust drift from treated seeds during seed drilling: comparison of residue deposition in soil and plants",
+   "text": "",
+   "outlet": "Julius-Kühn-Archiv",
+   "date": "2020",
+   "url": "https://doi.org/10.5073/jka.2020.465.009",
+   "countries": [
+    "DE"
+   ],
+   "via": "OpenAlex",
+   "id": "S36"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Does soil compaction caused by a rotary harrow-mounted seed drill affect seedbed preparation?",
+   "text": "",
+   "outlet": "Soil and Tillage Research",
+   "date": "2026",
+   "url": "https://doi.org/10.1016/j.still.2026.107279",
+   "countries": [
+    "BE",
+    "CN",
+    "DK"
+   ],
+   "via": "OpenAlex",
+   "id": "S37"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Seed drill used on complex configuration fields",
+   "text": "The seed drill moves along the field in a shuttle manner. Non-productive time spent on the seed drill turn at the end of each run increases as the field area decreases. Consequently, the waste of time reaches the greatest value on small-scale fields and complex configuration areas, naturally encircled by forests, shrubs, ravines and swamps. This leads to a marked decrease in the seed drill performance and increased specific fuel consumption. In addition, the use of seed drills in complex areas has revealed a number of limitations associated with agrotechnical indicators. This problem was solved by developing a seed drill capable of uniform sowing, both in straight-line and curvilinear motion. Curvilinear sowing implies that different amount of grain should get into coulters moving with different radii. A fluted roller seed drill has two groups of sowing units, kinematically connected wit",
+   "outlet": "IOP Conference Series: Materials Science and Engineering",
+   "date": "2020",
+   "url": "https://doi.org/10.1088/1757-899x/941/1/012041",
+   "countries": [
+    "RU"
+   ],
+   "via": "OpenAlex",
+   "id": "S38"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Improvement of seed placement on seed drill",
+   "text": "Väderstad AB develops and sells agricultural machines in large parts of the world. Their segment includes many different types of machines, several of them being seed drills. The machine that this project focuses on is a seed drill that can plant numerous kinds of seeds, wheat and colza being among them. This machine is named Spirit. The seed drill Spirit uses air currents to transport seeds from a container to the ground via a hose system. The velocity of the air must be high enough to eliminate the risk of seed getting trapped in the hose system. However, the high air velocity introduces the risk of seed bouncing out or being blown out of the furrow they are supposed to grow in. Therefore, this project’s purpose has been to solve this problem and thus improve the seed placement the seed drill possesses. This paper consists of the theories and methods used to find a solution to this pro",
+   "outlet": "DiVA - Jönköping University",
+   "date": "2020",
+   "url": "https://openalex.org/W7111723318",
+   "countries": [
+    "SE"
+   ],
+   "via": "OpenAlex",
+   "id": "S39"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of tractor drawn seed drill for sesame",
+   "text": "The study was conducted to assess the performance of tractor operated seed drill for sowing sesame seeds. The field tests were conducted on red sandy loam soil. The seed rate of the seed drill was less compared to traditional method of sowing. The seed rate obtained was 1.8 kg/ha. The field capacity and effective field efficiency was found to be 0.35 ha/h and 63%, respectively. The fuel consumption was found to be 4 lph with the work rate of 2.87 h/ha. The cost of sowing was less with the planter when compared to traditional methods of sowing. Seed, time and labour can be saved with the seed drill compared to manual methods of sowing. The technology assessed better performance over farmers practice. Due to more fatigue, it was suggested that power operated equipment was better than traditional method for sowing.",
+   "outlet": "AGRICULTURE UPDATE",
+   "date": "2017",
+   "url": "https://doi.org/10.15740/has/au/12.techsear(7)2017/1833-1837",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S40"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A NEW SEED DRILL FOR PLANTING PEAS ON A RAISED-BED",
+   "text": "Until now, the traditional method for planting pea seeds in Egypt is manual because of the scarcity of planting machines. Therefore, this study aims to provide and evaluate a new seed drill for planting pea seeds on a raised bed in silt-clay loam soil. This seed drill consists of the frame, seeds hopper, seed metering device, transmission system, and covering unit. Laboratory tests on pea seeds were conducted to determine the seeds’ physical and mechanical properties. Field trials were carried out under the following parameters; four forward speeds (‎‎0.79, 0.98, 1.28, and 1.64 m s–1), ‎three disc cell capacities (1, 2, and ‎‎3 seeds per cell), two different cells shapes (circular, and a rectangle with semicircle end), and three distances between rows (‎7.5, 10, and 15 cm) to assess the performance of the seed drill on fuel consumption, specific energy, slip ratio, seeds damaged‎, germin",
+   "outlet": "INMATEH Agricultural Engineering",
+   "date": "2022",
+   "url": "https://doi.org/10.35633/inmateh-68-67",
+   "countries": [
+    "EG"
+   ],
+   "via": "OpenAlex",
+   "id": "S41"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "On-Farm Evaluation of Tractor Drawn Wheat Seed Drill",
+   "text": "This experiment was conducted to evaluate the performance of a tractor-drawn wheat seed drill machine which can sow wheat and fertilizer at predetermined depths and row spacing. The machine performances were evaluated in terms of Seed and fertilizer rate, depth of seed placement, row spacing, plant population, field capacity, and field efficiency. Randomized complete block design with three forward speeds, three hopper loading, and three replications were used as experimental design. There were no visible or internal seeds damaged by the machine and it shows that there was no reduction in germination percentage when compared with the seed supplier recommendation. The seed and fertilizer rate was calibrated and recorded as 125 kg/ha and 150 kg/ha respectively for 20 cm row spacing. The seed drill was evaluated at speeds of 3, 4, 5 km/hr and hopper loading levels of H50, H75, and H100. Bot",
+   "outlet": "International Journal of Precision Farming",
+   "date": "2023",
+   "url": "https://doi.org/10.54536/ijpf.v1i1.2175",
+   "countries": [
+    "ET"
+   ],
+   "via": "OpenAlex",
+   "id": "S42"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Design and Modification the Existing Bhoramdev Seed Drill",
+   "text": "Bhoramdev seed drill is the most commonly used farm tool in Chhattisgarh. Never the less, using this plough as farm tool is labour intensive, time taking, making shallow depth and narrow cutting width. Thus, this research is initiated to come up with a solution to the aforementioned problems. Therefore, the objectives of this research were to model the basic components of animal drawn modified bhoramdev seed drill, to fabricate and test the prototype. Alternative options were considered for conceptual design among these, without seat to operator, handles and beam attachment design alternative is selected using merit-demerit analysis. In addition, after the detail design, the prototype is fabricated in at BRSM CAET & RESEARCH STATION MUNGELI, IGKV Raipur (C.G.) Workshop using locally available. The newly designed prototype reduces time spent and reducing of human drudgery while ploughing.",
+   "outlet": "International Journal of Current Microbiology and Applied Sciences",
+   "date": "2020",
+   "url": "https://doi.org/10.20546/ijcmas.2020.905.119",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S43"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Field evaluation of aqua ferti seed drill",
+   "text": "In the realm of food crops in the world, wheat occupies the number one position. India is one of the principal wheat producing and consuming countries in the world. Its importance in Indian agriculture is second to only rice. The rice-wheat is the most important crop rotation covering nearly 69.3 million hectare area in India. The area under rice and wheat cultivation was 43 and 26.3 million hectare and total production was 129 and 72 million tones respectively during the year 2005. Dry land agriculture constitutes about 67% of total cultivated area (118 Mha) in India and contributes 42% to food production with average productivity of 0.7 to 0.8 t/ha. Timeliness is more important in rain fed farming to utilize the available moisture for crop establishment. Crop production in the rain fed areas is a very difficult task due to uncertainty of soil moisture during sowing time. This creates p",
+   "outlet": "ACADEMICIA: An International Multidisciplinary Research Journal",
+   "date": "2017",
+   "url": "https://doi.org/10.5958/2249-7137.2017.00002.7",
+   "countries": [
+    "IN"
+   ],
+   "via": "OpenAlex",
+   "id": "S44"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mechanization of wheat cultivation with the modernization of coulters of a seed drill",
+   "text": "У бакалаврській роботі представлено шляхи вдосконалення механізації процесу вирощування озимої пшениці. Проведено аналіз існуючої технології вирощування культури та визначено конкретні напрями її покращення. Зокрема, запропоновано змінити технологію сівби шляхом впровадження широкозахватного посівного агрегату, що дозволить значно підвищити продуктивність і зменшить витрати пального. The bachelor's thesis presents ways to improve the mechanization of the winter wheat growing process. The existing technology of growing the crop has been analyzed and specific areas for its improvement have been identified. In particular, it is proposed to change the sowing technology by introducing a wide-sweeping sowing unit, which will significantly increase productivity and reduce fuel consumption.",
+   "outlet": "Central Ukrainian National Technical University Repozitory",
+   "date": "2026",
+   "url": "https://openalex.org/W7204068808",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Study Of Tillage And Performance Evaluation Of Zero Seed Drill",
+   "text": "The performance evaluation of zero-seed-drill was carried out in an area of about 0.15 ha at Agricultural Engineering Farm of IFTM University Moradabad Uttar Pradesh. It was observed that there was no effect of stubble on the performance of zero-seed-drill. However, the loose straw spread on the surface offers some hindrance in the working of the drill. The standards test code was adopted. Each test was replicated minimum three times. Forward speed and depth and sowing were taken as independent variables while wheel slippage field capacity field efficiency, fuel consumption bulk density after operation, wheel slippage& weed count were taken as dependent variables. The wheel slippage at 2.0 km/hr and 3.0 cm depth was found tube 2.2% (minimum) and was found to be 4.43%(maximum) at 3.0km/hr speed and 4.0cm depth of sowing in case of the operation Field capacity was found to be highest of 0.",
+   "outlet": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2016",
+   "url": "https://doi.org/10.5281/zenodo.168434",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Performance Evaluation of Tractor-Drawn Wheat Seed Drill",
+   "text": "A staple food in one-third of the world's population, wheat is one of the most significant cereal crops. Sub-Saharan Africa's top producer of wheat is Ethiopia. In terms of area coverage, wheat comes in fourth place behind maize (Zea mays), sorghum (Sorghum bicolor), and teff. It comes in second place behind maize in terms of total production and productivity. The purpose of this study was to design, develop, and assess the performance of a prototype seed drill that could apply fertilizer and sow wheat seeds at specific depths and row spacing. Row spacing, depth of seed placement, plant count/stand, field capacity, field efficiency, labor cost, and economics of owning and operating were all taken into consideration when evaluating the performances. A randomized complete block design was employed for the experiment, which included three replications, three hopper fill levels, and three op",
+   "outlet": "Applied Research and Innovation",
+   "date": "2025",
+   "url": "https://doi.org/10.54536/ari.v3i2.5579",
+   "countries": [
+    "ET"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The adaptability of seed drills in modern crop production technologies",
+   "text": "The relevance of this study stems from the fact that the transition of farms from traditional tillage to minimum and no-till techniques requires seed drills capable of operating consistently under varying conditions of crop residue, soil moisture and field micro-relief. A lack of alignment between the design of the seed drill and the cultivation technology leads to uneven seed placement, excessive fuel consumption and increased costs for renewing the machinery and tractor fleet. The aim of the study was to substantiate the adaptability of modern monoblock, modular and combined seed drills and to assess the feasibility of using a direct-drilling tillage attachment (DDTA) with standard grain seed drills. The research methodology involved a comparative structural and technological analysis of sowing units based on standardised criteria, the standardisation of indicators on a 0-1 scale, mult",
+   "outlet": "UKRAINIAN BLACK SEA REGION AGRARIAN SCIENCE",
+   "date": "2026",
+   "url": "https://doi.org/10.56407/bs.agrarian/3.2026.22",
+   "countries": [
+    "UA"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mechanization of fodder beet cultivation with modernization of the seed drill",
+   "text": "Аналіз сучасних технологій вирощування кормових буряків свідчить, що значного зниження собівартості вирощування можна досягти за рахунок покращення якості процесу посіву, зокрема процесу прикочування, який впливає на дружність та рівномірність сходів. Встановлені закономірності впливу геометричних параметрів робочої поверхні прикочуючого котка на виконання процесу прикочування, проведений силовий розрахунок секції робочих органів. З метою підвищення прискорення появи сходів на поверхні ґрунту потрібно використовувати котки оснащені шинами атмосферного тиску із комбінованою робочою поверхнею, яка виконує тиск в вертикальній площині, а ущільнює ґрунт з обох боків від насіння направляючи ґрунт до центра борозни. The analysis of modern technologies for cultivating fodder beets indicates that significant cost reductions in cultivation can be achieved by improving the quality of the sowing pro",
+   "outlet": "Central Ukrainian National Technical University Repozitory",
+   "date": "2024",
+   "url": "https://openalex.org/W7200344245",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Results of Experimental Studies of the Seed Drill for Row Sowing SZD4.0",
+   "text": "Sowing units are considered to be the most complex agricultural machines, as they perform many operations - both sequentially and simultaneously. At the same time, agricultural producers are interested in the high-quality operation of the units. For the high-quality execution of technological operations and the improvement of energy indicators, seeders it is important to know and improve their design. ( Research purpose ) To determine the main agrotechnical and energy indicators of the seed drill for row sowing of SZD-4.0. ( Materials and methods ) Experimental studies of the SZD-4.0 seed drill were carried out on winter wheat sowing at a soil moisture content of 8.4-29.7 percent in a layer of 5-10 centimeters, a soil hardness of 0.8-2.0 megapascals, the depth of a loosened layer fractions of 0-10 centimeters amounted to 48.0-53.2 percent. Energy assessment was carried out at three speed",
+   "outlet": "Agricultural machinery and technologies",
+   "date": "2020",
+   "url": "https://doi.org/10.22314/2073-7599-2020-14-2-41-55",
+   "countries": [
+    "RU"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Substantiation of the Type of Air Switchgear of Pneumomechanical Seed Drills",
+   "text": "Fulfillment of requirements of agrotechnics on uniformity of distribution of seeds on the area of feeding completely depends on the correct choice of a design of sowing system. Promising development of designs of row seeders is the use of pneumatic sowing systems, which is a prerequisite for increasing productivity and reducing direct costs during sowing. But, in some cases, such a technical solution leads to an increase in metal consumption of drills, complicates their maintenance. The costs of production and operation of such drills become unjustified. Various types of air switchgears are used to select air from sowing machines in vacuum pneumatic sowing systems and to distribute it over sowing machines in pneumatic sowing systems of excess pressure. Recently, in the designs of most pneumatic seeding systems of domestic and foreign drills used receiver, which has the form of a pipe, th",
+   "outlet": "National Interagency Scientific and Technical Collection of Works Design Production and Exploitation of Agricultural Machines",
+   "date": "2020",
+   "url": "https://doi.org/10.32515/2414-3820.2020.50.97-107",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mechanization of sugar beet cultivation with modernization of precision seed drill",
+   "text": "В роботі досліджено механізацію висіву цукрових буряків. Обґрунтовано склад агрегату: трактор Lovol 904 та сівалка УПС-8. Встановлено, що за продуктивності 1,91 га/год та витрати пального 1,60 кг/га забезпечується висока економічна ефективність. Запропоновано модернізацію висівного апарату шляхом впровадження прямокутно-серповидних отворів диска шириною 2,5 мм та вакуумної прокладки змінного перетину. Це підвищує силу присмоктування до 2,29 мН та гарантує точність посіву без пошкодження насіння. Впроваджені заходи знижують витрати ресурсів та підвищують безпеку праці. The paper investigates the mechanization of sugar beet sowing. The composition of the machine unit, consisting of a Lovol 904 tractor and a UPS-8 seeder, is justified. It was established that high economic efficiency is ensured with a productivity of 1.91 ha/h and fuel consumption of 1.60 kg/ha. Modernization of the sowing ",
+   "outlet": "Central Ukrainian National Technical University Repozitory",
+   "date": "2026",
+   "url": "https://openalex.org/W7204739036",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Optimization of Tine Spacing of Seed Drill for Dual Banding of Fertilizer",
+   "text": "Dual banding of fertilizer is one of the most effective techniques for plants, which is achieved with a combination of tines mounted on seed drill. Optimization of spacing between tines is essential for band placement of fertilizer and ease of operation of machine. The experiments were conducted in soil bin to optimize the spacings between tines using response surface methodology (RSM). The lateral, vertical and longitudinal spacings between tines were 50–100, 25–75 and 250–300 mm, respectively. Analysis of variance and Pearson's correlation analysis showed that tines spacings significantly influenced the draft, soil disturbance area, specific draft and seeding depth. The optimum lateral, vertical and longitudinal spacings between dual tines were found to be 50, 53 and 250 mm; 50, 51 and 279 mm; and 50, 45 and 283 mm for soil compaction levels of 400, 600 and 800 kPa, respectively. The R",
+   "outlet": "Journal of Scientific & Industrial Research",
+   "date": "2022",
+   "url": "https://doi.org/10.56042/jsir.v81i10.55886",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A Comparative Analysis of Iron and Pneumatic Tires in Conventional Seed Drill Operations",
+   "text": "The research was conducted in Dwgwndany Gawra, Daratoo, Bardarash, Duhok, Iraqi Kurdistan Regional from December 5th to 10th, 2022. The experiment aimed to investigate the effects of different types of tires of a conventional disc seed drill, depth of seeding, and tractor forward speed on the amount of fuel consumption and time requirement. Factorial Randomized Complete Block Design (RCBD) was carried out. A 1989-121 2WD Anter tractor was used for carrying out the purposes The study was carried out in a clay soil texture with a 15.27% soil moisture content and dry bulk density of 1.40 (gram/ cubic cm). Pneumatic and ironic tires were considered types of tires, while 2 and 4 cm were considered depth and 7 and 10 km/h as forward speed. The outcomes of the study indicated that lower and higher amounts of fuel were consumed with pneumatic tires at a depth of 2 cm at the speed of 7 km/h and i",
+   "outlet": "Tikrit Journal for Agricultural Sciences",
+   "date": "2025",
+   "url": "https://doi.org/10.25130/tjas.25.4.15",
+   "countries": [
+    "IQ"
+   ],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mechanization of corn cultivation with modernization of VESTA-12 seed-drill",
+   "text": "Проведений аналіз технологічних особливостей виробництва кукурудзи на зерно дозволив розробити технологічну карту вирощування, яка передбачає повну механізацію всіх виробничих процесів та дозволить отримати потенційну врожайність на рівні 2,0 т/га з мінімальними витратами. Одним зі шляхів вирішення даних задач може бути незначна модернізація сівалки Веста-12, а також раціонального складу машино-тракторного агрегату, режимів його роботи та ряду організаційних заходів. Зміни внесені до конструкції сошника дозволяють покращити рівномірність заробки насіння по глибині, а також дають змогу підвищити середню швидкість посіву кукурудзи з 8,4 до 9,3 км/год. при відповідності агротехнічним вимогам щодо якості посіву. The analysis of the technological features of winter wheat production made it possible to develop a technological map of cultivation, which provides for full mechanization of all pro",
+   "outlet": "Central Ukrainian National Technical University Repozitory",
+   "date": "2020",
+   "url": "https://openalex.org/W7197127993",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Justification of the working surface of the conical rollers of row crop seed drills",
+   "text": "It is determined that the main factors that influence the rolling process are the design of the working body and the physical and mechanical properties of the soil. The process of soil compaction in interaction with the most common types of rollers of row crop seed drills is experimentally studied. It is established that the conical rollers meet the requirements of agrotechnics most fully. An improved design of the conical rollers of row crop seed drills is proposed",
+   "outlet": "ScienceRise",
+   "date": "2017",
+   "url": "https://doi.org/10.15587/2313-8416.2017.101960",
+   "countries": [
+    "UA"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  }
+ ],
+ "needs": [
+  {
+   "type": "inadequate",
+   "driver": "safety",
+   "crops": [],
+   "region": [
+    "TR"
+   ],
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8"
+   ],
+   "tr": {
+    "title": "Mibzer çalışması ve yol intikalinde ölümcül ezilme ve çarpışma riskleri",
+    "statement": "Mibzerlerin tarla çalışması sırasında personelin veya çocukların makine altına düşmesi ve karayolu seyrinde arkadan/yandan çarpışmalar ölümcül iş kazalarına neden olmaktadır.",
+    "shortfall": "Mevcut mibzerlerde düşmeyi önleyici platform bariyerleri, tehlike anında otomatik durdurma/algılama sistemleri ve karayolu intikalinde görünürlüğü sağlayacak aktif güvenlik donanımları yetersizdir.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Mibzer şasisi ve ekici ayakları etrafında düşme ve ezilmeyi engelleyen fiziksel koruma/sensör durdurma mekanizmaları ile karayolu standartlarına uygun görünürlük ve ikaz düzeni sağlanmalıdır."
+   },
+   "en": {
+    "title": "Fatal crushing and collision hazards during seed drill operation and road transport",
+    "statement": "Field operation of seed drills leads to fatal accidents when operators or children fall under the machine, alongside vehicle collisions during road transport.",
+    "shortfall": "Existing seed drills lack fall-prevention operator barriers, automatic emergency presence-sensing interlocks around coulters, and adequate road-transit conspicuity equipment.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Equipment must integrate physical safety barriers or sensing shut-offs around coulters and chassis to prevent falls, alongside certified active lighting/conspicuity for road transit."
+   },
+   "strength": "medium",
+   "id": "m07-N1"
+  },
+  {
+   "type": "inadequate",
+   "driver": "environment",
+   "crops": [
+    "mısır",
+    "buğday"
+   ],
+   "region": [
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S32",
+    "S33",
+    "S34",
+    "S35",
+    "S36"
+   ],
+   "tr": {
+    "title": "Pnömatik mibzerlerden pestisitli toz emisyonu ve arı ölümleri",
+    "statement": "İlaçlı tohumların pnömatik mibzerlerle ekimi sırasında hava akımı tohum kaplamasını aşındırmakta ve çevreye yayılan zehirli toz polinatör böcekleri zehirlemektedir.",
+    "shortfall": "Pnömatik tohum besleme hatlarındaki hava akımı kumlama etkisi yaratarak ilaç tabakasını soymakta ve tahliye havası bu zehirli tozu atmosfere kontrolsüzce savurmaktadır.",
+    "better_versions": "Tahliye havasını gübre kanalına yönlendiren veya deflektör kullanan pnömatik sistemler.",
+    "why_not_adopted": "Sistemler makinenin metal ağırlığını artırmakta, bakımını karmaşıklaştırmakta ve ek işletme/üretim maliyeti getirmektedir.",
+    "requirement": "Pnömatik hava tahliyesini toz partiküllerini havaya savurmadan toprak yüzeyine veya gübre karığına hapsedecek tozsuzlaştırma/yönlendirme düzeneği bulunmalıdır."
+   },
+   "en": {
+    "title": "Pesticide-laden dust emissions and pollinator poisoning from pneumatic seed drills",
+    "statement": "Sowing chemically treated seeds with pneumatic drills abrades the seed coating, releasing toxic fugitive dust into the air and killing pollinating insects.",
+    "shortfall": "Air streams inside pneumatic lines act as sandblasters on treated seeds and exhaust toxic pesticide dust directly into the open atmosphere.",
+    "better_versions": "Systems routing exhaust air directly into the fertilizer furrow or using specialized deflectors.",
+    "why_not_adopted": "These modifications increase machine metal consumption, complicate maintenance, and raise production and operating costs.",
+    "requirement": "Seed drill air exhausts must eliminate or capture airborne drift of active ingredients by routing exhaust air directly into the furrow or using filtration systems."
+   },
+   "strength": "medium",
+   "id": "m07-N2"
+  },
+  {
+   "type": "inadequate",
+   "driver": "soil",
+   "crops": [
+    "buğday"
+   ],
+   "region": [
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S46",
+    "S48"
+   ],
+   "tr": {
+    "title": "Azaltılmış ve sıfır toprak işlemede yüzey anızı ve nem değişkenliğine uyumsuzluk",
+    "statement": "Geleneksel hububat mibzerleri, korumalı tarıma geçişte yüzeyde kalan serbest sap ve anız tabakasında tıkanma yaşamakta ve değişken toprak neminde derinlik hassasiyetini kaybetmektedir.",
+    "shortfall": "Mevcut standart ekici ayaklar yüzeydeki gevşek sapları kesememekte, mikro rölyef dalgalanmalarında eşit derinliğe tohum bırakamamakta ve patinajı artırmaktadır.",
+    "better_versions": "Standart tahıl mibzerlerine takılan doğrudan ekim toprak işleme ataşmanları (DDTA) veya modüler doğrudan ekim mibzerleri.",
+    "why_not_adopted": "Filoyu yenileme veya özel modüler kombine mibzer satın alma maliyetlerinin yüksek olması.",
+    "requirement": "Yüzeydeki serbest anızı tıkanmadan kesen, yüzey engebesine bağımsız uyum sağlayarak tohum derinliğini sabit tutan doğrudan ekim uyumlu ayak düzeni sağlanmalıdır."
+   },
+   "en": {
+    "title": "Coulter clogging and depth variation under conservation tillage and heavy crop residues",
+    "statement": "Standard grain drills struggle in minimum and zero-tillage regimes where loose surface straw and stubble hinder coulter passage and soil micro-relief disturbs seed depth.",
+    "shortfall": "Conventional coulters fail to cut through loose surface straw, exhibit tracking resistance, and cannot maintain target seeding depth across variable residues and soil moisture.",
+    "better_versions": "Direct-drilling tillage attachments (DDTA) retrofitted to standard seed drills, and specialized modular no-till drills.",
+    "why_not_adopted": "High capital costs for renewing tractor-implement fleets with specialized no-till seeders.",
+    "requirement": "Coulter units must cut through surface residue without hair-pinning or clogging while maintaining consistent seeding depth across field micro-relief variations."
+   },
+   "strength": "medium",
+   "id": "m07-N3"
+  },
+  {
+   "type": "inadequate",
+   "driver": "crop_quality",
+   "crops": [
+    "buğday",
+    "kolza"
+   ],
+   "region": [
+    "EU",
+    "global"
+   ],
+   "sources": [
+    "S39"
+   ],
+   "tr": {
+    "title": "Pnömatik tohum taşıma havasının tohumu tohum yatağından dışarı fırlatması",
+    "statement": "Pnömatik mibzerlerde tohumların hortumlarda tıkanmasını önlemek için gereken yüksek hava hızı, tohumun açılan karıktan dışarı sıçramasına veya savrulmasına neden olmaktadır.",
+    "shortfall": "Ekim borularındaki yüksek hava debisi tohum yatağında türbülans yaratarak tohumun tabana tam oturmasını ve homojen derinliğe yerleşmesini engellemektedir.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "Tohumu hortum içinde tıkanmadan taşıyacak hava hızını korurken ekici ayakta hava çıkış hızını tohumu karıktan sıçratmayacak seviyeye düşüren hava tahliye/frenleme yapısı tasarlanmalıdır."
+   },
+   "en": {
+    "title": "Seed bounce and displacement from furrows caused by pneumatic conveyance air velocity",
+    "statement": "High air velocity required to prevent seed blockages in pneumatic seed drill hoses causes seeds to bounce or blow out of the open furrow.",
+    "shortfall": "The terminal air speed at the coulter creates turbulence in the furrow, displacing seeds and destroying uniform planting depth.",
+    "better_versions": "",
+    "why_not_adopted": "",
+    "requirement": "The coulter and delivery mechanism must dissipate pneumatic air velocity at seed exit so seeds do not bounce out of the furrow while maintaining clog-free hose transport."
+   },
+   "strength": "weak",
+   "id": "m07-N4"
+  },
+  {
+   "type": "better_exists",
+   "driver": "small_farm_slope",
+   "crops": [
+    "buğday"
+   ],
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S38"
+   ],
+   "tr": {
+    "title": "Küçük ve düzensiz geometrili tarlalarda dönüş zaman kaybı ve eğrisel ekim yetersizliği",
+    "statement": "Orman, çalı ve bataklıklarla çevrili küçük veya düzensiz parsellerde mekik ekim yapmak aşırı dönüş zamanına, yüksek özgül yakıt tüketimine ve dönüşlerde dengesiz ekime yol açmaktadır.",
+    "shortfall": "Standart mibzerler sadece doğrusal hatta sabit normda ekim yapabilmekte; eğrisel dönüşlerde farklı yarıçapta dönen ayaklara eşit tohum göndererek norm sapmalarına yol açmaktadır.",
+    "better_versions": "Farklı dönüş yarıçaplarına göre kinematik olarak ayrılmış ekim ünitelerine sahip yivli makaralı eğrisel ekim mibzeri.",
+    "why_not_adopted": "Karmaşık kinematik mekanik bağlantılar ve standart makinelere göre artan parça maliyeti.",
+    "requirement": "Dönüş yarıçapına bağlı olarak iç ve dış hatlardaki ekici ayaklara farklılaştırılmış tohum debisi sağlayan bağımsız veya kinematik kontrollü ekici üniteler bulunmalıdır."
+   },
+   "en": {
+    "title": "Turning time loss and uneven curvilinear seeding in small, complex-shaped fields",
+    "statement": "Operating in small or irregularly shaped plots surrounded by natural obstacles creates high headland non-productive turning times, elevated specific fuel consumption, and uneven seed distribution.",
+    "shortfall": "Standard drills cannot vary delivery rates across coulters operating at different turning radii, resulting in severe over- or under-seeding during curved passes.",
+    "better_versions": "Fluted roller seed drills featuring kinematically separated sowing groups capable of variable curvilinear delivery.",
+    "why_not_adopted": "Kinematic linkage complexity and higher manufacturing costs compared to conventional straight-run drills.",
+    "requirement": "Metering systems must adjust seed flow rates independently across left and right coulter banks according to instantaneous turning radius."
+   },
+   "strength": "weak",
+   "id": "m07-N5"
+  }
+ ],
+ "rejected": [],
+ "born_for": {
+  "tr": "Tohumların elle serpilmesi yerine toprağa belirli derinlik ve sıra mesafesinde yerleştirilerek gübre ile birlikte tek seferde ekilmesini sağlamak.",
+  "en": "Placing seeds into the soil at predetermined depths and row spacings together with fertilizer in a single pass instead of manual broadcasting."
+ },
+ "not_found": {
+  "tr": "İspanya ve Türkiye hububat ekim mibzerlerinde değişken oranlı (VRA) tohumlama ve doğrudan ekim adaptasyonuna dair maliyet/benimsenme verisi kaynaklarda yer almamaktadır.",
+  "en": "Specific adoption rates and economic cost data for variable rate seeding (VRA) and direct-drill conversion in Spain and Turkey are absent in the provided sources."
+ },
+ "counts": {
+  "news": 31,
+  "paper": 25
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok",
+ "linked": []
+}

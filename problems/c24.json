@@ -1,0 +1,1364 @@
+{
+ "crop": "c24",
+ "tr": "Erik",
+ "en": "Plum",
+ "date": "2027-01-01",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "'Erik ten Hag’ın alışılmadık çalışma yöntemi Twente’de sorun olabilir'",
+   "text": "",
+   "outlet": "Goal.com",
+   "date": "2026-08-04",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV09XNUhneDZFQnhtbkdDaGtOMHpqdnBOVDdQeWdpb215bnFhUHN0OXI0blhYZjdTT1JaWE1mWHBGRzVNZjlBek8xakNkSkh2X3hwY0JnRTV3TEVXN0NqQko2ZDZjbVJPcTJYZVBoMVM4LVd2ZmQ1cldsbXVmU0Nzd0hwbGd6NEhkdjd2UmNvTjh2aVFvTmVReWNLaUdlQWtNU0tfUkk5T0RUMHlCSm1tekxESHI5Zk1KUlE?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tabaklar taze çimen ve erik gibi koksun",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-10-24",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSnF5WDVmeEwwQmp2ejBPdlFzeVVVN0pOZUJVN0VhOG9TUGw0cGZTeVZrWTJ1aWR5eEN0QW5fcXcza2R5ZDFMVTBBbEhvV0tndFMzUzU5ZzlULXVVUDRjdkJjd20wR1NyNkRRTTRacXY4b3JmSzN0SjlScFpWQ09JWTY0SUt5cVhpZjhYRzl0LVFrSmw2OWlPZEVxazdHd3Bp?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mersin'de örtü altında yetiştirilen erikte hasat mesaisi sürüyor",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2026-03-17",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVXRCeTFqcFB4UmpBbGhBdk0tX0s5WG55X25XVVEzUjZMMEVtRWpDcmNPeC1BaHZSR2tyVXROU2NYT1d2MUxZZlBrcWtaUVlLd29oUExVc0NsZWlmX2h6cEwzbThQREdhbWVQcUVtY1Jid1dGSExid19Hb2t0SE5taVc1c3AtVU9lVUg5ZDlDNk9EZ0ZCMzhqNHpUVnlMMUtlZHozb2xKY2o?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Rekolte 4 kat artınca hasat davul, zurna ile yapıldı",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-05-19",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEw4QjZWc0ZCQmJZQUsxUTBmNm5OTWFia2ZzRDBOWHJxX2RCS1BNVUtJT19KTk9lRFllejk2dGIxOWNNbi1YU2FqdTBaSUZFcHZUUmZqeUdGLW8zdTFKZkpZeGthakw3MGdpSF9pOS15N0k1U193Q1hremNyaFJaeGlrZklfSk1vblU2SmJpckhaQ28tM3E0NzRENA?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mersin'de hasat başladı: 10 bin liradan 200 liraya kadar geriledi",
+   "text": "",
+   "outlet": "Haber 7",
+   "date": "2026-04-16",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQlVQR0h6THZGa2VfRWhQVHhjVzhWS3JpN0REYUZjMjhwbFlDWWtJbEU1LUJBS0FnZUZNenU5SjR3VUJWb1ZUdFlRQjc2eDRvZWdDRmtsSW9wT1JRYTVHNmZERG5WNHJSMTZrV2toQTZxUnFtX0FmeS0xcHdRU0ozT2xGM2diUXF5cGZjeXRFVjhWOUs0eGFLeTVQdmtRZXhWMnZHWDJ5TmRxYTJ4aGM3WnZ30gG0AUFVX3lxTE5JcmhoZzNrUXZxR1hBZG14YTZJRjM4Qm5MSklhRTc0Nk9pNlZ0UU1qUFpUenc2U0c1R0RjcGZWa0tQVkNDTW1UWVByZ0Z6R0pGTTlXX1NXTjF6RHlZZGoteElwTTd1MFp0ZEFodGx6MzFfeUk3c2UtQkcxRGdmcG5sLVJoS1NVUHJhYmhOMzkzSHJSck5KQ3k0TkR3OGVsZE82bzZtWmNNakJsWThwZU9KeHNYbA?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Manisa'nın 'dumanlı papaz eriğinde' hasat başladı",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2026-05-04",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdU1jWWp4bHpMeWhGYTNnYllVUlVxMHhxWUNETnhDRTR4S3NVTXhWeGNQX3h0Tm1wT1lqbnRUcnFpbzctSHg1ZzVYVzA5eFJ2VWJ0U2lBUU1RdXg3dGlQaExnUFYtYldmMGJxLU9OMGlfSmxFZklkTFpWZmFjU2VhWnU4Rl9WeDBYQVpwOGhXZ29YMUE?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hasadı 3 ay sürüyor. Kilosu 5 binden 2 bin TL'ye düştü",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-03-17",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVXkxSlNSSmRSMk9hbGtkNnloLS10V3JNVHpINU5nZTRSazBHem8zS2t6UG5qZVRSMFNPVTFGWF9QZE9HX0hFeWp5OVNyTlJoZ2hoQUZxNV8tSDVLWFhaYXQyYnZxQ0hJcTl4Q240SFg5cWlJckVZZ3ZIVGRvYzctUUpMaXBVa3VBcktka0V3dnllYkd2SmJGUTNfYzB4anROOWdRbkRheFk?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Açık alanda hasadı başladı: 10 bin liradan 30 liraya sert düşüş...",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-05-09",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObDFnUk5rQjBzMDVLamV3cFNqcDVFYkNUTzFCSU5oRzAzYzhGWXNCSms1U2NOVmRVX3d0d3l3NmtfLWUzVU5ueEhNZHRldndITEVyajJjVHdOcXhpc2x4cjZKUGdiQnU1UE9OVmZ2T0pNRWhhU2lxclNiN1F3M1N3NlVCU294eER0VmY2RjhpMFJOOGxXLUdrMzA4bFdyWEx6M18tN2tNSVcwdw?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Pazarda kilosu 3 bin lira olan erik, bu yöntemle balkonda hasat ediliyor",
+   "text": "",
+   "outlet": "Sözcü Gazetesi",
+   "date": "2025-03-14",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcE1nMEFYb1dUekVBLVZoYWVtWXB6Z3BEdmNRNVBFbGFuRm5GQkU1SXhnUGJrMDItclVSSHdKbG5qUjQxU0FPNm5lQlZpT29LQ2pwaElnWWRzSk5xSUkzYzZTWUNTREJ6M1FKd1VmZXRoTjRLQ1N1MnZpY1N6cWdDZG90RnREVjQ0SENHdkN3NkhfbGd5MzhiTWNaZ3ZJUEJyUV9OaEtKdw?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mersin'de örtü altında erik hasadı devam ediyor",
+   "text": "",
+   "outlet": "Anadolu Ajansı",
+   "date": "2025-03-28",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVWw3MElHMTBuZzVUOWdYQnZXaDJEa0ltS1EyczlHVXRiNmZ5SnY2OWoxZnd4cmVsZFVVYjZkRTlVWEYzODAycGE0ajlLZjhTZzdCU3RtNEpvRXNSY0lDd0pqTmQyeTg3VTA4R2VLbTRJc1JTSEo4c3ZXUElKNHJKWlFxdWRNMkZpTXhoT01MLXY?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Sadece 10 kilo toplandı! Dubai ve Katar'a ihraç edildi... İlk hasat eriklerin fiyatı şaşırttı | 100 gramlık paketlerde satılıyor",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2025-03-13",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaXQ0ZGhDMmQ4WC1KM2VPU3JobWpqcWVjMXJpVGZSc0t6dElLRFNvRmV3bWxsRk5PeXE2dUtLZGlEOVhjTDFraElPcnlsazVCcmVnc2tzUUlvRXVBSWVxNjBYNWtFRXo4NmYtUVRYQU10ZFZQZFBseGdSSWVoRkI5LVRrWmpXV1hfdkRDdjRqM1hqR3dFdzFxaXRlNTB1NVNoTi1WNlNVeUZGS3hyd0lkRHJCMDVVanpsZUVyYjlVel9BNnBTT2t5UVp4TEMzYmR4S1BCVkl2WDFsN0l5UHk0Unk4akZ0UGlRMVRRM29rVEQ2YXZuemVRTg?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hatay’da hasat devam ediyor: Kilosu 500 TL!",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2025-04-08",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbl9MT2szUVEyY3lxd3hyN0xCdUF5aEJlTjh1OG5CbW55SDJhQkJwR3cxUlRyRzFMclJYeEtuSzZxMzNvbHBQN1dWcVJKMnNXU0NMSzhyVThQTjlONEk3Q2hINTVhOVNTRjVWTXRfWkV3czN6QUl1a2hpTXd6MDgxQmx5YWZZQTRTSWt4Rg?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Silifke’de don yüzünden rekoltesi düşen erik hasadı başladı; kilosu 450 liradan satılıyor",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2025-04-13",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOanp6WWZ0WVkxS2huMHpTdWZCTHlXVDBhU2wtQjEtXzFaVm5lV3RsQW01b0tXdF9RU3FQMnRqWlVjcC1pdnV0V3BSelhhMV9KN01RTTQ2RnZueW1ONkI5Vm4wdjQtQ1FuLUVVOHJ5anl3Z2hmZU5zTVZDc2N3MWE1VGhMNXRNTVBmX1hMc2dybmZ4aWZrbWdUdXJBSWNhcHFlRlhrYlRmOGFLcjdDeUFaMlpnUDIyYkx1d0dyNGJoX1haV0Q1Nk9HWE9R0gHPAUFVX3lxTFBmTUlRTW5Pb3h0UmNBTEgyRnRBZnJQVDBoQWFCSW5OMk13bXgtSnlTczdNWlRhb3dDN1FNeEtRLWpHaDEwYmc3VlNTVUhqYzc3b0VWS2hXVWhKVHdLdk1DRkVxdTZqamJ4LThoQXg5S3BFUHRaX1ByNUNNb1lsLTVHV1l6ak9Kc1dOWUtWM3c1eHRqQ0lRSW9GaWF4cHNuanNiTUFkeUZfWVZfN3BqclpmRnZsQ3RXM0ZtQjBHR0dWS3RPZjBXaE5nYlBxT1dibw?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Papaz Eriğinde hasat başladı",
+   "text": "",
+   "outlet": "Milliyet",
+   "date": "2024-05-01",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04RzBMeXJ2X2R4WUZGMlo3bC0xamlVdTNsNk13SDJGVXZQWkhzTVp3UE93TnJvLUNnUENGMTRrMUgzUDFqSzlLVGtONlgxR1dDUzFjYW5wZ0RpQzN0WlFreFBVYVVZekdGdmVVM083T20xMmdDcXJmSGlNNVg?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kilosu 7 bin lira: İlk hasat yapıldı, yoğun talep var",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2025-02-11",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVzdETmk2U2lFTkJ3N3pDZnBxbTFnYXRya2NzSDN4aEFPcC1jSFVQbmM0Zjctd1RwRU4tYjhxOF9sS1Fqd0kwWnc4WXctcEtVeHd6YlV5UGxyQkhNTnY4VGRCcFotRXczMGFKU0VDX3dxWlpzYl9oRDhkSXdLdjVzSVFwZGVVY2RNalhGTTlBVWVzYUxnRXVrZlRVX01Pem1ieHhEcGJrQXRyUi02SkpFbVFn0gG3AUFVX3lxTFBBd29LUmpjWTBlS1gwaUg1WlpHYU4zNlNWQzlhVXp6MXFRTjh2SjJYN2RiUmpSWFJNQTN3Uk1HazN5dFVac1dMTVBCV1NWWklSUmtqVmFqMG1LZXBzUlV2VXpxQkdzaUdrQVpaWlN6cmVCR3pCeVhLUmRvLWZIRjltMlIzd29UWFRKNlFETk5fbVkydzBaTFdpVEJ2YnBHckJrV0piUFZtS2YxU0F3akxDR0g4NkxMSQ?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Erik üreticisini fırtına vurdu",
+   "text": "",
+   "outlet": "Milliyet",
+   "date": "2024-04-23",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xUDlMNGoyaHJqSjFhcFVZazEwMEIwMWhidzRZZk9VT1Q0MC00NjU1ME9lRTZlbkZoY21pcjFoLVdTYWFFOGJ4YjFiYnpHYVBXeC1ra09EeDF1MWtsenNZVVVWamJveldLUENFOE1pNFE2YnI3THc2VFp6TlBqRVE?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bilecik'te 3 bin 810 dekarda yetişiyor: İlk hasadı yapıldı",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-05-19",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNalpBLWlWb3ZaWl9yaTl2QVJKVTJMNEI3bWx1VnVtNUpZaFdYSTJBZFRRUG5NYll3MEVmQm9XQ0dQV0ZZZGdNTlJYa1lMTllhTUFUakI3RDZId3Q0ckVBX01IYUJhd2NxSURxOERmM1l6M01MQlMwS3lXQkN5YzVKWWQ4YTAycHQ5aHlUdTdCVkU1MTN3dGxobHZuWVhabG12R25v?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa’nın Karacabey ilçesinin 2 mahallesini kahverengi kokarca böceği istila etti! kiraz, erik ve dut ağaçları zarar gördü",
+   "text": "",
+   "outlet": "Gazete Vatan",
+   "date": "2025-05-28",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRmxIYm5ndWVPS2MzMzloMjFlV1QyM01qeWJxV2pLOGNKMnQyQVZQc3gtN0JpN2t3cWhtUEZEbEVCbEFIM2tqMmRZOTdiY2JacTE0ZWNEZ0gzVFJDMC1DLW9ONnRsbl9halN5cUJ4NElDWTFRTUNSUDVDNGdMWUNOdXVOQWR4RmlyZzdHdmstMmlxRzJoR0JZRjBsWW5jUkY3NXl1QUMtU085LU04c2N3c1JrcDdZb3E0dzQ2WGhReTRVRlE2bWlFRUhQRDYwQmIxV3hJbHR5MmlwWlVIamRiUk9rYVVoVFpJNERfbE1QX0djQTlf?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fiyatı dudak uçuklattı! 2025'in ilk eriği ne kadar? Erik fiyatları bu yıl nasıl olacak?",
+   "text": "",
+   "outlet": "CGTN Türk",
+   "date": "2025-02-11",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMlpUNmM1NmIzZThDTHE1ZVZpa01CaGdRZ3BzMHZmZGd4anAybHF1TkpEV043dlAyeDV1R0dtdDRCMHFCWTJFOVktakVUQTgxYW5vSWVaLW9yUVFvQldfcS0xdi1McGFXT2s3Mm5adm5DOWtDb0tLYnVoUVZVS2VPZXBEUXl1NWpaSGI3ZmJhazhVTTdzN1JFaDZaUGpNTW1kbDRSYkxkRUJHNV9JNVZnUktXVjZGU3I4bFBUeA?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa'da kokarca yüzlerce çiftçinin kabusu oldu: Kiraz, erik ve dutlarda büyük zarar",
+   "text": "",
+   "outlet": "Yeni Şafak",
+   "date": "2025-05-29",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcHQ1MHgzYWg0eFpGOHNLVU9pMlFVNEZ0QUNYMjFfRV9WVVZYeFdkY041ZFFhQUl6aXB4SG9lODVic3VXdzM2SWRWRE9SenBsX0UxOVh5dUhsR3JTZVVxVGoyX1lFSEdnR1ZodjdiOHlpZ0ExOUtPSllMY01VRVhLZUFNMC00MWJUb3VyUkxDNnQxdS10Wk8yN2dyX0ZFXzgtTEt2dWt0UWs0eG1KMnJLd0RiQmZpbVE0VmRnSUFNdw?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Eriğin kilosu ne kadar? Can erik ve papaz erik çıktı mı?",
+   "text": "",
+   "outlet": "Gıda Hattı",
+   "date": "2026-12-12",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZGN5UUk0RVo5RVRPWk52aEx5TFJYR09mcjVtWE5xNFNzNVBEcFBfVTF0Nm1xNHNQNGxCQ2ZxZXBORVdRbW9mUUJzMTN1WXM5cjF5NkpoTjJJZVFpY1hTdGxpVVRuWUlhdm1PRUpoYWtENEE1T2Y3U3BVTktHaThvS0Y3d1RZVWZOeUU2VVFYMXZjR29icXJMRzNvMNIBoAFBVV95cUxNN0hZek04RWZYaXZWbmc0Sy1fYjBZMWhQVWVHRWZwdWkwYVFwT01MRUJWSG1pVllaVGFNaVhPaUg4aFRRUUVsaXgyWFByZExHOHRlT253V2QtV0toWVhYTVlmOFQ1M0ZuNDd2bWlMSFhSdTM1NEVsNlp1bGtQaUVDbUlxd3ltS0hlTnUxbzZVcTBOZEFYdC16WkFycE9WcFZt?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Kocaeli Kartepe’nin Dünyaca Ünlü Eşme Eriğinde Hasat Mesaisi: Rekolte Fiyatları Ne Oldu?",
+   "text": "",
+   "outlet": "haberkocaeli.com",
+   "date": "2026-06-11",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFpPcm55WXRHdlV5YkpObmJwcUE1aGFHa0VlZ0I5OG16TU9BRTZZclVuMWNvekY1al84TGVPVUtobEhXMUdNT2M0ZWN5bV9sR0NFOUdMWHF6UTJIalR2bmhoVmdWVDlHZkw2ZFVKZmQ3ZFZoRXNUck9LREV5RU1WMnhNX0ZEVlMzVXRJelZHMWpaVUtlVWdOcU1zZE1jWnlHQ3N3aHN6eHRLN0ZzTTZJ?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tanesiyle alınıyordu, kilosu düştü! Erik bolluğu: 10 bin TL’den 200 TL’ye düştü",
+   "text": "",
+   "outlet": "GZT",
+   "date": "2026-04-16",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVm1QWHR4TGs0TjJLOXBBZUl2amxCd29aeE1MUGpPTFZuenlfQVN2WVp2MmFXX2RSMlF5VDBFY0JycXU5bW9QZm03UzFiMkloSi1aQXlrWjJ2OFpvN18wdFV0ck8wMUJyMVYwaGxPU0tXWlhRbXpxRndTdU1kaFNwa0lJN0ZaYS1ydFhjNlhSRFhuSEZMSThzUHROeVl3cHpFZFBkLUNEc0hRX2EwaXFmN1VMWDVUMDZnYjJKeEpzbDlENDk4Zmo2bVFNeVd0R1p5RkN0M1BFY2RpVUZ1eFBqcU5NR0RUMU9ZS2daZG1Malg?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Van'da elma ve erik üreticilerine kritik hastalık uyarısı!",
+   "text": "",
+   "outlet": "Van Olay",
+   "date": "2025-04-21",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUEhEWUxTQi1uOGVkQkhDMFRpLUxQUFpRbElwS05IdllmU2daY29DWGxIZWV5TlkxbmRvZk1FQXZQXzdHOUhsSmhuVHRjR0NsT1JxSU9BdlNiZ1hiR092WWlsakR3bjNtUzhrYktwNmhacUNtMjVDbjdGRzg4TGxCOFA5dDlMTE0?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İnegöl'de Şeftali ve Erik Hasadında Sona Gelindi: Çiftçinin Son Umudu Kış Armudu",
+   "text": "",
+   "outlet": "Genç Gazete",
+   "date": "2026-09-12",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNUZ6ZXJqUFF2akFnX2ltWTF6Mm5vYm12TERJMFRYUDZiX1NyQ0dFcUxMWDNkZlNGVDZ5d1Y2Zi1wbUlkUlZLdXZsaGpqbXZjeVRRZDc2cUtRNGJzYm52QUEtUkV2Ny15MFR0di1qRmVtejctM1IyOTRFWWMyM19vdWJRTktpWVF0X1ZmVnRCazhRanNhWThWV0RJem0yYUtQSWt6UV9lYUo?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cosecha de ciruela cae más de la mitad en Extremadura",
+   "text": "",
+   "outlet": "Canal Extremadura",
+   "date": "2026-06-17",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ00teUhSeXI1REhVSVg0aUtxRVNQcnhOSk5SSmROaThVX2hIcVd2Z094aVAybkg4STY3Y2g0QjdpdUNYSDRTcm9EaTlBNTA0aDVlZllSMnducmp2dno1T3Z0MTJFTUZtMU00NHJCc1hxZlUxbm1rNUxHeVZaeEE4WW1DMHJxV3hoaWNXVTlMMVlacHpOdmlKTUFOSnNMVDlycVdxMDFlZ1hBNGdQ?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"Preveo que los precios de la ciruela se mantendrán altos durante toda la campaña\"",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-06-17",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV2d6WElWQ0lSZUtHSDNBUzZ2N01BVDg4NllZQWVQdGt5ODdhenowZURvMkNVN1BlYUdFTWd2Zm81UEs5YWprNUFUSDlTeFBrQU9aUjNsWXlxV0lPMUpBNkwtWTFBNThiOGhIQWNyTkNoXzl4MjFMZzI1UmloWTRndzVJYnRBZ2RGLXZNdV9aVW5TblVlYVhiRmhydUh1elZuMkVaa1BJTFRWM1RGQXhNMGdoTVM3WXJFd1N3RmtZV3Npb0V3X3IwdA?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "UPA-UCE Extremadura alerta de un incremento de hasta el 900% del precio de la fruta entre el agricultor y el consumidor",
+   "text": "",
+   "outlet": "El Economista",
+   "date": "2026-06-17",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQMkwxLVpTVi1XYm1SaVJpZ0lQcy1OMmdVblFKU1QyUDhKa0ZfZE1LSkVjOGpZMS1FQndFbHFKb1Nfb2lBMXp4VUdzVjBEMTZVSFgzWDBPV2U4Y3NuSXNMOFpseFh0MEluVlpyeGlJNkdZUmc0Y2tGaVlleWlpUlItOVFXbEpqc1FyaTRJTEZWaDRHNEh0T0V5eERweWRiTzJxaUZNOV9QaDFuSkFhM0N6ZkR4NkdKZm9YTWJsbENydVE2RjVqOE9XY0tpMnpHMlRQOW9pZXk3em8xbDlFX19TU2NGWElleFdyd0JzckJ2SmZ0cnYwb2FCLUM4emt4MVJjcnUxLVREMzNMREp5QkxpVg?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Ciruela deshidratada: usan microondas para mejorar la calidad y la competitividad",
+   "text": "",
+   "outlet": "Agrositio",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNWVJSnJCVnUwOE5sd1NCUjhyWE5EbEhDYUlYUE8yMkZUM0V2SlY2US1GSUgxc3c1NVk0NWtoczVGNkZocGM4VmlqWk5fYm9KYUI3NWEydzBZMWtpUHJDdXdPbHNOV25URGg2UWkyQjZhb3pOdC1WYjF6a20wMWFPRGY2cE9rN294Q2VyOXh3RWhLQ1hyWHdfM2hMam5iRXI3azN5cm5jbmtJUmtyb1RxaGpoQW42SzBKazJfd09NUmtzTVhUektyQg?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El precio de la fruta de hueso extremeña se multiplica hasta por diez del campo al supermercado",
+   "text": "",
+   "outlet": "El Periódico Extremadura",
+   "date": "2026-06-18",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLThMbnhITUNDVUlCNk91UDE0bkoxT0lFLUVzZ3FqM1Q3eTBuSDRtU2tEamh3SVJfRW5tTXFfWko1dHdMbWhnQzE2Z3NrLVpJZWgtMHBFZmJhQlBzQXJ5VXZBWUhPRVBOaXZ5N3N5Y2FXSjQzYmZtWjlGbE9yMkhzWDNOVTBzSDZIUWZkOTAxTk1yYkpBTzRhRi1ra3JTajA5UzlBeGhyQ0JmaEdoQ1dKNzdmTUZfanfSAbwBQVVfeXFMTjBzSU1wS21jQ2ctSDRKWDN2MlFYZEtiX1BPeURXc0FMT3A3c2g4cUxlbkZLMWd3QVR1Tko1YjNCeDB3THhRMDNZMGZ2RHB6NFJnMEJPZ0xJbFRqM0JmVFkyVlFwSENMeW1LUzVDTkttejg3NTlJY0FjZzdfUV9GTkhCajVXeTJheU1RZEs4cGEyY1A0WmFEeFVEQl9rd3RaMW5sT3NPcGJJalZQSzJjMDhmSTFOSUF1OGhtSG0?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "De Tinún para México: Salvan campos de ciruela tras severa plaga y ahora la exportan hasta Michoacán",
+   "text": "",
+   "outlet": "Por Esto!",
+   "date": "2026-05-22",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTXhpWFNfYjRQQXdjMGowYXV0cDFCYXVTZGtxOXlCUjg4c0dZVjZwZDFtMTFnSFRUZU1vRmNqUURYeWszU21DQXVIc0k4bDduOEdOZlpEVlpFX04yMHpBR3FfQ0JZdDRhOTQ4eHVwVTNVc0I1dDRTVmZRLUYzaExCRmt2Ym1KdnZ3QUtuTG9yLTVfU0gwTkl3WUFLeUVmTTFIREprX3ZVRGdjZ0NFUnFiUnZ2TlhoMl90bUpicXFHSHZoMjB6YkMwQzJ0YkJ5c2Jnc1dZNEViTGk2RFI1SzRoTdIB5gFBVV95cUxNZUdRZVhqbDZDSmlMc2NaVGZFaUhtVldRTHF0d0xYQXJaNHBJNDN1bGhKcTd0T3k4N2V6R283SGp1a1ZIcDEyX2t6ODZ3WDAyRXg3YXhoRU1aUmxYLVdWMVUzbU8tTzR6TUhxbnZHRnd3UUk0MUxjZkE0SEVOUTU5WXpUWVYtdzVRTzQ0c29BZ0U3dHhwdURZbks1Rno2cXI1bTJxeDJtVlc4YmJuQUY1Q0EtX2lWUzhDSG1DNmlfSWJPTDdHQmJuS2hjTDc3VEE3YUVLcjkxckE3YlRFSG5wU1IyalFCQQ?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La ciruela de La Rioja tiene bajo calibre y el granizo afectó a parte de las fincas",
+   "text": "",
+   "outlet": "La Rioja",
+   "date": "2025-08-06",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVDl2bmxRaUZ1ak5hLTUwb2ZSMFIzeldnT1hPZ2Q4ZEJxY1pfRlQycGpGLUk4bTQ5X0x2Mkl1bzZYMnhEbFhqdjQ1WmdsbHpxWEJDWmlyTlRCc0ZxRFBxelV6VHRhSlM5WGhGV2xISGpiTzZnajZrSFA0U0FBb2FaQlFhQ3ZWUUNoUjN6Z0hOVnZxakRjNlVsWW41ZGFjQXdQ0gGmAUFVX3lxTE1BMDZNUTN1UlZnT1Q2SV9ielNzaGp2UTFaLTltQjZhRF9zVjg1QTk3cFl1aGcyRWxIX1pMSFZLMW9aNnJwNzY0eFB3eVl1N3hETjNqdkhtR0FPcjJodHcxSmtGZDlyZVVrZUxXUVk0dXBwbV83UHlVcU9qMHV5cU9ZcElpa3lKbnlzSi1NWFZZQVVpd1BwYTVlX2U2MWdEMFRRN2h6dFE?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Una ciruela Reina Claudia desigual entre los valles del Iregua y el Cidacos",
+   "text": "",
+   "outlet": "NueveCuatroUno",
+   "date": "2024-08-18",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONzNXNW1WczRXTHNDek56Vm9mMzF5R3ZhbUFOOHBMQllhbWJvWERzZlNBTmlBakNyTnVBMjdrdDFjZzFRSXVvd1RwRENVcEx0WExUOUJoT0cwZFpSbHBYaVRFa1NyV1haWm9ONVNxb0swdWppVjg1cmJkVUw5UzRfdjRaUTFod19ydHVCSUVUWV9BTng2ekR0ald4SWJQTnVm?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Fruta de hueso en Extremadura: campaña adelantada y daños graves en cereza y ciruela",
+   "text": "",
+   "outlet": "Agrodigital",
+   "date": "2026-06-18",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQk9qNkhWZGpnRTdXWUJtOWVJaDgyb19pREtDQjQzb1JsbExxVkhUMFpZREx6QjM4WksteUNZbk1JbUg1T3VxVFN3V2ZFUE53TlQtVndheVVjVHRIVzBUU1AzbzlGOFU3THNNYmZ6M0pXeDBxcUN4OGZPRkl0TnVPdDctcGxzdFVLZHhsTXcwMA?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los pioneros en la agricultura de alta densidad en ciruelos D'agen",
+   "text": "",
+   "outlet": "Portal Frutícola",
+   "date": "2025-06-16",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kTndsSndQcGpkR0o0Q213MXF5M3VZZXBXZEo5UVNPOERYbUl2R2Jxc2JUMmpYUlZPZC1YOS11UTBmSXBBS0dKaTAyeXhoRWRpUEQ2eUoycWo0c25UNW03VVk1cmZWTnd6bEFfS2JCSGxXdEQtSkg0aE92Rm9kdw?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Productores reportan pérdidas en ciruela y milpa por lluvias en Coyomeapan",
+   "text": "",
+   "outlet": "El Sol de México",
+   "date": "2026-06-22",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOVVqYl9TamFfWTV2S2tYdk5ISUxMZkZHNzJjZ2RWdENYYXN3QzVqQUhLU25FR3RKNjUxOW0xcnpCLVBNYWpmRDNLZzdzTzlVZXlXZjNHQk93SWJYcno4V2MxQTFXMGxETm9XOGdDRm9OMzdrX19kMDA4Qms4My01dW5DN3FCRVlIaWhHRGVXS21ka191NDdJRzd0VFpNS3hwV1hYRnRKZnNSWkNGdm5QMzJZSFByMnctZGF5R2pabw?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Ciruelas pasas de Agen: la ola de calor provoca importantes pérdidas en la cosecha y daños en los árboles",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-07-21",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaFoxX0piemxtdXlUZ1dRaEQyRmpMWDktNmV5d1ljejhRNlpQdElGbTQtUFFYWUhWZERtazQ4WXpXdFo5akNIMGVQVDd6Z0VDWm9iUlY3eTNkRDRfMFVneVJyZk55eGtmOGM5YXlHUzNacVBpQTJLZXotTjNMMmgxQUpCQ1RmbUM1XzA2QlFBRzl6M0ptMEQyNk9sMnk0eUlHQ3gtcmNyblJ1dkdTWFRXb0RYYThvdmozS29HTWZJZWp2OWw3SmNnMFVTSHc0NDd4Vm92MkgydW9CQzJmU2REbF9Kam5TSHBi?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Extremadura afronta una campaña complicada de ciruela pese a los buenos precios",
+   "text": "",
+   "outlet": "Canal Extremadura",
+   "date": "2025-09-14",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMVY2V09hcTF5YjltRWRSSWN3a0RSVFU0Q1Zfc0w4Um9rT1EtTTBnWDMwcks5dkNJZXIySWJ4cFJ4Mkx3SGo2ak1lSXdreXJQUjJ3TXJZYXVOVHl3VTdJOXd6YWF2aXo4SkJmZERzZEdqQ2RxUFBBRk1mUTk4U19WVEFLU2lKdkktaGdpV0JySjRaejJfXzZsX3BsaE0yWEZWNFJZZC1Ea3RHcEdnVEgyejNZeU9Pck16QzNpemc1bldpc3JJWVNlZw?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Argentina desarrolla tecnología de microondas para mejorar la calidad de la ciruela deshidratada",
+   "text": "",
+   "outlet": "Portal Frutícola",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdTRieHZlZ01vNmIxM3p5VnVselNPM0hCc3k0emJWNW8td3lIWVNBaW9NaWxLc0VNdUl5MXlIa1JEM2hSNjdNVm8tdEdERUs1SjBfazlPbUxnaC1Fb2pkWFBqN3NnQmxrdlQtUWVqV2d4dHdvamJaU3BoOERzemwtUA?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "\"El retraso en la cosecha de ciruela en Bosnia provoca una superposición de temporadas\"",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-07-20",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN1ZvcHU2RkZwQ3MtUlA5VGxZWWtaUWNkSEJXZVZ2dzZ4Sk9tY2lrX1hsYnp6aWFkYjF6My1TQkNkQ3pfbGs5akpqUzhLaDZMYjhFOVRXRDU3bWxTT21vNjlMWkI0b2NCUnIySGtVZnY2dHJDdUcwS0IyUjhYdlFiczZhemRIM2hqa3lFay1LdllnSjgzX1hzakRpMzBSdmNCRnZlb3lTREFJcW9xOHlwaUQ1dllibldfbTU4Q0wwQThYenJkY3hUNXd5UXdMOW8?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La cosecha de ciruela pasa de Agen es inferior a la de 2023, \"pero no catastrófica\"",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2024-09-27",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeXNkQnptbEY5aUR0dnhjeEFlRkw1NC1Kb3JYTHlsOXYyaUJiQnhWejVjN0JEOGFoVnRhWmVCdG9ZdmRKVmNPRnZ6Zkp6QWFIdnB0YWxUWTQtckRvN2Nmamx0dHN0aEdqU0o3YkJHNy1kLWZXRF9pRnY4WGszV094RW5ldVB2RmtwTTB6WmxtQXhJdmI1b2JLbjdITDhsQ3ppeFlNTWxuUjR2MWRVTmFPY0ZvV0tPcUhTVi1fTzRJcDVnR1BBcmdrRQ?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Se confirma un descenso del 30% en el volumen de ciruelas pasas esta campaña en Francia",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2024-10-16",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcU9xRVUwMWRsUjBqOWltZFdodHRMZFJnWXdMYVkwXzJMeXZZZEthVVFsZUhRcDhSREFBMTRGR3Ayb1ktTGtSMndLR2c0NzVURXJSRzc2VEphWm1hSFhkODRwTXk1blM3QjRBVWwzVWkyVzZ4QmNibnFIdVBHenI0b19wc2RJN2VQNVcxaGpvcnE4WTV2YTFRZUF4TzZDLTBkUXphdEg0aThFTllCdEtfWWJWemlZWWQ4clB5Ym85Zk9reXdpcWM4UjhCYWNYazFy?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Cosecha de ciruela: entra en la etapa final y recomiendan aplicar fertilización nitrogenada para cuidar los montes",
+   "text": "",
+   "outlet": "Diario San Rafael",
+   "date": "2026-03-12",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQTJuM2NXZDM2dVBkQi1SWDFkTzgzNjA4MVFLQS1JRUs4N1NpeFJ5LVIzTnhrbURUX2tlMTRZTTFjMnBrX1pBd3VJeHQ3V3g0QWdPX0djQWRpNVh1Ri1Ta284b252MnFoNG1TMXdkck1uY1J0ekdSUFdWbkVRNjFyZmhsV3I1MjNfLVhmdllnR1BwZkttRFE5LThvU2gwQnNpNksySlFKS0RqSmxJRjFERGR5d1VGQmlGMU9sd244Q2RlNDdaeGNLTXFzLVgtVFllZTZTNVJ4MkRPanBmWHc?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La producción de ciruela, una alternativa que avanza en el Valle",
+   "text": "",
+   "outlet": "Lmneuquen.com",
+   "date": "2024-12-12",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaDcwQjdEOGthYlpWUEE4Qk1UN01uUGZldkVJNE5qeFBGcTAwZjhmTXM4Ynl3Y1VaTE12SlJ3S0E0ckhlUnd3WFo5ZmgzNEM1S2h4REE3WEs4aE5saFI0VTdJWVoyNHNuRU9nMUJZcWRTaWROMEk3dVNJM3VucjVRdktuaWVYWGdtVXA1OUFUZUt3LV9PLXk3cVV4aTNIM1pPeENfSHZyaUFNd9IBrwFBVV95cUxOejZzUGtQNTlic3dRLUtydHVPZEtaSzl2RUFCNER2Y2ZfX3VtN2RrNEZNN1RQdHUxdzg0dGJzb2F3Qnd1SUNUZDhUMXlhY0tFRFhaU0sxcDJ0c0RKM0lXbndtMzZwT3p1QmtPU1AzZWMydHlsM3NSRzlVdXg4RGgwY0xNLW5zMkh1NzBQSnBFbWV6R2xBWFVYTUZNOVlzZ0FPbVJNWWNiWHYtd1ozN09v?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Mendoza difundió el pronóstico de cosecha de ciruela para industria 2025/26",
+   "text": "",
+   "outlet": "PRENSA GOBIERNO DE MENDOZA",
+   "date": "2026-01-08",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQamZEbWFXRHhnenJLUkdmcjREQmZYN2JoUjkyM1ZnZURULWFCUkFvbFVHX1U3YlFScTZST1NmTkg2TlhXbVBlMEUzVXNvRkhwOG1TZ2otYi0yZ1VCRmJpOVJXWVpoem9NT245a2Z4d05KOU5GYkF0UHE1UVdXeFpSZ3c0QTBzcEpENW1Vc1IzQ19rY3FRMEdrYVNlWUc3ZFBjYmpIWWhRdWgtQQ?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "ELAZIĞ İLİNİN TARIMSAL ÜRETİM POTANSİYELİ VE SORUNLARI",
+   "text": "Elazığ İli, Doğu Anadolu Bölgesinin güneybatısında, YukarıFırat Bölümü olarak adlandırılan alan içerisinde yeralmaktadır. Toplam 286 bin ha tarım alanının %55.4’ü tarımsalüretimde kullanılmaktadır. Kullanılan 158 bin haalanın %66’sında sulu, geri kalanında kuru tarım yapılmaktadır. Toplam tarım alanının %12.1’i I. sınıf, %20.3’ü II.sınıf arazi vasfındadır. Tarım alanı içerisinde tarla bitkileriyetiştiriciliği %81.5, bahçe bitkileri %18.5 paya sahiptir. Buğday ve arpa, yoğun yetiştiricilik yapılan tarla bitkileridir. Tarla bitkileri ekim alanı bakımından buğday %41.4,arpa %39.1 paya sahiptir. Yılda yaklaşık 114 bin ton buğday,115 bin ton arpa üretimi yapılmaktadır. Şeker pancarı,mısır ve mürdümük, yetiştiriciliği yapılan diğer tarla bitkileridir. İlin en önemli tarımsal ürünlerinden biri de kayısıdır.29.3 bin ha’lık bahçe bitkileri ekim alanının %28.3’ündeyapılan yetiştiricilikte yıllık 3",
+   "outlet": "Ziraat Mühendisliği",
+   "date": "2016",
+   "url": "https://openalex.org/W2940418144",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "MERSİN İLİ TAZE KAYISI İŞLETMELERİNİN SOSYO-EKONOMİK YAPILARI VE SORUNLARI",
+   "text": "ÖZ: Bu çalışmada, Mersin Đlinde taze kayısı üretimi yapan tarım işletmelerinin sosyo-ekonomik özellikleri ile kayısı üretimi ve pazarlama yapıları incelenerek, bu üretim dalının sorunları ve gelişimi için alınabilecek önlemler ortaya konulmuştur. Đncelenen işletmelerin ortalama arazi varlığı 49,13 da ve kayısı bahçesi genişliği 15,19 da'dır. Ortalama verimleri 372 kg/da ile 25 kg/ağaç kadardır. Kayısı dışındaki üretim dalları arasında hububat tarımı, zeytin, erik ve sebze yetiştiriciliği başta gelmektedir. Kayısı üretimindeki en önemli sorun don zararlarıdır. Kayısı pazarlamada araştırma alanında bir toptancı hali olmaması nedeniyle, tüccarların piyasaları kontrol etmesinden kaynaklanan ve üreticiyi etkileyen olumsuzluklar söz konusudur. Kayısı üreticilerinin kendi birliklerini kurarak üretim, girdi temini ve pazarlama aşamalarında karşılaştıkları pek çok sorunu çözmeleri mümkün olacaktı",
+   "outlet": "Anadolu Ege Tarımsal Araştırma Enstitüsü Dergisi",
+   "date": "2016",
+   "url": "https://openalex.org/W2753190239",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "ERİK AĞAÇLARINDA (PRUNUS SP.) BAL ARISI İLE GERÇEKLEŞEN TOZLAŞMANIN MEYVE VE TOHUM VERİMİNE ETKİSİ",
+   "text": "Türkiye dünya erik üretiminde ilk sıralarda bulunmaktadır. Bingöl ilinde Erik yetiştiriciliği yeterince gelişmemiş olmasına rağmen çok farklı yerel türlerin bulunması, farklı erik türlerinin özelliklerinin tespiti üretim çeşitliliği açısından önem kazanmaktadır. Bu çalışmada erikte bal arısı ile polinasyonun meyve ve tohum verimi üzerine etkisi çalışılmıştır. Çalışma sonucunda; polinasyona açık erik dallarındaki ortalama çiçek sayısının 45,33 olduğu, daldaki çiçekleri 5 dakika süre ile ziyaret eden arıların sayılarının ortalaması 23,33 olduğu, arıların çiçekte kalma sürelerinin 6,22 olduğu belirlenmiştir. Arı ziyaretine açık çiçeklerin 112’ sinde tohum oluşumu görülürken, arı ziyaretine kapalı çiçeklerin 38’ inde tohum oluşumu görülmüştür. Neticede arı ziyaretine açık çiçeklerdeki tohum oluşumu kapalı çiçeklere göre %340 gibi çok yüksek farkla yüksek bulunmuştur. Arı ziyaretine açık erik",
+   "outlet": "DergiPark",
+   "date": "2021",
+   "url": "https://openalex.org/W4291247157",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Hasat Öncesi Farklı Konsantrasyonlarda Gibberellik Asit Uygulamalarının ‘Obilnaja’ Japon Eriği Meyvelerinin Depolanmasına Etkileri",
+   "text": "Çalışma, Manisa ilinde ‘Obilnaja’ Japon eriği çeşidi ile kurulmuş üretici bahçesinde yürütülmüştür. Hasat öncesi gibberellik asit (GA 3 ) uygulamalarının erik meyvelerinin depolama süresince kalite değişimleri ve kayıpları etkileri araştırılmıştır. GA 3 uygulamaları erik meyvelerinin renk dönümünde 25 ve 50 ppm konsantrasyonlarında ağaçlara püskürtme şeklinde uygulanmıştır. GA 3 uygulanmayanlar kontrol olarak kabul edilmiştir. Sert olumda hasat edilen erik meyveleri modifiye atmosfer (MA) ambalajlarında hava ile ön soğutma işlemi yapıldıktan sonra ağızları kapatılmıştır. Erik meyveleri 0 o C ve %90 oransal nemde 60 gün süreyle depolanmış, depolama öncesi, 30 ve 60 günlük depolama sonrası alınan örneklerde fiziksel, kimyasal ve biyokimyasal değişimler ile fizyolojik ve patolojik bozukluklar incelenmiştir. 50 ppm GA 3 uygulaması erik meyvelerinin hasat sonrası meyve eti sertliği kontrole g",
+   "outlet": "ÇOMÜ Ziraat Fakültesi Dergisi",
+   "date": "2017",
+   "url": "https://openalex.org/W2931253205",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye ve Sırbistan'da Meyve İşleme Verimliliği ve Posanın Değerlendirme Potansiyelinin Veriye Dayalı Analizi",
+   "text": "Bu çalışma, üzüm (Vitis vinifera L.) ve erik (Prunus domestica L.) üretiminde önde gelen üretici ülkelerden Türkiye ve Sırbistan’da ortaya çıkan üzüm ve erik posalarının üretim, işleme ve değerlendirme potansiyelini veri temelli bir yaklaşımla incelemesi amaçlanmıştır. Çalışma kapsamında elde edilen bulgular, bu yan ürünlerin döngüsel biyoekonomi çerçevesinde sürdürülebilir ancak büyük ölçüde değerlendirilmeyen biyokütle kaynakları olduğunu göstermektedir. Çalışmada, açık erişimli ulusal ve uluslararası istatistik veri tabanları ile literatüre dayalı olarak geliştirilen veri temelli bir metodolojik çerçeve kullanılmıştır. Tüm veri işleme, istatistiksel analizler ve görselleştirmeler, yapılandırılmış tarımsal veri setlerine uygunluğu, hesaplamaların şeffaf biçimde izlenebilmesi ve kullanıcılar arasında tekrarlanabilirliği nedeniyle tercih edilen Microsoft Excel (Microsoft Corp., Redmond, ",
+   "outlet": "Kadirli Uygulamalı Bilimler Fakültesi Dergisi",
+   "date": "2026",
+   "url": "https://openalex.org/W7210146706",
+   "countries": [
+    "IT",
+    "RS",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "TÜRKİYE'DE YAPILAN MUHASEBE DOKTORA TEZLERİNİN ALAN VE METODOLOJİK OLARAK SINIFLANDIRILMASI: 2005-2015 DÖNEMİ",
+   "text": "Bu ?al??ma T?rkiye'de 2005-2015 y?llar? aras?nda yap?lan muhasebe alan?ndaki doktora tez ?al??malar?nda tercih edilen ara?t?rma y?ntemlerini alan ve metodolojik olarak s?n?fland?r?lmas?n? incelemektedir. ?al??mada kullan?lan ara?t?rma y?ntemi i?erik analizidir. Yap?lan incelemede T?rkiye'de doktora tezi kapsam?nda en ?ok finansal muhasebe alanlar?n?n ?al???ld??? g?r?lmektedir. ?al???lan alan bak?m?ndan maliyet muhasebesi ve denetim?al??malar? da en ?ok kullan?lan di?er muhasebe alanlar?d?r. Metodolojik olarak incelendi?inde ise en ?ok tercih edilen ara?t?rma y?nteminin anket y?ntemi oldu?u g?r?lmektedir. Metodolojik olarak tercih edilen di?er y?ntemlerse ?rnek olay ve ar?iv y?ntemleridir. D?nemler halinde incelendi?inde ?zellikle finansal muhasebe, denetim ve maliyet muhasebesi?al??malar?nda ciddi art??lar g?r?lmektedir. Metodolojik olarak ise anket, ar?iv ve ?rnek olay ?al??malar?n?n po",
+   "outlet": "Muhasebe Bilim Dünyası Dergisi",
+   "date": "2016",
+   "url": "https://openalex.org/W3038190513",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bir Buzağıda Kongenital Gingival Vasküler Hamartom",
+   "text": "Bu olgu sunumu ile bir buzağıda karşılaşılan gingival vasküler hamartom olgusunun klinik ve patolojik olarak tanımlanması ile sağaltım sonuçlarının değerlendirilmesi amaçlandı. Olgumuzu kliniliklerimize insiciv dişler düzeyinde bir kitle şikayeti ile getirilen 25 günlük, dişi yerli bir buzağı oluşturdu. Klinik muayenede insiciv dişler düzeyinde erik büyüklüğünde oval yapılı bir kitle saptandı. Kitlenin gingivayla bağlantılı olduğu ve insiciv dişlerden birini öne doğru ittiği ve bu dişi sıra dizisinin dışında tuttuğu tespit edildi. Sedasyon ve lokal infiltrasyon anestezi altında kitle elektrokoterle total olarak ekstirpe edildi. Sıradizisi dışında kalan diş ise serklaj teli yardımıyla diğer dişlere fikse edildi. Buzağının postoperatif dönemde beslenmesinde herhangi bir sorun gözlenmedi. Kitle histopatolojik bulguları ile vasküler hamartoma olarak tanımlandı. Sığırlarda nadiren görülen vas",
+   "outlet": "Harran Üniversitesi Veteriner Fakültesi Dergisi",
+   "date": "2016",
+   "url": "https://openalex.org/W2958863521",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "TOSYA’DA PİRİNÇ ÜRETİMİNİN DÜNÜ, BUGÜNÜ VE GELECEĞİ",
+   "text": "Tosya ilcesi; ulkemizin Karadeniz Bolgesinde, Bati Karadeniz Bolumu’nun guneyinde yer alir. Bir belde, 52 koy ve 96 mahalleden olusan Tosya kirsal kesiminde yerlesme dokusu daginiktir. Nufusun yarisina yakini Tosya kent merkezinde yasar. Ilcede, en onemli ekonomik ugrasilar; tarim, tarima dayali sanayi ve ticarettir. Yetistirilen temel bitkisel urunler; pirinc, bugday, seker pancari, meyve (elma, erik, uzum, armut) ve az da olsa sebzedir. Bu bitkisel urunler arasinda hic suphesiz pirincin hem ulkemiz hem de Tosya icin ayri bir onemi vardir. Gecmisten gunumuze Tosya, pirincin ulkemizdeki en onemli uretim merkezlerinden biri olmustur. Ancak gecen surede uygulanan yanlis tarim politikalari, onemli bir ithal urun kalemi olan pirincin uretiminde hem Tosya’da hem de ulkemizin pirinc uretilen diger merkezlerinde olumsuzluklara yol acmistir. Konu, nicel, tarihsel ve fenomonolojik yontemlerle ele",
+   "outlet": "Akademik Bakış Uluslararası Hakemli Sosyal Bilimler Dergisi",
+   "date": "2019",
+   "url": "https://openalex.org/W2947977907",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Eğirdir Gölü Havzası’ nda Yetiştirilen Bazı Sert Çekirdekli Meyve Türlerinde İlkbahar Donlarının Zarar Düzeyinin Tespiti",
+   "text": "Birçok türü bünyesinde barındıran sert çekirdekli meyveler, lezzet, tat, aroma gibi unsurlara ilave olarak insan sağlığı üzerine olumlu etkilerinden ötürü tüm dünyada sevilerek tüketilmektedir. Bunlara ilave olarak üreticiler tarafından da kazançlı bir yatırım aracı olmasından dolayı rağbet görmektedir. Ancak yetiştiriciliğini etkileyen en önemli unsur şüphesiz ki ilkbahar donlarıdır. Önemli bir kiraz ve sofralık kayısı üretim merkezi olan Isparta bölgesinde de yıllara göre değişmekle birlikte bahsedilen sorun yaşanmaktadır. Bu çalışmada, 30 Mart 2014 akşamı bölgede yaşanan düşük sıcaklıkların kiraz, kayısı, erik ve şeftali türlerinde meydana getirdiği zararlar incelenmiştir. Araştırma sahasını Eğirdir Gölü Havzası’ nda bulunan Gelendost, Senirkent, Uluborlu ve Yalvaç ilçeleri oluşturmaktadır. Çalışma çıktılarına göre soğuk zararının genotipe, fenolojik döneme, hava akımına ve soğuk hava",
+   "outlet": "Meyve Bilimi",
+   "date": "2021",
+   "url": "https://doi.org/10.51532/meyve.941869",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Sert Çekirdekli Bazı Meyve Türlerinin Erkencilik Sağlamak Amacıyla Saksıda Yetiştiriciliği",
+   "text": "Bu çalışmada, sert çekirdekli bazı meyve türlerinden kayısı (Aurora, Ninfa, Roxana), şeftali (Early Maycrest, Francois, Maycrest), nektarin (Big Top, Caldesi 2000, Silver of Rome), erik (Black Beauty, Black Star, Papaz) ve kiraz (0900 Ziraat, Early Burlat, Regina) çeşitlerinde erkencilik sağlamak amacıyla örtüaltında saksı içinde yetiştiricilik amaçlanmıştır. Araştırma 2010-2013 yılları arasında Akdeniz Üniversitesi Ziraat Fakültesi Araştırma ve Uygulama Arazisi ve Akdeniz Üniversitesi Tohumculuk Araştırma ve Geliştirme Merkezinde bulunan plastik serada yürütülmüştür. Sera içerisine ve dışarıya sıcaklık ve oransal nemi kaydeden mini meteoroloji istasyonu yerleştirilmiştir. Bitkiler içerisinde %60 torf:%40 çiftlik gübresi karışımı bulunan 30 litrelik saksılarda yetiştirilmiştir. Dikimin ikinci yılından itibaren soğuklama ihtiyacını karşılamak amacıyla bitkilere %2.5 Dormex, 200 ppm GA3 ve",
+   "outlet": "Akdeniz University - AVESIS",
+   "date": "2015",
+   "url": "https://openalex.org/W7241005779",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Plum pox virus (PPV) ile inokule edilen test bitkilerinde virüs hareketinin kantitatif olarak belirlenmesi ve kayseri ilinde ppv-t ırkının epidemiyolojisinin araştırılması",
+   "text": "Şarka hastalığına neden olan Plum pox virus (PPV) Potyviridae familyasına bağlı Potyvirus cinsinin bir üyesidir. Dünya çapında yaygın olan Şarka hastalığı ülkemizde de son yıllarda yaygınlaşmaya başlamıştır. Bu virüsün bugüne değin saptanmış olan 9 ırkı arasında yer alan PPV-Turkey (PPV-T) sadece ülkemize özgü bir ırk olup son yıllarda karakterizasyonu yapılmıştır. Bu çalışma ile Kayseri ilinde doğal enfeksiyon koşullarında PPV-T'nin farklı Prunus anaçlarına karşı reaksiyonları ve PPV-T ile yapay olarak inokule edilen test bitkilerinde virüs hareketinin kantitaif olarak belirlenmesi araştırılmıştır. Bu çalışmanın iki temel amacı bulunmakta olup birinci çalışma paketinde PPV-T ırkının bitki içerisinde yayılma hızı araştırılmıştır. PPV'nin deneysel konukçusu olan Nicotiana benthamiana bitkisinde mekanik inokulasyon sonrası yapılan Real Time qPCR analizleri sonucunda virüsün iki ile dört gü",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7240370034",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Detection and Characterization of New Emerging Viruses in Fruit Trees using High-Throughput Sequencing (HTS) and Its Significance for Quarantine Practices in Türkiye",
+   "text": "Türkiye kiraz, elma, armut, erik, kestane, ceviz ve fındık gibibirçok meyve türünün anavatanı olup, meyve üretimi açısından dünyanın en önemliülkelerinden biridir. Vejetatif yollarla üretilen bütün meyve türlerinde virüsve benzeri organizmalar sağlıklı ve kaliteli meyve üretimi için büyük birtehdit oluşturmaktadır. Viral hastalıkların erken ve doğru teşhisi,yayılmalarının sınırlanması için etkili ve sürdürülebilir yönetim stratejilerigeliştirmek açısından çok önemlidir. Biyolojik indeksleme, ELISA ve polimeraz zincir reaksiyonu (PCR) tabanlıteknikler meyve ağaçlarında virüs tespiti için çok eski yıllardan berikullanılmakla birlikte, bu geleneksel yöntemler, özellikle çok sayıda örneğinfarklı virüslerin varlığı açısından değerlendirilmesi gerektiğinde, zahmetli vezaman alıcı işlem adımları nedeniyle aksaklıklara yol açmaktadır. Bitki virüslerinin tanılanmasındakitemel hedeflerden biri, hı",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7240395671",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Sınıf o?g?retmenlerinin ve sınıf o?g?retmeni adaylarının problem kurabilme becerilerinin ı?ncelenmesi",
+   "text": "Bu c?alıs?mada, sınıf o?g?retmenlerinin ve sınıf o?g?retmeni adaylarının problem kurabilme becerilerinin incelenmesi amac?lanmıs?tır. C?alıs?manın katılımcılarını u?c? sınıf o?g?retmeni ve Bartın U?niversitesi Sınıf O?g?retmenlig?i Bo?lu?mu? son sınıfında o?g?renim go?rmekte olan u?c? o?g?retmen adayı olus?turmaktadır. Veri toplama aracı olarak Stoyanova ve Ellerton (1996)‘un sınıflandırılması dikkate alınarak, problemler yapılandırılmamıs? (serbest problem kurma), yarı yapılandırılmıs? ve yapılandırılmıs? olmak u?zere u?c? kategoride ele alınmıs?tır. Bu dog?rultuda, aras?tırmacı tarafından literatu?r de dikkate alınarak iki tane serbest, bes? tane yarı-yapılandırılmıs? ve iki tane yapılandırılmıs? problem olmak u?zere toplam dokuz problemden olus?an go?ru?s?me formu hazırlanmıs?tır. Verilerin toplanmasında yarı yapılandırılmıs? go?ru?s?me teknig?i kullanılmıs?tır. C?alıs?madan elde edil",
+   "outlet": "Duraspace of Bartin University (Bartin University)",
+   "date": "2017",
+   "url": "https://openalex.org/W7237315607",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Batı Akdeniz Bölgesinde Tarımsal Ormancılık Üretim Sistemleri II: Agrisilvikültürel Üretim Sistemi ve Özellikleri",
+   "text": "Isparta’da İlinde iklimin, arazi yapısı ve koşullarına uygun olarak tarımsal üretimler yapılmaktadır. İl genelinde geleneksel tarımsal uğraşlariçinde tarımsal ormancılık çalışmaları da görülmektedir. Isparta İli bünyesindeki köylerde çok sayıda ağaç ve bitki türü tarımsal üretime katılmaktadır. Ev bahçelerinde en çok kavak türü dikilmiştir. Kavaklar rüzgârperdesi ve sınır belirtme amaçlı tesis edilmiştir. Kavak ağaçlarından gölge,yakacak ve yapacak odun ihtiyaçları da karşılanmaktadır. Köylerin tarımsal üretim yapılan bahçelerinde Kavak (Populus L.), Populus canadensis,Söğüt (Salix alba L.), akasya (Acacia L.) ve İğde (Elaegnus angustifoliavar. orientalis (L.) Ktze.) türleri dikilmiştir. Aksöğüt (Salix alba L. köyyollları boyunca yolunun her iki tarafında ve tarlaların sınırlarına tesisedilmiştir. Yalancı iğde türünden gölge amaçlı yararlanıldığı gibi zamanlaağaçlar budanarak dallarından",
+   "outlet": "Isparta University of Applied Sciences - AVESIS",
+   "date": "2021",
+   "url": "https://openalex.org/W7238711039",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Application of Low-Cost Sensors for Winemaking Process Control and Wine Characterization",
+   "text": "El objetivo principal de esta tesis es desarrollar en colaboración con el departamento de Ingeniería Electrónica y de Computadores unos dispositivos equipados con sistemas de sensores de bajo coste que monitoricen la evolución de cada fase de la elaboración del vino y sustituya o complemente las analíticas realizadas en el laboratorio enológico. Para alcanzar los objetivos de esta Tesis se ha realizado una revisión bibliográfica sobre el estado de la cuestión, se ha recopilado información sobre los dispositivos de bajo coste existentes en el mercado, se han diseñado y construido varios prototipos adaptados al seguimiento de los parámetros como el CO2 (gas para el seguimiento de la fermentación alcohólica) y la monitorización de las condiciones ambientales en las bodegas de crianza. Los dispositivos construidos se han probado en ambiente de laboratorio y en bodega, dando unos resultados m",
+   "outlet": "Universidad de Córdoba Insitutional Repository (Universidad de Córdoba)",
+   "date": "2025",
+   "url": "https://openalex.org/W7113398303",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Turning waste into value: Production of the high-value compounds poly(3-hydroxybutyrate) and lactic acid from renewable feedstocks based on municipal solid waste",
+   "text": "El modelo de sociedad actual y el aumento de las ciudades, esta generando un incremento de la generación de residuos sólidos municipales. Este hecho ha puesto de relieve un problema que no solo afecta la parte medioambiental, sino que también la económica y la social. Por consiguiente, su gestión se ha convertido en un reto para el cual se esta buscando soluciones efectivas e innovadoras. En este trabajo, bajo un enfoque de bioeconomía circular, se estudió la posibilidad de utilizar la fracción orgánica de residuo sólido urbano, así como el compost derivado de esta, como materias primas para la producción de poli(3-hudroxibutirato) y ácido láctico, respectivamente. Por un lado, la producción de poli(3-hidroxibutirato) se llevó a cabo mediante el cultivo, en medio líquido, de la cepa Burkholderia sacchari DSM 17165. Para ello, se empleó como medio de cultivo un hidrolizado rico en azúcare",
+   "outlet": "Communities in ADDI (Universidad del Pais Vasco)",
+   "date": "2020",
+   "url": "https://openalex.org/W3160474891",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Residuos de plaguicidas en productos vegetales de la Región de Murcia: evaluación de riesgo",
+   "text": "Las pérdidas que ocasionan las plagas y enfermedades de los cultivos agrícolas alcanzan al 30% de su producción. En consecuencia, actualmente, sigue siendo necesario la utilización de plaguicidas con objeto de controlar dichas plagas e incrementar la producción de alimentos de origen agrícola. Por ello, es necesario incrementar el control sobre la presencia de residuos de plaguicidas en los productos agrícolas para garantizar la seguridad alimentaria y reducir los riesgos que su posible ingestión puede causar a los consumidores. En esta Memoria, se presentan los resultados del control de residuos de plaguicidas realizado sobre frutas y verduras de consumo en fresco comercializadas en la Región de Murcia durante los años 2016 a 2018, con el fin de establecer los niveles residuales y comprobar el cumplimiento de la normativa establecida en la UE. También se estudia la ingesta estimada (IDE",
+   "outlet": "Hispana",
+   "date": "2021",
+   "url": "https://openalex.org/W3177459207",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "APPLICATION OF LOW AND HIGH RESOLUTION MASS SPECTROMETRY TECHNIQUES FOR THE STUDY OF PESTICIDES AND THEIR METABOLITES IN FOOD AND ENVIRONMENTAL SAMPLES",
+   "text": "La presente Tesis Doctoral titulada “Aplicación de técnicas de espectrometría de masas de baja y alta resolución para el estudio de plaguicidas y sus metabolitos en muestras alimentarias y ambientales” ha profundizado en la resolución de problemas analíticos relacionados con la seguridad de los alimentos y del medioambiente desde dos perspectivas: (i) el potencial de las técnicas de GC y LC acopladas a espectrometría de masas de baja y alta resolución en estrategias de análisis dirigido y no dirigido de plaguicidas, y (ii) el conocimiento del comportamiento cinético en suelo, agua y hortalizas de plaguicidas tras ser aplicados como productos fitosanitarios, con especial atención a los correspondientes productos de degradación. El potencial de transferencia de los resultados de la investigación contenida en esta Tesis a laboratorios de rutina también se ha tenido en especial consideración",
+   "outlet": "Repositorio Institucional de la Universidad de Almería",
+   "date": "2021",
+   "url": "https://openalex.org/W7158426625",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Japanese plum pollination: A review",
+   "text": "",
+   "outlet": "Scientia Horticulturae",
+   "date": "2015",
+   "url": "https://doi.org/10.1016/j.scienta.2015.10.032",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Plum (Prunus salicina) and Prune (Prunus domestica)",
+   "text": "",
+   "outlet": "Elsevier eBooks",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/b978-0-443-29137-1.00007-4",
+   "countries": [
+    "ES",
+    "RO",
+    "RS",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Physicochemical changes in ‘Santa Rosa’ plum fruit treated with melatonin during cold storage",
+   "text": "",
+   "outlet": "Journal of Food Measurement & Characterization",
+   "date": "2019",
+   "url": "https://doi.org/10.1007/s11694-019-00088-6",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Study and classification of plum varieties using image analysis and deep learning techniques",
+   "text": "",
+   "outlet": "Progress in Artificial Intelligence",
+   "date": "2017",
+   "url": "https://doi.org/10.1007/s13748-017-0137-1",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Estimated costs of plum pox virus and management of sharka, the disease it causes",
+   "text": "The disease “sharka”, caused by Potyvirus plumpoxi (plum pox virus), is the most harmful viral disease affecting stone fruits. The virus spreads over long distances through illegal and insufficiently controlled exchange of infected propagative plant material. Once established in an area, the virus spreads locally through vegetative propagation of infected plant material, and naturally through aphid-vectors. Previously considered a European problem, sharka has now been reported in 54 Prunus-growing countries in all continents except Oceania, although the disease has been eradicated from the United States of America. The economic cost of the disease in the 28 years from 1995 to 2023 is estimated to be €2.4 × 109, equivalent to approx. 0.17% of the stone fruit industry’s value. This includes more than over €2 × 109 in direct fruit losses, €1.4 million from international rejection of symptom",
+   "outlet": "Phytopathologia Mediterranea",
+   "date": "2024",
+   "url": "https://doi.org/10.36253/phyto-15581",
+   "countries": [
+    "CL",
+    "ES",
+    "GR",
+    "RU",
+    "SK",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Preharvest treatments with salicylates enhance nutrient and antioxidant compounds in plum at harvest and after storage",
+   "text": "BACKGROUND: Previous reports have addressed the effectiveness of salicylic acid (SA), acetylsalicylic acid (ASA) and methylsalicylate (MeSA) postharvest treatments on maintaining quality properties during storage in several commodities. However, there is no literature regarding the effect of preharvest treatments with salicylates on plum quality attributes (at harvest or after long-term cold storage), which was evaluated in this research. RESULTS: At harvest, weight, firmness, individual organic acids, sugars, phenolics, anthocyanins and total carotenoids were found at higher levels in plums from SA-, ASA- and MeSA-treated trees than in those from controls. During storage, softening, colour changes and acidity losses were delayed in treated fruits as compared to controls. In addition, organic acids and antioxidant compounds were still found at higher levels in treated than in control plu",
+   "outlet": "Journal of the Science of Food and Agriculture",
+   "date": "2017",
+   "url": "https://doi.org/10.1002/jsfa.8770",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "New insights into the history of domesticated and wild apricots and its contribution to Plum pox virus resistance",
+   "text": "Studying domesticated species and their wild relatives allows understanding of the mechanisms of population divergence and adaptation, and identifying valuable genetic resources. Apricot is an important fruit in the Northern hemisphere, where it is threatened by the Plum pox virus (PPV), causing the sharka disease. The histories of apricot domestication and of its resistance to sharka are however still poorly understood. We used 18 microsatellite markers to genotype a collection of 230 wild trees from Central Asia and 142 cultivated apricots as representatives of the worldwide cultivated apricot germplasm; we also performed experimental PPV inoculation tests. The genetic markers revealed highest levels of diversity in Central Asian and Chinese wild and cultivated apricots, confirming an origin in this region. In cultivated apricots, Chinese accessions were differentiated from more Wester",
+   "outlet": "Molecular Ecology",
+   "date": "2016",
+   "url": "https://doi.org/10.1111/mec.13772",
+   "countries": [
+    "AZ",
+    "CN",
+    "FR",
+    "KG",
+    "KZ",
+    "SE",
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "PLUM POX VIRUS AND THE ESTIMATED COSTS ASSOCIATED WITH SHARKA DISEASE",
+   "text": "Turkey is one of the most important producers of apricots, peach, and plum. Plum pox virus (PPV) called also Sharka, is the most important viral disease of stone fruits. The disease does not kill the tree but makes fruits unmarketable. Measuring economic damage potential of PPV in Turkey is the urgent need. In this study, we used the Differences Between Returns and Costs as a measurement of losses profit cause by PPV. Profit (II) is the total value of the product (TVP) less the total factor cost (TFC). The profit functions for the farmer can be written as II = TVP - TFC. This study provides estimates of the impact of the disease in terms of production loss. Overall, this study demonstrates that PPV has a big and serious problem for stone fruit production in Turkey. Key Words: Virus, Apricot, Peach, Plum, Cost, Turkey",
+   "outlet": "Erciyes University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7239659281",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Plum pox virus: An overview of the potyvirus behind sharka, a harmful stone fruit disease",
+   "text": "The study of Potyvirus plumpoxi (plum pox virus, PPV) has a long history, beginning with its foundational description by Atanassof in 1932 in Bulgaria. Interest in the virus has significantly increased over the past decades, as evidenced by a rise in published articles, highlighting its importance in plant pathology. Research on PPV offers broader insights into the biology and pathology of the extensive Potyviridae virus family to which it belongs. The virus's large strain diversity and wide host range make it a key subject for research into plant–virus interactions, host adaptation and virus evolution. PPV causes sharka, the most damaging disease affecting stone fruit trees. Economic losses from sharka disease have recently been estimated at over €2.4 thousand million for the last 28 years. The significance of this disease is further amplified by the ease of aphid‐mediated transmission ",
+   "outlet": "Annals of Applied Biology",
+   "date": "2024",
+   "url": "https://doi.org/10.1111/aab.12958",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "First report of Plum pox virus on Tilia spp. in Turkey",
+   "text": "The Tilia genus (linden, lime) comprises about 30 deciduous tree species native to North America, Europe, and Asia. They are often used along roads and in parks because of their aesthetic value in urban landscapes. During surveys in 2017–2018 in Istanbul, Turkey, typical viral disease symptoms such as foliar mosaics, mottling and chlorotic ringspots, and deformations were observed on Tilia spp. (Figs. 1-3). Forty-six leaf samples were collected from diseased and asymptomatic trees from 43 different recreation fields in Istanbul. All leaf samples were screened for Plum pox virus (PPV) by DAS-ELISA (PPV ELISA kit, Bioreba, Switzerland). Three leaf samples had positive ELISA test results with mean absorbance values (A405) ranging from 0.73 to 0.74 compared to 0.21 in the healthy control. To confirm the presence of PPV, total RNA was extracted from the diseased and the healthy leaf samples u",
+   "outlet": "New Disease Reports",
+   "date": "2021",
+   "url": "https://doi.org/10.1002/ndr2.12027",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Memory, Care and Identity in Andromeda Romano-Lax's Plum Rains",
+   "text": "The progressive ageing of populations in recent years has intensified debates surrounding eldercare and the ways in which care systems respond to the needs of older adults. Challenging the common perception of old age as a stage of decline, contemporary fiction has shown an increasing interest in this life stage as a productive space in which identity continues to evolve, even in contexts of dependency and vulnerability. In this light, the present paper will engage with Andromeda Romano-Lax’s Plum Rains (2018), a dystopian novel set in 2029 Japan that explores the relational dimensions of care in a context of tension between human and robotic caregiving systems. Drawing from scholarship on gerontological narrative care and the ethics of care, this paper examines the role of autobiographical memory and its mediation in the elderly character, Sayoko Itou, as well as the material conditions",
+   "outlet": "Journal of Artistic Creation and Literary Research",
+   "date": "2026",
+   "url": "https://doi.org/10.17811/jaclr.25031",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Detection of subsurface bruises in plums using spectral imaging and deep learning with wavelength selection",
+   "text": "",
+   "outlet": "Postharvest Biology and Technology",
+   "date": "2023",
+   "url": "https://doi.org/10.1016/j.postharvbio.2023.112615",
+   "countries": [
+    "BE",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The effect of preharvest gibberellic acid applications on fruit quality of ʽAngelinoʼ plums during storage",
+   "text": "",
+   "outlet": "Scientia Horticulturae",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.scienta.2016.02.027",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Comparison of Different Classifiers and the Majority Voting Rule for the Detection of Plum Fruits in Garden Conditions",
+   "text": "Color segmentation is one of the most thoroughly studied problems in agricultural applications of remote image capture systems, since it is the key step in several different tasks, such as crop harvesting, site specific spraying, and targeted disease control under natural light. This paper studies and compares five methods to segment plum fruit images under ambient conditions at 12 different light intensities, and an ensemble method combining them. In these methods, several color features in different color spaces are first extracted for each pixel, and then the most effective features are selected using a hybrid approach of artificial neural networks and the cultural algorithm (ANN-CA). The features selected among the 38 defined channels were the b* channel of L*a*b*, and the color purity index, C*, from L*C*h. Next, fruit/background segmentation is performed using five classifiers: art",
+   "outlet": "Remote Sensing",
+   "date": "2019",
+   "url": "https://doi.org/10.3390/rs11212546",
+   "countries": [
+    "ES",
+    "IR",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Edible Films and Coatings Formulated with Arrowroot Starch as a Non-Conventional Starch Source for Plums Packaging",
+   "text": "Increasing environmental awareness has promoted an interest in alternative strategies to common plastics obtained from fossil sources, stimulating research on the use of biodegradable and edible films/coatings obtained from renewable sources such as arrowroot starch. This research work aimed to evaluate the use of arrowroot starch on the formation of edible films and coatings. Increasing the concentration of arrowroot starch (from 1% to 5%, mass/mass) in the film produced by casting resulted in increased water vapor permeability (from 2.20 to 3.68 g mm/m2 day kPa), moisture content (3.22% to 7.95%), increased thickness (from 0.029 to 0.101 mm), and decreased solubility in water (from 22.45% to 13.89%). The films were homogeneous, transparent and manageable, with the exception of the film with 1% starch. Film-forming solutions at concentrations of 0%, 2%, and 4% (mass/mass) of arrowroot s",
+   "outlet": "Polysaccharides",
+   "date": "2021",
+   "url": "https://doi.org/10.3390/polysaccharides2020024",
+   "countries": [
+    "BR",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Determination and partial molecular characterization of Plum pox virus in Bolu province",
+   "text": "Plum pox virus (PPV), the causal agent of Sharka disease, causes yield, quality, and economic losses in stone fruits. PPV has been reported worldwide, especially in Europe. In studies to date, the presence of the virus has been identified as being restricted in different regions of Turkey. However, there is no record of PPV in Bolu province so far. Hence, surveys were carried out in Bolu province between 2016-2019, and a total of 306 samples were collected. To determine the presence of PPV, the samples were first tested by DAS-ELISA, and only three peach samples were found to be infected. DAS-ELISA results of infected samples were confirmed by RT-PCR using universal primers (P1/P2), then infected samples were identified at the strain level using strain-specific primers. The samples were found to be infected with the PPV-M (Marcus) strain and 243-bp long nucleotide sequences containing th",
+   "outlet": "Bitki Koruma Bülteni",
+   "date": "2020",
+   "url": "https://doi.org/10.16955/bitkorb.719732",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Use of spermidine to preserve organic acids, polyphenols, and quality of cold stored plum fruits",
+   "text": "",
+   "outlet": "Journal of Food Composition and Analysis",
+   "date": "2023",
+   "url": "https://doi.org/10.1016/j.jfca.2023.105411",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Biochemical Characterization and Differential Expression of PAL Genes Associated With “Translocated” Peach/Plum Graft-Incompatibility",
+   "text": "Grafting is an ancient plant propagation technique widely used in horticultural crops, particularly in fruit trees. However, the involvement of two different species in grafting may lead to lack of affinity and severe disorders between the graft components, known as graft-incompatibility. This complex agronomic trait is traditionally classified into two categories: \"localized\" (weak graft unions with breaks in cambial and vascular continuity at the graft interface and absence of visual symptoms in scion leaves and shoots) and \"translocated\" (degeneration of the sieve tubes and phloem companion cells at the graft interface causing translocation problems in neighboring tissues, and reddening/yellowing of scion leaves). Over the decades, more attention has been given to the different mechanisms underlying the \"localized\" type of graft-incompatibility; whereas the phenylpropanoid-derived com",
+   "outlet": "Frontiers in Plant Science",
+   "date": "2021",
+   "url": "https://doi.org/10.3389/fpls.2021.622578",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Effects of Different Postharvest Treatments on Storability and Fruit Quality of ‘Angeleno’ Plum",
+   "text": "This study investigated the effects of different postharvest treatments on the storage performance and fruit quality of ‘Angeleno’ plum (Prunus salicina L.). Fruits were harvested at commercial maturity in 2025 from a commercial orchard located in Umurbey, Lapseki district, Çanakkale province, Türkiye. After harvest, Siega Fresh® Finish and Siega Fresh® Citrus treatments were applied, and the fruits were stored under modified atmosphere packaging (MAP) conditions at 1 °C and 85–95% relative humidity. The storage period was 120 days for Siega Fresh® Finish and 90 days for Siega Fresh® Citrus, and fruit quality parameters were evaluated at regular intervals. During storage, fruit respiration caused changes in the internal atmosphere composition of MAP packages; oxygen concentration decreased from 20.8% to 10.1%, while carbon dioxide concentration increased from 0.04% to 7.5%. Weight loss g",
+   "outlet": "Manas Journal of Agriculture Veterinary and Life Sciences",
+   "date": "2026",
+   "url": "https://doi.org/10.53518/mjavl.1910992",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Changes of Bioactive Compounds and Ethylene Production of Japanese Plums Treated with Pre-Harvest Aminoethoxyvinylglycine",
+   "text": "The effects of pre-harvest aminoethoxyvinylglycine treatments on bioactive compounds, fruit ripening, and quality of plum fruits (Prunus salicina Lindell cvs. “Black Beauty,” “Black Amber,” and “Friar”) were investigated in this research. Whole trees were sprayed once with an aqueous solution containing aminoethoxyvinylglycine (0, 100, and 200 mg L–1) two weeks before the anticipated commercial harvest for each cultivar separately. In all plum cultivars, the results showed that aminoethoxyvinylglycine treatments were effective in reducing ethylene production and respiration rate. The red color development was delayed by aminoethoxyvinylglycine treatments during the ripening. The fruit mass and geometric mean diameter significantly decreased, while loss of flesh firmness was decelerated with aminoethoxyvinylglycine concentrations. Aminoethoxyvinylglycine treatments decelerated loss of fle",
+   "outlet": "International Journal of Food Properties",
+   "date": "2015",
+   "url": "https://doi.org/10.1080/10942912.2014.966387",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of different deficit irrigation strategies in the late-maturing Japanese plum cultivar 'Angeleno'",
+   "text": "",
+   "outlet": "Agricultural Water Management",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.agwat.2020.106111",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Oxalic acid preharvest treatment increases antioxidant systems and improves plum quality at harvest and during postharvest storage",
+   "text": "BACKGROUND: Plums are much appreciated by consumers as fresh fruit but have a limited storage life. Since reactive oxygen species (ROS) are associated with fruit ripening, an increase in ROS scavenging antioxidant systems could lead to a delay in postharvest plum ripening and in maintaining fruit quality after long cold storage. RESULTS: Results showed that crop yield (kg per tree) and fruit weight were enhanced by preharvest oxalic acid (OA) treatment of plum cultivars ('Black Splendor' and 'Royal Rosa'), although the on-tree ripening process was delayed. In addition, the ripening process during cold storage was delayed in plums from OA-treated tress, manifested by lower firmness and acidity losses and reduced ethylene production, as compared with fruits from control trees. Antioxidant compounds (phenolics, anthocyanins and carotenoids) and the activity of antioxidant enzymes were highe",
+   "outlet": "Journal of the Science of Food and Agriculture",
+   "date": "2018",
+   "url": "https://doi.org/10.1002/jsfa.9165",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Improving constraints on the extended mass distribution in the Galactic center with stellar orbits",
+   "text": "Studying the orbital motion of stars around Sagittarius A* in the Galactic center provides a unique opportunity to probe the gravitational potential near the supermassive black hole at the heart of our Galaxy. Interferometric data obtained with the GRAVITY instrument at the Very Large Telescope Interferometer (VLTI) since 2016 has allowed us to achieve unprecedented precision in tracking the orbits of these stars. GRAVITY data have been key to detecting the in-plane, prograde Schwarzschild precession of the orbit of the star S2 that is predicted by general relativity. By combining astrometric and spectroscopic data from multiple stars, including S2, S29, S38, and S55 – for which we have data around their time of pericenter passage with GRAVITY – we can now strengthen the significance of this detection to an approximately 10 σ confidence level. The prograde precession of S2’s orbit provid",
+   "outlet": "Astronomy and Astrophysics",
+   "date": "2024",
+   "url": "https://doi.org/10.1051/0004-6361/202452274",
+   "countries": [
+    "CL",
+    "CN",
+    "DE",
+    "ES",
+    "FR",
+    "IT",
+    "NL",
+    "PT",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Economic Analysis and Energy Efficiency of Different Training Systems and Planting Densities in Plum Cultivation",
+   "text": "",
+   "outlet": "Erwerbs-Obstbau",
+   "date": "2023",
+   "url": "https://doi.org/10.1007/s10341-023-00931-7",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Identification of plum and peach seed proteins by nLC-MS/MS via combinatorial peptide ligand libraries",
+   "text": "",
+   "outlet": "Journal of Proteomics",
+   "date": "2016",
+   "url": "https://doi.org/10.1016/j.jprot.2016.07.024",
+   "countries": [
+    "ES",
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Comienza la cosecha de durazno y ciruela, y viene con buenas expectativas",
+   "text": "",
+   "outlet": "Infocampo",
+   "date": "2024-01-16",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcG94cVdPelgzWmtfTkhlbTViem9IQ0VrcnFmeDBfZk9NZzgwRWV4ZDBPWkd1UGNiMWpuYkVBZWhUeWZ5dUdSSkVXVUpmTkhkeERGQkZzSTJRZHFxWDFaOXdYX0pfbGZhRl9NQUJCY0Z4ZnRYckZRV3lJaF94b1doQnJaZ0lVSmRZakpNN2xoWFJ5S01DYVpES2pHdDVRSTRMUUIwOA?oc=5",
+   "via": "Google News",
+   "id": "S89"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Cosecha en San Rafael: Muchas cuadrillas disponibles, pero poca demanda de trabajo",
+   "text": "",
+   "outlet": "Diario San Rafael",
+   "date": "2025-02-10",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcHFJWTJSYk5PZm9udDZpUkhPT2FNMDNjdzhoWS1XdDRldjNqR24weTN0UFZ2Q3pWaXZvb0t4SmkyOEI0ZDVjUlBIZ0p4aE1Vd0MtdFhsTlNuWlVEU0VfS2ZRN2RhVjlNcHNaOUM5LUh4YWRSbG8tUWtYUGR6a1pBZ254T1JtRGl0TDdwZ3BNTTc4ZHBNalAtYVJzanNfRzJpSFRNZGxocFpHNUVTd0tOZTlR?oc=5",
+   "via": "Google News",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES",
+    "EU"
+   ],
+   "sources": [
+    "S13",
+    "S16",
+    "S26",
+    "S32",
+    "S34",
+    "S37",
+    "S42",
+    "S54"
+   ],
+   "voices": [
+    "farmer",
+    "media",
+    "researcher"
+   ],
+   "tr": {
+    "title": "İlkbahar Donları, Fırtına, Dolu ve Aşırı Sıcak Dalgalarının Erik Rekoltesine Zararları",
+    "statement": "Türkiye'de (Silifke, Eğirdir Havzası) ilkbahar geç donları ve fırtınalar, İspanya (Extremadura, La Rioja) ve Fransa'da (Agen) ise dolu, erkenci iklim dengesizlikleri ve şiddetli sıcak dalgaları erik rekoltesinde ve kalitesinde ciddi düşüşlere yol açmaktadır.",
+    "existing": "Örtü altı yetiştiricilik ve yaprak öncesi don takibi.",
+    "shortcoming": "Aşırı hava olaylarının ve sıcak dalgalarının açık alan yetiştiriciliğinde ağaçlara ve meyve kalibresine verdiği zararın engellenememesi.",
+    "doubt": "",
+    "impact": "Extremadura'da erik rekoltesinin yarıdan fazla düşmesi, Fransa Agen'de %30 rekolte kaybı ve Silifke ile Eğirdir'de don/fırtına kaynaklı rekolte kayıpları."
+   },
+   "en": {
+    "title": "Impact of Late Spring Frosts, Storms, Hail, and Heatwaves on Plum Yields",
+    "statement": "Late spring frosts and storms in Turkey (Silifke, Eğirdir Basin), alongside hail, early climate anomalies, and severe heatwaves in Spain (Extremadura, La Rioja) and France (Agen), cause severe drops in plum production and fruit quality.",
+    "existing": "Protected/covered cultivation and frost monitoring.",
+    "shortcoming": "Inability to protect open-field orchards against extreme heatwaves and severe weather events, affecting fruit size and overall yield.",
+    "doubt": "",
+    "impact": "Plum harvest in Extremadura falling by more than half, a 30% reduction in prune volume in France, and significant regional yield drops in Turkey."
+   },
+   "strength": "strong",
+   "id": "c24-P1"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR",
+    "EU",
+    "global"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S56",
+    "S68",
+    "S71",
+    "S72",
+    "S73",
+    "S79"
+   ],
+   "tr": {
+    "title": "Şarka Hastalığı (Plum Pox Virus - PPV) ve Yayılım Riskleri",
+    "statement": "Erik ve diğer sert çekirdekli meyve türlerinde en ağır viral hastalık olan Şarka (PPV), meyveleri kalitesiz ve pazarlanamaz hale getirmekte; enfekte fidan materyalleri ve afit vektörleri aracılığıyla yayılmaktadır. Türkiye'de PPV-T ve PPV-M gibi farklı ırkları tespit edilmiştir.",
+    "existing": "DAS-ELISA, RT-PCR ve HTS (yüksek güçlü dizileme) yöntemleri ile teşhis ve karantina tedbirleri.",
+    "shortcoming": "Geleneksel teşhis yöntemlerinin zaman alıcı ve zahmetli olması, vektör afitlerle yerel yayılımın ve kontrolsüz fidan hareketinin tam engellenememesi.",
+    "doubt": "",
+    "impact": "Son 28 yılda küresel olarak 2,4 milyar Avro'yu aşan ekonomik kayıp ve meyvelerin doğrudan pazarlanamaz hale gelmesi."
+   },
+   "en": {
+    "title": "Sharka Disease (Plum Pox Virus - PPV) and Transmission Risks",
+    "statement": "Sharka (PPV), the most damaging viral disease in plums and stone fruits, renders fruit unmarketable and spreads rapidly via infected propagation material and aphid vectors. Distinct strains like PPV-T and PPV-M have been identified in Turkey.",
+    "existing": "Diagnosis via DAS-ELISA, RT-PCR, and HTS techniques, combined with quarantine measures.",
+    "shortcoming": "Traditional diagnostic techniques are labor-intensive and time-consuming, failing to completely halt local spread by aphid vectors and uncertified saplings.",
+    "doubt": "",
+    "impact": "Global economic cost exceeding 2.4 billion Euros over the last 28 years and total loss of fruit marketability."
+   },
+   "strength": "medium",
+   "id": "c24-P2"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "sources": [
+    "S5",
+    "S7",
+    "S8",
+    "S23"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "tr": {
+    "title": "Erkenci Sezon Sonrası Erik Fiyatlarında Yaşanan Sert Düşüşler",
+    "statement": "Türkiye'de (özellikle Mersin ve açık alan erik üretim bölgelerinde) ilk turfanda döneminde astronomik seviyelere çıkan erik fiyatları, hasat yoğunlaştıkça ve arz arttıkça hızla çökerek üreticinin gelir istikrarını bozmaktadır.",
+    "existing": "Örtü altı erkenci yetiştiricilik yaparak sezona çok erken girmek.",
+    "shortcoming": "Piyasaya açık alan ürünlerinin girmesiyle fiyat çöküşünün önlenememesi.",
+    "doubt": "",
+    "impact": "Kilogram fiyatının ilk turfanda 10.000 TL veya 5.000 TL seviyelerinden 200 TL ve 30 TL'ye kadar sert gerilemesi."
+   },
+   "en": {
+    "title": "Severe Sharp Drops in Plum Prices Following Early Season Peaks",
+    "statement": "In Turkey (particularly Mersin and open-field plum growing regions), plum prices that reach extreme highs during early-harvest periods crash rapidly as supply increases, disrupting producer revenue stability.",
+    "existing": "Adopting greenhouse/covered cultivation to hit the early market.",
+    "shortcoming": "Inability to maintain price stability once open-field harvests enter the market in volume.",
+    "doubt": "",
+    "impact": "Prices dropping sharply from early peak levels of 10,000 TL or 5,000 TL/kg down to 200 TL or 30 TL/kg."
+   },
+   "strength": "medium",
+   "id": "c24-P3"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "sources": [
+    "S28",
+    "S30"
+   ],
+   "voices": [
+    "federation",
+    "media"
+   ],
+   "tr": {
+    "title": "Üretici ile Süpermarket Arasındaki Aşırı Fiyat Artışı ve Aracı Marjları",
+    "statement": "İspanya'nın Extremadura bölgesinde erik dahil çekirdekli meyvelerde çiftçinin tarlada sattığı fiyat ile tüketicinin süpermarkette ödediği fiyat arasında aşırı bir uçurum bulunmaktadır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Tarladan markete kadar fiyatın 10 katına çıkması ve %900'e varan oranlarda artış göstermesi."
+   },
+   "en": {
+    "title": "Extreme Price Disparities and Intermediary Margins Between Farmer and Supermarket",
+    "statement": "In Extremadura, Spain, there is a massive gap between the price stone fruit (including plums) producers receive at the farm gate and the final price paid by consumers at retail stores.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Fruit prices multiplying up to ten times (up to 900% increase) from the field to the supermarket shelves."
+   },
+   "strength": "medium",
+   "id": "c24-P4"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "sources": [
+    "S18",
+    "S20"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "tr": {
+    "title": "Kahverengi Kokarca Böceği İstilası ve Meyve Bahçelerindeki Zararlar",
+    "statement": "Bursa (Karacabey vb.) bölgesinde kahverengi kokarca böceğinin erik, kiraz ve dut bahçelerini istila ederek meyvelere büyük zarar vermesi üreticiler için ciddi bir kabus haline gelmiştir.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Karacabey'de mahalle bazında istilalar ve yüzlerce çiftçinin erik ve diğer meyve ağaçlarında yüksek oranda ürün kayıpları."
+   },
+   "en": {
+    "title": "Brown Marmorated Stink Bug Infestation and Damage in Orchards",
+    "statement": "In the Bursa region (Karacabey district), infestations of the brown marmorated stink bug damaging plum, cherry, and mulberry trees have become a critical issue for local growers.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Neighborhood-level infestations in Karacabey causing severe crop losses for hundreds of fruit farmers."
+   },
+   "strength": "medium",
+   "id": "c24-P5"
+  },
+  {
+   "category": "other",
+   "machine": false,
+   "region": [
+    "global"
+   ],
+   "sources": [
+    "S81"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "tr": {
+    "title": "Şeftali ve Erik Çeşitlerinde Aşı Uyuşmazlığı (Graft-Incompatibility)",
+    "statement": "Meyve ağacı çoğaltımında kullanılan aşı yöntemlerinde şeftali ve erik bileşimleri arasında ortaya çıkan 'lokal' ve 'taşınmış' (translocated) aşı uyuşmazlığı; kalburlu boru ve soymuk dokusu degenerasyonuna, yapraklarda sararma/kızarmaya ve ağaçlarda gelişim bozukluklarına neden olmaktadır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Aşı noktalarında iletim dokusu bozuklukları, yaprak belirtileri ve ağaçlarda fizyolojik uyumsuzluk nedeniyle kayıplar."
+   },
+   "en": {
+    "title": "Graft-Incompatibility in Peach and Plum Combinations",
+    "statement": "Incompatibility between graft components in peach/plum combinations, categorized as 'localized' or 'translocated', leads to phloem companion cell degeneration, sieve tube breakdowns, leaf yellowing/reddening, and structural decline of trees.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Vascular transport breakdowns at the graft interface leading to physiological disorders and tree performance loss."
+   },
+   "strength": "weak",
+   "id": "c24-P6"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "Erik yetiştiriciliğinde budama, seyreltme ve mekanize hasat ekipmanlarına ilişkin sorunlar kaynaklarda bulunamamıştır.",
+  "en": "Issues regarding pruning, thinning, and mechanized harvesting equipment in plum cultivation were not found in the sources."
+ },
+ "counts": {
+  "news": 47,
+  "paper": 43
+ },
+ "model": "gemini-3.6-flash",
+ "status": "ok"
+}

@@ -1,0 +1,1400 @@
+{
+ "crop": "c23",
+ "tr": "Şeftali & nektarin",
+ "en": "Peach & nectarine",
+ "date": "2027-01-01",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mersin’de şeftali üreticisi maliyetin altında satışa tepkili: 'Bir kilo şeftali bir ekmek almıyor'",
+   "text": "",
+   "outlet": "Evrensel",
+   "date": "2026-09-12",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTmt4NHB0X1V3TkR6blUwVkpkVzRQclNFeVRXNFZScUJCMDNEMVhodXJsZ2t3RDNfX18yV3dLeWJLalIzSkFKQlhDOVBRZUFQTjR4dEJ6c2cyWjJEQUN5c2ZWRURaYzJtak1hazZsN25fd0NTX01KSXMxRU9UZ1VkbjJubWJkaFUxdTZIZEVqLUd6QW0wQmF1ajZIRkNiRnhtVGNXSVZRVDV0Q3ZGWWk0M0haalBlazBtbXk2ZHA4Q3pnREZmLUdoeGxQZ094UQ?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mersin'de şeftali üreticisi düşük fiyatlardan şikayetçi: “100 kilo meyve satsan 2 tane tantuni yiyemezsin”",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-09-12",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcFkwdGpvWExGelp3dUFpV3EtNWwtY1ZnSzVPQm0teFlVdW11MFUyOVh6TVlpUTAydTBjWUhIQ3dHVnR2bkdOdE5xTDQ2VHhvbXhhSDhvX1BXcjlNZGg0NVJDQ1pNYUlVRU1GWnA2WENEUTNLaTcwNFJQY3RRd1h4NVpvUDhZVzlHZXRBQjB1Y3pRcTZSNzZDMVNCVnU3TlhVamRXc3FrRXZBQjJndmliM1A5aDd4czFETVdQN182dGp6WkI5QjFwWmJOd28tTTVFSzZxcWtOWQ?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "CHP'li heyet Çivril'de şeftali üreticisinin maliyet sorunlarını yerinde dinledi",
+   "text": "",
+   "outlet": "Son Dakika",
+   "date": "2026-09-29",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVNqRGloUTFIZ08tTVlyRkVnTnpLMEdRQlFFWFg2UFZLeUw0N055RGhWUnotUWtIV0dEMG1rRm5RUmhMWjdHNlVfX3gzdHZ4ZUloSTJBOVdDRENEWlBoUk9qdHVPeDc4U3lnMUVoX3RVdkg0M2dVVllDMkVaa1JpbHZCUE5oNnVjdGpSaFNnM0d0cGp6ZXhRVWxJUFpfX084NkHSAZwBQVVfeXFMUEVZMXZ4QUVCa1hVcnJtVHVfYm93aVFzWWVwWG9rUEZqM3pGa25WSm95VEYxR2ZhV0JWQ0wwSzFXU2tEVnJrZmRHOE90S2R3TVRMWXUyaGVsdGNQZ3Q2N2RiVzBOY1JIRzlhLVdfbUVYcDJtQWRpNXVCV2hSejk0MU9KSlN4T2ItOHZBUVJpWHc2ZzJSY1hiMmZRVjVM?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Erdemli’de şeftali üreticilerine zararlı mücadelesinde destek",
+   "text": "",
+   "outlet": "Mersin Portal",
+   "date": "2026-09-04",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV1RXUmhFWHRpWl9kMjhkNU1CUnFoM3QxZ1d2dEYzLThaVEVwUmlBRWZQZHpxRlV5bHJEQ3IwcVp3Y1BNQUU1LWRLSFpQQW55cEhXUGM2bkhTYUh4RG1kSGgxMnN1cTJCMG9CQ2thcExpRlNZMGJjV3Rsa084SnJtLWp0WTZmNWJXZTAxcVY3UFZaZFk?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şeftali üreticisi: \"Kilo başına 13 lira masraf yapıyorum, 10 liraya satamıyorum\"",
+   "text": "",
+   "outlet": "Sendika.Org",
+   "date": "2026-09-25",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmhleUp4QXlTc2VVYTg5Q083YkE5a05rLVZnVUxsX29GOUp1SVBtMGRibHZLbG90REJpWnN2NC1iZE5aS3o3a2FNck9VLWM5Tm5xeHlndEZjZTJ3RnVzamJaa1RTX3B1N2JndDZZRnpabU5VdUdSRmx2RlBUSldYMHlBQ25Vd1owWGZVWlhfSU40dm9Ma01zMm9UMk5VeTM0czQ1eGlDVTlSM3NZV2xaTg?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "18 bin dekarda dev hasat başladı. Kilosu kapış kapış gidiyor, tamamı yurt dışına satılıyor",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-08-10",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTTA4eGtmUEZxTlAyUlhwREhvZnlfOXFwbmR1OFFXNWdMbDJXWWdCQTRrTTJRd2k1MDZkeDhtSkxLNkl1NWluQ3JQdnhMSmRJUjd4Q2Z0QlRMWTI1eXBqWXNvNzhTUGN1SHFJVVA2VHhWU2xzV3RTSnpCa2lfbFZoZDJ6VGpqTG16U0NxRGtxSGo3UlZqRTktQldzWnBZZ3FEb0dzNDRhcGRLUk1NMllTZFZQLXNUcURNVEl3S09sc0ZHUDRGVlhJaWs1cGdpQjExakp0R0N1Tms?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şeftali fiyatı dip yaptı, belediye başkanı \"Gerekirse dereye dökün\" çıkışıyla tepki topladı",
+   "text": "",
+   "outlet": "Bursada Bugün",
+   "date": "2026-09-12",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNal95VHU2QXJtOWF6QXZETUxweHhZSTZ2X29VQXBtcFduWXVqNzVTN1lNNm1mal8tVURFWWIzQmQ4UGg1ZjVvNUQ4LTZFVU1fZ2QxUGpqcG56RnJHX0lWekNMUFRxUmoxODBic1V0ZGJNVDJGMkJzUUdnUk5WZGFtTS11eU9ieWtuWXVCZE1mRkxZaGRlcEl3QU5xdlhxVEZOM2U2SjVxUmNQc1IzQlFManRabkdjM3dqVGxVTHM2RXdfMUF4bmUxNG1BcTN5Ry1zS1HSAdQBQVVfeXFMTXRSbkFrZVZPb1JWNFUtcDkzZmZDYlJLRndHSkVzTU9vYjlXQjJLc1BqTlN5UmVLaUdGZ2FFUGpMNDdwUjU1dmlMT0RDb01Ga2trSERVZU5JSkg1ZmFaS1lhck9rVXE2aDlLRnpmUndZYXdBODBHUEk0NFhvOGt2ZjJSMkY4Q00wSzV0czVfdFFJR0RTNTdMY1RnY1pNTkFIcDJyTk1PNGthY1luaGpxblRxaFBFXzJueDNLY2xFSlU1cHJxRHZDbXZUX2ZnWWFRQmVZNEM?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa şeftalisinde hasat başladı",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-08-05",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdTZuUEl1eU1Db1RDeG1Tc3A0LURha2k3UnNibElacGo2S09xYnljbWl4MVhtbmloWlJ4Q2daYkh2bDMwSFgzeHQtNU9ra2FtczBBdERKVmZ5NTg5VTRZbTlsTXVVQ042N3NHV3ppSXRHLUo4Y3BBSHoweWVlWHVsaElB?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Denizli’de şeftali bahçelerinde hasat öncesi kalıntı denetimi",
+   "text": "",
+   "outlet": "Denizli Haber",
+   "date": "2026-08-08",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbzY0WXQ0RTVOMzBTc0VTcWJFbUNBS01waTY3VlBqXy05b1FRbEpPNk4xU2Q5LTl1RWNMV1Fhc042QUhoMlJrVmc4YU0wN3cyYjNNTlFNZkdsQlh1QkgyOFAyMDJha3JOaEVPT05SWWFKdHJKWmRzQl9FRXRuOTlkaWRDNGRWMnloejlHQ2NVaDVuaVNxR3hvOUNid1BVUQ?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şeftali ve nektarinde büyük hedef! Türkiye 250 milyon dolarlık ihracata koşuyor",
+   "text": "",
+   "outlet": "Egeyön Haber",
+   "date": "2026-05-25",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOXQtUVpBbVo1YjNCUW5ITU9wUTY2TVlGSkZKRVU5VjQ0dVFoclBDU0s1VDJTSFlaS2VocWxfTEF5Nl9TUDNrUUVTMGpsMlktb1c0SGhSUFhpODJtV3FlOVlxNVVxUV9Ma2VvUk54ZVBwb25NektBN3EyTXNnTFBiSEVjWG96VHk5dTA4YXA2cWJsZEcxR1JvNHhUOW81ZEJ5Qk9RbnFMRV8zblIwbmhvc2RPUE4?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şeftali sezonu bereketli açıldı…. İhracat 40 bin tonla 90 milyon doları geçti",
+   "text": "",
+   "outlet": "Tek Referans",
+   "date": "2026-05-25",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORER3dGFnbC1SaWlLWnVPZnNCU19CZDN3OXFoN0VQX2N2QUtmaEVhV2lRcDFpV3pSaVBBcjRkRDNPaWxxenJsa0lDdHJmR081M0R4M0hPMEZDWDBpTXFDVUxMbVRuWVBSR2xRQ3RzcGI4UGkwdnpIOF9uMEU4bmtOcV9GUkNyckdLQzY4d3h5SC0yWVlVcjAwbmNnUnRZUFpjZE5QV1l4X20?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Çivril’de Şeftali Üreticisinin Feryadı “Keşke Bu Bahçe Benim Olmasaydı”",
+   "text": "",
+   "outlet": "Denizli Pamukkale Haber",
+   "date": "2026-09-27",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTkNNSm1UeVdQTEF3dkltOFhqdEhkSFh0SHJOaEhfNHRlTWpCS2hOS2E3NFV6cks4UW9TWW5Ic2QwUFdWUVhGMGRkdzdOVXBGTFRJVTFicjR3b2FUa2JNb210Nm9iMEp2clRvakVaT1AzeW9rR2J2dVhQSjdjLTVoOFJRWWlwUjM5QmRCQ1FORjl4c2RaTnFMOFZ0cjVHbTgw?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Selçuk Şeftali Hasadı Başladı! Ege’de Altın Sezon Açıldı",
+   "text": "",
+   "outlet": "nhaberizmir.com",
+   "date": "2026-05-25",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85cDNzVVVsUzdISm8ySVpvRzI2aDc3S0pwazNoQXhXcDB2bUM5VkU2c0lyOUdEUUN3dnpOVmRXVnluU3hqMTdWYVVuTDRpcDgyN044cS1ZTWRUYkxHRUhzbEVMRTZCSXNh?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şeftali dalında 15, pazarda 60 TL: Üretici 'Marketler bizden çok kazanıyor' diyerek isyan etti",
+   "text": "",
+   "outlet": "Evrensel",
+   "date": "2026-06-23",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUjY1RXl6YnpHYUdabnJZOUdwQm80ZmRwd3NMa0dST0pmRThpQnNxT2cyeE5aWFcyN1E2ZWZoSEdTZlMtd1cyaU1OVXk1WU4tZmMzRHh3Nkk3ajZQOXVETll0ZWJ3NG9JZ3lNWlZuZTc3R3g4cVYyZUN0d3lDWHRtcFVSZVhOMlk0dEdlQjZvUkVlT1FQemYtN0Z2cExKNWpQUWo4OUdQVkVKdVdHelc4a0lveEkxdWloOHlCaEUzV19vLXN5TVYwNw?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yanmayan bahçe meyve verdi. Bölge halkı için umudun sembolü",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-07-14",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNDRaanJzWldpV3lRQkxENV9SMnl4aTdnTGF2alpENkktUjJRN3J0WmNSN3VsVllOTndtRk1EYmh6R3JUMmtUaENLZHEtQ0xSTWQ4WF9xLXZPd3JQOVI2SWVxYjFsUnJ4RzJ1M3REdklBNS15eGJ3VzhiQi1sem1mMFpRaW5lOUxsdkRNYkctdllGQW9ieHhhS1kwM0NjTExJXzJicnpqV3BuTlVMbXV4dg?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yağışlar verimi artırdı: Kemalpaşa'da şeftali bereketi",
+   "text": "",
+   "outlet": "Hürriyet",
+   "date": "2026-06-13",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTUlRUWNkcnJKQThYWm93eG55MjlqT2lPUTIyNlB0TUxNcEJucF85MVZienRiQnRpVWdkY0tQTFUzZzV1emNIYmVXaUJxMTc3TEZlVTR2NWpSekNGelpSb1RpbnlCZERlVlZiR2YxZEhfUHZmeGtwekVuU0ZZTFZwWkR5Mjk3WGkyNEVCZUltLWJRZUNxc0x5RENTSGQ?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa'da şeftali hasadı başladı! Üreticiden ihracat ve fiyat çağrısı",
+   "text": "",
+   "outlet": "Bursada Bugün",
+   "date": "2026-08-04",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVjBzNmY2WHM4cUswSldNSExWMGk1TW82YlZCeTNhbjg5X1JHOW9EX2Etb0VKYmNMNWRiZm1pX0dwRDhpZXJrS3E3dHhhNlQ5S3B3dFV5Y0dLWWZOcllYY213cXNWREZyU01SQzZOU0RPOUhmT1FBZE1uX0toOG5oc1dHalpSa3NpX0tPdDlFR0xSVjhTV3BhRU15NW9pQjBMZ3ZEYnEwTEVRcklKM01OQzVvcjB6QdIBuAFBVV95cUxNMFhaVzFNdFhJa0hkQzh0VW55SHI0QUNfcDM3RHJnVWVsemZXS3c3VFN2eHhXSXNBQm0wMXlTMTdPY0FpaUpJNXFKSjhydEc5M21YaU9iV3NKa2FESGJiejRsUDVzUmNRRWZrWlE4MGFETE9NRFk0MHdxYUI3TnBFYkx0aGk0VkxWS0VpbXN6TTRtZEpQTnpZM2F1a3Vndnc0bWxQTi1VbzdrTHlpeWJDcnc5N2x0VEph?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şeftali ve nektarin ihracatında hedef 250 milyon dolar",
+   "text": "",
+   "outlet": "Sabah",
+   "date": "2026-05-25",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdkk2dDFnanc4bGRoZGZXQ0FrcXhPQmtjc0RSZ2pqZkhFYU9tRGJOQVJrOE5zdWJzTnFQNUsyUXJ2cm1qR1FLMUdheDIyczM0cEZqLTBhbkRLQ3diRjh1aTBibnV5cmdOM04takFHdkJkUmJJR0hKdmpJNFRNM3VpYXo5MS1yZ1ZSVVRXMWQtN0pwbG5EM3NPdUN0TXnSAZ8BQVVfeXFMTzdCMFczZHZ4MU9CWUlXZ1hnd2M4LTBVVV9EV2lNdkRPSjNNdkp4RmxQVzQ0bTFDSXZJSVlCN3VuQmFTN3VVSTNJYmZVQWh1TkFhUV8xU3hNWjNBS2Yzck1Ea3NIX2RSSkl1VTlPdUxPNENhRDVQRmxWYmpUNy1hcUVVMUozc09MYm5mQ3EtaEQ3LWtka1otVGxQNUFweTQ4?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Tepeköy'de Şeftali Hasadı Başladı: Dalında 15 TL’den Alıcısını Bekliyor!",
+   "text": "",
+   "outlet": "Mersin Haber",
+   "date": "2026-08-07",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV0xZeXEzMHpkNlVkWmxhRE04ZUtadW0zWVV2MlA0X19EbW5GZEpzaGlKWGxqUEs4UzZWOUowMVp6Uy1ZeXg5bG1RVE1NYUlseUJnc01mcW41b2hnR0dzVkVUY1U3UXJaZ3AtTk5tbndWbzY2OVJCdndFU0l0d2w3ZG0yUmNnU25VUWNGZXNGcVIxNVZXdDhnNWg2aGtaLTd0S2JNY1F2N2Vmam81NWfSAVdBVV95cUxPMU1sWHZ1TTdvTE4xbVZieThWWlV2RldubzNyZm15Y2o1b3Z1UFV4QW5Ic093NnAxX1lKOXlyZktHVjdfcDZONjNWNVFvYnBSMUpXU0lIWlE?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Rota şeftali bahçeleri",
+   "text": "",
+   "outlet": "Torbalı Güncel",
+   "date": "2026-07-29",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIVENvTkFGc2JIRktqVWs3ZDVqX250T3d5dng2cjVGLWdKc1g3cW5JNzJwcFI4Vk9CSjJIWkZfTEsxZWd5RXFuZHJZV1Z4OC1HX195X0lWak1DYzJFbmxnZVVR?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Erkenci şeftali ve nektarinde hasat zamanı başladı",
+   "text": "",
+   "outlet": "hakkariilsesigazetesi.com",
+   "date": "2024-03-28",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRGh5dWVNdjVES0tZYjdTRWV1TXhNWWs1X1VvRERKakUyS3JPd21tRldhbmhISWdKOFlEd2tlb05aREYwRG9LcXpLRm04alh0aThHbjlCVDR2UEVsaUxGQXNNcFVfNEtfYjQ4Y2xpdEM1QzY0R0dZNklsMWJ1SHhvN0VpQ3B2R3lfaUdOTDhhMUM0QQ?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bilecik'te hasat mesaisine başlayan şeftali üreticisinin yüzü gülüyor",
+   "text": "",
+   "outlet": "Haber 7",
+   "date": "2024-07-24",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX2RDRUc2QzhKSGE1TXFyQTF0QzMtVWJGcmc5OWhSU0J5OTVJekxOMk9LdWpLNjJIQUZub3BEV3VRVHctcXhPSlJ6RnY3NVhDTm1tVEhTbFAwNTR5a3gxZDRkOGoyZDc1UUFTc1NoMkpBNW9YREZncGZwQkJqeTlzRnJHa0FKYVo2RGJseGJTVGg2Q3lvWk5UcHg3dXM3M1I2Qk1QTW5kYS0waFo2MXZjTXluWFBrY2Va0gG7AUFVX3lxTE1xbE5HeVcwQXMwXzlkT1hIb0pzTVQtSW1LX2RlLVl4TmdlSk5xMFJZeXRQWTR3UjRlVVFBcklrcmlPekxvc2xWWkxQWHd2NlVXb1E0Q3FVVmdja1VXWC1Nb1MweWwtX01KTFlfSnB5LWR2WVRhU01VVGZLOHZlVDlCck15VXZlRnBjU2w1X2xvY3JLc2x2UVplNWVZSUxUVDZiLXRicHA4NU40Y3JKSnNLMnVVY3FSNW9xTmc?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şeftali hasadı başladı: Dalında kilosu 50 lira",
+   "text": "",
+   "outlet": "Haber 7",
+   "date": "2025-07-09",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMVkxLTd0Q1czVnVNRTVxLW1xWEp1MmgzZWdqNW1rSHJFb3lXZG9uV0dxNlhEbzV1N1NSVTNaTE0tbEdqaEZVc0kyTElEYUVaX3ZldkRRdmxsdkVWcWlHcVk4VVBYdDZ2WTlnaW85RlZxSnQ2Y1Q2c2k4eER2MHJ4SEZCbzBTZkFUVjNUWUdNQVBOLS1QVTMxQUVn0gGcAUFVX3lxTFB5YVdYeVFuOHA4YkkwMi1wS2RNNUpHUVoxNU9nRm9vMjgwRE1haHVFTVJjWmZnZC15OV81am5RQU1fWXhGR1pUbHFoX1EyZ29Uc0ZhLUhPTlE1cGNHeHAtZlZ1SDlIbWhqWGdwREI4SzduVVlYSGYxNExQZlNQYUpvOEdvQU1EenM4a1VZZW9iUmNEcElUaThhTEdNdw?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Şeftalide verim yüz güldürüyor",
+   "text": "",
+   "outlet": "DHA | Demirören Haber Ajansı",
+   "date": "2024-08-22",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kdXNPWkdYQXpPM0ZPV25NZ2gzN3Z4ZnB1UkZkeGVoWEJzdXhnTmNMd2FVbzI1YzFRampzdXkwWmlUeVNhbXlKUEZSS2x0elItbVVmdzNOSkNrWHVMU00wQlhXN1ZhUlVRd2txTmdsaUEzQzRDZWVlMU9iVFRVUdIBggFBVV95cUxQVldJX093TzlRN1ZtakhZOW96ZjgtSzRHUi1pQk1pTmJoOElVQkZvdWRmTlhkOFl2RENTTmdKSmpJdGpmc3hzSU5xakJ5bGplZm1DRVI2UldtUUxiUVhZc3ZqZkF0bEQyLWFRNy1SSlhNbGY5NkMyR09oRWdPUmpGUDZn?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mersinli şeftali üreticisi isyanda!",
+   "text": "",
+   "outlet": "Mersin Haberci Gazetesi",
+   "date": "2024-08-27",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWUxDYkZLYmUyOTRxckdld0ZQNGkwd0F6Z2dnMV95NGtBMkNUT2ZpRDYybmdENk9uYTF4ZWx5ZUJwalBWNmRscWtUMWV0UkVqUThFZEJWNWRTdXU2ZTlHMVBXYUdDLTM5ai1Uc3hHbUcteks2WF9JeEN4amVydXlVeXMwYw?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bursa'da bu bahçede 120 çeşit şeftali yetiştiriliyor",
+   "text": "",
+   "outlet": "Bursa Saati Gazetesi",
+   "date": "2025-08-24",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORDAxOXZsM2JrandWVlgyTDJDV01Yd1dpQ0VxSWtjR25CSXljMWNncmFjazNFQlgxTkhtQTFTUmVtR21LOEk2ak1MVnI5MlRITENlNzRVTWx5czhTUUFLYlpGdG5rYmh6cE1SaV9zNnV4aVhENzRLYzhLZlpqcTRJVFhzdnB5NDI5?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Yassı şeftali tarlada 8 TL'den alıcı buluyor",
+   "text": "",
+   "outlet": "Milliyet",
+   "date": "2024-06-06",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS0RTZWpqMjg0LUFSUFdGSGNpbGJucmJpbHlFWXNSYWRLblZfSDJHVm1SUE8wTExSdHl4YVVaLTJDLVkyVFZ2RGdpTk1LQW1HNC1EWWJKdjNGc3p1d01Ja0lhbEhwckxObGY2bXNEV0tfdU1LU1NmamxyTG9zdGF3RXFmT0ZkTHRqTkdrZ29jaEs?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Arpacı “Çivril’de şeftali 30 liradan 15 liraya düştü, üretici zarar ediyor”",
+   "text": "",
+   "outlet": "Gazetesehir",
+   "date": "2026-08-10",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeEE4ZjJaa1c3SkU1dWpmbmtmeVRWbjhRRzRQdERsYUFneWFuUW1kcmpqMzVmSjVCUEx6ZEE1V3Z5V2lHRTJXNzRMdWF3Zkd6Vm84c2l6VXA1Ulk3cmgtOTlHUVowelVtWTF5ZExxUVN3SXB3Vm1NbUUzUmNUVkhBVGFqNUNmcHpobDRuRFZsMmRWdnB6OGx6LWRfQ3lHd041OU5UYzgzRUFGTUVWZy1F0gG0AUFVX3lxTE90OGRJOFpaZDhiNV9sejU2NXQ0YWxJT1JTd3BiMzlkRFN4dTRkUmJVSkdLZzJEZWR1azZnTTNsNDRiSHpGd2V4b0xITnBtaGwtLTJTZ05yWHZOMmNXWjdqbEt4Y3htNWFObVNJN2h4WkQzbmNMcnlKUlBLZGl5T3EwaFlrS2VIMWxtZ0hrTlhPSGN2LVJuOHkxQ2pzaDNWbmdyWmJSajF5YXo5VDVaWTNMb3E1SA?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Dalında Bereket, Cebinde Zarar: Şeftali Üreticisi Alarm Veriyor",
+   "text": "",
+   "outlet": "Kalenin Sesi",
+   "date": "2026-08-07",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ01BWFVFR2c3ckxFOVFKc29LVHk0cmdFUUJHZ19TMlZyeExfWW9Qb3BpdjNwbDA0QnVtWnZMRHRmaThDOGp2aUtvS2NvMTlsTFpsX0FoeVplZG1IT1F5S1VWaENUcnVKSnhMd0VCa1JUY3J2bjJJdTAtTWZUUTQwVUNMdllEU3pjdDRFNFowZjRpTmM?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Ramón González (DOP Melocotón de Calanda) “Pese a las pérdidas por el granizo, podemos superar los 4 millones de kilos certificados: hay mucha fruta”",
+   "text": "",
+   "outlet": "Valencia Fruits",
+   "date": "2026-09-22",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdGxUNHZOdzg1dndhV1dxaC1rbTlQZUFfUEMyZ3dLbnlQQm9Lby10Ym9haEJYdS12TnFFNlVHai1FRDRaVXk5R25CODY3NlBCRG1aQ196UVVIV2xqX2JLLWVlVldHakpMcVVQQlV5dWpHRkFtZnlfNkNGcVM3WG9RcWVrYXVCOUEzYm9zOEJaYW9fMkI0bG9hLVFkbGZ2OUZ6b1d2RlZJWWUxbnZZS1BLeEp2a1ZIRXdZcVE3ck1nX2VoTlh2LUlGSEgyNjVUS3VhUFliQnFyeVhLUE4xYUtNckRB?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un agricultor aragonés que vende a pérdidas: \"Este año es una ruina tanto en la uva como en el melocotón\"",
+   "text": "",
+   "outlet": "El Periódico de Aragón",
+   "date": "2026-09-01",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRXg3dnRUS1otSGNMV0MycWtKTzB1dXJTRE1KcFFDNlZadXBiWlF6bWpJeWRNN0JTdGJpLUQxcmlRMGZFMGlMVS1jaXFBdkNCbXZRbnFzMWliX014MjBPMDBUOGg0cUdEWnBSUmxIUjdTSUpQTFl3Q1R4cnpvYXQtc190QkFzX2dRdDF4SHRiUGxEV2c3YUY2bHVSTFhWSW1JNG9fSHpWTUI4eTjSAbABQVVfeXFMTjJOODRWOF8xMDIzTzhocVl6V0h4eUJnMXR4MFdtN3ZhcnJkcnFYYVdIRmtoV2RWbURxN1BmU3NnZEpvTGhjbnpIcW9wa0g5NGlqc2tkaEdIWThDcVJqaWRfblR6WXJmYmV6ZEVVSXJVQV9fQUJOWUcwYmdsRFlyRlpidXB4UjBDQ1FRUjlOcjZPVU5oY25jbDI1YW5tWG5YQnhfQ3pGbF9uU3dlSUJUeHo?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Un melocotón a expensas del precio",
+   "text": "",
+   "outlet": "NueveCuatroUno",
+   "date": "2026-05-29",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50VkdkemU3ZlgzUEUxeUxDby1XQlJJNmdmTThsa2UzWHpCZ0NxY0FyOWp5dElPQjV4ZlJKTFRGcUowc0VGNGZHbEp1UlpzQThwN3RrRGY1RUVubHptb1Zobk9MLTNudll5X3B4UVZmc0RfZw?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Pérdidas de hasta 5 millones de euros en Calanda por el granizo: «Hay campos en los que se ha dañado la cosecha al 100%»",
+   "text": "",
+   "outlet": "La Comarca",
+   "date": "2026-08-04",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWQxem5TYUU1RC1TaHdWSUVGM1loTjRZMUIxZkNxNV9rSy15TWMtZjRWMzdYM1ZjWGxyUWR5Zm9JYmZhWFJIeHBpejFoNkhJWW5lWjloeVpxWjNyN0lkMk53X28ybzZtMnBWNFFiR3FlMnZSTGVKcUhaODlFc0ZOZDd6TXQyOHM5eEwxNWNUTkNsSURBNGgwdFNWbHNKVmVo0gGmAUFVX3lxTFA5Nmh1V0JRRlBwYXZxa2xOa2F6SGl4MDVEcW9JcExkR2pWRWFia0poanVScHd0YklyWUJ4N1lIeWFCRV9yU18wTU15SUFaWjVXYll4dHlrV0d2UEtrcGxnaFBndF84YVoyVmhMekJrcFN0amd4dzZyRlZob0dJODd0X1BCTFFRZlBXczZoRkZuT0pDWk1kSFJDdkJaMThDcEhNRXFIUHc?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Las cooperativas de Calanda pierden entre el 40% y el 60% de la cosecha de melocotón por el granizo",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-09-22",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR0NEdXZXLUpHbjRQa2FjQnFSUVhzemt0c2o3S1FUa2RiUEJxRHZYM3JZcTVyM1M1dV9Ha3k3RmpETzBNQ3lWWVBic1FjUEk3Wk0zbnpjY3BNZ0VaQXd3WXVoV0NtQThtaWtkQTF6aHp4T0dFSmdMZkxXRmpadWttOXhjR3BEUDQxZThpTGtmQ0lURnpJMWsyd0plcENLNHZZWWpuZmxBbGtURmxoWm5xelQ4emlFbzV5N0Q3MmxhZ0R4NzVHUUVMUElta3FLbkIteDdPMHpVZHN3UUFrZm1v?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Agricultores van a destruir 420.000 árboles tras la quiebra de una empresa histórica: “Una granja familiar no",
+   "text": "",
+   "outlet": "Diario AS",
+   "date": "2026-05-12",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWnlLVkVjMml3QUs2NnlOX2ZoY0VFLXk0ZHZaN2wzbi1vUDRVbHRzOV8wNERjbktXdFV2WnAybDcwb3BzVzc1d0gxZ0pLR3hvVWhCcHBjdlZUVGw3cFlPZG1vcDdGdWU0Q00xeElZTEN3a0p5TzZ1TkJQZzl6RWVKS25JNjVxd1BsTnhyOExaV1NxcDk2ZW41czEtQ3YzU090bGI3QjBITVAzZm5LRTZDZzJ3alQ4NnFwendzWFNJLWN4cXVLLXFNakdxOU1DU1NKcF9WdW9zTmxnbGczcDB4cENEcGd3bzBxcG9GbU5UbVhkZzh2U1RvNVZjSkpnQdIBkgJBVV95cUxPMTllV1JKRkwtZ2MwNzh5eTdFbnNSeGJUcFFuN2ZmZzRwbEFQRkVFTHY2Q2ZlTTY2aWlSOWh4RjhXeHBvZ2JNN1phdnVtdFg2cXFkM21YeU1VV2RSd1dYYms2N0hMblZNRE81T1BxMk0zYXE0MlBWMXplYnFKMWZwN1NKTzBjNnZRWGh2Q3oxTUVzNXpXcGI3dFo0ajVFQWlvQWZvMTI0ME4tNE1qTTFHWWRfZUN4U2lvcXBzQWxuS2VJTVZVSDFGclZMdHFHaUdsUWgxSjBGZzl1Zm95Zno4ZWNJWm42VTV6anpiTFduSnZqbEdwenkyQk5iS0Jod3JFSDVFaC1wY19KdmdZTWl6WjJB?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Una granizada arrasa con el 40% de la cosecha de melocotón en Calanda: \"Nos ha hecho un roto bastante gordo\"",
+   "text": "",
+   "outlet": "El Periódico de Aragón",
+   "date": "2026-08-04",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZU1FdVh6cUVnb1NLRERERDFzNjdHcS1SOUNMT2RMSFlYNlkzWE1vWXh6bUItMmlvZmhJbW8waGY4akg0RTJTOVZRVU1wQ0xZQXE4c0N5dUtpT0FJZlIzdFUtdURKX1BmOVA2UDEwSlFxQm1ERVg0ZDZGYWZEMXY3SjNJZGo0bU9leWhIaGNKQVF4QVRwN2NUMkY3Q2dqMmlSVXhkZFdQcjN5QdIBrwFBVV95cUxQYkxDTWRJakJjbjY4cmtlYjN6MUF1Z3BtZ2dlSjFaU2FFX2xjWF8yc3dJNmthR0tMQ3EtanFSM2VFbThVSDh4Z1ZoQ180cUJhaGhUbkU3eVFhcW9rZXo4LWtyaThBTUhBaDQ1Qmc0TFd5SnJKQ3BQZWpTenllWkhzV01WT0xULXJOU0RtZ0N2THkxSHZtNkZNSGhNU3JoOHNVM0NqaE9QMnVEWldSVHk0?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Agricultores de California destruirán 420,000 árboles de melocotón tras quiebra de reconocida empresa - La Prensa Gráfica",
+   "text": "",
+   "outlet": "La Prensa Gráfica",
+   "date": "2026-05-08",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPN1RDQUpENXVPc2ZndzltTkRuR0pVU1lkSFQzVzc3dGdMcWc0XzJzQURDYUpnUlg1dnpGN3ZMcHhiSXJKeU1NOUVwdzJFMk1rLWxmOHlhRTJ4UU9LdE9GbWRDQUxuVHd5TDBYczhYYTFQbFNuamZTT1lhV1N5eE82WWRiUFlxVm1DQ0gtcmpwMS1RWWZ6V2JHbktXeHlULWZlRnBPMmlkdTcydHljSjh3R3Z1T2FVTmpZZEdjT1lqamdiV3ctcmxMdjdvWWxBOXhhTml5Q0dFa2ZwRmVJSnZQMTd3dGxkbS1nbktjYW9CeDV5ZlhqZHZvd9IB_gFBVV95cUxNN0xibURzQVVZX3p5cXRqTFhaNkJWMG9EOXNWTy02ZExkQ2JaOVpvLXdKU29IdXJaY3hBcU5tOS1hQmlVQUExV1l6VnphNmdaMmVYTFlyc2VJZ1dLSkVYX2FtYkhyNWRsd3hxN1FIRXA5TlllMVRIUlVGNkJ3Y1NHUUJZRU96Z09uejRvRkFyVldMNVltSktoQ29JUy1OZWdYSHNHVjdhVFU0bWc1d1hTX2pxbzVrZ3Mxc2JBcjdsQkttbGQwdHV1Y1BxZ0lBUjZnQVE1TjRsRWp6Z0xWMVFMWDdvc1paVHQ0SmlxeGFtZUU1dTV5clpMZXk1blIyZw?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los fruticultores denuncian que el melocotón se vende por debajo del coste de producción",
+   "text": "",
+   "outlet": "Onda Cero",
+   "date": "2025-08-22",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbU14RUxwZDMyTnh2ck1TbXowdFNFb3d3WG50QS1qZWFJUkEtbjBTX2lLaEhpSk9mUzdBbG5CaGF4cG5MZlB0cVVaRlBaT3VkeXdlVTFYbGtWOWNyZ1B5MWp5bi0yWDJ5N080Sk5WNGZ1c2hSYmtJUWRaZTNUTnRZTFJIaV9kSllmN1EzcFBjWTRRZ2JTcC1HaWQ4RnNxWTZRUTRUX1prSFhmSUxuQVlLWUtzMjBjd2tKdWlxbXlnS2U2UlBzWi1oQUhqWUhBTGJJREFKWnY3TV9HMV9FckxRdkZDeDZqb2otY1HSAeoBQVVfeXFMTXhKNEdmcHBlY3JpcUQyTTliUmtaM2ZMZ1pDYTFoLVp1V1hYS2hVVm10eDRJY1RoczdWemFhb2xGZTJjdDlLVXBhS1dXRjBMeFpnVFhKUi1uNHpMbXU5UDRJWmJaWGhMRFVhNWtiMWRYS1NVeEhicEFBcTJIY3ZpZFIxVktia1EzMWV0c2RBcWszVVRzZi1XeHVOdFFYUDVnZUl5N0dGbUROanJPU3NVWGFfT2tXVHdrVWhSRzI1R1Q1UDBnRUlzVVVlaVVZUTU5dXVCM1JFLWl1S1RPN3NEQ0Z6SEFMSVRuN0R3?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El precio que cuesta producir un kilo de melocotón o nectarina al agricultor catalán",
+   "text": "",
+   "outlet": "VIA Empresa",
+   "date": "2024-07-12",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMGk4Q090NUpLT0NFTVVJeHZUT0RKbGtNekFMU0ZEc2d5OWFrVm1pN0J4ajNtNWpsVWtDaHlrdDhEaFdhOXJMMUVhZ1d6RDF3a24wQzgzZHhHQm83TC1xR3lfOGNycXFXQ3UxTXNfSlJsd0pfYnd6TFlTWlRkMFVTR0tYZTZ6eFRFR2JTUnIwZ21selBOSzg1WDdOUGg3UnRjY1VydFJsejJvQQ?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "🍑 Los primeros melocotones de Calanda con denominación de origen comenzarán a recogerse en 15 días. Mientras, sigue el embolsado de las variedades tardías, que llegarán a nuestras mesas a finales de septiembre. 📊 Este año podría reducirse la produ",
+   "text": "",
+   "outlet": "Instagram",
+   "date": "2026-08-06",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lVGFjNlJ4c0FoTVRvTDVDS3JoOEhham1hZnRLZ2h1SkJkbk1KaGFIVUwyNF9fdUtrTEJ2dE9ESkwtMkkwZGRza21nSEhLN2FGV0VkYTdB?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Samuel Sancho (DOP Melocotón Calanda): “Esperamos certificar entre 4 y 5 millones de kilos, si la meteorología nos respeta”",
+   "text": "",
+   "outlet": "Valencia Fruits",
+   "date": "2025-09-30",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdUMwOVEyWmplX29XOHB2S1pVNTRKekNXT2JFVlVpdF84SXJGaXlyOTRKX2NLYWpzZzlrWHlJdDhyLXZfa1g3aTY2TjVwNm82MFg1VWtuckJTTm50d3VvVVV6ajlDRGx2Mlh2VllIM1lJcW54c0hNSmo1M0FKcDJGU052bEhRQ3p1TGpJUkoxN1pkQ3QzZ2FCLWVjS0ZVdGlFNzQxYkxBS0NXa0MyU0dESWViWW1jc0J6Z2tqZzdpd1podjFnQ3c?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La producción de fruta de hueso repunta en 2026 mientras agricultores denuncian una subida de costes de hasta el 20%",
+   "text": "",
+   "outlet": "FreshPlaza",
+   "date": "2026-06-02",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMWhGVFpaUWlsWlRNdGdaQ1F6d1paZnpoQjR3QWQ2QU1iVVJpTF9EY3JYd2tLdWtDbDY2ekM0Qi1YSkM2emxtSE1PQ2VmU2doY2RWUkdVYS1tRmlYZHZ6d3FYdC13S3dBbVNublQ1d0FuRjZlZTMxTThORlgtSUZQQVA3LXBKOUVrUDl5STN4dEMxNjBJbGYwcWpOYXZ0ZHJVd2FEZzhqTVFMUDZhRE9RbTAwMGM3c1hWZVFkckNOUUp2NUZrS2VoWjVfOGNzb2hpTmw2NGJHalhqcXBFYV9JUmV1THdVaEVjRy1EU01WbTFNajdRT3U0?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los precios bajos marcarán la campaña del melocotón, que prevé 5 millones D.O.",
+   "text": "",
+   "outlet": "La Comarca",
+   "date": "2025-08-29",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdTEtN09xbS1DeFJraS1YTU1xekRrbVBqeElrcm1lQktWNGNNa1FCWHFnMjZjWjU1V0hBdFF1VWQ4c29YQmlkZDFmWXpCOEs4YWZQLXJaQ0JqQkdhYlNMSlNUQXY4RFZPRFpjbHFPWXJXWktYa0VYdFdjN2dsOXZLVjBmc3ZIZTBnT0x6cG9sQ2ZSZ9IBlwFBVV95cUxNd0VKSTBXOTFTbVZJYnFKdXluaFU2VTE2ZkExR0pBRjI2RExEREgza3VxYmc2ZkdHSlRkNXdnZEd2RHJHT1lZdmxJLVFlRnRVMmZHVXJneXNldGFjeUd6Rk5OSlhHNlQwT0ZtaFFUTDlUSURlWUNySFVtbFM3U2RsWE9XcmUzbG9SV0FnNW4zMUYzTms4RGVn?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Ramón González, presidente de la D.O. Melocotón de Calanda: «Solo 4 millones obtienen la etiqueta D.O., hay que primar la calidad»",
+   "text": "",
+   "outlet": "La Comarca",
+   "date": "2026-05-10",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUnhyY0ZJb1FxdkZxUVZjUWJPNXJGM0tPWkdZZTFKaGZKbHk2RUpfTTd4bm9OcEN0c0FzN3dlS0ZINnhTVWYzZDI3TkNJSlgxY3BjQXhLVzE0WHBDOHUzZnY0SWxSdVptMjk0b3VnWHhWWWU5dFpiTXVCNUpRT0hlZk9RbGJfV2ljeXIxWUdwdTkyMm13WDVZLXp1MGZOQjhlY29IQkhKQkRuOEJ0XzZ2U3V3cXo4SkhTZmk1LWg0MUxBNzA3WXA5eXZpejBIM2hqMGfSAdcBQVVfeXFMT0JhUkdyUjlqUEsySkdHVkhUSXBRQUJGN2JTTkRUZ3o3Y0RrSHlLMkFEcWQtLXJ6NUpHME9zVnpRcnE2VXJucUpNUWU1WmZMdWFtRjFrT3ZOM2xGVVU4MlI4Z2RRaDY1d0MxMWNEWFNZUm9ob25lUm11TFZVaWMyM3Y3Y3QwTWgyX0ZxNlpqN1dGMExyWmpLd1owMWJhNmg2QnpMaWZRNm5WbmRWcE91MHQ5bFFqRWpFWjZMYzMyNFlqVzE3VjFHeE5oekhfV1NGTUQ5ekY0cEE?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Ramón González es el nuevo presidente de la Denominación de Origen Melocotón de Calanda",
+   "text": "",
+   "outlet": "La Comarca",
+   "date": "2026-04-08",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYmlGRXRaRmZsdWllZTFRXzJ5cV9ZRDZPT29HVmNKQl9vc2d4VjJDelpXU1AxOFVlYjZTRXdCeEpWS0dVT2V0alcyMlhtVXBnSzlLMjhBY0hnakxBM1UtaGtFaUw0cWQwb2dTTDVtME1vUWVnZzNBQXhMVVJFNmlUWDdHVno1RDVVWXpzajg5eEpqYV9PcWgxOVRQVUrSAaIBQVVfeXFMTU5DazNRb0RVY3BfeUU0SXdMVGV1Uk01NmFDa1JYN2dyOWxHcTg1M191R0Etc1BvZEUzd2FTSGw4NnU0Z2UxUVFwcE1OWHE5X0xKZVlQN2V5clF5UnBhZkMyckFuNmFhTTBVNUpaVnNaNC1wTV9QTVFTNkNKZXNZQ1FVbmFES01MYVBtaXhOUmc4bkR3QWI2cmk2TUdtcnVQVFRB?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "ŞEFTALİ ÜRETİMİNDE MALİYET VE KARLILIK ANALİZİ: İZMİR İLİ ÖRNEĞİ",
+   "text": "",
+   "outlet": "Bahçe",
+   "date": "2021",
+   "url": "https://openalex.org/W3158425749",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "İklim değişikliğine ilişkin üretici algısı ve bilgi düzeyinin belirleyicileri: Çanakkale ili şeftali üreticileri üzerine bir analiz",
+   "text": "Amaç: Bu çalışmanın amacı, Türkiye şeftali üretiminin %18.9’unu karşılayan Çanakkale ilindeki şeftali üreticilerinin iklim değişikliğine ilişkin farkındalık ve algılarını belirlemek ve üreticilerin iklim değişikliği bilgi düzeyini etkileyen faktörleri ortaya koymaktır.Tasarım/Metodoloji/Yaklaşım: Araştırmanın ana materyalini, oransal örnekleme yöntemiyle seçilen 209 şeftali üreticisiyle yüz yüze gerçekleştirilen anketlerden elde edilen veriler oluşturmaktadır. Veriler, frekans ve yüzde gibi temel istatistiki yöntemler ile 5’li Likert ölçek ortalamaları kullanılarak analiz edilmiştir. Bulgular: Araştırma bulguları, üreticilerin büyük çoğunluğunun (%84.7) şeftali üretimini iklim değişikliğinden olumsuz etkilenen bir faaliyet olarak değerlendirdiğini göstermektedir. Üreticilere göre özellikle tarımsal zararlı ve hastalık baskısındaki artış, erken çiçeklenme ve fenolojik düzensizlikler ile a",
+   "outlet": "Tarım Ekonomisi Dergisi",
+   "date": "2026",
+   "url": "https://doi.org/10.24181/tarekoder.1844084",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye Şeftali Piyasasının Ekonomik Analizi ve Pazarlama Marjları",
+   "text": "Çalışmada gıda sanayisine ham madde oluşturması, insan sağlığına sunduğu katkılar, enerji kaynağı ve gübre olarak kullanılabilmesi gibi özellikleriyle her geçen gün önemi artan şeftali piyasasının analizi amaçlanmıştır. Veri seti; TÜİK ve TOB istatistiklerinden temin edilen 2003-2017 yıllarına ait; üretici fiyatı, tüketici fiyatı, üretim, tüketim, ihracat, ithalat ve girdi fiyatlarına ilişkin verilerden oluşturulmuştur. Türkiye şeftali piyasasını analiz etmek amacıyla; arz ve talep fonksiyonları ile ilgili modeller tahmin edilmiş, pazarlama marjı ve zincirleme indeks hesaplamaları yapılmıştır. Regresyon tahmin sonuçları, üretim üzerinde; gübre fiyatlarının negatif yönlü, tarımsal işgücü ücretlerinin ise pozitif yönlü bir ilişki içerisinde olduğunu ortaya koymuştur. Talep üzerinde pozitif yönlü etkiye sahip faktörün nüfus olduğu belirlenmiştir. Reel fiyatlara göre; ortalama pazarlama marj",
+   "outlet": "Kahramanmaraş Sütçü İmam Üniversitesi Tarım ve Doğa Dergisi",
+   "date": "2021",
+   "url": "https://doi.org/10.18016/ksutarimdoga.vi.746725",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "'MONROE' ŞEFTALİ ÇEŞİDİNİN SOĞUKTA MUHAFAZASINA ALOE VERA UYGULAMALARININ ETKİLERİ",
+   "text": "Bu çalışmanın amacı, Eğirdir-Isparta yöresinde yetiştirilen ‘Monroe’ şeftali çeşidinin soğukta muhafazasına Aloe vera uygulamalarının etkileri ve soğukta depolamave raf ömrü süresince meyve kalitesinde görülen değişimlerin saptanmasıdır. Bu çalışmada materyal olarak, Eğirdir-Isparta yöresinde yetiştirilen ‘Monroe’ şeftali çeşidimeyveler kullanılmıştır. ‘Monroe’ şeftali çeşidi meyveleri 0±0.5 °C’de ve %90±5 oransal nemde 60 gün süreyle soğuk hava deposunda muhafaza edilmiştir. Raf ömrü çalışmaları için soğukta depolamadan çıkartılan meyveler 20±1 °C ve %65±5 oransal nemde 3 gün bekletilmiş ve aynı analizler yapılmıştır. ‘Monroe’ şeftali çeşidi meyvelerinde Kontrol, Kontrol + su, Aloe vera ve Aloe vera + kuşburnu yağı uygulamaları yapılmıştır. Ağırlık kayıpları (%), görünüş (1‒5), fizyolojik ve mantarsal bozulmalar (%), meyve kabuk rengi, meyve eti sertliği (N), suda çözünebilir toplam kur",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7238644454",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "'MONROE' ŞEFTALİ ÇEŞİDİNİN MUHAFAZASINA KEKİK YAĞI EMDİRİLMİŞ MODİFİYE ATMOSFERDE PAKETLEME UYGULAMASININ ETKİSİ",
+   "text": "Bu çalışmada amaç, Isparta ilinde yetiştirilen ‘Monroe’ şeftali çeşidi meyvelerinin muhafazasına kekik yağı emdirilmiş modifiye atmosferde paketlemeuygulamasının meyvekalitesinde görülen değişimlerin belirlenmesidir. Materyal olarak, Eğirdir(Isparta) yöresinde yetiştirilen‘Monroe’ şeftali çeşidi meyvelerikullanılmıştır. ‘Monroe’şeftali çeşidi meyveleri0±0.5 °C ve %85-90 oransal nemde 60 gün süreyle depolanmıştır. Soğuktadepolanan Monroe’ şeftali çeşidi meyvelerinin her yinelemesindeki raf ömürlerinin belirlenmesi için,meyveler 20 ºC’de %70 (±5.0) oransal nemde 3 gün süreyle bekletilmişve analizler tekrarlanmıştır. Muhafaza ve raf ömrü sırasında torba içindeki CO2konsantrasyonları, ağırlık kayıpları, görünüş (1-5), fizyolojik ve fungal bozulmalar, meyve kabuk ve et rengi, meyve etisertliği, suda çözünebilir toplam kuru madde miktarı, titre edilebilir asitmiktarı, pH değeri ve tat (1-9) pu",
+   "outlet": "Mustafa Kemal University - AVESIS",
+   "date": "2025",
+   "url": "https://openalex.org/W7238572736",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Anet 55 Şeftali Çeşidinin Depolanmasında Uçucu Yağ Emdirilmiş Modifiye Atmosfer Paketlemenin Kalite Özelliklerine Etkileri",
+   "text": "Bu çalışma, şeftali meyvelerinin modifiye atmosfer paketleme (MAP) ile depolanmasında, uçucu yağ emdirilmiş torbaların kullanım olanağını saptamak amacıyla yapılmıştır. Bu amaçla 28 Eylül 2021 tarihinde hasat edilen ANET 55 şeftali çeşidine ait meyveler Çanakkale Onsekiz Mart Üniversitesi (ÇOMÜ) Ziraat Fakültesi Bahçe Bitkileri Bölümü mekanik soğutmalı araştırma odalarında 0±1°C sıcaklık ve %90±5 oransal nem koşullarında 60 gün süreyle depolanmış ve 15 gün arayla kalite özelliklerindeki değişim saptanmıştır Hasattan sonra 5 gruba ayrılan meyvelerde deneme kurulmuştur.1.grup meyvelere düşük yoğunlukta polietilen (LDPE) torbalar içerisinde MAP uygulaması yapılmıştır. 2.grup meyveler %0.5 dozunda kekik yağı (Thymus vulgaris L.), 3.grup meyveler %0.5 dozunda acı badem yağı (Prunus amygdalus var. amara) ve 4.grup meyveler ise kekik (%0.5) + acı badem yağı (%0.5) emdirilmiş MAP’larda depolanmı",
+   "outlet": "International Journal of Innovative Approaches in Science Research",
+   "date": "2022",
+   "url": "https://doi.org/10.29329/ijiasr.2022.454.5",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Geççi ve ihracata yönelik şeftali çeşitlerinde uçucu yağ emdirilmiş MAP uygulamalarının depolama kalitesine etkisi",
+   "text": "Bu yüksek lisans tez çalışmasında geççi ve ihracata yönelik 'ANET 55', 'ANET 33' ve 'ANET 30' şeftali çeşitlerinde farklı uçucu yağ emdirilmiş MAP uygulamalarının 60 günlük depolama sonunda meyvelerdeki kalite özelliklerindeki değişimler araştırılmıştır. Bu amaçla hasattan sonra meyveler Çanakkale Onsekiz Mart Üniversitesi (ÇOMÜ) Ziraat Fakültesi Bahçe Bitkileri Bölümüne ait soğuk hava deposunda 0±1 °C sıcaklık ve %90±5 oransal nem koşullarında 60 gün süreyle depolanmıştır. Hasattan sonra 5 gruba ayrılan meyvelerde; 1) meyveler düşük yoğunlukta polietilen (LDPE) torbalar içerisine konulmuştur. 2) meyveler %0,5 dozunda kekik yağı (Thymus vulgaris L.), 3) meyveler %0,5 dozunda acı badem yağı (Prunus amygdalus var. amara) ve 4) meyveler kekik (%0,5) + acı badem yağı (%0,5) emdirilmiş MAP torbalarda depolanmıştır. 5) meyveler kontrol olarak ayrılmıştır. Depolama boyunca kontrol uygulamasına ",
+   "outlet": "Çanakkale Onsekiz Mart University AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7201921120",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çevre dostu tarım uygulamalarının ekonomik ve çevresel sürdürülebilirliğe etkisi: Çanakkale ili şeftali, kayısı ve nektarın üretimi örneği",
+   "text": "Çevre dostu tarım uygulamaları, modern tarımın neden olduğu çevresel ve ekonomik sorunlara çözüm sunarak sürdürülebilir bir tarım sistemi oluşturulmasında öneme sahiptir. Bu uygulamalar, doğal kaynakların korunmasını, sera gazı emisyonlarının azaltılmasını ve ekonomik verimliliğin artırılmasını sağlayarak gelecekte tarımsal üretimin sürdürülebilirliğini güvence altına almayı hedeflemektedir. Bu çalışmanın amacı, Çanakkale ilinde şeftali, kayısı ve nektarin üretiminde çevre dostu tarım uygulamalarının ekonomik ve çevresel sürdürülebilirlik üzerindeki etkilerini değerlendirmek, bu uygulamaların maliyetler, sera gazı emisyonları ve üretim verimliliği açısından sağladığı avantajları ortaya koymaktır. Araştırma kapsamında, Çanakkale bölgesinde 86 bahçe sahibiyle yüz yüze yapılan anketler ve saha gözlemleriyle veri toplanmıştır. Elde edilen veriler, maliyet analizleri ve yaşam döngüsü değerlen",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2024",
+   "url": "https://openalex.org/W7241732302",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Bursa ilinde üretilen yaş meyvelerin uluslararası pazarlamasında üretici örgütlerinin rolü",
+   "text": "Bursa ili Türkiye'nin hem tarımsal üretim hem de sanayi üretimi açısından önemli illerinden biridir. Bursa ili genel tarımsal üretiminin yanı sıra meyve üretiminde de önemli bir potansiyele sahiptir. Günümüzde üreticiler üretim sürecinde ve hastalık, zararlı mücadelesi konusunda büyük başarı sağlayabilmektedir. Ancak ürettikleri ürünü pazarlama konusunda yeterli teknik bilgi ve birikime sahip değillerdir. Oysaki üreticinin kendi ürününü pazarlayabilmesi onu doğru teknikler kullanılarak üretebilmesi kadar önemlidir. Ancak özellikle pazarlama konusu günümüzde halen üreticiler tarafından profesyonelce yapılamamaktadır. Araştırma süresince Bursa'da üretilen yaş meyvelerin üretim miktarları değerlendirilmiş ve ortaya üretim çoğunluğuna sahip yedi önemli tür çıkmıştır. Bunlar sırasıyla armut, şeftali, elma, üzüm, kiraz, çilek ve incirdir. Bursa ilindeki toplam meyve üretiminin %80,1'lik kısmın",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2015",
+   "url": "https://openalex.org/W3146090047",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "İzmir ili Selçuk ilçesinin mekanizasyon planlamasına yönelik makina kapasitesi ve traktör gücünün belirlenmesi",
+   "text": "Tarım alanları daha fazla genişletilemediği için birim alandan elde edilecek ürün veriminde artış sağlamak gerekir. Bu amaçla tarım teknolojisi uygulamalarının yaygınlaştırılması ve optimum kullanım imkanları sağlanmalıdır. Bu araştırmada, İzmir ili Selçuk ilçesinde bulunan 1.95, 6.05, 27.55 ha ortalama arazi büyüklüğüne sahip tarım işletmeleri için en uygun makina kapasitesi ve traktör motor gücünün tespit edilmesi amaçlanmıştır. Ortalama üretim alanlarına göre belirlenen optimum makina iş genişlikleri, kulaklı pulluk, kültivatör, diskli tırmık, ara çapa makinası ve tarla pülverizatörü için 0,1-4 ha, 4,1-8 ha, 8,1-50 ha işletme gruplarında sırasıyla; 0.1 m, 0.067 m, 0.08 m, 0.095 m, 0.034 m; 0.47 m, 0.26 m, 0.32 m, 0.16 m, 0.27 m; 1.135 m, ara çapa makinası için 1.366 m olarak belirlenmiştir. Optimum traktör motor gücü pamuk, sebzeler ve şeftali için sırasıyla; 20,72 kW, 4,20 kW, 29,50 ",
+   "outlet": "Erciyes University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7239684412",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Sorun odaklı çocuk kitaplarında karakterlerin problem çözme becerisi ve stratejileri",
+   "text": "Çocuk edebiyatı eserleri çocuğun gelişim özellikleri ve duygu, düşünce dünyasını ele alarak hazırlanan eserlerdir. Nitelikli çocuk edebiyatı eserlerini okuyan çocuklar bu eserlerden yararlanarak yaratıcı yönlerini geliştirebilir, çözüm odaklı bir yaklaşımlar sergilemeyi öğrenebilir, edebi zevk ve anlayışını geliştirebilir, bibliyoterapi edinebilir. Bu araştırmada incelenen sorun odaklı on çocuk edebiyatı eseri olan Sınıfta Kalanlar Okul Açtı, Daralan, Babamın Gözleri Kedi Gözleri, Savaşı Bitiren Sinek, Korsan Kitap Çetesi, 35 Kilo Tembel Teneke, \"Kırmızı Fil'i Gördünüz mü?\", Yaşlı Fil ve Lir Kuşu, Düşlerin Peşindeki Çocuk, Bir Şeftali Bin Şeftali isimli kitaplar araştırma stratejisi, üstbiliş stratejisi, bilişsel strateji, duyuşsal strateji, dikkat stratejisi, tekrar stratejisi, destek strateji, anlamayı anlamlandırmayı arttıran stratejileri açısından doküman inceleme yöntemiyle incelenm",
+   "outlet": "Inonu University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7240624792",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "ELAZIĞ İLİNİN TARIMSAL ÜRETİM POTANSİYELİ VE SORUNLARI",
+   "text": "Elazığ İli, Doğu Anadolu Bölgesinin güneybatısında, YukarıFırat Bölümü olarak adlandırılan alan içerisinde yeralmaktadır. Toplam 286 bin ha tarım alanının %55.4’ü tarımsalüretimde kullanılmaktadır. Kullanılan 158 bin haalanın %66’sında sulu, geri kalanında kuru tarım yapılmaktadır. Toplam tarım alanının %12.1’i I. sınıf, %20.3’ü II.sınıf arazi vasfındadır. Tarım alanı içerisinde tarla bitkileriyetiştiriciliği %81.5, bahçe bitkileri %18.5 paya sahiptir. Buğday ve arpa, yoğun yetiştiricilik yapılan tarla bitkileridir. Tarla bitkileri ekim alanı bakımından buğday %41.4,arpa %39.1 paya sahiptir. Yılda yaklaşık 114 bin ton buğday,115 bin ton arpa üretimi yapılmaktadır. Şeker pancarı,mısır ve mürdümük, yetiştiriciliği yapılan diğer tarla bitkileridir. İlin en önemli tarımsal ürünlerinden biri de kayısıdır.29.3 bin ha’lık bahçe bitkileri ekim alanının %28.3’ündeyapılan yetiştiricilikte yıllık 3",
+   "outlet": "Ziraat Mühendisliği",
+   "date": "2016",
+   "url": "https://openalex.org/W2940418144",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tarımsal ürünlerin pazarlanmasında hal kayıt sisteminin çiftçiler tarafından kullanılma durumu: İzmir ili örneği",
+   "text": "Sahip olduğu ekolojik özellikler nedeniyle Türkiye’nin, hemen hemen tüm tarım bölgelerinde, açıkta meyve ve sebze üretimi yapılabilmektedir. Yaş meyve ve sebzelerin pazarlamasında en büyük rolü toptancı halleri ve bu hallerde görev alan komisyoncular üstlenmektedir. Toptancı hallerinde işlem gören sebze ve meyvenin, iç piyasaya sürülen sebze ve meyvenin yalnızca %30’unu oluşturduğu, %70’inin ise kayıt dışı olarak pazarlandığı yapılan çalışmalarda ortaya konmuştur. Kayıt dışılık ne kadar fazla olursa ekonomik kayıp ve haksız rekabette o kadar fazla ortaya çıkmaktadır. Türkiye’de sebze ve meyvede kayıt dışılığı önlemek amacıyla 2012 yılında yürürlüğe giren 5957 sayılı yeni hal kanunu kapsamında hal kayıt sistemi uygulanmaya başlanmıştır. Bu çalışmanın amacı üreticilerin hal kayıt sistemini kullanımını ortaya koyarak, kayıt dışı ticareti miktar ve değer olarak tespit etmektir. Araştırmada g",
+   "outlet": "Mediterranean Agricultural Sciences",
+   "date": "2019",
+   "url": "https://doi.org/10.29136/mediterranean.528813",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tarım-Gıda Tedarik Zincirinde Ağ Tasarımı ve Optimizasyonu: Bir Meyve Suyu İşletmesi Örneği",
+   "text": "Tarımsal gıdalara ulaşamamak günümüzde yaygınlaşmaya başlayan büyük bir sorun haline gelmiştir. Tarımsal gıda tedarik zincirleri, gıda güvenliği ve halk sağlığı ile ilgili sorunlar nedeniyle son yıllarda tüketiciler, firmalar, devlet kurumları ve araştırmacıların daha fazla ilgisini çekmektedir. İnsanların yaşamını sağlıklı bir şekilde devam ettirebilmesi için en önemli ihtiyacı olan tarımsal gıdaların tedarik süreci çerçevesinde son yıllarda tüm dünyanın ilgisini çeken sürdürülebilirlik konusuna da yer verilmelidir. Bir tarımsal gıda tedarik zincirinin sürdürülebilirliğini etkileyen en kritik faktörlerden biri ağ tasarımıdır. Bu yüzden, tarımsal tedarik zincirlerinin tasarımı ve işletilmesi daha sıkı düzenlemelere tabi olmalıdır. Bu çalışmada, gıda tedarik zincirlerinin tasarımı için öncelikle operasyonel araştırma yöntemlerinin bir literatür incelemesi verilmiş ardından şeftali suyu ür",
+   "outlet": "Journal of Transportation and Logistics",
+   "date": "2021",
+   "url": "https://doi.org/10.26650/jtl.2021.896101",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çanakkale İlinde Tarım Sektörünün Genel Yapısı",
+   "text": "Çanakkale ili Türkiye’nin önemli tarımsal üretim potansiyeline sahip illerinden biridir. Bu çalışmada Çanakkale İlinde tarım sektörünün genel yapısı ülke değerleriyle karşılaştırmalı olarak verilmeye çalışılmıştır. Çanakkale ili ülke nüfusunun %0.66’sını, yüzölçümünün ise %1.29’unu karşılamaktadır. İlin Türkiye tarımsal üretim değerindeki payı %1.97 olup, bu pay hayvansal üretimde %1.45, bitkisel üretimde ise %2.24 olarak gerçekleşmiştir. Çanakkale ili kişi başına bitkisel üretim değerinde ülke genelinde 4., hayvansal üretimde ise 17. sırada yer almaktadır. İlin bitkisel üretim değerinde zeytin, buğday, domates, şeftali ve biberin payı %46’dır. İl, Türkiye’nin önemli zeytin üretim merkezlerinden biri olup, ülke zeytin alanlarında %4.93, üretim miktarındaki ise %9.84 paya sahiptir. Çanakkale ilininülke şeftali üretimindeki payı ise %16’dır. İlde ekonomik büyüklük olarak ilk sıralarda yer ",
+   "outlet": "Adnan Menderes Üniversitesi Ziraat Fakültesi Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.25308/aduziraat.473857",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "The role of agricultural mechanism in peach (Prunus persica L.) production: The case of Çanakkale-Lapseki",
+   "text": "Bu çalışma Çanakkale ili Lapseki ilçesinde şeftali üretimi yapan işletmelerin tarımsal yapı ve mekanizasyon durumunu belirlemek amacıyla ele alınmıştır. Çalışma ilçenin şeftali üretiminin yoğun olarak yapıldığı Adatepe, Beybaş, Kangırlı, Subaşı, Suluca, Yeniceköy, Cumhuriyet, Gazi Süleyman Paşa ve Umurbey köy ve beldelerinde yürütülmüştür. Çalışmanın verileri için tarımsal işletmelere gidilmiş ve işletme sahipleri ile yüz-yüze görüşülerek toplanmıştır. Bu amaçla işletmelerin sosyo-ekonomik ve tarımsal yapısını, arazi ve alet-makina varlığı ile üretimdeki mekanizasyon kullanımını içeren bir anket kullanılmıştır. Çalışma sonucunda tarımsal uğraşı içinde olan bireylerin yaş grubunun genel olarak 30-50 yıl arasında değiştiği ve bunların farklı eğitim seviyelerine sahip oldukları tespit edilmiştir. Arazi parsel büyüklükleri genel olarak 10-19 dekar arasında değişen işletmelerin, %75'i mülk ve",
+   "outlet": "Çanakkale Onsekiz Mart University AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7132442312",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kırklareli, Edirne, Tekirdağ ve Çanakkale İllerinde Üreticilerin İyi Tarım Uygulamalarına Yaklaşımı",
+   "text": "Bu çalışma Kırklareli, Edirne, Tekirdağ ve Çanakkale illerinde iyi tarım uygulaması yapan ve yapmayan tarım işletmelerini kapsamaktadır. Edirne'de 16 elma ve armut, Tekirdağ'da 23 elma ve üzüm, Kırklareli’nde 4 elma ve üzüm, Çanakkale'de 31 şeftali ve 24 kiraz üreticisiyle anket çalışması yapılmıştır. Çalışmada aynı sayıda iyi tarım uygulaması yapmayan üretici ile anket çalışması yapılmıştır. Üreticilerin iyi tarım uygulama ve uygulamama nedenleri, iyi tarımın ekonomik getirisi ve pazar durumu konusundaki düşünceleri, iyi tarımın gerekliliğine yönelik düşünceleri irdelenmiştir. Hem Çanakkale ilindeki hem de Trakya illerindeki üreticilerin ifadelerine göre, iyi tarımın yaygınlaşması için destekleme miktarının artırılması yönündeki öneri ilk sırayı, eğitim yayım çalışmalarının artırılması yönündeki öneri ise ikinci sırayı almaktadır. Bu önerileri daha sonra çiftçi gelirinin yüksek olması v",
+   "outlet": "Tarım Ekonomisi Araştırmaları Dergisi",
+   "date": "2015",
+   "url": "https://openalex.org/W2205973451",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Determination of Mechanization Usage Status in Peach (Prunus persica L.) Producing Farms: Case Study in Çanakkale-Lapseki",
+   "text": "Şeftali sert çekirdekli meyve türlerinden olup, ülkemizdeki toplam üretim alanın %49’u ve ağaç sayısının %41’i Marmara Bölgesi’nde yer almaktadır. Bölgede en fazla üretim Bursa ve Çanakkale illerinde yapılmaktadır. Çanakkale ilinde özellikle Kazdağı’nın oluşturduğu mikro klima alanlarını kapsayan Bayramiç ve Lapseki ilçelerinde yaygın olarak ekonomik düzeyde üretimi yapılmaktadır. Ancak üretimin devam ettiği tarımsal işletmeler arasındaki kültürel işlem ve uygulama farklılıklarının ürün verimi üzerine olan etkileri tam olarak bilinmemektedir. Bu araştırmada, Çanakkale ilinde önemli üretim alanı ve miktarına sahip Lapseki ilçesinde şeftali üretimi yapan işletmelerin tarımsal yapısı, üretim durumu ve potansiyeli, kültürel uygulamalar ve mekanizasyon uygulama düzeyleri belirlenmiştir. Bunun için yoğun olarak şeftali üretimi yapan köylerden örnekleme yöntemi ile seçilen 61 işletmede yüz yüze",
+   "outlet": "Tarım Makinaları Bilimi Dergisi",
+   "date": "2022",
+   "url": "https://openalex.org/W4313452715",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Hasat ve hasat sonrası işlemlerde şeftalide oluşan zedelenmenin tahmini için bir model geliştirilmesi",
+   "text": "Meyvelerin zedelenmesine hasat, hasat sonrası işlemler, paketleme, taşıma ve dağıtımı içeren çok sayıda mekanik işlem ve çarpma etkili olmaktadır. Meyvelerde oluşan zedelenmeler üründe kalite kaybına neden olmaktadır. Bu kayıpları azaltmak için meyvelerde zedelenmeye etkili faktörlerin ve etki derecelerinin bilinmesi gerekmektedir. Ülkemizde yaygın olarak üretimi yapılan ve ticari önemi olan şeftali meyvesi hasat ve hasat sonrasında oluşabilecek farklı tip zedelenmelere hassas bir meyvedir. Bu çalışmada, şeftalinin mekanik olarak zedelenmesine etkili faktörlerin belirlenmesi ve hasat ve hasat sonu işlemlerde şeftalide oluşan zedelenmenin tahmini için model geliştirilmesi amaçlanmıştır. Bu amaçla bölgemiz açısından ticari önemi olan Dixired, Redhaven ve Glohaven şeftali çeşitleri ile denemeler yürütülmüştür. Şeftaliler, çeşitlerin fenolojilerine göre belirlenen hasat tarihleri dikkate alı",
+   "outlet": "Ondokuz Mayıs University - AVESIS",
+   "date": "2017",
+   "url": "https://openalex.org/W7241200157",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Parçalama Makinelerinin Tasarımında Kullanılmak Üzere Farklı Budama Artıklarının Bazı Kesme Özelliklerinin Belirlenmesi",
+   "text": "Bağ ve bahçelerde budama, bakım ve hasat işlemleri sonucu büyük miktarlarda ortaya çıkan budama artıkları üreticiler için sorun haline gelmektedir. Bu sorunu gidermek amacıyla budama artıklarının parçalanarak toprağa karıştırılması, böylece erozyonun engellenmesi, toprak organik madde içeriğinin arttırılması, buna bağlı olarak tarımsal verimin arttırılarak daha çevreci ve sürdürülebilir çözüm yöntemleri giderek önem kazanmaktadır. Parçalama işlemi, bu amaç için geliştirilmiş dal parçalama/öğütme makinalarıyla gerçekleştirilmektedir. Dolayısıyla söz konusu makinaların daha etkin ve verimli bir şekilde parçalama işlemini yapabilmesi için parçalanacak artıkların kesme özelliklerinin bilinmesi önemlidir. Bu amaçla yapılan çalışma kapsamında, budama artıklarının parçalanması için kullanılacak bir makinanın tasarımında dikkate alınması gereken kesme kuvveti ve enerji değerleri 7 farklı bitki t",
+   "outlet": "Tekirdağ Ziraat Fakültesi Dergisi",
+   "date": "2022",
+   "url": "https://doi.org/10.33462/jotaf.1012001",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Acondicionamiento térmico: optimización de la tecnología de conservación de melocotón",
+   "text": "La fruta de hueso es un producto altamente perecedero y tiene un potencial de vida de mercado limitado. La conservación frigorífica (entre ‐1 y +2 ⁰C) es la principal tecnología utilizada para retrasar la maduración postcosecha del fruto, ralentizar su deterioro y mantener la calidad y el valor nutricional, ya que implica una reducción de su tasa metabólica y respiratoria. Sin embargo, la aparición de los desórdenes fisiológicos conocidos genéricamente con el nombre de “daños por frío” se debe principalmente al uso de un rango de temperatura que varía entre 2,2 y 7,8 ⁰C durante la conservación frigorífica. El control de la temperatura del producto y la reducción del tiempo en el que el producto permanece a temperaturas distintas a las óptimas, son los métodos más importantes para reducir las pérdidas de calidad. Además se ha probado que el acondicionamiento térmico en fruta de hueso es u",
+   "outlet": "Library Open Repository (Universidad Complutense Madrid)",
+   "date": "2016",
+   "url": "https://openalex.org/W2677921211",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Incidencia y análisis de la problemática de organismos productores de aflatoxinas y presencia de compuestos con capacidad bioactiva en melocotón cultivado y transformado de Lleida",
+   "text": "Aquest treball busca estudiar el préssec produit a la zona de Lleida. A la present tesis doctoral s’ha caracteritzat el préssec cultivat i transformat a la zona de Lleida en lo relatiu al seu contingut en compostos volàtils i fenòlics, a mes de la presencia de micotoxines i els punts de partida per a la definició d’estrategies per a la seva mitigació. Per això, s’ha treballat a la caracterització dels compostos volàtils de 17 varietats de préssec, pavia, nectarina i paraguià (préssec pla). S’han detectat 22 compostos volàtils als mateixos, essent les pavies les mes riques en compostos de la familia de les lactones, essent el valor mes alt d’aquests compostos el trobat en Baby Gold GC58 per a la gamma-Decalactona de 0,152 ± 0,018 ppm. En 12 de les varietats seleccionades, s’ha estudiat la concentració de compostos fenòlics pressent a les fraccions de llavor, ós, polpa i pell, i entre dive",
+   "outlet": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+   "date": "2017",
+   "url": "https://openalex.org/W2807817714",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Evaluación de la eficacia de la combinación de permanganato potásico y radiación UV-C en la conservación de frutos climatéricos y su impacto en la calidad sensorial y la reducción de pérdidas postcosecha",
+   "text": "El etileno es una hormona vegetal producida de forma mayoritaria por los frutos climatéricos, lo que favorece su maduración. Sin embargo, aunque en momentos puntuales del desarrollo de los vegetales puede llegar a tener un efecto positivo, como puede ser el de favorecer el crecimiento de los frutos antes de la recolección, durante la postcosecha y especialmente durante el almacenamiento, esta hormona se acumula y provoca la aceleración de los procesos de degradación relacionados con la maduración. La mayoría de estos procesos son perjudiciales para toda la línea de comercialización de frutas, como es la pérdida de peso, de calibre, de firmeza, de compuestos bioactivos y de calidad organoléptica. Durante las últimas dos décadas se han diseñado diversos sistemas de eliminación o inactivación de etileno para solventar este problema. Entre ellos destaca el empleo de permanganato de potasio (",
+   "outlet": "RIUCAM",
+   "date": "2023",
+   "url": "https://openalex.org/W7132380302",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Cálculo de factores de procesado de residuos de plaguicidas en la elaboración de alimentos transformados de frutas y hortalizas : biodisponibilidad in vitro e ingestión estimada",
+   "text": "El ataque de las plagas y enfermedades a los cultivos agrícolas, responsables de pérdidas superiores a un tercio de su producción, hace que el uso de los plaguicidas en el momento actual siga siendo una necesidad. Por ello, es necesario minimizar todo lo posible el impacto negativo que su uso tiene sobre la población y la seguridad alimentaria, estableciendo indicadores de su comportamiento en los alimentos y límites máximos de residuos (LMR). En este sentido, en la presente Memoria se estudian y calculan los factores de procesado, la biodisponibilidad in vitro y la ingestión diaria estimada (IDE) de los residuos de una amplia gama de insecticidas y fungicidas en frutas (albaricoque, melocotón, naranja y uva de vinificación) y hortalizas (calabacín, lechuga y tomate) comercializadas en fresco y manufacturadas industrialmente. La metodología analítica multirresidual, extracción QuEChERS y",
+   "outlet": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+   "date": "2016",
+   "url": "https://openalex.org/W2566750357",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "RNAi-Mediated Gene Silencing in Halyomorpha halys and Its Non-Target Effects on Trissolcus japonicus.",
+   "text": "[ES] La chinche marrón marmolada (Halyomorpha halys) es una plaga invasora que causa pérdidas significativas en cultivos frutales y en hileras en todo el mundo, incluyendo manzana, melocotón, nectarina, tomate, pimiento, maíz dulce y soja. La interferencia de ARN (ARNi) ha surgido como una estrategia de manejo de plagas ambientalmente sostenible y específica. Este estudio evaluó la eficacia del ARNi dirigida a genes clave (Rps3a, Shi, SrP54K y Rpn6) en H. halys y evaluó los posibles efectos no objetivo en su parasitoide de huevos, Trissolcus japonicus. Adultos de H. halys fueron expuestos a ARNdc mediante inyección y administración mediada por hojas, luego se monitorearon la supervivencia y la fecundidad en condiciones de laboratorio y semicampo. La exposición de T. japonicus a ARNdc a través de la alimentación también se evaluó para la mortalidad y la actividad parasítica. Los tratamien",
+   "outlet": "RiuNet (Universitat Politècnica de València)",
+   "date": "2024",
+   "url": "https://openalex.org/W7135322160",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Desarrollo de métodos rápidos para la detección de alicyclobacillus spp. en materia prima destinada a la elaboración de bebidas y zumos de frutas",
+   "text": "Alicyclobacillus acidoterrestris es una bacteria termoacidófila, formadora de esporas que crece a una temperatura entre 26 y 60 ºC (con un rango óptimo de temperatura 42-53 ºC) y en un rango de pH de 2,0 a 6,0 con valores óptimos entre 3,5 y 5,0. Es una bacteria termorresistente que puede crecer en alimentos ácidos, incluyendo zumos y bebidas de frutas, y supone un gran problema para la industria de este sector, ya que el deterioro del zumo por este microorganismo no es perceptible en el producto final al crecer sin formación de gas, pero origina sabores desagradables que alteran el producto, como un “sabor a medicina”. Su detección, plantea dificultades en los departamentos de calidad ya que son necesarios varios días para la obtención de resultados por los métodos microbiológicos clásicos tradicionales. Por ello, es de gran importancia el desarrollo de métodos rápidos que permitan el c",
+   "outlet": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+   "date": "2016",
+   "url": "https://openalex.org/W2481426986",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Residuos de plaguicidas en productos vegetales de la Región de Murcia: evaluación de riesgo",
+   "text": "Las pérdidas que ocasionan las plagas y enfermedades de los cultivos agrícolas alcanzan al 30% de su producción. En consecuencia, actualmente, sigue siendo necesario la utilización de plaguicidas con objeto de controlar dichas plagas e incrementar la producción de alimentos de origen agrícola. Por ello, es necesario incrementar el control sobre la presencia de residuos de plaguicidas en los productos agrícolas para garantizar la seguridad alimentaria y reducir los riesgos que su posible ingestión puede causar a los consumidores. En esta Memoria, se presentan los resultados del control de residuos de plaguicidas realizado sobre frutas y verduras de consumo en fresco comercializadas en la Región de Murcia durante los años 2016 a 2018, con el fin de establecer los niveles residuales y comprobar el cumplimiento de la normativa establecida en la UE. También se estudia la ingesta estimada (IDE",
+   "outlet": "Hispana",
+   "date": "2021",
+   "url": "https://openalex.org/W3177459207",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Análisis de Ciclo de Vida de la Producción de Fruta de Hueso: Comparación entre Agricultura Convencional y Tecnologías de Agricultura Digital",
+   "text": "In the context of Spain's agro-food sector, which is of great economic importance and one of Europes leading producers of fresh fruit, stone fruit cultivation faces significant challenges that affect its sustainability and competitiveness. The recent decline in production, coupled with a multifactorial crisisincluding rising input costs, the impacts of climate change, and shifts in consumer preferenceshighlights the need to rethink current production systems. Within this framework, the primary objective of this thesis is to quantify and optimize the life cycle impact of the stone fruit production system in southeastern Spain using Life Cycle Assessment (LCA) and advanced technologies. Its specific objectives include: i) analyzing the carbon footprint and economic impact of the value chain using conventional process-based LCA and EEIOA; ii) assessing the social impact of packaged and read",
+   "outlet": "",
+   "date": "2025",
+   "url": "https://doi.org/10.20868/upm.thesis.87694",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Current situation, trends and challenges for efficient and sustainable peach production",
+   "text": "",
+   "outlet": "Scientia Horticulturae",
+   "date": "2022",
+   "url": "https://doi.org/10.1016/j.scienta.2022.110899",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Genetic Transformation in Peach (Prunus persica L.): Challenges and Ways Forward",
+   "text": "Almost 30 years have passed since the first publication reporting regeneration of transformed peach plants. Nevertheless, the general applicability of genetic transformation of this species has not yet been established. Many strategies have been tested in order to obtain an efficient peach transformation system. Despite the amount of time and the efforts invested, the lack of success has significantly limited the utility of peach as a model genetic system for trees, despite its relatively short generation time; small, high-quality genome; and well-studied genetic resources. Additionally, the absence of efficient genetic transformation protocols precludes the application of many biotechnological tools in peach breeding programs. In this review, we provide an overview of research on regeneration and genetic transformation in this species and summarize novel strategies and procedures aimed ",
+   "outlet": "Plants",
+   "date": "2020",
+   "url": "https://doi.org/10.3390/plants9080971",
+   "countries": [
+    "CL",
+    "ES",
+    "IT",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Peach–Potato Aphid Myzus persicae: Current Management Strategies, Challenges, and Proposed Solutions",
+   "text": "The peach–potato aphid, Myzus persicae (Sulzer), is one of the most important pests of economic crops. It damages the plant directly by consuming nutrients and water and indirectly by transmitting plant viruses. This pest has the unenviable title of having resistance to more insecticides than any other herbivorous insect pest. Due to the development of its resistance to chemical pesticides, it is necessary to find other control options. Consequently, increased efforts worldwide have been undertaken to develop new management approaches for M. persicae. In this review, we highlight the problems associated with the peach–potato aphid, its economic importance, and current management approaches. This review also describes the challenges with current management approaches and their potential solutions, with special focus given to the evolution of insecticidal resistance and sustainable pest ma",
+   "outlet": "Sustainability",
+   "date": "2023",
+   "url": "https://doi.org/10.3390/su151411150",
+   "countries": [
+    "CN",
+    "EG",
+    "GB",
+    "MY",
+    "PK",
+    "SA",
+    "SK",
+    "TR",
+    "ZA"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Peach",
+   "text": "",
+   "outlet": "Elsevier eBooks",
+   "date": "2025",
+   "url": "https://doi.org/10.1016/b978-0-443-29137-1.00003-7",
+   "countries": [
+    "CY",
+    "ES",
+    "IT",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Global distribution and management of peach diseases",
+   "text": "Peach is a popular and important tree fruit widely produced in the world, and the production of high-quality peach fruit does require management of pests and diseases. In this review, major peach diseases from China, Spain, and USA are described in detail for the benefit of producers, consultants, researchers, and other interested parties. Minor diseases of concern in these countries are also described. Current progress on pathogen resistance to major chemical classes of fungicides as well as current resistance management practices are discussed. Specific cultural practices applied in China, Spain, and USA are also described to provide an overview of peach disease management. A ‘Future Outlook’ section is included at the end of this review to highlight the challenges and opportunities for disease management in the future.",
+   "outlet": "Phytopathology Research",
+   "date": "2022",
+   "url": "https://doi.org/10.1186/s42483-022-00134-0",
+   "countries": [
+    "CN",
+    "ES",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Problem solving capabilities of peach-fronted conures (Eupsittula aurea) studied with the string-pulling test",
+   "text": "The problem-solving capabilities of four small parrots (peach-fronted conures, Eupsittula aurea) were investigated using string-pulling tests. In seven different tasks, one string was baited following a randomized order. The parrots could retrieve the food reward after a wrong choice as the choice was not forced. Additionally, we applied a non-intuitive pulley task with the strings arranged in front of, instead of below the birds. All four parrots performed very well in the multiple, slanted, and broken string tasks, but all failed in the crossed-string task. Only two parrots solved the single pulley task. All four parrots performed successfully in the multiple pulley task but all failed in the broken pulley condition. Our results suggest that peach-fronted conures solve string-pulling tasks without relying on simple proximity based rules, but that they have evolved cognitive abilities e",
+   "outlet": "Behaviour",
+   "date": "2019",
+   "url": "https://doi.org/10.1163/1568539x-00003539",
+   "countries": [
+    "DE",
+    "DK",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Peach Brown Rot: Still in Search of an Ideal Management Option",
+   "text": "The peach is one of the most important global tree crops within the economically important Rosaceae family. The crop is threatened by numerous pests and diseases, especially fungal pathogens, in the field, in transit, and in the store. More than 50% of the global post-harvest loss has been ascribed to brown rot disease, especially in peach late-ripening varieties. In recent years, the disease has been so manifest in the orchards that some stone fruits were abandoned before harvest. In Spain, particularly, the disease has been associated with well over 60% of fruit loss after harvest. The most common management options available for the control of this disease involve agronomical, chemical, biological, and physical approaches. However, the effects of biochemical fungicides (biological and conventional fungicides), on the environment, human health, and strain fungicide resistance, tend to ",
+   "outlet": "Agriculture",
+   "date": "2018",
+   "url": "https://doi.org/10.3390/agriculture8080125",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Examining Crop Yield Losses in Iğdır Plain Irrigation Systems in Türkiye Amidst Water Constraints",
+   "text": "Water stands as a crucial component of agricultural production. This study aims to propose water efficiency measures in agriculture as an essential element for climate change adaptation. In this study, yield losses in staple crops in agricultural regions are analyzed by using the most suitable methodologies, particularly in agriculture-reliant developing nations. Furthermore, this study seeks to determine the financial consequences of such losses. The methodology applied for this purpose was implemented in Türkiye’s Iğdır Plain, selected as the study site. As the first step, the yields of the first three most cultivated products in each product group were assessed under normal climatic conditions in terms of their crop water requirements and irrigation water requirements. Subsequently, the irrigation water supply was reduced by 10%, and the resulting yield losses were calculated per hect",
+   "outlet": "Sustainability",
+   "date": "2024",
+   "url": "https://doi.org/10.3390/su16145859",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Prediction of bruise in peach with impact energy",
+   "text": "The aim of this study is to find out the factors affecting mechanical bruising of peach and to develop a model for the prediction of the bruise that occurs in peach in harvest and post‐harvest processes. For this purpose, experiments were carried out with Redhaven, Glohaven, and Dixired peach varieties. The peaches were harvested in three different periods. Researches on experiment materials were carried out after storing in two different environments, room temperature and cold storage conditions. In the study, pendulum impact test setup was used to create different degrees of bruise on peaches. Regression models were created with “Multiple Linear Regression” analysis to prediction the amount of bruise volume by using impact energy, maximum contact force, radius of curvature, and Magness–Taylor force factors obtained based on the measurement and calculation results. As a result, it was f",
+   "outlet": "Journal of Food Process Engineering",
+   "date": "2022",
+   "url": "https://doi.org/10.1111/jfpe.13969",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Genetic analysis of the slow-melting flesh character in peach",
+   "text": "",
+   "outlet": "Tree Genetics & Genomes",
+   "date": "2017",
+   "url": "https://doi.org/10.1007/s11295-017-1160-x",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Removal residues of pesticides in apricot, peach and orange processed and dietary exposure assessment",
+   "text": "",
+   "outlet": "Food Chemistry",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.foodchem.2020.126936",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Genomic-Based Breeding for Climate-Smart Peach Varieties",
+   "text": "",
+   "outlet": "Springer eBooks",
+   "date": "2020",
+   "url": "https://doi.org/10.1007/978-3-319-97946-5_8",
+   "countries": [
+    "AR",
+    "ES",
+    "MX"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Evaluation of Parent Performances in the Peach Breeding",
+   "text": "During the 20th century, peach breeding programs were conducted out in the USA intensively and as the result of this, developed US cultivars were widespread around the world. Generally, since common cultivars were extensively used as parents for breeding of new cultivars, peach genetic base narrowed. To meet the demand in terms of producers and consumers, should be increased variability with the addition new traits in the genetic pool. Therefore, to use the local varieties in breeding programs is very important to its superior characteristics. A peach breeding program in Atatürk Central Horticultural Research Institute has been started to develop middle and late-ripening varieties of peach. One foreign commercial cultivar (Glohaven) and four local types (Alyanak Hulu, Bayramiç Tüysüzü, Sapanca and Takunyacı-I ) of peach were used as parents in the present study comprised a part of this b",
+   "outlet": "Bahçe",
+   "date": "2016",
+   "url": "https://openalex.org/W7127758038",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Life Cycle Assessment of apple and peach production, distribution and consumption in Mediterranean fruit sector",
+   "text": "",
+   "outlet": "Journal of Cleaner Production",
+   "date": "2017",
+   "url": "https://doi.org/10.1016/j.jclepro.2017.02.102",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development of Peach Flower Buds under Low Winter Chilling Conditions",
+   "text": "Here, we reviewed both endogenous and exogenous factors involved in the processes of flower bud formation and flower development in peach, analyzing how they can be affected by climatic change in temperate zones, explored the expansion of peach to tropical or subtropical zones. The process of flower bud formation in peach differs between low winter chilling and temperate conditions. Although the main steps of flower development are maintained, the timing in which each one occurs is different, and some processes can be altered under low winter chilling conditions, with a great impact on fruit production and crop management. Further studies on flower bud induction and differentiation under warmer conditions are fundamental for addressing the alterations in flower bud development that negatively impact on next season’s harvest. In the future, horticulturalists and scientists will face sever",
+   "outlet": "Agronomy",
+   "date": "2020",
+   "url": "https://doi.org/10.3390/agronomy10030428",
+   "countries": [
+    "BR",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Determining impact bruising thresholds of peaches using electronic fruit",
+   "text": "",
+   "outlet": "Scientia Horticulturae",
+   "date": "2019",
+   "url": "https://doi.org/10.1016/j.scienta.2019.109046",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Thin Layer Peach Drying in Solar Tunnel Drier",
+   "text": "",
+   "outlet": "Erwerbs-Obstbau",
+   "date": "2020",
+   "url": "https://doi.org/10.1007/s10341-020-00536-4",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "media",
+    "government"
+   ],
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S5",
+    "S7",
+    "S14",
+    "S19",
+    "S28",
+    "S29"
+   ],
+   "tr": {
+    "title": "Türkiye'de şeftali satış fiyatlarının üretim maliyetinin altında kalması ve aracı marjları",
+    "statement": "Türkiye'nin Mersin, Bursa ve Denizli (Çivril) gibi önemli üretim merkezlerinde şeftali üreticileri, yüksek girdi ve işçilik maliyetlerine karşılık dalında satış fiyatlarının dip yapması nedeniyle zarar etmektedir. Üreticiler kilo başına 13 TL masraf yaparken ürünü 10 TL'ye dahi satamadıklarını, Çivril'de fiyatların 30 TL'den 15 TL'ye düştüğünü ve dalda 15 TL olan meyvenin pazarda 60 TL'ye satılarak üretici ile tüketici arasında aşırı fiyat farkı oluştuğunu belirtmektedir.",
+    "existing": "Yerel yönetimler veya üretici birlikleri aracılığıyla tepki açıklamaları ve doğrudan alım çağrıları yapılmaktadır.",
+    "shortcoming": "Piyasadaki fiyat baskısını ve aracı zincirindeki yüksek kâr marjlarını engellemede yetersiz kalmaktadır.",
+    "doubt": "",
+    "impact": "Üretim maliyeti kg başına 13 TL iken satış fiyatı 10 TL'nin altına düşmüştür. Çivril'de fiyatlar 30 TL'den 15 TL'ye gerilemiş, dalda 15 TL olan ürün pazarda 60 TL'ye satılmaktadır."
+   },
+   "en": {
+    "title": "Peach selling prices falling below production costs and wide market margins in Turkey",
+    "statement": "In major production hubs in Turkey such as Mersin, Bursa, and Denizli (Çivril), peach growers face financial losses as farmgate prices collapse despite rising input costs. Farmers report spending 13 TL per kg to produce peaches while being unable to sell them for 10 TL/kg, prices in Çivril dropping from 30 TL to 15 TL, and fruit sold at 15 TL on the tree reaching 60 TL in retail markets, creating an extreme margin disparity.",
+    "existing": "Local authorities and grower associations issue protest statements and calls for direct purchasing.",
+    "shortcoming": "These measures fail to curb market price suppression and high trader margins.",
+    "doubt": "",
+    "impact": "Production cost is 13 TL/kg against sales below 10 TL/kg; prices dropped from 30 TL to 15 TL in Çivril; 15 TL farmgate vs 60 TL retail price."
+   },
+   "strength": "medium",
+   "id": "c23-P1"
+  },
+  {
+   "category": "input_cost",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "media",
+    "industry"
+   ],
+   "sources": [
+    "S31",
+    "S38",
+    "S39",
+    "S42",
+    "S43"
+   ],
+   "tr": {
+    "title": "İspanya sert çekirdekli meyve sektöründe girdi maliyet artışları ve zararına satışlar",
+    "statement": "İspanya'da (özellikle Aragón ve Katalonya bölgelerinde) şeftali ve nektarin üreticileri, üretim maliyetlerinde %20'ye varan artışlar yaşamaktadır. Düşük piyasa alım fiyatları nedeniyle üreticiler ürünlerini maliyetlerinin altında satmak zorunda kalarak ciddi finansal kayıplarla karşı karşıya kalmaktadır.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Üretim maliyetlerinde %20'ye varan artış ve maliyet altı satış fiyatları."
+   },
+   "en": {
+    "title": "Surging input costs and below-cost sales in the Spanish stone fruit sector",
+    "statement": "Peach and nectarine growers in Spain (particularly in Aragón and Catalonia) face cost increases of up to 20%. Due to low market purchase prices, farmers are forced to sell below their cost of production, leading to severe financial losses.",
+    "existing": "",
+    "shortcoming": "",
+    "doubt": "",
+    "impact": "Input cost increases of up to 20% alongside below-cost farmgate prices."
+   },
+   "strength": "medium",
+   "id": "c23-P2"
+  },
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "federation",
+    "media"
+   ],
+   "sources": [
+    "S30",
+    "S33",
+    "S34",
+    "S36"
+   ],
+   "tr": {
+    "title": "İspanya Calanda bölgesinde şiddetli dolu yağışlarının yol açtığı ürün kayıpları",
+    "statement": "İspanya'nın Calanda (D.O.P. Melocotón de Calanda) bölgesinde meydana gelen şiddetli dolu fırtınaları, şeftali bahçelerinde ağır tahribata yol açmaktadır. Dolu felaketi nedeniyle kooperatiflerdeki şeftali rekoltesinin %40 ile %60'ı kaybedilmiş, bazı bahçelerde zarar %100'e ulaşmış ve toplamda 5 milyon avroya varan kayıp meydana gelmiştir.",
+    "existing": "Geçci çeşitlerde torbalama (embolsado) yöntemi kullanılmaktadır.",
+    "shortcoming": "Torbalama ve mevcut önlemler şiddetli dolu fırtınalarının yarattığı mekanik zararı tamamen önleyememektedir.",
+    "doubt": "",
+    "impact": "Calanda kooperatiflerinde %40-%60 rekolte kaybı, bazı bahçelerde %100 ürün kaybı ve 5 milyon avroya ulaşan ekonomik zarar."
+   },
+   "en": {
+    "title": "Severe hail damage causing massive crop losses in Calanda, Spain",
+    "statement": "Severe hail storms in the Calanda region of Spain (D.O.P. Melocotón de Calanda) cause devastating damage to peach orchards. Cooperatives report harvest losses between 40% and 60%, with some individual fields suffering 100% crop destruction, accumulating up to 5 million euros in financial losses.",
+    "existing": "Bagging (embolsado) of late-season peach varieties is practiced.",
+    "shortcoming": "Bagging cannot fully protect trees and fruit against extreme hail events.",
+    "doubt": "",
+    "impact": "40% to 60% crop losses in Calanda cooperatives, 100% loss in specific fields, and up to 5 million euros in direct losses."
+   },
+   "strength": "medium",
+   "id": "c23-P3"
+  },
+  {
+   "category": "postharvest_storage",
+   "machine": false,
+   "region": [
+    "ES",
+    "TR",
+    "global"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S64",
+    "S66",
+    "S80",
+    "S82"
+   ],
+   "tr": {
+    "title": "Hasat sonrası mekanik zedelenme, soğuk zararı ve kahverengi çürüklük (Monilinia) kayıpları",
+    "statement": "Şeftali meyvesi hassas yapısı nedeniyle hasat ve taşıma sırasında darbelere bağlı mekanik zedelenmelere son derece açıktır. Soğuk depolamada 2,2 °C ile 7,8 °C arasındaki sıcaklıklarda kalması 'soğuk zararı' (chilling injury) fizyolojik bozukluğuna yol açmaktadır. Ayrıca kahverengi çürüklük (Monilinia spp.) hastalığı, küresel çapta hasat sonrası meyve kayıplarının %50'den fazlasından, İspanya'da ise %60'tan fazlasından sorumludur.",
+    "existing": "Soğuk hava depolarında sıcaklık kontrolü, termal şartlandırma ve konvansiyonel fungisit uygulamaları yapılmaktadır.",
+    "shortcoming": "Fungisit kullanımı çevresel riskler, insan sağlığı kaygıları ve patojenlerde direnç gelişimi sorunlarına yol açmaktadır.",
+    "doubt": "",
+    "impact": "Küresel çapta %50'nin, İspanya'da %60'ın üzerinde hasat sonrası meyve kaybı."
+   },
+   "en": {
+    "title": "Post-harvest mechanical bruising, chilling injury, and brown rot (Monilinia) losses",
+    "statement": "Peaches are highly susceptible to mechanical impact bruising during harvest and post-harvest handling. In cold storage, exposure to temperatures between 2.2 °C and 7.8 °C causes 'chilling injury' physiological disorders. Furthermore, brown rot disease (Monilinia spp.) accounts for over 50% of global post-harvest losses and over 60% of post-harvest fruit losses in Spain.",
+    "existing": "Cold storage temperature control, thermal conditioning, and synthetic fungicide sprays are utilized.",
+    "shortcoming": "Chemical fungicides pose environmental and human health risks and lead to pathogen resistance.",
+    "doubt": "",
+    "impact": "More than 50% post-harvest losses globally and over 60% loss in Spain due to brown rot."
+   },
+   "strength": "medium",
+   "id": "c23-P4"
+  },
+  {
+   "category": "pest_disease",
+   "machine": false,
+   "region": [
+    "TR",
+    "global"
+   ],
+   "voices": [
+    "farmer",
+    "researcher"
+   ],
+   "sources": [
+    "S47",
+    "S76"
+   ],
+   "tr": {
+    "title": "İklim değişikliği kaynaklı fenolojik düzensizlikler ve zararlılarda pestisit direnci",
+    "statement": "Çanakkale'deki şeftali üreticilerinin %84,7'si iklim değişikliğinin üretimi olumsuz etkilediğini, erken çiçeklenme ve fenolojik düzensizlikler ile tarımsal zararlı ve hastalık baskısında artış yaşandığını belirtmektedir. Bunun yanında ana zararlılardan şeftali yaprak biti (Myzus persicae), dünyadaki diğer tüm otçul böcek zararlılarından daha fazla kimyasal insektisite karşı direnç geliştirmiş durumdadır.",
+    "existing": "Kimyasal pestisit püskürtmeleri ve entegre zararlı yönetimi stratejileri uygulanmaktadır.",
+    "shortcoming": "Yoğun insektisit kullanımı zararlılarda direnç gelişimini hızlandırmakta ve etkisiz kalmaktadır.",
+    "doubt": "",
+    "impact": "Çanakkale'deki üreticilerin %84,7'si iklim değişikliğinin olumsuz etkilerini ve zararlı baskısındaki artışı rapor etmektedir."
+   },
+   "en": {
+    "title": "Climate-driven phenological irregularities and extreme pesticide resistance in peach aphids",
+    "statement": "In Çanakkale, Turkey, 84.7% of peach growers report negative impacts from climate change, specifically citing increased pest and disease pressure, early flowering, and phenological irregularities. Concurrently, the peach-potato aphid (Myzus persicae) has developed resistance to more insecticides than any other herbivorous insect pest globally.",
+    "existing": "Chemical pesticide applications and integrated pest management (IPM) strategies.",
+    "shortcoming": "Widespread insecticide application accelerates insect resistance, rendering conventional sprays ineffective.",
+    "doubt": "",
+    "impact": "84.7% of surveyed growers in Çanakkale report severe climate change and pest impacts."
+   },
+   "strength": "medium",
+   "id": "c23-P5"
+  },
+  {
+   "category": "regulation",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher",
+    "farmer"
+   ],
+   "sources": [
+    "S54",
+    "S58"
+   ],
+   "tr": {
+    "title": "Pazarlama teknik bilgi eksikliği ve toptancı hallerindeki yüksek kayıt dışı ticaret",
+    "statement": "Bursa gibi önemli meyve üretim merkezlerinde üreticiler yetiştiricilik ve zararlı mücadelesinde başarılı olsalar da profesyonel pazarlama teknik bilgi ve birikimine sahip değildir. Türkiye genelinde yaş meyve ve sebze ticaretinin %70'inin toptancı halleri dışında kayıt dışı olarak gerçekleşmesi, üreticiler üzerinde haksız rekabet ve ekonomik kayıplar yaratmaktadır.",
+    "existing": "Kayıt dışılığı önlemek amacıyla 5957 sayılı Hal Kanunu kapsamında Hal Kayıt Sistemi (HKS) uygulanmaktadır.",
+    "shortcoming": "Sistemin üreticiler tarafından kullanımının yetersiz kalması ve denetim eksiklikleri nedeniyle %70 oranındaki kayıt dışılık devam etmektedir.",
+    "doubt": "",
+    "impact": "İç piyasaya sunulan yaş meyve ve sebzenin %70'inin kayıt dışı pazarlanması."
+   },
+   "en": {
+    "title": "Marketing skills gap among growers and high rate of informal trade in Turkish wholesale markets",
+    "statement": "While fruit growers in major hubs like Bursa excel at cultivation and pest control, they lack technical skills and expertise in professional marketing. Across Turkey, 70% of fresh produce is traded informally outside of wholesale markets, creating unfair competition and economic losses for compliant producers.",
+    "existing": "The Wholesale Market Registration System (HKS) under Law No. 5957 was implemented to curb unregistered trade.",
+    "shortcoming": "Low adoption rate among farmers and enforcement gaps allow 70% of trade to remain unregistered.",
+    "doubt": "",
+    "impact": "70% of fresh fruit and vegetable trade in the domestic market remains unrecorded."
+   },
+   "strength": "medium",
+   "id": "c23-P6"
+  },
+  {
+   "category": "other",
+   "machine": false,
+   "region": [
+    "global"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S75"
+   ],
+   "tr": {
+    "title": "Şeftalide doku kültürü ve verimli genetik transformasyon protokollerinin eksikliği",
+    "statement": "Yaklaşık 30 yılı aşkın araştırmalara rağmen şeftali (Prunus persica L.) türünde genel geçer ve verimli bir genetik transformasyon protokolü oluşturulamamıştır. Bu durum, şeftalinin ağaçsı bitkiler için genetik model organizma olarak kullanılmasını engellemekte ve biyoteknolojik ıslah araçlarının uygulanmasını kısıtlayarak genetik havuzun dar kalmasına yol açmaktadır.",
+    "existing": "Farklı rejenerasyon ve gen aktarım stratejileri test edilmektedir.",
+    "shortcoming": "Henüz güvenilir, genel kabul görmüş ve yüksek verimli bir transformasyon protokolü geliştirilememiştir.",
+    "doubt": "",
+    "impact": "30 yıldır devam eden araştırmalara rağmen biyoteknolojik ıslah yöntemlerinin sahada uygulanamaması."
+   },
+   "en": {
+    "title": "Lack of efficient tissue culture and genetic transformation protocols in peach breeding",
+    "statement": "Despite over 30 years of research, a universally applicable and efficient genetic transformation system for peach (Prunus persica L.) has not been established. This technical bottleneck limits the use of modern biotechnological tools in breeding programs and keeps the genetic base of commercial cultivars narrow.",
+    "existing": "Various regeneration protocols and gene transfer strategies have been tested.",
+    "shortcoming": "No reliable and high-efficiency transformation protocol has been successfully standardized.",
+    "doubt": "",
+    "impact": "Inability to deploy modern biotechnological breeding tools despite 30 years of effort."
+   },
+   "strength": "weak",
+   "id": "c23-P7"
+  }
+ ],
+ "rejected": [],
+ "not_found": {
+  "tr": "Kaynak paketinde şeftali ve nektarin için mekanize/makineli hasat ekipmanlarının sahadaki doğrudan verimliliği veya maliyetine dair somut veri bulunmamaktadır.",
+  "en": "No concrete data regarding the field performance or cost-benefit analysis of mechanical peach harvesting machinery was found in the source package."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.6-flash",
+ "status": "ok"
+}

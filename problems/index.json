@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T16:54:38+00:00",
+ "generated": "2027-01-01T17:16:03+00:00",
  "order": [
   "c40",
   "c43",
@@ -346,6 +346,45 @@
    "problems": 7,
    "rejected": 0,
    "machine": 1,
+   "news": 45,
+   "papers": 45,
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "crop": "c23",
+   "tr": "Şeftali & nektarin",
+   "en": "Peach & nectarine",
+   "date": "2027-01-01",
+   "status": "ok",
+   "problems": 7,
+   "rejected": 0,
+   "machine": 0,
+   "news": 45,
+   "papers": 45,
+   "model": "gemini-3.6-flash"
+  },
+  {
+   "crop": "c24",
+   "tr": "Erik",
+   "en": "Plum",
+   "date": "2027-01-01",
+   "status": "ok",
+   "problems": 6,
+   "rejected": 0,
+   "machine": 0,
+   "news": 47,
+   "papers": 43,
+   "model": "gemini-3.6-flash"
+  },
+  {
+   "crop": "c25",
+   "tr": "Üzüm",
+   "en": "Grape",
+   "date": "2027-01-01",
+   "status": "ok",
+   "problems": 7,
+   "rejected": 1,
+   "machine": 4,
    "news": 45,
    "papers": 45,
    "model": "gemini-3.8-flash"

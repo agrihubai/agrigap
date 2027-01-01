@@ -1,0 +1,1429 @@
+{
+ "crop": "c25",
+ "tr": "Üzüm",
+ "en": "Grape",
+ "date": "2027-01-01",
+ "method": "problem_scan v1",
+ "sources": [
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Coğrafi işaret bile kurtarmadı; 200 ton üzüm dalında kaldı",
+   "text": "",
+   "outlet": "Gıda Bülteni",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRnptRnFwUUpONklzMmxqMmloSmlwRGhLb2JNb0RLSDNuemFkeEdMMkZYb3dwZ3JOMHFjaGRNSjFtSzN0U05KRXVyN0dZYXBrdUp4WjI5dVo5TGMxd2FwZjduNzlVSk9LSDB2UVRWdVJMMC1KOU0wYm9NMGNUdUFMQm5Dbk05OUZ3eW5oRjk1OUtBRGR3WTBUNEJwdFY?oc=5",
+   "via": "Google News",
+   "id": "S1"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İşçi ve BAĞ-KUR emeklisi 3 aylık kesinleşen zammı: Yüzde 5,57",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-10-07",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSEdIZ1ZRa1RwZUhrLUhBdUw2eFJ1b0R4aTlWeXhMbVZWSWNwWHNtT25jWTYzYW1ObmpzSEphS0kyQ21zSXlxdEVhSDN5b1ZESC1BbVJ0NXNXb2ZTY0VkdEJwZm9HRVpfNU5yRU9jaGlFODcxU21xbXN4TFV0RnhEbGxGbXJtS1g5dUM3eEpiNzdoM2daSkFvLU9rakxydw?oc=5",
+   "via": "Google News",
+   "id": "S2"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Türkiye'nin üzüm ambarında hasat zamanı. Dünyanın dört bir yanına gönderiliyor",
+   "text": "",
+   "outlet": "NTV Haber",
+   "date": "2026-08-14",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNkprcGlQQ0syWFBpc2czczBZZ25tVGpONzhYUVNmZ1M5Wmh6dHR6RlhwNnhfell2U3hQT0R5ZE90MW1aa004c3ZwU1JPZ3BhWk1vRUlidGJ4NDJ6alVEUGtjX1V5YUUzSTdNdmMyajVSaFR1SWNYd3ZxUlp0bU50ZlgyUExCZUV5MnJseUhUanFIb1JkaHFjeUFZSHRZUVFPaUtUU3ZqazNaSU9TVGppdUp5WjRucGlJT3ZkenpvZzNMeVpudU8waA?oc=5",
+   "via": "Google News",
+   "id": "S3"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Nevşehir’in Kayıp Tatları Gün Yüzüne Çıktı: 207 Üzüm Lezzeti Kitap Oldu!",
+   "text": "",
+   "outlet": "kizilirmakavanos.com",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU05nSEc0c2NnN1FqR1dmX1MyTndXQ2pLUkdnZXFHRk5xNTM1UDg3aEVvWjFwX2lCSkFITVBLZ3p0eEF6TDF3OUg1TWZLT3dfY2w1RkdnbjhEZEx5anoxWnV4RC1MQUdWVURORmthNWUySWE3bTUwdmZkY0ZOSU9lMERrMzRlRVdQbzM0VGFvTzhYZE9KcHZ4Z2RWWE1UZjNXSGNNQjFB?oc=5",
+   "via": "Google News",
+   "id": "S4"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Aralık ayında dalında taze üzüm: Manisa'da hasat bitmiyor!",
+   "text": "",
+   "outlet": "https://www.manisahaber.com/",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTVpYNFdpWF80dHVTcm0zNDgxZVdrN09VSE5WeEcySEZDTmlVdzVhWk9xLTV3aHBxTkNrOVYyTk5DSjVpWWRIMkdzanZpb09rV2lldTRFeFhPMThkOWhXdWlqTDB0Y2l4bFdpVWhFTy1nSk4xSlFwQm9HZ3FQaS1mT0MtV3I4M3VmLV8w?oc=5",
+   "via": "Google News",
+   "id": "S5"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bağcılıkta Maliyet Üreticiyi Zorluyor Edirne Genç Çiftçiler Derneği Başkanı Egemen Ilgın, Meriç ilçesine bağlı Karayusuflu mevkiindeki bağları ziyaret ederek üzüm üreticileriyle bir araya geldi. Meriç'in yanı sıra Yeniköy, Kırcasalih, Aslıhan ve Şerbettar'ın da bağ",
+   "text": "",
+   "outlet": "Instagram",
+   "date": "2026-11-28",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HYS1vV21NTTREUkZkcGYyYlUtYzZaNGwzVDZmN1NXUVZSaWFBODU2b0NLTm81aFpsQUFaZHRYMk1kUzQzV2pFOTVqS0tPSEVFRGc?oc=5",
+   "via": "Google News",
+   "id": "S6"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fark 32 Haber. . KUYUCAK’TA SALKIMLAR DOLDU, HASAT BAŞLADI! Gül, lavanta, domates ve karanfil başta olmak üzere birçok tarım ürününün yetiştirildiği Isparta’da üzüm bağlarında hasat başladı. Yalvaç ilçesine bağlı Kuyucak köyünde üreticiler, sabahın erken saatlerinde bağların yolunu tuttu. Olgunlaşan",
+   "text": "",
+   "outlet": "Facebook",
+   "date": "2026-10-06",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOS09aUHlsWG9ZYnpvcDREcnpxRWxCZWV2TnNlVENUWDduT1ZPRThiZGJuNGRkSHNSLVZ2VzdhVTRCSHNmSWItMlViWlQ4Nlk1dl9OSHRfNEV0cHZmNVRnZUpnMXk5SjlGZVFLLVBkV1FldXJFZUlQdjc4MF9YNWVkb1R3dmkwb1NLbmdPaVBWVm1WSHJBMHliRWlXaGNkOFJFQlF5U2RoOG1LM2hteXhTLUlidW52bUxiYWpTc1ZjUWtUTEVNcC1sZ29sQmdtQWNIRHNwamtGV1FDZmQ0YU9lWnQ3VDFQLWc?oc=5",
+   "via": "Google News",
+   "id": "S7"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Elazığ'da üzüm üreticisi maliyet kıskacında: Mahsul elde kaldı",
+   "text": "",
+   "outlet": "Odatv",
+   "date": "2026-10-12",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUGk3ZExtdGJHS2J3M09vbkstTnRPVWdYS3VRODl6U2FObF9UVjczQlQ4VFBGNGxBYnZmUkxiSm5BdC03ejJQTUx0RXcxdFZyaHJJRGxobjNNc3dvcGNzYmFQN2RHbU5TUFZoakNuN1NWbDktemJkTkpJQUhDTk9vbnhxQTVRVGNKc290UjU2QVNxemxzYlFZOUtGV0pSU1hnQXc?oc=5",
+   "via": "Google News",
+   "id": "S8"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Üzüm üreticisi zor hasatla karşı karşıya: Maliyet arttı, fiyatlar geriledi",
+   "text": "",
+   "outlet": "Cumhuriyet",
+   "date": "2026-09-15",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaHZyNFppYXM2d3hRT0dBaHYzMnplRW0wdTc1NUJGVXFyTVBwSWZWcEdaeUoyQU5ycEtaNDUyNU1DOWo0SUcydHRtdE53THlQS0JKeWxVVU5mNEcweW54TjNURXJidy1rUk1xZDE3ZEJ5eW5BNjgxcmxNcndZWUdtOXRBbDRlcE5hVzVjYy1HOFAwaEFnbWNDQzhneVBlc0t4cFFLdWI5em9Ha0RGTjA1Qm5SazBOQ0x1dnc?oc=5",
+   "via": "Google News",
+   "id": "S9"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Diyarbakır’da uygulamalı üzüm hasat eğitimi",
+   "text": "",
+   "outlet": "Güneydoğu Ekspres",
+   "date": "2026-10-09",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRjRHU2Z4bXJkMlV4SWxWRlB4dm9lSWJ1RG93RGFpQ1VrS3BDYUZ6NXBfMHVWZjltTDlGME9SR004d19USXpwWVhXQWstNEZWaFkxTF83VzZKYUxOWnVNSm1rU21BUFd4LXFJMEtzQ3lLZXpPSHBmdjY4MTdfeE81ZA?oc=5",
+   "via": "Google News",
+   "id": "S10"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Üzüm bağlarını sam hastalığı vurdu, mağdur olan üreticiler yetkililerden teknik destek bekliyor",
+   "text": "",
+   "outlet": "Gazete Vatan",
+   "date": "2026-10-06",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTTFSaEJ1WnkyWlVIYkdzN2VoQnViQUJFVk96bGtvX3ROenNvUERJNVVIWTVja0RyX2k2ZXYzb3c4YnlrMU9nQllfMWxwaDA1ZlNGb2psbHd6R0RzMW9wdG1NeWs1Z3hBYWVuYnJFZ1k3S2d3S0lmWGFacW1EZ3JaM2dUekRDNHBKZTIzNG1lX0hZblpNV1JiNFRPMU9yTkdNVk5tSDRNbHZsdERxN2ZRNFh4bzFQY0RLaERRXzFCeTdrZjlONXN5Z1cyc0toMUtwdUpv?oc=5",
+   "via": "Google News",
+   "id": "S11"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Üzüm gibi görünüyor, çilek gibi tadı var! Manisa’da çilek tadı veren üzüm hasat edildi",
+   "text": "",
+   "outlet": "Yeni Asır",
+   "date": "2026-08-23",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcC1PQnl5VU5ra1lLcmkxbW9UN1ZnN3NIMWo5aUZWOVpSSDYwU2tTSFNQam9PMzlDWXZxMEpSelpUenVRbjh3VHU2Q1RCUGstYWp6MzFtaGtLbll0Z1piR2RDdlBHclJpRElKWi1EelJsMENxYmF5bnRRMjlabkEzT3kzZ3hJbEh1N2p4NGdMbE9KYWZuVzJFNzhUajB0a09RSDdjUDlTZXZiU3NDN0JNQzhYamd2RUFEZENvM2IycGgxaGx5WjdwX2lmZko3UQ?oc=5",
+   "via": "Google News",
+   "id": "S12"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Üzüm üreticisi maliyet kıskacında: 150 liranın altında fiyat bağcılığı bitirir",
+   "text": "",
+   "outlet": "BirGün Gazetesi",
+   "date": "2026-08-11",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2xPQkNjVkgyX185bzFkQWxJNU5XZFdVMWpCckR6ZW5lN1czY0pVLTNRRmpFb2lIWTNGUnZ4LTZVWVIzSlZBZFJMVmtPT1MtRWlHLVplSUhndy1FeXpka1BXMXBPdlFRbFR1dnk5emEtYUdHUHZBSW15dUU5dEczejNrek9adVFuRUJ0OTU2aVIxTExHNGZqXzE5NjBzQ3l5bXlJTlVlOFJQdVNKa2xLSEd5UQ?oc=5",
+   "via": "Google News",
+   "id": "S13"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Gürsel Erol’dan Elazığ’daki Üzüm Üreticilerinin Sorunları İçin Soru Önergesi",
+   "text": "",
+   "outlet": "Kanal23",
+   "date": "2026-10-07",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdHlkazZnNU85VnpSdHFteFFfbHBOZ0ZCMUhTWnZCOTQ2Y3d4WHlybWh4RUtYdURpa09XX3hCMGpFSlhBT3Z5LUptS251OTNtbWxBLThtekd5Z3hNVG5iMnd3Sk5fX1U1Wkg4VjlNQ1ZNNFJ0SW9HM3JHb0s4NnNCOFJQQU9Faks1ekZ3RTk5M1VrdTBLR2V5VFJnUXhCMTliOE5aYndBWWtOVEszRFF6WXFCQVpWVHB5RFVGaA?oc=5",
+   "via": "Google News",
+   "id": "S14"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Manisa'da 2026 Yılı Üzüm Hasadı İşçi Ücretleri Belirlendi",
+   "text": "",
+   "outlet": "Mahalli Gündem",
+   "date": "2026-08-10",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVTlvUXJPSXprUnAwMzk5bnh6UmNfNlVyMGNtY3MzdXRPcTM0c3FEbGJCTjNWcjU0enlqMFpCRU5SMlFYS3djczNOY3JzTllrTTk2SndLTi1kZmx4MzhvTnZZVGlCSklHVjhTTU5WV3g2WUxLSS1GdW8yMnhyYWxjOGxJcTNGMFFXUGZJcUN5ZzZzZllfWXRB?oc=5",
+   "via": "Google News",
+   "id": "S15"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bağ bozumu bitti, şimdi ne yapılmalı? Üzüm üreticisinin kış öncesi kontrol listesi",
+   "text": "",
+   "outlet": "TarımTR",
+   "date": "2026-10-26",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZHNlX1laVXd2bmFIMUZHRlMxVGtPNGxFTVdKbjR1Mk53dzJtVUVrTzJSRzZ2bWVZNlVIRWlQQzdOZUpzTUZOSWZ5TFJMbWhUUTlNS1Z2cXJXc0dCaVVzU2NTaUtMMWFEU1ltbnZ5S1RJYnpsZF9kTTJ2WTRQWm9MejFHUDF5TU9pdFpiQ3JWNkZYcW9yT0tvRTlYSUJjRFdqQThYNV9NVQ?oc=5",
+   "via": "Google News",
+   "id": "S16"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Fark 32 Haber. . Senirkent’te Bağ Bozumu Mesaisi Başladı Isparta’nın Senirkent ilçesinde üzüm bağlarında bağ bozumu dönemi başladı. Günün erken saatlerinde bağların yolunu tutan üreticiler, sıcak havanın etkisini azaltmak için hasat çalışmalarını sabah saatlerinde tamamlamaya çalışıyor.",
+   "text": "",
+   "outlet": "Facebook",
+   "date": "2026-08-31",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPUlpyVklFWUlOSDc2anF2cU1GV3dDcUVjUXgyQ2ZSa0dsLXI1MzRtSDBueTVBTGtfcE1UZVlHdThuMjVwcVM1V1E3M0ZWVkZ1emFCVEowWkRhRTFVeVlLVmVzOTZBT0VJLUU4RFFKV2tzcXVNdGFwaGlTZ080YnlCWGk3T3JMV3ZTeTNkdGFQSlQ1Wlllc0Y5eEI5dVRlRFZFdnZlSjloSlYyb3NEaHVrYjFlYTRPbXpYb0t0Q251OEhTbFBvdGZjU2sxMzN1cnpVdm5SRWViT296ZFRnSkRvcV8yVTJEWEJIUmRWZVVlYUZfeUxSOGRzdEU3dUFVUW9BMVdWNmZ5Skg?oc=5",
+   "via": "Google News",
+   "id": "S17"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bağda üzüm, mahzenlerde stok çok | A. Nedim Atilla yazdı",
+   "text": "",
+   "outlet": "Odatv",
+   "date": "2026-10-02",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN3hab2pGdjlGYktULThaODFsNTVpcDQ5Z2FGd2lkc1UtcHdNLVlrSFFtWHZVYU9GUVJ4bEMzUlpGWXJhVlpQWGJud1pBQ3dhU200djd0S2FCclkwT2JPY2lLaWw3cnZnV3ZBc3VDYlVfa2hscS1MX0pKa01nYVhPbGZxdFg?oc=5",
+   "via": "Google News",
+   "id": "S18"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Üretici, kuru üzüm kilogram fiyatının 150 lira olmasını istiyor: \"Üzümle birlikte kendimizi kara toprağa gömdük\"",
+   "text": "",
+   "outlet": "Anka Haber",
+   "date": "2026-08-27",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeVZ3cUlSMllzSWE4YXNDemZmM3NpRktRcnNkSTA1VTVGeWtoNkFXQk5IWXc5TGpfeEVaWEItREtQSUhnMEVGX3Q1VUlrUVo2cVBEM2tTSGlxY2dPYk5KeDl3WXBROEdQeEZqRTFRVDZiUDRXOFVYVC1wWWZhS3dyZmc1dmJHUHNNMHBMY0FIVld4MGpiR0poWUQ1YmVpWGNGVU1QYzFWcUo0MUVwYmFlTlZBRHVPRFJRSE5rUXU2anM1eUJKWnVTTjN5TFFCNExHeWxZZkRhUjZzZHUyWG9GaUhtaVUwaG8?oc=5",
+   "via": "Google News",
+   "id": "S19"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "AFAD BARINMA VE YAPIM İŞLERİ GENEL MÜDÜRÜ BAĞ: \"6 ŞUBAT DEPREMLERİNDE MAĞDUR OLAN HAK SAHİPLERİMİZ, 31 ARALIK’A KADAR PEŞİN ÖDEME İNDİRİMİNDEN YARARLANARAK BORÇLARINI ÖDEYEBİLECEK\"",
+   "text": "",
+   "outlet": "Yozgat Gazetesi",
+   "date": "2026-12-02",
+   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOSGpKY2pfM0k4aWc0bXRMRzFMTUQzLWhrbkpHRzBSbHpBUVVUcXV1VFMzWExqUVg3ZWstMnFLeWdJT0NEWEF5ekpyQjBYUEpVR253Rk1vQ3BBM1Z0bUplZGtpVXBiYzBlNmlCcjJzRmNHa1Q2OUxOcEhwYzRfWnJwb3hoZ1hVMnVzZWZHbTVkcnFxUWFXZndYWkszWEtzcjJKQlpraFZIdWhIUzFNYTdtaGg3SUJCSjRmcXJhNTgzNmNHUHVheUZqWThYejNQYUt4QTh3UlFfalJUR3pncWhxWjVOVTNWUEpDZW5MWFdoVTBta2sta0xaQlI1czVJYy0ySERZdVlRQ01GWk1EOWJuWXlhX1g4NWN4a3RJUEFaUGJZNHd5SVBBM3RRQXgydUs4WVhGZzFCeTQ3NF9WMUJRQmZURUREakJfelJxLWY4THZfR3BpVGZCUURn?oc=5",
+   "via": "Google News",
+   "id": "S20"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Elazığ'daki Koruk köyünde üzüm üreticileri isyan etti: Hasat bekleyen bağlar alıcısız, üreticiler çaresiz; bu utanç herkesin!",
+   "text": "",
+   "outlet": "T24",
+   "date": "2026-11-09",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUU1OS3lBNG5NdTNhclVJQlhoRl9IeGM5azI2dWUtNGZvSHI3aE5kZmZjUW9CX0U3c3Bmb3FmdDU5TjZack5ORnF6UFRBaGVlSEJmSEFPX214TUs2WnNMd1d2aFd4cEp4NGUzSGUtOTZOTXpxRFJUeUNQWUx6SjRCYVgwanRUaVpPUE94NlBtNVhDODdiUzRiNjNXcmVzYWFTVkk1WU85aDM3LWc4U21nSHlXb2JrQzVNVXF1Ug?oc=5",
+   "via": "Google News",
+   "id": "S21"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Ege’de Hasat Zamanı: 7. Büyük Efes Bağ Bozumu Festivali",
+   "text": "",
+   "outlet": "Fuar Dergisi",
+   "date": "2026-10-08",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRGR2MlFGOG0zY3pnZTdoM01KdWhSalNnT29fS3ZvbmNROEgwNTdHMWg3T2lmeGMyNzgwV2NJeTZjMGlTWTFHVjJTMXNuYzRjWlFaS2tiV2lRRGRWZHRWNzlaTXZrR0M4Q0NIU3kzZFdSVkFkSVJJakduLXRQV1ltZFVWYmFHa3N6UXFr?oc=5",
+   "via": "Google News",
+   "id": "S22"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bir yıllık emekleri yağışta zarar gören kuru üzüm üreticileri destek istedi",
+   "text": "",
+   "outlet": "İlke Haber Ajansı",
+   "date": "2026-10-03",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM2FtcDA1THliZWtxaVFQeERaazQtVmg4ZHVVTFU3RHVkWXBRc21JdzNROFh6X2JGYzlaUUVZWW9fNm50UXd4YVFRRC1ZVXN5WUhNa1JaME81RUoyTGpKSURhanF2QVBJZ09ZNkRHT3dWcy1wS3hjWnNyUmdwbzdsVkNUYXd6TERidUhZM29pYTQzVjRIVndLNWpHRzRrQm5Ud2xtcG9hQWJMUQ?oc=5",
+   "via": "Google News",
+   "id": "S23"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "İthalat nedeniyle tonlarca üzüm dalında kaldı",
+   "text": "",
+   "outlet": "Gazete Pencere",
+   "date": "2026-11-24",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzNMcXZCcHhxcGM3eC0yN0kzYThUR0U4S2owZ19LVE91NHllLVVSVzZsTUFKaXhqbUx0d0JLZ2FQUGMyM0ZXaXpHQ2g0SUJRd2o1MFctMmlITXZ6SGViUlNGR25jLXRnQXdSUml6Rm8xclVIakpMZnJmTFBnN1hMMXU4SjMxSGt2NWRYa1lncEs3ZlZnc1E?oc=5",
+   "via": "Google News",
+   "id": "S24"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Üzüm üreticisi rotayı değiştirdi: Hasat başladı, ürünler sergilere taşındı",
+   "text": "",
+   "outlet": "Dünya Gazetesi",
+   "date": "2026-08-20",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdFdRQjM4eFBDdDNYZXBMLVlOZ3VJSm44TnVSLXJsejJiS1FUc0dlT05EWjdqSmZRQk04cDF1SjNuSG5vYTR4YmFaa1VYYjZPRmt5eTRZVHp6b0Q3ekhRelQyM2hOeDZ6SzZDaHJWNVg5WllwTXpiRW9RT1FyeU9wOTNnRmdKTjVCako2QkF2NHJYX1UxRnNYVlpONkNEQzRtZGljNG5RdmlnR2t3bFM3MjJkRWMyWHFJbVFia3dWSEVqdw?oc=5",
+   "via": "Google News",
+   "id": "S25"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Bağlarda hasat başladı: Üzüm işçilerinin günlük ücretleri belli oldu",
+   "text": "",
+   "outlet": "Dünya Gazetesi",
+   "date": "2026-08-08",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdDdtRGMycmFLZUVTeVVUdnZoRGtudXg5bHJKRzd4MHJaVkdpRllPOFMtaG1paG9Fcnhrek9taEtWdHZIVG5ncW5IbjJUeDlBUTRHSC1temhXS0t0OUE3cDdYUGFGOVlmVW9HYUVUNzAzREhyUjExUmM2LXU3aEdLUHVSUWZ0MEV3ZlNfMG9RZFFQd2ZvN19XamktVDM0eUYyd21ySjctb0NZZ2ZPSGJmYlNPV2dEckE4QmFB?oc=5",
+   "via": "Google News",
+   "id": "S26"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Hoş Köyü’nde Üzüm Hasadı Başladı",
+   "text": "",
+   "outlet": "Kanal23",
+   "date": "2026-10-01",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaTBxRmgwWXo4WXc1cC12dzVoeERSWkpVb3JtYnh3UlpTMUZaaktvWlZNam9pLTVyY0pkbGVDQWJBR2pScFhOdThDNUNwdlZ6SGUxVGZUN05VTktoWnI5bEVhandhRzJ1Sk9YU1ZGUk5DSm01a0x4cHVBRTIzdUZyb253UQ?oc=5",
+   "via": "Google News",
+   "id": "S27"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Üzüm fiyatları hasat zamanı değil önceden açıklanmalı",
+   "text": "",
+   "outlet": "Habertürk",
+   "date": "2026-08-06",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV1hQUlhrekV2TmJFemNDNFZyY0JtVEtyc2o5ZUtFY0IwclVkb19PTVpkOWc4akQzcUI5ODV5dm9FZmdiTktxdG1TanpMa3lGczdFR2dkZGp4dllNLWlxWlYxcEN4bklKZ0R2QWllRjdLaVlJQU1zN2NzYkVFLWQxUUVWMl9DQjFfOEJXNWhON1NMcmRkdDBpX1dVQ05FRlY4QzF5bWU2cTNsNGlzeTJmbDRhWHNvYkZZOVE?oc=5",
+   "via": "Google News",
+   "id": "S28"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Mehmet Akif Cenkci: Bağ-Kur tescilinde yıllardır çözüm bekleyen sorun",
+   "text": "",
+   "outlet": "Haber 500",
+   "date": "2026-11-11",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCVGRTYjduTExfRG04MGctWUJhU1BnQndGQTM0UmtWNWZVYUY3eGJWbnZTWmt2MmJFUVBTZzdBTHdpeHVmOS1qdDJBY0t2NW14VDU3QWVRY2FjOEpaTEF0RW9lS3BrcjZXZmNMT0JMamUwejJaMUpKLU5jaHIxODA?oc=5",
+   "via": "Google News",
+   "id": "S29"
+  },
+  {
+   "type": "news",
+   "lang": "tr",
+   "title": "Üzüm üreticileri tepkili: 'Maliyet arttı, geçinmek mümkün değil'",
+   "text": "",
+   "outlet": "Evrensel",
+   "date": "2026-08-05",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFl0QnAzYl9xNU95UGN1ZjM0NmdnY3BVZFdnMHFyTWlvYzlWaG5MUUxTSFhoNFV4N1BfTjZTNElreGZIYTZfeGtMamg5cnd3Q0VpRmRZRzZYd1VLcGRqRXhjUmNmMFo1a0x0cnFRSkpNUDFKRndFRTZtZHdMbkV4VU1UeEp4UFdHdkJLcmFXeWN4eVpjc1J3UjdrRFNsUnh1?oc=5",
+   "via": "Google News",
+   "id": "S30"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La Uva del Vinalopó mejora los resultados de 2025, aunque algunos agricultores siguen sin cubrir costes",
+   "text": "",
+   "outlet": "Novelda Digital",
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWmxybVlYZEIxbVVVSTh5dDBvRzM0eFd6dWxMUEEzYnhVd1hGSGxNMi1DVVVZbnExcHhaNk10ajNmV1pZelVlcEoxVXRzYkc3WDE4NGVmRFVkYmFVZGNPejhleFFuc1ZKOWhqQ0RZdE5mVFNaUUNWNk5XYThzaHpUakYyejQ2ZFh3dEE2bHBFdW1oLVhrTFV3ZHlLdFB6ZWdzRUxqR05oTXVxeXVEV01uYnc5YnpBMjRXMW5rM1pGVmF3TTFXMzN1bTdyUHVjODNkMlp6cTFrY1Q3VW5lZGFNa0pYY1dzT1VPYXB0ZlBPbWRrLXI1SFE?oc=5",
+   "via": "Google News",
+   "id": "S31"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El Vinalopó despide el año con 14,5 millones de kilos de uvas de la suerte, pero con agricultores que no cubren sus costes",
+   "text": "",
+   "outlet": "Diario de Alicante",
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMHVONW02QkhjNnF6TzZBSXFXTGhnTTQzWjVtVlJpWE1FWV9zLW1VRVJPV0l4Z0k5UlJCM092MHRadTV5TmlTRUlNdUQ2cWMyN2dWQWp0YnphM1NLOEVzcXEzS1d1RktuaURXYmNMNXotUmNSOEMyMG1VM1RYUDNNTQ?oc=5",
+   "via": "Google News",
+   "id": "S32"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El calor adelanta la recogida de la uva y desata una crisis de mano de obra en el campo: \"Los trabajadores no van a abandonar la hostelería por unos pocos días de vendimia\"",
+   "text": "",
+   "outlet": "El Mundo",
+   "date": "2026-08-20",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaEtKc2xqNjJhbVE2VnQwdU9WUktIQWFJRURNejFRZjQxanE5SHo0Zk1BUWRhRVViQUNDQ2Vjb3JuNllhSzFKdlRsT2F4M21OdldwMTZKVXN0M2RrR1NoSW9URzcwWWpNbWpSVGE4OXJpdm83UHBoSDZ0YU0wMDNkSk9CQ2U5SzRL0gGIAUFVX3lxTE00ZXM0T0lieEdlV1JvdEJJN1hya0w2eTJxN21EWnpDVG8wNVd1akE5Sk1wdnBNZUNxbUowSEJRTkNpek12UTR4OE1xZHN2eWlya01SSTVVN1Y3WEl2d294cWYwQzl3d0VRSWZNQWlEd1NLNDVBb0ZybnZGdWM0ZjFncUQxT1RxUmI?oc=5",
+   "via": "Google News",
+   "id": "S33"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La viticultura, al límite: crisis climática, falta de mano de obra y precios a la baja",
+   "text": "",
+   "outlet": "Expansión",
+   "date": "2026-08-25",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNenNibDhMY0JsVDRmS2ZTR3M3ZGt5eEhNb0JUVGNYS2VLZWNHN2lOcU90TWpyZHhWUmhxRjFHcDFGWUlWenRQYm5Lb0VRSmZoSTdXVXotT1FNN09KRWh5dXgwVUNfT2xJaUJLY2wxNEVmWHlRMEN5NDdiZEFaM2FZONIBgAFBVV95cUxPZzlyVnF6bjFaWEVieVJ6c0lEamZfTmN2b25ST2pDbEFFeHZwZXpuMUtiLS1pd2poMXFraFBQRmRmMWxBMXI2OWN2SVVEdEdwMEM3blZSa3lIeGNZNW5NUTBPS0Yxcm9BYi0wWlhxVWYxYlJFZGNzTGg2dTU0a3JNOA?oc=5",
+   "via": "Google News",
+   "id": "S34"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El calor extremo reduce a la mitad la cosecha de uva de mesa en Extremadura",
+   "text": "",
+   "outlet": "Canal Extremadura",
+   "date": "2026-09-22",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc2xuc3FieXhoTDg1c3hqM0ljN083ekhxTEhiZFlVSC1aakJmUGgwenBtM19Vd3docFZua1ZVbmVGUF82dGNhWS1aVzE0d2JwS25VcjZWN2FKSzkzOU5mdV9tZUhJOEtra1FERWlUN3lIWXItZWRTRUlkZG03VUhFV2R5ekhGc0FuUlo0dC0xRFhKcjdsZ1RvcTc4a0doS0xqYzBUd0RISUFfN1VQZHEwbldIS2FmNlRmQXJral84c2VTalE?oc=5",
+   "via": "Google News",
+   "id": "S35"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La revolución de la uva sin semilla entra en su fase de consolidación",
+   "text": "",
+   "outlet": "Revista Mercados",
+   "date": "2026-10-20",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTXRUeno1akpSeWR5bUctY0JkSThjTnVfN0RrdTU1MzFqMV9MOTAydlZOZEp2RkxOUF9zVHBoaUpKbEVVU2NIS29DZ01RVHRmMk9TLXdIVnQtcEVxdHR4YzMwbktuN1RVWFhPZXZSMjU4NmZ3MndwajE3NWRIOXc1VHhVWTJESjlPN09hWEZIelhWdnpEcm9IeUFFQUtTckU?oc=5",
+   "via": "Google News",
+   "id": "S36"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La mano de obra acapara más de la mitad de los costes de producción de la uva en Ribera del Duero, que se sitúan entre 0,79 y 1,09 euros",
+   "text": "",
+   "outlet": "El Economista",
+   "date": "2026-09-24",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOeFZJUjBMd0tkM04zMDQyZlVpQUZaTFVQM0ZROEp2UkZFREtQbnRhLUNBTFI5ZUVIYTJOUHczT2ZObF9CaTVhaFQ3elJIVXZvX0Jyc2tCTUwxT3Foa0tkb3NtX3VIR0E3WnlxblhkRDB3WUdTQlN4QWxQSEwtRGE5aEhMci05M29NNV9JNENLczFYelNiaDNCMmdXdVlhUF9oQzBJOTRKT2xUV0Z5Wm1vVGtBdjJpYTE5djAtVUVERlFwYkxqMTdBeVZmT1RxcUpRTkUxRzBrdGNLYUhVSkdWMUJDWF9GeUNHbGFMclk3WVVYRE9uandhX0wtcUpEbmZ0d2lFbnFCc3dFYk9tNzVWZFRLOUxLcFRNMU1GcnRoMWlRRVB4eXlZZkxiU1FTQdIBmAJBVV95cUxNMmRsaHFFMkFNQXVic3dPSlJUaGhBR2VxQ0hMUjJxYXdPbm9FWjVfaVRKX25pQlJaRHp1LUhZbW03ZTlaUl9CSmdnX29JTWxUV1hNbGJoX3BuYnVabEk5X2hNUVYwTjdiT051YXc5alRoT1NnSV9TSXZub3lpaktLTkttekVScGZCM0tfbks1N1ZDR0FWSVUwS2psRTQ1TGFiQ09jQUhkdnpfUEJrOWd2bUZ6QkxJM1NTUmZvOF9CZFFLTF9UT0ZsWGVJbDRKQzZ4NlRRelNTaHdMd0F2LWFHZVBLSTNQdFE4dkVvSE1qUTg5RUtwaVZJd25ZR0VHYkRxb2xHX1psYnhfamFKajZwelZkNjNROE5W?oc=5",
+   "via": "Google News",
+   "id": "S37"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La vendimia sufre la falta de mano de obra: “A mí los extranjeros me salvan el culo”",
+   "text": "",
+   "outlet": "EL PAÍS",
+   "date": "2026-09-23",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUnhsb29ZeHZtTHRuTHQ2emdRZ2tXQ0t5MGVvMlJMQzRULU54eVBMSVlRdjhFUDd3RGRsc1FsU2hXTzFKUjJxdjVta3p1bEtQLVhWNFJESmtqczVLWi1VU0F6YnUyOGdiY20yd0hPRkVhSDRJOEdLMDBnNEZmdVduOUk3Z19zaV93Ui05ZnYzQk80eUQtV1V6QUw3M251MjAzWjd1S0FFVU8xY1hmWVNFUUdTWmhSSWtMeW53NURPTy1SR03SAdcBQVVfeXFMT2xkY19xZWJ4ZzZOTzdpcVRWMmV4RDdxNFRwM2JhM0RucTZ5R3BwWXhUcXd6MllSUC1tMVROLUQ0TkdUeW9DQmZ6S25VVFVRZkpEMXVXbmVOTGdOckd2MWRZUmRITFFUYlY1STBZRDU2Ty1MamlfcHowbVdRWWFlQXpiOHR4VkhDdTFFWHZVNXlwdWphN2NHdjBjdkxmT3hXUDZzdzdCNEtMS3NaYVU1cC1XSGpQVEJLbzV6SzhzeXNGOXBpU0l0UF9Gd1NpeTFZR3ZlbGtPbEE?oc=5",
+   "via": "Google News",
+   "id": "S38"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "UPA-UCE reclama garantías para los productores de uva con contratos que cubran costes",
+   "text": "",
+   "outlet": "Radio Comarca de Barros",
+   "date": "2026-08-05",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOekhubGw0SDRaYklhRjBGdUJXTldoSl9MRklKTzVLMFZRSFhKNUNIcWJxV3AzX3lRM0NnRk1lT2R4bkFhbGt4R1VOM25MN1VhdEV4Mi1mRFVncjE0QzVBcTVKaXgxQ1dvWmtxOWVkVVVKVzZsbEY1NFlyMXJqX25GTXFtRkV0MnI3TGxuWTN0MktXQ3pBUkNmUnJON3I5UWZL?oc=5",
+   "via": "Google News",
+   "id": "S39"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "El estudio de costes de la uva en Ribera fija un precio medio de 0,79 euros",
+   "text": "",
+   "outlet": "El Norte de Castilla",
+   "date": "2026-09-25",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQUstUnAxbjhQLXY5bFJybGdGeUs3WDhlc0Z3R0FuQWptRHlSc1Q4a1dBQVFicXIwNGc5YWdObW5jZXVLVktzUmoyR0FzZUZuSWRKemVobWNWLWpOYnpINU5YbFM4aUV0N1dDRVVzS3N2VUFBREVSNWVWazZwbXRqWkhCN21oc0FyYW5sdkhMbDhlemozQ3k4V2RFbkJxZkdoVTFyUFZhYndXQmdSQ0800gG0AUFVX3lxTE5VVUNScnByaURna3RsaWQ4UFo0X2ctcHNlMjl0dVd6bE9FdUI5NmV0NGptUE5fREdJVzVPVXlNR08yd3JUemJ2SzdVUk9rSkNBaFYwT1ZUbVhhV18tdk9tcFJXaHVuT0pDdFo5RXQ2M2RyRGRmTUtyd0R2ZkZ5U09MTVVWYzRVeGh6blBlalhBQ1VwdTlSN1h2MnI4NVg4QXg0NnJZVzVna1hKMkhBVW8wTWpBTA?oc=5",
+   "via": "Google News",
+   "id": "S40"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Costes del viñedo en El Bierzo 2026: producir uva Mencía cuesta hasta 1,08 €/kg y Godello 0,70 €/kg",
+   "text": "",
+   "outlet": "Agronews Castilla y León",
+   "date": "2026-11-21",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOaHBXTjdQSGxrS1RobmpPQkMwZnNCbmgxN2k4X2I5UnFBbzdFdjE5S2xzS2ZhUVJmN1V3TnNibGJsTXJ0S0tXLWtBNGNLS2xTbDlRcjZnVUxZNnlIMUtaN0g2WnBhTFJWVFRmUkFTbFFzekxWcXFPaXhaOEw?oc=5",
+   "via": "Google News",
+   "id": "S41"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Vendimia adelantada por calor y crisis de mano de obra",
+   "text": "",
+   "outlet": "La Tribuna de Ciudad Real",
+   "date": "2026-08-24",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeDJ4NnJ3cmFlRGp0azRSSGVOSHNZbGdKS3ozWkVWY3lDMkpEZDJuTEJzQXRDb0Z6NG9icFNJRF9JdzUzZ2hMTTREVG5tcDNzbDdQbTJLQnQ0UEdMRUhCa3J3WW95bldONjVPeU1FT0c0ZzYwRFpEeEFBUTNBVVllMGlldmFVNEJiRFZ6Y2M0Z3F3cUFlWE9rSnBOMXFNUDhhaDA0bW15THJERmlDQWxzX0lieFljRTFocmNJOVcwUTJSSGg5OWwyV3V4ckVCcHVCNTB1ZThzTnJ3WG8?oc=5",
+   "via": "Google News",
+   "id": "S42"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Reclaman una recuperación de los precios de la uva ante una cosecha más corta de lo previsto que permita cubrir los costes de los viticultores",
+   "text": "",
+   "outlet": "Agroinformacion",
+   "date": "2026-09-17",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSk1JUGstYVdobkR3ckZhTWstQ2JGTlhtdll0VEdhM2stb0RJS3pNWW42YmFJaWRKWjBhMEFDODhhbUhOZFhBM1dwQ3RCM0FvMW1XTzNaOE5UbGNOYnRyeWlnZlByd0c2QnNybjJBN0tQcUR3Wlk3bEltUE1HQ2xaVzAxTGJwNmJtNkZlTE5jYjNmSWpmSkEwSUZlZ0t6ZDRER2FPN0d3T2tKYXBQemdMdi1KRk9xanRtRUxySWMybm9ENHN6LXZ5dWo4Q0lFRGI5b3g0U3o4eUJFRzBpejlvcVdxLS0xM25YR1pzS3hxTXFZd1VKcXVsZTJtUXRZVGhJ?oc=5",
+   "via": "Google News",
+   "id": "S43"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "Los sectores de la uva de mesa y del níspero reclaman una rebaja permanente de los módulos del IRPF para garantizar su viabilidad",
+   "text": "",
+   "outlet": "LA UNIO",
+   "date": "2026-05-21",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdTJad1NyejJZSDVzaUpxUWZibkhVRHRjdGMzeEw4SlEtamp3M0dtNjE1SER2WjJwbFR0aXNJODRFZXhJN3lNdldOLUpFYWZYb3haMzJQWUJhNGIxNnNRNVpyNUs0S3B4dHF6elFaUlIwek9IdnE3Qm9UUGtCRWRRaTAxNk51Z211QlpWSDgtTjlsWFhKbFU1QWx1T1ktaDlyVTdqWHJBYVZKb1BPcFBWZQ?oc=5",
+   "via": "Google News",
+   "id": "S44"
+  },
+  {
+   "type": "news",
+   "lang": "es",
+   "title": "La uva Godello lidera los costes por hectárea en el Bierzo, pero compensa con mayor productividad",
+   "text": "",
+   "outlet": "León 24 Horas",
+   "date": "2026-11-20",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV3c3eGt3VGdMQzE2MDJnenlNY1RTZ2lBYnp0SnZhQlNQTXhoUDg2Z0htMVRwQk14TWI1RVlPWjZBbUZWUzYtRUJub29laGZQZlBjNk9CaEx0dE5JbGJQZXpzdG91c3ZpTV92Z1pXTHdOSTFTOW92a3Z6WGl5T1VlUWdqNlY4OC1heXFBNV9RVVZaelc1VW90My1tTGZVY3pxUE8tb040MVBLRmtJQXFCS1V4ZVJZTGdVSVVBbHhYMWZlN2JVLTZKajZCdjRwaU93QVE?oc=5",
+   "via": "Google News",
+   "id": "S45"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mevlana Üzüm Çeşidi Yetiştiren Üretici ve İşletmelerin Bazı Özellikleri ve Sorunları Üzerine Bir İnceleme",
+   "text": "Amaç: Bu araştırmada, Manisa ilinde Mevlana üzüm çeşidi üreticilerinin sosyal ve ekonomik özellikleri, teknik yapısı, sorunları ve bu sorunlara çözüm önerileri getirmek amaçlanmıştır. Materyal ve Yöntem: Araştırmanın ana materyalini Mevlana üzümü yetiştiren üreticiler ile yapılan anketlerden elde edilen birincil nitelikli veriler oluşturmuştur. Araştırmanın örnek hacmi tam sayım yöntemi ile belirlenmiştir. Veriler için tarımsal kuruluşların kayıtları incelenmiş, Manisa İlinin Alaşehir İlçesinde 83, Sarıgöl İlçesinde 44 çiftçi ile yüz yüze yapılan görüşmelerle toplamda 127 çiftçi ile anket gerçekleştirilmiştir. Bulgular: Mevlana üzüm çeşidine ait 1-5 dekar arasındaki araziye sahip %51 yetiştirici yoğunlukta iken parçalı ve küçük yapıya sahip parsellere dağılan arazilerin olduğu görülmektedir. Terbiye sistemlerinin 4 farklı şekilde tesis edildiği ve toplam 193 parselde %67.36’sında yarım ç",
+   "outlet": "Ege Üniversitesi Ziraat Fakültesi Dergisi",
+   "date": "2019",
+   "url": "https://doi.org/10.20289/zfdergi.534999",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S46"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Manisa İlinde Üzüm Üreticilerinin Pazarlama Sorunları",
+   "text": "",
+   "outlet": "Bursa Uludag University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7132353256",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S47"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Çekirdekli Üzüm Çeşitlerinde Salkım Morfolojisini EtkileyenTane Tutum Sorunları",
+   "text": "",
+   "outlet": "Ankara University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7241479454",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S48"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Ergani (Diyarbakır) ilçesinde bağcılık: Alan kullanımı, üretici eğilimleri ve yerel üzüm çeşitlerinin projeksiyonu",
+   "text": "Bu çalışma, Diyarbakır ili Ergani ilçesinde bağcılık yapılan alanların yapısal özelliklerini, üretici profillerini, yerel üzüm çeşitlerini ve üretim tercihlerini inceleyerek, bağcılık kültürünün güncel durumunu ve geleceğe yönelik projeksiyonunu ortaya koymayı amaçlamaktadır. Araştırma kapsamında, 202 üreticiyle 2023 yılında yürütülen kapsamlı anket çalışması ve 2022 yılına ait Çiftçi Kayıt Sistemi (ÇKS) verileri kullanılarak tematik ve mekânsal analizler gerçekleştirilmiştir. Elde edilen bulgulara göre, üreticilerin büyük bir çoğunluğu (%78.1), bağcılığı ekonomik olarak kârlı bir faaliyet olarak görmektedir. Ancak %21.9'luk bir kesim bağcılığı kârlı bulmadığını belirtmiş ve bu görüş özellikle Kesentaş gibi düşük verimli köylerde yoğunlaşmıştır. Üzümlerini pazarlanma davranışlarına bakıldığında ise katılımcıların %43.3'ü, yıllık üretiminin yalnızca %0-25'lik kısmını satabildiğini ifade e",
+   "outlet": "Van Yüzüncü Yıl University Academic Data Management System",
+   "date": "2025",
+   "url": "https://openalex.org/W7239576759",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S49"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Mersin İli Tarsus İlçesi Üzüm Üretiminin Mevcut Durumu ve Sorunları",
+   "text": "In Mersin City Tarsus county, grape production is an important living resource. The aim of this study is to reveal the current status and problems related to grape production in Tarsus county. This study analyzed the current status and troubles with survey of 80 grape producing enterprises in villages of Tarsus, Karadiken, Taşçılı, Belenköy and Ulaş. According to the survey, the mean field area of enterprises were 12 decare. The enterprises also have extrafarmery living resources in addition to grape growing. The growers earned yearly 11.498 TL meanly from the viticulture. The most of the produced grape were marketed for eating, and some of them were consumed by the farmers as grape juice, dried grape, vinegar, and sausage. Most problems faced by producers are related to transfer of the product to the consumer. As a result, lack of any union or cooperative of grape, scatterness of field ",
+   "outlet": "Türk Bilimsel Derlemeler Dergisi",
+   "date": "2015",
+   "url": "https://openalex.org/W2804613854",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S50"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Gaziantep İlinde Üretici Düzeyinde Üzüm Pazarlama Yapısı, Üretim ve Pazarlamada Karşılaşılan Sorunlar ve Çözüm Önerileri",
+   "text": "Gaziantep province has 3.7% of total grapes production in Turkey. In this province, vineyard area decreased from 317 thousand decare to 162 thousand decare and it is known that there are some problems in production and marketing. In this study, grapes production marketing structure was revealed, problems in production and marketing were defined and recommendations to solve the problems were presented. In the study area, great part of products (92.3%) was used as table grapes and traders bought most of the products. The most important problems were lower quality of the product than they wish high input prices and difficulties to manage diseases and pests in the production. Also, in the market farmers had problems about low number and sorts of buyers, insufficient knowledge of producers about markets and low number and insufficient number and quality of processing. Farmers should be inform",
+   "outlet": "Harran Tarım ve Gıda Bilimleri Dergisi",
+   "date": "2017",
+   "url": "https://doi.org/10.29050/harranziraat.295804",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S51"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "ISPARTA ÜZÜM ÇARŞISI ÜST ÖRTÜ SORUNLARI",
+   "text": "Alanında Üst Örtü İncelemesi, Isparta Üzüm Çarşısı Örneği\" adlı bildirinin genişletilmiş halidir.",
+   "outlet": "Journal of Awareness",
+   "date": "2019",
+   "url": "https://doi.org/10.26809/joa.4.020",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S52"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kahramanmaraş İlinde Üzüm Maliyet ve Karlılığındaki Gelişmelerin Analizi",
+   "text": "",
+   "outlet": "Yozgat Bozok Üniversitesi - AVESIS",
+   "date": "2016",
+   "url": "https://openalex.org/W7240413861",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S53"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "KIRIKKALE YÖRESİ BAĞ ALANLARINDA BİTKİ KORUMA UYGULAMALARI VE ÜRETİCİ BİLİNÇ DÜZEYİNİN BELİRLENMESİ",
+   "text": "",
+   "outlet": "Bidge Yayınları eBooks",
+   "date": "2026",
+   "url": "https://doi.org/10.70269/10.70269/4995665673",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S54"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Kırıkkale yöresi bağ alanlarında bitki koruma uygulamaları ve üretici bilinç düzeyinin belirlenmesi",
+   "text": "",
+   "outlet": "Bidge Yayınları eBooks",
+   "date": "2026",
+   "url": "https://doi.org/10.70269/i4mqrct8wuj6",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S55"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "TÜRKİYE’DE ŞARAPLIK ÜZÜM ÜRETEN İŞLETMELERİN YAPISI, SORUNLARI VE ÇÖZÜM ÖNERİLERİ",
+   "text": "",
+   "outlet": "Bahçe",
+   "date": "2018",
+   "url": "https://openalex.org/W3185669689",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S56"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tokat İli Bağ Alanlarında Sorun Olan Yabancı Ot Türleri",
+   "text": "Bu çalışma Tokat ili bağ alanlarında görülen yabancı ot türlerinin, rastlanma sıklıkları (%), özel ve genel kaplama alanları (%) ve yoğunluklarını (adet m-2) belirlemek amacıyla 2010 yılında yürütülmüştür. Yabancı ot sürveyleri ilkbahar ve sonbahar dönemlerinde yapılmıştır. Sürvey çalışmaları il genelinde bağcılığın yaygın olduğu Tokat-Merkez, Erbaa, Niksar, Pazar, Turhal ve Zile ilçelerinde toplam 53 bağda gerçekleştirilmiştir. Sürveyler sonucunda 3 monokotiledon, 25 dikotiledon olmak üzere 28 familyaya ait 59 cins ve 67 yabancı ot türü saptanmıştır. İlkbahar ve sonbahar dönemlerinde sorun olan yabancı ot tür çeşitliliği yönüyle %19.4 oranında benzerlik olduğu, ancak dominant türlerin genel olarak farklık gösterdiği saptanmıştır. İlkbaharda yapılan sürveylerde bağlarda dominant yabancı ot türlerinin; Thlapsi arvense L., Lamium amplexicaule L., Senecio vernalis Wald. and Kit. ve Stellari",
+   "outlet": "Journal of Agricultural Faculty of Gaziosmanpasa University",
+   "date": "2017",
+   "url": "https://doi.org/10.13002/jafag1061",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S57"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "ÜZÜM-İNCİR VE YUMURTA İHRACATINDA AMBALAJ (KUTULAMA) SORUNLARI VE ORMANCILIK (1923-1937)",
+   "text": "",
+   "outlet": "Karadeniz Technical University - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W7240614552",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S58"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Buğday, ayçiçeği ve üzüm üretiminde mekanizasyon düzeyinin belirlenmesi, enerji girdi çıktı ve karbon ayakizi analizleri: Tekirdağ ili örneği",
+   "text": "Bu çalışmada, Tekirdağ Bölgesinde Buğday, Ayçiçeği ve Üzüm üretiminde mekanizasyon düzeyleri belirlenmiş, enerji girdi-çıktı analizleri ve karbon ayak izi analizleri yapılmıştır. Araştırma verileri 50 Üzüm, 50 Ayçiçeği ve 50 Buğday üretimi yapan üreticiden yüz yüze anket yöntemiyle elde edilmiştir. Üretim işlemlerinde traktör-ekipman bilgileri, yakıt tüketimi, iş gücü giderleri vb. tüm üretim süreçleri detaylı bir şekilde incelenmiştir. Sonuç olarak; birim Buğday, Ayçiçeği ve Üzüm üretim alanı başına toplam enerji tüketimi değeri sırasıyla 24933,43 MJ/ha, 18366,19 MJ/ha, 24513,77 MJ/ha olarak hesaplanmıştır. Buğday'da Karbon Emisyon değerinin en yüksek 529,57 kgCO2/ha değer ile gübreleme işleminde, ayçiçeğinde 6657,02 kgCO2/ha değer ile İlaçlama işleminde ve üzüm' de 5286,62 kgCO2/ha değer ile ilaçlama işleminde gerçekleştiği belirlenmiştir. Araştırma yapılan yöreye ait buğday, ayçiçeği ",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7241759311",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S59"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye'de Kuru Üzüm Piyasası",
+   "text": "Türkiye, önemli geleneksel ihraç ürünleri arasında olan kuru üzümde, dünyada en büyük üretici ve ihracatçı ülke konumundadır. Dünya kuru üzüm üretimi son beş yılda (2016-2020) fazla değişmemekle birlikte ortalama 1,2–1,3 milyon ton civarındadır. Kuru üzüm üretimi yapan ülkelere bakıldığında en çok üretim yapan ülkelerin Türkiye, ABD ve İran olduğu görülmektedir. Ayrıca bu döneme ait dünyadaki ortalama kuru üzüm üretiminin %23'ünü Türkiye, %18'sini ABD, %13'ünü İran, %12'ini Çin karşılamaktadır. Türkiye, kuru üzüm üretimini büyük çoğunlukla ihracata yönelik yapmaktadır. Son 5 yılın ortalama ihracat miktarı 290 bin ton iken yurt içi tüketimi ise 50 bin ton civarındadır. Son 5 yıla ait (2015-2019) ortalama kuru üzüm ihracat değerleri incelendiğinde ilk sırayı açık ara Türkiye (%33) alırken ikinci sırada ABD (%13) ve üçüncü sırada İran (%9) bulunmaktadır. Türkiye 2018 yılında 267 bin ton ihr",
+   "outlet": "Cukurova University - AVESIS",
+   "date": "2023",
+   "url": "https://openalex.org/W7241316940",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S60"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Tokat İli Bağcılık Yapısı ve Yabancı Otlarla Mücadelede Üretici Davranışlarının Belirlenmesi",
+   "text": "Bu araştırmada, Tokat ili bağcılık yapısı ve üreticilerin yabancı otlarla mücadele konusundaki davranışlarını belirlemek amaçlanmıştır. Anket çalışması, Tokat Merkez, Erbaa, Niksar, Pazar, Turhal ve Zile ilçelerinde bağcılıkla uğraşan 100 üretici ile yüzyüze görüşülerek gerçekleştirilmiştir. Anket çalışmasında üreticilere, üretici profili, işletme yapısı ve yabancı ot ile mücadele konularında sorular yöneltilmiştir. Bölgede üretici yaşı fazla, bağ yaşı ise düşüktür. Yörede yoğun olarak Narince çeşidi yetiştirilmekte olup, hem yaprakları hem de üzümünden ticari olarak yararlanılmaktadır. Bağlarda goble ve kordon terbiye sistemleri uygulanırken, kış sulaması tercih edilmektedir. Ankete katılan üreticilerin; % 98’i yabancı ot ile mücadele ettiğini, % 40’ı sadece toprak işleme ile mücadele ettiğini, % 49’u çıkış sonrası dönemde herbisit uyguladığını ve % 56’sı uyguladığı herbisit hakkında bi",
+   "outlet": "Türkiye Teknoloji ve Uygulamalı Bilimler Dergisi",
+   "date": "2017",
+   "url": "https://openalex.org/W2987147215",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S61"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’de Üzüm Üretimi ve İhracat Performansı",
+   "text": "Uzum Turkiye’de onemli bir meyvelerden biridir. 2015 yili itibariyle ulke genelinde 461 bin hektar alanda 3.650 bin ton uzum uretilmektedir. En onemli uzum uretici bolgeler Ege, Akdeniz, Guney ve Bati Anadolu ve Marmara Bolgeleridir. 2015 yilinda Turkiye’nin uzum ihracati 570,4 milyon dolar olarak gerceklesmistir. Bu calismanin amaci Turkiye’nin uzum ihracatinda rekabetcilik duzeyini belirlemektir. Arastirmada Balassa’nin Aciklanmis Karsilastirmali Ustunlukler indeksi ile Vollrath indeksi kullanilmistir. Arastirmada kullanilan veriler Uluslararasi Ticaret Merkezi’nin veri tabanindan derlenmistir. Arastirma 2001-2015 donemini kapsamaktadir. Arastirma bulgularina gore Turkiye uzum ihracatinda rekabet gucune sahiptir. Turkiye’nin uzum ticaretindeki rekabet gucunun artirilmasi icin kaliteye, marka ve tanitima daha cok onem verilmelidir.",
+   "outlet": "Uludağ Üniversitesi Ziraat Fakültesi dergisi/Bursa uludağ üniversitesi ziraat fakültesi dergisi",
+   "date": "2017",
+   "url": "https://openalex.org/W2781859131",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S62"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Şırnak Yöresel Üzüm Çeşitlerinin Bazı Özelliklerinin Belirlenmesi",
+   "text": "Bu çalışma, 2018-2019 yılında Şırnak ili merkez ilçe, Uludere, Beytüşşebab, Güçlükonak, Silopi ve Cizre yöresi bağ alanlarında yetiştirilen yerli üzüm çeşitlerinin ve bunların kısa özelliklerinin tespit edilmesi amacı ile yürütülmüştür. Bu amaçla, uygulanan bağcılık tekniği ve üzüm çeşitleri hakkında yöre bağcılarından bilgi alınmış; hasattan hemen önce çeşitlerin bazı özellikleri belirlenmiş ve fotoğraflar çekilmiş; alınan salkım ve yaprak numuneleri bozulmayı önlemek için buzluk içerisinde laboratuvara getirilerek analizleri yapılmıştır. Projede; yetiştirilen çeşitlerin sinonimleri, şekil, renk, ağırlık, kabuk kalınlığı gibi tane özellikleri, salkım iriliği ve sıklığı, şırada kuru madde ve asit miktarı ile pH, Şıra randımanı, olgunluk zamanı, kullanım amacı ve yaygınlık durumu incelenmiştir. Söz konusu bu özelliklerin belirlenmesinde IBPGR, OIV ve UPOV tarafından yayınlanan 'Descriptor",
+   "outlet": "ÇOMÜ Ziraat Fakültesi Dergisi",
+   "date": "2020",
+   "url": "https://doi.org/10.33202/comuagri.740162",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S63"
+  },
+  {
+   "type": "paper",
+   "lang": "tr",
+   "title": "Türkiye’nin Çekirdeksiz Kuru Üzüm İhracat Potansiyeli",
+   "text": "Turkiye cekirdeksiz kuru uzum uretiminde 2016/2017 uretim sezonunda %24.92’lik pay ile dunyada birinci sirada yer almaktadir. Turkiye’yi ABD, Cin, Iran ve Ozbekistan takip etmektedir. Iklim faktorlerine bagli olarak dunya cekirdeksiz kuru uzum uretiminde dalgalanmalar yasanmaktadir. Dunya cekirdeksiz kuru uzum ihracat hacmi, yillara gore degismekle birlikte, yaklasik 750 bin ton civarindadir. 2016/2017 ihracat doneminde, dunya ihracati 774.714 ton olup Turkiye’nin payi %34’tur. Ayni zamanda, uretilen uzumun yaklasik %85’ini ihrac etmesiyle; dunya cekirdeksiz kuru uzum piyasasinda da soz sahibi bir ulkedir. Dunya ihracatinda, Turkiye’yi; Iran, ABD, Ozbekistan ve Sili izlemektedir. Turkiye’de cekirdeksiz kuru uzum ihracati genel olarak Izmir’den yapilmaktadir. Ayrica Izmir Ticaret Borsasi’nda islem gormekte ve piyasa burada gerceklesmektedir. Turkiye’nin cekirdeksiz kuru uzum uretiminde te",
+   "outlet": "Isparta University of Applied Sciences - AVESIS",
+   "date": "2019",
+   "url": "https://openalex.org/W3003908393",
+   "countries": [],
+   "via": "OpenAlex",
+   "id": "S64"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Solución a un problema de Rendimiento en MySQL. Optimización de UVa Online Judge",
+   "text": "El presente trabajo se enmarca en el campo de la adecuada gestión de datos para la optimi-zación de un proyecto de formación asistida por ordenador. Sobre la base de que el proceso de aprendizaje debe hacerse de forma automática, los usuarios necesitan poder acceder al gran volumen de información que se acumula en el momento preciso y de la forma más ágil y rápida posible. Tras dar una visión completa de los aspectos implicados en el trabajo de optimización de ba-ses de datos relacionales y más concretamente del gestor de base de datos MySQL, se proce-de a analizar el efecto sobre el rendimiento a través de distintas herramientas. Para ilustrar todo el trabajo utilizamos un caso real, un juez automático que está funcionando en la Universidad de Valladolid (UVa) desde hace casi 20 años y ha recibido más de 16 millo-nes de programas informáticos para comprobar si resuelven o no alguno de l",
+   "outlet": "UVaDOC UVaDOC University of Valladolid Documentary Repository (University of Valladolid)",
+   "date": "2015",
+   "url": "https://openalex.org/W2237279348",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S65"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Low cost UVA-LED as a radiation source for the photo-Fenton process: a new approach for micropollutant removal from urban wastewater",
+   "text": "",
+   "outlet": "Photochemical & Photobiological Sciences",
+   "date": "2017",
+   "url": "https://doi.org/10.1039/c6pp00245e",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S66"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "UVA-LED Technology’s Treatment Efficiency and Cost in a Competitive Trial Applied to the Photo-Fenton Treatment of Landfill Leachate",
+   "text": "The objective of this trial was to assess the application of UVA-LED technology as an alternative source of irradiation for photo-Fenton processes, aiming to reduce treatment costs and provide a feasible treatment for landfill leachate. An optimized combination of coagulation with ferric chloride followed by photo-Fenton treatment of landfill leachate was optimized. Three different radiation sources were tested, namely, two conventional high-pressure mercury-vapor immersion lamps (100 W and 450 W) and a custom-designed 8 W 365 nm UVA-LED lamp. The proposed treatment combination resulted in very efficient degradation of landfill leachate (COD removal = 90%). The coagulation pre-treatment removed about 70% of the COD and provided the necessary amount of iron for the subsequent photo-Fenton treatment, and it further favored this process by acidifying the solution to an optimum initial pH of",
+   "outlet": "Processes",
+   "date": "2021",
+   "url": "https://doi.org/10.3390/pr9061026",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S67"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Combining Coagulation and Electrocoagulation with UVA-LED Photo-Fenton to Improve the Efficiency and Reduce the Cost of Mature Landfill Leachate Treatment",
+   "text": "This study focused on the reduction of the treatment cost of mature landfill leachate (LL) by enhancing the coagulation pre-treatment before a UVA-LED photo-Fenton process. A more efficient advanced coagulation pretreatment was designed by combining conventional coagulation (CC) and electro-coagulation (EC). Regardless of the order in which the two coagulations were applied, the combination achieved more than 73% color removal, 80% COD removal, and 27% SUVA removal. However, the coagulation order had a great influence on both final pH and total dissolved iron, which were key parameters for the UVA-LED photo-Fenton post-treatment. CC (pH = 5; 2 g L-1 of FeCl36H2O) followed by EC (pH = 5; 10 mA cm-2) resulted in a pH of 6.4 and 100 mg L-1 of dissolved iron, whereas EC (pH = 4; 10 mA cm-2) followed by CC (pH = 6; 1 g L-1 FeCl36H2O) led to a final pH of 3.4 and 210 mg L-1 dissolved iron. Thi",
+   "outlet": "Molecules",
+   "date": "2021",
+   "url": "https://doi.org/10.3390/molecules26216425",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S68"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Skin color-specific and spectrally-selective naked-eye dosimetry of UVA, B and C radiations",
+   "text": "Spectrally-selective monitoring of ultraviolet radiations (UVR) is of paramount importance across diverse fields, including effective monitoring of excessive solar exposure. Current UV sensors cannot differentiate between UVA, B, and C, each of which has a remarkably different impact on human health. Here we show spectrally selective colorimetric monitoring of UVR by developing a photoelectrochromic ink that consists of a multi-redox polyoxometalate and an e- donor. We combine this ink with simple components such as filter paper and transparency sheets to fabricate low-cost sensors that provide naked-eye monitoring of UVR, even at low doses typically encountered during solar exposure. Importantly, the diverse UV tolerance of different skin colors demands personalized sensors. In this spirit, we demonstrate the customized design of robust real-time solar UV dosimeters to meet the specific",
+   "outlet": "Nature Communications",
+   "date": "2018",
+   "url": "https://doi.org/10.1038/s41467-018-06273-3",
+   "countries": [
+    "AU",
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S69"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Treatment of mature landfill leachate by electrocoagulation followed by Fenton or UVA-LED photo-Fenton processes",
+   "text": "The main objective of this study is to optimize a two-step treatment for mature landfill leachate consisting of electrocoagulation (EC) followed by Fenton or UVA-LED photo-Fenton processes aiming to provide a more efficient and feasible alternative treatment strategy that also increases biodegradability and decreases conductivity. Although 5 mA cm−2 EC is cheaper than 10 mA cm−2 EC per kg of removed COD (0.63 vs. 0.89 € kgCOD−1), it achieved the half total COD removal (13% compared to 26%), and the low residual iron concentration (100 mg L−1) that remained at the end of the process made necessary a long treatment time to perform the posterior Fenton (48 h) or UVA-LED photo-Fenton (6 h) process. When EC was performed at 10 mA cm−2, the residual iron concentration (220 mg L−1) was high enough to reduce treatment time by one half for both Fenton processes. Consequently, treatment cost decre",
+   "outlet": "Journal of the Taiwan Institute of Chemical Engineers",
+   "date": "2021",
+   "url": "https://doi.org/10.1016/j.jtice.2021.02.018",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S70"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Obtención de taninos a partir de la pepita de uva",
+   "text": "En este trabajo se ha diseñado una planta piloto para la extracción de taninos a partir de pomada de uva (pepitas de uva, hollejos y tallos), con una capacidad de tratamiento de 18 kg/día de pomada, para obtener 6.7 kg/día de concentrado tánico del 14% en peso. La instalación consta de un extractor discontinuo de tanque agitado (50 L), una centrifuga de tazón tubular para separar el sólido agotado del extracto y una etapa final de concentración del licor tánico mediante membranas de ultrafiltración. El estudio se completa con un análisis de costes, un estudio del impacto medioambiental y aspectos básicos de seguridad de la planta. Palabras clave: Taninos, pepita de uva, extracción, ultrafiltración. This work provides the design of a pilot plant for the extraction of tannins from grape pomace (grape seeds, skins and stalks). The treatment capacity is 18 kg/day of grape pomace, in order to",
+   "outlet": "UVaDOC UVaDOC University of Valladolid Documentary Repository (University of Valladolid)",
+   "date": "2015",
+   "url": "https://openalex.org/W2210057095",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S71"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Utilización de agentes de abscisión de la uva para optimizar la vendimia mecanizada",
+   "text": "La mecanización de la vendimia constituye una oportunidad de reducir los costes del cultivo, ademas de reducir el tiempo de ejecución, lo cual permite ajustarse mejor al óptimo de madurez de la uva. La vendimia mecanizada produce daños mecánicos sobre las uvas y libera mosto susceptible de ser oxidado, pudiendo provocar maceraciones o fermentaciones incontroladas, que afectarían negativamente la calidad del vino. En la presente Tesis Doctoral se ha estudiado el potencial interés de la aplicación en prevendimia de diferentes agentes de abscisión de la vua como técnica para facilitar la recolección mecanizada y obtener mostos y vinos de mayor calidad. Los resultados obtenidos confirman el interés del etefón, metil jasmonanto y ácido 1-aminociclopropano-1-carbxílico como agente de abscisión del fruto de la vid, y ponen de manifiesto la utilidad potencial de las aplicaciones combinadas de me",
+   "outlet": "UVaDOC UVaDOC University of Valladolid Documentary Repository (University of Valladolid)",
+   "date": "2015",
+   "url": "https://doi.org/10.35376/10324/16204",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S72"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Efectos beneficiosos de algunos polifenoles de la uva sobre la salud",
+   "text": "Las uvas contienen una gran variedad de compuestos fenólicos entre los que se encuentra el resveratrol. En los últimos años se han realizado numerosos estudios que demuestran los efectos beneficiosos de la ingesta de este compuesto, sobre el tratamiento y la prevención de diversas enfermedades incluyendo las neurodegenerativas como es el Alzheimer; enfermedad para la cual no existe un tratamiento eficaz. Es por ello que el potencial terapéutico del resveratrol ha atraído el interés de múltiples investigadores. Las propiedades del resveratrol son debidas fundamentalmente a su acción antioxidante, antiinflamatoria, su capacidad como quelante de metales y de activar SIRT1. Sin embargo, su baja biodisponibilidad y solubilidad dificultan enormemente su aplicación terapéutica. En esta revisión sintetizaremos las propiedades del resveratrol que le confieren efectos neuroprotectores, el problema",
+   "outlet": "Docta Complutense (Universidad Complutense de Madrid)",
+   "date": "2015",
+   "url": "https://openalex.org/W2912561942",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S73"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Photocatalytic activation of peroxymonosulfate (PMS) by novel mesoporous Ag/ZnO@NiFe2O4 nanorods, inducing radical-mediated acetaminophen degradation under UVA irradiation",
+   "text": "",
+   "outlet": "Chemosphere",
+   "date": "2021",
+   "url": "https://doi.org/10.1016/j.chemosphere.2021.130271",
+   "countries": [
+    "ES",
+    "IR"
+   ],
+   "via": "OpenAlex",
+   "id": "S74"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Photoelectro-Fenton treatment of pesticide triclopyr at neutral pH using Fe(III)–EDDS under UVA light or sunlight",
+   "text": "",
+   "outlet": "Environmental Science and Pollution Research",
+   "date": "2020",
+   "url": "https://doi.org/10.1007/s11356-020-11421-8",
+   "countries": [
+    "BR",
+    "ES",
+    "HK"
+   ],
+   "via": "OpenAlex",
+   "id": "S75"
+  },
+  {
+   "type": "paper",
+   "lang": "es",
+   "title": "Las nuevas geografías de la producción global de uva de mesa: procesos de desigualdad y diversidad local",
+   "text": "El objeto del presente artículo son las tendencias de desarrollo desigual y estratificación social en las nuevas geografías productivas de uva de mesa. En estas geografías, las nuevas variedades de uva sin semilla o uva apirena plantean una nueva norma global de producción, consumo y competitividad. La hipótesis de trabajo considera que estas “uvas globales” y sus exigencias inversoras, muy especialmente en tecnología e investigación, así como sus altos costes laborales, configuran las fuerzas de fondo que operan en la constitución de una estructura social del territorio desigual, dadas las dificultades de los pequeños agricultores para mantener sus producciones y la asalarización precaria que se deriva de la búsqueda sistemática de abaratamiento de los costes del trabajo. La investigación empírica se ha realizado en tres zonas productoras de uva de mesa: la Región de Murcia, el Vall de ",
+   "outlet": "AGER. Revista de Estudios sobre Despoblación y Desarrollo Rural",
+   "date": "2018",
+   "url": "https://doi.org/10.4422/ager.2018.05",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S76"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Chemical hazards in grapes and wine, climate change and challenges to face",
+   "text": "",
+   "outlet": "Food Chemistry",
+   "date": "2020",
+   "url": "https://doi.org/10.1016/j.foodchem.2020.126222",
+   "countries": [
+    "ES",
+    "FR"
+   ],
+   "via": "OpenAlex",
+   "id": "S77"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Advancements in deep learning for accurate classification of grape leaves and diagnosis of grape diseases",
+   "text": "Plant diseases cause significant agricultural losses, demanding accurate detection methods. Traditional approaches relying on expert knowledge may be biased, but advancements in computing, particularly deep learning, offer non-experts effective tools. This study focuses on fine-tuning cutting-edge pre-trained CNN and vision transformer models to classify grape leaves and diagnose grape leaf diseases through digital images. Our research examined a PlantVillage dataset, which comprises 4062 leaf images distributed across four categories. Additionally, we utilized the Grapevine dataset, consisting of 500 leaf images. This dataset is organized into five distinct groups, with each group containing 100 images corresponding to one of the five grape types. The PlantVillage dataset focuses on four classes related to grape diseases, namely Black Rot, Leaf Blight, Healthy, and Esca leaves. On the o",
+   "outlet": "Journal of Plant Diseases and Protection",
+   "date": "2024",
+   "url": "https://doi.org/10.1007/s41348-024-00896-z",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S78"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Grapes and Wine",
+   "text": "Grape and Wine is a collective book composed of 18 chapters that address different issues related to the technological and biotechnological management of vineyards and winemaking. It focuses on recent advances, hot topics and recurrent problems in the wine industry and aims to be helpful for the wine sector. Topics covered include pest control, pesticide management, the use of innovative technologies and biotechnologies such as non-thermal processes, gene editing and use of non-Saccharomyces, the management of instabilities such as protein haze and off-flavors such as light struck or TCAs, the use of big data technologies, and many other key concepts that make this book a powerful reference in grape and wine production. The chapters have been written by experts from universities and research centers of 9 countries, thus representing knowledge, research and know-how of many regions worldw",
+   "outlet": "IntechOpen eBooks",
+   "date": "2021",
+   "url": "https://doi.org/10.5772/intechopen.95210",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S79"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Farmers' Views on Organic Grape Production in Adıyaman Province: Method Adoption and Problems",
+   "text": "Healthy life in a sustainable environment is possible with accessible food production. The Covid-19 epidemic is a serious threat worldwide. This epidemic has revealed the importance of agricultural products. One of the most important areas of the epidemic affecting the whole world is exports; however, increased demand for agricultural products and exports in the epidemic process in Turkey. Turkey has a say in the trade of seedless dried grapes in the world. Seedless dried grape is on the healthy products list of the WHO. In 2019/2020, it had a share of 36% of world exports (with 246 thousand tons of export). This study was performed to evaluate their thoughts and farmers’ problems with the adoption of organic farming in Besni district of Adıyaman. The research conducted in-depth interviews with the farmers producing organic grapes. Also, a face-to-face survey was conducted with 50 farmer",
+   "outlet": "Turkish Journal of Agriculture - Food Science and Technology",
+   "date": "2023",
+   "url": "https://doi.org/10.24925/turjaf.v11i10.1791-1797.5205",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S80"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "A Study on the Determination of Socio-Economic Status and Their Problems of Grape Producers in Nevşehir Province",
+   "text": "Vitis vinifera L. is the most common species of vines, which is spread over a wide area and the widely cultivated in the world. Viticulture in Nevşehir province dates back to ancient times. The aim of this study is to analyze the socio-economic status of the grape producers in Nevşehir province, to determine their problems and to suggest solutions. For this purpose, a survey study was applied to 165 grape producers in Nevşehir province. According to the results of the survey study, it was determined that producers dealing with viticulture were old, young people were not interested in viticulture, the education level of the producers was low, the input costs of viticulture were high, especially the wine industry couldn’t be developed, the income of viticulture was low compared to tourism or other sectors.",
+   "outlet": "DergiPark",
+   "date": "2021",
+   "url": "https://openalex.org/W4226277516",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S81"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Biorefinery Concept for the Industrial Valorization of Grape Processing By-Products",
+   "text": "",
+   "outlet": "Elsevier eBooks",
+   "date": "2017",
+   "url": "https://doi.org/10.1016/b978-0-12-809870-7.00002-8",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S82"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Microbiome dynamics during spontaneous fermentations of sound grapes in comparison with sour rot and Botrytis infected grapes",
+   "text": "",
+   "outlet": "International Journal of Food Microbiology",
+   "date": "2018",
+   "url": "https://doi.org/10.1016/j.ijfoodmicro.2018.05.016",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S83"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Editorial: Origins and Domestication of the Grape",
+   "text": "Domestication is the most important genetic process of selection driven by humans that transformed wild forms into domesticated crops modifying morphological and genetic traits. The domesticated grapevine (Vitis vinifera L.) belongs together with about another 70 species to the Vitis genus (Wen et al., 2018) and being one of the oldest and extensively cultivated fruit crops is a fascinating subject for evolutionary studies. Archaeological data suggest that domestication of the grapevine began 6,000–8,000 years ago in the Transcaucasian region, between the Black Sea and Iran, from populations of V. vinifera subsp. sylvestris (Zohary and Hopf, 1993). Starting from the primary center of domestication, cultivated varieties were spread by humans through Southern Greece to the Mediterranean region. This pattern of domestication has been recently confirmed by molecular data (Myles et al., 2011;",
+   "outlet": "Frontiers in Plant Science",
+   "date": "2020",
+   "url": "https://doi.org/10.3389/fpls.2020.01176",
+   "countries": [
+    "ES",
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S84"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Recruiting grape‐isolated antagonistic yeasts for the sustainable bio‐management of Botrytis cinerea on grapes",
+   "text": "Botrytis cinerea is the causative agent of grey mould disease in grapes, which was linked to significant postharvest losses. This study examined three grape‐isolated yeasts (Metschnikowia aff. fructicola, Metschnikowia pulcherrima, and Hansenispora uvarum) through in vitro and in vivo tests on detached grape berries against grey mould, as well as the elucidation of their possible mechanisms of action. The antifungal mechanism of action of yeasts was determined by the lytic enzyme activity, inhibition of spore germination, biofilm activity, iron depletion, diffusible metabolites, wound‐site colonisation, mycocin, and volatile organic compounds (VOCs) production. The highest in vitro efficacy (83.13%) was observed on M. aff. fructicola, followed by M. pulcherrima (82.10%) and H. uvarum (71.66%). Metschnikowia yeasts exhibited comparable enzyme activities, including protease, β‐1,3 glucanas",
+   "outlet": "Food and Energy Security",
+   "date": "2024",
+   "url": "https://doi.org/10.1002/fes3.528",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S85"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Ozone Improves the Aromatic Fingerprint of White Grapes",
+   "text": "Ozone, a powerful oxidative stressor, has been recently used in wine industry as sanitizing agent to reduce spoilage microflora on grapes. In this study, we evaluated ozone-induced metabolic and molecular responses during postharvest grape dehydration. Ozone increased the contents of total volatile organic compounds (VOCs), which have a great impact on the organoleptic properties of grapes and wines. Among terpenes, responsible for floral and fruity aroma, linalool, geraniol and nerol were the major aromatic markers of Moscato bianco grapes. They were significantly affected by the long-term ozone treatment, increasing their concentration in the last phases of dehydration (>20% weight loss). At molecular level, our results demonstrated that both postharvest dehydration and ozone exposure induce the biosynthesis of monoterpenes via methylerythritol phosphate (MEP) pathway and of aldehydes ",
+   "outlet": "Scientific Reports",
+   "date": "2017",
+   "url": "https://doi.org/10.1038/s41598-017-16529-5",
+   "countries": [
+    "ES",
+    "IT"
+   ],
+   "via": "OpenAlex",
+   "id": "S86"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "The Effects of Grape Polysaccharides Extracted from Grape By-Products on the Chemical Composition and Sensory Characteristics of White Wines",
+   "text": "There is an increasing interest in the valorization of wine waste by-products. Grape pomace/marc can be an important source of polyphenols but also of polysaccharides (PSs). Therefore, the aim of this work was to extract PSs from grape pomace and musts and incorporate them into wines to improve their quality and valorize these residues. Two white wines were elaborated and treated with four different PS extracts obtained from white grape pomace, white must, a wine purified extract rich in RG-II, and commercial inactivated yeasts. In general, the use of grape PSs extracted from grape pomace or must improve some characteristics of wine, increasing the polysaccharide and volatile concentrations. These PS extracts can be useful to modulate some taste attributes such as an excess of acidity and bitterness and can also prevent the loss of volatile compounds associated with fruity and floral not",
+   "outlet": "Molecules",
+   "date": "2022",
+   "url": "https://doi.org/10.3390/molecules27154815",
+   "countries": [
+    "ES",
+    "FR"
+   ],
+   "via": "OpenAlex",
+   "id": "S87"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Mitigating the constraints of high temperature and low humidity conditions of climate change on grapevine physiology and grape quality with iron and calcite pulverizations",
+   "text": "Analysis of physiological adaptive mechanisms developed by grapevines to deal with environmental adversities is of prime strategy to maintain more efficient viticulture. In this context, certain exogenous treatments have been tested for effectiveness on enhancement of the grapevine growth against to constraints such as climatic extremes among which drought and high temperature predominate. Iron and micronized calcite pulverizations were performed three times during the vegetation period to soilless grown five years old grapevines of ‘Italia’ cultivar in controlled glasshouse in order to assess their possible effects on certain physiological and agronomic features of the vines imposed to mild stress condition of elevated air temperature (with midday means around 37.5±5.6 5 °C), decreased humidity in both air and growth substrate. Fe treatment increased the stomatal conductance in the hott",
+   "outlet": "International Journal of Agriculture Environment and Food Sciences",
+   "date": "2020",
+   "url": "https://doi.org/10.31015/jaefs.2020.4.13",
+   "countries": [
+    "TR"
+   ],
+   "via": "OpenAlex",
+   "id": "S88"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Microencapsulation of Grape Seed Extracts",
+   "text": "",
+   "outlet": "Elsevier eBooks",
+   "date": "2015",
+   "url": "https://doi.org/10.1016/b978-0-12-800350-3.00023-6",
+   "countries": [
+    "ES",
+    "US"
+   ],
+   "via": "OpenAlex",
+   "id": "S89"
+  },
+  {
+   "type": "paper",
+   "lang": "en",
+   "title": "Development and characterization of new microsatellite markers for grape",
+   "text": "Thirty five new grape microsatellite markers were developed under an international consortium involving AGROGENE. These loci were amplified in 41 Spanish cultivars of V. vinifera. Eleven of the markers were polymorphic and informative in V. vinifera. Twelve were monomorphic and of the remaining markers one was polymorphic but less useful because individuals amplified more than two bands and the rest had amplification problems. The number of alleles detected for the 11 informative markers ranged from 4 to 12, with heterozygosity values ranging from 0.6 to 0.8. Primer sequences are reported for these markers.",
+   "outlet": "Vitis",
+   "date": "2015",
+   "url": "https://doi.org/10.5073/vitis.2004.43.175-178",
+   "countries": [
+    "ES"
+   ],
+   "via": "OpenAlex",
+   "id": "S90"
+  }
+ ],
+ "problems": [
+  {
+   "category": "pest_disease",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "researcher",
+    "media"
+   ],
+   "sources": [
+    "S11",
+    "S51",
+    "S59",
+    "S85"
+   ],
+   "tr": {
+    "title": "Hastalık baskısı ve ilaçlama uygulamalarının yüksek karbon ayak izi",
+    "statement": "Bağlarda sam hastalığı ve Botrytis cinerea gibi patojenler verim ve kalite kaybına neden olmakta, üreticiler teknik mücadele desteğinden yoksun kalmaktadır. Gaziantep'te hastalık ve zararlılarla mücadele en büyük üretim sorunu olarak öne çıkarken, Tekirdağ'da yapılan analizler üzüm üretiminde en yüksek karbon emisyonunun ilaçlama işlemlerinden kaynaklandığını ortaya koymaktadır.",
+    "existing": "Kimyasal fungisit/pestisit uygulamaları ve biyolojik mücadelede antagonist mayaların (Metschnikowia türleri) kullanımı.",
+    "shortcoming": "Geleneksel yoğun ilaçlama yüksek karbon salımına ve girdi maliyetine yol açmakta; biyolojik ajanların yaygın saha kullanımı henüz kısıtlı kalmaktadır.",
+    "doubt": "",
+    "impact": "Tekirdağ'da üzüm üretiminde en yüksek karbon emisyon değeri 5.286,62 kgCO2/ha ile ilaçlama işleminde saptanmıştır."
+   },
+   "en": {
+    "title": "Disease pressures and heavy carbon footprint of vineyard spraying operations",
+    "statement": "Pathogens such as 'sam' disease and Botrytis cinerea cause severe crop and postharvest losses in vineyards, with growers often lacking technical guidance. In Gaziantep, disease and pest management is cited as a primary production hurdle, while field assessments in Tekirdağ show that chemical pesticide spraying represents the highest carbon emission source in grape farming.",
+    "existing": "Conventional chemical spraying and experimental biocontrol using antagonistic yeasts (e.g., Metschnikowia species).",
+    "shortcoming": "Intensive chemical spraying causes elevated operational carbon footprints and high input costs; commercial adoption of biocontrol agents remains limited.",
+    "doubt": "",
+    "impact": "In Tekirdağ, pesticide spraying generated the highest carbon emission in grape production at 5,286.62 kgCO2/ha."
+   },
+   "strength": "strong",
+   "id": "c25-P1"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "federation",
+    "media"
+   ],
+   "sources": [
+    "S1",
+    "S6",
+    "S8",
+    "S9",
+    "S13",
+    "S19",
+    "S21",
+    "S24",
+    "S30",
+    "S31",
+    "S32",
+    "S39",
+    "S40",
+    "S41",
+    "S43"
+   ],
+   "tr": {
+    "title": "Artan girdi maliyetlerine karşılık üzüm alım fiyatlarının maliyetin altında kalması ve ürünün dalında kalması",
+    "statement": "Hem Türkiye'de hem de İspanya'da bağcılar, artan girdi ve üretim maliyetlerine karşın üzüm fiyatlarının düşük kalması nedeniyle zarar etmektedir. Türkiye'de üreticiler kuru üzümün en az 150 TL olmasını talep ederken, alıcı bulunamaması veya ithalat baskısı yüzünden Elazığ ve diğer bölgelerde yüzlerce ton üzüm hasat edilemeyip dalında kalmaktadır. İspanya'da da Vinalopó, El Bierzo ve Ribera del Duero üreticileri maliyetlerini karşılayamamaktadır.",
+    "existing": "Coğrafi işaret tescili ve taban fiyat/sözleşme talepleri.",
+    "shortcoming": "Coğrafi işaretli ürünlerde dahi pazarlama garantisi sağlanamamakta, sözleşmeler üretim maliyetlerini karşılamaya yetmemektedir.",
+    "doubt": "Coğrafi işaret tescili alınması dahi ürünün elde kalmasını engelleyememiştir.",
+    "impact": "S1'de 200 ton üzümün dalında kaldığı belirtilmektedir. İspanya El Bierzo'da Mencía çeşidi üretimi 1,08 €/kg'a, Godello 0,70 €/kg'a; Ribera del Duero'da maliyet 0,79-1,09 €/kg'a ulaşmakta; Vinalopó'da 14,5 milyon kilo üretime rağmen çiftçiler maliyetleri karşılayamamaktadır."
+   },
+   "en": {
+    "title": "Grape prices falling below soaring production costs leading to unharvested crops",
+    "statement": "In both Turkey and Spain, viticulturists are operating at a loss as grape farmgate prices fail to cover escalating input and operational costs. In Turkey, growers require at least 150 TL/kg for raisins to sustain production, while lack of buyers and import competition leave hundreds of tons unpicked on the vine (e.g., Elazığ). In Spain, growers in Vinalopó, El Bierzo, and Ribera del Duero are similarly unable to break even.",
+    "existing": "Geographical Indication (GI) registrations and demands for mandatory cost-covering contracts.",
+    "shortcoming": "GI labeling fails to guarantee market absorption, and contracts often fall below real farm expenses.",
+    "doubt": "Geographical Indication certification alone has failed to prevent grapes from rotting on the vines.",
+    "impact": "200 tons of grapes remained unharvested on the vine in S1. In Spain, Mencía grape production costs reach up to 1.08 €/kg and Godello 0.70 €/kg in El Bierzo; Ribera del Duero averages 0.79-1.09 €/kg; and Vinalopó producers cannot cover costs despite 14.5 million kg produced."
+   },
+   "strength": "medium",
+   "id": "c25-P2"
+  },
+  {
+   "category": "labour",
+   "machine": true,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "media"
+   ],
+   "sources": [
+    "S33",
+    "S34",
+    "S37",
+    "S38",
+    "S42"
+   ],
+   "tr": {
+    "title": "Aşırı sıcakların hasadı öne çekmesi ve bağlarda kritik iş gücü açığı",
+    "statement": "İspanya'da aşırı sıcak hava dalgaları üzüm hasadını (vendimia) öne çekmekte ve tarlada ciddi bir iş gücü krizine yol açmaktadır. İşçilerin kısa süreli hasat dönemi için turizm ve hizmet sektörünü bırakmak istememesi nedeniyle üreticiler yabancı işçilere bağımlı kalmaktadır. Ayrıca Ribera del Duero'da iş gücü giderleri, üzüm üretim maliyetinin yarısından fazlasını oluşturmaktadır.",
+    "existing": "Kısa süreli yabancı tarım işçisi istihdamı ve hasat takvimini sıcak havaya göre öne çekme uygulamaları.",
+    "shortcoming": "İş gücü temini giderek zorlaşmakta, maliyetler artmakta ve yerel iş gücü bulunamamaktadır.",
+    "doubt": "",
+    "impact": "Ribera del Duero'da iş gücü toplam üretim maliyetinin yarısından fazlasını oluşturmakta; kg başına üretim maliyeti 0,79 ile 1,09 avro arasında seyretmektedir."
+   },
+   "en": {
+    "title": "Heatwaves advancing grape harvest and triggering critical vineyard labor shortages",
+    "statement": "In Spain, severe heatwaves are advancing the grape harvest (vendimia), triggering an acute field labor shortage. Seasonal workers are unwilling to leave hospitality jobs for short harvest windows, leaving viticulturists reliant on foreign labor. Furthermore, labor accounts for over half of total grape production costs in regions like Ribera del Duero.",
+    "existing": "Employing foreign seasonal workers and advancing harvest schedules according to heatwaves.",
+    "shortcoming": "Labor recruitment is increasingly difficult, costs are escalating, and local labor remains unavailable.",
+    "doubt": "",
+    "impact": "Labor accounts for more than half of grape production costs in Ribera del Duero, where production costs range between 0.79 and 1.09 euros per kilogram."
+   },
+   "strength": "medium",
+   "id": "c25-P3"
+  },
+  {
+   "category": "market_price",
+   "machine": false,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "farmer",
+    "researcher"
+   ],
+   "sources": [
+    "S46",
+    "S49",
+    "S50",
+    "S51",
+    "S81"
+   ],
+   "tr": {
+    "title": "Bağ alanlarının parçalılığı, kooperatif eksikliği ve pazarlama kanallarının yetersizliği",
+    "statement": "Türkiye genelinde bağcılık işletmeleri küçük ve aşırı parçalı arazilerde faaliyet göstermektedir (Manisa'da %51'i 1-5 dekar arası parsel, Tarsus'ta ortalama 12 dekar). Üretici örgütlenmesi ve kooperatiflerin yetersizliği, üreticileri az sayıda tüccara bağımlı kılmaktadır. Diyarbakır Ergani'de üreticilerin %43,3'ü ürününün yalnızca %0-25'ini satabilmekte, Nevşehir'de ise genç nüfusun sektörü terk etmesi ve üreticilerin yaşlanması bağcılığın sürdürülebilirliğini tehdit etmektedir.",
+    "existing": "Yerel tüccarlara doğrudan satış, sofralık tüketim veya pekmez/sirke gibi geleneksel yan ürünlere işleme.",
+    "shortcoming": "Tüccar sayısının azlığı alım fiyatlarını baskılamakta; işleme tesislerinin yetersizliği nedeniyle ürünün büyük kısmı pazarlanamamaktadır.",
+    "doubt": "",
+    "impact": "Gaziantep'te bağ alanı 317 bin dekardan 162 bin dekara gerilemiştir. Ergani'de bağcıların %21,9'u faaliyeti kârsız bulmakta, %43,3'ü üretiminin en fazla dörtte birini satabilmektedir. Tarsus'ta üretici geliri ortalama 11.498 TL düzeyinde kalmıştır."
+   },
+   "en": {
+    "title": "Land fragmentation, lack of cooperatives, and structural marketing bottlenecks",
+    "statement": "Grape growing in Turkey is hampered by small and fragmented parcels (51% of Mevlana grape growers in Manisa operate plots of 1-5 decares; average 12 decares in Tarsus). A lack of strong producer cooperatives leaves growers dependent on a few middleman traders. In Ergani (Diyarbakır), 43.3% of growers can only sell between 0% and 25% of their total harvest, while aging farm demographics in Nevşehir threaten industry viability.",
+    "existing": "Farmgate sales to local traders, table grape sales, or home processing into molasses and vinegar.",
+    "shortcoming": "A limited buyer base depresses prices, and local processing infrastructure is insufficient to absorb commercial volumes.",
+    "doubt": "",
+    "impact": "Vineyard area in Gaziantep dropped from 317,000 to 162,000 decares. In Ergani, 21.9% of farmers find viticulture unprofitable and 43.3% can only market 0-25% of their output; Tarsus grape income averaged 11,498 TL."
+   },
+   "strength": "medium",
+   "id": "c25-P4"
+  },
+  {
+   "category": "soil",
+   "machine": true,
+   "region": [
+    "TR"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S57",
+    "S61"
+   ],
+   "tr": {
+    "title": "Bağ alanlarında yaygın yabancı ot istilası ve kimyasal herbisit kullanımındaki bilinç eksikliği",
+    "statement": "Tokat bağ alanlarında yapılan sürveylerde 28 familyaya ait 67 yabancı ot türünün varlığı saptanmıştır. Bağcıların %98'i yabancı otla mücadele yürüttüğünü, %49'u çıkış sonrası herbisit kullandığını belirtmesine rağmen, herbisit uygulayan üreticilerin %56'sı kullandığı kimyasal hakkında teknik bilgiye sahip değildir; bu durum hatalı ve verimsiz kimyasal mücadelesine neden olmaktadır.",
+    "existing": "Geleneksel toprak işleme (üreticilerin %40'ı sadece toprak işleme yapmaktadır) ve çıkış sonrası kimyasal herbisit uygulamaları.",
+    "shortcoming": "Üreticilerin yarıdan fazlasının kullandığı kimyasallar hakkında bilgisiz olması direnç ve çevre riskleri doğurmakta; yalnızca toprak işleme ise kök yapısına ve toprak erozyonuna zarar verebilmektedir.",
+    "doubt": "",
+    "impact": "Tokat'ta 53 bağda 28 familyaya ait 59 cins ve 67 yabancı ot türü saptanmıştır; üreticilerin %56'sı kullandığı herbisit hakkında bilgi sahibi değildir."
+   },
+   "en": {
+    "title": "Widespread weed infestation in vineyards and lack of grower knowledge on chemical herbicides",
+    "statement": "Surveys across vineyards in Tokat revealed 67 weed species across 28 families. Although 98% of growers actively fight weeds and 49% apply post-emergence herbicides, 56% of those applying herbicides lack basic technical knowledge about the chemicals they use, leading to improper and inefficient chemical treatments.",
+    "existing": "Mechanical tillage (practiced exclusively by 40% of growers) and post-emergence chemical herbicide spraying.",
+    "shortcoming": "Over half of growers lack herbicide knowledge, raising risks of chemical resistance and environmental harm, while repeated tillage can damage vine root architecture and soil structure.",
+    "doubt": "",
+    "impact": "Surveys across 53 vineyards identified 67 weed species across 28 families; 56% of herbicide-using growers report having no technical knowledge regarding the active ingredients."
+   },
+   "strength": "medium",
+   "id": "c25-P5"
+  },
+  {
+   "category": "harvest_mech",
+   "machine": true,
+   "region": [
+    "ES"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S72"
+   ],
+   "tr": {
+    "title": "Makineli üzüm hasadında tanelerin mekanik zarar görmesi ve şıra oksidasyonu",
+    "statement": "Makineli bağ hasadı işçilik maliyetlerini ve hasat süresini düşürme fırsatı sunsa da, mekanik sarsma ve toplama sırasında üzüm taneleri fiziksel zarar görmekte ve kontrolsüz şıra salımı gerçekleşmektedir. Serbest kalan şıra hızla oksitlenmekte, kontrolsüz maserasyon ve fermantasyon başlatarak nihai şarap kalitesini düşürmektedir.",
+    "existing": "Hasat öncesi meyve dökümünü kolaylaştırmak için etefon, metil jasmonat veya 1-aminosiklopropan-1-karboksilik asit (ACC) gibi absisyon ajanları uygulamak.",
+    "shortcoming": "Kimyasal absisyon ajanlarının optimum doz ve zamanlamasının hassasiyeti ve salkım üzerindeki değişken etkileri.",
+    "doubt": "",
+    "impact": ""
+   },
+   "en": {
+    "title": "Mechanical grape harvesting causing berry damage, must oxidation, and quality degradation",
+    "statement": "While mechanized harvesting reduces labor costs and harvest time, mechanical operations physically damage grape berries, releasing must that is prone to oxidation. This premature juice release triggers uncontrolled maceration and fermentation, negatively affecting wine quality.",
+    "existing": "Pre-harvest application of chemical abscission agents such as ethephon, methyl jasmonate, or ACC to facilitate mechanized detachment.",
+    "shortcoming": "Precision timing and dosing requirements for abscission chemicals, along with variable field responses.",
+    "doubt": "",
+    "impact": ""
+   },
+   "strength": "weak",
+   "id": "c25-P6"
+  },
+  {
+   "category": "input_cost",
+   "machine": false,
+   "region": [
+    "ES",
+    "global"
+   ],
+   "voices": [
+    "researcher"
+   ],
+   "sources": [
+    "S76"
+   ],
+   "tr": {
+    "title": "Çekirdeksiz sofralık üzüm dönüşümünün gerektirdiği yüksek teknoloji ve iş gücü maliyetleri",
+    "statement": "Küresel pazarda yükselen çekirdeksiz (apiren) üzüm çeşitleri, bağcılıkta yeni bir küresel standart oluştururken çok yüksek teknoloji, Ar-Ge ve patent yatırımı gerektirmektedir. Bu çeşitlerin yüksek iş gücü maliyetleri ve teknoloji gereksinimleri, küçük ölçekli aile işletmelerinin rekabet edemeyerek tasfiye olmasına ve tarımsal yapıda eşitsizliğin derinleşmesine yol açmaktadır.",
+    "existing": "Yeni çekirdeksiz çeşitlerin lisanslanması ve teknolojik altyapı yatırımları.",
+    "shortcoming": "Yüksek lisans ve teknoloji maliyetleri küçük üreticilerin finansman gücünü aşmakta, çalışma koşullarında güvencesiz asgari iş gücüne yönelmeyi tetiklemektedir.",
+    "doubt": "",
+    "impact": ""
+   },
+   "en": {
+    "title": "High capital, R&D, and labor barriers in transitioning to seedless table grape varieties",
+    "statement": "The global market dominance of patented seedless (apirena) table grape varieties imposes massive investment demands in technology and research alongside elevated labor costs. These financial and technical barriers exclude smallholder farmers who cannot afford the transformation, worsening structural inequality in grape-growing regions.",
+    "existing": "Licensing new patented varieties and investing in modernized vineyard infrastructure.",
+    "shortcoming": "High royalties and capital intensity exceed the financing capacity of small family farms, encouraging precarious cheap labor strategies.",
+    "doubt": "",
+    "impact": ""
+   },
+   "strength": "weak",
+   "id": "c25-P7"
+  }
+ ],
+ "rejected": [
+  {
+   "category": "water_climate",
+   "machine": false,
+   "region": [
+    "TR",
+    "ES"
+   ],
+   "voices": [
+    "farmer",
+    "researcher",
+    "media"
+   ],
+   "sources": [
+    "S17",
+    "S23",
+    "S35",
+    "S88"
+   ],
+   "tr": {
+    "title": "Aşırı sıcaklık ve zamansız yağışların rekolte kaybına ve kurutma hasarına yol açması",
+    "statement": "Aşırı sıcaklıklar ve düşük nem koşulları asma fizyolojisini olumsuz etkilemekte, Extremadura'da sofralık üzüm hasadını yarı yarıya düşürmektedir. Türkiye'de ise üreticiler gündüz aşırı sıcağından kaçınmak için hasadı sabahın erken saatlerine sıkıştırmakta, sergideki kuru üzümler ise hasat döneminde yağan zamansız yağışlar nedeniyle çürüyerek zarar görmektedir.",
+    "existing": "Hasadı erken sabah saatlerinde tamamlama; yapraktan demir ve mikronize kalsit püskürtme denemeleri.",
+    "shortcoming": "Açık hava kurutma sergilerini anlık yoğun yağışlardan korumak zordur; yapraktan besleme uygulamaları aşırı iklim stresini tamamen telafi edememektedir.",
+    "doubt": "",
+    "impact": "Extremadura'da aşırı sıcaklar sofralık üzüm hasadını yarı yarıya (%50) düşürmüştür."
+   },
+   "en": {
+    "title": "Extreme heat and unseasonal rainfall inducing yield collapses and drying damage",
+    "statement": "Extreme heatwaves and low humidity severely impair grapevine physiology, cutting Extremadura's table grape harvest in half. In Turkey, growers are forced to shift harvesting to early morning hours to escape daytime heat, while unseasonal rainfall damages raisins laid out on open drying grounds.",
+    "existing": "Scheduling harvests strictly during early morning hours; foliar sprays of iron and micronized calcite under heat stress.",
+    "shortcoming": "Open-air drying mats cannot be easily shielded against intense downpours; foliar interventions only partially mitigate severe heat stress.",
+    "doubt": "",
+    "impact": "Extreme heat reduced the table grape yield by half in Extremadura."
+   },
+   "issues": [
+    {
+     "kind": "unsourced_number",
+     "detail": [
+      "50"
+     ]
+    }
+   ]
+  }
+ ],
+ "not_found": {
+  "tr": "Kaynak paketinde modern soğuk hava depolama kapasiteleri ve bağlarda görülen külleme/mildiyö etmenlerine karşı fungisit direnç oranlarına dair güncel nicel veriler bulunamamıştır.",
+  "en": "The source packet lacks current quantitative data regarding modern cold storage capacities and fungicide resistance rates against powdery/downy mildew in vineyards."
+ },
+ "counts": {
+  "news": 45,
+  "paper": 45
+ },
+ "model": "gemini-3.8-flash",
+ "status": "ok"
+}

@@ -1,9 +1,9 @@
 {
- "started": "2026-12-30T16:31:18+00:00",
+ "started": "2027-01-01T16:55:13+00:00",
  "crops": [
-  "c20",
-  "c21",
-  "c22"
+  "c23",
+  "c24",
+  "c25"
  ],
  "models": [
   "gemini-3.8-flash",
@@ -13,30 +13,7 @@
   "gemini-2.5-flash"
  ],
  "results": {
-  "c20": {
-   "status": "ok",
-   "sources": 90,
-   "problems": 7,
-   "rejected": 0,
-   "log": [
-    "google_news/tr: 30",
-    "google_news/es: HTTPError",
-    "google_news/en: 30",
-    "google_news 3s",
-    "gdelt/turkey: HTTP 429",
-    "gdelt/turkey: HTTP 429",
-    "gdelt/spain: HTTP 429",
-    "gdelt/spain: HTTP 429",
-    "gdelt: 0",
-    "gdelt 97s",
-    "openalex/tr: 20",
-    "openalex/es: 12",
-    "openalex/en: 25",
-    "openalex 2s",
-    "gemini 660s"
-   ]
-  },
-  "c21": {
+  "c23": {
    "status": "ok",
    "sources": 90,
    "problems": 7,
@@ -45,43 +22,63 @@
     "google_news/tr: 30",
     "google_news/es: 30",
     "google_news/en: 30",
-    "google_news 4s",
-    "gdelt/turkey: HTTP 429",
-    "gdelt/turkey: HTTP 429",
-    "gdelt/spain: HTTP 429",
-    "gdelt/spain: HTTP 429",
+    "google_news 5s",
+    "gdelt/turkey: {}",
+    "gdelt/spain: {}",
     "gdelt: 0",
-    "gdelt 88s",
+    "gdelt 48s",
     "openalex/tr: 20",
-    "openalex/es: 7",
+    "openalex/es: 8",
     "openalex/en: 25",
     "openalex 2s",
-    "gemini 281s"
+    "gemini 444s"
    ]
   },
-  "c22": {
+  "c24": {
    "status": "ok",
    "sources": 90,
-   "problems": 7,
+   "problems": 6,
    "rejected": 0,
    "log": [
-    "google_news/tr: 30",
-    "google_news/es: 24",
+    "google_news/tr: 25",
+    "google_news/es: 30",
     "google_news/en: 30",
     "google_news 4s",
     "gdelt/turkey: HTTP 429",
     "gdelt/turkey: HTTP 429",
     "gdelt/spain: HTTP 429",
-    "gdelt/spain: HTTP 429",
+    "gdelt/spain: The specified phrase is too short.",
     "gdelt: 0",
-    "gdelt 85s",
-    "openalex/tr: 20",
+    "gdelt 88s",
+    "openalex/tr: 14",
     "openalex/es: 4",
     "openalex/en: 25",
-    "openalex 1s",
-    "gemini 111s"
+    "openalex 2s",
+    "gemini 246s"
+   ]
+  },
+  "c25": {
+   "status": "ok",
+   "sources": 90,
+   "problems": 7,
+   "rejected": 1,
+   "log": [
+    "google_news/tr: 30",
+    "google_news/es: 30",
+    "google_news/en: 30",
+    "google_news 5s",
+    "gdelt/turkey: HTTP 429",
+    "gdelt/turkey: HTTP 429",
+    "gdelt/spain: The specified phrase is too short.",
+    "gdelt: 0",
+    "gdelt 63s",
+    "openalex/tr: 20",
+    "openalex/es: 12",
+    "openalex/en: 25",
+    "openalex 2s",
+    "gemini 282s"
    ]
   }
  },
- "finished": "2026-12-30T16:54:38+00:00"
+ "finished": "2027-01-01T17:16:03+00:00"
 }

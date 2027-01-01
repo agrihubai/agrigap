@@ -1,0 +1,281 @@
+{
+ "id": "layer:c09:mulch:digi",
+ "created": "2027-01-01T06:53:02.578000+00:00",
+ "candidate": {
+  "id": "layer:c09:mulch:digi",
+  "type": "layer",
+  "crop": "c09",
+  "op": "mulch",
+  "layer": "digi",
+  "w": 3,
+  "tr": 0,
+  "es": 0,
+  "eu": 0,
+  "score": 0.903,
+  "regulations": [
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act"
+  ],
+  "target": "",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ],
+  "other_layer": "mech",
+  "other_w": 31
+ },
+ "query": "(cabbage) AND (mulch OR mulching OR \"plastic film\" OR \"film mulch\") AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+ "published": true,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.6-flash",
+   "date": "2027-01-01",
+   "status": "ok",
+   "reason": "",
+   "content": {
+    "relevant": true,
+    "relevance_reason": {
+     "tr": "Lahana yetiştiriciliğinde malç kullanımı altında bitki sayımı, eksik bitki tespiti ve otonom makine navigasyonu için yazılım ve yapay zekâ yöntemleri uygulanmaktadır.",
+     "en": "Software and AI methods are applied in cabbage cultivation under mulching for plant quantification, missing plant detection, and autonomous machine navigation."
+    },
+    "tr": {
+     "title": "Lahana Malçlama İş Adımında Yazılım ve Yapay Zekâ Teknolojileri",
+     "finding": "Bu analize göre taranan kaynaklarda malçlı lahana üretiminde YZ ile bitki sayımı ve otonom navigasyon üzerine odaklanıldığı, ancak zaman serisi ve görüntü işleme algoritmalarının entegrasyonunda eksiklikler olduğu görülmüştür.",
+     "problem": "Lahana malçlama sistemlerinde manuel sayım işçiliğinin yüksek olması, plastik malç ile bitki ayrıştırmasındaki renk ve ışık yansıma zorlukları ile YZ platformlarının eksik sayım (underestimation) yapma eğilimi temel sorunlardır.",
+     "existing": [
+      {
+       "what": "RPAS Hava Fotoğrafları ve YZ Platformları ile Bitki Sayımı",
+       "where": "Meksika",
+       "how": "Siyah plastik, beyaz plastik, saman ve çıplak toprak malç altında iki farklı tarımsal YZ platformu (Platform A ve B) kullanılarak lahana bitkileri sayılmıştır.",
+       "pros": "Platform A saman malçında %98,3 tahmin doğruluğu (Ps) ve % -1,7 tahmin hatası (Es) elde etmiştir.",
+       "cons": "Platformlar bitki tespitinde eksik sayım yapmış, doğrulama R² değerleri değişkenlik göstermiştir (0,41-0,91 ve 0,77-0,88).",
+       "source_dois": [
+        "10.32854/agrop.v17i11.3117"
+       ]
+      },
+      {
+       "what": "Çoklu Maske Füzyonu ve Dinamik Sıra Takip Algoritması",
+       "where": "Çin",
+       "how": "HSV renk modeline dayalı çoklu maske füzyon segmentasyonu ile lahana ve plastik malç ayrıştırılmış, dinamik sıra takibiyle navigasyon çizgisi elde edilmiştir.",
+       "pros": "Yanlış kenar tespitinde %94 azalma ve 0,24° ortalama açısal doğruluk sağlanmıştır.",
+       "cons": "İşlem sadece navigasyon odaklıdır; fenolojik gelişim izleme veya malç bozulma tespiti içermemektedir.",
+       "source_dois": [
+        "10.6919/icje.202506_11(6).0033"
+       ]
+      },
+      {
+       "what": "Çok Zamanlı İHA Ortomozaikleri ile Sayım Zamanlaması",
+       "where": "Meksika",
+       "how": "Phantom 4 RTK İHA ile dikim sonrası 12, 22, 32 ve 47. günlerde (DAT) alınan görüntülerle plastik malç altındaki lahanalar YZ ile sayılmıştır.",
+       "pros": "Malç renginden bağımsız olarak 32 DAT'ta en yüksek belirlilik katsayısına (R² = 0,90) ulaşılmıştır.",
+       "cons": "Erken (12-22 DAT) ve geç (47 DAT) evrelerde tespit doğruluğu düşmektedir.",
+       "source_dois": [
+        "10.15174/au.2026.4929"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "32 DAT Zamanlamalı HSV Renk Füzyonlu Bitki Sayım Yazılımı",
+       "how": "İHA ortomozaik görüntülerinde 32 DAT optimizasyon periyodu esas alınarak HSV renk modeli çoklu maske füzyonu ile malç ve lahana bitkileri ayrıştırılacak, eksik sayım hatası düşürülecektir.",
+       "difference": "Mevcut YZ platformlarının eksik sayım problemini, optimum uçuş penceresi (32 DAT) ve HSV renk füzyon algoritmasını birleştirerek aşar.",
+       "overcomes": [
+        "Doğruluk & hata payı",
+        "İşçilik & ergonomi"
+       ],
+       "effect_assumptions": "Manuel sayım işçiliğinin azalmasına ve doğru zamanda tek seferlik İHA uçuşu ile operasyon maliyetinin düşmesine bağlıdır.",
+       "regulation_fit": "AB Veri Yasası (eu-data-act) uyarınca İHA veri paylaşımına uygundur; AB Yapay Zekâ Yasası (eu-ai-act) kapsamındaki yüksek risk kısıtlamalarına dikkat edilmelidir.",
+       "premortem": "Aşırı yabancı ot örtüsü veya yaprakların malç yüzeyini tamamen kapatması durumunda renk ayrıştırma segmentasyonunun çökme riski bulunmaktadır.",
+       "min_experiment": "Farklı malç renklerinde 32 DAT'ta çekilmiş 50 İHA görüntüsü üzerinde HSV füzyon yazılımı çalıştırılarak Ps ve RMSE değerleri ölçülmelidir."
+      },
+      {
+       "title": "Malçlı Sıra Takibi için API Tabanlı Navigasyon Yazılım Hizmeti",
+       "how": "Otonom lahana hasat ve bakım makineleri için HSV renk füzyonu ve 0,24° açısal doğruluk sağlayan sıra takip algoritmasını modüler bir yazılım servisi (SaaS) olarak sunmak.",
+       "difference": "Donanım üreticilerine bağımlı olmadan AB Veri Yasası uyumlu açık veri arayüzleri ile otonom yönlendirme yazılımı sağlar.",
+       "overcomes": [
+        "Maliyet & yatırım",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "Makine imalatçılarının veya çiftçilerin ek donanım yatırımı yapmadan mevcut otonom sistemlerine yazılımı entegre edebilmesine bağlıdır.",
+       "regulation_fit": "AB Veri Yasası (eu-data-act) çerçevesinde makine verisi paylaşımını destekler ve Siber Dayanıklılık Yasası (eu-cra) siber güvenlik şartlarına uyum gerektirir.",
+       "premortem": "Tarla içi yoğun toz ve değişken ışık koşullarında kamera görüntülerinin bozulması sebebiyle sıra takip algoritmasının sapması.",
+       "min_experiment": "Bir otonom makine prototipinde yazılım servisini 1 hektarlık malçlı lahana alanında test ederek açısal sapma miktarını doğrulamak."
+      }
+     ]
+    },
+    "en": {
+     "title": "Software and AI Technologies in Cabbage Mulching Operation",
+     "finding": "According to this analysis, reviewed sources focus on AI-based plant quantification and autonomous navigation in mulched cabbage production, though gaps remain in integrating temporal and image processing algorithms.",
+     "problem": "Key problems in cabbage mulching systems include high manual counting labor costs, color and light reflection difficulties in separating plants from plastic mulch, and the underestimation tendency of AI platforms.",
+     "existing": [
+      {
+       "what": "Plant Quantification using RPAS Aerial Photographs and AI Platforms",
+       "where": "Mexico",
+       "how": "Cabbage plants cultivated under black plastic, white plastic, straw, and bare soil mulches were quantified using aerial images captured by RPAS and evaluated via two agricultural AI platforms (A and B).",
+       "pros": "Platform A achieved the highest estimation accuracy (Ps) of 98.3% and estimation error (Es) of -1.7% under straw mulch.",
+       "cons": "Both platforms exhibited plant underestimation, and determination coefficients varied widely (R² of 0.41-0.91 and 0.77-0.88).",
+       "source_dois": [
+        "10.32854/agrop.v17i11.3117"
+       ]
+      },
+      {
+       "what": "Multi-Mask Fusion and Dynamic Row-Tracking Algorithm",
+       "where": "China",
+       "how": "HSV color model-based multi-mask fusion segmentation was used to separate cabbage vegetation from plastic mulch, extracting navigation lines with dynamic row tracking.",
+       "pros": "Achieved a 94% reduction in false edge detection and an average angular accuracy of 0.24°.",
+       "cons": "Focuses strictly on navigation during maturity stage; lacks temporal growth monitoring or mulch degradation assessment.",
+       "source_dois": [
+        "10.6919/icje.202506_11(6).0033"
+       ]
+      },
+      {
+       "what": "Multitemporal UAV Orthomosaics for Quantification Timing",
+       "where": "Mexico",
+       "how": "Cabbage plants under plastic mulch were counted with AI applied to Phantom 4 RTK multispectral images captured at 12, 22, 32, and 47 days after transplanting (DAT).",
+       "pros": "The highest determination coefficient (R² = 0.90) was achieved at 32 DAT regardless of plastic mulch color.",
+       "cons": "Estimation accuracy decreases at earlier (12-22 DAT) or later (47 DAT) stages.",
+       "source_dois": [
+        "10.15174/au.2026.4929"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "32 DAT Timed HSV Color Fusion Plant Counting Software",
+       "how": "A localized AI software integrating HSV color model multi-mask fusion segmentation with an optimized UAV flight timing at 32 DAT to segment cabbage plants from mulch and reduce underestimation errors.",
+       "difference": "Overcomes underestimation in existing AI platforms by combining optimal flight windowing (32 DAT) with HSV color segmentation.",
+       "overcomes": [
+        "Doğruluk & hata payı",
+        "İşçilik & ergonomi"
+       ],
+       "effect_assumptions": "Depends on reduced manual counting labor and lower operational costs via a targeted single UAV flight.",
+       "regulation_fit": "Complies with data sharing under EU Data Act (eu-data-act); high-risk obligations under EU AI Act (eu-ai-act) must be taken into account.",
+       "premortem": "Risk of color segmentation failure under excessive weed cover or complete leaf closure over mulch holes.",
+       "min_experiment": "Execute HSV fusion software on 50 UAV images taken at 32 DAT across different mulch colors to measure Ps and RMSE metrics."
+      },
+      {
+       "title": "API-Based Navigation Software Service for Mulched Row Tracking",
+       "how": "Offer an HSV color fusion and dynamic row-tracking algorithm (providing 0.24° angular accuracy) as a modular software service (SaaS) for autonomous cabbage harvesting and field machinery.",
+       "difference": "Provides autonomous navigation software independently of hardware manufacturers via EU Data Act-compliant open data interfaces.",
+       "overcomes": [
+        "Maliyet & yatırım",
+        "Doğruluk & hata payı"
+       ],
+       "effect_assumptions": "Depends on machine manufacturers or farmers integrating software into existing machinery without additional hardware investments.",
+       "regulation_fit": "Supports machine data access under EU Data Act (eu-data-act) and requires cybersecurity compliance under Cyber Resilience Act (eu-cra).",
+       "premortem": "Algorithm drift caused by camera image degradation under heavy dust or fluctuating sunlight conditions.",
+       "min_experiment": "Integrate the software service on an autonomous machine prototype across a 1-hectare mulched cabbage field to verify angular error."
+      }
+     ]
+    },
+    "proposals_meta": [
+     {
+      "type": "software",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "medium",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-data-act",
+       "eu-ai-act"
+      ],
+      "source_dois": [
+       "10.32854/agrop.v17i11.3117",
+       "10.15174/au.2026.4929"
+      ],
+      "novelty_query": "(\"cabbage\" OR \"Brassica oleracea\") AND (\"plastic mulch\" OR \"mulching\") AND (\"HSV\" OR \"multi-mask fusion\") AND \"plant counting\""
+     },
+     {
+      "type": "business",
+      "grades": {
+       "problem": "strong",
+       "evidence": "medium",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "medium"
+      },
+      "regulations": [
+       "eu-data-act",
+       "eu-cra"
+      ],
+      "source_dois": [
+       "10.6919/icje.202506_11(6).0033"
+      ],
+      "novelty_query": "(\"cabbage\" OR \"harvesting robot\") AND \"row tracking\" AND \"navigation\" AND \"SaaS\""
+     }
+    ]
+   },
+   "relevance": {
+    "tr": "Lahana yetiştiriciliğinde malç kullanımı altında bitki sayımı, eksik bitki tespiti ve otonom makine navigasyonu için yazılım ve yapay zekâ yöntemleri uygulanmaktadır.",
+    "en": "Software and AI methods are applied in cabbage cultivation under mulching for plant quantification, missing plant detection, and autonomous machine navigation."
+   },
+   "sources": [
+    {
+     "doi": "10.32854/agrop.v17i11.3117",
+     "title": "Cabbage plant (Brassica oleracea var. capitata L.) quantification culti-vated under different soil covers using aerial photographs",
+     "year": 2024,
+     "countries": [
+      "MX"
+     ]
+    },
+    {
+     "doi": "10.6919/icje.202506_11(6).0033",
+     "title": "Real-Time Navigation Line Extraction for Cabbage Harvesting Robots in Complex Farmland Environments: A Multi-Mask Fusion and Dynamic Row-Tracking Approach",
+     "year": 2025,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.15174/au.2026.4929",
+     "title": "Cuantificación automatizada de plantas de repollo cultivadas bajo acolchados plásticos mediante ortomosaicos multitemporales",
+     "year": 2026,
+     "countries": [
+      "MX"
+     ]
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "Doğruluk & hata payı",
+     "en": "Accuracy & error rate",
+     "n": 3
+    },
+    {
+     "tr": "İşçilik & ergonomi",
+     "en": "Labour & ergonomics",
+     "n": 3
+    },
+    {
+     "tr": "Maliyet & yatırım",
+     "en": "Cost & investment",
+     "n": 1
+    }
+   ],
+   "novelty": [
+    {
+     "query": "(\"cabbage\" OR \"Brassica oleracea\") AND (\"plastic mulch\" OR \"mulching\") AND (\"HSV\" OR \"multi-mask fusion\") AND \"plant counting\"",
+     "count": 0,
+     "seen": false
+    },
+    {
+     "query": "(\"cabbage\" OR \"harvesting robot\") AND \"row tracking\" AND \"navigation\" AND \"SaaS\"",
+     "count": 0,
+     "seen": false
+    }
+   ],
+   "checks": {
+    "issues": []
+   }
+  },
+  "audit": null
+ }
+}

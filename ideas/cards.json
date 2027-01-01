@@ -1,6 +1,32 @@
 {
- "generated": "2026-12-30T06:18:33.139737+00:00",
+ "generated": "2027-01-01T06:53:02.582946+00:00",
  "cards": [
+  {
+   "id": "layer:c09:mulch:digi",
+   "file": "layer-c09-mulch-digi.json",
+   "type": "layer",
+   "crop": "c09",
+   "op": "mulch",
+   "layer": "digi",
+   "status": "ok",
+   "published": true,
+   "created": "2027-01-01T06:53:02.578000+00:00",
+   "title_tr": "Lahana Malçlama İş Adımında Yazılım ve Yapay Zekâ Teknolojileri",
+   "title_en": "Software and AI Technologies in Cabbage Mulching Operation"
+  },
+  {
+   "id": "transfer:c13:plant:digi",
+   "file": "transfer-c13-plant-digi.json",
+   "type": "transfer",
+   "crop": "c13",
+   "op": "plant",
+   "layer": "digi",
+   "status": "rejected",
+   "published": false,
+   "created": "2027-01-01T06:47:48.824041+00:00",
+   "title_tr": "Hassas Sarımsak Dikiminde Tepe Tomurcuğu Yönlendirmesi ve Tohum Dağıtımı İçin Yazılım ve Yapay Zekâ Çözümleri",
+   "title_en": "Software and AI Solutions for Clove Apex Orientation and Seed Metering in Precision Garlic Planting"
+  },
   {
    "id": "layer:c45:residue:digi",
    "file": "layer-c45-residue-digi.json",

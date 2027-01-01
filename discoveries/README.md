@@ -7,6 +7,9 @@ Durum kararı: **A** çözüm var ve yaygın · **B** çözüm başka yerde var 
 
 | Tarih | Rapor | Ürün | Bölge | Durum | Olgunluk | Tür |
 |---|---|---|---|---|---|---|
+| 2027-01-01 | [Trabzon hurması: Stok & lojistik işinde yazılım & yapay zekâ: dünyada yalnızca 2 yayın; aynı gruptaki ürünlerde bu iş için ortanca 23 yayın](2027-01-01-trg-098-trabzon-hurmasi.md) | Trabzon hurması | TR+EU | D | insufficient_evidence | Otomatik tarama |
+| 2027-01-01 | [Domates: Stok & lojistik işinde yazılım & yapay zekâ: dünyada 87 yayın var, TR kaynaklı yayın yok — işçilik ihtiyacıyla kesişimi](2027-01-01-trg-055-domates.md) | Domates | TR | B | no_validated | Otomatik tarama |
+| 2027-01-01 | [Nar: Ekim, dikim & aşılama işinde yazılım & yapay zekâ: dünyada 122 yayın var, TR kaynaklı yayın yok](2027-01-01-trg-053-nar.md) | Nar | TR | B | field_reported | Otomatik tarama |
 | 2026-12-30 | [İncir: Stok & lojistik işinde yazılım & yapay zekâ: dünyada yalnızca 2 yayın; aynı gruptaki ürünlerde bu iş için ortanca 23 yayın](2026-12-30-trg-094-incir.md) | İncir | TR+EU | D | insufficient_evidence | Otomatik tarama |
 | 2026-12-30 | [Ispanak: Tasnif, paketleme & izlenebilirlik işinde makine & donanım: dünyada 122 yayın var, TR kaynaklı yayın yok](2026-12-30-trg-051-ispanak.md) | Ispanak | TR | B | no_field_proven | Otomatik tarama |
 | 2026-12-30 | [Pamuk: İlaçlama (bitki koruma) işinde yazılım & yapay zekâ: dünyada 123 yayın var, TR kaynaklı yayın yok](2026-12-30-trg-049-pamuk.md) | Pamuk | TR | B | field_reported | Otomatik tarama |

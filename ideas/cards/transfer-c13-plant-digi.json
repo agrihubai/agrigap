@@ -1,0 +1,346 @@
+{
+ "id": "transfer:c13:plant:digi",
+ "created": "2027-01-01T06:47:48.824041+00:00",
+ "candidate": {
+  "id": "transfer:c13:plant:digi",
+  "type": "transfer",
+  "crop": "c13",
+  "op": "plant",
+  "layer": "digi",
+  "w": 158,
+  "tr": 0,
+  "es": 1,
+  "eu": 14,
+  "score": 2.201,
+  "regulations": [
+   "eu-data-act",
+   "eu-cra",
+   "eu-ai-act"
+  ],
+  "target": "TRG-042",
+  "proposal_types": [
+   "machine",
+   "software",
+   "practice",
+   "bio",
+   "business"
+  ]
+ },
+ "query": "(garlic) AND (sowing OR seeding OR seeder OR transplanting OR transplanter OR planting OR grafting) AND (software OR \"mobile app\" OR smartphone OR \"decision support\" OR \"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"computer vision\" OR IoT OR \"internet of things\" OR \"digital twin\" OR \"information system\" OR blockchain)",
+ "published": false,
+ "layers": {
+  "writer": {
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unsourced_number: ['90%', '95%']",
+   "content": {
+    "relevant": true,
+    "relevance_reason": {
+     "tr": "Sarımsak dikiminde dişlerin tepe tomurcuğunun (apeks) yukarı bakacak şekilde dikilmesi verim ve soğan deformasyonunu önlemek için kritik bir agronomi kuralıdır; yazılım ve yapay zekâ tabanlı görüntüleme ve kontrol sistemleri bu sürecin otomasyonunda doğrudan uygulanabilir.",
+     "en": "In garlic planting, orienting the clove apex upwards is a critical agronomic requirement to prevent yield reduction and bulb deformation; software and AI-based vision and control systems are directly applicable to automating this process."
+    },
+    "tr": {
+     "title": "Hassas Sarımsak Dikiminde Tepe Tomurcuğu Yönlendirmesi ve Tohum Dağıtımı İçin Yazılım ve Yapay Zekâ Çözümleri",
+     "finding": "Bu analize göre sarımsak dikiminde ters yerleştirme verimi %40'a kadar düşürüp %80'den fazla deformasyona yol açarken, taranan kaynaklarda gömülü yapay zekâ ve düşük maliyetli mikrodenetleyicili mekatronik kontrol yazılımlarının yön tanıma başarısını %83,3 ile %96,6 aralığına taşıdığı saptanmıştır.",
+     "problem": "Sarımsak dişlerinin mekanik ekiminde tekli tohum alma, tohum kaçırma ve özellikle dişin tepe tomurcuğunun dikey olarak yukarı bakacak şekilde toprağa yönlendirilmesi ciddi bir zorluktur. Ters dikimler verimi %40'a kadar azaltmakta ve soğanların %80'inden fazlasını deforme etmektedir. Geleneksel mekanik mekanizmalar diş boyutlarındaki varyasyona bağlı olarak yetersiz kalabilmekte, yüksek hızlı dikim ortamlarında ise kabuk döküntüsü, titreşim ve sınırlı hesaplama gücü görüntü işleme ve yön tanıma algoritmalarının başarısını kısıtlamaktadır.",
+     "existing": [
+      {
+       "what": "Dört aşamalı yerçekimi tabanlı mekatronik yönlendirme modülü ve ESP32 tabanlı dikim kontrolü",
+       "where": "Peru",
+       "how": "Dişin kütle merkezini kullanan dört kademeli pasif yerçekimi yönlendiricisi; aşamaların açılıp kapanmasını yöneten pnömatik solenoid valfler, toprağa batırma için doğru akım (DC) motorlu krank-biyel mekanizması ve düşük maliyetli ESP32 mikrodenetleyici kullanılmıştır.",
+       "pros": "Kamera veya yüksek maliyetli sensör gerektirmeyen düşük maliyetli yapı; genel ortalamada %83,3 (büyük dişlerde %94,8) doğru yönlendirme oranı sağlamıştır.",
+       "cons": "Küçük boyutlu dişlerde doğru yönlendirme oranı %63,5'e düşmekte, tohum boyutu mekanizma performansını doğrudan ve istatistiksel olarak anlamlı düzeyde sınırlandırmaktadır.",
+       "source_dois": [
+        "10.1109/icecst70429.2026.11781540"
+       ]
+      },
+      {
+       "what": "Kontur yeniden örnekleme tabanlı hafif derin öğrenme ile tepe tomurcuğu yön tanıma yöntemi",
+       "where": "Çin",
+       "how": "Titreşim, kabuk ve hareket kaynaklı bozulmaları aşmak için sarımsak dişi konturlarından ikili (binary) görüntü veri seti oluşturulmuş ve sınırlı işlem gücüne sahip gömülü platformlarda çalışabilecek hafif derin öğrenme sınıflandırıcıları eğitilmiştir.",
+       "pros": "Yüksek hızlı ekim makinelerinde düşük gecikmeli hesaplama sunarak donanım maliyetini ve hesaplama yükünü azaltmayı hedefler.",
+       "cons": "Farklı tohum morfolojilerine ve tarla koşullarındaki değişken aydınlatma ile toz/titreşim koşullarına uyum için kapsamlı veri seti ön işleme ve donanım entegrasyonu gerektirir.",
+       "source_dois": [
+        "10.3390/agriculture12091334"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Gömülü Kontur Analitiği ve Pnömatik İtici Kontrol Yazılımı",
+       "how": "Tohum düşüş veya tutuş kanalında alınan ikili kontur görüntülerini işleyen hafif derin öğrenme modeli, ESP32 veya benzeri düşük maliyetli mikrodenetleyicilere yönlendirme sinyali ileterek pnömatik valfleri tetikler; tepe tomurcuğu yönü ters olan dişleri toprağa girmeden önce düzeltir veya yeniden çevrim hattına aktarır.",
+       "difference": "Yalnızca mekanik kütle merkezine dayalı yönlendirme yerine, hafif yapay zekâ tabanlı kontur tanıma ile pnömatik yön düzeltmeyi birleştirerek küçük dişlerdeki yönlendirme zaafını ortadan kaldırır.",
+       "overcomes": [
+        "Doğruluk & hata payı",
+        "Maliyet & yatırım"
+       ],
+       "effect_assumptions": "İş gücü ve ürün kalitesi kazanımı; kamera optiğinin toz ve kabuk birikiminden arındırılmasına ve gömülü modelin gecikme süresinin mekanik ekim hızına ayak uydurabilmesine bağlıdır.",
+       "regulation_fit": "Tüzük (AB) 2024/1689 (Yapay Zekâ Yasası) kapsamında tarım makinelerine entegre gömülü sistem kurallarına ve Tüzük (AB) 2024/2847 (Siber Dayanıklılık Yasası) gerekliliklerine uyumluluk gözetilmelidir.",
+       "premortem": "Dikim bandındaki toz, sarımsak kabukları ve makine sarsıntısı nedeniyle kontur çıkarımının bozulması ve gecikme süresinin artarak valf zamanlamasını kaçırması.",
+       "min_experiment": "100 adet farklı boyutlu sarımsak dişi ile laboratuvar test standında kontur tabanlı yön tanıma yazılımının pnömatik valfi tetikleme gecikmesini ve yön doğrulama başarısını test etmek; başarı eşiği: küçük dişlerde %80 üzeri, genel ortalamada %90 üzeri doğru yönlendirme."
+      },
+      {
+       "title": "Ad-Hoc Mesh Ağı ve IoT Tabanlı Hassas Dikim İzleme ve Ayar Yazılımı",
+       "how": "Ekim ünitesi sıralarına yerleştirilen mikrodenetleyici modülleri (NodeMCU/ESP32), ekim sıklığı, boş geçme (missing seed) ve tohum yönlendirme durumu verilerini kablosuz ad-hoc mesh mimarisi (ör. painlessMesh) ile merkezi bir yönlendiriciye ihtiyaç duymadan toplar ve mobil arayüze aktarır.",
+       "difference": "Merkezi kablolama ve harici hücresel ağ ihtiyacını ortadan kaldıran ad-hoc mesh topolojisi ile her bir ekim sırasındaki mekanik/pnömatik hataları anlık olarak izler.",
+       "overcomes": [
+        "Veri & bağlantı",
+        "İşçilik & ergonomi"
+       ],
+       "effect_assumptions": "Maliyet tasarrufu ve dikim yeknesaklığı; tarlada kablosuz sinyal kararlılığına ve traktör titreşiminin mikrodenetleyici bağlantılarına zarar vermemesine bağlıdır.",
+       "regulation_fit": "Tüzük (AB) 2023/2854 (Veri Yasası) uyarınca çiftçinin dikim performansı verilerine doğrudan erişimini sağlar; Tüzük (AB) 2024/2847 (Siber Dayanıklılık Yasası) kablosuz ağ güvenliği kurallarına uyar.",
+       "premortem": "Ağdaki düğüm sayısının artmasıyla kablosuz paket gecikmelerinin büyümesi veya tarla engebesi nedeniyle düğümler arası görüş hattının kesilip veri akışının kopması.",
+       "min_experiment": "Traktör arkasında 4 sıralı simüle ekim mekanizmasında 4 adet NodeMCU/ESP32 düğümüyle ad-hoc mesh ağının paket iletim başarısını ve gecikme süresini ölçmek; başarı eşiği: kesintisiz veri aktarımı ve %95 üzeri paket teslim oranı."
+      }
+     ]
+    },
+    "en": {
+     "title": "Software and AI Solutions for Clove Apex Orientation and Seed Metering in Precision Garlic Planting",
+     "finding": "According to this analysis, inverted clove planting reduces garlic yield by up to 40% and causes over 80% bulb deformation, whereas reviewed sources demonstrate that embedded AI and low-cost microcontroller mechatronic control software improve orientation accuracy to between 83.3% and 96.6%.",
+     "problem": "In mechanized garlic sowing, ensuring single-seed metering, avoiding missed seeds, and particularly guaranteeing that the scaly bud (apex) faces vertically upward in the soil are major hurdles. Inverted seeding decreases yields by up to 40% and deforms over 80% of harvested bulbs. Conventional purely mechanical systems struggle with clove size variations, while vibration, garlic skins, and limited computing power on high-speed field planters constrain machine vision and orientation algorithms.",
+     "existing": [
+      {
+       "what": "Four-stage gravity-based mechatronic orientation module with ESP32-based planting control",
+       "where": "Peru",
+       "how": "Utilizes a four-stage passive gravity orienter exploiting the clove's center of mass, pneumatic solenoid valves for stage opening/closing, a DC motor-driven slider-crank mechanism for soil insertion, and an ESP32 microcontroller.",
+       "pros": "Low-cost mechanical/mechatronic design without costly machine vision; achieved an 83.3% global orientation accuracy (94.8% for large cloves).",
+       "cons": "Correct orientation dropped to 63.5% for small cloves, showing that clove size statistically and significantly limits performance.",
+       "source_dois": [
+        "10.1109/icecst70429.2026.11781540"
+       ]
+      },
+      {
+       "what": "Garlic clove bud orientation recognition using contour resampling and lightweight deep learning",
+       "where": "China",
+       "how": "Binary clove contour datasets were generated under field-like conditions (skin, vibration, speed) and evaluated using lightweight deep learning classifiers for embedded computing platforms with limited processing capacity.",
+       "pros": "Targets low-delay execution on embedded planters, minimizing computational overhead and hardware cost.",
+       "cons": "Requires robust pre-processing and integration to handle morphological variance across breeds and field dust/lighting changes.",
+       "source_dois": [
+        "10.3390/agriculture12091334"
+       ]
+      }
+     ],
+     "proposals": [
+      {
+       "title": "Embedded Contour Analytics and Pneumatic Actuator Control Software",
+       "how": "A lightweight deep learning model processes binary contour frames captured in the clove drop/metering channel, outputting orientation signals to a microcontroller (e.g., ESP32) that triggers pneumatic valves to realign or recirculate inverted cloves prior to soil insertion.",
+       "difference": "Combines lightweight vision-based contour recognition with active pneumatic actuation rather than relying solely on passive center-of-mass mechanics, resolving orientation failure on small cloves.",
+       "overcomes": [
+        "Doğruluk & hata payı",
+        "Maliyet & yatırım"
+       ],
+       "effect_assumptions": "Labor and yield improvements depend on camera optics remaining dust-free and algorithm latency keeping pace with seeding frequency.",
+       "regulation_fit": "Aligns with Regulation (EU) 2024/1689 (AI Act) provisions for machinery-embedded AI and Regulation (EU) 2024/2847 (Cyber Resilience Act).",
+       "premortem": "Heavy dust and loose garlic skins occluding the optical aperture or causing edge distortion, resulting in classification latency and mistimed pneumatic actuation.",
+       "min_experiment": "Bench test with 100 garlic cloves of diverse sizes measuring contour recognition latency and pneumatic valve trigger accuracy; success threshold: >80% orientation accuracy for small cloves and >90% overall."
+      },
+      {
+       "title": "Ad-Hoc Mesh IoT Architecture for Real-Time Planter Row Monitoring",
+       "how": "Row-level microcontroller nodes (ESP32/NodeMCU) collect seeding data (miss rate, drop frequency, orientation status) and share telemetry via a decentralised ad-hoc mesh network (e.g., painlessMesh) without requiring cellular routers, displaying data on an operator mobile interface.",
+       "difference": "Replaces complex central harness cabling and external connectivity dependencies with a self-configuring ad-hoc mesh network for real-time per-row diagnostic telemetry.",
+       "overcomes": [
+        "Veri & bağlantı",
+        "İşçilik & ergonomi"
+       ],
+       "effect_assumptions": "Economic benefits and uniform planting depend on RF stability against tractor vibration and lack of RF shielding from metal hopper structures.",
+       "regulation_fit": "Complies with Regulation (EU) 2023/2854 (Data Act) regarding user access to connected machinery data and Regulation (EU) 2024/2847 (CRA) for wireless IoT security.",
+       "premortem": "Packet collisions or latency spikes as row node density increases, leading to delayed missing-seed alerts to the operator.",
+       "min_experiment": "Deploy 4 sensor nodes across a simulated 4-row planter frame to measure mesh packet drop rate and end-to-end latency during motion; success threshold: packet delivery rate >95% without external gateway."
+      }
+     ]
+    },
+    "proposals_meta": [
+     {
+      "type": "software",
+      "grades": {
+       "problem": "strong",
+       "evidence": "strong",
+       "regulation": "strong",
+       "field": "medium",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-ai-act",
+       "eu-cra"
+      ],
+      "source_dois": [
+       "10.3390/agriculture12091334",
+       "10.1109/icecst70429.2026.11781540",
+       "10.1016/j.compag.2025.110375"
+      ],
+      "novelty_query": "garlic clove bud orientation recognition embedded deep learning pneumatic"
+     },
+     {
+      "type": "software",
+      "grades": {
+       "problem": "medium",
+       "evidence": "medium",
+       "regulation": "strong",
+       "field": "strong",
+       "testability": "strong"
+      },
+      "regulations": [
+       "eu-data-act",
+       "eu-cra"
+      ],
+      "source_dois": [
+       "10.17762/ijcnis.v11i3.4378",
+       "10.1109/icecst70429.2026.11781540"
+      ],
+      "novelty_query": "garlic precision seeding monitoring mesh network IoT ESP32"
+     }
+    ]
+   },
+   "relevance": {
+    "tr": "Sarımsak dikiminde dişlerin tepe tomurcuğunun (apeks) yukarı bakacak şekilde dikilmesi verim ve soğan deformasyonunu önlemek için kritik bir agronomi kuralıdır; yazılım ve yapay zekâ tabanlı görüntüleme ve kontrol sistemleri bu sürecin otomasyonunda doğrudan uygulanabilir.",
+    "en": "In garlic planting, orienting the clove apex upwards is a critical agronomic requirement to prevent yield reduction and bulb deformation; software and AI-based vision and control systems are directly applicable to automating this process."
+   },
+   "sources": [
+    {
+     "doi": "10.25165/j.ijabe.20201306.5142",
+     "title": "Design and experiment of automatic garlic seed directing device",
+     "year": 2020,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1109/icecst70429.2026.11781540",
+     "title": "Design and Development of an Automated Precision Seeding System for Garlic Based on a Mechatronics and IoT Systems Project",
+     "year": 2026,
+     "countries": [
+      "PE"
+     ]
+    },
+    {
+     "doi": "10.17762/ijcnis.v11i3.4378",
+     "title": "Performance Evaluation of Soil Substance Measurement System in Garlic Plant based on Internet of Things with Mesh Topology Network Scenario",
+     "year": 2019,
+     "countries": [
+      "ID"
+     ]
+    },
+    {
+     "doi": "10.1177/09544062231181837",
+     "title": "Design and experiment of a type hole wheel garlic seed metering device",
+     "year": 2023,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.3390/agriculture13112071",
+     "title": "Parameter Optimization of Finger Clip Plate Garlic Seed-Metering Device",
+     "year": 2023,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.22067/agry.2025.95173.1251",
+     "title": "Impact of Intercropping Ratios and Sowing Methods on Yield and Characteristics of Garlic (Allium sativum L.) in Intercropping with Black Seed (Nigella sativa L.)",
+     "year": 2025,
+     "countries": [
+      "IR"
+     ]
+    },
+    {
+     "doi": "10.5281/zenodo.20648005",
+     "title": "Recent Advances in Deep Learning-Based Disease Detection in Garlic Plants in Agriculture: A Review",
+     "year": 2026,
+     "countries": [
+      "IN"
+     ]
+    },
+    {
+     "doi": "10.13031/ja.15693",
+     "title": "Design and Laboratory Experiments of A Pneumatic Disc-Type Garlic Precision Seed-Metering Device",
+     "year": 2024,
+     "countries": []
+    },
+    {
+     "doi": "10.3390/agriculture12091334",
+     "title": "Contour Resampling-Based Garlic Clove Bud Orientation Recognition for High-Speed Precision Seeding",
+     "year": 2022,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1016/j.compag.2025.110375",
+     "title": "High-precision prototype for garlic apex reorientation based on artificial intelligence models",
+     "year": 2025,
+     "countries": [
+      "MX"
+     ]
+    },
+    {
+     "doi": "10.3390/agronomy12071543",
+     "title": "Design and Parameter Optimization of a Finger Clip Plate Garlic Seed-Metering Device Based on EDEM",
+     "year": 2022,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1016/j.vibspec.2023.103509",
+     "title": "Garlic bulb classification by combining Raman spectroscopy and machine learning",
+     "year": 2023,
+     "countries": [
+      "CN"
+     ]
+    },
+    {
+     "doi": "10.1109/iccae55086.2022.9762436",
+     "title": "Growth of Garlic in Hydroponic System with IoT-Based Monitoring",
+     "year": 2022,
+     "countries": [
+      "PH"
+     ]
+    }
+   ],
+   "constraints": [
+    {
+     "tr": "Doğruluk & hata payı",
+     "en": "Accuracy & error rate",
+     "n": 3
+    },
+    {
+     "tr": "Maliyet & yatırım",
+     "en": "Cost & investment",
+     "n": 2
+    },
+    {
+     "tr": "İşçilik & ergonomi",
+     "en": "Labour & ergonomics",
+     "n": 2
+    },
+    {
+     "tr": "Veri & bağlantı",
+     "en": "Data & connectivity",
+     "n": 2
+    },
+    {
+     "tr": "Ürün hasarı (ezilme, kopma)",
+     "en": "Produce damage (bruising, detachment)",
+     "n": 1
+    }
+   ],
+   "novelty": [],
+   "checks": {
+    "issues": [
+     {
+      "kind": "unsourced_number",
+      "detail": [
+       "90%",
+       "95%"
+      ]
+     }
+    ]
+   }
+  },
+  "audit": null
+ }
+}
